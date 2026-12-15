@@ -246,5 +246,223 @@
   assert(ListRules.findUnit('death-company-marines') === null, 'other chapters excluded');
   assert(PlaySheet.exportText(wolves).indexOf('Space Wolves') >= 0, 'export for other faction');
 
+  // ---------- Regeltexte ----------
+
+  var stratagems = 0;
+  var withText = 0;
+
+  for (i = 0; i < index.length; i += 1) {
+    ListRules.useFaction(index[i].id);
+    var data = ListRules.faction();
+    var generated = 0;
+    var transcribed = 0;
+    var check = function (item) {
+      if (!item.text) {
+        assert(item.generated === false && item.quality === null, item.id + ': empty text is not marked');
+        return;
+      }
+      if (item.generated) generated += 1; else transcribed += 1;
+      assert(item.quality === null || item.quality === 'provisional' || item.quality === 'approx', item.id + ': quality');
+      assert(item.generated || item.quality === null, item.id + ': only generated texts carry a quality');
+    };
+    for (j = 0; j < data.armyRules.length; j += 1) check(data.armyRules[j]);
+    for (j = 0; j < data.units.length; j += 1) {
+      for (k = 0; k < data.units[j].abilities.length; k += 1) {
+        if (data.units[j].abilities[k].kind === 'unit') check(data.units[j].abilities[k]);
+        else assert(data.units[j].abilities[k].text === '', data.units[j].id + ': core and faction abilities use the glossary');
+      }
+    }
+    for (j = 0; j < data.detachments.length; j += 1) {
+      for (k = 0; k < data.detachments[j].stratagems.length; k += 1) {
+        check(data.detachments[j].stratagems[k]);
+        stratagems += 1;
+        if (data.detachments[j].stratagems[k].text) withText += 1;
+      }
+      for (k = 0; k < data.detachments[j].enhancements.length; k += 1) check(data.detachments[j].enhancements[k]);
+      for (k = 0; k < data.detachments[j].rules.length; k += 1) check(data.detachments[j].rules[k]);
+    }
+    if (index[i].texts) assert(generated === 0 && transcribed > 0, index[i].id + ': transcribed texts only');
+    else assert(generated > 0, index[i].id + ': generated texts present');
+  }
+  assert(withText >= stratagems * 0.95, 'at least 95% of all stratagems have a text: ' + withText + '/' + stratagems);
+  ListRules.useFaction('space-wolves');
+  text = PlaySheet.exportText(wolves);
+  assert(text.indexOf('[generierte Beschreibung') >= 0, 'generated texts are marked in the export');
+  assert(PlaySheet.textLabel({ text: 'x', generated: true, quality: 'provisional' }).indexOf('vorl') > 0, 'provisional label');
+  assert(PlaySheet.textLabel({ text: 'x', generated: false, quality: null }) === '', 'transcribed texts have no label');
+  ListRules.useFaction('adepta-sororitas');
+  assert(PlaySheet.exportText(state).indexOf('[generierte Beschreibung') >= 0, 'Sororitas export marks generated texts');
+
+  // ---------- BattleScribe / NewRecruit-Import ----------
+
+  var parsedImport = ListImport.parse({ roster: IMPORT_FIXTURES.aeldari });
+  assert(parsedImport && parsedImport.units.length === 14, 'import: fourteen units parsed');
+  assert(ListImport.factionFor(parsedImport) === 'aeldari', 'import: faction from catalogue name');
+  ListRules.useFaction('aeldari');
+  var importedList = ListImport.build(parsedImport, 'aeldari');
+  assert(importedList && importedList.state.entries.length === 14, 'import: fourteen entries built');
+  summary = ListRules.rosterSummary(importedList.state);
+  assert(summary.errors.length === 0, 'import: list valid: ' + summary.errors.join(' | '));
+  assert(summary.total.known === 1995, 'import: points 1995, got ' + summary.total.known);
+  assert(importedList.state.detachments.length === 2, 'import: two detachments');
+  assert(importedList.state.warlordId === 'entry-1', 'import: warlord kept');
+  for (i = 0; i < importedList.notices.length; i += 1) {
+    assert(importedList.notices[i].code === 'import-leaders-unassigned' || importedList.notices[i].code === 'import-attachment-inferred', 'import: unexpected notice ' + importedList.notices[i].code);
+  }
+  var lord = null;
+  for (i = 0; i < importedList.state.entries.length; i += 1) if (importedList.state.entries[i].unitId === 'wraithlord') lord = importedList.state.entries[i];
+  var lordCounts = ListRules.loadoutCounts(ListRules.findUnit('wraithlord'), 1, 0, lord.loadout);
+  assert(lordCounts.ghostglaive === 1 && lordCounts['bright-lance'] === 2, 'import: Wraithlord keeps ghostglaive and two bright lances');
+  assert(ListImport.parse({ nothing: true }) === null, 'import: garbage rejected');
+  assert(ListImport.norm('Kh\u00e2rn the Betrayer') === 'kharn the betrayer' && ListImport.norm('T\u2019au') === 'tau', 'import: name normalization');
+
+  // ---------- Turnierliste ----------
+
+  var tournament = PlaySheet.tournamentText(importedList.state).split('\r\n');
+  assert(tournament[0] === 'Geisterheer von Iyanden (1,995 Points)', 'tournament: title line with points');
+  assert(tournament[1] === 'Aeldari', 'tournament: faction line');
+  assert(tournament[2] === 'Spirit Conclave and Path of the Outcast (3 Detachment Points)' || tournament[2] === 'Path of the Outcast and Spirit Conclave (3 Detachment Points)', 'tournament: detachments line: ' + tournament[2]);
+  assert(tournament[3] === 'Strike Force (2,000 Points)', 'tournament: battle size line (no common force disposition)');
+  var joined = tournament.join('\n');
+  assert(joined.indexOf('\nCHARACTERS\n') >= 0 && joined.indexOf('\nOTHER DATASHEETS\n') >= 0, 'tournament: sections');
+  assert(joined.indexOf('Spiritseer (80 Points)\n\u2022 Warlord\n') >= 0, 'tournament: warlord flag after unit line');
+  assert(joined.indexOf('\u2022 Enhancements: Light of Clarity') >= 0, 'tournament: enhancement line');
+  assert(joined.indexOf('Windriders (170 Points)\n\u2022 6x Windrider\n\u25e6 6x Close combat weapon\n\u25e6 6x Shuriken cannon') >= 0, 'tournament: model groups with summed wargear');
+  assert(joined.indexOf('Wraithlord (125 Points)\n\u2022 2x Bright lance\n\u2022 2x Flamer\n\u2022 1x Ghostglaive') >= 0, 'tournament: single model wargear sorted alphabetically');
+  ListRules.useFaction('adepta-sororitas');
+  joined = PlaySheet.tournamentText(state).split('\r\n').join('\n');
+  assert(joined.indexOf('\nATTACHED UNITS\n\nAttached unit 1\nCanoness (') >= 0, 'tournament: attached group starts with the leader');
+  assert(joined.indexOf('\u2022 Attached as: Leader (Character)') >= 0 && joined.indexOf('\u2022 Attached as: Bodyguard (Battleline)') >= 0, 'tournament: attachment roles');
+  assert(joined.indexOf('\nDEDICATED TRANSPORTS\n') >= 0, 'tournament: dedicated transports section');
+  assert(joined.indexOf('Take and Hold\n') < 0 || joined.indexOf('Army of Faith (2 Detachment Points)\n') >= 0, 'tournament: disposition only with detachment line');
+
+  // ---------- Force Disposition ----------
+
+  var offered = ListRules.forceDispositions(state.detachments);
+  assert(offered.length > 0, 'disposition: selected detachment offers one');
+  state.forceDisposition = null;
+  assert(contains(ListRules.rosterSummary(state).warnings, 'No Force Disposition selected.'), 'disposition: warning when missing');
+  state.forceDisposition = offered[0];
+  summary = ListRules.rosterSummary(state);
+  for (i = 0; i < summary.warnings.length; i += 1) assert(summary.warnings[i].indexOf('Force Disposition') < 0, 'disposition: no warning when valid');
+  joined = PlaySheet.tournamentText(state).split('\r\n');
+  assert(joined[3] === offered[0], 'disposition: tournament line ' + joined[3]);
+  assert(PlaySheet.exportText(state).indexOf('Force Disposition: ' + offered[0]) >= 0, 'disposition: in export');
+  stored = ListRules.normalizeStored(state);
+  assert(stored.state.forceDisposition === offered[0] && !stored.notices.length, 'disposition: stored round trip');
+  var copied = ListRules.normalizeStored(state);
+  copied.state.forceDisposition = 'Not A Disposition';
+  copied = ListRules.normalizeStored(copied.state);
+  assert(copied.state.forceDisposition === null && copied.notices[0].code === 'disposition-removed', 'disposition: unknown value removed');
+  state.forceDisposition = null;
+
+  var noDetachment = ListRules.fresh('adepta-sororitas');
+  noDetachment.forceDisposition = offered[0];
+  summary = ListRules.rosterSummary(noDetachment);
+  var dispositionWarned = false;
+  for (i = 0; i < summary.warnings.length; i += 1) if (summary.warnings[i].indexOf('is not offered') >= 0) dispositionWarned = true;
+  assert(dispositionWarned, 'disposition: warning without an offering detachment');
+
+  // ---------- Kriegsherr & Verbesserungen ----------
+
+  var vahlState = ListRules.normalizeStored(state).state;
+  vahlState.entries.push(entry('morvenn-vahl', 'entry-5'));
+  assert(serialize(ListRules.warlordCandidates(vahlState)) === serialize(['entry-5']), 'warlord candidates: Supreme Commander only');
+  var used = ListRules.availableEnhancements(vahlState, 0);
+  vahlState.entries[0].enhancementId = used[0].id;
+  vahlState.entries.push(entry('palatine', 'entry-6'));
+  var others = ListRules.availableEnhancements(vahlState, 5);
+  for (i = 0; i < others.length; i += 1) assert(others[i].id !== used[0].id, 'enhancements: one already taken is not offered again');
+  assert(contains(ListRules.availableEnhancements(vahlState, 0), used[0]), 'enhancements: own choice stays available');
+
+  // ---------- Punkte & Speicherformat: Randfälle ----------
+
+  assert(ListRules.tierCost([[5, 10, 100, null, null]], 3, 1) === null, 'points: below every tier is unpriced');
+  var edge = ListRules.normalizeStored(state);
+  edge.state.detachments = ['army-of-faith', 'army-of-faith'];
+  delete edge.state.entries[0].enhancementId;
+  edge = ListRules.normalizeStored(edge.state);
+  assert(edge && edge.state.detachments.length === 1, 'stored: duplicate detachment dropped');
+  for (i = 0; i < edge.notices.length; i += 1) assert(edge.notices[i].code !== 'enhancement-removed', 'stored: missing enhancementId is no notice');
+
+  // ---------- Gewählte Keywords nur mit ihrem Detachment ----------
+
+  ListRules.useFaction('astra-militarum');
+  var guard = ListRules.fresh('astra-militarum');
+  guard.detachments = ['steel-hammer'];
+  guard.entries = [entry('baneblade', 'entry-1')];
+  guard.entries[0].keywords = ['Character'];
+  guard.warlordId = 'entry-1';
+  assert(!hasCode(ListRules.rosterSummary(guard), 'warlord-not-character'), 'keywords: Steel Hammer CHARACTER counts');
+  guard.detachments = ['abhuman-auxiliaries'];
+  assert(hasCode(ListRules.rosterSummary(guard), 'warlord-not-character'), 'keywords: CHARACTER lapses without Steel Hammer');
+  assert(!contains(ListRules.warlordCandidates(guard), 'entry-1'), 'keywords: no warlord candidate without Steel Hammer');
+  assert(ListRules.activeKeywords(ListRules.findUnit('baneblade'), guard.entries[0], guard.detachments).length === 0, 'keywords: inactive choice filtered');
+  stored = ListRules.normalizeStored(guard);
+  assert(stored.state.entries[0].keywords.length === 0 && stored.notices[0].code === 'keywords-reset', 'keywords: stale choice reset on load');
+  ListRules.useFaction('adepta-sororitas');
+
+  // ---------- Regeln je Einheit ----------
+
+  var champions = ListRules.fresh('adepta-sororitas');
+  champions.detachments = ['champions-of-faith'];
+  champions.entries = [entry('canoness', 'entry-1'), entry('celestian-sacresants', 'entry-2'), entry('paragon-warsuits', 'entry-3')];
+  champions.warlordId = 'entry-1';
+  var byEntry = PlaySheet.rulesByEntry(champions);
+  assert(contains(byEntry.units[1].applies, 'Stratagem BASTION OF FAITH (1 CP)') && !contains(byEntry.units[0].applies, 'Stratagem BASTION OF FAITH (1 CP)'), 'rules per unit: targeted stratagem');
+  assert(contains(byEntry.general, 'Stratagem SHIELD OF DENIAL (1 CP)'), 'rules per unit: army-wide stratagem listed once');
+  champions.detachments = ['sacred-champions'];
+  byEntry = PlaySheet.rulesByEntry(champions);
+  assert(contains(byEntry.units[1].mentioned, 'Detachment-Regel Holy Quest') && !contains(byEntry.units[0].mentioned, 'Detachment-Regel Holy Quest'), 'rules per unit: Celestian Sacresants named in Holy Quest');
+
+  // ---------- Schadensrechner ----------
+
+  function near(value, expected, tolerance, message) {
+    assert(Math.abs(value - expected) <= tolerance, message + ': ' + value + ' vs ' + expected);
+  }
+
+  assert(DamageCalc.woundTarget(8, 4) === 2 && DamageCalc.woundTarget(5, 4) === 3 && DamageCalc.woundTarget(4, 4) === 4 &&
+    DamageCalc.woundTarget(3, 4) === 5 && DamageCalc.woundTarget(2, 4) === 6, 'damage: wound table');
+  assert(DamageCalc.diceMean(DamageCalc.parseDice('D6+1')) === 4.5 && DamageCalc.diceMean(DamageCalc.parseDice('2D3')) === 4 && DamageCalc.parseDice('N/A') === null, 'damage: dice parsing');
+  var parsedAbilities = DamageCalc.parseAbilities(['Anti-Infantry 4+', 'Sustained Hits D3', 'Melta 2', 'Twin-linked']);
+  assert(parsedAbilities.anti[0].keyword === 'Infantry' && parsedAbilities.anti[0].value === 4 && parsedAbilities.sustained.sides === 3 && parsedAbilities.melta.plus === 2 && parsedAbilities.twin, 'damage: abilities parsed');
+  var bolter = { type: 'ranged', a: '1', skill: '3+', s: '4', ap: '0', d: '1', abilities: [] };
+  var horde = { models: 100, t: 4, sv: 3, inv: null, w: 1, fnp: null };
+  var plain = DamageCalc.simulate(bolter, horde, { count: 90 });
+  near(plain.hits, 60, 0.5, 'damage: hits on 3+');
+  near(plain.wounds, 30, 0.5, 'damage: wounds on 4+');
+  near(plain.unsaved, 10, 0.4, 'damage: saves on 3+');
+  near(plain.models, 10, 0.4, 'damage: models killed');
+  var torrent = DamageCalc.simulate({ type: 'ranged', a: '1', skill: 'N/A', s: '4', ap: '0', d: '1', abilities: ['Torrent'] }, horde, { count: 30 });
+  assert(torrent.hits === 30, 'damage: torrent always hits');
+  var lethal = DamageCalc.simulate({ type: 'ranged', a: '1', skill: '3+', s: '4', ap: '0', d: '1', abilities: ['Lethal Hits'] }, horde, { count: 90 });
+  near(lethal.wounds, 15 + 45 / 2, 0.6, 'damage: lethal hits auto-wound');
+  var cover = DamageCalc.simulate(bolter, horde, { count: 90, cover: true });
+  near(cover.hits, 45, 0.5, 'damage: cover worsens BS by 1');
+  var melta = { type: 'ranged', a: '1', skill: '3+', s: '9', ap: '-4', d: 'D6', abilities: ['Melta 2'] };
+  var tank = { models: 1, t: 10, sv: 3, inv: null, w: 100, fnp: null };
+  var far = DamageCalc.simulate(melta, tank, { count: 30 });
+  var close = DamageCalc.simulate(melta, tank, { count: 30, halfRange: true });
+  near(close.damage - far.damage, close.unsaved * 2, 0.6, 'damage: melta adds 2 damage at half range');
+  var dev = DamageCalc.simulate({ type: 'ranged', a: '1', skill: '2+', s: '4', ap: '0', d: '3', abilities: ['Devastating Wounds'] }, { models: 10, t: 4, sv: 2, inv: null, w: 2, fnp: null }, { count: 60 });
+  assert(dev.mortal > 0 && dev.damage <= dev.models * 2 + 2, 'damage: devastating wounds as mortal wounds without spill-over');
+  var group = DamageCalc.simulateGroup([{ weapon: bolter, count: 45 }, { weapon: melta, count: 3 }], horde, {});
+  near(group.perWeapon[0].damage, 5, 0.4, 'damage group: first weapon');
+  near(group.perWeapon[0].damage + group.perWeapon[1].damage, group.damage, 0.001, 'damage group: per-weapon damage adds up');
+  near(group.attacks, 48, 0.001, 'damage group: attacks of all weapons');
+  var pair = DamageCalc.simulateGroup([{ weapon: bolter, count: 1 }, { weapon: bolter, count: 1 }], { models: 1, t: 4, sv: 7, inv: null, w: 1, fnp: null }, {});
+  assert(pair.damage <= 1 && pair.wiped > 0, 'damage group: no damage after the target is destroyed');
+
+  // ---------- BattleScribe-Export ----------
+
+  ListRules.useFaction('adepta-sororitas');
+  var rosXml = PlaySheet.battleScribeXml(state);
+  assert(rosXml.indexOf('gameSystemId="sys-352e-adc2-7639-d6a9"') > 0 && rosXml.indexOf('catalogueName="Imperium - Adepta Sororitas"') > 0, 'ros export: game system and catalogue');
+  assert(rosXml.indexOf('typeName="Unit"') > 0 && rosXml.indexOf('typeName="Ranged Weapons"') > 0 && rosXml.indexOf('name="Warlord"') > 0, 'ros export: profiles and warlord');
+  assert(rosXml.indexOf('[generierte Beschreibung') > 0, 'ros export: Sororitas texts are generated and labelled');
+  ListRules.useFaction('space-wolves');
+  assert(PlaySheet.battleScribeXml(wolves).indexOf('[generierte Beschreibung') > 0, 'ros export: generated texts are labelled');
+  ListRules.useFaction('adepta-sororitas');
+
   if (typeof WScript !== 'undefined') WScript.Echo('Passed ' + assertions + ' assertions.');
 }());

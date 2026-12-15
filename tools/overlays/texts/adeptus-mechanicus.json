@@ -1,0 +1,61 @@
+{
+  "hinweis": "Eigene englische Regeltexte für Regeln ohne Text im Datensatz. 'text' ausfüllen und im Ordner tools/ 'npm run build-data' ausführen. Ausgefüllte Einträge haben Vorrang vor generierten Beschreibungen; ein Eintrag mit 'text' kann auch eine ungenaue generierte Beschreibung ersetzen, dazu den Eintrag mit dem Schlüssel (z. B. \"stratagem:<id>\") von Hand hinzufügen. Leere Einträge werden bei jedem Lauf neu erzeugt.",
+  "entries": {
+    "enhancement:data-blessed-autosermon-data-psalm-conclave-adeptus-mechanicus": {
+      "name": "Data-blessed Autosermon",
+      "where": [
+        "Detachment Data-psalm Conclave"
+      ],
+      "text": ""
+    },
+    "enhancement:radial-suffusion-rad-zone-corps-adeptus-mechanicus": {
+      "name": "Radial Suffusion",
+      "where": [
+        "Detachment Rad-Zone Corps"
+      ],
+      "text": ""
+    },
+    "stratagem:auto-divinatory-targeting-cohort-cybernetica-adeptus-mechanicus": {
+      "name": "AUTO-DIVINATORY TARGETING",
+      "where": [
+        "Detachment Cohort Cybernetica"
+      ],
+      "text": ""
+    },
+    "stratagem:incense-exhausts-explorator-maniple-adeptus-mechanicus": {
+      "name": "INCENSE EXHAUSTS",
+      "where": [
+        "Detachment Explorator Maniple"
+      ],
+      "text": ""
+    },
+    "stratagem:infoslave-skull-explorator-maniple-adeptus-mechanicus": {
+      "name": "INFOSLAVE SKULL",
+      "where": [
+        "Detachment Explorator Maniple"
+      ],
+      "text": ""
+    },
+    "stratagem:litany-of-the-electromancer-data-psalm-conclave-adeptus-mechanicus": {
+      "name": "LITANY OF THE ELECTROMANCER",
+      "where": [
+        "Detachment Data-psalm Conclave"
+      ],
+      "text": ""
+    },
+    "stratagem:neural-overload-haloscreed-battle-clade-adeptus-mechanicus": {
+      "name": "NEURAL OVERLOAD",
+      "where": [
+        "Detachment Haloscreed Battle Clade"
+      ],
+      "text": ""
+    },
+    "stratagem:reactive-safeguard-explorator-maniple-adeptus-mechanicus": {
+      "name": "REACTIVE SAFEGUARD",
+      "where": [
+        "Detachment Explorator Maniple"
+      ],
+      "text": ""
+    }
+  }
+}

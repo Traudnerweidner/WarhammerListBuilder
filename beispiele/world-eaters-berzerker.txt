@@ -1,0 +1,743 @@
+Schädel für den Schädelthron
+World Eaters · Einsatzverband · 1995 / 2000 Pkt.
+Detachments: Berzerker Warband (2 DP), Vessels of Wrath (1 DP)
+Force Disposition: Purge the Foe
+Detachment-Punkte: 3 / 3 · Verbesserungen: 4 / 4
+Kriegsherr: Eintrag #1 · Lord on Juggernaut
+Listenprüfung: 0 Fehler, 0 Hinweise
+Quellen: @alpaca-software/40kdc-data v1.5.3 (Stand 2026-10-14). Powered by 40kdc-data (https://40kdc.alpacasoft.dev). Regeltexte auf Englisch; als „generierte Beschreibung“ markierte Texte sind automatisch erzeugt und kein offizieller Wortlaut.
+
+==================================================
+EINHEITEN
+==================================================
+
+Für alle Einheiten: Fraktionsregel Blessings of Khorne, Detachment-Regel Relentless Rage (laut Regeltext), Stratagem HACK AND SLASH (1 CP), Stratagem FRENZIED RESILIENCE (2 CP), Stratagem SKULLS FOR THE SKULL THRONE! (1 CP) (laut Regeltext), Stratagem BERZERKER’S WRATH (1 CP) (laut Regeltext), Detachment-Regel Wrath of Khorne (laut Regeltext)
+
+[1] Eintrag #1 · Lord on Juggernaut · 1 Modell · 130 Pkt.
+  KRIEGSHERR · Verbesserung: Berzerker Glaive (35 Pkt.) · Leader von Eintrag #4 · Khorne Berzerkers
+  Ausrüstung:
+    1× World Eaters Lord on Juggernaut: Bladed horn, Exalted chainblade, Plasma pistol
+  Profil:
+    Modell              M    T  SV  W  LD  OC  INV
+    Lord on Juggernaut  10"  6  3+  7  6+  2   4+
+  Fernkampfwaffen:
+    Waffe                        Anz.  Range  A  BS  S  AP  D  Abilities
+    Plasma pistol - Standard     1     12"    1  3+  7  -2  1  Pistol
+    Plasma pistol - Supercharge  1     12"    1  3+  8  -3  2  Hazardous, Pistol
+  Nahkampfwaffen:
+    Waffe               Anz.  Range  A  WS  S  AP  D  Abilities
+    Bladed horn         1     Melee  4  3+  6  -1  2  Extra Attacks, Lance
+    Exalted chainblade  1     Melee  7  2+  6  -1  2  -
+  Fähigkeiten:
+    - Aggressive Advance [generierte Beschreibung]: While this model is leading a unit:
+        - Set this unit's Move characteristic to 10".
+        - When this unit ends a Normal, Advance, Fall Back or Charge move, the triggering unit can move over terrain features as though they were not there; the triggering unit ignores vertical distances when it moves.
+    - Crush All Who Stand Before Us [generierte Beschreibung, vorläufig (10. Edition)]: When this unit is selected to fight, until the end of the phase, this unit is eligible to fight from up to 3" away.
+    - Verbesserung Berzerker Glaive [generierte Beschreibung, vorläufig (10. Edition)]: Add 1 to the Attacks characteristic of melee weapons equipped by this model.
+      Add 1 to the Damage characteristic of melee weapons equipped by this model.
+      Applies to: WORLD EATERS units.
+  Sonderregeln: Leader, Blessings of Khorne
+  Keywords: Mounted, Character, Chaos, Khorne, Lord on Juggernaut, World Eaters
+  Passende Regeln: Stratagem SCORN THE WITCH (1 CP), Stratagem ASPIRE TO INFAMY (1 CP), Core-Stratagem Epic Challenge (1 CP)
+  Im Regeltext genannt (automatisch erkannt): Detachment-Regel Wrath of Khorne
+
+[2] Eintrag #2 · Khârn the Betrayer · 1 Modell · 115 Pkt.
+  Leader von Eintrag #5 · Khorne Berzerkers
+  Ausrüstung:
+    1× Khârn the Betrayer: Gorechild, Plasma pistol
+  Profil:
+    Modell              M   T  SV  W  LD  OC  INV
+    Khârn the Betrayer  8"  5  3+  5  6+  1   4+
+  Fernkampfwaffen:
+    Waffe                        Anz.  Range  A  BS  S  AP  D  Abilities
+    Plasma pistol - Standard     1     12"    1  3+  7  -2  1  Pistol
+    Plasma pistol - Supercharge  1     12"    1  3+  8  -3  2  Hazardous, Pistol
+  Nahkampfwaffen:
+    Waffe      Anz.  Range  A  WS  S  AP  D  Abilities
+    Gorechild  1     Melee  8  2+  7  -2  3  -
+  Fähigkeiten:
+    - Berzerker Frenzy [generierte Beschreibung]: At the end of each phase, if this model was destroyed this phase (one or more times), the first time this battle per model, roll one D6: on a 2+, this model can be set up on the battlefield as close as possible to where it was destroyed more than 1" away from all enemy models, with 3 wounds remaining.
+    - Legendary Killer [generierte Beschreibung]: While this model is leading a unit, while making melee attacks:
+        - You can re-roll Hit rolls of 1.
+        - You can re-roll Wound rolls of 1.
+    - The Betrayer [generierte Beschreibung]: At the end of your Charge phase, while this unit is on the battlefield and this unit is unengaged, if this unit contains one or more BODYGUARD models:
+        - This unit must take a Leadership test.
+        - If the triggering leadership roll was a failure, destroy 1 of the BODYGUARD models in this unit.
+  Sonderregeln: Leader, Blessings of Khorne
+  Keywords: Infantry, Character, Epic Hero, Grenades, Chaos, Khorne, Khârn The Betrayer, World Eaters
+  Passende Regeln: Stratagem SCORN THE WITCH (1 CP), Stratagem ASPIRE TO INFAMY (1 CP), Core-Stratagem Epic Challenge (1 CP), Core-Stratagem Explosives (1 CP)
+  Im Regeltext genannt (automatisch erkannt): Detachment-Regel Wrath of Khorne
+
+[3] Eintrag #3 · Master of Executions · 1 Modell · 90 Pkt.
+  Verbesserung: Helm of Brazen Ire (30 Pkt.) · Leader von Eintrag #6 · Khorne Berzerkers
+  Ausrüstung:
+    1× Master of Executions: Axe of dismemberment, Bolt pistol
+  Profil:
+    Modell                M   T  SV  W  LD  OC  INV
+    Master of Executions  8"  5  3+  4  6+  1   -
+  Fernkampfwaffen:
+    Waffe        Anz.  Range  A  BS  S  AP  D  Abilities
+    Bolt pistol  1     12"    1  4+  5  -1  1  Pistol
+  Nahkampfwaffen:
+    Waffe                 Anz.  Range  A  WS  S  AP  D  Abilities
+    Axe of dismemberment  1     Melee  5  2+  7  -2  2  Devastating Wounds, Precision
+  Fähigkeiten:
+    - A Worthy Skull [generierte Beschreibung]: While making melee attacks against CHARACTER targets:
+        - You can re-roll Hit rolls for attacks made by this model.
+        - You can re-roll Wound rolls for attacks made by this model.
+      Each time this unit destroys an enemy CHARACTER model, you gain 1 CP.
+    - Forwards, for Blood! [generierte Beschreibung]: While this model is leading a unit:
+        - You can re-roll the Advance roll.
+        - When this unit starts a Surge move, you can use this ability: you can re-roll the Surge roll.
+    - Verbesserung Helm of Brazen Ire [generierte Beschreibung]: When damage is allocated to this model, subtract 1 from the Damage characteristic of that attack.
+      Applies to: WORLD EATERS units.
+  Sonderregeln: Leader, Blessings of Khorne
+  Keywords: Infantry, Character, Chaos, Master of Executions, Khorne, World Eaters
+  Passende Regeln: Stratagem SCORN THE WITCH (1 CP), Stratagem ASPIRE TO INFAMY (1 CP), Core-Stratagem Epic Challenge (1 CP)
+  Im Regeltext genannt (automatisch erkannt): Detachment-Regel Wrath of Khorne
+
+[4] Eintrag #4 · Khorne Berzerkers · 10 Modelle · 170 Pkt.
+  Angeschlossen: Eintrag #1 · Lord on Juggernaut
+  Ausrüstung:
+    1× Khorne Berzerker Champion: Bolt pistol, Chainblade
+    9× Khorne Berzerker: Bolt pistol, Chainblade
+  Profil:
+    Modell            M   T  SV  W  LD  OC  INV
+    Khorne Berzerker  8"  5  3+  2  6+  2   -
+  Fernkampfwaffen:
+    Waffe        Anz.  Range  A  BS  S  AP  D  Abilities
+    Bolt pistol  10    12"    1  4+  5  -1  1  Pistol
+  Nahkampfwaffen:
+    Waffe       Anz.  Range  A  WS  S  AP  D  Abilities
+    Chainblade  10    Melee  4  3+  5  -1  1  -
+  Fähigkeiten:
+    - Blood Surge [generierte Beschreibung]: After an enemy unit shoots, during your opponent's Shooting phase, if the triggering unit has destroyed one or more models with those attacks, this unit can make a Surge move of up to D6+2".
+    - Murderous Charge [generierte Beschreibung]: If this unit charged this turn, improve the Strength characteristic of melee weapons equipped by models in this unit by 1.
+  Sonderregeln: Blessings of Khorne
+  Keywords: Infantry, Battleline, Grenades, Chaos, Khorne, Berzerkers, Khorne Berzerkers, World Eaters
+  Passende Regeln: Stratagem APOPLECTIC FRENZY (1 CP), Core-Stratagem Explosives (1 CP)
+
+[5] Eintrag #5 · Khorne Berzerkers · 10 Modelle · 170 Pkt.
+  Angeschlossen: Eintrag #2 · Khârn the Betrayer
+  Ausrüstung:
+    1× Khorne Berzerker Champion: Bolt pistol, Chainblade
+    9× Khorne Berzerker: Bolt pistol, Chainblade
+  Profil:
+    Modell            M   T  SV  W  LD  OC  INV
+    Khorne Berzerker  8"  5  3+  2  6+  2   -
+  Fernkampfwaffen:
+    Waffe        Anz.  Range  A  BS  S  AP  D  Abilities
+    Bolt pistol  10    12"    1  4+  5  -1  1  Pistol
+  Nahkampfwaffen:
+    Waffe       Anz.  Range  A  WS  S  AP  D  Abilities
+    Chainblade  10    Melee  4  3+  5  -1  1  -
+  Fähigkeiten:
+    - Blood Surge [generierte Beschreibung]: After an enemy unit shoots, during your opponent's Shooting phase, if the triggering unit has destroyed one or more models with those attacks, this unit can make a Surge move of up to D6+2".
+    - Murderous Charge [generierte Beschreibung]: If this unit charged this turn, improve the Strength characteristic of melee weapons equipped by models in this unit by 1.
+  Sonderregeln: Blessings of Khorne
+  Keywords: Infantry, Battleline, Grenades, Chaos, Khorne, Berzerkers, Khorne Berzerkers, World Eaters
+  Passende Regeln: Stratagem APOPLECTIC FRENZY (1 CP), Core-Stratagem Explosives (1 CP)
+
+[6] Eintrag #6 · Khorne Berzerkers · 10 Modelle · 170 Pkt.
+  Angeschlossen: Eintrag #3 · Master of Executions
+  Ausrüstung:
+    1× Khorne Berzerker Champion: Bolt pistol, Chainblade
+    9× Khorne Berzerker: Bolt pistol, Chainblade
+  Profil:
+    Modell            M   T  SV  W  LD  OC  INV
+    Khorne Berzerker  8"  5  3+  2  6+  2   -
+  Fernkampfwaffen:
+    Waffe        Anz.  Range  A  BS  S  AP  D  Abilities
+    Bolt pistol  10    12"    1  4+  5  -1  1  Pistol
+  Nahkampfwaffen:
+    Waffe       Anz.  Range  A  WS  S  AP  D  Abilities
+    Chainblade  10    Melee  4  3+  5  -1  1  -
+  Fähigkeiten:
+    - Blood Surge [generierte Beschreibung]: After an enemy unit shoots, during your opponent's Shooting phase, if the triggering unit has destroyed one or more models with those attacks, this unit can make a Surge move of up to D6+2".
+    - Murderous Charge [generierte Beschreibung]: If this unit charged this turn, improve the Strength characteristic of melee weapons equipped by models in this unit by 1.
+  Sonderregeln: Blessings of Khorne
+  Keywords: Infantry, Battleline, Grenades, Chaos, Khorne, Berzerkers, Khorne Berzerkers, World Eaters
+  Passende Regeln: Stratagem APOPLECTIC FRENZY (1 CP), Core-Stratagem Explosives (1 CP)
+
+[7] Eintrag #7 · Daemon Prince of Khorne with Wings · 1 Modell · 200 Pkt.
+  Verbesserung: Archslaughterer (30 Pkt.)
+  Ausrüstung:
+    1× Daemon Prince of Khorne with Wings: Hellforged weapons, Infernal cannon
+  Profil:
+    Modell                              M    T  SV  W   LD  OC  INV
+    Daemon Prince of Khorne with Wings  14"  9  2+  10  6+  3   4+
+  Fernkampfwaffen:
+    Waffe            Anz.  Range  A  BS  S  AP  D  Abilities
+    Infernal cannon  1     24"    3  3+  5  -1  2  Rapid Fire 1
+  Nahkampfwaffen:
+    Waffe                        Anz.  Range  A   WS  S  AP  D  Abilities
+    Hellforged weapons - Sweep   1     Melee  16  2+  6  -1  1  -
+    Hellforged weapons - Strike  1     Melee  8   2+  8  -2  3  -
+  Fähigkeiten:
+    - Bloodied Terror [generierte Beschreibung, ungefähr]: At the start of the Fight phase, until the end of the phase:
+        For each enemy unit within Engagement Range of this model:
+          - While this unit is Below Half-strength, that unit must take a Battle-shock test, applying -1 to that test.
+          - Unless this unit is Below Half-strength, that unit must take a Battle-shock test.
+    - Swooping Predator [generierte Beschreibung]: When this unit ends a Normal move, you can use this ability, select one enemy unit that was moved over by this model during that move. Roll 6 D6: for each 4+, that unit suffers 1 mortal wound.
+    - Verbesserung Archslaughterer [generierte Beschreibung]: You can use this ability: Once per battle per army, during your Command phase, until the start of your next turn, every option of Blessings of Khorne is active for this unit.
+  Sonderregeln: Deadly Demise D3, Deep Strike, Blessings of Khorne
+  Keywords: Monster, Character, Fly, Chaos, Khorne, Daemon, Daemon Prince, Daemon Prince of Khorne with Wings, World Eaters
+  Passende Regeln: Stratagem SCORN THE WITCH (1 CP), Stratagem ASPIRE TO INFAMY (1 CP), Core-Stratagem Epic Challenge (1 CP), Core-Stratagem Crushing Impact (1 CP)
+  Im Regeltext genannt (automatisch erkannt): Detachment-Regel Wrath of Khorne
+
+[8] Eintrag #8 · Slaughterbound · 1 Modell · 110 Pkt.
+  Verbesserung: Favoured of Khorne (20 Pkt.) · Leader von Eintrag #9 · Eightbound
+  Ausrüstung:
+    1× Slaughterbound: Lacerator and daemonic claw
+  Profil:
+    Modell          M    T  SV  W  LD  OC  INV
+    Slaughterbound  10"  6  3+  6  6+  1   5+
+  Nahkampfwaffen:
+    Waffe                        Anz.  Range  A  WS  S   AP  D  Abilities
+    Lacerator and daemonic claw  1     Melee  6  2+  10  -2  2  -
+  Fähigkeiten:
+    - Lord of the Eightbound [generierte Beschreibung]: When declaring Battle Formations, while this model is attached to a POSSESSED WORLD EATERS unit, for the rest of the battle:
+        - This unit gains the Deep Strike ability.
+        - This unit gains the Scouts 6" ability.
+    - Possessed Lord [generierte Beschreibung]: At the start of the Fight phase, you can use this ability, once per battle per unit, until the end of the phase:
+        - Add 3 to the Attacks characteristic of melee weapons equipped by this model.
+        - Melee weapons equipped by this model gain [DEVASTATING WOUNDS].
+    - Rage Eternal [generierte Beschreibung]: While this model is leading a unit, during your Command phase, you can return 1 destroyed Bodyguard model to this unit, each with its full wounds remaining.
+    - Verbesserung Favoured of Khorne [generierte Beschreibung, ungefähr]: Before a Blessings of Khorne roll is made, you can use this ability, while this model is on the battlefield, you can re-roll up to 2 Blessings of Khorne rolls.
+      Applies to: WORLD EATERS units.
+  Sonderregeln: Deadly Demise D3, Leader, Blessings of Khorne
+  Keywords: Infantry, Character, Chaos, Khorne, Daemon, Possessed, Slaughterbound, World Eaters
+  Passende Regeln: Stratagem SCORN THE WITCH (1 CP), Stratagem ASPIRE TO INFAMY (1 CP), Core-Stratagem Epic Challenge (1 CP)
+  Im Regeltext genannt (automatisch erkannt): Detachment-Regel Wrath of Khorne
+
+[9] Eintrag #9 · Eightbound · 3 Modelle · 125 Pkt.
+  Angeschlossen: Eintrag #8 · Slaughterbound
+  Ausrüstung:
+    1× Eightbound Champion: Chainblades
+    2× Eightbound: Chainblades
+  Profil:
+    Modell      M    T  SV  W  LD  OC  INV
+    Eightbound  10"  6  3+  3  6+  1   5+
+  Nahkampfwaffen:
+    Waffe        Anz.  Range  A  WS  S  AP  D  Abilities
+    Chainblades  3     Melee  5  3+  8  -2  2  -
+  Fähigkeiten:
+    - Beacons of Rage (Aura) [generierte Beschreibung]: While making melee attacks, while the target does not have the MONSTER or VEHICLE keyword, while a friendly WORLD EATERS unit is within 6" of this unit, add 1 to that unit's Hit rolls; while the target does not have the MONSTER or VEHICLE keyword and the target unit is Below Half-strength, add 1 to that unit's Wound rolls.
+  Sonderregeln: Scouts 6", Blessings of Khorne
+  Keywords: Infantry, Chaos, Khorne, Daemon, Possessed, Eightbound, World Eaters
+
+[10] Eintrag #10 · Chaos Rhino · 1 Modell · 75 Pkt.
+  Ausrüstung:
+    1× World Eaters Rhino: Armoured tracks, Combi-bolter
+  Profil:
+    Modell       M    T  SV  W   LD  OC  INV
+    Chaos Rhino  12"  9  3+  10  6+  2   -
+  Fernkampfwaffen:
+    Waffe         Anz.  Range  A  BS  S  AP  D  Abilities
+    Combi-bolter  1     24"    2  4+  5  -1  1  Rapid Fire 4
+  Nahkampfwaffen:
+    Waffe            Anz.  Range  A  WS  S  AP  D  Abilities
+    Armoured tracks  1     Melee  6  3+  6  0   1  -
+  Fähigkeiten:
+    - Meet Any Challenge [generierte Beschreibung]: When an enemy unit is set up or each time an enemy unit ends a Normal, Advance or Fall Back move, during your opponent's Movement phase, while the triggering unit is within 8" of this model, until the end of the phase, this unit is eligible to disembark.
+  Sonderregeln: Deadly Demise D3, Firing Deck 2, Blessings of Khorne
+  Keywords: Vehicle, Transport, Dedicated Transport, Smoke, Chaos, Rhino, Khorne, Frame, Chaos Rhino, World Eaters
+  Passende Regeln: Core-Stratagem Crushing Impact (1 CP), Core-Stratagem Smokescreen (1 CP)
+
+[11] Eintrag #11 · Chaos Rhino · 1 Modell · 75 Pkt.
+  Ausrüstung:
+    1× World Eaters Rhino: Armoured tracks, Combi-bolter
+  Profil:
+    Modell       M    T  SV  W   LD  OC  INV
+    Chaos Rhino  12"  9  3+  10  6+  2   -
+  Fernkampfwaffen:
+    Waffe         Anz.  Range  A  BS  S  AP  D  Abilities
+    Combi-bolter  1     24"    2  4+  5  -1  1  Rapid Fire 4
+  Nahkampfwaffen:
+    Waffe            Anz.  Range  A  WS  S  AP  D  Abilities
+    Armoured tracks  1     Melee  6  3+  6  0   1  -
+  Fähigkeiten:
+    - Meet Any Challenge [generierte Beschreibung]: When an enemy unit is set up or each time an enemy unit ends a Normal, Advance or Fall Back move, during your opponent's Movement phase, while the triggering unit is within 8" of this model, until the end of the phase, this unit is eligible to disembark.
+  Sonderregeln: Deadly Demise D3, Firing Deck 2, Blessings of Khorne
+  Keywords: Vehicle, Transport, Dedicated Transport, Smoke, Chaos, Rhino, Khorne, Frame, Chaos Rhino, World Eaters
+  Passende Regeln: Core-Stratagem Crushing Impact (1 CP), Core-Stratagem Smokescreen (1 CP)
+
+[12] Eintrag #12 · Maulerfiend · 1 Modell · 140 Pkt.
+  Ausrüstung:
+    1× Maulerfiend: Lasher tendrils, Maulerfiend fists
+  Profil:
+    Modell       M    T   SV  W   LD  OC  INV
+    Maulerfiend  12"  10  3+  12  6+  3   5+
+  Nahkampfwaffen:
+    Waffe              Anz.  Range  A  WS  S   AP  D     Abilities
+    Lasher tendrils    1     Melee  6  3+  7   -1  1     Extra Attacks
+    Maulerfiend fists  1     Melee  8  3+  14  -2  D6+1  -
+  Fähigkeiten:
+    - Savage Exaltation [generierte Beschreibung]: While making melee attacks, while the target unit is below its Starting Strength:
+        - Add 1 to this model's Hit rolls.
+        - While the target unit is Below Half-strength, add 1 to this model's Wound rolls.
+    - The Scent of Blood [generierte Beschreibung, vorläufig (10. Edition)]: Before a Charge roll is made, during the Charge phase, while this unit is within 9" of an enemy unit:
+        Choose one of the following (Enemy Weakness Within 9"):
+          - While an enemy unit within 9" is below its Starting Strength, add 1 to this unit's Charge rolls.
+          - While an enemy unit within 9" is Below Half-strength, add 2 to this unit's Charge rolls.
+  Sonderregeln: Deadly Demise D3, Damaged: 1-4 Wounds Remaining, Blessings of Khorne
+  Keywords: Vehicle, Walker, Chaos, Daemon, Maulerfiend, Khorne, World Eaters
+  Passende Regeln: Core-Stratagem Crushing Impact (1 CP)
+
+[13] Eintrag #13 · Forgefiend · 1 Modell · 140 Pkt.
+  Ausrüstung:
+    1× Forgefiend: Forgefiend jaws, 2× Hades autocannon
+  Profil:
+    Modell      M    T   SV  W   LD  OC  INV
+    Forgefiend  10"  10  3+  12  6+  3   5+
+  Fernkampfwaffen:
+    Waffe             Anz.  Range  A  BS  S  AP  D  Abilities
+    Hades autocannon  2     36"    6  4+  8  -1  2  Rapid Fire 4
+    Hades autocannon  2     36"    6  4+  8  -1  2  Rapid Fire 4
+  Nahkampfwaffen:
+    Waffe            Anz.  Range  A  WS  S  AP  D  Abilities
+    Forgefiend jaws  1     Melee  8  3+  7  -1  2  -
+  Fähigkeiten:
+    - Furious Onslaught [generierte Beschreibung]: While making ranged attacks, if the target is the closest eligible target within 18", you can re-roll Hit rolls for attacks made by this model.
+  Sonderregeln: Deadly Demise D3, Damaged: 1-4 Wounds Remaining, Blessings of Khorne
+  Keywords: Vehicle, Walker, Chaos, Daemon, Forgefiend, Khorne, World Eaters
+  Passende Regeln: Core-Stratagem Crushing Impact (1 CP)
+
+[14] Eintrag #14 · Chaos Spawn · 2 Modelle · 95 Pkt.
+  Ausrüstung:
+    2× Chaos Spawn: Hideous mutations
+  Profil:
+    Modell       M    T  SV  W  LD  OC  INV
+    Chaos Spawn  10"  5  4+  4  7+  1   -
+  Nahkampfwaffen:
+    Waffe              Anz.  Range  A     WS  S  AP  D  Abilities
+    Hideous mutations  2     Melee  D6+4  4+  5  -1  2  -
+  Fähigkeiten:
+    - To Slake its Rage [generierte Beschreibung]: This unit is eligible to declare a charge in a turn in which it Advanced.
+  Sonderregeln: Feel No Pain 5+, Scouts 8", Blessings of Khorne
+  Keywords: Beast, Chaos, Chaos Spawn, Spawn, Khorne, World Eaters
+
+[15] Eintrag #15 · Goremongers · 8 Modelle · 70 Pkt.
+  Ausrüstung:
+    1× Blood Herald: Autopistol, Chainblade, Close combat weapon
+    7× Goremongers: Autopistol, Chainblade, Close combat weapon
+  Profil:
+    Modell       M   T  SV  W  LD  OC  INV
+    Goremongers  9"  4  6+  1  7+  1   -
+  Fernkampfwaffen:
+    Waffe       Anz.  Range  A  BS  S  AP  D  Abilities
+    Autopistol  8     12"    1  4+  3  0   1  Pistol
+  Nahkampfwaffen:
+    Waffe                Anz.  Range  A  WS  S  AP  D  Abilities
+    Chainblade           8     Melee  3  4+  3  0   1  Lance
+    Close combat weapon  8     Melee  2  4+  3  0   1  -
+  Fähigkeiten:
+    - Loping Speed [generierte Beschreibung]: Each time an enemy unit ends a move, during your opponent's Movement phase, while the triggering unit is within 8" of this unit and this unit is unengaged, this unit can make a Normal move of up to D6".
+  Sonderregeln: Infiltrators, Blessings of Khorne
+  Keywords: Infantry, Grenades, Chaos, Khorne, Goremongers, World Eaters
+  Passende Regeln: Core-Stratagem Explosives (1 CP)
+
+[16] Eintrag #16 · Helbrute · 1 Modell · 120 Pkt.
+  Ausrüstung:
+    1× Helbrute: Close combat weapon, Missile launcher, Multi-melta
+  Profil:
+    Modell    M   T  SV  W  LD  OC  INV
+    Helbrute  9"  9  2+  8  6+  3   -
+  Fernkampfwaffen:
+    Waffe                    Anz.  Range  A   BS  S  AP  D   Abilities
+    Missile launcher - Krak  1     48"    1   4+  9  -2  D6  Rapid Fire 1
+    Missile launcher - Frag  1     48"    D6  4+  4  0   1   Blast, Rapid Fire 3
+    Multi-melta              1     18"    2   4+  9  -4  D6  Melta 2, Rapid Fire 1
+  Nahkampfwaffen:
+    Waffe                Anz.  Range  A  WS  S  AP  D  Abilities
+    Close combat weapon  1     Melee  6  3+  6  0   1  -
+  Fähigkeiten:
+    - Devoted to Destruction [generierte Beschreibung]: If this model is equipped with one weapon named "Close combat weapon" and this model is equipped with exactly 2 melee weapons other than "Close combat weapon", add 2 to the Attacks characteristic of melee weapons other than "Close combat weapon" equipped by this model.
+    - Frenzy [generierte Beschreibung]: When an enemy unit targets this unit, you can use this ability or after the triggering unit resolves its attacks, you can use this ability, once per turn per unit, during the Fight phase, until the end of the phase, this unit is eligible to fight even if it has already fought this phase, and must be the next unit selected to fight.
+  Sonderregeln: Deadly Demise 1, Blessings of Khorne
+  Keywords: Vehicle, Walker, Chaos, Helbrute, Khorne, World Eaters
+  Passende Regeln: Core-Stratagem Crushing Impact (1 CP)
+
+==================================================
+DETACHMENTS
+==================================================
+
+Berzerker Warband · 2 DP · Purge the Foe
+  Regel: Relentless Rage [generierte Beschreibung]: Improve the Attacks characteristic of melee weapons equipped by friendly WORLD EATERS units by 1.
+  Stratagems:
+    - BLOOD OFFERING (1 CP) [generierte Beschreibung, vorläufig (10. Edition)]: When this unit is destroyed, if you control one or more objectives, for the rest of the battle, the objective is designated as Remains Under Your Control.
+    - HACK AND SLASH (1 CP) [generierte Beschreibung, ungefähr]: Until the end of the phase, improve the Armour Penetration characteristic of melee weapons equipped by models in this unit by 1.
+      Applies to: WORLD EATERS units.
+    - FRENZIED RESILIENCE (2 CP) [generierte Beschreibung]: When an enemy unit targets this unit, until the end of the phase:
+        - When damage is allocated, subtract 1 from the Damage characteristic of that attack.
+    - SKULLS FOR THE SKULL THRONE! (1 CP) [generierte Beschreibung, vorläufig (10. Edition)]: During the Fight phase, if one or more enemy units destroyed this turn, until the end of the battle round:
+        - Increase the number that can apply at once of this unit's Blessings of Khorne ability by 1.
+        - This unit resolves the Blessings of Khorne ability now.
+    - APOPLECTIC FRENZY (1 CP) [generierte Beschreibung]: When a friendly BERZERKERS KHORNE unit is selected to make an Advance move, until the end of the turn, that unit is eligible to declare a charge in a turn in which it Advanced.
+    - BERZERKER’S WRATH (1 CP) [generierte Beschreibung, vorläufig (10. Edition)]: During your opponent's Shooting phase, until the end of the phase, this unit can make a Surge move of up to 8".
+      Applies to: KHORNE BERZERKERS units.
+
+Vessels of Wrath · 1 DP · Priority Assets
+  Regel: Wrath of Khorne [generierte Beschreibung, ungefähr]: When a friendly CHARACTER WORLD EATERS unit (excluding EPIC HERO units) is selected to fight, you can use this ability, until the end of the phase:
+      Choose one of the following:
+        - Melee weapons equipped by friendly CHARACTER models in that unit gain [CLEAVE 1].
+        - Improve the Armour Penetration characteristic of melee weapons equipped by friendly CHARACTER models in that unit by 1.
+    Applies to: WORLD EATERS CHARACTER units (excluding EPIC HERO units).
+  Stratagems:
+    - SCORN THE WITCH (1 CP) [generierte Beschreibung]: When damage is allocated to a friendly CHARACTER WORLD EATERS unit (excluding EPIC HERO units), until the end of the phase, this unit has Feel No Pain 4+ against mortal wounds.
+    - ASPIRE TO INFAMY (1 CP) [generierte Beschreibung, ungefähr]: When a friendly CHARACTER WORLD EATERS unit (excluding EPIC HERO units) is selected to fight, until the end of the phase:
+        - Improve the Attacks characteristic of melee weapons equipped by friendly CHARACTER models in that unit by 1.
+        - Improve the Strength characteristic of melee weapons equipped by friendly CHARACTER models in that unit by 2.
+      Applies to: WORLD EATERS CHARACTER units (excluding EPIC HERO units).
+    - PUNISH THE CRAVEN (1 CP) [generierte Beschreibung, vorläufig (10. Edition)]: When an enemy unit is selected to make a Fall Back move during your opponent's Movement phase, you can use this ability, until the end of the phase:
+        - Enemy units must take Desperate Escape tests.
+        - While this unit is Battle-shocked, subtract 1 from enemy units' Desperate Escape rolls.
+
+==================================================
+FRAKTIONSREGEL: Blessings of Khorne
+==================================================
+
+[generierte Beschreibung] At the start of the battle round, you can use this ability, once per battle round per army, if your Army Faction is WORLD EATERS, until the end of the battle round:
+  - Roll 8D6; allocate dice to activate up to 2 of the following:
+    - Unbridled Bloodlust (requires pair of 1+): add 1 to this unit's Charge rolls.
+    - Rage-Fuelled Invigoration (requires pair of 2+): add 3" to this unit's Pile-in and Consolidation moves.
+    - Total Carnage (requires pair of 3+): when a friendly model is destroyed in melee, unless that model has fought this phase, roll one D6. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.
+    - Martial Excellence (requires pair of 4+ or triple of 1+): melee weapons equipped by models in this unit gain [SUSTAINED HITS 1].
+    - Warp Blades (requires pair of 5+ or triple of 2+): melee weapons equipped by models in this unit gain [LETHAL HITS].
+    - Decapitating Strikes (requires pair of 6+ or triple of 3+): while making melee attacks against INFANTRY targets, this unit's weapons gain [DEVASTATING WOUNDS].
+
+==================================================
+FRAKTIONSREGEL: Pact of Blood
+==================================================
+
+[generierte Beschreibung] You cannot select Blood Legions as your Army Faction.
+
+==================================================
+SPICKZETTEL NACH PHASE
+==================================================
+
+--- Vor der Schlacht ---
+  - [Kernregel] Deep Strike – #7 Daemon Prince of Khorne with Wings
+      Each time this unit makes an ingress move, if every model in this unit has this ability, it can be set up anywhere on the battlefield that is more than 8" horizontally from all enemy units, even if that is within your opponent's deployment zone. Units arrive from strategic reserves from the second battle round onwards, unless otherwise stated. After an ingress move, unless otherwise stated, the unit is not eligible to make any other type of move until the start of the next Charge phase.
+  - [Kernregel] Scouts 6" – #9 Eightbound
+      This ability always takes the form Scouts X". In the Resolve Pre-battle Abilities step, if every model in a unit has this ability, you can do one of the following: if that unit is in strategic reserves, set it up anywhere wholly within your deployment zone; if that unit is wholly within your deployment zone, it can make a scout move (up to X"; after moving, it must be more than 8" horizontally from all enemy units); if that unit is embarked within a DEDICATED TRANSPORT that is wholly within your deployment zone, and every model embarked within it has the Scouts ability, that DEDICATED TRANSPORT can make a scout move.
+  - [Kernregel] Scouts 8" – #14 Chaos Spawn
+      This ability always takes the form Scouts X". In the Resolve Pre-battle Abilities step, if every model in a unit has this ability, you can do one of the following: if that unit is in strategic reserves, set it up anywhere wholly within your deployment zone; if that unit is wholly within your deployment zone, it can make a scout move (up to X"; after moving, it must be more than 8" horizontally from all enemy units); if that unit is embarked within a DEDICATED TRANSPORT that is wholly within your deployment zone, and every model embarked within it has the Scouts ability, that DEDICATED TRANSPORT can make a scout move.
+  - [Kernregel] Infiltrators – #15 Goremongers
+      During deployment, if every model in a unit has this ability, it can be set up anywhere on the battlefield that is more than 8" horizontally from your opponent's deployment zone and all enemy units.
+
+--- Kommandophase ---
+  - [Stratagem 1 CP] BLOOD OFFERING – Berzerker Warband
+      [generierte Beschreibung, vorläufig (10. Edition)] When this unit is destroyed, if you control one or more objectives, for the rest of the battle, the objective is designated as Remains Under Your Control.
+  - [Stratagem 1 CP] SCORN THE WITCH – Vessels of Wrath
+      Ziel (Character + World Eaters): #1 Lord on Juggernaut, #2 Khârn the Betrayer, #3 Master of Executions, #7 Daemon Prince of Khorne with Wings, #8 Slaughterbound
+      [generierte Beschreibung] When damage is allocated to a friendly CHARACTER WORLD EATERS unit (excluding EPIC HERO units), until the end of the phase, this unit has Feel No Pain 4+ against mortal wounds.
+  - [Stratagem 1 CP] Insane Bravery – Core-Stratagem (Mein Zug)
+      Core Stratagem. WHEN: Battle-shock step of your Command phase, just before you make a battle-shock roll for a friendly unit. TARGET: That unit. EFFECT: That battle-shock roll is automatically successful. RESTRICTIONS: You cannot use this stratagem more than once per battle.
+  - [Verbesserung] Archslaughterer – Daemon Prince of Khorne with Wings (#7) (Mein Zug)
+      [generierte Beschreibung] You can use this ability: Once per battle per army, during your Command phase, until the start of your next turn, every option of Blessings of Khorne is active for this unit.
+  - [Fähigkeit] Lord of the Eightbound – Slaughterbound (#8)
+      [generierte Beschreibung] When declaring Battle Formations, while this model is attached to a POSSESSED WORLD EATERS unit, for the rest of the battle:
+        - This unit gains the Deep Strike ability.
+        - This unit gains the Scouts 6" ability.
+  - [Fähigkeit] Rage Eternal – Slaughterbound (#8)
+      [generierte Beschreibung] While this model is leading a unit, during your Command phase, you can return 1 destroyed Bodyguard model to this unit, each with its full wounds remaining.
+
+--- Bewegungsphase ---
+  - [Stratagem 1 CP] BLOOD OFFERING – Berzerker Warband
+      [generierte Beschreibung, vorläufig (10. Edition)] When this unit is destroyed, if you control one or more objectives, for the rest of the battle, the objective is designated as Remains Under Your Control.
+  - [Stratagem 1 CP] APOPLECTIC FRENZY – Berzerker Warband (Mein Zug)
+      Ziel (Berzerkers + Khorne): #4 Khorne Berzerkers, #5 Khorne Berzerkers, #6 Khorne Berzerkers
+      [generierte Beschreibung] When a friendly BERZERKERS KHORNE unit is selected to make an Advance move, until the end of the turn, that unit is eligible to declare a charge in a turn in which it Advanced.
+  - [Stratagem 1 CP] SCORN THE WITCH – Vessels of Wrath
+      Ziel (Character + World Eaters): #1 Lord on Juggernaut, #2 Khârn the Betrayer, #3 Master of Executions, #7 Daemon Prince of Khorne with Wings, #8 Slaughterbound
+      [generierte Beschreibung] When damage is allocated to a friendly CHARACTER WORLD EATERS unit (excluding EPIC HERO units), until the end of the phase, this unit has Feel No Pain 4+ against mortal wounds.
+  - [Stratagem 1 CP] PUNISH THE CRAVEN – Vessels of Wrath (Gegnerischer Zug)
+      [generierte Beschreibung, vorläufig (10. Edition)] When an enemy unit is selected to make a Fall Back move during your opponent's Movement phase, you can use this ability, until the end of the phase:
+        - Enemy units must take Desperate Escape tests.
+        - While this unit is Battle-shocked, subtract 1 from enemy units' Desperate Escape rolls.
+  - [Stratagem 1 CP] Rapid Ingress – Core-Stratagem (Gegnerischer Zug)
+      Core Stratagem. WHEN: End of your opponent's Movement phase. TARGET: One friendly unit that is in strategic reserves (excluding AIRCRAFT). EFFECT: Your unit makes an ingress move. RESTRICTIONS: You cannot use this stratagem during the first battle round.
+  - [Stratagem 1 CP] Fire Overwatch – Core-Stratagem (Gegnerischer Zug)
+      Core Stratagem. WHEN: End of your opponent's Movement phase. TARGET: One friendly unengaged unit (excluding TITANIC units). EFFECT: Your unit shoots using snap shooting: you can only target one visible enemy unit within 24" of your unit (and only if it is an eligible target); each attack only hits on an unmodified hit roll of 6 (irrespective of BS or any modifiers), and those hits are not critical hits; you cannot re-roll hit rolls. Afterwards, until the end of the phase, your unit is not eligible to start an action.
+  - [Fähigkeit] Aggressive Advance – Lord on Juggernaut (#1)
+      [generierte Beschreibung] While this model is leading a unit:
+        - Set this unit's Move characteristic to 10".
+        - When this unit ends a Normal, Advance, Fall Back or Charge move, the triggering unit can move over terrain features as though they were not there; the triggering unit ignores vertical distances when it moves.
+  - [Fähigkeit] Forwards, for Blood! – Master of Executions (#3)
+      [generierte Beschreibung] While this model is leading a unit:
+        - You can re-roll the Advance roll.
+        - When this unit starts a Surge move, you can use this ability: you can re-roll the Surge roll.
+  - [Fähigkeit] Swooping Predator – Daemon Prince of Khorne with Wings (#7)
+      [generierte Beschreibung] When this unit ends a Normal move, you can use this ability, select one enemy unit that was moved over by this model during that move. Roll 6 D6: for each 4+, that unit suffers 1 mortal wound.
+  - [Fähigkeit] Lord of the Eightbound – Slaughterbound (#8)
+      [generierte Beschreibung] When declaring Battle Formations, while this model is attached to a POSSESSED WORLD EATERS unit, for the rest of the battle:
+        - This unit gains the Deep Strike ability.
+        - This unit gains the Scouts 6" ability.
+  - [Fähigkeit] Meet Any Challenge – Chaos Rhino (#10, #11)
+      [generierte Beschreibung] When an enemy unit is set up or each time an enemy unit ends a Normal, Advance or Fall Back move, during your opponent's Movement phase, while the triggering unit is within 8" of this model, until the end of the phase, this unit is eligible to disembark.
+  - [Fähigkeit] To Slake its Rage – Chaos Spawn (#14)
+      [generierte Beschreibung] This unit is eligible to declare a charge in a turn in which it Advanced.
+  - [Fähigkeit] Loping Speed – Goremongers (#15)
+      [generierte Beschreibung] Each time an enemy unit ends a move, during your opponent's Movement phase, while the triggering unit is within 8" of this unit and this unit is unengaged, this unit can make a Normal move of up to D6".
+
+--- Fernkampfphase ---
+  - [Detachment-Regel] Relentless Rage – Berzerker Warband
+      Im Regeltext genannt: alle Einheiten (automatisch erkannt, Regeltext prüfen)
+      [generierte Beschreibung] Improve the Attacks characteristic of melee weapons equipped by friendly WORLD EATERS units by 1.
+  - [Stratagem 1 CP] BLOOD OFFERING – Berzerker Warband
+      [generierte Beschreibung, vorläufig (10. Edition)] When this unit is destroyed, if you control one or more objectives, for the rest of the battle, the objective is designated as Remains Under Your Control.
+  - [Stratagem 1 CP] BERZERKER’S WRATH – Berzerker Warband (Gegnerischer Zug)
+      Im Regeltext genannt: alle Einheiten (automatisch erkannt, Regeltext prüfen)
+      [generierte Beschreibung, vorläufig (10. Edition)] During your opponent's Shooting phase, until the end of the phase, this unit can make a Surge move of up to 8".
+      Applies to: KHORNE BERZERKERS units.
+  - [Stratagem 1 CP] SCORN THE WITCH – Vessels of Wrath
+      Ziel (Character + World Eaters): #1 Lord on Juggernaut, #2 Khârn the Betrayer, #3 Master of Executions, #7 Daemon Prince of Khorne with Wings, #8 Slaughterbound
+      [generierte Beschreibung] When damage is allocated to a friendly CHARACTER WORLD EATERS unit (excluding EPIC HERO units), until the end of the phase, this unit has Feel No Pain 4+ against mortal wounds.
+  - [Stratagem 1 CP] Explosives – Core-Stratagem (#2, #4, #5, #6, #15) (Mein Zug)
+      Core Stratagem. WHEN: Your Shooting phase. TARGET: One friendly unengaged EXPLOSIVES/GRENADES unit that is eligible to shoot and did not make an advance move this turn. EFFECT: Select one EXPLOSIVES/GRENADES model in your unit, then select one unengaged enemy unit within 8" of and visible to that model, then roll six D6: for each 4+, that enemy unit suffers 1 mortal wound.
+  - [Stratagem 1 CP] Smokescreen – Core-Stratagem (#10, #11) (Gegnerischer Zug)
+      Core Stratagem. WHEN: Start of your opponent's Shooting phase. TARGET: One friendly SMOKE unit. EFFECT: Until the end of the phase, each time an attack targets either your SMOKE unit, or a unit that is not fully visible to the attacking model because of one or more models in your SMOKE unit, the target has the benefit of cover against that attack.
+  - [Fähigkeit] Berzerker Frenzy – Khârn the Betrayer (#2)
+      [generierte Beschreibung] At the end of each phase, if this model was destroyed this phase (one or more times), the first time this battle per model, roll one D6: on a 2+, this model can be set up on the battlefield as close as possible to where it was destroyed more than 1" away from all enemy models, with 3 wounds remaining.
+  - [Fähigkeit] Blood Surge – Khorne Berzerkers (#4, #5, #6)
+      [generierte Beschreibung] After an enemy unit shoots, during your opponent's Shooting phase, if the triggering unit has destroyed one or more models with those attacks, this unit can make a Surge move of up to D6+2".
+  - [Fähigkeit] Possessed Lord – Slaughterbound (#8)
+      [generierte Beschreibung] At the start of the Fight phase, you can use this ability, once per battle per unit, until the end of the phase:
+        - Add 3 to the Attacks characteristic of melee weapons equipped by this model.
+        - Melee weapons equipped by this model gain [DEVASTATING WOUNDS].
+  - [Kernregel] Firing Deck 2 – #10 Chaos Rhino, #11 Chaos Rhino
+      This ability always takes the form Firing Deck X. In your Shooting phase, each time this TRANSPORT is selected to shoot, if one or more units are embarked within it: select up to X models embarked within it (excluding models whose units have already been selected to shoot this phase); for each selected model, select one of its ranged weapons (excluding [ONE SHOT] weapons); until this TRANSPORT has resolved all of its attacks, it has all of those selected weapons in addition to its other weapons; until the end of the turn, units embarked within this TRANSPORT are not eligible to shoot.
+  - [Fähigkeit] Furious Onslaught – Forgefiend (#13)
+      [generierte Beschreibung] While making ranged attacks, if the target is the closest eligible target within 18", you can re-roll Hit rolls for attacks made by this model.
+
+--- Angriffsphase ---
+  - [Detachment-Regel] Relentless Rage – Berzerker Warband
+      Im Regeltext genannt: alle Einheiten (automatisch erkannt, Regeltext prüfen)
+      [generierte Beschreibung] Improve the Attacks characteristic of melee weapons equipped by friendly WORLD EATERS units by 1.
+  - [Stratagem 1 CP] BLOOD OFFERING – Berzerker Warband
+      [generierte Beschreibung, vorläufig (10. Edition)] When this unit is destroyed, if you control one or more objectives, for the rest of the battle, the objective is designated as Remains Under Your Control.
+  - [Stratagem 1 CP] SCORN THE WITCH – Vessels of Wrath
+      Ziel (Character + World Eaters): #1 Lord on Juggernaut, #2 Khârn the Betrayer, #3 Master of Executions, #7 Daemon Prince of Khorne with Wings, #8 Slaughterbound
+      [generierte Beschreibung] When damage is allocated to a friendly CHARACTER WORLD EATERS unit (excluding EPIC HERO units), until the end of the phase, this unit has Feel No Pain 4+ against mortal wounds.
+  - [Stratagem 1 CP] Crushing Impact – Core-Stratagem (#7, #10, #11, #12, #13, #16) (Mein Zug)
+      Core Stratagem. WHEN: Your Charge phase, just after a friendly MONSTER/VEHICLE unit ends a charge move. TARGET: That MONSTER/VEHICLE unit. EFFECT: Select one enemy unit engaged with your unit, then one model in your unit engaged with that enemy unit. Roll a number of D6 equal to the T characteristic of that model: for each 1, your unit suffers 1 mortal wound; for each 5+, that enemy unit suffers 1 mortal wound (to a maximum of 6 mortal wounds per unit).
+  - [Stratagem 1 CP] Heroic Intervention – Core-Stratagem (Gegnerischer Zug)
+      Core Stratagem. WHEN: End of your opponent's Charge phase. TARGET: One friendly unengaged unit within 12" of one or more enemy units. You can only select a VEHICLE unit if it is a CHARACTER/WALKER unit. EFFECT: Resolve a charge with your unit. Before making the charge roll, select one mode: Leap to Defend - when selecting charge targets, you can only select enemy units that made a charge move this phase and are within the maximum distance; or Into the Fray (+1CP) - if the charge roll is greater than 6 (after modifiers), change it to 6, and you can select any enemy units within 6" of your unit and within the maximum distance as charge targets.
+  - [Fähigkeit] Aggressive Advance – Lord on Juggernaut (#1)
+      [generierte Beschreibung] While this model is leading a unit:
+        - Set this unit's Move characteristic to 10".
+        - When this unit ends a Normal, Advance, Fall Back or Charge move, the triggering unit can move over terrain features as though they were not there; the triggering unit ignores vertical distances when it moves.
+  - [Fähigkeit] The Betrayer – Khârn the Betrayer (#2) (Mein Zug)
+      [generierte Beschreibung] At the end of your Charge phase, while this unit is on the battlefield and this unit is unengaged, if this unit contains one or more BODYGUARD models:
+        - This unit must take a Leadership test.
+        - If the triggering leadership roll was a failure, destroy 1 of the BODYGUARD models in this unit.
+  - [Fähigkeit] The Scent of Blood – Maulerfiend (#12)
+      [generierte Beschreibung, vorläufig (10. Edition)] Before a Charge roll is made, during the Charge phase, while this unit is within 9" of an enemy unit:
+        Choose one of the following (Enemy Weakness Within 9"):
+          - While an enemy unit within 9" is below its Starting Strength, add 1 to this unit's Charge rolls.
+          - While an enemy unit within 9" is Below Half-strength, add 2 to this unit's Charge rolls.
+  - [Fähigkeit] To Slake its Rage – Chaos Spawn (#14)
+      [generierte Beschreibung] This unit is eligible to declare a charge in a turn in which it Advanced.
+
+--- Nahkampfphase ---
+  - [Detachment-Regel] Relentless Rage – Berzerker Warband
+      Im Regeltext genannt: alle Einheiten (automatisch erkannt, Regeltext prüfen)
+      [generierte Beschreibung] Improve the Attacks characteristic of melee weapons equipped by friendly WORLD EATERS units by 1.
+  - [Detachment-Regel] Wrath of Khorne – Vessels of Wrath
+      Im Regeltext genannt: #1 Lord on Juggernaut, #2 Khârn the Betrayer, #3 Master of Executions, #7 Daemon Prince of Khorne with Wings, #8 Slaughterbound; allgemein (World Eaters): alle Einheiten (automatisch erkannt, Regeltext prüfen)
+      [generierte Beschreibung, ungefähr] When a friendly CHARACTER WORLD EATERS unit (excluding EPIC HERO units) is selected to fight, you can use this ability, until the end of the phase:
+        Choose one of the following:
+          - Melee weapons equipped by friendly CHARACTER models in that unit gain [CLEAVE 1].
+          - Improve the Armour Penetration characteristic of melee weapons equipped by friendly CHARACTER models in that unit by 1.
+      Applies to: WORLD EATERS CHARACTER units (excluding EPIC HERO units).
+  - [Stratagem 1 CP] BLOOD OFFERING – Berzerker Warband
+      [generierte Beschreibung, vorläufig (10. Edition)] When this unit is destroyed, if you control one or more objectives, for the rest of the battle, the objective is designated as Remains Under Your Control.
+  - [Stratagem 1 CP] HACK AND SLASH – Berzerker Warband
+      Ziel (World Eaters): alle Einheiten
+      [generierte Beschreibung, ungefähr] Until the end of the phase, improve the Armour Penetration characteristic of melee weapons equipped by models in this unit by 1.
+      Applies to: WORLD EATERS units.
+  - [Stratagem 2 CP] FRENZIED RESILIENCE – Berzerker Warband
+      Ziel (World Eaters): alle Einheiten
+      [generierte Beschreibung] When an enemy unit targets this unit, until the end of the phase:
+        - When damage is allocated, subtract 1 from the Damage characteristic of that attack.
+  - [Stratagem 1 CP] SKULLS FOR THE SKULL THRONE! – Berzerker Warband
+      Im Regeltext genannt: alle Einheiten (automatisch erkannt, Regeltext prüfen)
+      [generierte Beschreibung, vorläufig (10. Edition)] During the Fight phase, if one or more enemy units destroyed this turn, until the end of the battle round:
+        - Increase the number that can apply at once of this unit's Blessings of Khorne ability by 1.
+        - This unit resolves the Blessings of Khorne ability now.
+  - [Stratagem 1 CP] SCORN THE WITCH – Vessels of Wrath
+      Ziel (Character + World Eaters): #1 Lord on Juggernaut, #2 Khârn the Betrayer, #3 Master of Executions, #7 Daemon Prince of Khorne with Wings, #8 Slaughterbound
+      [generierte Beschreibung] When damage is allocated to a friendly CHARACTER WORLD EATERS unit (excluding EPIC HERO units), until the end of the phase, this unit has Feel No Pain 4+ against mortal wounds.
+  - [Stratagem 1 CP] ASPIRE TO INFAMY – Vessels of Wrath
+      Ziel (Character + World Eaters): #1 Lord on Juggernaut, #2 Khârn the Betrayer, #3 Master of Executions, #7 Daemon Prince of Khorne with Wings, #8 Slaughterbound
+      [generierte Beschreibung, ungefähr] When a friendly CHARACTER WORLD EATERS unit (excluding EPIC HERO units) is selected to fight, until the end of the phase:
+        - Improve the Attacks characteristic of melee weapons equipped by friendly CHARACTER models in that unit by 1.
+        - Improve the Strength characteristic of melee weapons equipped by friendly CHARACTER models in that unit by 2.
+      Applies to: WORLD EATERS CHARACTER units (excluding EPIC HERO units).
+  - [Stratagem 1 CP] Epic Challenge – Core-Stratagem (#1, #2, #3, #7, #8)
+      Core Stratagem. WHEN: Fight phase, just after a friendly CHARACTER unit is selected to fight. TARGET: That CHARACTER unit. EFFECT: Select one CHARACTER model in your unit. Until the end of the phase, that model's melee weapons have the [PRECISION] ability.
+  - [Stratagem 2 CP] Counteroffensive – Core-Stratagem (Gegnerischer Zug)
+      Core Stratagem. WHEN: Fight step of your opponent's Fight phase, just after an enemy unit has resolved its attacks. TARGET: One friendly unit that is eligible to fight. EFFECT: Until the end of the phase, your unit has the Fights First ability and it must be the next unit you select to fight.
+  - [Verbesserung] Berzerker Glaive – Lord on Juggernaut (#1)
+      [generierte Beschreibung, vorläufig (10. Edition)] Add 1 to the Attacks characteristic of melee weapons equipped by this model.
+      Add 1 to the Damage characteristic of melee weapons equipped by this model.
+      Applies to: WORLD EATERS units.
+  - [Fähigkeit] Crush All Who Stand Before Us – Lord on Juggernaut (#1)
+      [generierte Beschreibung, vorläufig (10. Edition)] When this unit is selected to fight, until the end of the phase, this unit is eligible to fight from up to 3" away.
+  - [Fähigkeit] Berzerker Frenzy – Khârn the Betrayer (#2)
+      [generierte Beschreibung] At the end of each phase, if this model was destroyed this phase (one or more times), the first time this battle per model, roll one D6: on a 2+, this model can be set up on the battlefield as close as possible to where it was destroyed more than 1" away from all enemy models, with 3 wounds remaining.
+  - [Fähigkeit] Legendary Killer – Khârn the Betrayer (#2)
+      [generierte Beschreibung] While this model is leading a unit, while making melee attacks:
+        - You can re-roll Hit rolls of 1.
+        - You can re-roll Wound rolls of 1.
+  - [Fähigkeit] A Worthy Skull – Master of Executions (#3)
+      [generierte Beschreibung] While making melee attacks against CHARACTER targets:
+        - You can re-roll Hit rolls for attacks made by this model.
+        - You can re-roll Wound rolls for attacks made by this model.
+      Each time this unit destroys an enemy CHARACTER model, you gain 1 CP.
+  - [Fähigkeit] Murderous Charge – Khorne Berzerkers (#4, #5, #6)
+      [generierte Beschreibung] If this unit charged this turn, improve the Strength characteristic of melee weapons equipped by models in this unit by 1.
+  - [Fähigkeit] Bloodied Terror – Daemon Prince of Khorne with Wings (#7)
+      [generierte Beschreibung, ungefähr] At the start of the Fight phase, until the end of the phase:
+        For each enemy unit within Engagement Range of this model:
+          - While this unit is Below Half-strength, that unit must take a Battle-shock test, applying -1 to that test.
+          - Unless this unit is Below Half-strength, that unit must take a Battle-shock test.
+  - [Fähigkeit] Possessed Lord – Slaughterbound (#8)
+      [generierte Beschreibung] At the start of the Fight phase, you can use this ability, once per battle per unit, until the end of the phase:
+        - Add 3 to the Attacks characteristic of melee weapons equipped by this model.
+        - Melee weapons equipped by this model gain [DEVASTATING WOUNDS].
+  - [Fähigkeit] Beacons of Rage (Aura) – Eightbound (#9)
+      [generierte Beschreibung] While making melee attacks, while the target does not have the MONSTER or VEHICLE keyword, while a friendly WORLD EATERS unit is within 6" of this unit, add 1 to that unit's Hit rolls; while the target does not have the MONSTER or VEHICLE keyword and the target unit is Below Half-strength, add 1 to that unit's Wound rolls.
+  - [Fähigkeit] Savage Exaltation – Maulerfiend (#12)
+      [generierte Beschreibung] While making melee attacks, while the target unit is below its Starting Strength:
+        - Add 1 to this model's Hit rolls.
+        - While the target unit is Below Half-strength, add 1 to this model's Wound rolls.
+  - [Fähigkeit] Devoted to Destruction – Helbrute (#16)
+      [generierte Beschreibung] If this model is equipped with one weapon named "Close combat weapon" and this model is equipped with exactly 2 melee weapons other than "Close combat weapon", add 2 to the Attacks characteristic of melee weapons other than "Close combat weapon" equipped by this model.
+  - [Fähigkeit] Frenzy – Helbrute (#16)
+      [generierte Beschreibung] When an enemy unit targets this unit, you can use this ability or after the triggering unit resolves its attacks, you can use this ability, once per turn per unit, during the Fight phase, until the end of the phase, this unit is eligible to fight even if it has already fought this phase, and must be the next unit selected to fight.
+
+--- Jede Phase ---
+  - [Fraktionsregel] Blessings of Khorne
+      Einheiten mit dieser Regel: alle Einheiten
+      [generierte Beschreibung] At the start of the battle round, you can use this ability, once per battle round per army, if your Army Faction is WORLD EATERS, until the end of the battle round:
+        - Roll 8D6; allocate dice to activate up to 2 of the following:
+          - Unbridled Bloodlust (requires pair of 1+): add 1 to this unit's Charge rolls.
+          - Rage-Fuelled Invigoration (requires pair of 2+): add 3" to this unit's Pile-in and Consolidation moves.
+          - Total Carnage (requires pair of 3+): when a friendly model is destroyed in melee, unless that model has fought this phase, roll one D6. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.
+          - Martial Excellence (requires pair of 4+ or triple of 1+): melee weapons equipped by models in this unit gain [SUSTAINED HITS 1].
+          - Warp Blades (requires pair of 5+ or triple of 2+): melee weapons equipped by models in this unit gain [LETHAL HITS].
+          - Decapitating Strikes (requires pair of 6+ or triple of 3+): while making melee attacks against INFANTRY targets, this unit's weapons gain [DEVASTATING WOUNDS].
+  - [Fraktionsregel] Pact of Blood
+      [generierte Beschreibung] You cannot select Blood Legions as your Army Faction.
+  - [Stratagem 1 CP] Command Re-roll – Core-Stratagem
+      Core Stratagem. WHEN: Any phase, just after you make one of the following rolls for a friendly unit or model: advance roll, charge roll, damage roll, hazard roll, hit roll, save roll, wound roll, or a roll to determine the number of attacks generated with a weapon. TARGET: That unit or model. EFFECT: You re-roll that roll. If you are rolling more than one dice together, select one of those dice to re-roll (excluding charge rolls, which you must re-roll in full).
+
+--- Dauerhaft / situativ ---
+  - [Verbesserung] Helm of Brazen Ire – Master of Executions (#3)
+      [generierte Beschreibung] When damage is allocated to this model, subtract 1 from the Damage characteristic of that attack.
+      Applies to: WORLD EATERS units.
+  - [Verbesserung] Favoured of Khorne – Slaughterbound (#8)
+      [generierte Beschreibung, ungefähr] Before a Blessings of Khorne roll is made, you can use this ability, while this model is on the battlefield, you can re-roll up to 2 Blessings of Khorne rolls.
+      Applies to: WORLD EATERS units.
+
+==================================================
+BEGRIFFE (Core Rules 11. Edition)
+==================================================
+
+Extra Attacks
+  - Core Rules 24.11 / [EXTRA ATTACKS]: Each time a unit containing one or more models with an [EXTRA ATTACKS] weapon fights, those models will make attacks with those weapons in addition to any others. In the Select Weapons step, for each of those models, you must select all of that model's [EXTRA ATTACKS] weapons and one of that model's other melee weapons, if possible.
+
+Lance
+  - Core Rules 24.21 / [LANCE]: Each time an attack is made with a [LANCE] weapon, if the attacking model's unit made a charge move this turn, add 1 to the wound roll.
+
+Pistol
+  - Core Rules 24.07 / 24.27 / 10.06 / [CLOSE-QUARTERS] / [PISTOL]: Units containing one or more models with a [CLOSE-QUARTERS] weapon can shoot using close-quarters shooting: if the unit is engaged and did not make an advance move this turn, non-MONSTER/VEHICLE models can only select [CLOSE-QUARTERS] weapons and can only target enemy units engaged with their unit. When using another shooting type, each model (excluding MONSTER/VEHICLE models) can only select one or more of its [CLOSE-QUARTERS] weapons, or one or more of its other ranged weapons. [PISTOL] and [CLOSE-QUARTERS] are identical for all rules purposes; [PISTOL] will be superseded by [CLOSE-QUARTERS] during this edition.
+
+Hazardous
+  - Core Rules 24.15 / 06.03 / [HAZARDOUS]: Each time a unit is selected to shoot or selected to fight, after that unit has resolved all of its attacks, make a number of hazard rolls for that unit equal to the number of [HAZARDOUS] weapons you selected in the Select Weapons step. Hazard roll: roll one D6; on a 1-2, that roll fails and that unit suffers 1 mortal wound, or 3 mortal wounds instead if each model in that unit is a MONSTER/VEHICLE model.
+
+Leader
+  - Core Rules 24.22 / 24.34 / 19 / 25.04 / Leader / Support: Before the battle, in the Muster Armies step, for each leader and support unit in your army, you can select one friendly bodyguard unit that unit can lead; it leads that bodyguard unit for the battle and forms an attached unit with it. Unless otherwise stated, each bodyguard unit can only have one leader unit and one support unit attached to it. Each support unit in your roster must be attached to a bodyguard unit. Attacks against an attached unit use the highest T characteristic of its bodyguard models. Abilities of a leader/support unit apply to the attached unit until the last model of that leader/support unit is destroyed, so leader/support units keep their own "while this model is leading a unit" abilities even after their bodyguard unit is destroyed.
+
+Character
+  - Core Rules 05.03 / 25.04 / Character: When allocating attacks, each CHARACTER model forms its own group, and no CHARACTER group can be earlier in the allocation order than a non-CHARACTER group (unless [PRECISION] applies). Your Warlord must be a CHARACTER model. Unless otherwise stated, only CHARACTER units can be given enhancements; if such a unit contains more than one model, select one CHARACTER model in it to have that enhancement.
+
+Infantry
+  - Core Rules 13.06 / 13.08 / 13.09 / Infantry and terrain: INFANTRY/BEASTS/SWARM models can move horizontally and vertically through dense terrain features. They get the benefit of cover while within a terrain area, and are hidden (only visible within their 15" detection range) while within a terrain area containing light or dense terrain features, if their unit did not make ranged attacks this turn or the previous turn.
+
+Epic Hero
+  - Core Rules 25.03 / 25.04 / Epic Hero: Every EPIC HERO has a unit limit of 1, regardless of the battle size. EPIC HERO models cannot be given enhancements.
+
+Grenades
+  - Core Rules 15.05 / Grenades: EXPLOSIVES/GRENADES units can use the Explosives core stratagem in your Shooting phase: select one EXPLOSIVES/GRENADES model in the unit and one unengaged enemy unit within 8" of and visible to it, then roll six D6; for each 4+, that enemy unit suffers 1 mortal wound.
+
+Devastating Wounds
+  - Core Rules 24.10 / [DEVASTATING WOUNDS]: Each time an attack made with a [DEVASTATING WOUNDS] weapon results in a critical wound, the attack sequence for that attack ends and the target unit suffers a number of mortal wounds equal to the D characteristic of that weapon. These are inflicted after resolving any normal damage inflicted by those attacks. Mortal wounds inflicted by [DEVASTATING WOUNDS] weapons can damage a maximum of one model for each critical wound; any remaining mortal wounds inflicted by that attack are lost.
+  - Core Rules 06.02 / Mortal wounds: Each time a unit suffers mortal wounds, resolve each one until all are inflicted or the unit is destroyed: select a non-CHARACTER model that has lost wounds if possible, otherwise any non-CHARACTER model, otherwise a wounded CHARACTER model, otherwise any CHARACTER model; that model loses 1 wound. When attacks inflict both mortal wounds and normal damage, resolve all of the normal damage first, then the mortal wounds.
+
+Precision
+  - Core Rules 24.28 / [PRECISION]: While resolving attacks made with one or more [PRECISION] weapons, at the start of the Allocation Order step, if the target unit contains one or more CHARACTER models visible to one or more of the attacking models, the active player can select one allocation group that contains one of those visible CHARACTER models. If they do, until those attacks are resolved, or until that CHARACTER group is destroyed (whichever happens first), that CHARACTER group is the current allocation group. Mortal wounds from a [PRECISION] attack with [DEVASTATING WOUNDS] are first applied to that CHARACTER group.
+
+Battleline
+  - Core Rules 25.03 / Battle size and unit limits: Incursion: 1000 points, 2 Detachment Points, enhancement limit 2, unit limit 2. Strike Force: 2000 points, 3 Detachment Points, enhancement limit 4, unit limit 3. The unit limit for BATTLELINE and DEDICATED TRANSPORT units is double the relevant amount, and every EPIC HERO has a unit limit of 1. In an Incursion battle, you can select a 3DP detachment as your only detachment.
+
+Rapid Fire
+  - Core Rules 24.30 / [RAPID FIRE]: This ability always takes the form [RAPID FIRE X]. Each time you gather attack dice for a [RAPID FIRE] weapon, add X additional attack dice if the target unit was within half range of that weapon in the Select Targets step.
+
+Deadly Demise
+  - Core Rules 24.08 / Deadly Demise: This ability always takes the form Deadly Demise X. Each time a model with this ability is destroyed, after the units embarked within it (if any) have made their emergency disembark moves, roll one D6. On a 6, that model suffers a deadly demise; each unit within 6" of that model suffers a number of mortal wounds denoted by X (if this is a random number, roll separately for each unit within 6").
+  - Kurzreferenz / Transports / Destroyed transport [11th-ed change]: When a Transport is destroyed the passengers first make an Emergency Disembark move - set up wholly within 6", as close as possible, and any model that can't be placed is destroyed - with a hazard roll for each model, leaving the unit Battle-shocked. Only then does any Deadly Demise explosion resolve, so 11th can catch the freshly-disembarked models in the blast.
+
+Deep Strike
+  - Core Rules 24.09 / 20.03 / 20.04 / Deep Strike: Each time this unit makes an ingress move, if every model in this unit has this ability, it can be set up anywhere on the battlefield that is more than 8" horizontally from all enemy units, even if that is within your opponent's deployment zone. Units arrive from strategic reserves from the second battle round onwards, unless otherwise stated. After an ingress move, unless otherwise stated, the unit is not eligible to make any other type of move until the start of the next Charge phase.
+
+Monster
+  - Core Rules 17.01 / 17.03 / 10.06 / Monsters and Vehicles: Each time you make a normal or advance move, MONSTER/VEHICLE models can be moved through friendly and enemy models (excluding other MONSTER/VEHICLE models). Engaged enemy MONSTER/VEHICLE units can be targeted by ranged attacks (excluding [BLAST] weapons), with -1 to the hit roll (excluding [CLOSE-QUARTERS] attacks by models engaged with the target). MONSTER/VEHICLE units can use close-quarters shooting while engaged, with -1 to hit unless the attack is made with a [CLOSE-QUARTERS] weapon at a unit they are engaged with.
+
+Fly
+  - Core Rules 21.03 / Flying models: Models with the FLY keyword, and units such models are part of, can FLY. Each time a FLYING unit is selected to make a normal, advance, fall-back or charge move, it can declare that it will take to the skies: subtract 2" from the maximum distance; each time a FLYING model moves, ignore all vertical distance, it can move through all types of model (including enemy and MONSTER/VEHICLE models) and horizontally and vertically through all categories of terrain feature.
+
+Scouts
+  - Core Rules 24.31 / 24.32 / Scouts: This ability always takes the form Scouts X". In the Resolve Pre-battle Abilities step, if every model in a unit has this ability, you can do one of the following: if that unit is in strategic reserves, set it up anywhere wholly within your deployment zone; if that unit is wholly within your deployment zone, it can make a scout move (up to X"; after moving, it must be more than 8" horizontally from all enemy units); if that unit is embarked within a DEDICATED TRANSPORT that is wholly within your deployment zone, and every model embarked within it has the Scouts ability, that DEDICATED TRANSPORT can make a scout move.
+
+Firing Deck
+  - Core Rules 24.14 / Firing Deck: This ability always takes the form Firing Deck X. In your Shooting phase, each time this TRANSPORT is selected to shoot, if one or more units are embarked within it: select up to X models embarked within it (excluding models whose units have already been selected to shoot this phase); for each selected model, select one of its ranged weapons (excluding [ONE SHOT] weapons); until this TRANSPORT has resolved all of its attacks, it has all of those selected weapons in addition to its other weapons; until the end of the turn, units embarked within this TRANSPORT are not eligible to shoot.
+
+Vehicle
+  - Core Rules 17.01 / 17.03 / 10.06 / Monsters and Vehicles: Each time you make a normal or advance move, MONSTER/VEHICLE models can be moved through friendly and enemy models (excluding other MONSTER/VEHICLE models). Engaged enemy MONSTER/VEHICLE units can be targeted by ranged attacks (excluding [BLAST] weapons), with -1 to the hit roll (excluding [CLOSE-QUARTERS] attacks by models engaged with the target). MONSTER/VEHICLE units can use close-quarters shooting while engaged, with -1 to hit unless the attack is made with a [CLOSE-QUARTERS] weapon at a unit they are engaged with.
+
+Transport
+  - Core Rules 18.01 - 18.05 / Transports: TRANSPORT models have a transport capacity listed on their datasheet; more than one unit can be embarked within the same TRANSPORT if it has sufficient capacity. In the Declare Battle Formations step, units can start embarked. A unit can embark after a normal, advance or fall-back move if every model is within 3" of the TRANSPORT and it was not set up this turn. In the Movement phase, embarked units can make a disembark move: Rapid (3", if the TRANSPORT made a normal or ingress move; cannot declare a charge), Tactical (3", if it remained stationary or has not moved; then make a normal or advance move) or Combat (6", hazard roll per model; battle-shocked and cannot declare a charge). If a TRANSPORT is destroyed, each embarked unit makes an emergency disembark move (6", hazard roll per model; battle-shocked and cannot declare a charge).
+
+Dedicated Transport
+  - Core Rules 18.01 / Dedicated Transport: A friendly unit must be embarked within each friendly DEDICATED TRANSPORT model. At the end of the Declare Battle Formations step, each friendly DEDICATED TRANSPORT model without an embarked unit is destroyed, but it does not trigger rules that are triggered when a model is destroyed. The unit limit for DEDICATED TRANSPORT units is double the normal amount (25.03).
+  - Core Rules 18.01 - 18.05 / Transports: TRANSPORT models have a transport capacity listed on their datasheet; more than one unit can be embarked within the same TRANSPORT if it has sufficient capacity. In the Declare Battle Formations step, units can start embarked. A unit can embark after a normal, advance or fall-back move if every model is within 3" of the TRANSPORT and it was not set up this turn. In the Movement phase, embarked units can make a disembark move: Rapid (3", if the TRANSPORT made a normal or ingress move; cannot declare a charge), Tactical (3", if it remained stationary or has not moved; then make a normal or advance move) or Combat (6", hazard roll per model; battle-shocked and cannot declare a charge). If a TRANSPORT is destroyed, each embarked unit makes an emergency disembark move (6", hazard roll per model; battle-shocked and cannot declare a charge).
+
+Smoke
+  - Core Rules 15.10 / Smoke: SMOKE units can use the Smokescreen core stratagem at the start of your opponent's Shooting phase: until the end of the phase, each time an attack targets your SMOKE unit, or a unit that is not fully visible to the attacking model because of models in your SMOKE unit, the target has the benefit of cover against that attack.
+
+Frame
+  - Core Rules 17.02 / Frame: Some models do not have a base; many of these are MONSTER/VEHICLE models. Such models have the FRAME keyword, as do some other large models. Whenever a rule refers to a model's position in relation to anything else on the battlefield (e.g. when measuring distances), if that model has the FRAME keyword, unless otherwise stated, measure to and from the closest point on that model (so not necessarily from its base, if it has one). When rotating a FRAME model without a base, turn it around its central axis, keeping it upright.
+
+Damaged
+  - Core Rules 24.39 / Damaged: This ability always takes the form Damaged X. While a model's remaining wounds are equal to or less than X, that model is damaged: while damaged, that model's attacks have -1 to hit rolls.
+
+Walker
+  - Core Rules 15.11 / Walker: In the supplied Core Rules, the WALKER keyword matters for the Heroic Intervention stratagem: you can only select a VEHICLE unit as its target if it is a CHARACTER/WALKER unit.
+
+Feel No Pain
+  - Core Rules 24.12 / Feel No Pain: This ability always takes the form Feel No Pain X+. Each time a model with this ability would lose a wound, roll one D6: on an X+, that wound is not lost.
+
+Infiltrators
+  - Core Rules 24.20 / Infiltrators: During deployment, if every model in a unit has this ability, it can be set up anywhere on the battlefield that is more than 8" horizontally from your opponent's deployment zone and all enemy units.
+
+Blast
+  - Core Rules 24.05 / [BLAST]: Each time you gather attack dice for a [BLAST] weapon, add one additional attack dice for every five models that were in the target unit in the Select Targets step (rounding down). If this ability takes the form [BLAST X], add X additional attack dice for every five models instead. [BLAST] weapons cannot target engaged MONSTER/VEHICLE units (17.03), and a MONSTER/VEHICLE using close-quarters shooting still cannot target a unit it is engaged with using a [BLAST] weapon (10.06).
+
+Melta
+  - Core Rules 24.25 / [MELTA]: This ability always takes the form [MELTA X]. Each time a model makes an attack with a [MELTA] weapon, if the target unit was within half range of that weapon in the Select Targets step, until the attacking unit's attacks have been resolved, add X to that weapon's D characteristic.
+
+=== ARMEEWERKSTATT-DATEN (für den Import, bitte nicht verändern) ===
+{"version":3,"factionId":"world-eaters","name":"Schädel für den Schädelthron","battleSize":"strike-force","budget":2000,"detachments":["berzerker-warband","vessels-of-wrath"],"forceDisposition":"Purge the Foe","warlordId":"entry-1","entries":[{"id":"entry-1","unitId":"lord-on-juggernaut","models":1,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]},"enhancementId":"berzerker-glaive-berzerker-warband-world-eaters","attachedTo":"entry-4","keywords":[]},{"id":"entry-2","unitId":"kharn-the-betrayer","models":1,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]},"enhancementId":null,"attachedTo":"entry-5","keywords":[]},{"id":"entry-3","unitId":"master-of-executions","models":1,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]},"enhancementId":"helm-of-brazen-ire-berzerker-warband-world-eaters","attachedTo":"entry-6","keywords":[]},{"id":"entry-4","unitId":"khorne-berzerkers","models":10,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0]]}],[{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]},"enhancementId":null,"attachedTo":null,"keywords":[]},{"id":"entry-5","unitId":"khorne-berzerkers","models":10,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0]]}],[{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]},"enhancementId":null,"attachedTo":null,"keywords":[]},{"id":"entry-6","unitId":"khorne-berzerkers","models":10,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0]]}],[{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]},"enhancementId":null,"attachedTo":null,"keywords":[]},{"id":"entry-7","unitId":"daemon-prince-of-khorne-with-wings","models":1,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]},"enhancementId":"archslaughterer-vessels-of-wrath-world-eaters","attachedTo":null,"keywords":[]},{"id":"entry-8","unitId":"slaughterbound","models":1,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]},"enhancementId":"favoured-of-khorne-berzerker-warband-world-eaters","attachedTo":"entry-9","keywords":[]},{"id":"entry-9","unitId":"eightbound","models":3,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]},"enhancementId":null,"attachedTo":null,"keywords":[]},{"id":"entry-10","unitId":"chaos-rhino","models":1,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0],[3]]}]],"unit":[]},"enhancementId":null,"attachedTo":null,"keywords":[]},{"id":"entry-11","unitId":"chaos-rhino","models":1,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0],[3]]}]],"unit":[]},"enhancementId":null,"attachedTo":null,"keywords":[]},{"id":"entry-12","unitId":"maulerfiend","models":1,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]},"enhancementId":null,"attachedTo":null,"keywords":[]},{"id":"entry-13","unitId":"forgefiend","models":1,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[3]]}]],"unit":[]},"enhancementId":null,"attachedTo":null,"keywords":[]},{"id":"entry-14","unitId":"chaos-spawn","models":2,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]},"enhancementId":null,"attachedTo":null,"keywords":[]},{"id":"entry-15","unitId":"goremongers","models":8,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]},"enhancementId":null,"attachedTo":null,"keywords":[]},{"id":"entry-16","unitId":"helbrute","models":1,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0],[35]]}]],"unit":[]},"enhancementId":null,"attachedTo":null,"keywords":[]}]}

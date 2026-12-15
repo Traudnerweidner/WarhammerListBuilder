@@ -1,9 +1,9 @@
 var FACTION_DATA = {
+  useTexts: false,
   source: {
-    title: 'Adepta Sororitas Faction Pack',
-    version: '1.4',
-    effectiveDate: '2026-10-14',
-    editionVerified: false
+    title: 'Dakkapedia – Adepta Sororitas',
+    url: 'https://dakkapedia.com/faction/adepta-sororitas/',
+    note: 'Englische Regeltexte nach Dakkapedia; laut Quelle keine offiziellen Games-Workshop-Inhalte.'
   },
   pointsSource: {
     version: '1.6',

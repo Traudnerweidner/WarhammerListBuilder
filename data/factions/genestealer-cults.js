@@ -1,1 +1,6898 @@
-FACTION_LIBRARY.register({"id":"genestealer-cults","name":"Genestealer Cults","parentId":null,"keywords":["Genestealer Cults"],"alliance":"Xenos","armyRules":[{"id":"cult-ambush-genestealer-cults","name":"Cult Ambush","text":"","sections":[],"phases":[]}],"keywordLimits":[{"keywords":["Patriarch"],"max":1,"mode":"units","exempt":[]}],"choiceGroups":[],"units":[{"id":"aberrants","name":"Aberrants","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Great Devourer","Aberrants"],"factionKeywords":["Genestealer Cults"],"owned":["Infantry","Great Devourer","Aberrants","Genestealer Cults"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,140,1,2],[6,10,280,1,2],[5,null,150,3,null],[6,10,290,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["hulking-bodyguards-genestealer-cults","deep-strike","feel-no-pain","cult-ambush-genestealer-cults"],"profiles":[{"name":"Aberrant","stats":{"M":"6\"","T":"6","SV":"5+","W":"3","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"aberrant-weapons","name":"Aberrant weapons","type":"melee","profiles":[{"name":"Aberrant weapons","range":"Melee","a":"3","skill":"3+","s":"7","ap":"-2","d":"2","abilities":[]}]}],"abilities":[{"id":"hulking-bodyguards-genestealer-cults","name":"Hulking Bodyguards","label":"Hulking Bodyguards","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 5+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"cult-ambush-genestealer-cults","name":"Cult Ambush","label":"Cult Ambush","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Aberrant Hypermorph","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Aberrant","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"aberrant-weapons":"Aberrant weapons"},"loadout":{"rows":[{"name":"Aberrant Hypermorph","label":"Aberrant Hypermorph","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["aberrant-weapons",1]]]}],"alternate":[],"template":[["aberrant-weapons",1]],"bare":0,"caps":[["aberrant-weapons",1]],"individual":false},{"name":"Aberrant","label":"Aberrant","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["aberrant-weapons",1]]]}],"alternate":[],"template":[["aberrant-weapons",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"abominant","name":"Abominant","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Great Devourer","Abominant"],"factionKeywords":["Genestealer Cults"],"owned":["Infantry","Character","Great Devourer","Abominant","Genestealer Cults"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,85,1,2],[1,null,95,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["feel-no-pain","leader","regenerating-gene-mass-genestealer-cults","the-chosen-one-genestealer-cults","deep-strike"],"profiles":[{"name":"Abominant","stats":{"M":"6\"","T":"6","SV":"5+","W":"5","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"power-sledgehammer","name":"Power sledgehammer","type":"melee","profiles":[{"name":"Power sledgehammer","range":"Melee","a":"4","skill":"3+","s":"12","ap":"-2","d":"D6+1","abilities":[]}]}],"abilities":[{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 5+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"regenerating-gene-mass-genestealer-cults","name":"Regenerating Gene-mass","label":"Regenerating Gene-mass","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"the-chosen-one-genestealer-cults","name":"The Chosen One","label":"The Chosen One","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""}],"transport":null,"rows":[{"name":"Abominant","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"power-sledgehammer":"Power sledgehammer"},"loadout":{"rows":[{"name":"Abominant","label":"Abominant","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["power-sledgehammer",1]]]}],"alternate":[],"template":[["power-sledgehammer",1]],"bare":0,"caps":[["power-sledgehammer",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["aberrants"],"groups":[]}},{"id":"achilles-ridgerunners","name":"Achilles Ridgerunners","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Great Devourer","Achilles Ridgerunners"],"factionKeywords":["Genestealer Cults"],"owned":["Vehicle","Great Devourer","Achilles Ridgerunners","Genestealer Cults"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,95,1,2],[2,null,160,1,2],[1,null,105,3,null],[2,null,170,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[["heavy-mining-laser",10]],"abilityIds":["crossfire-genestealer-cults","deadly-demise","flare-launcher-genestealer-cults","spotter-genestealer-cults","survey-augur-genestealer-cults","scouts"],"profiles":[{"name":"Achilles Ridgerunners","stats":{"M":"12\"","T":"7","SV":"3+","W":"8","LD":"7+","OC":"3","INV":"-"},"notes":""}],"base":"120 x 92mm","weapons":[{"id":"achilles-missile-launcher","name":"Achilles missile launcher","type":"ranged","profiles":[{"name":"Achilles missile launcher","range":"36\"","a":"3","skill":"4+","s":"9","ap":"-2","d":"3","abilities":[]}]},{"id":"armoured-hull-achilles-ridgerunners","name":"Armoured hull","type":"melee","profiles":[{"name":"Armoured hull","range":"Melee","a":"3","skill":"4+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"heavy-mining-laser","name":"Heavy mining laser","type":"ranged","profiles":[{"name":"Heavy mining laser","range":"36\"","a":"D3","skill":"4+","s":"12","ap":"-3","d":"D6+1","abilities":["Blast"]}]},{"id":"heavy-mortar","name":"Heavy mortar","type":"ranged","profiles":[{"name":"Heavy mortar","range":"48\"","a":"D6+3","skill":"4+","s":"6","ap":"0","d":"1","abilities":["Blast","Indirect Fire"]}]},{"id":"twin-heavy-stubber","name":"Twin heavy stubber","type":"ranged","profiles":[{"name":"Twin heavy stubber","range":"36\"","a":"3","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Rapid Fire 3","Twin-linked"]}]}],"abilities":[{"id":"crossfire-genestealer-cults","name":"Crossfire","label":"Crossfire","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 1","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"flare-launcher-genestealer-cults","name":"Flare launcher","label":"Flare launcher","kind":"unit","wargear":"flare-launcher","phases":["command"],"text":""},{"id":"spotter-genestealer-cults","name":"Spotter","label":"Spotter","kind":"unit","wargear":"spotter","phases":["shooting"],"text":""},{"id":"survey-augur-genestealer-cults","name":"Survey Augur","label":"Survey Augur","kind":"unit","wargear":"survey-augur","phases":["shooting","fight"],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 9\"","kind":"core","wargear":null,"phases":["command"],"text":""}],"transport":null,"rows":[{"name":"Achilles Ridgerunner","min":1,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"achilles-missile-launcher":"Achilles missile launcher","armoured-hull-achilles-ridgerunners":"Armoured hull","heavy-mining-laser":"Heavy mining laser","heavy-mortar":"Heavy mortar","twin-heavy-stubber":"Twin heavy stubber","flare-launcher":"Flare launcher","spotter":"Spotter","survey-augur":"Survey augur"},"loadout":{"rows":[{"name":"Achilles Ridgerunner","label":"Achilles Ridgerunner","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["achilles-missile-launcher",1]],[["heavy-mining-laser",1]],[["heavy-mortar",1]]]},{"picks":1,"repeats":false,"choices":[[["armoured-hull-achilles-ridgerunners",1],["twin-heavy-stubber",1]]]},{"picks":1,"repeats":false,"choices":[[["flare-launcher",1]],[["spotter",1]],[["survey-augur",1]]]}],"alternate":[],"template":[["armoured-hull-achilles-ridgerunners",1],["flare-launcher",1],["heavy-mining-laser",1],["twin-heavy-stubber",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0],[0]]}]],"unit":[]}}]},{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0],[0]]},{"mode":"regular","picks":[[1],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"acolyte-hybrids-with-autopistols","name":"Acolyte Hybrids with Autopistols","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Battleline","Grenades","Great Devourer","Acolyte Hybrids","Acolyte Hybrids with Autopistols"],"factionKeywords":["Genestealer Cults"],"owned":["Infantry","Battleline","Grenades","Great Devourer","Acolyte Hybrids","Acolyte Hybrids with Autopistols","Genestealer Cults"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,65,null,null],[6,10,120,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["claimed-for-the-cult-genestealer-cults","deep-strike","cult-icon-genestealer-cults","cult-ambush-genestealer-cults"],"profiles":[{"name":"Acolyte Hybrid","stats":{"M":"6\"","T":"4","SV":"5+","W":"1","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"autopistol","name":"Autopistol","type":"ranged","profiles":[{"name":"Autopistol","range":"12\"","a":"1","skill":"4+","s":"3","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"cult-claws-and-knife","name":"Cult claws and knife","type":"melee","profiles":[{"name":"Cult claws and knife","range":"Melee","a":"3","skill":"3+","s":"4","ap":"-1","d":"1","abilities":[]}]},{"id":"heavy-mining-tool","name":"Heavy mining tool","type":"melee","profiles":[{"name":"Heavy mining tool","range":"Melee","a":"2","skill":"3+","s":"5","ap":"-2","d":"3","abilities":["Anti-Vehicle 4+"]}]},{"id":"leaders-cult-weapons","name":"Leader\u2019s cult weapons","type":"melee","profiles":[{"name":"Leader\u2019s cult weapons","range":"Melee","a":"5","skill":"3+","s":"5","ap":"-2","d":"1","abilities":[]}]}],"abilities":[{"id":"claimed-for-the-cult-genestealer-cults","name":"Claimed for the Cult","label":"Claimed for the Cult","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"cult-icon-genestealer-cults","name":"Cult Icon","label":"Cult Icon","kind":"unit","wargear":"cult-icon","phases":[],"text":""},{"id":"cult-ambush-genestealer-cults","name":"Cult Ambush","label":"Cult Ambush","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Acolyte Leader","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Acolyte Hybrid","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"autopistol":"Autopistol","cult-claws-and-knife":"Cult claws and knife","heavy-mining-tool":"Heavy mining tool","leaders-cult-weapons":"Leader\u2019s cult weapons","cult-icon":"Cult icon"},"loadout":{"rows":[{"name":"Acolyte Leader","label":"Acolyte Leader","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["autopistol",1],["cult-claws-and-knife",1]],[["autopistol",1],["leaders-cult-weapons",1]]]}],"alternate":[],"template":[["autopistol",1],["cult-claws-and-knife",1]],"bare":0,"caps":[["autopistol",1],["cult-claws-and-knife",1],["leaders-cult-weapons",1]],"individual":false},{"name":"Acolyte Hybrid","label":"Acolyte Hybrid","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["autopistol",1],["cult-claws-and-knife",1]],[["cult-claws-and-knife",1],["cult-icon",1]],[["heavy-mining-tool",1]]]}],"alternate":[],"template":[["autopistol",1],["cult-claws-and-knife",1]],"bare":0,"caps":[["cult-icon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Acolyte Hybrid","points":[[0,1,null]],"choices":[[["cult-icon",1]]]},{"row":"Acolyte Hybrid","points":[[0,3,null],[10,6,null]],"choices":[[["heavy-mining-tool",1]]]}],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"acolyte-hybrids-with-hand-flamers","name":"Acolyte Hybrids with Hand Flamers","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Battleline","Grenades","Great Devourer","Acolyte Hybrids","Acolyte Hybrids with Hand Flamers"],"factionKeywords":["Genestealer Cults"],"owned":["Infantry","Battleline","Grenades","Great Devourer","Acolyte Hybrids","Acolyte Hybrids with Hand Flamers","Genestealer Cults"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,75,null,null],[6,10,140,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["industrialised-destruction-genestealer-cults","deep-strike","cult-icon-genestealer-cults","cult-ambush-genestealer-cults"],"profiles":[{"name":"Acolyte Hybrid","stats":{"M":"6\"","T":"4","SV":"5+","W":"1","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"cult-claws-and-knife","name":"Cult claws and knife","type":"melee","profiles":[{"name":"Cult claws and knife","range":"Melee","a":"3","skill":"3+","s":"4","ap":"-1","d":"1","abilities":[]}]},{"id":"demolition-charges-acolyte-hybrids-with-hand-flamers","name":"Demolition charges","type":"ranged","profiles":[{"name":"Demolition charges","range":"8\"","a":"D6","skill":"5+","s":"9","ap":"-2","d":"2","abilities":["Assault","Blast","Hazardous","One Shot"]}]},{"id":"hand-flamer","name":"Hand flamer","type":"ranged","profiles":[{"name":"Hand flamer","range":"12\"","a":"D6","skill":"N/A","s":"3","ap":"0","d":"1","abilities":["Ignores Cover","Pistol","Torrent"]}]},{"id":"leaders-cult-weapons","name":"Leader\u2019s cult weapons","type":"melee","profiles":[{"name":"Leader\u2019s cult weapons","range":"Melee","a":"5","skill":"3+","s":"5","ap":"-2","d":"1","abilities":[]}]}],"abilities":[{"id":"industrialised-destruction-genestealer-cults","name":"Industrialised Destruction","label":"Industrialised Destruction","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"cult-icon-genestealer-cults","name":"Cult Icon","label":"Cult Icon","kind":"unit","wargear":"cult-icon","phases":[],"text":""},{"id":"cult-ambush-genestealer-cults","name":"Cult Ambush","label":"Cult Ambush","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Acolyte Leader","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Acolyte Hybrid","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"cult-claws-and-knife":"Cult claws and knife","demolition-charges-acolyte-hybrids-with-hand-flamers":"Demolition charges","hand-flamer":"Hand flamer","leaders-cult-weapons":"Leader\u2019s cult weapons","cult-icon":"Cult icon"},"loadout":{"rows":[{"name":"Acolyte Leader","label":"Acolyte Leader","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["cult-claws-and-knife",1],["hand-flamer",1]],[["hand-flamer",1],["leaders-cult-weapons",1]]]}],"alternate":[],"template":[["cult-claws-and-knife",1],["hand-flamer",1]],"bare":0,"caps":[["cult-claws-and-knife",1],["hand-flamer",1],["leaders-cult-weapons",1]],"individual":false},{"name":"Acolyte Hybrid","label":"Acolyte Hybrid","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["cult-claws-and-knife",1],["cult-icon",1]],[["cult-claws-and-knife",1],["demolition-charges-acolyte-hybrids-with-hand-flamers",1]],[["cult-claws-and-knife",1],["hand-flamer",1]]]}],"alternate":[],"template":[["cult-claws-and-knife",1],["hand-flamer",1]],"bare":0,"caps":[["cult-icon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":null,"points":[[0,2,null],[10,4,null]],"choices":[[["demolition-charges-acolyte-hybrids-with-hand-flamers",1]]]},{"row":"Acolyte Hybrid","points":[[0,1,null]],"choices":[[["cult-icon",1]]]}],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"acolyte-iconward","name":"Acolyte Iconward","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Grenades","Great Devourer","Acolyte Iconward"],"factionKeywords":["Genestealer Cults"],"owned":["Infantry","Character","Grenades","Great Devourer","Acolyte Iconward","Genestealer Cults"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,50,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["leader","nexus-of-devotion-genestealer-cults","scouts","summon-the-cult-genestealer-cults","deep-strike"],"profiles":[{"name":"Acolyte Iconward","stats":{"M":"6\"","T":"4","SV":"5+","W":"3","LD":"6+","OC":"1","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"autopistol-acolyte-iconward","name":"Autopistol","type":"ranged","profiles":[{"name":"Autopistol","range":"12\"","a":"1","skill":"3+","s":"3","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"cult-claws","name":"Cult claws","type":"melee","profiles":[{"name":"Cult claws","range":"Melee","a":"4","skill":"3+","s":"4","ap":"-1","d":"1","abilities":[]}]}],"abilities":[{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"nexus-of-devotion-genestealer-cults","name":"Nexus of Devotion","label":"Nexus of Devotion","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 6\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"summon-the-cult-genestealer-cults","name":"Summon the Cult","label":"Summon the Cult","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""}],"transport":null,"rows":[{"name":"Acolyte Iconward","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"autopistol-acolyte-iconward":"Autopistol","cult-claws":"Cult claws"},"loadout":{"rows":[{"name":"Acolyte Iconward","label":"Acolyte Iconward","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["autopistol-acolyte-iconward",1],["cult-claws",1]]]}],"alternate":[],"template":[["autopistol-acolyte-iconward",1],["cult-claws",1]],"bare":0,"caps":[["autopistol-acolyte-iconward",1],["cult-claws",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["acolyte-hybrids-with-autopistols","acolyte-hybrids-with-hand-flamers","hybrid-metamorphs","neophyte-hybrids"],"groups":[]}},{"id":"atalan-jackals","name":"Atalan Jackals","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Grenades","Great Devourer","Atalan Jackals"],"factionKeywords":["Genestealer Cults"],"owned":["Mounted","Grenades","Great Devourer","Atalan Jackals","Genestealer Cults"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,85,1,2],[6,9,150,1,2],[10,null,150,1,2],[5,null,95,3,null],[6,9,160,3,null],[10,null,160,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["demolition-run-genestealer-cults","outrider-gangs-genestealer-cults","scouts","stealth","cult-ambush-genestealer-cults"],"profiles":[{"name":"Atalan Jackal","stats":{"M":"12\"","T":"4","SV":"5+","W":"2","LD":"7+","OC":"1","INV":"-"},"notes":""},{"name":"Atalan Wolfquad","stats":{"M":"12\"","T":"4","SV":"5+","W":"4","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"60 x 35.5mm","weapons":[{"id":"atalan-incinerator","name":"Atalan incinerator","type":"ranged","profiles":[{"name":"Atalan incinerator","range":"12\"","a":"D6","skill":"N/A","s":"5","ap":"-1","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"atalan-power-weapon","name":"Atalan power weapon","type":"melee","profiles":[{"name":"Atalan power weapon","range":"Melee","a":"2","skill":"4+","s":"4","ap":"-2","d":"1","abilities":[]}]},{"id":"atalan-small-arms","name":"Atalan small arms","type":"ranged","profiles":[{"name":"Atalan small arms","range":"12\"","a":"2","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"close-combat-weapon","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"4+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"grenade-launcher","name":"Grenade launcher","type":"ranged","profiles":[{"name":"Krak","range":"24\"","a":"1","skill":"4+","s":"9","ap":"-2","d":"D3","abilities":[]},{"name":"Frag","range":"24\"","a":"D3","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Blast"]}]},{"id":"heavy-stubber","name":"Heavy stubber","type":"ranged","profiles":[{"name":"Heavy stubber","range":"36\"","a":"3","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Assault","Rapid Fire 3"]}]},{"id":"mining-laser","name":"Mining laser","type":"ranged","profiles":[{"name":"Mining laser","range":"24\"","a":"1","skill":"4+","s":"12","ap":"-3","d":"D6+1","abilities":[]}]}],"abilities":[{"id":"demolition-run-genestealer-cults","name":"Demolition Run","label":"Demolition Run","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"outrider-gangs-genestealer-cults","name":"Outrider Gangs","label":"Outrider Gangs","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 9\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"cult-ambush-genestealer-cults","name":"Cult Ambush","label":"Cult Ambush","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Atalan Jackal","min":4,"max":8,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Atalan Wolfquad","min":1,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"atalan-incinerator":"Atalan incinerator","atalan-power-weapon":"Atalan power weapon","atalan-small-arms":"Atalan small arms","close-combat-weapon":"Close combat weapon","grenade-launcher":"Grenade launcher","heavy-stubber":"Heavy stubber","mining-laser":"Mining laser"},"loadout":{"rows":[{"name":"Atalan Jackal","label":"Atalan Jackal","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["atalan-power-weapon",1]],[["close-combat-weapon",1]]]},{"picks":1,"repeats":false,"choices":[[["atalan-small-arms",1]],[["grenade-launcher",1]]]}],"alternate":[],"template":[["atalan-small-arms",1],["close-combat-weapon",1]],"bare":0,"caps":[],"individual":false},{"name":"Atalan Wolfquad","label":"Atalan Wolfquad","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["atalan-incinerator",1]],[["heavy-stubber",1]],[["mining-laser",1]]]},{"picks":1,"repeats":false,"choices":[[["atalan-small-arms",1],["close-combat-weapon",1]]]}],"alternate":[],"template":[["atalan-small-arms",1],["close-combat-weapon",1],["heavy-stubber",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Atalan Jackal","points":[[0,1,null],[8,2,null]],"choices":[[["grenade-launcher",1]]]},{"row":"Atalan Jackal","points":[[0,2,null],[8,4,null]],"choices":[[["atalan-power-weapon",1]]]}],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[4,1],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]}],[{"mode":"regular","picks":[[1],[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[5,1],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]}],[{"mode":"regular","picks":[[1],[0]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[6,1],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]}],[{"mode":"regular","picks":[[1],[0]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[7,1],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]}],[{"mode":"regular","picks":[[1],[0]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[8,1],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]}],[{"mode":"regular","picks":[[1],[0]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[8,2],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]}],[{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"benefictus","name":"Benefictus","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Psyker","Great Devourer","Benefictus"],"factionKeywords":["Genestealer Cults"],"owned":["Infantry","Character","Psyker","Great Devourer","Benefictus","Genestealer Cults"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,75,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["bio-horror-disruption-genestealer-cults","leader","psionic-shield-genestealer-cults","deep-strike"],"profiles":[{"name":"Benefictus","stats":{"M":"6\"","T":"3","SV":"5+","W":"3","LD":"7+","OC":"1","INV":"5+"},"notes":""}],"base":"32mm","weapons":[{"id":"close-combat-weapon-benefictus","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"3+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"psionic-cascade","name":"Psionic Cascade","type":"ranged","profiles":[{"name":"Witchfire","range":"18\"","a":"1","skill":"3+","s":"12","ap":"-3","d":"D6+1","abilities":["Ignores Cover","Psychic"]},{"name":"Focused witchfire","range":"18\"","a":"2","skill":"3+","s":"12","ap":"-3","d":"D6+1","abilities":["Hazardous","Ignores Cover","Psychic"]}]}],"abilities":[{"id":"bio-horror-disruption-genestealer-cults","name":"Bio\u2010horror Disruption (Psychic)","label":"Bio\u2010horror Disruption (Psychic)","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"psionic-shield-genestealer-cults","name":"Psionic Shield (Psychic)","label":"Psionic Shield (Psychic)","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""}],"transport":null,"rows":[{"name":"Benefictus","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon-benefictus":"Close combat weapon","psionic-cascade":"Psionic Cascade"},"loadout":{"rows":[{"name":"Benefictus","label":"Benefictus","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-benefictus",1],["psionic-cascade",1]]]}],"alternate":[],"template":[],"bare":0,"caps":[["close-combat-weapon-benefictus",1],["psionic-cascade",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["acolyte-hybrids-with-autopistols","acolyte-hybrids-with-hand-flamers","hybrid-metamorphs","neophyte-hybrids"],"groups":[]}},{"id":"biophagus","name":"Biophagus","role":"character","attachmentRole":"support","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Great Devourer","Biophagus"],"factionKeywords":["Genestealer Cults"],"owned":["Infantry","Character","Great Devourer","Biophagus","Genestealer Cults"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,50,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["alchemicus-familiar-genestealer-cults","biological-warfare-genestealer-cults","twisted-science-genestealer-cults","deep-strike","support"],"profiles":[{"name":"Biophagus","stats":{"M":"6\"","T":"3","SV":"5+","W":"3","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"25mm","weapons":[{"id":"autopistol-biophagus","name":"Autopistol","type":"ranged","profiles":[{"name":"Autopistol","range":"12\"","a":"1","skill":"3+","s":"3","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"chemical-vials","name":"Chemical vials","type":"ranged","profiles":[{"name":"Chemical vials","range":"6\"","a":"1","skill":"3+","s":"1","ap":"-1","d":"2","abilities":["Anti-Infantry 2+"]}]},{"id":"injector-goad","name":"Injector goad","type":"melee","profiles":[{"name":"Injector goad","range":"Melee","a":"1","skill":"3+","s":"2","ap":"0","d":"D3","abilities":["Anti-Infantry 2+"]}]}],"abilities":[{"id":"alchemicus-familiar-genestealer-cults","name":"Alchemicus Familiar","label":"Alchemicus Familiar","kind":"unit","wargear":"alchemicus-familiar","phases":["shooting","fight"],"text":""},{"id":"biological-warfare-genestealer-cults","name":"Biological Warfare","label":"Biological Warfare","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"twisted-science-genestealer-cults","name":"Twisted Science","label":"Twisted Science","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"support","name":"Support","label":"Support","kind":"core","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Biophagus","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"autopistol-biophagus":"Autopistol","chemical-vials":"Chemical vials","injector-goad":"Injector goad","alchemicus-familiar":"Alchemicus Familiar"},"loadout":{"rows":[{"name":"Biophagus","label":"Biophagus","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["alchemicus-familiar",1],["autopistol-biophagus",1],["chemical-vials",1],["injector-goad",1]]]}],"alternate":[],"template":[["alchemicus-familiar",1],["autopistol-biophagus",1],["chemical-vials",1],["injector-goad",1]],"bare":0,"caps":[["alchemicus-familiar",1],["autopistol-biophagus",1],["chemical-vials",1],["injector-goad",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["aberrants","acolyte-hybrids-with-autopistols","acolyte-hybrids-with-hand-flamers","hybrid-metamorphs","neophyte-hybrids"],"groups":[]}},{"id":"clamavus","name":"Clamavus","role":"character","attachmentRole":"support","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Great Devourer","Clamavus"],"factionKeywords":["Genestealer Cults"],"owned":["Infantry","Character","Great Devourer","Clamavus","Genestealer Cults"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,50,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["scrambler-array-genestealer-cults","voice-of-new-truths-genestealer-cults","deep-strike","support"],"profiles":[{"name":"Clamavus","stats":{"M":"6\"","T":"3","SV":"5+","W":"3","LD":"6+","OC":"1","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"autopistol-clamavus","name":"Autopistol","type":"ranged","profiles":[{"name":"Autopistol","range":"12\"","a":"1","skill":"3+","s":"3","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"close-combat-weapon-clamavus","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"3+","s":"3","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"scrambler-array-genestealer-cults","name":"Scrambler Array","label":"Scrambler Array","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"voice-of-new-truths-genestealer-cults","name":"Voice of New Truths","label":"Voice of New Truths","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"support","name":"Support","label":"Support","kind":"core","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Clamavus","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"autopistol-clamavus":"Autopistol","close-combat-weapon-clamavus":"Close combat weapon"},"loadout":{"rows":[{"name":"Clamavus","label":"Clamavus","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["autopistol-clamavus",1],["close-combat-weapon-clamavus",1]]]}],"alternate":[],"template":[["autopistol-clamavus",1],["close-combat-weapon-clamavus",1]],"bare":0,"caps":[["autopistol-clamavus",1],["close-combat-weapon-clamavus",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["acolyte-hybrids-with-autopistols","acolyte-hybrids-with-hand-flamers","hybrid-metamorphs","neophyte-hybrids"],"groups":[]}},{"id":"goliath-rockgrinder","name":"Goliath Rockgrinder","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Transport","Great Devourer","Goliath Rockgrinder","Frame"],"factionKeywords":["Genestealer Cults"],"owned":["Vehicle","Transport","Great Devourer","Goliath Rockgrinder","Frame","Genestealer Cults"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,110,1,2],[1,null,120,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["grinding-line-breaker-genestealer-cults","deadly-demise","firing-deck","damaged"],"profiles":[{"name":"Goliath Rockgrinder","stats":{"M":"12\"","T":"10","SV":"3+","W":"10","LD":"7+","OC":"3","INV":"-"},"notes":""}],"base":"Hull","weapons":[{"id":"clearance-incinerator","name":"Clearance incinerator","type":"ranged","profiles":[{"name":"Clearance incinerator","range":"12\"","a":"2D6","skill":"N/A","s":"6","ap":"-1","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"demolition-charge-cache","name":"Demolition charge cache","type":"ranged","profiles":[{"name":"Demolition charge cache","range":"8\"","a":"D6","skill":"5+","s":"9","ap":"-2","d":"2","abilities":["Assault","Blast","Hazardous"]}]},{"id":"drilldozer-blade","name":"Drilldozer blade","type":"melee","profiles":[{"name":"Drilldozer blade","range":"Melee","a":"8","skill":"3+","s":"10","ap":"-2","d":"2","abilities":[]}]},{"id":"heavy-mining-laser","name":"Heavy mining laser","type":"ranged","profiles":[{"name":"Heavy mining laser","range":"36\"","a":"D3","skill":"4+","s":"12","ap":"-3","d":"D6+1","abilities":["Blast"]}]},{"id":"heavy-seismic-cannon","name":"Heavy seismic cannon","type":"ranged","profiles":[{"name":"Heavy seismic cannon","range":"24\"","a":"4","skill":"4+","s":"8","ap":"-2","d":"D3","abilities":["Rapid Fire 2"]}]},{"id":"heavy-stubber-goliath-rockgrinder","name":"Heavy stubber","type":"ranged","profiles":[{"name":"Heavy stubber","range":"36\"","a":"3","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Rapid Fire 3"]}]}],"abilities":[{"id":"grinding-line-breaker-genestealer-cults","name":"Grinding Line-breaker","label":"Grinding Line-breaker","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"firing-deck","name":"Firing Deck","label":"Firing Deck 6","kind":"core","wargear":null,"phases":["movement","shooting"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-3 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""}],"transport":{"capacity":6,"excluded":[]},"rows":[{"name":"Goliath Rockgrinder","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"clearance-incinerator":"Clearance incinerator","demolition-charge-cache":"Demolition charge cache","drilldozer-blade":"Drilldozer blade","heavy-mining-laser":"Heavy mining laser","heavy-seismic-cannon":"Heavy seismic cannon","heavy-stubber-goliath-rockgrinder":"Heavy stubber"},"loadout":{"rows":[{"name":"Goliath Rockgrinder","label":"Goliath Rockgrinder","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["clearance-incinerator",1]],[["heavy-mining-laser",1]],[["heavy-seismic-cannon",1]]]},{"picks":1,"repeats":false,"choices":[[["demolition-charge-cache",1],["drilldozer-blade",1],["heavy-stubber-goliath-rockgrinder",1]]]}],"alternate":[],"template":[["demolition-charge-cache",1],["drilldozer-blade",1],["heavy-mining-laser",1],["heavy-stubber-goliath-rockgrinder",1]],"bare":0,"caps":[["clearance-incinerator",1],["demolition-charge-cache",1],["drilldozer-blade",1],["heavy-mining-laser",1],["heavy-seismic-cannon",1],["heavy-stubber-goliath-rockgrinder",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"goliath-truck","name":"Goliath Truck","role":"dedicated-transport","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Transport","Dedicated Transport","Great Devourer","Goliath Truck","Frame"],"factionKeywords":["Genestealer Cults"],"owned":["Vehicle","Transport","Dedicated Transport","Great Devourer","Goliath Truck","Frame","Genestealer Cults"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,75,1,3],[1,null,85,4,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","fire-support-genestealer-cults","firing-deck"],"profiles":[{"name":"Goliath Truck","stats":{"M":"12\"","T":"9","SV":"3+","W":"10","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"Hull","weapons":[{"id":"armoured-hull","name":"Armoured hull","type":"melee","profiles":[{"name":"Armoured hull","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"demolition-charge-cache","name":"Demolition charge cache","type":"ranged","profiles":[{"name":"Demolition charge cache","range":"8\"","a":"D6","skill":"5+","s":"9","ap":"-2","d":"2","abilities":["Assault","Blast","Hazardous"]}]},{"id":"heavy-stubber-goliath-truck","name":"Heavy stubber","type":"ranged","profiles":[{"name":"Heavy stubber","range":"36\"","a":"3","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Rapid Fire 3"]}]},{"id":"twin-autocannon","name":"Twin autocannon","type":"ranged","profiles":[{"name":"Twin autocannon","range":"48\"","a":"2","skill":"4+","s":"9","ap":"-1","d":"3","abilities":["Twin-linked"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"fire-support-genestealer-cults","name":"Fire Support","label":"Fire Support","kind":"unit","wargear":null,"phases":["movement","shooting","fight"],"text":""},{"id":"firing-deck","name":"Firing Deck","label":"Firing Deck 6","kind":"core","wargear":null,"phases":["movement","shooting"],"text":""}],"transport":{"capacity":12,"excluded":[]},"rows":[{"name":"Goliath Truck","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-hull":"Armoured hull","demolition-charge-cache":"Demolition charge cache","heavy-stubber-goliath-truck":"Heavy stubber","twin-autocannon":"Twin autocannon"},"loadout":{"rows":[{"name":"Goliath Truck","label":"Goliath Truck","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-hull",1],["demolition-charge-cache",1],["heavy-stubber-goliath-truck",1],["twin-autocannon",1]]]}],"alternate":[],"template":[["armoured-hull",1],["demolition-charge-cache",1],["heavy-stubber-goliath-truck",1],["twin-autocannon",1]],"bare":0,"caps":[["armoured-hull",1],["demolition-charge-cache",1],["heavy-stubber-goliath-truck",1],["twin-autocannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"hybrid-metamorphs","name":"Hybrid Metamorphs","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Grenades","Great Devourer","Hybrid Metamorphs"],"factionKeywords":["Genestealer Cults"],"owned":["Infantry","Grenades","Great Devourer","Hybrid Metamorphs","Genestealer Cults"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,75,1,2],[6,10,140,1,2],[5,null,85,3,null],[6,10,150,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["brood-surge-genestealer-cults","deep-strike","scouts","feel-no-pain","cult-icon-genestealer-cults","cult-ambush-genestealer-cults"],"profiles":[{"name":"Hybrid Metamorph","stats":{"M":"6\"","T":"4","SV":"5+","W":"1","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"autopistol","name":"Autopistol","type":"ranged","profiles":[{"name":"Autopistol","range":"12\"","a":"1","skill":"4+","s":"3","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"hand-flamer","name":"Hand flamer","type":"ranged","profiles":[{"name":"Hand flamer","range":"12\"","a":"D6","skill":"N/A","s":"3","ap":"0","d":"1","abilities":["Ignores Cover","Pistol","Torrent"]}]},{"id":"leaders-cult-weapons-hybrid-metamorphs","name":"Leader\u2019s cult weapons","type":"melee","profiles":[{"name":"Leader\u2019s cult weapons","range":"Melee","a":"5","skill":"3+","s":"5","ap":"-1","d":"2","abilities":[]}]},{"id":"metamorph-mutations","name":"Metamorph mutations","type":"melee","profiles":[{"name":"Strike","range":"Melee","a":"3","skill":"3+","s":"5","ap":"-1","d":"2","abilities":[]},{"name":"Sweep","range":"Melee","a":"5","skill":"3+","s":"4","ap":"-1","d":"1","abilities":[]}]}],"abilities":[{"id":"brood-surge-genestealer-cults","name":"Brood Surge","label":"Brood Surge","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 6\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 5+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"cult-icon-genestealer-cults","name":"Cult Icon","label":"Cult Icon","kind":"unit","wargear":"cult-icon","phases":[],"text":""},{"id":"cult-ambush-genestealer-cults","name":"Cult Ambush","label":"Cult Ambush","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Metamorph Leader","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Hybrid Metamorph","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"autopistol":"Autopistol","hand-flamer":"Hand flamer","leaders-cult-weapons-hybrid-metamorphs":"Leader\u2019s cult weapons","metamorph-mutations":"Metamorph mutations","cult-icon":"Cult icon"},"loadout":{"rows":[{"name":"Metamorph Leader","label":"Metamorph Leader","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["autopistol",1],["leaders-cult-weapons-hybrid-metamorphs",1]],[["hand-flamer",1],["leaders-cult-weapons-hybrid-metamorphs",1]]]}],"alternate":[],"template":[["autopistol",1],["leaders-cult-weapons-hybrid-metamorphs",1]],"bare":0,"caps":[["autopistol",1],["hand-flamer",1],["leaders-cult-weapons-hybrid-metamorphs",1]],"individual":false},{"name":"Hybrid Metamorph","label":"Hybrid Metamorph","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["autopistol",1],["metamorph-mutations",1]],[["cult-icon",1],["metamorph-mutations",1]],[["hand-flamer",1],["metamorph-mutations",1]]]}],"alternate":[],"template":[["autopistol",1],["metamorph-mutations",1]],"bare":0,"caps":[["cult-icon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Hybrid Metamorph","points":[[0,1,null]],"choices":[[["cult-icon",1]]]}],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"jackal-alphus","name":"Jackal Alphus","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Character","Grenades","Great Devourer","Jackal Alphus"],"factionKeywords":["Genestealer Cults"],"owned":["Mounted","Character","Grenades","Great Devourer","Jackal Alphus","Genestealer Cults"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,55,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["leader","master-outrider-genestealer-cults","priority-target-genestealer-cults","stealth","scouts"],"profiles":[{"name":"Jackal Alphus","stats":{"M":"12\"","T":"4","SV":"5+","W":"4","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"60 x 35.5mm","weapons":[{"id":"autopistol-jackal-alphus","name":"Autopistol","type":"ranged","profiles":[{"name":"Autopistol","range":"12\"","a":"1","skill":"3+","s":"3","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"close-combat-weapon-jackal-alphus","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"3","skill":"3+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"cult-sniper-rifle-jackal-alphus","name":"Cult sniper rifle","type":"ranged","profiles":[{"name":"Cult sniper rifle","range":"36\"","a":"1","skill":"3+","s":"5","ap":"-2","d":"3","abilities":["Heavy","Precision"]}]}],"abilities":[{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"master-outrider-genestealer-cults","name":"Master Outrider","label":"Master Outrider","kind":"unit","wargear":null,"phases":["movement","shooting","charge"],"text":""},{"id":"priority-target-genestealer-cults","name":"Priority Target","label":"Priority Target","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 9\"","kind":"core","wargear":null,"phases":["command"],"text":""}],"transport":null,"rows":[{"name":"Jackal Alphus","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"autopistol-jackal-alphus":"Autopistol","close-combat-weapon-jackal-alphus":"Close combat weapon","cult-sniper-rifle-jackal-alphus":"Cult sniper rifle"},"loadout":{"rows":[{"name":"Jackal Alphus","label":"Jackal Alphus","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["autopistol-jackal-alphus",1],["close-combat-weapon-jackal-alphus",1],["cult-sniper-rifle-jackal-alphus",1]]]}],"alternate":[],"template":[["autopistol-jackal-alphus",1],["close-combat-weapon-jackal-alphus",1],["cult-sniper-rifle-jackal-alphus",1]],"bare":0,"caps":[["autopistol-jackal-alphus",1],["close-combat-weapon-jackal-alphus",1],["cult-sniper-rifle-jackal-alphus",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["atalan-jackals"],"groups":[]}},{"id":"kelermorph","name":"Kelermorph","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Great Devourer","Kelermorph"],"factionKeywords":["Genestealer Cults"],"owned":["Infantry","Character","Great Devourer","Kelermorph","Genestealer Cults"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,60,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deep-strike","heroic-fusillade-genestealer-cults","hypersensory-abilities-genestealer-cults","lone-operative"],"profiles":[{"name":"Kelermorph","stats":{"M":"6\"","T":"3","SV":"5+","W":"3","LD":"7+","OC":"1","INV":"5+"},"notes":""}],"base":"32mm","weapons":[{"id":"close-combat-weapon-kelermorph","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"3","skill":"3+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"liberator-autostubs","name":"Liberator autostubs","type":"ranged","profiles":[{"name":"Liberator autostubs","range":"12\"","a":"6","skill":"2+","s":"6","ap":"-2","d":"1","abilities":["Devastating Wounds","Pistol"]}]}],"abilities":[{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"heroic-fusillade-genestealer-cults","name":"Heroic Fusillade","label":"Heroic Fusillade","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"hypersensory-abilities-genestealer-cults","name":"Hypersensory Abilities","label":"Hypersensory Abilities","kind":"unit","wargear":null,"phases":["movement","shooting"],"text":""},{"id":"lone-operative","name":"Lone Operative","label":"Lone Operative","kind":"core","wargear":null,"phases":["shooting"],"text":""}],"transport":null,"rows":[{"name":"Kelermorph","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon-kelermorph":"Close combat weapon","liberator-autostubs":"Liberator autostubs"},"loadout":{"rows":[{"name":"Kelermorph","label":"Kelermorph","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-kelermorph",1],["liberator-autostubs",1]]]}],"alternate":[],"template":[["close-combat-weapon-kelermorph",1],["liberator-autostubs",1]],"bare":0,"caps":[["close-combat-weapon-kelermorph",1],["liberator-autostubs",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"locus","name":"Locus","role":"character","attachmentRole":"support","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Great Devourer","Locus"],"factionKeywords":["Genestealer Cults"],"owned":["Infantry","Character","Great Devourer","Locus","Genestealer Cults"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,35,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["bodyguard-genestealer-cults","fights-first","sudden-assault-genestealer-cults","deep-strike","support"],"profiles":[{"name":"Locus","stats":{"M":"6\"","T":"4","SV":"5+","W":"3","LD":"7+","OC":"1","INV":"4+"},"notes":""}],"base":"32mm","weapons":[{"id":"locus-blades","name":"Locus blades","type":"melee","profiles":[{"name":"Locus blades","range":"Melee","a":"5","skill":"2+","s":"5","ap":"-2","d":"2","abilities":[]}]}],"abilities":[{"id":"bodyguard-genestealer-cults","name":"Bodyguard","label":"Bodyguard","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"fights-first","name":"Fights First","label":"Fights First","kind":"core","wargear":null,"phases":["fight"],"text":""},{"id":"sudden-assault-genestealer-cults","name":"Sudden Assault","label":"Sudden Assault","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"support","name":"Support","label":"Support","kind":"core","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Locus","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"locus-blades":"Locus blades"},"loadout":{"rows":[{"name":"Locus","label":"Locus","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["locus-blades",1]]]}],"alternate":[],"template":[["locus-blades",1]],"bare":0,"caps":[["locus-blades",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["acolyte-hybrids-with-autopistols","acolyte-hybrids-with-hand-flamers","hybrid-metamorphs","neophyte-hybrids"],"groups":[]}},{"id":"magus","name":"Magus","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Psyker","Great Devourer","Magus"],"factionKeywords":["Genestealer Cults"],"owned":["Infantry","Character","Psyker","Great Devourer","Magus","Genestealer Cults"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,50,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["leader","mind-control-genestealer-cults","spiritual-leader-genestealer-cults","deep-strike","psychic-familiar-genestealer-cults"],"profiles":[{"name":"Magus","stats":{"M":"6\"","T":"3","SV":"5+","W":"4","LD":"6+","OC":"1","INV":"5+"},"notes":""}],"base":"32mm","weapons":[{"id":"autopistol-magus","name":"Autopistol","type":"ranged","profiles":[{"name":"Autopistol","range":"12\"","a":"1","skill":"3+","s":"3","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"force-stave","name":"Force stave","type":"melee","profiles":[{"name":"Force stave","range":"Melee","a":"3","skill":"3+","s":"5","ap":"-1","d":"D3","abilities":["Psychic"]}]}],"abilities":[{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"mind-control-genestealer-cults","name":"Mind Control (Psychic)","label":"Mind Control (Psychic)","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"spiritual-leader-genestealer-cults","name":"Spiritual Leader","label":"Spiritual Leader","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"psychic-familiar-genestealer-cults","name":"Psychic Familiar","label":"Psychic Familiar","kind":"unit","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Magus","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"autopistol-magus":"Autopistol","force-stave":"Force stave"},"loadout":{"rows":[{"name":"Magus","label":"Magus","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["autopistol-magus",1],["force-stave",1]]]}],"alternate":[],"template":[["autopistol-magus",1],["force-stave",1]],"bare":0,"caps":[["autopistol-magus",1],["force-stave",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["acolyte-hybrids-with-autopistols","acolyte-hybrids-with-hand-flamers","hybrid-metamorphs","neophyte-hybrids"],"groups":[]}},{"id":"neophyte-hybrids","name":"Neophyte Hybrids","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Battleline","Grenades","Great Devourer","Neophyte Hybrids"],"factionKeywords":["Genestealer Cults"],"owned":["Infantry","Battleline","Grenades","Great Devourer","Neophyte Hybrids","Genestealer Cults"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[10,null,70,null,null],[11,20,135,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["a-plan-generations-in-the-making-genestealer-cults","cult-icon-neophyte-hybrids-genestealer-cults","deep-strike","cult-ambush-genestealer-cults"],"profiles":[{"name":"Neophyte Hybrid","stats":{"M":"6\"","T":"3","SV":"5+","W":"1","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"25mm","weapons":[{"id":"anointed-pistol","name":"Anointed pistol","type":"ranged","profiles":[{"name":"Anointed pistol","range":"12\"","a":"1","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"autopistol","name":"Autopistol","type":"ranged","profiles":[{"name":"Autopistol","range":"12\"","a":"1","skill":"4+","s":"3","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"chainsword","name":"Chainsword","type":"melee","profiles":[{"name":"Chainsword","range":"Melee","a":"2","skill":"4+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"close-combat-weapon-neophyte-hybrids","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"1","skill":"4+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"flamer","name":"Flamer","type":"ranged","profiles":[{"name":"Flamer","range":"12\"","a":"D6","skill":"N/A","s":"4","ap":"0","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"grenade-launcher","name":"Grenade launcher","type":"ranged","profiles":[{"name":"Krak","range":"24\"","a":"1","skill":"4+","s":"9","ap":"-2","d":"D3","abilities":[]},{"name":"Frag","range":"24\"","a":"D3","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Blast"]}]},{"id":"heavy-stubber-neophyte-hybrids","name":"Heavy stubber","type":"ranged","profiles":[{"name":"Heavy stubber","range":"36\"","a":"3","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Rapid Fire 3"]}]},{"id":"hybrid-firearm","name":"Hybrid firearm","type":"ranged","profiles":[{"name":"Hybrid firearm","range":"24\"","a":"1","skill":"4+","s":"3","ap":"0","d":"1","abilities":["Rapid Fire 1"]}]},{"id":"mining-laser-neophyte-hybrids","name":"Mining laser","type":"ranged","profiles":[{"name":"Mining laser","range":"24\"","a":"1","skill":"5+","s":"10","ap":"-3","d":"D6+1","abilities":["Heavy"]}]},{"id":"power-weapon","name":"Power weapon","type":"melee","profiles":[{"name":"Power weapon","range":"Melee","a":"1","skill":"4+","s":"4","ap":"-2","d":"1","abilities":[]}]},{"id":"seismic-cannon","name":"Seismic cannon","type":"ranged","profiles":[{"name":"Seismic cannon","range":"24\"","a":"2","skill":"5+","s":"6","ap":"-1","d":"D3","abilities":["Heavy","Rapid Fire 2"]}]},{"id":"webber","name":"Webber","type":"ranged","profiles":[{"name":"Webber","range":"12\"","a":"D6","skill":"N/A","s":"2","ap":"0","d":"1","abilities":["Devastating Wounds","Torrent"]}]}],"abilities":[{"id":"a-plan-generations-in-the-making-genestealer-cults","name":"A Plan Generations in the Making","label":"A Plan Generations in the Making","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"cult-icon-neophyte-hybrids-genestealer-cults","name":"Cult Icon","label":"Cult Icon","kind":"unit","wargear":"cult-icon","phases":["command"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"cult-ambush-genestealer-cults","name":"Cult Ambush","label":"Cult Ambush","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Neophyte Leader","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Neophyte Hybrid","min":9,"max":19,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"anointed-pistol":"Anointed pistol","autopistol":"Autopistol","chainsword":"Chainsword","close-combat-weapon-neophyte-hybrids":"Close combat weapon","flamer":"Flamer","grenade-launcher":"Grenade launcher","heavy-stubber-neophyte-hybrids":"Heavy stubber","hybrid-firearm":"Hybrid firearm","mining-laser-neophyte-hybrids":"Mining laser","power-weapon":"Power weapon","seismic-cannon":"Seismic cannon","webber":"Webber","cult-icon":"Cult icon"},"loadout":{"rows":[{"name":"Neophyte Leader","label":"Neophyte Leader","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["anointed-pistol",1],["chainsword",1]],[["anointed-pistol",1],["power-weapon",1]],[["close-combat-weapon-neophyte-hybrids",1],["hybrid-firearm",1]]]},{"picks":1,"repeats":false,"choices":[[["autopistol",1]]]}],"alternate":[],"template":[["autopistol",1],["close-combat-weapon-neophyte-hybrids",1],["hybrid-firearm",1]],"bare":0,"caps":[["anointed-pistol",1],["autopistol",1],["chainsword",1],["close-combat-weapon-neophyte-hybrids",1],["hybrid-firearm",1],["power-weapon",1]],"individual":false},{"name":"Neophyte Hybrid","label":"Neophyte Hybrid","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["autopistol",1],["close-combat-weapon-neophyte-hybrids",1]]]},{"picks":1,"repeats":false,"choices":[[["cult-icon",1],["hybrid-firearm",1]],[["flamer",1]],[["grenade-launcher",1]],[["heavy-stubber-neophyte-hybrids",1]],[["hybrid-firearm",1]],[["mining-laser-neophyte-hybrids",1]],[["seismic-cannon",1]],[["webber",1]]]}],"alternate":[],"template":[["autopistol",1],["close-combat-weapon-neophyte-hybrids",1],["hybrid-firearm",1]],"bare":0,"caps":[["cult-icon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Neophyte Hybrid","points":[[0,1,null]],"choices":[[["cult-icon",1]]]},{"row":"Neophyte Hybrid","points":[[10,2,1],[20,4,2]],"choices":[[["flamer",1]],[["grenade-launcher",1]],[["webber",1]]]},{"row":"Neophyte Hybrid","points":[[10,2,1],[20,4,2]],"choices":[[["heavy-stubber-neophyte-hybrids",1]],[["mining-laser-neophyte-hybrids",1]],[["seismic-cannon",1]]]}],"uniform":[]},"sizes":[{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[2],[0]]}],[{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]}]],"unit":[]}}]},{"models":11,"splits":[{"rows":[1,10],"loadout":{"rows":[[{"mode":"regular","picks":[[2],[0]]}],[{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]}]],"unit":[]}}]},{"models":12,"splits":[{"rows":[1,11],"loadout":{"rows":[[{"mode":"regular","picks":[[2],[0]]}],[{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]}]],"unit":[]}}]},{"models":13,"splits":[{"rows":[1,12],"loadout":{"rows":[[{"mode":"regular","picks":[[2],[0]]}],[{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]}]],"unit":[]}}]},{"models":14,"splits":[{"rows":[1,13],"loadout":{"rows":[[{"mode":"regular","picks":[[2],[0]]}],[{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]}]],"unit":[]}}]},{"models":15,"splits":[{"rows":[1,14],"loadout":{"rows":[[{"mode":"regular","picks":[[2],[0]]}],[{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]}]],"unit":[]}}]},{"models":16,"splits":[{"rows":[1,15],"loadout":{"rows":[[{"mode":"regular","picks":[[2],[0]]}],[{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]}]],"unit":[]}}]},{"models":17,"splits":[{"rows":[1,16],"loadout":{"rows":[[{"mode":"regular","picks":[[2],[0]]}],[{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]}]],"unit":[]}}]},{"models":18,"splits":[{"rows":[1,17],"loadout":{"rows":[[{"mode":"regular","picks":[[2],[0]]}],[{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]}]],"unit":[]}}]},{"models":19,"splits":[{"rows":[1,18],"loadout":{"rows":[[{"mode":"regular","picks":[[2],[0]]}],[{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]}]],"unit":[]}}]},{"models":20,"splits":[{"rows":[1,19],"loadout":{"rows":[[{"mode":"regular","picks":[[2],[0]]}],[{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[4]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"nexos","name":"Nexos","role":"character","attachmentRole":"support","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Great Devourer","Nexos"],"factionKeywords":["Genestealer Cults"],"owned":["Infantry","Character","Great Devourer","Nexos","Genestealer Cults"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,50,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["battlefield-analysis-genestealer-cults","cult-infiltration-genestealer-cults","deep-strike","support"],"profiles":[{"name":"Nexos","stats":{"M":"6\"","T":"3","SV":"5+","W":"3","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"autopistol-nexos","name":"Autopistol","type":"ranged","profiles":[{"name":"Autopistol","range":"12\"","a":"1","skill":"3+","s":"3","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"close-combat-weapon-nexos","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"3+","s":"3","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"battlefield-analysis-genestealer-cults","name":"Battlefield Analysis","label":"Battlefield Analysis","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"cult-infiltration-genestealer-cults","name":"Cult Infiltration","label":"Cult Infiltration","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"support","name":"Support","label":"Support","kind":"core","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Nexos","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"autopistol-nexos":"Autopistol","close-combat-weapon-nexos":"Close combat weapon"},"loadout":{"rows":[{"name":"Nexos","label":"Nexos","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["autopistol-nexos",1],["close-combat-weapon-nexos",1]]]}],"alternate":[],"template":[["autopistol-nexos",1],["close-combat-weapon-nexos",1]],"bare":0,"caps":[["autopistol-nexos",1],["close-combat-weapon-nexos",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["acolyte-hybrids-with-autopistols","acolyte-hybrids-with-hand-flamers","hybrid-metamorphs","neophyte-hybrids"],"groups":[]}},{"id":"patriarch","name":"Patriarch","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Psyker","Great Devourer","Patriarch"],"factionKeywords":["Genestealer Cults"],"owned":["Infantry","Character","Psyker","Great Devourer","Patriarch","Genestealer Cults"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,80,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["cosmic-horror-genestealer-cults","leader","might-from-beyond-genestealer-cults","psychic-familiar-patriarch-genestealer-cults","supreme-commander-genestealer-cults","deep-strike","infiltrators"],"profiles":[{"name":"Patriarch","stats":{"M":"8\"","T":"5","SV":"4+","W":"6","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"50mm","weapons":[{"id":"patriarchs-claws","name":"Patriarch\u2019s claws","type":"melee","profiles":[{"name":"Patriarch\u2019s claws","range":"Melee","a":"5","skill":"2+","s":"6","ap":"-2","d":"2","abilities":["Devastating Wounds","Twin-linked"]}]}],"abilities":[{"id":"cosmic-horror-genestealer-cults","name":"Cosmic Horror (Psychic)","label":"Cosmic Horror (Psychic)","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"might-from-beyond-genestealer-cults","name":"Might From Beyond","label":"Might From Beyond","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"psychic-familiar-patriarch-genestealer-cults","name":"Psychic Familiar","label":"Psychic Familiar","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"supreme-commander-genestealer-cults","name":"Supreme Commander","label":"Supreme Commander","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"infiltrators","name":"Infiltrators","label":"Infiltrators","kind":"core","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Patriarch","min":1,"max":1,"leader":false,"supreme":true,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"patriarchs-claws":"Patriarch\u2019s claws"},"loadout":{"rows":[{"name":"Patriarch","label":"Patriarch","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["patriarchs-claws",1]]]}],"alternate":[],"template":[["patriarchs-claws",1]],"bare":0,"caps":[["patriarchs-claws",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["purestrain-genestealers"],"groups":[]}},{"id":"primus","name":"Primus","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Great Devourer","Primus"],"factionKeywords":["Genestealer Cults"],"owned":["Infantry","Character","Great Devourer","Primus","Genestealer Cults"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,60,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["cult-demagogue-genestealer-cults","decoys-and-misdirection-genestealer-cults","leader","deep-strike"],"profiles":[{"name":"Primus","stats":{"M":"6\"","T":"3","SV":"5+","W":"4","LD":"6+","OC":"1","INV":"5+"},"notes":""}],"base":"32mm","weapons":[{"id":"cult-bonesword","name":"Cult bonesword","type":"melee","profiles":[{"name":"Cult bonesword","range":"Melee","a":"5","skill":"2+","s":"5","ap":"-2","d":"1","abilities":[]}]},{"id":"scoped-needle-pistol","name":"Scoped needle pistol","type":"ranged","profiles":[{"name":"Scoped needle pistol","range":"18\"","a":"1","skill":"2+","s":"1","ap":"0","d":"D3","abilities":["Anti-Infantry 2+","Ignores Cover","Pistol"]}]},{"id":"toxin-injector-claw","name":"Toxin injector claw","type":"melee","profiles":[{"name":"Toxin injector claw","range":"Melee","a":"2","skill":"2+","s":"2","ap":"0","d":"D3","abilities":["Anti-Infantry 2+","Extra Attacks"]}]}],"abilities":[{"id":"cult-demagogue-genestealer-cults","name":"Cult Demagogue","label":"Cult Demagogue","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"decoys-and-misdirection-genestealer-cults","name":"Decoys and Misdirection","label":"Decoys and Misdirection","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""}],"transport":null,"rows":[{"name":"Primus","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"cult-bonesword":"Cult bonesword","scoped-needle-pistol":"Scoped needle pistol","toxin-injector-claw":"Toxin injector claw"},"loadout":{"rows":[{"name":"Primus","label":"Primus","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["cult-bonesword",1],["scoped-needle-pistol",1],["toxin-injector-claw",1]]]}],"alternate":[],"template":[["cult-bonesword",1],["scoped-needle-pistol",1],["toxin-injector-claw",1]],"bare":0,"caps":[["cult-bonesword",1],["scoped-needle-pistol",1],["toxin-injector-claw",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["acolyte-hybrids-with-autopistols","acolyte-hybrids-with-hand-flamers","hybrid-metamorphs","neophyte-hybrids"],"groups":[]}},{"id":"purestrain-genestealers","name":"Purestrain Genestealers","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Great Devourer","Purestrain Genestealers"],"factionKeywords":["Genestealer Cults"],"owned":["Infantry","Great Devourer","Purestrain Genestealers","Genestealer Cults"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,75,1,2],[6,10,140,1,2],[5,null,85,3,null],[6,10,150,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["swift-and-deadly-genestealer-cults","deep-strike","infiltrators","cult-ambush-genestealer-cults"],"profiles":[{"name":"Purestrain Genestealers","stats":{"M":"8\"","T":"4","SV":"5+","W":"2","LD":"7+","OC":"1","INV":"5+"},"notes":""}],"base":"32mm","weapons":[{"id":"cult-claws-and-talons","name":"Cult claws and talons","type":"melee","profiles":[{"name":"Cult claws and talons","range":"Melee","a":"4","skill":"2+","s":"4","ap":"-2","d":"1","abilities":[]}]}],"abilities":[{"id":"swift-and-deadly-genestealer-cults","name":"Swift and Deadly","label":"Swift and Deadly","kind":"unit","wargear":null,"phases":["movement","charge"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"infiltrators","name":"Infiltrators","label":"Infiltrators","kind":"core","wargear":null,"phases":[],"text":""},{"id":"cult-ambush-genestealer-cults","name":"Cult Ambush","label":"Cult Ambush","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Purestrain Genestealer","min":5,"max":10,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"cult-claws-and-talons":"Cult claws and talons"},"loadout":{"rows":[{"name":"Purestrain Genestealer","label":"Purestrain Genestealer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["cult-claws-and-talons",1]]]}],"alternate":[],"template":[["cult-claws-and-talons",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[7],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[8],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[9],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[10],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"reductus-saboteur","name":"Reductus Saboteur","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Grenades","Great Devourer","Reductus Saboteur"],"factionKeywords":["Genestealer Cults"],"owned":["Infantry","Character","Grenades","Great Devourer","Reductus Saboteur","Genestealer Cults"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,70,1,2],[1,null,80,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["infiltrators","planted-explosives-genestealer-cults","primed-and-ready-genestealer-cults","deep-strike","lone-operative","stealth"],"profiles":[{"name":"Reductus Saboteur","stats":{"M":"6\"","T":"3","SV":"5+","W":"3","LD":"7+","OC":"1","INV":"5+"},"notes":""}],"base":"32mm","weapons":[{"id":"autopistol-reductus-saboteur","name":"Autopistol","type":"ranged","profiles":[{"name":"Autopistol","range":"12\"","a":"1","skill":"3+","s":"3","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"close-combat-weapon-reductus-saboteur","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"3+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"demolition-charges","name":"Demolition charges","type":"ranged","profiles":[{"name":"Demolition charges","range":"8\"","a":"D6","skill":"3+","s":"9","ap":"-2","d":"2","abilities":["Assault","Blast","One Shot"]}]},{"id":"remote-explosives","name":"Remote explosives","type":"ranged","profiles":[{"name":"Remote explosives","range":"24\"","a":"D6+3","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Blast","Indirect Fire"]}]}],"abilities":[{"id":"infiltrators","name":"Infiltrators","label":"Infiltrators","kind":"core","wargear":null,"phases":[],"text":""},{"id":"planted-explosives-genestealer-cults","name":"Planted Explosives","label":"Planted Explosives","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"primed-and-ready-genestealer-cults","name":"Primed and Ready","label":"Primed and Ready","kind":"unit","wargear":null,"phases":["command","shooting"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"lone-operative","name":"Lone Operative","label":"Lone Operative","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""}],"transport":null,"rows":[{"name":"Reductus Saboteur","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"autopistol-reductus-saboteur":"Autopistol","close-combat-weapon-reductus-saboteur":"Close combat weapon","demolition-charges":"Demolition charges","remote-explosives":"Remote explosives"},"loadout":{"rows":[{"name":"Reductus Saboteur","label":"Reductus Saboteur","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["autopistol-reductus-saboteur",1],["close-combat-weapon-reductus-saboteur",1],["demolition-charges",1],["remote-explosives",1]]]}],"alternate":[],"template":[["autopistol-reductus-saboteur",1],["close-combat-weapon-reductus-saboteur",1],["demolition-charges",1],["remote-explosives",1]],"bare":0,"caps":[["autopistol-reductus-saboteur",1],["close-combat-weapon-reductus-saboteur",1],["demolition-charges",1],["remote-explosives",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"sanctus","name":"Sanctus","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Great Devourer","Sanctus"],"factionKeywords":["Genestealer Cults"],"owned":["Infantry","Character","Great Devourer","Sanctus","Genestealer Cults"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,60,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["cloaked-assassin-genestealer-cults","creeping-shadow-genestealer-cults","psychic-spoor-genestealer-cults","deep-strike","infiltrators","lone-operative","stealth"],"profiles":[{"name":"Sanctus","stats":{"M":"6\"","T":"3","SV":"5+","W":"3","LD":"7+","OC":"1","INV":"5+"},"notes":""}],"base":"32mm","weapons":[{"id":"close-combat-weapon-sanctus","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"3+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"cult-sniper-rifle","name":"Cult sniper rifle","type":"ranged","profiles":[{"name":"Cult sniper rifle","range":"36\"","a":"1","skill":"3+","s":"7","ap":"-2","d":"3","abilities":["Anti-Psyker 2+","Heavy","Precision"]}]},{"id":"sanctus-bio-dagger","name":"Sanctus bio-dagger","type":"melee","profiles":[{"name":"Sanctus bio-dagger","range":"Melee","a":"6","skill":"2+","s":"3","ap":"-2","d":"2","abilities":["Anti-Infantry 3+","Precision"]}]}],"abilities":[{"id":"cloaked-assassin-genestealer-cults","name":"Cloaked Assassin","label":"Cloaked Assassin","kind":"unit","wargear":null,"phases":["command","shooting"],"text":""},{"id":"creeping-shadow-genestealer-cults","name":"Creeping Shadow","label":"Creeping Shadow","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"psychic-spoor-genestealer-cults","name":"Psychic Spoor","label":"Psychic Spoor","kind":"unit","wargear":null,"phases":["command","shooting","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"infiltrators","name":"Infiltrators","label":"Infiltrators","kind":"core","wargear":null,"phases":[],"text":""},{"id":"lone-operative","name":"Lone Operative","label":"Lone Operative","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""}],"transport":null,"rows":[{"name":"Sanctus","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon-sanctus":"Close combat weapon","cult-sniper-rifle":"Cult sniper rifle","sanctus-bio-dagger":"Sanctus bio-dagger"},"loadout":{"rows":[{"name":"Sanctus","label":"Sanctus","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-sanctus",1],["cult-sniper-rifle",1]],[["sanctus-bio-dagger",1]]]}],"alternate":[],"template":[["sanctus-bio-dagger",1]],"bare":0,"caps":[["close-combat-weapon-sanctus",1],["cult-sniper-rifle",1],["sanctus-bio-dagger",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null}],"detachments":[{"id":"biosanctic-broodsurge","name":"Biosanctic Broodsurge","dp":2,"forceDispositions":["Take and Hold"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"hypermorphic-fury-genestealer-cults","name":"Hypermorphic Fury","text":"","phases":["shooting","charge","fight"]}],"enhancements":[{"id":"predatory-instincts-biosanctic-broodsurge-genestealer-cults","name":"Predatory Instincts","cost":20,"detachmentId":"biosanctic-broodsurge","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Abominant"],["Biophagus"],["Patriarch"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"biomorph-adaptation-biosanctic-broodsurge-genestealer-cults","name":"Biomorph Adaptation","cost":25,"detachmentId":"biosanctic-broodsurge","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Abominant"],["Patriarch"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"mutagenic-regeneration-biosanctic-broodsurge-genestealer-cults","name":"Mutagenic Regeneration","cost":10,"detachmentId":"biosanctic-broodsurge","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Abominant"],["Patriarch"],["Biophagus"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"alien-majesty-biosanctic-broodsurge-genestealer-cults","name":"Alien Majesty","cost":15,"detachmentId":"biosanctic-broodsurge","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Abominant"],["Patriarch"],["Biophagus"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"evasive-vanguard-biosanctic-broodsurge-genestealer-cults","name":"EVASIVE VANGUARD","cp":1,"type":"strategic-ploy","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"saintly-paroxysm-biosanctic-broodsurge-genestealer-cults","name":"SAINTLY PAROXYSM","cp":1,"type":"epic-deed","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Character"],"text":""},{"id":"gene-twisted-muscle-biosanctic-broodsurge-genestealer-cults","name":"GENE-TWISTED MUSCLE","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"hyper-metabolic-vigour-biosanctic-broodsurge-genestealer-cults","name":"HYPER-METABOLIC VIGOUR","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"stimulated-bio-surge-biosanctic-broodsurge-genestealer-cults","name":"STIMULATED BIO-SURGE","cp":1,"type":"battle-tactic","phases":["charge"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"bio-horror-revelation-biosanctic-broodsurge-genestealer-cults","name":"BIO-HORROR REVELATION","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"brood-brothers-auxilia","name":"Brood Brothers Auxilia","dp":2,"forceDispositions":["Take and Hold"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"integrated-tactics-genestealer-cults","name":"Integrated Tactics","text":"","phases":["shooting"]},{"id":"brood-brothers-genestealer-cults","name":"Brood Brothers","text":"","phases":[]}],"enhancements":[{"id":"martial-espionage-brood-brothers-auxilia-genestealer-cults","name":"Martial Espionage","cost":25,"detachmentId":"brood-brothers-auxilia","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Genestealer Cults","Infantry"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"adaptive-reprisal-brood-brothers-auxilia-genestealer-cults","name":"Adaptive Reprisal","cost":15,"detachmentId":"brood-brothers-auxilia","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Genestealer Cults","Infantry"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"the-hero-returned-brood-brothers-auxilia-genestealer-cults","name":"The Hero Returned","cost":20,"detachmentId":"brood-brothers-auxilia","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Genestealer Cults","Infantry"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"fire-point-commander-brood-brothers-auxilia-genestealer-cults","name":"Fire-point Commander","cost":10,"detachmentId":"brood-brothers-auxilia","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Genestealer Cults","Infantry"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"in-the-shadow-of-iron-brood-brothers-auxilia-genestealer-cults","name":"IN THE SHADOW OF IRON","cp":1,"type":"strategic-ploy","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"regimental-reinforcements-brood-brothers-auxilia-genestealer-cults","name":"REGIMENTAL REINFORCEMENTS","cp":1,"type":"strategic-ploy","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Infantry"],"text":""},{"id":"suppress-and-overwhelm-brood-brothers-auxilia-genestealer-cults","name":"SUPPRESS AND OVERWHELM","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Astra Militarum"],"text":""},{"id":"acceptable-losses-brood-brothers-auxilia-genestealer-cults","name":"ACCEPTABLE LOSSES","cp":2,"type":"strategic-ploy","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"symbiotic-destruction-brood-brothers-auxilia-genestealer-cults","name":"SYMBIOTIC DESTRUCTION","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"a-dark-network-brood-brothers-auxilia-genestealer-cults","name":"A DARK NETWORK","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"final-day","name":"Final Day","dp":2,"forceDispositions":["Purge the Foe"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"psionic-parasitism-genestealer-cults","name":"Psionic Parasitism","text":"","phases":["command","movement","shooting","fight"]}],"enhancements":[{"id":"synaptic-auger-final-day-genestealer-cults","name":"Synaptic Auger","cost":15,"detachmentId":"final-day","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Tyranids"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"enraptured-damnation-final-day-genestealer-cults","name":"Enraptured Damnation","cost":10,"detachmentId":"final-day","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Genestealer Cults"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"vanguard-tyrant-final-day-genestealer-cults","name":"Vanguard Tyrant","cost":25,"detachmentId":"final-day","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Winged Hive Tyrant"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"inhuman-integration-final-day-genestealer-cults","name":"Inhuman Integration","cost":20,"detachmentId":"final-day","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Genestealer Cults"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"hyperferocity-final-day-genestealer-cults","name":"HYPERFEROCITY","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Genestealer Cults"],"text":""},{"id":"psi-surge-final-day-genestealer-cults","name":"PSI SURGE","cp":1,"type":"strategic-ploy","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"avenge-the-star-children-final-day-genestealer-cults","name":"AVENGE THE STAR CHILDREN","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Character","Tyranids"],"text":""},{"id":"divine-imperative-final-day-genestealer-cults","name":"DIVINE IMPERATIVE","cp":1,"type":"battle-tactic","phases":["charge"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"darting-attacks-final-day-genestealer-cults","name":"DARTING ATTACKS","cp":1,"type":"strategic-ploy","phases":["charge","shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Tyranids"],"text":""},{"id":"resistance-tunnels-final-day-genestealer-cults","name":"RESISTANCE TUNNELS","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"heroes-of-the-uprising","name":"Heroes of the Uprising","dp":1,"forceDispositions":["Disruption"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"killer-reputation-genestealer-cults","name":"Killer Reputation","text":"","phases":[]}],"enhancements":[{"id":"gene-tailored-toxins-heroes-of-the-uprising-genestealer-cults","name":"Gene-tailored Toxins","cost":35,"detachmentId":"heroes-of-the-uprising","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["locus",["Genestealer Cults"]],["sanctus",["Genestealer Cults"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"contraband-munitions-heroes-of-the-uprising-genestealer-cults","name":"Contraband Munitions","cost":20,"detachmentId":"heroes-of-the-uprising","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["kelermorph",["Genestealer Cults"]],["reductus-saboteur",["Genestealer Cults"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"surging-broodworship-heroes-of-the-uprising-genestealer-cults","name":"Surging Broodworship","cp":1,"type":null,"phases":["shooting","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"loyal-to-the-end-heroes-of-the-uprising-genestealer-cults","name":"Loyal to the End","cp":1,"type":null,"phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["KILLER"],"text":""},{"id":"living-up-to-legend-heroes-of-the-uprising-genestealer-cults","name":"Living Up to Legend","cp":1,"type":null,"phases":["shooting","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"host-of-ascension","name":"Host of Ascension","dp":3,"forceDispositions":["Take and Hold","Reconnaissance"],"tags":["hosts"],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"a-perfect-ambush-genestealer-cults","name":"A Perfect Ambush","text":"","phases":["shooting","fight"]}],"enhancements":[{"id":"prowling-agitant-host-of-ascension-genestealer-cults","name":"Prowling Agitant","cost":15,"detachmentId":"host-of-ascension","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Genestealer Cults"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"a-chink-in-their-armour-host-of-ascension-genestealer-cults","name":"A Chink In Their Armour","cost":20,"detachmentId":"host-of-ascension","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Genestealer Cults"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"our-time-is-nigh-host-of-ascension-genestealer-cults","name":"Our Time is Nigh","cost":20,"detachmentId":"host-of-ascension","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Genestealer Cults"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"assassination-edict-host-of-ascension-genestealer-cults","name":"Assassination Edict","cost":15,"detachmentId":"host-of-ascension","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Genestealer Cults"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"coordinated-trap-host-of-ascension-genestealer-cults","name":"COORDINATED TRAP","cp":2,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"primed-and-readied-host-of-ascension-genestealer-cults","name":"PRIMED AND READIED","cp":2,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Genestealer Cults"],"text":""},{"id":"tunnel-crawlers-host-of-ascension-genestealer-cults","name":"TUNNEL CRAWLERS","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Genestealer Cults"],"text":""},{"id":"lying-in-wait-host-of-ascension-genestealer-cults","name":"LYING IN WAIT","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Battleline","Genestealer Cults"],"text":""},{"id":"return-to-the-shadows-host-of-ascension-genestealer-cults","name":"RETURN TO THE SHADOWS","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Genestealer Cults","Infantry"],"text":""},{"id":"a-deadly-snare-host-of-ascension-genestealer-cults","name":"A DEADLY SNARE","cp":1,"type":"strategic-ploy","phases":["charge"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Genestealer Cults","Infantry"],"text":""}]},{"id":"outlander-claw","name":"Outlander Claw","dp":2,"forceDispositions":["Reconnaissance"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"rapid-takeover-genestealer-cults","name":"Rapid Takeover","text":"","phases":["command"]}],"enhancements":[{"id":"serpentine-tactics-outlander-claw-genestealer-cults","name":"Serpentine Tactics","cost":10,"detachmentId":"outlander-claw","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Genestealer Cults","Mounted"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"cartographic-data-leech-outlander-claw-genestealer-cults","name":"Cartographic Data-leech","cost":10,"detachmentId":"outlander-claw","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Genestealer Cults"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"starfall-shells-outlander-claw-genestealer-cults","name":"Starfall Shells","cost":10,"detachmentId":"outlander-claw","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Genestealer Cults","Mounted"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"assault-commando-outlander-claw-genestealer-cults","name":"Assault Commando","cost":15,"detachmentId":"outlander-claw","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Genestealer Cults"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"along-shadowed-trails-outlander-claw-genestealer-cults","name":"ALONG SHADOWED TRAILS","cp":1,"type":"strategic-ploy","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"devoted-crew-outlander-claw-genestealer-cults","name":"DEVOTED CREW","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"close-range-shoot-out-outlander-claw-genestealer-cults","name":"CLOSE-RANGE SHOOT-OUT","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Genestealer Cults"],"text":""},{"id":"rapid-feint-outlander-claw-genestealer-cults","name":"RAPID FEINT","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"deft-manoeuvring-outlander-claw-genestealer-cults","name":"DEFT MANOEUVRING","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"encircling-the-prey-outlander-claw-genestealer-cults","name":"ENCIRCLING THE PREY","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Genestealer Cults"],"text":""}]},{"id":"purestrain-broodswarm","name":"Purestrain Broodswarm","dp":1,"forceDispositions":["Priority Assets"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"enemy-within-genestealer-cults","name":"Enemy Within","text":"","phases":[]}],"enhancements":[{"id":"mark-of-the-star-children-upgrade-purestrain-broodswarm-genestealer-cults","name":"Mark of the Star Children (Upgrade)","cost":30,"detachmentId":"purestrain-broodswarm","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["purestrain-genestealers",["Genestealer Cults"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"talons-of-the-sire-purestrain-broodswarm-genestealer-cults","name":"Talons of the Sire","cost":15,"detachmentId":"purestrain-broodswarm","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["patriarch",["Genestealer Cults"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"inhuman-reactions-purestrain-broodswarm-genestealer-cults","name":"Inhuman Reactions","cp":1,"type":null,"phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Purestrain Genestealers"],"text":""},{"id":"crawling-horror-purestrain-broodswarm-genestealer-cults","name":"Crawling Horror","cp":1,"type":null,"phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Purestrain Genestealers"],"text":""},{"id":"lurk-and-strike-purestrain-broodswarm-genestealer-cults","name":"Lurk and Strike","cp":1,"type":null,"phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Purestrain Genestealers"],"text":""}]},{"id":"xenocreed-congregation","name":"Xenocreed Congregation","dp":2,"forceDispositions":["Priority Assets"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"unquestioning-fanaticism-genestealer-cults","name":"Unquestioning Fanaticism","text":"","phases":["movement","charge"]}],"enhancements":[{"id":"gene-sires-reliquant-xenocreed-congregation-genestealer-cults","name":"Gene-sire\u2019s Reliquant","cost":5,"detachmentId":"xenocreed-congregation","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Primus"],["Magus"],["Acolyte Iconward"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"denunciator-of-tyrants-xenocreed-congregation-genestealer-cults","name":"Denunciator of Tyrants","cost":25,"detachmentId":"xenocreed-congregation","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Magus"],["Acolyte Iconward"],["Primus"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"deeds-that-speak-to-the-masses-xenocreed-congregation-genestealer-cults","name":"Deeds that Speak to the Masses","cost":25,"detachmentId":"xenocreed-congregation","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Primus"],["Magus"],["Acolyte Iconward"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"incendiary-inspiration-xenocreed-congregation-genestealer-cults","name":"Incendiary Inspiration","cost":15,"detachmentId":"xenocreed-congregation","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Primus"],["Acolyte Iconward"],["Magus"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"vengeance-for-the-martyr-xenocreed-congregation-genestealer-cults","name":"VENGEANCE FOR THE MARTYR!","cp":1,"type":"epic-deed","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Character","Genestealer Cults"],"text":""},{"id":"frenzied-devotion-xenocreed-congregation-genestealer-cults","name":"FRENZIED DEVOTION","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"tireless-fervour-xenocreed-congregation-genestealer-cults","name":"TIRELESS FERVOUR","cp":1,"type":"strategic-ploy","phases":["charge"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"transcendent-celerity-xenocreed-congregation-genestealer-cults","name":"TRANSCENDENT CELERITY","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"the-downtrodden-rise-xenocreed-congregation-genestealer-cults","name":"THE DOWNTRODDEN RISE","cp":2,"type":"strategic-ploy","phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"the-path-of-anguish-xenocreed-congregation-genestealer-cults","name":"THE PATH OF ANGUISH","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"xenocult-masses","name":"Xenocult Masses","dp":1,"forceDispositions":["Reconnaissance"],"tags":["hosts"],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"hordes-of-the-faithful-genestealer-cults","name":"Hordes of the Faithful","text":"","phases":[]}],"enhancements":[{"id":"inspired-to-greatness-xenocult-masses-genestealer-cults","name":"Inspired to Greatness","cost":15,"detachmentId":"xenocult-masses","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["magus",["Genestealer Cults"]],["primus",["Genestealer Cults"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"devious-disguises-upgrade-xenocult-masses-genestealer-cults","name":"Devious Disguises (Upgrade)","cost":15,"detachmentId":"xenocult-masses","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["neophyte-hybrids",["Genestealer Cults"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"slunk-from-the-underbelly-xenocult-masses-genestealer-cults","name":"Slunk From the Underbelly","cp":1,"type":null,"phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Neophyte Hybrids"],"text":""},{"id":"eyes-of-the-cult-xenocult-masses-genestealer-cults","name":"Eyes of the Cult","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"fanatical-hail-xenocult-masses-genestealer-cults","name":"Fanatical Hail","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Neophyte Hybrids"],"text":""}]}]});
+// Generated by tools/build-data.mjs from @alpaca-software/40kdc-data@1.5.5. Do not edit by hand.
+// Compact tuples:
+//   points:           [models, modelsMax|null, cost, firstCopy|null, lastCopy|null]
+//   detachmentPoints: [detachmentId, models, modelsMax|null, cost, firstCopy|null, lastCopy|null]
+//   wargearCosts:     [itemId, cost per copy]
+//   loadout items:    [itemId, count]; limit points: [fromModels, maxChoices, maxPerChoice|null]; caps: [itemId, max]
+//   sizes[].splits[]: rows = models per loadout row; loadout.rows[r][m] = { mode, picks: [slot][pick] = choice index }
+
+FACTION_LIBRARY.register({
+  id: "genestealer-cults",
+  name: "Genestealer Cults",
+  parentId: null,
+  keywords: ["Genestealer Cults"],
+  alliance: "Xenos",
+  armyRules: [
+    {
+      id: "cult-ambush-genestealer-cults",
+      name: "Cult Ambush",
+      sections: [],
+      phases: [],
+      text: "If your Army Faction is GENESTEALER CULTS, you gain 6/10/14 Resurgence points (Incursion/Strike Force/Onslaught).\nEach time a friendly unit is destroyed, if every model in that unit (excluding CHARACTER models) has the Cult Ambush ability, you can use this ability:\n  - Spend the Resurgence points the cost table gives for the datasheet and Starting Strength of that unit (Aberrants: 4 for 5 models, 8 for 10 models; Acolyte Hybrids with Autopistols, Acolyte Hybrids with Hand Flamers or Hybrid Metamorphs: 2 for 5 models, 4 for 10 models; Atalan Jackals: 2 for 5 models, 6 for 10 models; Neophyte Hybrids: 3 for 10 models, 6 for 20 models; Purestrain Genestealers: 2 for 5 models, 6 for 10 models).\n  - Add a new unit identical to that unit (excluding CHARACTER models) to your army in Cult Ambush, at its Starting Strength and with all of its wounds remaining, with its [ONE SHOT] weapons counted as not having been shot.\n  - Place a cult ambush marker (32mm) more than 9\" horizontally away from all enemy units.\nIf your Army Faction is GENESTEALER CULTS:\n  - Friendly units that are in Cult Ambush cannot be targeted with the Rapid Ingress Stratagem.\n  - Friendly units that are in Cult Ambush are not destroyed for still being in Strategic Reserves at the end of the third battle round.\nEach time an enemy model (excluding AIRCRAFT models) ends a move, if your Army Faction is GENESTEALER CULTS, while the triggering model is within 8\" of a cult ambush marker, remove that cult ambush marker from the battlefield.\nAt the end of your opponent's Movement phase, you can use this ability: if your Army Faction is GENESTEALER CULTS, select any number of friendly units that are in Cult Ambush (at most the number of your cult ambush markers on the battlefield); those units can make an Ingress move; those units can be set up on the battlefield using a Cult Ambush marker, wholly within 3\" of that marker, even in the first battle round.",
+      generated: true,
+      quality: null
+    }
+  ],
+  keywordLimits: [{ keywords: ["Patriarch"], max: 1, mode: "units", exempt: [] }],
+  choiceGroups: [],
+  units: [
+    {
+      id: "aberrants",
+      name: "Aberrants",
+      aliases: [],
+      bsdata: ["f51d-bc51-f301-9dee"],
+      itemRefs: { "bc32-897c-b823-1667": "aberrant-weapons" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Great Devourer", "Aberrants"],
+      factionKeywords: ["Genestealer Cults"],
+      owned: ["Infantry", "Great Devourer", "Aberrants", "Genestealer Cults"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 140, 1, 2], [6, 10, 280, 1, 2], [5, null, 150, 3, null], [6, 10, 290, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["hulking-bodyguards-genestealer-cults", "deep-strike", "feel-no-pain", "cult-ambush-genestealer-cults"],
+      profiles: [{ name: "Aberrant", stats: { M: "6\"", T: "6", SV: "5+", W: "3", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "aberrant-weapons",
+          name: "Aberrant weapons",
+          type: "melee",
+          profiles: [{ name: "Aberrant weapons", range: "Melee", a: "3", skill: "3+", s: "7", ap: "-2", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "hulking-bodyguards-genestealer-cults",
+          name: "Hulking Bodyguards",
+          label: "Hulking Bodyguards",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this unit is being led by a CHARACTER model, when the attack's S is more than the target's T, subtract 1 from the attacking unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 5+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "cult-ambush-genestealer-cults",
+          name: "Cult Ambush",
+          label: "Cult Ambush",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Aberrant Hypermorph",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Aberrant",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "aberrant-weapons": "Aberrant weapons" },
+      loadout: {
+        rows: [
+          {
+            name: "Aberrant Hypermorph",
+            label: "Aberrant Hypermorph",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["aberrant-weapons", 1]]] }],
+            alternate: [],
+            template: [["aberrant-weapons", 1]],
+            bare: 0,
+            caps: [["aberrant-weapons", 1]],
+            individual: false
+          },
+          {
+            name: "Aberrant",
+            label: "Aberrant",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["aberrant-weapons", 1]]] }],
+            alternate: [],
+            template: [["aberrant-weapons", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "abominant",
+      name: "Abominant",
+      aliases: [],
+      bsdata: ["97b1-4873-9fcb-5cb8"],
+      itemRefs: { "71f0-2cb-e23c-c022": "power-sledgehammer" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Great Devourer", "Abominant"],
+      factionKeywords: ["Genestealer Cults"],
+      owned: ["Infantry", "Character", "Great Devourer", "Abominant", "Genestealer Cults"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 85, 1, 2], [1, null, 95, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["feel-no-pain", "leader", "regenerating-gene-mass-genestealer-cults", "the-chosen-one-genestealer-cults", "deep-strike"],
+      profiles: [{ name: "Abominant", stats: { M: "6\"", T: "6", SV: "5+", W: "5", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "power-sledgehammer",
+          name: "Power sledgehammer",
+          type: "melee",
+          profiles: [{ name: "Power sledgehammer", range: "Melee", a: "4", skill: "3+", s: "12", ap: "-2", d: "D6+1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 5+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "regenerating-gene-mass-genestealer-cults",
+          name: "Regenerating Gene-mass",
+          label: "Regenerating Gene-mass",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "At the end of each phase, if this model was destroyed this phase (one or more times), the first time this battle per model, roll one D6: on a 2+, this model can be set up on the battlefield as close as possible to where it was destroyed and not within Engagement Range of any enemy units, with its full wounds remaining.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "the-chosen-one-genestealer-cults",
+          name: "The Chosen One",
+          label: "The Chosen One",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "When a model in this unit is destroyed, while this model is leading a unit, while making melee attacks, unless the triggering unit has fought this phase, roll one D6. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Abominant",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "power-sledgehammer": "Power sledgehammer" },
+      loadout: {
+        rows: [
+          {
+            name: "Abominant",
+            label: "Abominant",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["power-sledgehammer", 1]]] }],
+            alternate: [],
+            template: [["power-sledgehammer", 1]],
+            bare: 0,
+            caps: [["power-sledgehammer", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["aberrants"], groups: [] }
+    },
+    {
+      id: "achilles-ridgerunners",
+      name: "Achilles Ridgerunners",
+      aliases: [],
+      bsdata: ["cf71-a12a-2730-c40b"],
+      itemRefs: {
+        "4dfd-1554-a484-439d": "achilles-missile-launcher",
+        "75c9-67d6-fa86-7854": "armoured-hull-achilles-ridgerunners",
+        "fef0-fb67-5285-7552": "heavy-mining-laser",
+        "1f1a-1975-8221-4f33": "heavy-mortar",
+        "1d2a-dcb9-d666-68ec": "twin-heavy-stubber"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Great Devourer", "Achilles Ridgerunners"],
+      factionKeywords: ["Genestealer Cults"],
+      owned: ["Vehicle", "Great Devourer", "Achilles Ridgerunners", "Genestealer Cults"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 95, 1, 2], [2, null, 160, 1, 2], [1, null, 105, 3, null], [2, null, 170, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [["heavy-mining-laser", 10]],
+      abilityIds: [
+        "crossfire-genestealer-cults",
+        "deadly-demise",
+        "flare-launcher-genestealer-cults",
+        "spotter-genestealer-cults",
+        "survey-augur-genestealer-cults",
+        "scouts"
+      ],
+      profiles: [{ name: "Achilles Ridgerunners", stats: { M: "12\"", T: "7", SV: "3+", W: "8", LD: "7+", OC: "3", INV: "-" }, notes: "" }],
+      base: "120 x 92mm",
+      weapons: [
+        {
+          id: "achilles-missile-launcher",
+          name: "Achilles missile launcher",
+          type: "ranged",
+          profiles: [{ name: "Achilles missile launcher", range: "36\"", a: "3", skill: "4+", s: "9", ap: "-2", d: "3", abilities: [] }]
+        },
+        {
+          id: "armoured-hull-achilles-ridgerunners",
+          name: "Armoured hull",
+          type: "melee",
+          profiles: [{ name: "Armoured hull", range: "Melee", a: "3", skill: "4+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "heavy-mining-laser",
+          name: "Heavy mining laser",
+          type: "ranged",
+          profiles: [
+            { name: "Heavy mining laser", range: "36\"", a: "D3", skill: "4+", s: "12", ap: "-3", d: "D6+1", abilities: ["Blast"] }
+          ]
+        },
+        {
+          id: "heavy-mortar",
+          name: "Heavy mortar",
+          type: "ranged",
+          profiles: [
+            { name: "Heavy mortar", range: "48\"", a: "D6+3", skill: "4+", s: "6", ap: "0", d: "1", abilities: ["Blast", "Indirect Fire"] }
+          ]
+        },
+        {
+          id: "twin-heavy-stubber",
+          name: "Twin heavy stubber",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin heavy stubber",
+              range: "36\"",
+              a: "3",
+              skill: "4+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Rapid Fire 3", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "crossfire-genestealer-cults",
+          name: "Crossfire",
+          label: "Crossfire",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "After this unit resolves its attacks, once per turn per unit, during your Shooting phase, until the end of the turn:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence (your Crossfire Target). Until the end of the turn, each time a friendly unit makes an attack against it, improve the Armour Penetration characteristic of that attack by 1 if it is made by a friendly GENESTEALER CULTS unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 1",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "flare-launcher-genestealer-cults",
+          name: "Flare launcher",
+          label: "Flare launcher",
+          kind: "unit",
+          wargear: "flare-launcher",
+          phases: ["command"],
+          text: "You can use this ability: This unit gains the SMOKE keyword.\nThe Smokescreen Stratagem that targets this unit costs 0 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "spotter-genestealer-cults",
+          name: "Spotter",
+          label: "Spotter",
+          kind: "unit",
+          wargear: "spotter",
+          phases: ["shooting"],
+          text: "Set the Ballistic Skill characteristic of ranged weapons equipped by this model to 3+.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "survey-augur-genestealer-cults",
+          name: "Survey Augur",
+          label: "Survey Augur",
+          kind: "unit",
+          wargear: "survey-augur",
+          phases: ["shooting", "fight"],
+          text: "After this unit resolves its attacks:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence (your Survey Augur Target). Until the end of the phase, each time a friendly unit makes an attack against it, friendly GENESTEALER CULTS models' weapons gain [IGNORES COVER].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 9\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Achilles Ridgerunner",
+          min: 1,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "achilles-missile-launcher": "Achilles missile launcher",
+        "armoured-hull-achilles-ridgerunners": "Armoured hull",
+        "heavy-mining-laser": "Heavy mining laser",
+        "heavy-mortar": "Heavy mortar",
+        "twin-heavy-stubber": "Twin heavy stubber",
+        "flare-launcher": "Flare launcher",
+        spotter: "Spotter",
+        "survey-augur": "Survey augur"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Achilles Ridgerunner",
+            label: "Achilles Ridgerunner",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["achilles-missile-launcher", 1]], [["heavy-mining-laser", 1]], [["heavy-mortar", 1]]]
+              },
+              { picks: 1, repeats: false, choices: [[["armoured-hull-achilles-ridgerunners", 1], ["twin-heavy-stubber", 1]]] },
+              { picks: 1, repeats: false, choices: [[["flare-launcher", 1]], [["spotter", 1]], [["survey-augur", 1]]] }
+            ],
+            alternate: [],
+            template: [
+              ["armoured-hull-achilles-ridgerunners", 1],
+              ["flare-launcher", 1],
+              ["heavy-mining-laser", 1],
+              ["twin-heavy-stubber", 1]
+            ],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        { models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1], [0], [0]] }]], unit: [] } }] },
+        {
+          models: 2,
+          splits: [
+            {
+              rows: [2],
+              loadout: { rows: [[{ mode: "regular", picks: [[1], [0], [0]] }, { mode: "regular", picks: [[1], [0], [0]] }]], unit: [] }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "acolyte-hybrids-with-autopistols",
+      name: "Acolyte Hybrids with Autopistols",
+      aliases: [],
+      bsdata: ["04cc-6196-1755-ad58"],
+      itemRefs: {
+        "c213-e6c4-7183-4041": "autopistol",
+        "661-4ada-993b-de26": "cult-claws-and-knife",
+        "75e3-460c-9cbb-6e4c": "heavy-mining-tool"
+      },
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Battleline", "Grenades", "Great Devourer", "Acolyte Hybrids", "Acolyte Hybrids with Autopistols"],
+      factionKeywords: ["Genestealer Cults"],
+      owned: [
+        "Infantry",
+        "Battleline",
+        "Grenades",
+        "Great Devourer",
+        "Acolyte Hybrids",
+        "Acolyte Hybrids with Autopistols",
+        "Genestealer Cults"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 65, null, null], [6, 10, 120, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["claimed-for-the-cult-genestealer-cults", "deep-strike", "cult-icon-genestealer-cults", "cult-ambush-genestealer-cults"],
+      profiles: [{ name: "Acolyte Hybrid", stats: { M: "6\"", T: "4", SV: "5+", W: "1", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "autopistol",
+          name: "Autopistol",
+          type: "ranged",
+          profiles: [{ name: "Autopistol", range: "12\"", a: "1", skill: "4+", s: "3", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "cult-claws-and-knife",
+          name: "Cult claws and knife",
+          type: "melee",
+          profiles: [{ name: "Cult claws and knife", range: "Melee", a: "3", skill: "3+", s: "4", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "heavy-mining-tool",
+          name: "Heavy mining tool",
+          type: "melee",
+          profiles: [
+            { name: "Heavy mining tool", range: "Melee", a: "2", skill: "3+", s: "5", ap: "-2", d: "3", abilities: ["Anti-Vehicle 4+"] }
+          ]
+        },
+        {
+          id: "leaders-cult-weapons",
+          name: "Leader\u2019s cult weapons",
+          type: "melee",
+          profiles: [{ name: "Leader\u2019s cult weapons", range: "Melee", a: "5", skill: "3+", s: "5", ap: "-2", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "claimed-for-the-cult-genestealer-cults",
+          name: "Claimed for the Cult",
+          label: "Claimed for the Cult",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "At the start of your Command phase, you gain 1 CP.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "cult-icon-genestealer-cults",
+          name: "Cult Icon",
+          label: "Cult Icon",
+          kind: "unit",
+          wargear: "cult-icon",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "cult-ambush-genestealer-cults",
+          name: "Cult Ambush",
+          label: "Cult Ambush",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Acolyte Leader",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Acolyte Hybrid",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        autopistol: "Autopistol",
+        "cult-claws-and-knife": "Cult claws and knife",
+        "heavy-mining-tool": "Heavy mining tool",
+        "leaders-cult-weapons": "Leader\u2019s cult weapons",
+        "cult-icon": "Cult icon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Acolyte Leader",
+            label: "Acolyte Leader",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["autopistol", 1], ["cult-claws-and-knife", 1]], [["autopistol", 1], ["leaders-cult-weapons", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["autopistol", 1], ["cult-claws-and-knife", 1]],
+            bare: 0,
+            caps: [["autopistol", 1], ["cult-claws-and-knife", 1], ["leaders-cult-weapons", 1]],
+            individual: false
+          },
+          {
+            name: "Acolyte Hybrid",
+            label: "Acolyte Hybrid",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["autopistol", 1], ["cult-claws-and-knife", 1]],
+                  [["cult-claws-and-knife", 1], ["cult-icon", 1]],
+                  [["heavy-mining-tool", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["autopistol", 1], ["cult-claws-and-knife", 1]],
+            bare: 0,
+            caps: [["cult-icon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: "Acolyte Hybrid", points: [[0, 1, null]], choices: [[["cult-icon", 1]]] },
+          { row: "Acolyte Hybrid", points: [[0, 3, null], [10, 6, null]], choices: [[["heavy-mining-tool", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "acolyte-hybrids-with-hand-flamers",
+      name: "Acolyte Hybrids with Hand Flamers",
+      aliases: [],
+      bsdata: ["a197-f6c3-5d4a-5326"],
+      itemRefs: { "661-4ada-993b-de26": "cult-claws-and-knife", "2847-d130-817-7064": "hand-flamer" },
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Battleline", "Grenades", "Great Devourer", "Acolyte Hybrids", "Acolyte Hybrids with Hand Flamers"],
+      factionKeywords: ["Genestealer Cults"],
+      owned: [
+        "Infantry",
+        "Battleline",
+        "Grenades",
+        "Great Devourer",
+        "Acolyte Hybrids",
+        "Acolyte Hybrids with Hand Flamers",
+        "Genestealer Cults"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 75, null, null], [6, 10, 140, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "industrialised-destruction-genestealer-cults",
+        "deep-strike",
+        "cult-icon-genestealer-cults",
+        "cult-ambush-genestealer-cults"
+      ],
+      profiles: [{ name: "Acolyte Hybrid", stats: { M: "6\"", T: "4", SV: "5+", W: "1", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "cult-claws-and-knife",
+          name: "Cult claws and knife",
+          type: "melee",
+          profiles: [{ name: "Cult claws and knife", range: "Melee", a: "3", skill: "3+", s: "4", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "demolition-charges-acolyte-hybrids-with-hand-flamers",
+          name: "Demolition charges",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Demolition charges",
+              range: "8\"",
+              a: "D6",
+              skill: "5+",
+              s: "9",
+              ap: "-2",
+              d: "2",
+              abilities: ["Assault", "Blast", "Hazardous", "One Shot"]
+            }
+          ]
+        },
+        {
+          id: "hand-flamer",
+          name: "Hand flamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Hand flamer",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "3",
+              ap: "0",
+              d: "1",
+              abilities: ["Ignores Cover", "Pistol", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "leaders-cult-weapons",
+          name: "Leader\u2019s cult weapons",
+          type: "melee",
+          profiles: [{ name: "Leader\u2019s cult weapons", range: "Melee", a: "5", skill: "3+", s: "5", ap: "-2", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "industrialised-destruction-genestealer-cults",
+          name: "Industrialised Destruction",
+          label: "Industrialised Destruction",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "You can re-roll Wound rolls of 1.\nWhile the target is within range of an objective marker, you can re-roll Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "cult-icon-genestealer-cults",
+          name: "Cult Icon",
+          label: "Cult Icon",
+          kind: "unit",
+          wargear: "cult-icon",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "cult-ambush-genestealer-cults",
+          name: "Cult Ambush",
+          label: "Cult Ambush",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Acolyte Leader",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Acolyte Hybrid",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "cult-claws-and-knife": "Cult claws and knife",
+        "demolition-charges-acolyte-hybrids-with-hand-flamers": "Demolition charges",
+        "hand-flamer": "Hand flamer",
+        "leaders-cult-weapons": "Leader\u2019s cult weapons",
+        "cult-icon": "Cult icon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Acolyte Leader",
+            label: "Acolyte Leader",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["cult-claws-and-knife", 1], ["hand-flamer", 1]], [["hand-flamer", 1], ["leaders-cult-weapons", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["cult-claws-and-knife", 1], ["hand-flamer", 1]],
+            bare: 0,
+            caps: [["cult-claws-and-knife", 1], ["hand-flamer", 1], ["leaders-cult-weapons", 1]],
+            individual: false
+          },
+          {
+            name: "Acolyte Hybrid",
+            label: "Acolyte Hybrid",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["cult-claws-and-knife", 1], ["cult-icon", 1]],
+                  [["cult-claws-and-knife", 1], ["demolition-charges-acolyte-hybrids-with-hand-flamers", 1]],
+                  [["cult-claws-and-knife", 1], ["hand-flamer", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["cult-claws-and-knife", 1], ["hand-flamer", 1]],
+            bare: 0,
+            caps: [["cult-icon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: null, points: [[0, 2, null], [10, 4, null]], choices: [[["demolition-charges-acolyte-hybrids-with-hand-flamers", 1]]] },
+          { row: "Acolyte Hybrid", points: [[0, 1, null]], choices: [[["cult-icon", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "acolyte-iconward",
+      name: "Acolyte Iconward",
+      aliases: [],
+      bsdata: ["e367-b2cb-d22a-b17c"],
+      itemRefs: { "ffd4-af63-eb03-4bb5": "autopistol-acolyte-iconward", "f435-efc3-2e04-3b25": "cult-claws" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Grenades", "Great Devourer", "Acolyte Iconward"],
+      factionKeywords: ["Genestealer Cults"],
+      owned: ["Infantry", "Character", "Grenades", "Great Devourer", "Acolyte Iconward", "Genestealer Cults"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 50, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["leader", "nexus-of-devotion-genestealer-cults", "scouts", "summon-the-cult-genestealer-cults", "deep-strike"],
+      profiles: [{ name: "Acolyte Iconward", stats: { M: "6\"", T: "4", SV: "5+", W: "3", LD: "6+", OC: "1", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "autopistol-acolyte-iconward",
+          name: "Autopistol",
+          type: "ranged",
+          profiles: [{ name: "Autopistol", range: "12\"", a: "1", skill: "3+", s: "3", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "cult-claws",
+          name: "Cult claws",
+          type: "melee",
+          profiles: [{ name: "Cult claws", range: "Melee", a: "4", skill: "3+", s: "4", ap: "-1", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "nexus-of-devotion-genestealer-cults",
+          name: "Nexus of Devotion",
+          label: "Nexus of Devotion",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is leading a unit:\n  - Unless this unit has the HYBRID METAMORPHS keyword, this unit has Feel No Pain 5+.\n  - If this unit has the HYBRID METAMORPHS keyword, this unit has Feel No Pain 4+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 6\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "summon-the-cult-genestealer-cults",
+          name: "Summon the Cult",
+          label: "Summon the Cult",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Move the cult ambush marker up to 12\".",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Acolyte Iconward",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "autopistol-acolyte-iconward": "Autopistol", "cult-claws": "Cult claws" },
+      loadout: {
+        rows: [
+          {
+            name: "Acolyte Iconward",
+            label: "Acolyte Iconward",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["autopistol-acolyte-iconward", 1], ["cult-claws", 1]]] }],
+            alternate: [],
+            template: [["autopistol-acolyte-iconward", 1], ["cult-claws", 1]],
+            bare: 0,
+            caps: [["autopistol-acolyte-iconward", 1], ["cult-claws", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: ["acolyte-hybrids-with-autopistols", "acolyte-hybrids-with-hand-flamers", "hybrid-metamorphs", "neophyte-hybrids"],
+        groups: []
+      }
+    },
+    {
+      id: "atalan-jackals",
+      name: "Atalan Jackals",
+      aliases: [],
+      bsdata: ["3a81-2b84-bf4c-4f85"],
+      itemRefs: {
+        "726f-abd3-9be7-f1d5": "atalan-incinerator",
+        "595a-e1c5-7280-6da3": "atalan-power-weapon",
+        "17cd-6ea6-d3e9-c53c": "atalan-small-arms",
+        "431d-a26e-89f8-bf06": "close-combat-weapon",
+        "dba3-6506-4103-2088": "grenade-launcher",
+        "5525-eb42-8592-a13a": "heavy-stubber",
+        "17f0-d036-dc8d-3399": "mining-laser"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Grenades", "Great Devourer", "Atalan Jackals"],
+      factionKeywords: ["Genestealer Cults"],
+      owned: ["Mounted", "Grenades", "Great Devourer", "Atalan Jackals", "Genestealer Cults"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [
+        [5, null, 85, 1, 2],
+        [6, 9, 150, 1, 2],
+        [10, null, 150, 1, 2],
+        [5, null, 95, 3, null],
+        [6, 9, 160, 3, null],
+        [10, null, 160, 3, null]
+      ],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "demolition-run-genestealer-cults",
+        "outrider-gangs-genestealer-cults",
+        "scouts",
+        "stealth",
+        "cult-ambush-genestealer-cults"
+      ],
+      profiles: [
+        { name: "Atalan Jackal", stats: { M: "12\"", T: "4", SV: "5+", W: "2", LD: "7+", OC: "1", INV: "-" }, notes: "" },
+        { name: "Atalan Wolfquad", stats: { M: "12\"", T: "4", SV: "5+", W: "4", LD: "7+", OC: "1", INV: "-" }, notes: "" }
+      ],
+      base: "60 x 35.5mm",
+      weapons: [
+        {
+          id: "atalan-incinerator",
+          name: "Atalan incinerator",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Atalan incinerator",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "atalan-power-weapon",
+          name: "Atalan power weapon",
+          type: "melee",
+          profiles: [{ name: "Atalan power weapon", range: "Melee", a: "2", skill: "4+", s: "4", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "atalan-small-arms",
+          name: "Atalan small arms",
+          type: "ranged",
+          profiles: [{ name: "Atalan small arms", range: "12\"", a: "2", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "close-combat-weapon",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "4+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "grenade-launcher",
+          name: "Grenade launcher",
+          type: "ranged",
+          profiles: [
+            { name: "Krak", range: "24\"", a: "1", skill: "4+", s: "9", ap: "-2", d: "D3", abilities: [] },
+            { name: "Frag", range: "24\"", a: "D3", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Blast"] }
+          ]
+        },
+        {
+          id: "heavy-stubber",
+          name: "Heavy stubber",
+          type: "ranged",
+          profiles: [
+            { name: "Heavy stubber", range: "36\"", a: "3", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Assault", "Rapid Fire 3"] }
+          ]
+        },
+        {
+          id: "mining-laser",
+          name: "Mining laser",
+          type: "ranged",
+          profiles: [{ name: "Mining laser", range: "24\"", a: "1", skill: "4+", s: "12", ap: "-3", d: "D6+1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "demolition-run-genestealer-cults",
+          name: "Demolition Run",
+          label: "Demolition Run",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "When this unit ends a Normal, Advance or Fall Back move, you can use this ability, once per turn per unit, during your Movement phase:\n  - Select one enemy unit that is within 6\" of this unit and visible to this unit. Roll one D6 for each friendly ATALAN JACKALS model in this unit: for each 4+, that unit suffers 1 mortal wound, to a maximum of 6 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "outrider-gangs-genestealer-cults",
+          name: "Outrider Gangs",
+          label: "Outrider Gangs",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this unit arrives from Strategic Reserves, while this unit is in contact with a cult ambush marker, for the rest of the battle:\n  - This model can be removed from the battlefield and set up again.\n  - Spend 1 Cult Ambush marker.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 9\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "cult-ambush-genestealer-cults",
+          name: "Cult Ambush",
+          label: "Cult Ambush",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Atalan Jackal",
+          min: 4,
+          max: 8,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Atalan Wolfquad",
+          min: 1,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "atalan-incinerator": "Atalan incinerator",
+        "atalan-power-weapon": "Atalan power weapon",
+        "atalan-small-arms": "Atalan small arms",
+        "close-combat-weapon": "Close combat weapon",
+        "grenade-launcher": "Grenade launcher",
+        "heavy-stubber": "Heavy stubber",
+        "mining-laser": "Mining laser"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Atalan Jackal",
+            label: "Atalan Jackal",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["atalan-power-weapon", 1]], [["close-combat-weapon", 1]]] },
+              { picks: 1, repeats: false, choices: [[["atalan-small-arms", 1]], [["grenade-launcher", 1]]] }
+            ],
+            alternate: [],
+            template: [["atalan-small-arms", 1], ["close-combat-weapon", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          },
+          {
+            name: "Atalan Wolfquad",
+            label: "Atalan Wolfquad",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["atalan-incinerator", 1]], [["heavy-stubber", 1]], [["mining-laser", 1]]] },
+              { picks: 1, repeats: false, choices: [[["atalan-small-arms", 1], ["close-combat-weapon", 1]]] }
+            ],
+            alternate: [],
+            template: [["atalan-small-arms", 1], ["close-combat-weapon", 1], ["heavy-stubber", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: "Atalan Jackal", points: [[0, 1, null], [8, 2, null]], choices: [[["grenade-launcher", 1]]] },
+          { row: "Atalan Jackal", points: [[0, 2, null], [8, 4, null]], choices: [[["atalan-power-weapon", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [4, 1],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] }
+                  ],
+                  [{ mode: "regular", picks: [[1], [0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [5, 1],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] }
+                  ],
+                  [{ mode: "regular", picks: [[1], [0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [6, 1],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] }
+                  ],
+                  [{ mode: "regular", picks: [[1], [0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [7, 1],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] }
+                  ],
+                  [{ mode: "regular", picks: [[1], [0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [8, 1],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] }
+                  ],
+                  [{ mode: "regular", picks: [[1], [0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [8, 2],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] }
+                  ],
+                  [{ mode: "regular", picks: [[1], [0]] }, { mode: "regular", picks: [[1], [0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "benefictus",
+      name: "Benefictus",
+      aliases: [],
+      bsdata: ["908a-9fd8-2270-8dbd"],
+      itemRefs: { "99d7-a560-c622-46b0": "close-combat-weapon-benefictus", "425d-10f4-8799-2b1c": "psionic-cascade" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Psyker", "Great Devourer", "Benefictus"],
+      factionKeywords: ["Genestealer Cults"],
+      owned: ["Infantry", "Character", "Psyker", "Great Devourer", "Benefictus", "Genestealer Cults"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 75, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["bio-horror-disruption-genestealer-cults", "leader", "psionic-shield-genestealer-cults", "deep-strike"],
+      profiles: [{ name: "Benefictus", stats: { M: "6\"", T: "3", SV: "5+", W: "3", LD: "7+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "close-combat-weapon-benefictus",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "3+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "psionic-cascade",
+          name: "Psionic Cascade",
+          type: "ranged",
+          profiles: [
+            { name: "Witchfire", range: "18\"", a: "1", skill: "3+", s: "12", ap: "-3", d: "D6+1", abilities: ["Ignores Cover", "Psychic"] },
+            {
+              name: "Focused witchfire",
+              range: "18\"",
+              a: "2",
+              skill: "3+",
+              s: "12",
+              ap: "-3",
+              d: "D6+1",
+              abilities: ["Hazardous", "Ignores Cover", "Psychic"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "bio-horror-disruption-genestealer-cults",
+          name: "Bio\u2010horror Disruption (Psychic)",
+          label: "Bio\u2010horror Disruption (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While this model is leading a unit, ranged weapons equipped by models in this unit gain [LETHAL HITS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "psionic-shield-genestealer-cults",
+          name: "Psionic Shield (Psychic)",
+          label: "Psionic Shield (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "At the start of each phase, you can use this ability, once per battle per unit, until the end of the phase, this model has a 4+ invulnerable save.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Benefictus",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "close-combat-weapon-benefictus": "Close combat weapon", "psionic-cascade": "Psionic Cascade" },
+      loadout: {
+        rows: [
+          {
+            name: "Benefictus",
+            label: "Benefictus",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["close-combat-weapon-benefictus", 1], ["psionic-cascade", 1]]] }],
+            alternate: [],
+            template: [],
+            bare: 0,
+            caps: [["close-combat-weapon-benefictus", 1], ["psionic-cascade", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: ["acolyte-hybrids-with-autopistols", "acolyte-hybrids-with-hand-flamers", "hybrid-metamorphs", "neophyte-hybrids"],
+        groups: []
+      }
+    },
+    {
+      id: "biophagus",
+      name: "Biophagus",
+      aliases: [],
+      bsdata: ["725f-8a41-dc78-52f5"],
+      itemRefs: {
+        "ffd4-af63-eb03-4bb5": "autopistol-biophagus",
+        "69c1-e060-aad6-b16f": "chemical-vials",
+        "8ad6-a883-ef50-724d": "injector-goad"
+      },
+      role: "character",
+      attachmentRole: "support",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Great Devourer", "Biophagus"],
+      factionKeywords: ["Genestealer Cults"],
+      owned: ["Infantry", "Character", "Great Devourer", "Biophagus", "Genestealer Cults"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 50, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "alchemicus-familiar-genestealer-cults",
+        "biological-warfare-genestealer-cults",
+        "twisted-science-genestealer-cults",
+        "deep-strike",
+        "support"
+      ],
+      profiles: [{ name: "Biophagus", stats: { M: "6\"", T: "3", SV: "5+", W: "3", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "25mm",
+      weapons: [
+        {
+          id: "autopistol-biophagus",
+          name: "Autopistol",
+          type: "ranged",
+          profiles: [{ name: "Autopistol", range: "12\"", a: "1", skill: "3+", s: "3", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "chemical-vials",
+          name: "Chemical vials",
+          type: "ranged",
+          profiles: [
+            { name: "Chemical vials", range: "6\"", a: "1", skill: "3+", s: "1", ap: "-1", d: "2", abilities: ["Anti-Infantry 2+"] }
+          ]
+        },
+        {
+          id: "injector-goad",
+          name: "Injector goad",
+          type: "melee",
+          profiles: [
+            { name: "Injector goad", range: "Melee", a: "1", skill: "3+", s: "2", ap: "0", d: "D3", abilities: ["Anti-Infantry 2+"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "alchemicus-familiar-genestealer-cults",
+          name: "Alchemicus Familiar",
+          label: "Alchemicus Familiar",
+          kind: "unit",
+          wargear: "alchemicus-familiar",
+          phases: ["shooting", "fight"],
+          text: "When this unit is selected to fight, you can use this ability, once per battle per unit, against INFANTRY targets, until the end of the phase, add 1 to this unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "biological-warfare-genestealer-cults",
+          name: "Biological Warfare",
+          label: "Biological Warfare",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "When this unit is selected to fight, you can use this ability, once per battle per unit, until the end of the phase:\n  - Add 3 to the Attacks characteristic of melee injector goad weapons equipped by this model.\n  - Add 3 to the Damage characteristic of melee injector goad weapons equipped by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "twisted-science-genestealer-cults",
+          name: "Twisted Science",
+          label: "Twisted Science",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While this model is leading a unit, melee weapons equipped by models in this unit gain [LETHAL HITS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "support",
+          name: "Support",
+          label: "Support",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Biophagus",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "autopistol-biophagus": "Autopistol",
+        "chemical-vials": "Chemical vials",
+        "injector-goad": "Injector goad",
+        "alchemicus-familiar": "Alchemicus Familiar"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Biophagus",
+            label: "Biophagus",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["alchemicus-familiar", 1], ["autopistol-biophagus", 1], ["chemical-vials", 1], ["injector-goad", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["alchemicus-familiar", 1], ["autopistol-biophagus", 1], ["chemical-vials", 1], ["injector-goad", 1]],
+            bare: 0,
+            caps: [["alchemicus-familiar", 1], ["autopistol-biophagus", 1], ["chemical-vials", 1], ["injector-goad", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: ["aberrants", "acolyte-hybrids-with-autopistols", "acolyte-hybrids-with-hand-flamers", "hybrid-metamorphs", "neophyte-hybrids"],
+        groups: []
+      }
+    },
+    {
+      id: "clamavus",
+      name: "Clamavus",
+      aliases: [],
+      bsdata: ["5543-973a-cd2e-c941"],
+      itemRefs: { "ffd4-af63-eb03-4bb5": "autopistol-clamavus", "99d7-a560-c622-46b0": "close-combat-weapon-clamavus" },
+      role: "character",
+      attachmentRole: "support",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Great Devourer", "Clamavus"],
+      factionKeywords: ["Genestealer Cults"],
+      owned: ["Infantry", "Character", "Great Devourer", "Clamavus", "Genestealer Cults"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 50, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["scrambler-array-genestealer-cults", "voice-of-new-truths-genestealer-cults", "deep-strike", "support"],
+      profiles: [{ name: "Clamavus", stats: { M: "6\"", T: "3", SV: "5+", W: "3", LD: "6+", OC: "1", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "autopistol-clamavus",
+          name: "Autopistol",
+          type: "ranged",
+          profiles: [{ name: "Autopistol", range: "12\"", a: "1", skill: "3+", s: "3", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "close-combat-weapon-clamavus",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "3+", s: "3", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "scrambler-array-genestealer-cults",
+          name: "Scrambler Array",
+          label: "Scrambler Array",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Enemy units cannot be set up on the battlefield from Strategic Reserves within 12\" of this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "voice-of-new-truths-genestealer-cults",
+          name: "Voice of New Truths",
+          label: "Voice of New Truths",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "Enemy units within 18\" must take a Battle-shock test.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "support",
+          name: "Support",
+          label: "Support",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Clamavus",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "autopistol-clamavus": "Autopistol", "close-combat-weapon-clamavus": "Close combat weapon" },
+      loadout: {
+        rows: [
+          {
+            name: "Clamavus",
+            label: "Clamavus",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["autopistol-clamavus", 1], ["close-combat-weapon-clamavus", 1]]] }],
+            alternate: [],
+            template: [["autopistol-clamavus", 1], ["close-combat-weapon-clamavus", 1]],
+            bare: 0,
+            caps: [["autopistol-clamavus", 1], ["close-combat-weapon-clamavus", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: ["acolyte-hybrids-with-autopistols", "acolyte-hybrids-with-hand-flamers", "hybrid-metamorphs", "neophyte-hybrids"],
+        groups: []
+      }
+    },
+    {
+      id: "goliath-rockgrinder",
+      name: "Goliath Rockgrinder",
+      aliases: [],
+      bsdata: ["5ac1-3adb-212a-5e02"],
+      itemRefs: {
+        "b84a-a526-5ec7-2d1d": "clearance-incinerator",
+        "3559-aeb4-e705-138f": "demolition-charge-cache",
+        "c51c-b3b4-bd8e-e6b7": "drilldozer-blade",
+        "fef0-fb67-5285-7552": "heavy-mining-laser",
+        "7cf-3e0a-5eb-900": "heavy-seismic-cannon",
+        "2edb-110e-e4f8-b6da": "heavy-stubber-goliath-rockgrinder"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Transport", "Great Devourer", "Goliath Rockgrinder", "Frame"],
+      factionKeywords: ["Genestealer Cults"],
+      owned: ["Vehicle", "Transport", "Great Devourer", "Goliath Rockgrinder", "Frame", "Genestealer Cults"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 110, 1, 2], [1, null, 120, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["grinding-line-breaker-genestealer-cults", "deadly-demise", "firing-deck", "damaged"],
+      profiles: [{ name: "Goliath Rockgrinder", stats: { M: "12\"", T: "10", SV: "3+", W: "10", LD: "7+", OC: "3", INV: "-" }, notes: "" }],
+      base: "Hull",
+      weapons: [
+        {
+          id: "clearance-incinerator",
+          name: "Clearance incinerator",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Clearance incinerator",
+              range: "12\"",
+              a: "2D6",
+              skill: "N/A",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "demolition-charge-cache",
+          name: "Demolition charge cache",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Demolition charge cache",
+              range: "8\"",
+              a: "D6",
+              skill: "5+",
+              s: "9",
+              ap: "-2",
+              d: "2",
+              abilities: ["Assault", "Blast", "Hazardous"]
+            }
+          ]
+        },
+        {
+          id: "drilldozer-blade",
+          name: "Drilldozer blade",
+          type: "melee",
+          profiles: [{ name: "Drilldozer blade", range: "Melee", a: "8", skill: "3+", s: "10", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "heavy-mining-laser",
+          name: "Heavy mining laser",
+          type: "ranged",
+          profiles: [
+            { name: "Heavy mining laser", range: "36\"", a: "D3", skill: "4+", s: "12", ap: "-3", d: "D6+1", abilities: ["Blast"] }
+          ]
+        },
+        {
+          id: "heavy-seismic-cannon",
+          name: "Heavy seismic cannon",
+          type: "ranged",
+          profiles: [
+            { name: "Heavy seismic cannon", range: "24\"", a: "4", skill: "4+", s: "8", ap: "-2", d: "D3", abilities: ["Rapid Fire 2"] }
+          ]
+        },
+        {
+          id: "heavy-stubber-goliath-rockgrinder",
+          name: "Heavy stubber",
+          type: "ranged",
+          profiles: [{ name: "Heavy stubber", range: "36\"", a: "3", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Rapid Fire 3"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "grinding-line-breaker-genestealer-cults",
+          name: "Grinding Line-breaker",
+          label: "Grinding Line-breaker",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Each time an enemy unit (excluding MONSTER or VEHICLE units) starts a Fall Back move, while the triggering unit is within Engagement Range of this model:\n  - While the triggering unit is Battle-shocked, the triggering unit must take a Desperate Escape test, applying -1 to that test.\n  - While the triggering unit is not Battle-shocked, the triggering unit must take a Desperate Escape test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "firing-deck",
+          name: "Firing Deck",
+          label: "Firing Deck 6",
+          kind: "core",
+          wargear: null,
+          phases: ["movement", "shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-3 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 6, excluded: [] },
+      rows: [
+        {
+          name: "Goliath Rockgrinder",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "clearance-incinerator": "Clearance incinerator",
+        "demolition-charge-cache": "Demolition charge cache",
+        "drilldozer-blade": "Drilldozer blade",
+        "heavy-mining-laser": "Heavy mining laser",
+        "heavy-seismic-cannon": "Heavy seismic cannon",
+        "heavy-stubber-goliath-rockgrinder": "Heavy stubber"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Goliath Rockgrinder",
+            label: "Goliath Rockgrinder",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["clearance-incinerator", 1]], [["heavy-mining-laser", 1]], [["heavy-seismic-cannon", 1]]]
+              },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["demolition-charge-cache", 1], ["drilldozer-blade", 1], ["heavy-stubber-goliath-rockgrinder", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [
+              ["demolition-charge-cache", 1],
+              ["drilldozer-blade", 1],
+              ["heavy-mining-laser", 1],
+              ["heavy-stubber-goliath-rockgrinder", 1]
+            ],
+            bare: 0,
+            caps: [
+              ["clearance-incinerator", 1],
+              ["demolition-charge-cache", 1],
+              ["drilldozer-blade", 1],
+              ["heavy-mining-laser", 1],
+              ["heavy-seismic-cannon", 1],
+              ["heavy-stubber-goliath-rockgrinder", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "goliath-truck",
+      name: "Goliath Truck",
+      aliases: [],
+      bsdata: ["1d1-f0d2-b810-12fe"],
+      itemRefs: {
+        "3559-aeb4-e705-138f": "demolition-charge-cache",
+        "2edb-110e-e4f8-b6da": "heavy-stubber-goliath-truck",
+        "7788-d2c-400e-8de5": "twin-autocannon"
+      },
+      role: "dedicated-transport",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Transport", "Dedicated Transport", "Great Devourer", "Goliath Truck", "Frame"],
+      factionKeywords: ["Genestealer Cults"],
+      owned: ["Vehicle", "Transport", "Dedicated Transport", "Great Devourer", "Goliath Truck", "Frame", "Genestealer Cults"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 75, 1, 3], [1, null, 85, 4, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["deadly-demise", "fire-support-genestealer-cults", "firing-deck"],
+      profiles: [{ name: "Goliath Truck", stats: { M: "12\"", T: "9", SV: "3+", W: "10", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "Hull",
+      weapons: [
+        {
+          id: "armoured-hull",
+          name: "Armoured hull",
+          type: "melee",
+          profiles: [{ name: "Armoured hull", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "demolition-charge-cache",
+          name: "Demolition charge cache",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Demolition charge cache",
+              range: "8\"",
+              a: "D6",
+              skill: "5+",
+              s: "9",
+              ap: "-2",
+              d: "2",
+              abilities: ["Assault", "Blast", "Hazardous"]
+            }
+          ]
+        },
+        {
+          id: "heavy-stubber-goliath-truck",
+          name: "Heavy stubber",
+          type: "ranged",
+          profiles: [{ name: "Heavy stubber", range: "36\"", a: "3", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Rapid Fire 3"] }]
+        },
+        {
+          id: "twin-autocannon",
+          name: "Twin autocannon",
+          type: "ranged",
+          profiles: [{ name: "Twin autocannon", range: "48\"", a: "2", skill: "4+", s: "9", ap: "-1", d: "3", abilities: ["Twin-linked"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "fire-support-genestealer-cults",
+          name: "Fire Support",
+          label: "Fire Support",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "shooting", "fight"],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the end of the phase:\n  - Select one enemy unit that was hit by an attack made by the triggering unit this phase (your Fire Support Target). Until the end of the phase, each time a friendly unit makes an attack against it, if the attacking unit disembarked from this Transport this turn, you can re-roll Wound rolls for attacks made by friendly models.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "firing-deck",
+          name: "Firing Deck",
+          label: "Firing Deck 6",
+          kind: "core",
+          wargear: null,
+          phases: ["movement", "shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 12, excluded: [] },
+      rows: [
+        {
+          name: "Goliath Truck",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-hull": "Armoured hull",
+        "demolition-charge-cache": "Demolition charge cache",
+        "heavy-stubber-goliath-truck": "Heavy stubber",
+        "twin-autocannon": "Twin autocannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Goliath Truck",
+            label: "Goliath Truck",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["armoured-hull", 1], ["demolition-charge-cache", 1], ["heavy-stubber-goliath-truck", 1], ["twin-autocannon", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["armoured-hull", 1], ["demolition-charge-cache", 1], ["heavy-stubber-goliath-truck", 1], ["twin-autocannon", 1]],
+            bare: 0,
+            caps: [["armoured-hull", 1], ["demolition-charge-cache", 1], ["heavy-stubber-goliath-truck", 1], ["twin-autocannon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "hybrid-metamorphs",
+      name: "Hybrid Metamorphs",
+      aliases: [],
+      bsdata: ["8a84-a8fd-977e-9118"],
+      itemRefs: { "c213-e6c4-7183-4041": "autopistol", "2847-d130-817-7064": "hand-flamer", "729e-3495-ef80-33da": "metamorph-mutations" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Grenades", "Great Devourer", "Hybrid Metamorphs"],
+      factionKeywords: ["Genestealer Cults"],
+      owned: ["Infantry", "Grenades", "Great Devourer", "Hybrid Metamorphs", "Genestealer Cults"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 75, 1, 2], [6, 10, 140, 1, 2], [5, null, 85, 3, null], [6, 10, 150, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "brood-surge-genestealer-cults",
+        "deep-strike",
+        "scouts",
+        "feel-no-pain",
+        "cult-icon-genestealer-cults",
+        "cult-ambush-genestealer-cults"
+      ],
+      profiles: [{ name: "Hybrid Metamorph", stats: { M: "6\"", T: "4", SV: "5+", W: "1", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "autopistol",
+          name: "Autopistol",
+          type: "ranged",
+          profiles: [{ name: "Autopistol", range: "12\"", a: "1", skill: "4+", s: "3", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "hand-flamer",
+          name: "Hand flamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Hand flamer",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "3",
+              ap: "0",
+              d: "1",
+              abilities: ["Ignores Cover", "Pistol", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "leaders-cult-weapons-hybrid-metamorphs",
+          name: "Leader\u2019s cult weapons",
+          type: "melee",
+          profiles: [{ name: "Leader\u2019s cult weapons", range: "Melee", a: "5", skill: "3+", s: "5", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "metamorph-mutations",
+          name: "Metamorph mutations",
+          type: "melee",
+          profiles: [
+            { name: "Strike", range: "Melee", a: "3", skill: "3+", s: "5", ap: "-1", d: "2", abilities: [] },
+            { name: "Sweep", range: "Melee", a: "5", skill: "3+", s: "4", ap: "-1", d: "1", abilities: [] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "brood-surge-genestealer-cults",
+          name: "Brood Surge",
+          label: "Brood Surge",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "After an enemy unit shoots, during your opponent's Shooting phase, if the triggering unit has destroyed one or more models with those attacks, this unit can make a Surge move of up to D6\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 6\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 5+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "cult-icon-genestealer-cults",
+          name: "Cult Icon",
+          label: "Cult Icon",
+          kind: "unit",
+          wargear: "cult-icon",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "cult-ambush-genestealer-cults",
+          name: "Cult Ambush",
+          label: "Cult Ambush",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Metamorph Leader",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Hybrid Metamorph",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        autopistol: "Autopistol",
+        "hand-flamer": "Hand flamer",
+        "leaders-cult-weapons-hybrid-metamorphs": "Leader\u2019s cult weapons",
+        "metamorph-mutations": "Metamorph mutations",
+        "cult-icon": "Cult icon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Metamorph Leader",
+            label: "Metamorph Leader",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["autopistol", 1], ["leaders-cult-weapons-hybrid-metamorphs", 1]],
+                  [["hand-flamer", 1], ["leaders-cult-weapons-hybrid-metamorphs", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["autopistol", 1], ["leaders-cult-weapons-hybrid-metamorphs", 1]],
+            bare: 0,
+            caps: [["autopistol", 1], ["hand-flamer", 1], ["leaders-cult-weapons-hybrid-metamorphs", 1]],
+            individual: false
+          },
+          {
+            name: "Hybrid Metamorph",
+            label: "Hybrid Metamorph",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["autopistol", 1], ["metamorph-mutations", 1]],
+                  [["cult-icon", 1], ["metamorph-mutations", 1]],
+                  [["hand-flamer", 1], ["metamorph-mutations", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["autopistol", 1], ["metamorph-mutations", 1]],
+            bare: 0,
+            caps: [["cult-icon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [{ row: "Hybrid Metamorph", points: [[0, 1, null]], choices: [[["cult-icon", 1]]] }],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "jackal-alphus",
+      name: "Jackal Alphus",
+      aliases: [],
+      bsdata: ["6426-ca59-402a-d399"],
+      itemRefs: {
+        "ffd4-af63-eb03-4bb5": "autopistol-jackal-alphus",
+        "2f40-74d2-7a49-2eeb": "close-combat-weapon-jackal-alphus",
+        "453d-665e-6444-3cb4": "cult-sniper-rifle-jackal-alphus"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Character", "Grenades", "Great Devourer", "Jackal Alphus"],
+      factionKeywords: ["Genestealer Cults"],
+      owned: ["Mounted", "Character", "Grenades", "Great Devourer", "Jackal Alphus", "Genestealer Cults"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 55, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["leader", "master-outrider-genestealer-cults", "priority-target-genestealer-cults", "stealth", "scouts"],
+      profiles: [{ name: "Jackal Alphus", stats: { M: "12\"", T: "4", SV: "5+", W: "4", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "60 x 35.5mm",
+      weapons: [
+        {
+          id: "autopistol-jackal-alphus",
+          name: "Autopistol",
+          type: "ranged",
+          profiles: [{ name: "Autopistol", range: "12\"", a: "1", skill: "3+", s: "3", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "close-combat-weapon-jackal-alphus",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "3", skill: "3+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "cult-sniper-rifle-jackal-alphus",
+          name: "Cult sniper rifle",
+          type: "ranged",
+          profiles: [
+            { name: "Cult sniper rifle", range: "36\"", a: "1", skill: "3+", s: "5", ap: "-2", d: "3", abilities: ["Heavy", "Precision"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "master-outrider-genestealer-cults",
+          name: "Master Outrider",
+          label: "Master Outrider",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "shooting", "charge"],
+          text: "After this unit resolves its attacks, you can use this ability, during your Shooting phase, while this unit is unengaged, until the end of the turn:\n  - The triggering unit can make a Normal move of up to 6\" as if it were your Movement phase.\n  - The triggering unit cannot declare a charge.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "priority-target-genestealer-cults",
+          name: "Priority Target",
+          label: "Priority Target",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the end of the phase:\n  - Select one enemy unit that was hit by an attack made by the triggering unit by cult sniper rifle during that shooting sequence (your Priority Target). Until the end of the phase, each time a friendly unit makes an attack against it, you can re-roll Hit rolls of 1 for attacks made by friendly GENESTEALER CULTS models.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 9\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Jackal Alphus",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "autopistol-jackal-alphus": "Autopistol",
+        "close-combat-weapon-jackal-alphus": "Close combat weapon",
+        "cult-sniper-rifle-jackal-alphus": "Cult sniper rifle"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Jackal Alphus",
+            label: "Jackal Alphus",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["autopistol-jackal-alphus", 1], ["close-combat-weapon-jackal-alphus", 1], ["cult-sniper-rifle-jackal-alphus", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["autopistol-jackal-alphus", 1], ["close-combat-weapon-jackal-alphus", 1], ["cult-sniper-rifle-jackal-alphus", 1]],
+            bare: 0,
+            caps: [["autopistol-jackal-alphus", 1], ["close-combat-weapon-jackal-alphus", 1], ["cult-sniper-rifle-jackal-alphus", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["atalan-jackals"], groups: [] }
+    },
+    {
+      id: "kelermorph",
+      name: "Kelermorph",
+      aliases: [],
+      bsdata: ["5e0e-11d9-181d-3481"],
+      itemRefs: { "2f40-74d2-7a49-2eeb": "close-combat-weapon-kelermorph", "1e06-5ae5-de48-a087": "liberator-autostubs" },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Great Devourer", "Kelermorph"],
+      factionKeywords: ["Genestealer Cults"],
+      owned: ["Infantry", "Character", "Great Devourer", "Kelermorph", "Genestealer Cults"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 60, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["deep-strike", "heroic-fusillade-genestealer-cults", "hypersensory-abilities-genestealer-cults", "lone-operative"],
+      profiles: [{ name: "Kelermorph", stats: { M: "6\"", T: "3", SV: "5+", W: "3", LD: "7+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "close-combat-weapon-kelermorph",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "3", skill: "3+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "liberator-autostubs",
+          name: "Liberator autostubs",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Liberator autostubs",
+              range: "12\"",
+              a: "6",
+              skill: "2+",
+              s: "6",
+              ap: "-2",
+              d: "1",
+              abilities: ["Devastating Wounds", "Pistol"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "heroic-fusillade-genestealer-cults",
+          name: "Heroic Fusillade",
+          label: "Heroic Fusillade",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "After a friendly model with the Heroic Fusillade ability shoots, you can use this ability, once per turn per army, select one enemy INFANTRY unit that was hit by an attack made by the triggering model during that shooting sequence. That unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "hypersensory-abilities-genestealer-cults",
+          name: "Hypersensory Abilities",
+          label: "Hypersensory Abilities",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "shooting"],
+          text: "Each time an enemy unit ends a move, you can use this ability, once per turn, while the triggering unit is within 8\" of this model and this unit is unengaged:\n  - This model is eligible to shoot as if it were your Shooting phase.\n  - This model must target the triggering unit with ranged attacks.\n  - This model can make a Normal move of up to D6\".",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "lone-operative",
+          name: "Lone Operative",
+          label: "Lone Operative",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Kelermorph",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "close-combat-weapon-kelermorph": "Close combat weapon", "liberator-autostubs": "Liberator autostubs" },
+      loadout: {
+        rows: [
+          {
+            name: "Kelermorph",
+            label: "Kelermorph",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["close-combat-weapon-kelermorph", 1], ["liberator-autostubs", 1]]] }],
+            alternate: [],
+            template: [["close-combat-weapon-kelermorph", 1], ["liberator-autostubs", 1]],
+            bare: 0,
+            caps: [["close-combat-weapon-kelermorph", 1], ["liberator-autostubs", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "locus",
+      name: "Locus",
+      aliases: [],
+      bsdata: ["51e8-dac1-561a-aaa9"],
+      itemRefs: { "f714-7a9d-ed44-a83": "locus-blades" },
+      role: "character",
+      attachmentRole: "support",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Great Devourer", "Locus"],
+      factionKeywords: ["Genestealer Cults"],
+      owned: ["Infantry", "Character", "Great Devourer", "Locus", "Genestealer Cults"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 35, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["bodyguard-genestealer-cults", "fights-first", "sudden-assault-genestealer-cults", "deep-strike", "support"],
+      profiles: [{ name: "Locus", stats: { M: "6\"", T: "4", SV: "5+", W: "3", LD: "7+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "locus-blades",
+          name: "Locus blades",
+          type: "melee",
+          profiles: [{ name: "Locus blades", range: "Melee", a: "5", skill: "2+", s: "5", ap: "-2", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "bodyguard-genestealer-cults",
+          name: "Bodyguard",
+          label: "Bodyguard",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is leading a unit, this unit has Feel No Pain 4+.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "fights-first",
+          name: "Fights First",
+          label: "Fights First",
+          kind: "core",
+          wargear: null,
+          phases: ["fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "sudden-assault-genestealer-cults",
+          name: "Sudden Assault",
+          label: "Sudden Assault",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "While this model is leading a unit, this unit gains the Fights First ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "support",
+          name: "Support",
+          label: "Support",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Locus",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "locus-blades": "Locus blades" },
+      loadout: {
+        rows: [
+          {
+            name: "Locus",
+            label: "Locus",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["locus-blades", 1]]] }],
+            alternate: [],
+            template: [["locus-blades", 1]],
+            bare: 0,
+            caps: [["locus-blades", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: ["acolyte-hybrids-with-autopistols", "acolyte-hybrids-with-hand-flamers", "hybrid-metamorphs", "neophyte-hybrids"],
+        groups: []
+      }
+    },
+    {
+      id: "magus",
+      name: "Magus",
+      aliases: [],
+      bsdata: ["4f4-2157-2cb5-8bb"],
+      itemRefs: { "ffd4-af63-eb03-4bb5": "autopistol-magus", "5f9d-aaaa-81b4-3192": "force-stave" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Psyker", "Great Devourer", "Magus"],
+      factionKeywords: ["Genestealer Cults"],
+      owned: ["Infantry", "Character", "Psyker", "Great Devourer", "Magus", "Genestealer Cults"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 50, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "leader",
+        "mind-control-genestealer-cults",
+        "spiritual-leader-genestealer-cults",
+        "deep-strike",
+        "psychic-familiar-genestealer-cults"
+      ],
+      profiles: [{ name: "Magus", stats: { M: "6\"", T: "3", SV: "5+", W: "4", LD: "6+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "autopistol-magus",
+          name: "Autopistol",
+          type: "ranged",
+          profiles: [{ name: "Autopistol", range: "12\"", a: "1", skill: "3+", s: "3", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "force-stave",
+          name: "Force stave",
+          type: "melee",
+          profiles: [{ name: "Force stave", range: "Melee", a: "3", skill: "3+", s: "5", ap: "-1", d: "D3", abilities: ["Psychic"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "mind-control-genestealer-cults",
+          name: "Mind Control (Psychic)",
+          label: "Mind Control (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "At the start of your opponent's Shooting phase, you can use this ability, once per turn per army, if this model has the PSYKER keyword, until the end of the phase:\n  - Select one enemy unit that is within 18\" of this model:\n    - Roll one D6:\n      - On 1: This model suffers D3 mortal wounds.\n      - On 2-5: Subtract 1 from that unit's Hit rolls.\n      - On 6: Subtract 1 from that unit's Hit rolls; subtract 1 from that unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "spiritual-leader-genestealer-cults",
+          name: "Spiritual Leader",
+          label: "Spiritual Leader",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "At the start of each phase, you can use this ability, once per battle per unit, select one friendly GENESTEALER CULTS unit that is Battle-shocked and within 12\" of this model. That unit is no longer Battle-shocked.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "psychic-familiar-genestealer-cults",
+          name: "Psychic Familiar",
+          label: "Psychic Familiar",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "At the start of your opponent's Shooting phase, you can use this ability, once per battle per unit, until the end of the phase:\n  - This model resolves the Psychic Familiar ability now.\n  - Increase the range of this model's Mind Control ability by 6\".",
+          generated: true,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Magus",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "autopistol-magus": "Autopistol", "force-stave": "Force stave" },
+      loadout: {
+        rows: [
+          {
+            name: "Magus",
+            label: "Magus",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["autopistol-magus", 1], ["force-stave", 1]]] }],
+            alternate: [],
+            template: [["autopistol-magus", 1], ["force-stave", 1]],
+            bare: 0,
+            caps: [["autopistol-magus", 1], ["force-stave", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: ["acolyte-hybrids-with-autopistols", "acolyte-hybrids-with-hand-flamers", "hybrid-metamorphs", "neophyte-hybrids"],
+        groups: []
+      }
+    },
+    {
+      id: "neophyte-hybrids",
+      name: "Neophyte Hybrids",
+      aliases: [],
+      bsdata: ["b5d2-8681-6bba-f05b"],
+      itemRefs: {
+        "8c1a-1da9-a196-27ea": "anointed-pistol",
+        "c213-e6c4-7183-4041": "autopistol",
+        "1bb-20ee-8d78-647a": "chainsword",
+        "bbd0-8492-5969-be14": "close-combat-weapon-neophyte-hybrids",
+        "35af-1e2b-ca02-6936": "flamer",
+        "dba3-6506-4103-2088": "grenade-launcher",
+        "2edb-110e-e4f8-b6da": "heavy-stubber-neophyte-hybrids",
+        "d4c5-b426-bb28-1ec3": "hybrid-firearm",
+        "9e21-6f04-5705-6543": "mining-laser-neophyte-hybrids",
+        "2195-33b6-2b93-3bcc": "power-weapon",
+        "6398-16e6-57f8-ba3c": "seismic-cannon",
+        "7710-1a0c-dc5f-f945": "webber"
+      },
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Battleline", "Grenades", "Great Devourer", "Neophyte Hybrids"],
+      factionKeywords: ["Genestealer Cults"],
+      owned: ["Infantry", "Battleline", "Grenades", "Great Devourer", "Neophyte Hybrids", "Genestealer Cults"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[10, null, 70, null, null], [11, 20, 135, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "a-plan-generations-in-the-making-genestealer-cults",
+        "cult-icon-neophyte-hybrids-genestealer-cults",
+        "deep-strike",
+        "cult-ambush-genestealer-cults"
+      ],
+      profiles: [{ name: "Neophyte Hybrid", stats: { M: "6\"", T: "3", SV: "5+", W: "1", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "25mm",
+      weapons: [
+        {
+          id: "anointed-pistol",
+          name: "Anointed pistol",
+          type: "ranged",
+          profiles: [{ name: "Anointed pistol", range: "12\"", a: "1", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "autopistol",
+          name: "Autopistol",
+          type: "ranged",
+          profiles: [{ name: "Autopistol", range: "12\"", a: "1", skill: "4+", s: "3", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "chainsword",
+          name: "Chainsword",
+          type: "melee",
+          profiles: [{ name: "Chainsword", range: "Melee", a: "2", skill: "4+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "close-combat-weapon-neophyte-hybrids",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "1", skill: "4+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "flamer",
+          name: "Flamer",
+          type: "ranged",
+          profiles: [
+            { name: "Flamer", range: "12\"", a: "D6", skill: "N/A", s: "4", ap: "0", d: "1", abilities: ["Ignores Cover", "Torrent"] }
+          ]
+        },
+        {
+          id: "grenade-launcher",
+          name: "Grenade launcher",
+          type: "ranged",
+          profiles: [
+            { name: "Krak", range: "24\"", a: "1", skill: "4+", s: "9", ap: "-2", d: "D3", abilities: [] },
+            { name: "Frag", range: "24\"", a: "D3", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Blast"] }
+          ]
+        },
+        {
+          id: "heavy-stubber-neophyte-hybrids",
+          name: "Heavy stubber",
+          type: "ranged",
+          profiles: [{ name: "Heavy stubber", range: "36\"", a: "3", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Rapid Fire 3"] }]
+        },
+        {
+          id: "hybrid-firearm",
+          name: "Hybrid firearm",
+          type: "ranged",
+          profiles: [{ name: "Hybrid firearm", range: "24\"", a: "1", skill: "4+", s: "3", ap: "0", d: "1", abilities: ["Rapid Fire 1"] }]
+        },
+        {
+          id: "mining-laser-neophyte-hybrids",
+          name: "Mining laser",
+          type: "ranged",
+          profiles: [{ name: "Mining laser", range: "24\"", a: "1", skill: "5+", s: "10", ap: "-3", d: "D6+1", abilities: ["Heavy"] }]
+        },
+        {
+          id: "power-weapon",
+          name: "Power weapon",
+          type: "melee",
+          profiles: [{ name: "Power weapon", range: "Melee", a: "1", skill: "4+", s: "4", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "seismic-cannon",
+          name: "Seismic cannon",
+          type: "ranged",
+          profiles: [
+            { name: "Seismic cannon", range: "24\"", a: "2", skill: "5+", s: "6", ap: "-1", d: "D3", abilities: ["Heavy", "Rapid Fire 2"] }
+          ]
+        },
+        {
+          id: "webber",
+          name: "Webber",
+          type: "ranged",
+          profiles: [
+            { name: "Webber", range: "12\"", a: "D6", skill: "N/A", s: "2", ap: "0", d: "1", abilities: ["Devastating Wounds", "Torrent"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "a-plan-generations-in-the-making-genestealer-cults",
+          name: "A Plan Generations in the Making",
+          label: "A Plan Generations in the Making",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "At the end of your Command phase, while this unit is within range of an objective marker you control, objective markers this unit controls remain under your control until your opponent's Level of Control over them is greater than yours at the end of a phase.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "cult-icon-neophyte-hybrids-genestealer-cults",
+          name: "Cult Icon",
+          label: "Cult Icon",
+          kind: "unit",
+          wargear: "cult-icon",
+          phases: ["command"],
+          text: "Return 3 destroyed models to this unit, each with its full wounds remaining.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "cult-ambush-genestealer-cults",
+          name: "Cult Ambush",
+          label: "Cult Ambush",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Neophyte Leader",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Neophyte Hybrid",
+          min: 9,
+          max: 19,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "anointed-pistol": "Anointed pistol",
+        autopistol: "Autopistol",
+        chainsword: "Chainsword",
+        "close-combat-weapon-neophyte-hybrids": "Close combat weapon",
+        flamer: "Flamer",
+        "grenade-launcher": "Grenade launcher",
+        "heavy-stubber-neophyte-hybrids": "Heavy stubber",
+        "hybrid-firearm": "Hybrid firearm",
+        "mining-laser-neophyte-hybrids": "Mining laser",
+        "power-weapon": "Power weapon",
+        "seismic-cannon": "Seismic cannon",
+        webber: "Webber",
+        "cult-icon": "Cult icon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Neophyte Leader",
+            label: "Neophyte Leader",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["anointed-pistol", 1], ["chainsword", 1]],
+                  [["anointed-pistol", 1], ["power-weapon", 1]],
+                  [["close-combat-weapon-neophyte-hybrids", 1], ["hybrid-firearm", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["autopistol", 1]]] }
+            ],
+            alternate: [],
+            template: [["autopistol", 1], ["close-combat-weapon-neophyte-hybrids", 1], ["hybrid-firearm", 1]],
+            bare: 0,
+            caps: [
+              ["anointed-pistol", 1],
+              ["autopistol", 1],
+              ["chainsword", 1],
+              ["close-combat-weapon-neophyte-hybrids", 1],
+              ["hybrid-firearm", 1],
+              ["power-weapon", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Neophyte Hybrid",
+            label: "Neophyte Hybrid",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["autopistol", 1], ["close-combat-weapon-neophyte-hybrids", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["cult-icon", 1], ["hybrid-firearm", 1]],
+                  [["flamer", 1]],
+                  [["grenade-launcher", 1]],
+                  [["heavy-stubber-neophyte-hybrids", 1]],
+                  [["hybrid-firearm", 1]],
+                  [["mining-laser-neophyte-hybrids", 1]],
+                  [["seismic-cannon", 1]],
+                  [["webber", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["autopistol", 1], ["close-combat-weapon-neophyte-hybrids", 1], ["hybrid-firearm", 1]],
+            bare: 0,
+            caps: [["cult-icon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: "Neophyte Hybrid", points: [[0, 1, null]], choices: [[["cult-icon", 1]]] },
+          {
+            row: "Neophyte Hybrid",
+            points: [[10, 2, 1], [20, 4, 2]],
+            choices: [[["flamer", 1]], [["grenade-launcher", 1]], [["webber", 1]]]
+          },
+          {
+            row: "Neophyte Hybrid",
+            points: [[10, 2, 1], [20, 4, 2]],
+            choices: [[["heavy-stubber-neophyte-hybrids", 1]], [["mining-laser-neophyte-hybrids", 1]], [["seismic-cannon", 1]]]
+          }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[2], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 11,
+          splits: [
+            {
+              rows: [1, 10],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[2], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 12,
+          splits: [
+            {
+              rows: [1, 11],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[2], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 13,
+          splits: [
+            {
+              rows: [1, 12],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[2], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 14,
+          splits: [
+            {
+              rows: [1, 13],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[2], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 15,
+          splits: [
+            {
+              rows: [1, 14],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[2], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 16,
+          splits: [
+            {
+              rows: [1, 15],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[2], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 17,
+          splits: [
+            {
+              rows: [1, 16],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[2], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 18,
+          splits: [
+            {
+              rows: [1, 17],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[2], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 19,
+          splits: [
+            {
+              rows: [1, 18],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[2], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 20,
+          splits: [
+            {
+              rows: [1, 19],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[2], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [4]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "nexos",
+      name: "Nexos",
+      aliases: [],
+      bsdata: ["55c7-90e0-419-44f9"],
+      itemRefs: { "ffd4-af63-eb03-4bb5": "autopistol-nexos", "99d7-a560-c622-46b0": "close-combat-weapon-nexos" },
+      role: "character",
+      attachmentRole: "support",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Great Devourer", "Nexos"],
+      factionKeywords: ["Genestealer Cults"],
+      owned: ["Infantry", "Character", "Great Devourer", "Nexos", "Genestealer Cults"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 50, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["battlefield-analysis-genestealer-cults", "cult-infiltration-genestealer-cults", "deep-strike", "support"],
+      profiles: [{ name: "Nexos", stats: { M: "6\"", T: "3", SV: "5+", W: "3", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "autopistol-nexos",
+          name: "Autopistol",
+          type: "ranged",
+          profiles: [{ name: "Autopistol", range: "12\"", a: "1", skill: "3+", s: "3", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "close-combat-weapon-nexos",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "3+", s: "3", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "battlefield-analysis-genestealer-cults",
+          name: "Battlefield Analysis",
+          label: "Battlefield Analysis",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "Each time you target this unit with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "cult-infiltration-genestealer-cults",
+          name: "Cult Infiltration",
+          label: "Cult Infiltration",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "At the start of the Command phase, you can use this ability, while this model is on the battlefield, move the cult ambush marker that has not been moved this turn up to 6\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "support",
+          name: "Support",
+          label: "Support",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Nexos",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "autopistol-nexos": "Autopistol", "close-combat-weapon-nexos": "Close combat weapon" },
+      loadout: {
+        rows: [
+          {
+            name: "Nexos",
+            label: "Nexos",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["autopistol-nexos", 1], ["close-combat-weapon-nexos", 1]]] }],
+            alternate: [],
+            template: [["autopistol-nexos", 1], ["close-combat-weapon-nexos", 1]],
+            bare: 0,
+            caps: [["autopistol-nexos", 1], ["close-combat-weapon-nexos", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: ["acolyte-hybrids-with-autopistols", "acolyte-hybrids-with-hand-flamers", "hybrid-metamorphs", "neophyte-hybrids"],
+        groups: []
+      }
+    },
+    {
+      id: "patriarch",
+      name: "Patriarch",
+      aliases: [],
+      bsdata: ["2a91-a18e-bd08-fa66"],
+      itemRefs: { "c047-fec8-749f-de49": "patriarchs-claws" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Psyker", "Great Devourer", "Patriarch"],
+      factionKeywords: ["Genestealer Cults"],
+      owned: ["Infantry", "Character", "Psyker", "Great Devourer", "Patriarch", "Genestealer Cults"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 80, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "cosmic-horror-genestealer-cults",
+        "leader",
+        "might-from-beyond-genestealer-cults",
+        "psychic-familiar-patriarch-genestealer-cults",
+        "supreme-commander-genestealer-cults",
+        "deep-strike",
+        "infiltrators"
+      ],
+      profiles: [{ name: "Patriarch", stats: { M: "8\"", T: "5", SV: "4+", W: "6", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "50mm",
+      weapons: [
+        {
+          id: "patriarchs-claws",
+          name: "Patriarch\u2019s claws",
+          type: "melee",
+          profiles: [
+            {
+              name: "Patriarch\u2019s claws",
+              range: "Melee",
+              a: "5",
+              skill: "2+",
+              s: "6",
+              ap: "-2",
+              d: "2",
+              abilities: ["Devastating Wounds", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "cosmic-horror-genestealer-cults",
+          name: "Cosmic Horror (Psychic)",
+          label: "Cosmic Horror (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "At the start of the Fight phase:\n  For each enemy unit within 6\" of this model: That unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "might-from-beyond-genestealer-cults",
+          name: "Might From Beyond",
+          label: "Might From Beyond",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While this model is leading a unit, melee weapons equipped by models in this unit gain [DEVASTATING WOUNDS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "psychic-familiar-patriarch-genestealer-cults",
+          name: "Psychic Familiar",
+          label: "Psychic Familiar",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "At the start of the Fight phase, you can use this ability, once per battle per unit, until the end of the phase:\n  - This model resolves the Psychic Familiar ability now.\n  - Increase the range of this model's Cosmic Horror ability by 6\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "supreme-commander-genestealer-cults",
+          name: "Supreme Commander",
+          label: "Supreme Commander",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Your army can include only one friendly PATRIARCH model.\nWhile this model is friendly, this unit must be your Warlord.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "infiltrators",
+          name: "Infiltrators",
+          label: "Infiltrators",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Patriarch",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: true,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "patriarchs-claws": "Patriarch\u2019s claws" },
+      loadout: {
+        rows: [
+          {
+            name: "Patriarch",
+            label: "Patriarch",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["patriarchs-claws", 1]]] }],
+            alternate: [],
+            template: [["patriarchs-claws", 1]],
+            bare: 0,
+            caps: [["patriarchs-claws", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["purestrain-genestealers"], groups: [] }
+    },
+    {
+      id: "primus",
+      name: "Primus",
+      aliases: [],
+      bsdata: ["30e9-42fa-3a6e-e8ef"],
+      itemRefs: {
+        "9b0d-6cb-c1c7-22b2": "cult-bonesword",
+        "2337-ead7-99a4-72ab": "scoped-needle-pistol",
+        "7f2c-edb8-5208-83a5": "toxin-injector-claw"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Great Devourer", "Primus"],
+      factionKeywords: ["Genestealer Cults"],
+      owned: ["Infantry", "Character", "Great Devourer", "Primus", "Genestealer Cults"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 60, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["cult-demagogue-genestealer-cults", "decoys-and-misdirection-genestealer-cults", "leader", "deep-strike"],
+      profiles: [{ name: "Primus", stats: { M: "6\"", T: "3", SV: "5+", W: "4", LD: "6+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "cult-bonesword",
+          name: "Cult bonesword",
+          type: "melee",
+          profiles: [{ name: "Cult bonesword", range: "Melee", a: "5", skill: "2+", s: "5", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "scoped-needle-pistol",
+          name: "Scoped needle pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Scoped needle pistol",
+              range: "18\"",
+              a: "1",
+              skill: "2+",
+              s: "1",
+              ap: "0",
+              d: "D3",
+              abilities: ["Anti-Infantry 2+", "Ignores Cover", "Pistol"]
+            }
+          ]
+        },
+        {
+          id: "toxin-injector-claw",
+          name: "Toxin injector claw",
+          type: "melee",
+          profiles: [
+            {
+              name: "Toxin injector claw",
+              range: "Melee",
+              a: "2",
+              skill: "2+",
+              s: "2",
+              ap: "0",
+              d: "D3",
+              abilities: ["Anti-Infantry 2+", "Extra Attacks"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "cult-demagogue-genestealer-cults",
+          name: "Cult Demagogue",
+          label: "Cult Demagogue",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While this model is leading a unit, add 1 to this unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "decoys-and-misdirection-genestealer-cults",
+          name: "Decoys and Misdirection",
+          label: "Decoys and Misdirection",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "After deployment, you can use this ability, once per battle per army:\n  - Select up to 3 friendly GENESTEALER CULTS units:\n    - For each selected unit:\n      Choose one of the following:\n        - That unit can be set up on the battlefield.\n        - That unit can be placed into Strategic Reserves, ignoring any limits on units in Strategic Reserves.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Primus",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "cult-bonesword": "Cult bonesword",
+        "scoped-needle-pistol": "Scoped needle pistol",
+        "toxin-injector-claw": "Toxin injector claw"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Primus",
+            label: "Primus",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["cult-bonesword", 1], ["scoped-needle-pistol", 1], ["toxin-injector-claw", 1]]] }
+            ],
+            alternate: [],
+            template: [["cult-bonesword", 1], ["scoped-needle-pistol", 1], ["toxin-injector-claw", 1]],
+            bare: 0,
+            caps: [["cult-bonesword", 1], ["scoped-needle-pistol", 1], ["toxin-injector-claw", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: ["acolyte-hybrids-with-autopistols", "acolyte-hybrids-with-hand-flamers", "hybrid-metamorphs", "neophyte-hybrids"],
+        groups: []
+      }
+    },
+    {
+      id: "purestrain-genestealers",
+      name: "Purestrain Genestealers",
+      aliases: [],
+      bsdata: ["965b-496a-3a1b-22a8"],
+      itemRefs: { "5b49-67fd-cdc8-1bf0": "cult-claws-and-talons" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Great Devourer", "Purestrain Genestealers"],
+      factionKeywords: ["Genestealer Cults"],
+      owned: ["Infantry", "Great Devourer", "Purestrain Genestealers", "Genestealer Cults"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 75, 1, 2], [6, 10, 140, 1, 2], [5, null, 85, 3, null], [6, 10, 150, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["swift-and-deadly-genestealer-cults", "deep-strike", "infiltrators", "cult-ambush-genestealer-cults"],
+      profiles: [
+        { name: "Purestrain Genestealers", stats: { M: "8\"", T: "4", SV: "5+", W: "2", LD: "7+", OC: "1", INV: "5+" }, notes: "" }
+      ],
+      base: "32mm",
+      weapons: [
+        {
+          id: "cult-claws-and-talons",
+          name: "Cult claws and talons",
+          type: "melee",
+          profiles: [{ name: "Cult claws and talons", range: "Melee", a: "4", skill: "2+", s: "4", ap: "-2", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "swift-and-deadly-genestealer-cults",
+          name: "Swift and Deadly",
+          label: "Swift and Deadly",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "charge"],
+          text: "This unit is eligible to declare a charge in a turn in which it Advanced.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "infiltrators",
+          name: "Infiltrators",
+          label: "Infiltrators",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "cult-ambush-genestealer-cults",
+          name: "Cult Ambush",
+          label: "Cult Ambush",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Purestrain Genestealer",
+          min: 5,
+          max: 10,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "cult-claws-and-talons": "Cult claws and talons" },
+      loadout: {
+        rows: [
+          {
+            name: "Purestrain Genestealer",
+            label: "Purestrain Genestealer",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["cult-claws-and-talons", 1]]] }],
+            alternate: [],
+            template: [["cult-claws-and-talons", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [6],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [7],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [8],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [9],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [10],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "reductus-saboteur",
+      name: "Reductus Saboteur",
+      aliases: [],
+      bsdata: ["4565-bd65-9e8b-284d"],
+      itemRefs: {
+        "ffd4-af63-eb03-4bb5": "autopistol-reductus-saboteur",
+        "99d7-a560-c622-46b0": "close-combat-weapon-reductus-saboteur",
+        "a61e-34d9-11c6-7766": "demolition-charges",
+        "e1fd-13a4-18de-34cd": "remote-explosives"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Grenades", "Great Devourer", "Reductus Saboteur"],
+      factionKeywords: ["Genestealer Cults"],
+      owned: ["Infantry", "Character", "Grenades", "Great Devourer", "Reductus Saboteur", "Genestealer Cults"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 70, 1, 2], [1, null, 80, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "infiltrators",
+        "planted-explosives-genestealer-cults",
+        "primed-and-ready-genestealer-cults",
+        "deep-strike",
+        "lone-operative",
+        "stealth"
+      ],
+      profiles: [{ name: "Reductus Saboteur", stats: { M: "6\"", T: "3", SV: "5+", W: "3", LD: "7+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "autopistol-reductus-saboteur",
+          name: "Autopistol",
+          type: "ranged",
+          profiles: [{ name: "Autopistol", range: "12\"", a: "1", skill: "3+", s: "3", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "close-combat-weapon-reductus-saboteur",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "3+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "demolition-charges",
+          name: "Demolition charges",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Demolition charges",
+              range: "8\"",
+              a: "D6",
+              skill: "3+",
+              s: "9",
+              ap: "-2",
+              d: "2",
+              abilities: ["Assault", "Blast", "One Shot"]
+            }
+          ]
+        },
+        {
+          id: "remote-explosives",
+          name: "Remote explosives",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Remote explosives",
+              range: "24\"",
+              a: "D6+3",
+              skill: "3+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Blast", "Indirect Fire"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "infiltrators",
+          name: "Infiltrators",
+          label: "Infiltrators",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "planted-explosives-genestealer-cults",
+          name: "Planted Explosives",
+          label: "Planted Explosives",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "Each time an enemy unit ends a Normal, Advance or Fall Back move, you can use this ability, once per battle per unit and once per battle round per army, while the triggering unit is within 8\" of this model:\n  - Roll one D6: on a 2+, the triggering unit suffers D3+3 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "primed-and-ready-genestealer-cults",
+          name: "Primed and Ready",
+          label: "Primed and Ready",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "shooting"],
+          text: "Once per phase per model, during your Shooting phase, until the end of the phase, you can use this ability:\n  - Select one friendly unit with the Primed and Ready ability. The Grenade Stratagem costs 0 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "lone-operative",
+          name: "Lone Operative",
+          label: "Lone Operative",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Reductus Saboteur",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "autopistol-reductus-saboteur": "Autopistol",
+        "close-combat-weapon-reductus-saboteur": "Close combat weapon",
+        "demolition-charges": "Demolition charges",
+        "remote-explosives": "Remote explosives"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Reductus Saboteur",
+            label: "Reductus Saboteur",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [
+                    ["autopistol-reductus-saboteur", 1],
+                    ["close-combat-weapon-reductus-saboteur", 1],
+                    ["demolition-charges", 1],
+                    ["remote-explosives", 1]
+                  ]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [
+              ["autopistol-reductus-saboteur", 1],
+              ["close-combat-weapon-reductus-saboteur", 1],
+              ["demolition-charges", 1],
+              ["remote-explosives", 1]
+            ],
+            bare: 0,
+            caps: [
+              ["autopistol-reductus-saboteur", 1],
+              ["close-combat-weapon-reductus-saboteur", 1],
+              ["demolition-charges", 1],
+              ["remote-explosives", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "sanctus",
+      name: "Sanctus",
+      aliases: [],
+      bsdata: ["3d6c-357e-3c09-813c"],
+      itemRefs: {
+        "99d7-a560-c622-46b0": "close-combat-weapon-sanctus",
+        "71de-12da-5c48-e26a": "cult-sniper-rifle",
+        "567e-ca3e-365e-4c6a": "sanctus-bio-dagger"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Great Devourer", "Sanctus"],
+      factionKeywords: ["Genestealer Cults"],
+      owned: ["Infantry", "Character", "Great Devourer", "Sanctus", "Genestealer Cults"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 60, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "cloaked-assassin-genestealer-cults",
+        "creeping-shadow-genestealer-cults",
+        "psychic-spoor-genestealer-cults",
+        "deep-strike",
+        "infiltrators",
+        "lone-operative",
+        "stealth"
+      ],
+      profiles: [{ name: "Sanctus", stats: { M: "6\"", T: "3", SV: "5+", W: "3", LD: "7+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "close-combat-weapon-sanctus",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "3+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "cult-sniper-rifle",
+          name: "Cult sniper rifle",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Cult sniper rifle",
+              range: "36\"",
+              a: "1",
+              skill: "3+",
+              s: "7",
+              ap: "-2",
+              d: "3",
+              abilities: ["Anti-Psyker 2+", "Heavy", "Precision"]
+            }
+          ]
+        },
+        {
+          id: "sanctus-bio-dagger",
+          name: "Sanctus bio-dagger",
+          type: "melee",
+          profiles: [
+            {
+              name: "Sanctus bio-dagger",
+              range: "Melee",
+              a: "6",
+              skill: "2+",
+              s: "3",
+              ap: "-2",
+              d: "2",
+              abilities: ["Anti-Infantry 3+", "Precision"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "cloaked-assassin-genestealer-cults",
+          name: "Cloaked Assassin",
+          label: "Cloaked Assassin",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "shooting"],
+          text: "Your opponent cannot target this unit with Overwatch.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "creeping-shadow-genestealer-cults",
+          name: "Creeping Shadow",
+          label: "Creeping Shadow",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "Each time an enemy unit ends a move, you can use this ability, if this model is equipped with one weapon named \"Cult sniper rifle\", during your opponent's Movement phase, while the triggering unit is within 8\" of this unit and this unit is unengaged, this unit can make a Normal move of up to 6\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "psychic-spoor-genestealer-cults",
+          name: "Psychic Spoor",
+          label: "Psychic Spoor",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "shooting", "fight"],
+          text: "At the start of the first battle round:\n  - Select one enemy unit (referred to below as the prey selection) (your Prey target). For the rest of the battle, each time this model makes an attack against it, while the target is a prey, you can re-roll Hit rolls for attacks made by this model; you can re-roll Wound rolls for attacks made by this model.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "infiltrators",
+          name: "Infiltrators",
+          label: "Infiltrators",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "lone-operative",
+          name: "Lone Operative",
+          label: "Lone Operative",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Sanctus",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "close-combat-weapon-sanctus": "Close combat weapon",
+        "cult-sniper-rifle": "Cult sniper rifle",
+        "sanctus-bio-dagger": "Sanctus bio-dagger"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Sanctus",
+            label: "Sanctus",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["close-combat-weapon-sanctus", 1], ["cult-sniper-rifle", 1]], [["sanctus-bio-dagger", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["sanctus-bio-dagger", 1]],
+            bare: 0,
+            caps: [["close-combat-weapon-sanctus", 1], ["cult-sniper-rifle", 1], ["sanctus-bio-dagger", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    }
+  ],
+  detachments: [
+    {
+      id: "biosanctic-broodsurge",
+      name: "Biosanctic Broodsurge",
+      dp: 2,
+      forceDispositions: ["Take and Hold"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "hypermorphic-fury-genestealer-cults",
+          name: "Hypermorphic Fury",
+          phases: ["shooting", "charge", "fight"],
+          text: "Add 1 to this unit's Charge rolls.\nWhen a friendly ABERRANTS, BIOPHAGUS or PURESTRAIN GENESTEALERS unit is selected to fight, until the end of the phase, if the triggering unit charged this turn, add 1 to the Attacks characteristic of melee weapons equipped by the triggering unit.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "predatory-instincts-biosanctic-broodsurge-genestealer-cults",
+          name: "Predatory Instincts",
+          cost: 20,
+          detachmentId: "biosanctic-broodsurge",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Abominant"], ["Biophagus"], ["Patriarch"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "You can use this ability: This unit gains the Infiltrators ability.\nThis unit is eligible to be targeted with the Heroic Intervention Stratagem even if it has already been targeted with that Stratagem this phase.\nReduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.\nThis unit's Heroic Intervention ability has no limit on its number of uses, and this use does not count toward that ability's limit for other units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "biomorph-adaptation-biosanctic-broodsurge-genestealer-cults",
+          name: "Biomorph Adaptation",
+          cost: 25,
+          detachmentId: "biosanctic-broodsurge",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Abominant"], ["Patriarch"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Improve the Armour Penetration characteristic of melee weapons equipped by this model by 1.\nImprove the Damage characteristic of melee weapons equipped by this model by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "mutagenic-regeneration-biosanctic-broodsurge-genestealer-cults",
+          name: "Mutagenic Regeneration",
+          cost: 10,
+          detachmentId: "biosanctic-broodsurge",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Abominant"], ["Patriarch"], ["Biophagus"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "During the Command phase, one model in this unit regains up to 1 lost wound.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "alien-majesty-biosanctic-broodsurge-genestealer-cults",
+          name: "Alien Majesty",
+          cost: 15,
+          detachmentId: "biosanctic-broodsurge",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Abominant"], ["Patriarch"], ["Biophagus"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While an enemy unit is within Engagement Range of this unit, subtract 1 from that unit's Objective Control characteristic.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "evasive-vanguard-biosanctic-broodsurge-genestealer-cults",
+          name: "EVASIVE VANGUARD",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Each time an enemy unit ends a move, before those markers are removed, you can use this ability, while the triggering unit is within 8\" of a cult ambush marker, move the cult ambush marker anywhere on the battlefield more than 8\" horizontally away from all enemy units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "saintly-paroxysm-biosanctic-broodsurge-genestealer-cults",
+          name: "SAINTLY PAROXYSM",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Character"],
+          text: "Each time an enemy unit destroys a friendly CHARACTER GENESTEALER CULTS model, until the end of the phase:\n  - This model is eligible to be targeted with Stratagems even if it has just been destroyed.\n  - Roll one D6: on a 2+, unless this model has the ABOMINANT or PATRIARCH keyword, the triggering unit suffers D3 mortal wounds; if this model has the ABOMINANT or PATRIARCH keyword, the triggering unit suffers 2D3 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "gene-twisted-muscle-biosanctic-broodsurge-genestealer-cults",
+          name: "GENE-TWISTED MUSCLE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Against MONSTER or VEHICLE targets, until the end of the phase, add 1 to this unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "hyper-metabolic-vigour-biosanctic-broodsurge-genestealer-cults",
+          name: "HYPER-METABOLIC VIGOUR",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When this unit ends a Pile-in or Consolidation move, until the end of the phase:\n  - Add 3\" to this unit's Pile-in and Consolidation moves.\n  - This unit must end its move either closer to the closest enemy model or as close as possible to the closest enemy unit, during its Pile-in and Consolidation moves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "stimulated-bio-surge-biosanctic-broodsurge-genestealer-cults",
+          name: "STIMULATED BIO-SURGE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["charge"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase, add 2 to this unit's Charge rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "bio-horror-revelation-biosanctic-broodsurge-genestealer-cults",
+          name: "BIO-HORROR REVELATION",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "At the start of your opponent's Shooting phase, until the end of the phase:\n  - When this unit is selected to shoot, while an enemy unit is within 9\" of this unit, that unit must take a Leadership test, applying -1 to that test; if the triggering leadership roll was a failure and the target unit is the same unit as this unit, subtract 1 from that unit's Hit rolls.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "brood-brothers-auxilia",
+      name: "Brood Brothers Auxilia",
+      dp: 2,
+      forceDispositions: ["Take and Hold"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "integrated-tactics-genestealer-cults",
+          name: "Integrated Tactics",
+          phases: ["shooting"],
+          text: "When a friendly ASTRA MILITARUM unit is selected to shoot, you can use this ability, until the end of the phase:\n  - Select one enemy unit that is within 18\" of the triggering unit and visible to the triggering unit:\n    - The triggering unit must target that unit with ranged weapons.\n    - That unit is caught in overlapping fire.\n    - While the target is caught in overlapping fire, while making ranged attacks, add 1 to friendly GENESTEALER CULTS models' Hit rolls.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "brood-brothers-genestealer-cults",
+          name: "Brood Brothers",
+          phases: [],
+          text: "Your army can include ASTRA MILITARUM units (excluding AIRCRAFT, COMMISSAR, EPIC HERO, MILITARUM TEMPESTUS, OGRYN, RATLING, TECH-PRIEST ENGINSEER or MINISTORUM PRIEST units).\nThis unit must be your Warlord.\nFriendly ASTRA MILITARUM units lose the Voice of Command ability.",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "martial-espionage-brood-brothers-auxilia-genestealer-cults",
+          name: "Martial Espionage",
+          cost: 25,
+          detachmentId: "brood-brothers-auxilia",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Genestealer Cults", "Infantry"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When a friendly ASTRA MILITARUM unit with the INFANTRY or MOUNTED keyword within 9\" of this model is selected to shoot, you can use this ability, once per turn per model, until the end of the phase, while a friendly ASTRA MILITARUM unit with the INFANTRY or MOUNTED keyword is within 9\" of this model, improve the Armour Penetration characteristic of ranged weapons equipped by the triggering unit by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "adaptive-reprisal-brood-brothers-auxilia-genestealer-cults",
+          name: "Adaptive Reprisal",
+          cost: 15,
+          detachmentId: "brood-brothers-auxilia",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Genestealer Cults", "Infantry"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When you target this unit with the Heroic Intervention Stratagem, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "the-hero-returned-brood-brothers-auxilia-genestealer-cults",
+          name: "The Hero Returned",
+          cost: 20,
+          detachmentId: "brood-brothers-auxilia",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Genestealer Cults", "Infantry"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Improve this unit's Leadership characteristic by 1.\nImprove this unit's Objective Control characteristic by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "fire-point-commander-brood-brothers-auxilia-genestealer-cults",
+          name: "Fire-point Commander",
+          cost: 10,
+          detachmentId: "brood-brothers-auxilia",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Genestealer Cults", "Infantry"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When you target this unit with the Fire Overwatch Stratagem, for this activation, this unit's Hit rolls succeed only on an unmodified 5+.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "in-the-shadow-of-iron-brood-brothers-auxilia-genestealer-cults",
+          name: "IN THE SHADOW OF IRON",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "regimental-reinforcements-brood-brothers-auxilia-genestealer-cults",
+          name: "REGIMENTAL REINFORCEMENTS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Infantry"],
+          text: "Each time a friendly ASTRA MILITARUM INFANTRY REGIMENT unit (excluding ARTILLERY or CHARACTER units) is destroyed, once per battle per army, until the end of the phase:\n  - This unit is eligible to be targeted with Stratagems even if it has just been destroyed.\n  - Roll one D6: on a 3+, place a cult ambush marker; add a new unit identical to that unit to your army.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "suppress-and-overwhelm-brood-brothers-auxilia-genestealer-cults",
+          name: "SUPPRESS AND OVERWHELM",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Astra Militarum"],
+          text: "Until the end of the turn:\n  - After a friendly ASTRA MILITARUM unit shoots, you can use this ability:\n    - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence. That unit cannot be targeted with the Fire Overwatch Stratagem.\n  - After a friendly GENESTEALER CULTS ASTRA MILITARUM unit selects targets for its charge but before it makes a Charge move, you can use this ability: you can re-roll the Charge roll.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "acceptable-losses-brood-brothers-auxilia-genestealer-cults",
+          name: "ACCEPTABLE LOSSES",
+          cp: 2,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "symbiotic-destruction-brood-brothers-auxilia-genestealer-cults",
+          name: "SYMBIOTIC DESTRUCTION",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "a-dark-network-brood-brothers-auxilia-genestealer-cults",
+          name: "A DARK NETWORK",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Each time an enemy unit ends an Ingress move during the Reinforcements step of your opponent's Movement phase, this unit can make a Normal move of up to 6\".",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "final-day",
+      name: "Final Day",
+      dp: 2,
+      forceDispositions: ["Purge the Foe"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "psionic-parasitism-genestealer-cults",
+          name: "Psionic Parasitism",
+          phases: ["command", "movement", "shooting", "fight"],
+          text: "At the end of your Movement phase, until the start of your next Movement phase:\n  For each friendly SYNAPSE TYRANIDS unit:\n    - You can:\n      - Select one friendly GENESTEALER CULTS unit (excluding PATRIARCH or PURESTRAIN GENESTEALERS units) that is within 9\" of this unit and visible to this unit (referred to below as the cult):\n        - Select one friendly TYRANIDS unit that is within 9\" of this unit and visible to this unit (referred to below as the brood):\n          - Roll D3+1, then:\n            - The chosen cult suffers a number of mortal wounds equal to the result of that roll.\n            - One model in the chosen brood regains up to a number of lost wounds equal to the result of that roll.\n          - Add 1 to the chosen brood's Hit rolls.\nFriendly TYRANIDS units gain the Catalyst ability:\n  - While an enemy unit is within 6\" of this unit, if the attack targets that unit, add 1 to friendly GENESTEALER CULTS units' Hit rolls.",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "synaptic-auger-final-day-genestealer-cults",
+          name: "Synaptic Auger",
+          cost: 15,
+          detachmentId: "final-day",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Tyranids"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "enraptured-damnation-final-day-genestealer-cults",
+          name: "Enraptured Damnation",
+          cost: 10,
+          detachmentId: "final-day",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Genestealer Cults"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Enemy units cannot target this unit with the Fire Overwatch Stratagem.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "vanguard-tyrant-final-day-genestealer-cults",
+          name: "Vanguard Tyrant",
+          cost: 25,
+          detachmentId: "final-day",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Winged Hive Tyrant"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Improve the Strength characteristic of melee weapons equipped by this model by 1.\nImprove the Armour Penetration characteristic of melee weapons equipped by this model by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "inhuman-integration-final-day-genestealer-cults",
+          name: "Inhuman Integration",
+          cost: 20,
+          detachmentId: "final-day",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Genestealer Cults"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While the target unit is an enemy unit and the target is within 6\" of a friendly TYRANIDS unit, this unit's weapons gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "hyperferocity-final-day-genestealer-cults",
+          name: "HYPERFEROCITY",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Genestealer Cults"],
+          text: "Until the end of the phase:\n  - While the target is not within 6\" of a friendly TYRANIDS unit, you can re-roll Wound rolls of 1.\n  - While the target is within 6\" of a friendly TYRANIDS unit, you can re-roll Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "psi-surge-final-day-genestealer-cults",
+          name: "PSI SURGE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "avenge-the-star-children-final-day-genestealer-cults",
+          name: "AVENGE THE STAR CHILDREN",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Character", "Tyranids"],
+          text: "After an enemy unit shoots or after an enemy unit fights, for the rest of the battle:\n  - This unit is eligible to be targeted with Stratagems even if it has just been destroyed.\n  - Select the triggering unit (your Avenge the Star Children Target). For the rest of the battle, each time a friendly unit makes an attack against it:\n    - Add 1 to friendly GENESTEALER CULTS models' Hit rolls.\n    - Add 1 to friendly GENESTEALER CULTS models' Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "divine-imperative-final-day-genestealer-cults",
+          name: "DIVINE IMPERATIVE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["charge"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "darting-attacks-final-day-genestealer-cults",
+          name: "DARTING ATTACKS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["charge", "shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Tyranids"],
+          text: "Until the end of the phase:\n  - This unit is eligible to shoot in a turn in which it Fell Back.\n  - This unit is eligible to declare a charge in a turn in which it Fell Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "resistance-tunnels-final-day-genestealer-cults",
+          name: "RESISTANCE TUNNELS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "At the end of your opponent's Fight phase, this unit can be placed into Strategic Reserves.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "heroes-of-the-uprising",
+      name: "Heroes of the Uprising",
+      dp: 1,
+      forceDispositions: ["Disruption"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "killer-reputation-genestealer-cults",
+          name: "Killer Reputation",
+          phases: [],
+          text: "Friendly models with the KELERMORPH, LOCUS, REDUCTUS SABOTEUR or SANCTUS keyword gain the KILLER keyword.\nYou can re-roll Hit rolls of 1 for attacks made by friendly KILLER models.\nYou can re-roll Wound rolls of 1 for attacks made by friendly KILLER models.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "gene-tailored-toxins-heroes-of-the-uprising-genestealer-cults",
+          name: "Gene-tailored Toxins",
+          cost: 35,
+          detachmentId: "heroes-of-the-uprising",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["locus", ["Genestealer Cults"]], ["sanctus", ["Genestealer Cults"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Improve this model's Damage characteristic by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "contraband-munitions-heroes-of-the-uprising-genestealer-cults",
+          name: "Contraband Munitions",
+          cost: 20,
+          detachmentId: "heroes-of-the-uprising",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["kelermorph", ["Genestealer Cults"]], ["reductus-saboteur", ["Genestealer Cults"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Improve the Strength characteristic of ranged weapons equipped by models in this unit by 2.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "surging-broodworship-heroes-of-the-uprising-genestealer-cults",
+          name: "Surging Broodworship",
+          cp: 1,
+          type: null,
+          phases: ["shooting", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When a friendly KILLER unit is selected to shoot or fight, until the end of the phase, the weapons of KILLER models in that unit gain [DEVASTATING WOUNDS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "loyal-to-the-end-heroes-of-the-uprising-genestealer-cults",
+          name: "Loyal to the End",
+          cp: 1,
+          type: null,
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["KILLER"],
+          text: "When an enemy unit targets a friendly KILLER unit, until the end of the phase:\n  - When a model in this unit is destroyed, unless this unit has fought this phase, roll one D6: on 1, that unit suffers 1 mortal wound; on 2-6, do not remove that model yet; when its unit is selected to fight, it can fight; remove it after its unit has finished fighting or at the end of the phase, whichever happens first.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "living-up-to-legend-heroes-of-the-uprising-genestealer-cults",
+          name: "Living Up to Legend",
+          cp: 1,
+          type: null,
+          phases: ["shooting", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "After a friendly KILLER unit resolves its attacks, if (one or more enemy units destroyed as a result of that event or one or more enemy CHARACTER models destroyed as a result of that event) and ((during the Shooting phase and in your turn) or during the Fight phase), you can use this ability, until the end of the phase, friendly units within 12\" are no longer Battle-shocked.",
+          generated: true,
+          quality: "approx"
+        }
+      ]
+    },
+    {
+      id: "host-of-ascension",
+      name: "Host of Ascension",
+      dp: 3,
+      forceDispositions: ["Take and Hold", "Reconnaissance"],
+      tags: ["hosts"],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "a-perfect-ambush-genestealer-cults",
+          name: "A Perfect Ambush",
+          phases: ["shooting", "fight"],
+          text: "Each time a friendly GENESTEALER CULTS unit ends an Ingress move, until the end of your next Fight phase, that unit's weapons gain [SUSTAINED HITS 1] and [IGNORES COVER].",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "prowling-agitant-host-of-ascension-genestealer-cults",
+          name: "Prowling Agitant",
+          cost: 15,
+          detachmentId: "host-of-ascension",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Genestealer Cults"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Each time an enemy unit ends a move, during your opponent's Movement phase, while the triggering unit is within 8\" of this unit and this unit is unengaged, this unit can make a Normal move of up to D6\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "a-chink-in-their-armour-host-of-ascension-genestealer-cults",
+          name: "A Chink In Their Armour",
+          cost: 20,
+          detachmentId: "host-of-ascension",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Genestealer Cults"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When this unit ends an Ingress move, until the end of your next Fight phase, ranged weapons equipped by models in this unit gain [LETHAL HITS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "our-time-is-nigh-host-of-ascension-genestealer-cults",
+          name: "Our Time is Nigh",
+          cost: 20,
+          detachmentId: "host-of-ascension",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Genestealer Cults"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When a Charge is declared, you can use this ability, once per battle per model, until the end of the phase, add 2 to this unit's Charge rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "assassination-edict-host-of-ascension-genestealer-cults",
+          name: "Assassination Edict",
+          cost: 15,
+          detachmentId: "host-of-ascension",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Genestealer Cults"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Against CHARACTER targets, add 1 to this unit's Hit rolls.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "coordinated-trap-host-of-ascension-genestealer-cults",
+          name: "COORDINATED TRAP",
+          cp: 2,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "primed-and-readied-host-of-ascension-genestealer-cults",
+          name: "PRIMED AND READIED",
+          cp: 2,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Genestealer Cults"],
+          text: "Until the end of the phase, this unit scores Critical Hits on Hit rolls of 5+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "tunnel-crawlers-host-of-ascension-genestealer-cults",
+          name: "TUNNEL CRAWLERS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Genestealer Cults"],
+          text: "Until the end of the turn:\n  - This unit can be set up on the battlefield more than 6\" away from all enemy models.\n  - This unit cannot declare a charge.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "lying-in-wait-host-of-ascension-genestealer-cults",
+          name: "LYING IN WAIT",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Battleline", "Genestealer Cults"],
+          text: "When this unit is set up, until the end of the phase, this unit can be set up on the battlefield using a Cult Ambush marker, wholly within 6\" of that marker.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "return-to-the-shadows-host-of-ascension-genestealer-cults",
+          name: "RETURN TO THE SHADOWS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Genestealer Cults", "Infantry"],
+          text: "At the end of your opponent's Fight phase, this unit can be placed into Strategic Reserves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "a-deadly-snare-host-of-ascension-genestealer-cults",
+          name: "A DEADLY SNARE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["charge"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Genestealer Cults", "Infantry"],
+          text: "After an enemy unit selects targets for its charge but before it makes a Charge move:\n  - Roll one D6:\n    - On 1: Nothing happens.\n    - On 2-4: The triggering unit suffers D3 mortal wounds.\n    - On 5-6: The triggering unit suffers 3 mortal wounds.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "outlander-claw",
+      name: "Outlander Claw",
+      dp: 2,
+      forceDispositions: ["Reconnaissance"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "rapid-takeover-genestealer-cults",
+          name: "Rapid Takeover",
+          phases: ["command"],
+          text: "While this unit is not Battle-shocked, add 1 to this model's Objective Control characteristic.\nAt the end of the Command phase, if you control one or more objectives, while a friendly ATALAN JACKALS unit is within range of an objective marker you control, objective markers this model controls remain under your control until your opponent's Level of Control over them is greater than yours at the end of a phase.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      enhancements: [
+        {
+          id: "serpentine-tactics-outlander-claw-genestealer-cults",
+          name: "Serpentine Tactics",
+          cost: 10,
+          detachmentId: "outlander-claw",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Genestealer Cults", "Mounted"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit is eligible to shoot in a turn in which it Fell Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "cartographic-data-leech-outlander-claw-genestealer-cults",
+          name: "Cartographic Data-leech",
+          cost: 10,
+          detachmentId: "outlander-claw",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Genestealer Cults"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "starfall-shells-outlander-claw-genestealer-cults",
+          name: "Starfall Shells",
+          cost: 10,
+          detachmentId: "outlander-claw",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Genestealer Cults", "Mounted"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the start of your next Shooting phase:\n  - Select one enemy unit that was hit by an attack made by the triggering unit by cult sniper rifle during that shooting sequence. Subtract 1 from that unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "assault-commando-outlander-claw-genestealer-cults",
+          name: "Assault Commando",
+          cost: 15,
+          detachmentId: "outlander-claw",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Genestealer Cults"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While making ranged attacks, if this unit disembarked from a Transport this turn, you can re-roll Hit rolls.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "along-shadowed-trails-outlander-claw-genestealer-cults",
+          name: "ALONG SHADOWED TRAILS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Each time an enemy unit ends a move, you can use this ability, move the cult ambush marker.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "devoted-crew-outlander-claw-genestealer-cults",
+          name: "DEVOTED CREW",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When an enemy unit targets this unit, until the end of the phase, subtract 1 from the Damage characteristic of the attacking unit's attacks.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "close-range-shoot-out-outlander-claw-genestealer-cults",
+          name: "CLOSE-RANGE SHOOT-OUT",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Genestealer Cults"],
+          text: "While the target unit is an enemy unit and the target is within 18\" of the attacking unit, until the end of the phase, ranged weapons equipped by models in this unit gain [LETHAL HITS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "rapid-feint-outlander-claw-genestealer-cults",
+          name: "RAPID FEINT",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Each time an enemy unit ends a Normal, Advance or Fall Back move, this unit can make a Normal move of up to 6\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deft-manoeuvring-outlander-claw-genestealer-cults",
+          name: "DEFT MANOEUVRING",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When an enemy unit targets this unit, until the end of the phase, this unit has a 4+ invulnerable save.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "encircling-the-prey-outlander-claw-genestealer-cults",
+          name: "ENCIRCLING THE PREY",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Genestealer Cults"],
+          text: "At the end of your opponent's Fight phase, this unit can be placed into Strategic Reserves.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "purestrain-broodswarm",
+      name: "Purestrain Broodswarm",
+      dp: 1,
+      forceDispositions: ["Priority Assets"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "enemy-within-genestealer-cults",
+          name: "Enemy Within",
+          phases: [],
+          text: "At the end of your opponent's Fight phase, friendly PURESTRAIN GENESTEALERS units that are unengaged can be placed into Strategic Reserves.\nYou cannot select this Detachment together with another PURESTRAIN Detachment.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "mark-of-the-star-children-upgrade-purestrain-broodswarm-genestealer-cults",
+          name: "Mark of the Star Children (Upgrade)",
+          cost: 30,
+          detachmentId: "purestrain-broodswarm",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["purestrain-genestealers", ["Genestealer Cults"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Improve this unit's Toughness characteristic by 1.\nSet this unit's Save characteristic to 4+.\nImprove the Strength characteristic of melee weapons equipped by models in this unit by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "talons-of-the-sire-purestrain-broodswarm-genestealer-cults",
+          name: "Talons of the Sire",
+          cost: 15,
+          detachmentId: "purestrain-broodswarm",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["patriarch", ["Genestealer Cults"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "You can re-roll Wound rolls of 1.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "inhuman-reactions-purestrain-broodswarm-genestealer-cults",
+          name: "Inhuman Reactions",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Purestrain Genestealers"],
+          text: "Each time an enemy unit ends a move, while the triggering unit is within 8\" of a friendly PURESTRAIN GENESTEALERS unit that is unengaged, this unit can make a Normal move of up to D3+3\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "crawling-horror-purestrain-broodswarm-genestealer-cults",
+          name: "Crawling Horror",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Purestrain Genestealers"],
+          text: "At the start of your opponent's Movement phase, until the end of the turn, subtract 6\" from this unit's detection range.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "lurk-and-strike-purestrain-broodswarm-genestealer-cults",
+          name: "Lurk and Strike",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Purestrain Genestealers"],
+          text: "When a friendly PURESTRAIN GENESTEALERS unit is selected to make a Fall Back move, until the end of the phase, that unit is eligible to declare a charge.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "xenocreed-congregation",
+      name: "Xenocreed Congregation",
+      dp: 2,
+      forceDispositions: ["Priority Assets"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "unquestioning-fanaticism-genestealer-cults",
+          name: "Unquestioning Fanaticism",
+          phases: ["movement", "charge"],
+          text: "While this model is leading a unit:\n  - You can re-roll a failed Advance roll.\n  - You can re-roll a failed Charge roll.\n  - If this unit has the MAGUS, PRIMUS or ACOLYTE ICONWARD keywords, this model has Feel No Pain 3+.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      enhancements: [
+        {
+          id: "gene-sires-reliquant-xenocreed-congregation-genestealer-cults",
+          name: "Gene-sire\u2019s Reliquant",
+          cost: 5,
+          detachmentId: "xenocreed-congregation",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Primus"], ["Magus"], ["Acolyte Iconward"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "You can re-roll the Battle-shock roll.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "denunciator-of-tyrants-xenocreed-congregation-genestealer-cults",
+          name: "Denunciator of Tyrants",
+          cost: 25,
+          detachmentId: "xenocreed-congregation",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Magus"], ["Acolyte Iconward"], ["Primus"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Against CHARACTER targets:\n  - Add 1 to this unit's Hit rolls.\n  - Add 1 to this unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deeds-that-speak-to-the-masses-xenocreed-congregation-genestealer-cults",
+          name: "Deeds that Speak to the Masses",
+          cost: 25,
+          detachmentId: "xenocreed-congregation",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Primus"], ["Magus"], ["Acolyte Iconward"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "You gain 2 Resurgence points.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "incendiary-inspiration-xenocreed-congregation-genestealer-cults",
+          name: "Incendiary Inspiration",
+          cost: 15,
+          detachmentId: "xenocreed-congregation",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Primus"], ["Acolyte Iconward"], ["Magus"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit is eligible to declare a charge in a turn in which it Advanced.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "vengeance-for-the-martyr-xenocreed-congregation-genestealer-cults",
+          name: "VENGEANCE FOR THE MARTYR!",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Character", "Genestealer Cults"],
+          text: "Each time an enemy unit destroys a friendly CHARACTER GENESTEALER CULTS model:\n  - Select the triggering unit (your Vengeance for the Martyr Target). For the rest of the battle, each time a friendly unit makes an attack against it:\n    - Unless that model has the ACOLYTE ICONWARD, MAGUS or PRIMUS keyword, you can re-roll Hit rolls of 1 for attacks made by friendly models with the ACOLYTE HYBRIDS, HYBRID METAMORPHS or NEOPHYTE HYBRIDS keyword.\n    - If that model has the ACOLYTE ICONWARD, MAGUS or PRIMUS keyword, you can re-roll Hit rolls for attacks made by friendly models with the ACOLYTE HYBRIDS, HYBRID METAMORPHS or NEOPHYTE HYBRIDS keyword.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "frenzied-devotion-xenocreed-congregation-genestealer-cults",
+          name: "FRENZIED DEVOTION",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase:\n  - Improve the Attacks characteristic of melee weapons equipped by models (excluding CHARACTER models) in this unit by 1.\n  - Improve the Weapon Skill characteristic of melee weapons equipped by models (excluding CHARACTER models) in this unit by 1.\n  - Melee weapons equipped by models in this unit gain [HAZARDOUS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "tireless-fervour-xenocreed-congregation-genestealer-cults",
+          name: "TIRELESS FERVOUR",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["charge"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase, this unit is eligible to declare a charge even if it Advanced this turn or it Fell Back this turn.\nWhen a Charge is declared, you can use this ability, until the end of the phase:\n  - You can re-roll the Charge roll.\n  - The triggering unit must end its move where the triggering unit is within Engagement Range of an enemy unit within Engagement Range of a friendly CHARACTER unit, during its Charge moves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "transcendent-celerity-xenocreed-congregation-genestealer-cults",
+          name: "TRANSCENDENT CELERITY",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase, ranged weapons equipped by models in this unit gain [ASSAULT].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "the-downtrodden-rise-xenocreed-congregation-genestealer-cults",
+          name: "THE DOWNTRODDEN RISE",
+          cp: 2,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "At the end of your opponent's Movement phase, you can use this ability, until the end of the phase:\n  - This unit can be set up on the battlefield.\n  - This unit can be set up on the battlefield more than 6\" away from all enemy models.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "the-path-of-anguish-xenocreed-congregation-genestealer-cults",
+          name: "THE PATH OF ANGUISH",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "After an enemy unit shoots, until the end of the phase:\n  - This unit can make a Normal move of up to D6\"; it must end that move as close as possible to the closest enemy unit (excluding AIRCRAFT).\n  - This unit is eligible to move even if it is within Engagement Range of enemy units.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "xenocult-masses",
+      name: "Xenocult Masses",
+      dp: 1,
+      forceDispositions: ["Reconnaissance"],
+      tags: ["hosts"],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "hordes-of-the-faithful-genestealer-cults",
+          name: "Hordes of the Faithful",
+          phases: [],
+          text: "During your Command phase, while a friendly NEOPHYTE HYBRIDS unit is within the terrain area terrain area, that unit regains up to 3 lost wounds.\nYou cannot select this Detachment together with another HOSTS Detachment.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "inspired-to-greatness-xenocult-masses-genestealer-cults",
+          name: "Inspired to Greatness",
+          cost: 15,
+          detachmentId: "xenocult-masses",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["magus", ["Genestealer Cults"]], ["primus", ["Genestealer Cults"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "You can re-roll Damage rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "devious-disguises-upgrade-xenocult-masses-genestealer-cults",
+          name: "Devious Disguises (Upgrade)",
+          cost: 15,
+          detachmentId: "xenocult-masses",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["neophyte-hybrids", ["Genestealer Cults"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Subtract 3\" from this unit's detection range.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "slunk-from-the-underbelly-xenocult-masses-genestealer-cults",
+          name: "Slunk From the Underbelly",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Neophyte Hybrids"],
+          text: "When an enemy unit targets a friendly NEOPHYTE HYBRIDS unit, while every model in this unit is within the terrain area terrain area, against ranged attacks, until the attacking unit finishes resolving its attacks, worsen the Armour Penetration characteristic of the attacking unit's attacks by 1.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "eyes-of-the-cult-xenocult-masses-genestealer-cults",
+          name: "Eyes of the Cult",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "During the Shooting phase, until the end of the phase, while an enemy unit is within a terrain area, add 6\" to that unit's detection range.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "fanatical-hail-xenocult-masses-genestealer-cults",
+          name: "Fanatical Hail",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Neophyte Hybrids"],
+          text: "When a friendly NEOPHYTE HYBRIDS unit is selected to shoot, until the end of the phase:\n  - Select one enemy unit (your Fanatical Hail Target). Each time a friendly unit makes an attack against it, while making ranged attacks, you can re-roll Hit rolls.",
+          generated: true,
+          quality: "approx"
+        }
+      ]
+    }
+  ]
+});

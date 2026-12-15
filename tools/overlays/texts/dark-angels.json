@@ -1,0 +1,12 @@
+{
+  "hinweis": "Eigene englische Regeltexte für Regeln ohne Text im Datensatz. 'text' ausfüllen und im Ordner tools/ 'npm run build-data' ausführen. Ausgefüllte Einträge haben Vorrang vor generierten Beschreibungen; ein Eintrag mit 'text' kann auch eine ungenaue generierte Beschreibung ersetzen, dazu den Eintrag mit dem Schlüssel (z. B. \"stratagem:<id>\") von Hand hinzufügen. Leere Einträge werden bei jedem Lauf neu erzeugt.",
+  "entries": {
+    "army:the-deathwing-dark-angels": {
+      "name": "The Deathwing",
+      "where": [
+        "Fraktionsregel"
+      ],
+      "text": ""
+    }
+  }
+}

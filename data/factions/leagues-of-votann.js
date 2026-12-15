@@ -1,1 +1,6942 @@
-FACTION_LIBRARY.register({"id":"leagues-of-votann","name":"Leagues of Votann","parentId":null,"keywords":["Leagues of Votann"],"alliance":"Xenos","armyRules":[{"id":"prioritised-efficiency-leagues-of-votann","name":"Prioritised Efficiency","text":"","sections":[],"phases":[]}],"keywordLimits":[],"choiceGroups":[],"units":[{"id":"arkanyst-evaluator","name":"Arkanyst Evaluator","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Arkanyst Evaluator"],"factionKeywords":["Leagues of Votann"],"owned":["Infantry","Character","Arkanyst Evaluator","Leagues of Votann"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,70,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["resource-transmutation-leagues-of-votann","science-guild-support-leagues-of-votann","deadly-demise","prioritised-efficiency-leagues-of-votann"],"profiles":[{"name":"Arkanyst Evaluator","stats":{"M":"5\"","T":"5","SV":"3+","W":"4","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"close-combat-weapon","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"1","skill":"4+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"transmatter-inverter","name":"Transmatter inverter","type":"ranged","profiles":[{"name":"Half charge","range":"12\"","a":"3","skill":"2+","s":"8","ap":"-1","d":"1","abilities":["Rapid Fire 1"]},{"name":"Full charge","range":"18\"","a":"3","skill":"2+","s":"8","ap":"-2","d":"2","abilities":["Hazardous","Rapid Fire 2"]},{"name":"Overcharge","range":"24\"","a":"3","skill":"2+","s":"8","ap":"-3","d":"3","abilities":["Hazardous","Overcharge","Rapid Fire 3"]}]}],"abilities":[{"id":"resource-transmutation-leagues-of-votann","name":"Resource Transmutation","label":"Resource Transmutation","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"science-guild-support-leagues-of-votann","name":"Science Guild Support","label":"Science Guild Support","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 1","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"prioritised-efficiency-leagues-of-votann","name":"Prioritised Efficiency","label":"Prioritised Efficiency","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Arkanyst Evaluator","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon":"Close combat weapon","transmatter-inverter":"Transmatter inverter"},"loadout":{"rows":[{"name":"Arkanyst Evaluator","label":"Arkanyst Evaluator","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1],["transmatter-inverter",1]]]}],"alternate":[],"template":[],"bare":0,"caps":[["close-combat-weapon",1],["transmatter-inverter",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"berehk-stornbrow","name":"Berehk Stornbr\u00f6w","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Cthonian","Berehk Stornbr\u00f6w"],"factionKeywords":["Leagues of Votann"],"owned":["Infantry","Character","Epic Hero","Cthonian","Berehk Stornbr\u00f6w","Leagues of Votann"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,85,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["break-the-foe-leagues-of-votann","feel-no-pain","leader","relentless-avalanche-leagues-of-votann","prioritised-efficiency-leagues-of-votann"],"profiles":[{"name":"Berehk Stornbr\u00f6w","stats":{"M":"6\"","T":"6","SV":"5+","W":"5","LD":"7+","OC":"1","INV":"5+"},"notes":""}],"base":"40mm","weapons":[{"id":"kromloks-revenge","name":"Kroml\u00f4k\u2019s Revenge","type":"melee","profiles":[{"name":"Graviton strikes","range":"Melee","a":"4","skill":"2+","s":"10","ap":"-2","d":"4","abilities":["Anti-Monster 3+","Anti-Vehicle 3+"]},{"name":"Plasma sweeps","range":"Melee","a":"8","skill":"2+","s":"7","ap":"-2","d":"2","abilities":[]}]},{"id":"warforge-gauntlets","name":"Warforge Gauntlets","type":"melee","profiles":[{"name":"Warforge Gauntlets","range":"Melee","a":"2","skill":"2+","s":"6","ap":"-2","d":"1","abilities":["Extra Attacks"]}]}],"abilities":[{"id":"break-the-foe-leagues-of-votann","name":"Break the Foe","label":"Break the Foe","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 4+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"relentless-avalanche-leagues-of-votann","name":"Relentless Avalanche","label":"Relentless Avalanche","kind":"unit","wargear":null,"phases":["command","fight"],"text":""},{"id":"prioritised-efficiency-leagues-of-votann","name":"Prioritised Efficiency","label":"Prioritised Efficiency","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Berehk Stornbr\u00f6w","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"kromloks-revenge":"Kroml\u00f4k\u2019s Revenge","warforge-gauntlets":"Warforge Gauntlets"},"loadout":{"rows":[{"name":"Berehk Stornbr\u00f6w","label":"Berehk Stornbr\u00f6w","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["kromloks-revenge",1],["warforge-gauntlets",1]]]}],"alternate":[],"template":[["kromloks-revenge",1],["warforge-gauntlets",1]],"bare":0,"caps":[["kromloks-revenge",1],["warforge-gauntlets",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["cthonian-beserks"],"groups":[]}},{"id":"brokhyr-iron-master","name":"Br\u00f4khyr Iron-master","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Character","Infantry","Br\u00f4khyr","Iron-master","Br\u00f4khyr Iron-master"],"factionKeywords":["Leagues of Votann"],"owned":["Character","Infantry","Br\u00f4khyr","Iron-master","Br\u00f4khyr Iron-master","Leagues of Votann"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[5,null,70,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["brokhyr-guild-support-leagues-of-votann","forgewrought-expertise-leagues-of-votann","leader","multispectral-visor-leagues-of-votann","prioritised-efficiency-leagues-of-votann"],"profiles":[{"name":"Br\u00f4khyr Iron-master","stats":{"M":"5\"","T":"5","SV":"4+","W":"4","LD":"7+","OC":"1","INV":"-"},"notes":""},{"name":"Ironkin Assistant","stats":{"M":"5\"","T":"5","SV":"4+","W":"1","LD":"7+","OC":"1","INV":"-"},"notes":""},{"name":"E-COG","stats":{"M":"5\"","T":"5","SV":"4+","W":"1","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"28.5mm","weapons":[{"id":"autoch-pattern-bolt-pistol-brokhyr-iron-master","name":"Autoch-pattern bolt pistol","type":"ranged","profiles":[{"name":"Autoch-pattern bolt pistol","range":"12\"","a":"1","skill":"3+","s":"4","ap":"0","d":"1","abilities":[]}]},{"id":"close-combat-weapon","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"1","skill":"4+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"graviton-hammer","name":"Graviton hammer","type":"melee","profiles":[{"name":"Graviton hammer","range":"Melee","a":"3","skill":"4+","s":"9","ap":"-1","d":"3","abilities":["Anti-Monster 3+","Anti-Vehicle 3+"]}]},{"id":"graviton-rifle","name":"Graviton rifle","type":"ranged","profiles":[{"name":"Graviton rifle","range":"18\"","a":"3","skill":"3+","s":"5","ap":"-1","d":"3","abilities":["Anti-Monster 3+","Anti-Vehicle 3+"]}]},{"id":"las-beam-cutter","name":"Las-beam cutter","type":"ranged","profiles":[{"name":"Las-beam cutter","range":"6\"","a":"1","skill":"4+","s":"6","ap":"-3","d":"1","abilities":[]}]},{"id":"manipulator-arms","name":"Manipulator arms","type":"melee","profiles":[{"name":"Manipulator arms","range":"Melee","a":"3","skill":"4+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"plasma-torch","name":"Plasma torch","type":"melee","profiles":[{"name":"Plasma torch","range":"Melee","a":"1","skill":"4+","s":"6","ap":"-3","d":"2","abilities":[]}]}],"abilities":[{"id":"brokhyr-guild-support-leagues-of-votann","name":"Br\u00f4khyr Guild Support","label":"Br\u00f4khyr Guild Support","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"forgewrought-expertise-leagues-of-votann","name":"Forgewrought Expertise","label":"Forgewrought Expertise","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"multispectral-visor-leagues-of-votann","name":"Multispectral Visor","label":"Multispectral Visor","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"prioritised-efficiency-leagues-of-votann","name":"Prioritised Efficiency","label":"Prioritised Efficiency","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Br\u00f4khyr Iron-master","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Ironkin Assistant","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"E-COG with Autoch-pattern Bolt Pistol","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"E-COG with Plasma Torch","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"E-COG with Manipulator Arms","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"autoch-pattern-bolt-pistol-brokhyr-iron-master":"Autoch-pattern bolt pistol","close-combat-weapon":"Close combat weapon","graviton-hammer":"Graviton hammer","graviton-rifle":"Graviton rifle","las-beam-cutter":"Las-beam cutter","manipulator-arms":"Manipulator arms","plasma-torch":"Plasma torch"},"loadout":{"rows":[{"name":"Br\u00f4khyr Iron-master","label":"Br\u00f4khyr Iron-master","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["graviton-hammer",1],["graviton-rifle",1]]]}],"alternate":[],"template":[["graviton-hammer",1],["graviton-rifle",1]],"bare":0,"caps":[["graviton-hammer",1],["graviton-rifle",1]],"individual":false},{"name":"Ironkin Assistant","label":"Ironkin Assistant","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1],["las-beam-cutter",1]]]}],"alternate":[],"template":[["close-combat-weapon",1],["las-beam-cutter",1]],"bare":0,"caps":[["close-combat-weapon",1],["las-beam-cutter",1]],"individual":false},{"name":"E-COG with Autoch-pattern Bolt Pistol","label":"E-COG with Autoch-pattern Bolt Pistol","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["autoch-pattern-bolt-pistol-brokhyr-iron-master",1],["close-combat-weapon",1]]]}],"alternate":[],"template":[["autoch-pattern-bolt-pistol-brokhyr-iron-master",1],["close-combat-weapon",1]],"bare":0,"caps":[["autoch-pattern-bolt-pistol-brokhyr-iron-master",1],["close-combat-weapon",1]],"individual":false},{"name":"E-COG with Plasma Torch","label":"E-COG with Plasma Torch","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["plasma-torch",1]]]}],"alternate":[],"template":[["plasma-torch",1]],"bare":0,"caps":[["plasma-torch",1]],"individual":false},{"name":"E-COG with Manipulator Arms","label":"E-COG with Manipulator Arms","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["manipulator-arms",1]]]}],"alternate":[],"template":[["manipulator-arms",1]],"bare":0,"caps":[["manipulator-arms",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,1,1,1,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["brokhyr-thunderkyn","hearthkyn-warriors"],"groups":[]}},{"id":"brokhyr-thunderkyn","name":"Br\u00f4khyr Thunderkyn","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Exoframe","Br\u00f4khyr","Thunderkyn","Br\u00f4khyr Thunderkyn"],"factionKeywords":["Leagues of Votann"],"owned":["Infantry","Exoframe","Br\u00f4khyr","Thunderkyn","Br\u00f4khyr Thunderkyn","Leagues of Votann"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,80,1,2],[4,6,170,1,2],[3,null,90,3,null],[4,6,180,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["breaching-fire-leagues-of-votann","prioritised-efficiency-leagues-of-votann"],"profiles":[{"name":"Br\u00f4khyr Thunderkyn","stats":{"M":"5\"","T":"6","SV":"3+","W":"2","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"bolt-cannon","name":"Bolt cannon","type":"ranged","profiles":[{"name":"Bolt cannon","range":"36\"","a":"3","skill":"4+","s":"6","ap":"-1","d":"2","abilities":["Sustained Hits 2"]}]},{"id":"close-combat-weapon-brokhyr-thunderkyn","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"4+","s":"4","ap":"0","d":"1","abilities":[]}]},{"id":"graviton-blast-cannon","name":"Graviton blast cannon","type":"ranged","profiles":[{"name":"Graviton blast cannon","range":"24\"","a":"3","skill":"4+","s":"5","ap":"-2","d":"3","abilities":["Anti-Monster 3+","Anti-Vehicle 3+"]}]},{"id":"sp-conversion-beamer","name":"SP conversion beamer","type":"ranged","profiles":[{"name":"SP conversion beamer","range":"24\"","a":"2","skill":"4+","s":"7","ap":"-2","d":"3","abilities":["Conversion","Lethal Hits"]}]}],"abilities":[{"id":"breaching-fire-leagues-of-votann","name":"Breaching Fire","label":"Breaching Fire","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"prioritised-efficiency-leagues-of-votann","name":"Prioritised Efficiency","label":"Prioritised Efficiency","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Br\u00f4khyr Thunderkyn","min":3,"max":6,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"bolt-cannon":"Bolt cannon","close-combat-weapon-brokhyr-thunderkyn":"Close combat weapon","graviton-blast-cannon":"Graviton blast cannon","sp-conversion-beamer":"SP conversion beamer"},"loadout":{"rows":[{"name":"Br\u00f4khyr Thunderkyn","label":"Br\u00f4khyr Thunderkyn","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bolt-cannon",1]],[["graviton-blast-cannon",1]],[["sp-conversion-beamer",1]]]},{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-brokhyr-thunderkyn",1]]]}],"alternate":[],"template":[["bolt-cannon",1],["close-combat-weapon-brokhyr-thunderkyn",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[{"row":"Br\u00f4khyr Thunderkyn","choices":[{"items":[["bolt-cannon",1]],"substitute":false},{"items":[["graviton-blast-cannon",1]],"substitute":false},{"items":[["sp-conversion-beamer",1]],"substitute":false}]}]},"sizes":[{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[4],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":5,"splits":[{"rows":[5],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[6],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"buri-aegnirssen","name":"Buri Aegnirssen","role":"epic-hero","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Buri Aegnirssen"],"factionKeywords":["Leagues of Votann"],"owned":["Infantry","Character","Epic Hero","Buri Aegnirssen","Leagues of Votann"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,85,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["grudge-fuelled-fortitude-leagues-of-votann","lone-operative","stealth","unhinged-vengeance-leagues-of-votann","prioritised-efficiency-leagues-of-votann"],"profiles":[{"name":"Buri Aegnirssen","stats":{"M":"5\"","T":"6","SV":"3+","W":"5","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"autoch-pattern-bolt-pistol-buri-aegnirssen","name":"Autoch\u2011pattern bolt pistol","type":"ranged","profiles":[{"name":"Autoch\u2011pattern bolt pistol","range":"12\"","a":"1","skill":"2+","s":"4","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"bane","name":"Bane","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"10","skill":"2+","s":"6","ap":"-2","d":"1","abilities":[]},{"name":"Strike","range":"Melee","a":"5","skill":"2+","s":"12","ap":"-3","d":"3","abilities":["Precision"]}]}],"abilities":[{"id":"grudge-fuelled-fortitude-leagues-of-votann","name":"Grudge\u2011fuelled Fortitude","label":"Grudge\u2011fuelled Fortitude","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"lone-operative","name":"Lone Operative","label":"Lone Operative","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"unhinged-vengeance-leagues-of-votann","name":"Unhinged Vengeance","label":"Unhinged Vengeance","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"prioritised-efficiency-leagues-of-votann","name":"Prioritised Efficiency","label":"Prioritised Efficiency","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Buri Aegnirssen","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"autoch-pattern-bolt-pistol-buri-aegnirssen":"Autoch\u2011pattern bolt pistol","bane":"Bane"},"loadout":{"rows":[{"name":"Buri Aegnirssen","label":"Buri Aegnirssen","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["autoch-pattern-bolt-pistol-buri-aegnirssen",1],["bane",1]]]}],"alternate":[],"template":[],"bare":0,"caps":[["autoch-pattern-bolt-pistol-buri-aegnirssen",1],["bane",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"cthonian-beserks","name":"Cthonian Beserks","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Cthonian","Beserks","Cthonian Beserks"],"factionKeywords":["Leagues of Votann"],"owned":["Infantry","Cthonian","Beserks","Cthonian Beserks","Leagues of Votann"],"detachmentKeywords":[["Battleline","delve-assault-shift"]],"choiceKeywords":[],"characterBase":false,"points":[[5,null,90,null,null],[6,10,180,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["cyberstimms-leagues-of-votann","subterranean-explosives-leagues-of-votann","feel-no-pain","prioritised-efficiency-leagues-of-votann"],"profiles":[{"name":"Cthonian Beserks","stats":{"M":"6\"","T":"6","SV":"5+","W":"1","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"28.5mm","weapons":[{"id":"concussion-maul","name":"Concussion maul","type":"melee","profiles":[{"name":"Concussion maul","range":"Melee","a":"3","skill":"4+","s":"5","ap":"-2","d":"3","abilities":["Anti-Monster 3+","Anti-Vehicle 3+"]}]},{"id":"heavy-plasma-axe","name":"Heavy plasma axe","type":"melee","profiles":[{"name":"Heavy plasma axe","range":"Melee","a":"3","skill":"4+","s":"7","ap":"-2","d":"3","abilities":[]}]},{"id":"mole-grenade-launcher","name":"Mole grenade launcher","type":"ranged","profiles":[{"name":"Mole grenade launcher","range":"18\"","a":"D6","skill":"5+","s":"5","ap":"-1","d":"1","abilities":["Blast","Indirect Fire"]}]},{"id":"twin-concussion-gauntlet","name":"Twin concussion gauntlet","type":"melee","profiles":[{"name":"Twin concussion gauntlet","range":"Melee","a":"4","skill":"4+","s":"9","ap":"-2","d":"2","abilities":["Twin-linked"]}]}],"abilities":[{"id":"cyberstimms-leagues-of-votann","name":"Cyberstimms","label":"Cyberstimms","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"subterranean-explosives-leagues-of-votann","name":"Subterranean Explosives","label":"Subterranean Explosives","kind":"unit","wargear":null,"phases":["command","shooting"],"text":""},{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 4+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"prioritised-efficiency-leagues-of-votann","name":"Prioritised Efficiency","label":"Prioritised Efficiency","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Cthonian Beserk","min":5,"max":10,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"concussion-maul":"Concussion maul","heavy-plasma-axe":"Heavy plasma axe","mole-grenade-launcher":"Mole grenade launcher","twin-concussion-gauntlet":"Twin concussion gauntlet"},"loadout":{"rows":[{"name":"Cthonian Beserk","label":"Cthonian Beserk","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["concussion-maul",1],["mole-grenade-launcher",1]],[["concussion-maul",1]],[["heavy-plasma-axe",1],["mole-grenade-launcher",1]],[["heavy-plasma-axe",1]],[["twin-concussion-gauntlet",1]]]}],"alternate":[],"template":[["heavy-plasma-axe",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Cthonian Beserk","points":[[5,1,null],[10,2,null]],"choices":[[["mole-grenade-launcher",1]]]},{"row":"Cthonian Beserk","points":[[5,1,null],[10,2,null]],"choices":[[["twin-concussion-gauntlet",1]]]}],"uniform":[{"row":"Cthonian Beserk","choices":[{"items":[],"substitute":false},{"items":[["concussion-maul",1]],"substitute":false},{"items":[["twin-concussion-gauntlet",1]],"substitute":true}]}]},"sizes":[{"models":5,"splits":[{"rows":[5],"loadout":{"rows":[[{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[6],"loadout":{"rows":[[{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[7],"loadout":{"rows":[[{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[8],"loadout":{"rows":[[{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[9],"loadout":{"rows":[[{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[10],"loadout":{"rows":[[{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"cthonian-earthshakers","name":"Cthonian Earthshakers","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Artillery","Cthonian","Earthshakers","Cthonian Earthshakers"],"factionKeywords":["Leagues of Votann"],"owned":["Infantry","Artillery","Cthonian","Earthshakers","Cthonian Earthshakers","Leagues of Votann"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[2,null,100,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["destabilising-quakes-leagues-of-votann","geomantic-hunters-leagues-of-votann","prioritised-efficiency-leagues-of-votann"],"profiles":[{"name":"Cthonian Earthshakers","stats":{"M":"4\"","T":"6","SV":"4+","W":"6","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"80mm","weapons":[{"id":"autoch-pattern-bolt-pistol","name":"Autoch-pattern bolt pistol","type":"ranged","profiles":[{"name":"Autoch-pattern bolt pistol","range":"12\"","a":"1","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"breacher-ordnance","name":"Breacher ordnance","type":"ranged","profiles":[{"name":"Breacher ordnance","range":"24\"","a":"D6+1","skill":"5+","s":"10","ap":"-1","d":"2","abilities":["Blast","Heavy","Indirect Fire"]}]},{"id":"plasma-picks","name":"Plasma picks","type":"melee","profiles":[{"name":"Plasma picks","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"1","abilities":[]}]},{"id":"tremor-shells","name":"Tremor shells","type":"ranged","profiles":[{"name":"Tremor shells","range":"36\"","a":"D6+4","skill":"5+","s":"6","ap":"-1","d":"1","abilities":["Blast","Heavy","Indirect Fire"]}]}],"abilities":[{"id":"destabilising-quakes-leagues-of-votann","name":"Destabilising Quakes","label":"Destabilising Quakes","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"geomantic-hunters-leagues-of-votann","name":"Geomantic Hunters","label":"Geomantic Hunters","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"prioritised-efficiency-leagues-of-votann","name":"Prioritised Efficiency","label":"Prioritised Efficiency","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Cthonian Earthshakers","min":2,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"autoch-pattern-bolt-pistol":"Autoch-pattern bolt pistol","breacher-ordnance":"Breacher ordnance","plasma-picks":"Plasma picks","tremor-shells":"Tremor shells"},"loadout":{"rows":[{"name":"Cthonian Earthshakers","label":"Cthonian Earthshakers","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["autoch-pattern-bolt-pistol",2],["plasma-picks",1]]]},{"picks":1,"repeats":false,"choices":[[["breacher-ordnance",1]],[["tremor-shells",1]]]}],"alternate":[],"template":[["autoch-pattern-bolt-pistol",1],["breacher-ordnance",1],["plasma-picks",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[{"row":"Cthonian Earthshakers","choices":[{"items":[["breacher-ordnance",1]],"substitute":false},{"items":[["tremor-shells",1]],"substitute":false}]}]},"sizes":[{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"einhyr-champion","name":"Einhyr Champion","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Exoarmour","Einhyr Champion"],"factionKeywords":["Leagues of Votann"],"owned":["Infantry","Character","Exoarmour","Einhyr Champion","Leagues of Votann"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,65,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["exemplar-of-the-einhyr-leagues-of-votann","leader","mass-driver-accelerators-leagues-of-votann","teleport-crest-leagues-of-votann","weavefield-crest-einhyr-champion-leagues-of-votann","prioritised-efficiency-leagues-of-votann"],"profiles":[{"name":"Einhyr Champion","stats":{"M":"5\"","T":"5","SV":"2+","W":"5","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"autoch-pattern-combi-bolter","name":"Autoch-pattern combi-bolter","type":"ranged","profiles":[{"name":"Autoch-pattern combi-bolter","range":"24\"","a":"4","skill":"2+","s":"4","ap":"0","d":"1","abilities":[]}]},{"id":"darkstar-axe","name":"Darkstar axe","type":"melee","profiles":[{"name":"Darkstar axe","range":"Melee","a":"6","skill":"2+","s":"6","ap":"-3","d":"2","abilities":[]}]},{"id":"mass-hammer","name":"Mass hammer","type":"melee","profiles":[{"name":"Mass hammer","range":"Melee","a":"3","skill":"3+","s":"12","ap":"-3","d":"D6+1","abilities":[]}]}],"abilities":[{"id":"exemplar-of-the-einhyr-leagues-of-votann","name":"Exemplar of the Einhyr","label":"Exemplar of the Einhyr","kind":"unit","wargear":null,"phases":["movement","charge"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"mass-driver-accelerators-leagues-of-votann","name":"Mass Driver Accelerators","label":"Mass Driver Accelerators","kind":"unit","wargear":null,"phases":["charge"],"text":""},{"id":"teleport-crest-leagues-of-votann","name":"Teleport Crest","label":"Teleport Crest","kind":"unit","wargear":"teleport-crest","phases":[],"text":""},{"id":"weavefield-crest-einhyr-champion-leagues-of-votann","name":"Weavefield Crest","label":"Weavefield Crest","kind":"unit","wargear":"weavefield-crest","phases":[],"text":""},{"id":"prioritised-efficiency-leagues-of-votann","name":"Prioritised Efficiency","label":"Prioritised Efficiency","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Einhyr Champion","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"autoch-pattern-combi-bolter":"Autoch-pattern combi-bolter","darkstar-axe":"Darkstar axe","mass-hammer":"Mass hammer","weavefield-crest":"Weavefield crest","teleport-crest":"Teleport crest"},"loadout":{"rows":[{"name":"Einhyr Champion","label":"Einhyr Champion","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["autoch-pattern-combi-bolter",1]]]},{"picks":1,"repeats":false,"choices":[[["darkstar-axe",1]],[["mass-hammer",1]]]},{"picks":1,"repeats":false,"choices":[[["teleport-crest",1]],[["weavefield-crest",1]]]}],"alternate":[],"template":[["autoch-pattern-combi-bolter",1],["mass-hammer",1],["weavefield-crest",1]],"bare":0,"caps":[["autoch-pattern-combi-bolter",1],["darkstar-axe",1],["mass-hammer",1],["teleport-crest",1],["weavefield-crest",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["einhyr-hearthguard"],"groups":[]}},{"id":"einhyr-hearthguard","name":"Einhyr Hearthguard","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Exoarmour","Einhyr Hearthguard"],"factionKeywords":["Leagues of Votann"],"owned":["Infantry","Exoarmour","Einhyr Hearthguard","Leagues of Votann"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,130,1,2],[6,10,270,1,2],[5,null,140,3,null],[6,10,280,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["decisive-destruction-leagues-of-votann","teleport-crest-einhyr-hearthguard-leagues-of-votann","weavefield-crest-leagues-of-votann","prioritised-efficiency-leagues-of-votann"],"profiles":[{"name":"Einhyr Hearthguard","stats":{"M":"5\"","T":"5","SV":"2+","W":"2","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"concussion-gauntlet","name":"Concussion gauntlet","type":"melee","profiles":[{"name":"Concussion gauntlet","range":"Melee","a":"2","skill":"3+","s":"8","ap":"-2","d":"2","abilities":[]}]},{"id":"etacarn-plasma-gun","name":"EtaCarn plasma gun","type":"ranged","profiles":[{"name":"EtaCarn plasma gun","range":"24\"","a":"1","skill":"3+","s":"7","ap":"-3","d":"2","abilities":["Rapid Fire 1"]}]},{"id":"exoarmour-grenade-launcher","name":"Exoarmour grenade launcher","type":"ranged","profiles":[{"name":"Exoarmour grenade launcher","range":"24\"","a":"D3","skill":"3+","s":"3","ap":"0","d":"1","abilities":["Blast"]}]},{"id":"graviton-hammer","name":"Graviton hammer","type":"melee","profiles":[{"name":"Graviton hammer","range":"Melee","a":"3","skill":"4+","s":"9","ap":"-1","d":"3","abilities":["Anti-Monster 3+","Anti-Vehicle 3+"]}]},{"id":"plasma-blade-gauntlet","name":"Plasma blade gauntlet","type":"melee","profiles":[{"name":"Plasma blade gauntlet","range":"Melee","a":"3","skill":"3+","s":"6","ap":"-2","d":"1","abilities":[]}]},{"id":"volkanite-disintegrator","name":"Volkanite disintegrator","type":"ranged","profiles":[{"name":"Volkanite disintegrator","range":"24\"","a":"3","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Devastating Wounds"]}]}],"abilities":[{"id":"decisive-destruction-leagues-of-votann","name":"Decisive Destruction","label":"Decisive Destruction","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"teleport-crest-einhyr-hearthguard-leagues-of-votann","name":"Teleport Crest","label":"Teleport Crest","kind":"unit","wargear":"teleport-crest","phases":["movement"],"text":""},{"id":"weavefield-crest-leagues-of-votann","name":"Weavefield crest","label":"Weavefield crest","kind":"unit","wargear":"weavefield-crest","phases":[],"text":""},{"id":"prioritised-efficiency-leagues-of-votann","name":"Prioritised Efficiency","label":"Prioritised Efficiency","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Hesyr","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Einhyr Hearthguard","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"concussion-gauntlet":"Concussion gauntlet","etacarn-plasma-gun":"EtaCarn plasma gun","exoarmour-grenade-launcher":"Exoarmour grenade launcher","graviton-hammer":"Graviton hammer","plasma-blade-gauntlet":"Plasma blade gauntlet","volkanite-disintegrator":"Volkanite disintegrator","weavefield-crest":"Weavefield crest","teleport-crest":"Teleport crest"},"loadout":{"rows":[{"name":"Hesyr","label":"Hesyr","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["concussion-gauntlet",1]],[["graviton-hammer",1]],[["plasma-blade-gauntlet",1]]]},{"picks":1,"repeats":false,"choices":[[["etacarn-plasma-gun",1]],[["volkanite-disintegrator",1]]]},{"picks":1,"repeats":false,"choices":[[["exoarmour-grenade-launcher",1]]]},{"picks":1,"repeats":false,"choices":[[["teleport-crest",1]],[["weavefield-crest",1]]]}],"alternate":[],"template":[["concussion-gauntlet",1],["etacarn-plasma-gun",1],["exoarmour-grenade-launcher",1],["weavefield-crest",1]],"bare":0,"caps":[["concussion-gauntlet",1],["etacarn-plasma-gun",1],["exoarmour-grenade-launcher",1],["graviton-hammer",1],["plasma-blade-gauntlet",1],["teleport-crest",1],["volkanite-disintegrator",1],["weavefield-crest",1]],"individual":false},{"name":"Einhyr Hearthguard","label":"Einhyr Hearthguard","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["concussion-gauntlet",1]],[["plasma-blade-gauntlet",1]]]},{"picks":1,"repeats":false,"choices":[[["etacarn-plasma-gun",1]],[["volkanite-disintegrator",1]]]},{"picks":1,"repeats":false,"choices":[[["exoarmour-grenade-launcher",1]]]}],"alternate":[],"template":[["concussion-gauntlet",1],["etacarn-plasma-gun",1],["exoarmour-grenade-launcher",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[{"row":null,"choices":[{"items":[["concussion-gauntlet",1]],"substitute":false},{"items":[["graviton-hammer",1]],"substitute":true},{"items":[["plasma-blade-gauntlet",1]],"substitute":false}]},{"row":null,"choices":[{"items":[["etacarn-plasma-gun",1]],"substitute":false},{"items":[["volkanite-disintegrator",1]],"substitute":false}]}]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0],[1]]}],[{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0],[1]]}],[{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0],[1]]}],[{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0],[1]]}],[{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0],[1]]}],[{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0],[1]]}],[{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"grimnyr","name":"Grimnyr","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Psyker","Grimnyr"],"factionKeywords":["Leagues of Votann"],"owned":["Infantry","Character","Psyker","Grimnyr","Leagues of Votann"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[3,null,65,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["fortify-leagues-of-votann","grimnyrs-regard-leagues-of-votann","leader","prioritised-efficiency-leagues-of-votann"],"profiles":[{"name":"Grimnyr","stats":{"M":"5\"","T":"5","SV":"4+","W":"4","LD":"6+","OC":"1","INV":"4+"},"notes":""},{"name":"CORV","stats":{"M":"5\"","T":"5","SV":"4+","W":"1","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"25mm","weapons":[{"id":"ancestral-ward-stave","name":"Ancestral ward stave","type":"melee","profiles":[{"name":"Ancestral ward stave","range":"Melee","a":"2","skill":"3+","s":"7","ap":"-1","d":"D3","abilities":["Psychic"]}]},{"id":"ancestral-wrath","name":"Ancestral Wrath","type":"ranged","profiles":[{"name":"Witchfire","range":"24\"","a":"3","skill":"3+","s":"6","ap":"-2","d":"D3","abilities":["Psychic"]},{"name":"Focused witchfire","range":"24\"","a":"6","skill":"3+","s":"6","ap":"-2","d":"D3","abilities":["Hazardous","Psychic"]}]},{"id":"autoch-pattern-bolter","name":"Autoch-pattern bolter","type":"ranged","profiles":[{"name":"Autoch-pattern bolter","range":"24\"","a":"2","skill":"4+","s":"4","ap":"0","d":"1","abilities":[]}]},{"id":"close-combat-weapon","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"1","skill":"4+","s":"3","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"fortify-leagues-of-votann","name":"Fortify (Psychic)","label":"Fortify (Psychic)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"grimnyrs-regard-leagues-of-votann","name":"Grimnyr\u2019s Regard","label":"Grimnyr\u2019s Regard","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"prioritised-efficiency-leagues-of-votann","name":"Prioritised Efficiency","label":"Prioritised Efficiency","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Grimnyr","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"CORV","min":2,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"ancestral-ward-stave":"Ancestral ward stave","ancestral-wrath":"Ancestral Wrath","autoch-pattern-bolter":"Autoch-pattern bolter","close-combat-weapon":"Close combat weapon"},"loadout":{"rows":[{"name":"Grimnyr","label":"Grimnyr","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["ancestral-ward-stave",1],["ancestral-wrath",1]]]}],"alternate":[],"template":[["ancestral-ward-stave",1],["ancestral-wrath",1]],"bare":0,"caps":[["ancestral-ward-stave",1],["ancestral-wrath",1]],"individual":false},{"name":"CORV","label":"CORV","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["autoch-pattern-bolter",1],["close-combat-weapon",1]]]}],"alternate":[],"template":[["autoch-pattern-bolter",1],["close-combat-weapon",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[1,2],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["hearthkyn-warriors"],"groups":[]}},{"id":"hearthkyn-warriors","name":"Hearthkyn Warriors","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Battleline","Grenades","Hearthkyn Warriors"],"factionKeywords":["Leagues of Votann"],"owned":["Infantry","Battleline","Grenades","Hearthkyn Warriors","Leagues of Votann"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[10,null,90,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["feel-no-pain","luck-has-need-keeps-toil-earns-leagues-of-votann","panspectral-scanning-leagues-of-votann","weavefield-crest-leagues-of-votann","prioritised-efficiency-leagues-of-votann"],"profiles":[{"name":"Hearthkyn Warrior","stats":{"M":"5\"","T":"5","SV":"4+","W":"1","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"28.5mm","weapons":[{"id":"autoch-pattern-bolt-pistol","name":"Autoch-pattern bolt pistol","type":"ranged","profiles":[{"name":"Autoch-pattern bolt pistol","range":"12\"","a":"1","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"autoch-pattern-bolter","name":"Autoch-pattern bolter","type":"ranged","profiles":[{"name":"Autoch-pattern bolter","range":"24\"","a":"2","skill":"4+","s":"4","ap":"0","d":"1","abilities":[]}]},{"id":"close-combat-weapon-hearthkyn-warriors","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"1","skill":"4+","s":"4","ap":"0","d":"1","abilities":[]}]},{"id":"etacarn-plasma-beamer","name":"EtaCarn plasma beamer","type":"ranged","profiles":[{"name":"EtaCarn plasma beamer","range":"18\"","a":"1","skill":"4+","s":"8","ap":"-3","d":"2","abilities":["Sustained Hits D3"]}]},{"id":"hylas-auto-rifle","name":"HYLas auto rifle","type":"ranged","profiles":[{"name":"HYLas auto rifle","range":"24\"","a":"3","skill":"4+","s":"6","ap":"-1","d":"1","abilities":["Assault","Rapid Fire 3"]}]},{"id":"hylas-rotary-cannon-hearthkyn-warriors","name":"HYLas rotary cannon","type":"ranged","profiles":[{"name":"HYLas rotary cannon","range":"24\"","a":"6","skill":"5+","s":"6","ap":"-1","d":"1","abilities":["Heavy","Sustained Hits 1"]}]},{"id":"ion-blaster","name":"Ion blaster","type":"ranged","profiles":[{"name":"Ion blaster","range":"18\"","a":"1","skill":"4+","s":"5","ap":"-2","d":"1","abilities":[]}]},{"id":"l7-missile-launcher-hearthkyn-warriors","name":"L7 missile launcher","type":"ranged","profiles":[{"name":"Focused","range":"24\"","a":"1","skill":"4+","s":"9","ap":"-2","d":"D6","abilities":[]},{"name":"Blast","range":"24\"","a":"D6","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Blast"]}]},{"id":"magna-rail-rifle","name":"Magna-rail rifle","type":"ranged","profiles":[{"name":"Magna-rail rifle","range":"18\"","a":"1","skill":"5+","s":"12","ap":"-3","d":"D3+3","abilities":["Devastating Wounds","Heavy"]}]},{"id":"plasma-knife","name":"Plasma knife","type":"melee","profiles":[{"name":"Plasma knife","range":"Melee","a":"2","skill":"4+","s":"4","ap":"-2","d":"1","abilities":[]}]},{"id":"theyns-melee-weapon","name":"Theyn\u2019s melee weapon","type":"melee","profiles":[{"name":"Theyn\u2019s melee weapon","range":"Melee","a":"2","skill":"4+","s":"5","ap":"-2","d":"2","abilities":[]}]},{"id":"theyns-pistol","name":"Theyn\u2019s pistol","type":"ranged","profiles":[{"name":"Theyn\u2019s pistol","range":"12\"","a":"1","skill":"4+","s":"8","ap":"-2","d":"1","abilities":["Pistol"]}]}],"abilities":[{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 6+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"luck-has-need-keeps-toil-earns-leagues-of-votann","name":"Luck Has. Need Keeps. Toil Earns.","label":"Luck Has. Need Keeps. Toil Earns.","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"panspectral-scanning-leagues-of-votann","name":"Panspectral Scanning","label":"Panspectral Scanning","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"weavefield-crest-leagues-of-votann","name":"Weavefield crest","label":"Weavefield crest","kind":"unit","wargear":"weavefield-crest","phases":[],"text":""},{"id":"prioritised-efficiency-leagues-of-votann","name":"Prioritised Efficiency","label":"Prioritised Efficiency","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Theyn","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Hearthkyn Warrior","min":9,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"autoch-pattern-bolt-pistol":"Autoch-pattern bolt pistol","autoch-pattern-bolter":"Autoch-pattern bolter","close-combat-weapon-hearthkyn-warriors":"Close combat weapon","etacarn-plasma-beamer":"EtaCarn plasma beamer","hylas-auto-rifle":"HYLas auto rifle","hylas-rotary-cannon-hearthkyn-warriors":"HYLas rotary cannon","ion-blaster":"Ion blaster","l7-missile-launcher-hearthkyn-warriors":"L7 missile launcher","magna-rail-rifle":"Magna-rail rifle","plasma-knife":"Plasma knife","theyns-melee-weapon":"Theyn\u2019s melee weapon","theyns-pistol":"Theyn\u2019s pistol","weavefield-crest":"Weavefield crest"},"loadout":{"rows":[{"name":"Theyn","label":"Theyn","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["theyns-melee-weapon",1]]]},{"picks":1,"repeats":false,"choices":[[["autoch-pattern-bolt-pistol",1],["close-combat-weapon-hearthkyn-warriors",1],["weavefield-crest",1]]]},{"picks":1,"repeats":false,"choices":[[["autoch-pattern-bolter",1]],[["ion-blaster",1]],[["theyns-pistol",1]]]}],"alternate":[],"template":[["autoch-pattern-bolt-pistol",1],["autoch-pattern-bolter",1],["close-combat-weapon-hearthkyn-warriors",1],["weavefield-crest",1]],"bare":0,"caps":[["autoch-pattern-bolt-pistol",1],["autoch-pattern-bolter",1],["close-combat-weapon-hearthkyn-warriors",1],["ion-blaster",1],["theyns-melee-weapon",1],["theyns-pistol",1],["weavefield-crest",1]],"individual":false},{"name":"Hearthkyn Warrior","label":"Hearthkyn Warrior","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["autoch-pattern-bolt-pistol",1],["close-combat-weapon-hearthkyn-warriors",1]]]},{"picks":1,"repeats":false,"choices":[[["autoch-pattern-bolter",1]],[["etacarn-plasma-beamer",1]],[["hylas-auto-rifle",1]],[["hylas-rotary-cannon-hearthkyn-warriors",1]],[["ion-blaster",1]],[["l7-missile-launcher-hearthkyn-warriors",1]],[["magna-rail-rifle",1]],[["plasma-knife",1]]]}],"alternate":[],"template":[["autoch-pattern-bolt-pistol",1],["autoch-pattern-bolter",1],["close-combat-weapon-hearthkyn-warriors",1]],"bare":0,"caps":[["etacarn-plasma-beamer",1],["hylas-auto-rifle",1],["hylas-rotary-cannon-hearthkyn-warriors",1],["l7-missile-launcher-hearthkyn-warriors",1],["magna-rail-rifle",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Hearthkyn Warrior","points":[[0,2,1]],"choices":[[["etacarn-plasma-beamer",1]],[["hylas-auto-rifle",1]],[["hylas-rotary-cannon-hearthkyn-warriors",1]],[["l7-missile-launcher-hearthkyn-warriors",1]],[["magna-rail-rifle",1]]]},{"row":"Hearthkyn Warrior","points":[[0,2,null]],"choices":[[["plasma-knife",1]]]}],"uniform":[]},"sizes":[{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"hekaton-land-fortress","name":"Hekaton Land Fortress","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Transport","Hekaton Land Fortress","Frame"],"factionKeywords":["Leagues of Votann"],"owned":["Vehicle","Transport","Hekaton Land Fortress","Frame","Leagues of Votann"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,250,1,1],[1,null,270,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","multicog-targeting-leagues-of-votann","damaged","panspectral-scanner-leagues-of-votann","prioritised-efficiency-leagues-of-votann"],"profiles":[{"name":"Hekaton Land Fortress","stats":{"M":"10\"","T":"12","SV":"2+","W":"16","LD":"7+","OC":"5","INV":"-"},"notes":""}],"base":"Hull","weapons":[{"id":"armoured-wheels","name":"Armoured wheels","type":"melee","profiles":[{"name":"Armoured wheels","range":"Melee","a":"6","skill":"4+","s":"8","ap":"0","d":"1","abilities":[]}]},{"id":"cyclic-ion-cannon","name":"Cyclic ion cannon","type":"ranged","profiles":[{"name":"Cyclic ion cannon","range":"24\"","a":"D6+2","skill":"4+","s":"7","ap":"-2","d":"2","abilities":["Blast"]}]},{"id":"heavy-magna-rail-cannon","name":"Heavy magna-rail cannon","type":"ranged","profiles":[{"name":"Heavy magna-rail cannon","range":"30\"","a":"2","skill":"4+","s":"18","ap":"-4","d":"D6+4","abilities":["Devastating Wounds","Heavy"]}]},{"id":"hekaton-warhead","name":"Hekaton warhead","type":"ranged","profiles":[{"name":"Hekaton warhead","range":"36\"","a":"D6+3","skill":"4+","s":"7","ap":"-2","d":"2","abilities":["Blast","One Shot"]}]},{"id":"matr-autocannon","name":"MATR autocannon","type":"ranged","profiles":[{"name":"MATR autocannon","range":"24\"","a":"6","skill":"4+","s":"7","ap":"-1","d":"2","abilities":["Assault","Sustained Hits 1"]}]},{"id":"sp-heavy-conversion-beamer","name":"SP heavy conversion beamer","type":"ranged","profiles":[{"name":"SP heavy conversion beamer","range":"24\"","a":"4","skill":"4+","s":"10","ap":"-2","d":"4","abilities":["Conversion","Lethal Hits"]}]},{"id":"twin-bolt-cannon","name":"Twin bolt cannon","type":"ranged","profiles":[{"name":"Twin bolt cannon","range":"36\"","a":"3","skill":"4+","s":"6","ap":"-1","d":"2","abilities":["Sustained Hits 2","Twin-linked"]}]},{"id":"twin-ion-beamer","name":"Twin ion beamer","type":"ranged","profiles":[{"name":"Twin ion beamer","range":"18\"","a":"D3+1","skill":"4+","s":"8","ap":"-2","d":"1","abilities":["Blast","Twin-linked"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"multicog-targeting-leagues-of-votann","name":"MultiCOG Targeting","label":"MultiCOG Targeting","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-5 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"panspectral-scanner-leagues-of-votann","name":"Panspectral Scanner","label":"Panspectral Scanner","kind":"unit","wargear":"panspectral-scanner","phases":["shooting"],"text":""},{"id":"prioritised-efficiency-leagues-of-votann","name":"Prioritised Efficiency","label":"Prioritised Efficiency","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":{"capacity":14,"excluded":[]},"rows":[{"name":"Hekaton Land Fortress","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-wheels":"Armoured wheels","cyclic-ion-cannon":"Cyclic ion cannon","heavy-magna-rail-cannon":"Heavy magna-rail cannon","hekaton-warhead":"Hekaton warhead","matr-autocannon":"MATR autocannon","sp-heavy-conversion-beamer":"SP heavy conversion beamer","twin-bolt-cannon":"Twin bolt cannon","twin-ion-beamer":"Twin ion beamer","panspectral-scanner":"Panspectral Scanner"},"loadout":{"rows":[{"name":"Hekaton Land Fortress","label":"Hekaton Land Fortress","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-wheels",1],["matr-autocannon",1]]]},{"picks":1,"repeats":false,"choices":[[["cyclic-ion-cannon",1]],[["heavy-magna-rail-cannon",1]],[["sp-heavy-conversion-beamer",1]]]},{"picks":1,"repeats":false,"choices":[[["hekaton-warhead",1]],[["panspectral-scanner",1]]]},{"picks":1,"repeats":false,"choices":[[["twin-bolt-cannon",1],["twin-ion-beamer",1]],[["twin-bolt-cannon",2]],[["twin-ion-beamer",2]]]}],"alternate":[],"template":[["armoured-wheels",1],["cyclic-ion-cannon",1],["matr-autocannon",1],["panspectral-scanner",1],["twin-bolt-cannon",2]],"bare":0,"caps":[["armoured-wheels",1],["cyclic-ion-cannon",1],["heavy-magna-rail-cannon",1],["hekaton-warhead",1],["matr-autocannon",1],["panspectral-scanner",1],["sp-heavy-conversion-beamer",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[1],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"hernkyn-pioneers","name":"Hernkyn Pioneers","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Grenades","Fly","Hernkyn","Pioneers","Hernkyn Pioneers"],"factionKeywords":["Leagues of Votann"],"owned":["Mounted","Grenades","Fly","Hernkyn","Pioneers","Hernkyn Pioneers","Leagues of Votann"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,85,1,2],[4,6,170,1,2],[3,null,95,3,null],[4,6,180,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["multiwave-comms-array-leagues-of-votann","outflanking-mag-riders-leagues-of-votann","panspectral-scanner-leagues-of-votann","rollbar-searchlight-leagues-of-votann","scouts","prioritised-efficiency-leagues-of-votann"],"profiles":[{"name":"Hernkyn Pioneers","stats":{"M":"12\"","T":"6","SV":"4+","W":"3","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"90 x 52.5mm","weapons":[{"id":"bolt-revolver","name":"Bolt revolver","type":"ranged","profiles":[{"name":"Bolt revolver","range":"12\"","a":"1","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"bolt-shotgun","name":"Bolt shotgun","type":"ranged","profiles":[{"name":"Bolt shotgun","range":"18\"","a":"2","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Assault"]}]},{"id":"hylas-rotary-cannon","name":"HYLas rotary cannon","type":"ranged","profiles":[{"name":"HYLas rotary cannon","range":"24\"","a":"6","skill":"4+","s":"6","ap":"-1","d":"1","abilities":["Sustained Hits 1"]}]},{"id":"ion-beamer","name":"Ion beamer","type":"ranged","profiles":[{"name":"Ion beamer","range":"18\"","a":"D3+1","skill":"4+","s":"8","ap":"-2","d":"1","abilities":["Blast"]}]},{"id":"magna-coil-autocannon","name":"Magna-coil autocannon","type":"ranged","profiles":[{"name":"Magna-coil autocannon","range":"24\"","a":"3","skill":"4+","s":"7","ap":"-1","d":"2","abilities":[]}]},{"id":"plasma-knife","name":"Plasma knife","type":"melee","profiles":[{"name":"Plasma knife","range":"Melee","a":"2","skill":"4+","s":"4","ap":"-2","d":"1","abilities":[]}]}],"abilities":[{"id":"multiwave-comms-array-leagues-of-votann","name":"Multiwave Comms Array","label":"Multiwave Comms Array","kind":"unit","wargear":"multiwave-comms-array","phases":["command"],"text":""},{"id":"outflanking-mag-riders-leagues-of-votann","name":"Outflanking Mag-Riders","label":"Outflanking Mag-Riders","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"panspectral-scanner-leagues-of-votann","name":"Panspectral Scanner","label":"Panspectral Scanner","kind":"unit","wargear":"panspectral-scanner","phases":["shooting"],"text":""},{"id":"rollbar-searchlight-leagues-of-votann","name":"Rollbar Searchlight","label":"Rollbar Searchlight","kind":"unit","wargear":"rollbar-searchlight","phases":["shooting"],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 9\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"prioritised-efficiency-leagues-of-votann","name":"Prioritised Efficiency","label":"Prioritised Efficiency","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Hernkyn Pioneer","min":3,"max":6,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"bolt-revolver":"Bolt revolver","bolt-shotgun":"Bolt shotgun","hylas-rotary-cannon":"HYLas rotary cannon","ion-beamer":"Ion beamer","magna-coil-autocannon":"Magna-coil autocannon","plasma-knife":"Plasma knife","multiwave-comms-array":"Multiwave Comms Array","panspectral-scanner":"Panspectral Scanner","rollbar-searchlight":"Rollbar Searchlight"},"loadout":{"rows":[{"name":"Hernkyn Pioneer","label":"Hernkyn Pioneer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["hylas-rotary-cannon",1]],[["ion-beamer",1]],[["multiwave-comms-array",1]],[["panspectral-scanner",1]],[["rollbar-searchlight",1]]]},{"picks":1,"repeats":false,"choices":[[["bolt-revolver",1],["bolt-shotgun",1],["magna-coil-autocannon",1],["plasma-knife",1]]]}],"alternate":[],"template":[["bolt-revolver",1],["bolt-shotgun",1],["magna-coil-autocannon",1],["plasma-knife",1]],"bare":0,"caps":[["multiwave-comms-array",1],["panspectral-scanner",1],["rollbar-searchlight",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Hernkyn Pioneer","points":[[0,1,null]],"choices":[[["multiwave-comms-array",1]]]},{"row":"Hernkyn Pioneer","points":[[0,1,null]],"choices":[[["panspectral-scanner",1]]]},{"row":"Hernkyn Pioneer","points":[[0,1,null]],"choices":[[["rollbar-searchlight",1]]]},{"row":"Hernkyn Pioneer","points":[[3,1,null],[6,2,null]],"choices":[[["hylas-rotary-cannon",1]],[["ion-beamer",1]]]}],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[4],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":5,"splits":[{"rows":[5],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[6],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"hernkyn-yaegirs","name":"Hernkyn Yaegirs","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Grenades","Hernkyn","Yaegirs","Hernkyn Yaegirs"],"factionKeywords":["Leagues of Votann"],"owned":["Infantry","Grenades","Hernkyn","Yaegirs","Hernkyn Yaegirs","Leagues of Votann"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[10,null,90,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["infiltrators","pragmatic-hunters-leagues-of-votann","prioritised-efficiency-leagues-of-votann"],"profiles":[{"name":"Hernkyn Yaegir","stats":{"M":"6\"","T":"5","SV":"5+","W":"1","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"28.5mm","weapons":[{"id":"apm-launcher","name":"APM launcher","type":"ranged","profiles":[{"name":"APM launcher","range":"24\"","a":"1","skill":"4+","s":"6","ap":"-2","d":"D6","abilities":["Anti-Monster 3+","Anti-Vehicle 3+"]}]},{"id":"bolt-revolver","name":"Bolt revolver","type":"ranged","profiles":[{"name":"Bolt revolver","range":"12\"","a":"1","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"bolt-shotgun","name":"Bolt shotgun","type":"ranged","profiles":[{"name":"Bolt shotgun","range":"18\"","a":"2","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Assault"]}]},{"id":"close-combat-weapon-hernkyn-yaegirs","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"1","skill":"4+","s":"4","ap":"0","d":"1","abilities":[]}]},{"id":"magna-coil-rifle","name":"Magna-coil rifle","type":"ranged","profiles":[{"name":"Magna-coil rifle","range":"24\"","a":"1","skill":"4+","s":"5","ap":"-2","d":"2","abilities":["Ignores Cover","Precision"]}]},{"id":"plasma-knife","name":"Plasma knife","type":"melee","profiles":[{"name":"Plasma knife","range":"Melee","a":"2","skill":"4+","s":"4","ap":"-2","d":"1","abilities":[]}]}],"abilities":[{"id":"infiltrators","name":"Infiltrators","label":"Infiltrators","kind":"core","wargear":null,"phases":[],"text":""},{"id":"pragmatic-hunters-leagues-of-votann","name":"Pragmatic Hunters","label":"Pragmatic Hunters","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"prioritised-efficiency-leagues-of-votann","name":"Prioritised Efficiency","label":"Prioritised Efficiency","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Yaegir Theyn","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Hernkyn Yaegir","min":9,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"apm-launcher":"APM launcher","bolt-revolver":"Bolt revolver","bolt-shotgun":"Bolt shotgun","close-combat-weapon-hernkyn-yaegirs":"Close combat weapon","magna-coil-rifle":"Magna-coil rifle","plasma-knife":"Plasma knife"},"loadout":{"rows":[{"name":"Yaegir Theyn","label":"Yaegir Theyn","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bolt-revolver",1],["plasma-knife",1]],[["bolt-shotgun",1]]]},{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-hernkyn-yaegirs",1]]]}],"alternate":[],"template":[["bolt-shotgun",1],["close-combat-weapon-hernkyn-yaegirs",1]],"bare":0,"caps":[["bolt-revolver",1],["bolt-shotgun",1],["close-combat-weapon-hernkyn-yaegirs",1],["plasma-knife",1]],"individual":false},{"name":"Hernkyn Yaegir","label":"Hernkyn Yaegir","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["apm-launcher",1]],[["bolt-revolver",1],["plasma-knife",1]],[["bolt-shotgun",1]],[["magna-coil-rifle",1]]]},{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-hernkyn-yaegirs",1]]]}],"alternate":[],"template":[["bolt-shotgun",1],["close-combat-weapon-hernkyn-yaegirs",1]],"bare":0,"caps":[["apm-launcher",1],["magna-coil-rifle",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[{"row":null,"choices":[{"items":[["apm-launcher",1]],"substitute":true},{"items":[["bolt-revolver",1],["plasma-knife",1]],"substitute":false},{"items":[["bolt-shotgun",1]],"substitute":false},{"items":[["magna-coil-rifle",1]],"substitute":true}]}]},"sizes":[{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0]]}],[{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"ironkin-steeljacks-with-heavy-volkanite-disintegrators","name":"Ironkin Steeljacks with Heavy Volkanite Disintegrators","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Ironkin Steeljacks","Ironkin Steeljacks with Heavy Volkanite Disintegrators"],"factionKeywords":["Leagues of Votann"],"owned":["Infantry","Ironkin Steeljacks","Ironkin Steeljacks with Heavy Volkanite Disintegrators","Leagues of Votann"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,80,1,2],[4,6,170,1,2],[3,null,90,3,null],[4,6,180,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["preymark-crest-leagues-of-votann","purge-response-leagues-of-votann","prioritised-efficiency-leagues-of-votann"],"profiles":[{"name":"Ironkin Steeljack","stats":{"M":"5\"","T":"6","SV":"2+","W":"3","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"autoch-pattern-bolter-ironkin-steeljacks-with-heavy-volkanite-disintegrators","name":"Autoch-pattern bolter","type":"ranged","profiles":[{"name":"Autoch-pattern bolter","range":"24\"","a":"2","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"heavy-volkanite-disintegrator","name":"Heavy volkanite disintegrator","type":"ranged","profiles":[{"name":"Heavy volkanite disintegrator","range":"24\"","a":"6","skill":"4+","s":"6","ap":"-1","d":"1","abilities":["Devastating Wounds"]}]},{"id":"plasma-knife-ironkin-steeljacks-with-heavy-volkanite-disintegrators","name":"Plasma knife","type":"melee","profiles":[{"name":"Plasma knife","range":"Melee","a":"2","skill":"3+","s":"6","ap":"-2","d":"1","abilities":[]}]},{"id":"plasma-sword","name":"Plasma sword","type":"melee","profiles":[{"name":"Plasma sword","range":"Melee","a":"6","skill":"3+","s":"6","ap":"-2","d":"1","abilities":["Sustained Hits 1"]}]}],"abilities":[{"id":"preymark-crest-leagues-of-votann","name":"Preymark Crest","label":"Preymark Crest","kind":"unit","wargear":"preymark-crest","phases":["shooting","fight"],"text":""},{"id":"purge-response-leagues-of-votann","name":"Purge Response","label":"Purge Response","kind":"unit","wargear":null,"phases":["command","shooting"],"text":""},{"id":"prioritised-efficiency-leagues-of-votann","name":"Prioritised Efficiency","label":"Prioritised Efficiency","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Steeljack Theyn","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Ironkin Steeljack","min":2,"max":5,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"autoch-pattern-bolter-ironkin-steeljacks-with-heavy-volkanite-disintegrators":"Autoch-pattern bolter","heavy-volkanite-disintegrator":"Heavy volkanite disintegrator","plasma-knife-ironkin-steeljacks-with-heavy-volkanite-disintegrators":"Plasma knife","plasma-sword":"Plasma sword","preymark-crest":"Preymark Crest"},"loadout":{"rows":[{"name":"Steeljack Theyn","label":"Steeljack Theyn","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["autoch-pattern-bolter-ironkin-steeljacks-with-heavy-volkanite-disintegrators",1],["plasma-sword",1],["preymark-crest",1]],[["heavy-volkanite-disintegrator",1],["plasma-knife-ironkin-steeljacks-with-heavy-volkanite-disintegrators",1],["preymark-crest",1]]]}],"alternate":[],"template":[],"bare":0,"caps":[["autoch-pattern-bolter-ironkin-steeljacks-with-heavy-volkanite-disintegrators",1],["heavy-volkanite-disintegrator",1],["plasma-knife-ironkin-steeljacks-with-heavy-volkanite-disintegrators",1],["plasma-sword",1],["preymark-crest",1]],"individual":false},{"name":"Ironkin Steeljack","label":"Ironkin Steeljack","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["heavy-volkanite-disintegrator",1],["plasma-knife-ironkin-steeljacks-with-heavy-volkanite-disintegrators",1]]]}],"alternate":[],"template":[["heavy-volkanite-disintegrator",1],["plasma-knife-ironkin-steeljacks-with-heavy-volkanite-disintegrators",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[1,2],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[1,3],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"ironkin-steeljacks-with-melee-weapons","name":"Ironkin Steeljacks with Melee Weapons","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Ironkin Steeljacks","Ironkin Steeljacks with Melee Weapons"],"factionKeywords":["Leagues of Votann"],"owned":["Infantry","Ironkin Steeljacks","Ironkin Steeljacks with Melee Weapons","Leagues of Votann"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,75,1,2],[4,6,150,1,2],[3,null,85,3,null],[4,6,160,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["merciless-eradication-leagues-of-votann","preymark-crest-leagues-of-votann","prioritised-efficiency-leagues-of-votann"],"profiles":[{"name":"Ironkin Steeljack","stats":{"M":"5\"","T":"6","SV":"2+","W":"3","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"autoch-pattern-bolter-ironkin-steeljacks-with-melee-weapons","name":"Autoch-pattern bolter","type":"ranged","profiles":[{"name":"Autoch-pattern bolter","range":"24\"","a":"2","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"concussion-gauntlet-ironkin-steeljacks-with-melee-weapons","name":"Concussion gauntlet","type":"melee","profiles":[{"name":"Concussion gauntlet","range":"Melee","a":"3","skill":"4+","s":"10","ap":"-2","d":"2","abilities":["Lethal Hits"]}]},{"id":"plasma-sword","name":"Plasma sword","type":"melee","profiles":[{"name":"Plasma sword","range":"Melee","a":"6","skill":"3+","s":"6","ap":"-2","d":"1","abilities":["Sustained Hits 1"]}]}],"abilities":[{"id":"merciless-eradication-leagues-of-votann","name":"Merciless Eradication","label":"Merciless Eradication","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"preymark-crest-leagues-of-votann","name":"Preymark Crest","label":"Preymark Crest","kind":"unit","wargear":"preymark-crest","phases":["shooting","fight"],"text":""},{"id":"prioritised-efficiency-leagues-of-votann","name":"Prioritised Efficiency","label":"Prioritised Efficiency","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Steeljack Theyn","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Ironkin Steeljack","min":2,"max":5,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"autoch-pattern-bolter-ironkin-steeljacks-with-melee-weapons":"Autoch-pattern bolter","concussion-gauntlet-ironkin-steeljacks-with-melee-weapons":"Concussion gauntlet","plasma-sword":"Plasma sword","preymark-crest":"Preymark Crest"},"loadout":{"rows":[{"name":"Steeljack Theyn","label":"Steeljack Theyn","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["autoch-pattern-bolter-ironkin-steeljacks-with-melee-weapons",1],["concussion-gauntlet-ironkin-steeljacks-with-melee-weapons",1],["preymark-crest",1]],[["autoch-pattern-bolter-ironkin-steeljacks-with-melee-weapons",1],["plasma-sword",1],["preymark-crest",1]]]}],"alternate":[],"template":[],"bare":0,"caps":[["autoch-pattern-bolter-ironkin-steeljacks-with-melee-weapons",1],["concussion-gauntlet-ironkin-steeljacks-with-melee-weapons",1],["plasma-sword",1],["preymark-crest",1]],"individual":false},{"name":"Ironkin Steeljack","label":"Ironkin Steeljack","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["autoch-pattern-bolter-ironkin-steeljacks-with-melee-weapons",1],["concussion-gauntlet-ironkin-steeljacks-with-melee-weapons",1]],[["autoch-pattern-bolter-ironkin-steeljacks-with-melee-weapons",1],["plasma-sword",1]]]}],"alternate":[],"template":[["autoch-pattern-bolter-ironkin-steeljacks-with-melee-weapons",1],["plasma-sword",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[1,2],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[1,3],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"kahl","name":"K\u00e2hl","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","K\u00e2hl"],"factionKeywords":["Leagues of Votann"],"owned":["Infantry","Character","K\u00e2hl","Leagues of Votann"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,65,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["kindred-hero-leagues-of-votann","leader","seized-opportunity-leagues-of-votann","rampart-crest-leagues-of-votann","teleport-crest-kahl-leagues-of-votann","prioritised-efficiency-leagues-of-votann"],"profiles":[{"name":"K\u00e2hl","stats":{"M":"5\"","T":"5","SV":"3+","W":"4","LD":"7+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"autoch-pattern-combi-bolter","name":"Autoch-pattern combi-bolter","type":"ranged","profiles":[{"name":"Autoch-pattern combi-bolter","range":"24\"","a":"4","skill":"2+","s":"4","ap":"0","d":"1","abilities":[]}]},{"id":"forgewrought-plasma-axe","name":"Forgewrought plasma axe","type":"melee","profiles":[{"name":"Forgewrought plasma axe","range":"Melee","a":"4","skill":"2+","s":"5","ap":"-2","d":"2","abilities":[]}]},{"id":"mass-gauntlet","name":"Mass gauntlet","type":"melee","profiles":[{"name":"Mass gauntlet","range":"Melee","a":"3","skill":"3+","s":"8","ap":"-3","d":"3","abilities":[]}]},{"id":"volkanite-disintegrator-kahl","name":"Volkanite disintegrator","type":"ranged","profiles":[{"name":"Volkanite disintegrator","range":"24\"","a":"3","skill":"2+","s":"5","ap":"0","d":"1","abilities":["Devastating Wounds"]}]}],"abilities":[{"id":"kindred-hero-leagues-of-votann","name":"Kindred Hero","label":"Kindred Hero","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"seized-opportunity-leagues-of-votann","name":"Seized Opportunity","label":"Seized Opportunity","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"rampart-crest-leagues-of-votann","name":"Rampart Crest","label":"Rampart Crest","kind":"unit","wargear":"rampart-crest","phases":[],"text":""},{"id":"teleport-crest-kahl-leagues-of-votann","name":"Teleport Crest","label":"Teleport Crest","kind":"unit","wargear":"teleport-crest","phases":[],"text":""},{"id":"prioritised-efficiency-leagues-of-votann","name":"Prioritised Efficiency","label":"Prioritised Efficiency","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"K\u00e2hl","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"autoch-pattern-combi-bolter":"Autoch-pattern combi-bolter","forgewrought-plasma-axe":"Forgewrought plasma axe","mass-gauntlet":"Mass gauntlet","volkanite-disintegrator-kahl":"Volkanite disintegrator","rampart-crest":"Rampart crest","teleport-crest":"Teleport crest"},"loadout":{"rows":[{"name":"K\u00e2hl","label":"K\u00e2hl","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["autoch-pattern-combi-bolter",1]],[["volkanite-disintegrator-kahl",1]]]},{"picks":1,"repeats":false,"choices":[[["forgewrought-plasma-axe",1]],[["mass-gauntlet",1]]]},{"picks":1,"repeats":false,"choices":[[["rampart-crest",1]],[["teleport-crest",1]]]}],"alternate":[],"template":[["autoch-pattern-combi-bolter",1],["forgewrought-plasma-axe",1],["rampart-crest",1]],"bare":0,"caps":[["autoch-pattern-combi-bolter",1],["forgewrought-plasma-axe",1],["mass-gauntlet",1],["rampart-crest",1],["teleport-crest",1],["volkanite-disintegrator-kahl",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["einhyr-hearthguard","hearthkyn-warriors"],"groups":[]}},{"id":"kapricus-carrier","name":"Kapricus Carrier","role":"dedicated-transport","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Fly","Transport","Dedicated Transport","Hernkyn","Kapricus","Carrier","Kapricus Carrier"],"factionKeywords":["Leagues of Votann"],"owned":["Vehicle","Fly","Transport","Dedicated Transport","Hernkyn","Kapricus","Carrier","Kapricus Carrier","Leagues of Votann"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,70,1,3],[1,null,80,4,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","firing-deck","scanner-uplinks-leagues-of-votann","smoke-launcher-leagues-of-votann","scouts","prioritised-efficiency-leagues-of-votann"],"profiles":[{"name":"Kapricus Carrier","stats":{"M":"12\"","T":"7","SV":"4+","W":"7","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"105 x 70mm","weapons":[{"id":"armoured-hull","name":"Armoured hull","type":"melee","profiles":[{"name":"Armoured hull","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"magna-coil-autocannon","name":"Magna-coil autocannon","type":"ranged","profiles":[{"name":"Magna-coil autocannon","range":"24\"","a":"3","skill":"4+","s":"7","ap":"-1","d":"2","abilities":[]}]},{"id":"twin-magna-coil-autocannon","name":"Twin magna\u2011coil autocannon","type":"ranged","profiles":[{"name":"Twin magna\u2011coil autocannon","range":"24\"","a":"3","skill":"4+","s":"7","ap":"-1","d":"2","abilities":["Twin-linked"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 1","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"firing-deck","name":"Firing Deck","label":"Firing Deck 5","kind":"core","wargear":null,"phases":["movement","shooting"],"text":""},{"id":"scanner-uplinks-leagues-of-votann","name":"Scanner Uplinks","label":"Scanner Uplinks","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"smoke-launcher-leagues-of-votann","name":"Smoke Launcher","label":"Smoke Launcher","kind":"unit","wargear":"smoke-launcher","phases":[],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 9\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"prioritised-efficiency-leagues-of-votann","name":"Prioritised Efficiency","label":"Prioritised Efficiency","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":{"capacity":5,"excluded":[]},"rows":[{"name":"Kapricus Carrier","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-hull":"Armoured hull","magna-coil-autocannon":"Magna-coil autocannon","twin-magna-coil-autocannon":"Twin magna\u2011coil autocannon","smoke-launcher":"Smoke launcher"},"loadout":{"rows":[{"name":"Kapricus Carrier","label":"Kapricus Carrier","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-hull",1],["magna-coil-autocannon",1],["smoke-launcher",1],["twin-magna-coil-autocannon",1]],[["armoured-hull",1],["magna-coil-autocannon",1],["twin-magna-coil-autocannon",1]]]}],"alternate":[],"template":[],"bare":0,"caps":[["armoured-hull",1],["magna-coil-autocannon",1],["smoke-launcher",1],["twin-magna-coil-autocannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"kapricus-defenders","name":"Kapricus Defenders","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Fly","Hernkyn","Kapricus","Defenders","Kapricus Defenders"],"factionKeywords":["Leagues of Votann"],"owned":["Vehicle","Fly","Hernkyn","Kapricus","Defenders","Kapricus Defenders","Leagues of Votann"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,75,1,2],[2,null,150,1,2],[1,null,95,3,null],[2,null,170,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["opportunistic-manoeuvre-leagues-of-votann","deadly-demise","scouts","smoke-launcher-leagues-of-votann","prioritised-efficiency-leagues-of-votann"],"profiles":[{"name":"Kapricus Defenders","stats":{"M":"12\"","T":"7","SV":"4+","W":"7","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"105 x 70mm","weapons":[{"id":"armoured-hull","name":"Armoured hull","type":"melee","profiles":[{"name":"Armoured hull","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"hylas-rotary-cannon-kapricus-defenders","name":"HYLas rotary cannon","type":"ranged","profiles":[{"name":"HYLas rotary cannon","range":"24\"","a":"6","skill":"4+","s":"6","ap":"-1","d":"2","abilities":["Sustained Hits 1"]}]},{"id":"magna-rail-cannon","name":"Magna\u2011rail cannon","type":"ranged","profiles":[{"name":"Magna\u2011rail cannon","range":"24\"","a":"1","skill":"4+","s":"14","ap":"-4","d":"D3+3","abilities":["Devastating Wounds","Heavy"]}]},{"id":"twin-magna-coil-autocannon","name":"Twin magna\u2011coil autocannon","type":"ranged","profiles":[{"name":"Twin magna\u2011coil autocannon","range":"24\"","a":"3","skill":"4+","s":"7","ap":"-1","d":"2","abilities":["Twin-linked"]}]}],"abilities":[{"id":"opportunistic-manoeuvre-leagues-of-votann","name":"Opportunistic Manoeuvre","label":"Opportunistic Manoeuvre","kind":"unit","wargear":null,"phases":["movement","shooting","charge"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 1","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 9\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"smoke-launcher-leagues-of-votann","name":"Smoke Launcher","label":"Smoke Launcher","kind":"unit","wargear":"smoke-launcher","phases":[],"text":""},{"id":"prioritised-efficiency-leagues-of-votann","name":"Prioritised Efficiency","label":"Prioritised Efficiency","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Kapricus Defender","min":1,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-hull":"Armoured hull","hylas-rotary-cannon-kapricus-defenders":"HYLas rotary cannon","magna-rail-cannon":"Magna\u2011rail cannon","twin-magna-coil-autocannon":"Twin magna\u2011coil autocannon","smoke-launcher":"Smoke launcher"},"loadout":{"rows":[{"name":"Kapricus Defender","label":"Kapricus Defender","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["smoke-launcher",1]]]},{"picks":1,"repeats":false,"choices":[[["armoured-hull",1],["twin-magna-coil-autocannon",1]]]},{"picks":1,"repeats":false,"choices":[[["hylas-rotary-cannon-kapricus-defenders",1]],[["magna-rail-cannon",1]]]}],"alternate":[],"template":[["armoured-hull",1],["magna-rail-cannon",1],["twin-magna-coil-autocannon",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[1]]}]],"unit":[]}}]},{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[1]]},{"mode":"regular","picks":[[0],[0],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"memnyr-strategist","name":"Memnyr Strategist","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Memnyr Strategist"],"factionKeywords":["Leagues of Votann"],"owned":["Infantry","Character","Memnyr Strategist","Leagues of Votann"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,45,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["computational-mastermind-leagues-of-votann","leader","predictive-guidance-leagues-of-votann","prioritised-efficiency-leagues-of-votann"],"profiles":[{"name":"Memnyr Strategist","stats":{"M":"5\"","T":"5","SV":"4+","W":"4","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"autoch-pattern-bolt-pistol","name":"Autoch-pattern bolt pistol","type":"ranged","profiles":[{"name":"Autoch-pattern bolt pistol","range":"12\"","a":"1","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"close-combat-weapon","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"1","skill":"4+","s":"3","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"computational-mastermind-leagues-of-votann","name":"Computational Mastermind","label":"Computational Mastermind","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"predictive-guidance-leagues-of-votann","name":"Predictive Guidance","label":"Predictive Guidance","kind":"unit","wargear":null,"phases":["command","shooting","fight"],"text":""},{"id":"prioritised-efficiency-leagues-of-votann","name":"Prioritised Efficiency","label":"Prioritised Efficiency","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Memnyr Strategist","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"autoch-pattern-bolt-pistol":"Autoch-pattern bolt pistol","close-combat-weapon":"Close combat weapon"},"loadout":{"rows":[{"name":"Memnyr Strategist","label":"Memnyr Strategist","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["autoch-pattern-bolt-pistol",1],["close-combat-weapon",1]]]}],"alternate":[],"template":[],"bare":0,"caps":[["autoch-pattern-bolt-pistol",1],["close-combat-weapon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["ironkin-steeljacks-with-heavy-volkanite-disintegrators","ironkin-steeljacks-with-melee-weapons"],"groups":[]}},{"id":"sagitaur","name":"Sagitaur","role":"dedicated-transport","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Transport","Dedicated Transport","Sagitaur","Frame"],"factionKeywords":["Leagues of Votann"],"owned":["Vehicle","Transport","Dedicated Transport","Sagitaur","Frame","Leagues of Votann"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,85,1,3],[1,null,95,4,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["blistering-advance-leagues-of-votann","deadly-demise","prioritised-efficiency-leagues-of-votann"],"profiles":[{"name":"Sagitaur","stats":{"M":"12\"","T":"9","SV":"3+","W":"9","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"Hull","weapons":[{"id":"armoured-wheels-sagitaur","name":"Armoured wheels","type":"melee","profiles":[{"name":"Armoured wheels","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"hylas-beam-cannon","name":"HYLas beam cannon","type":"ranged","profiles":[{"name":"HYLas beam cannon","range":"24\"","a":"2","skill":"4+","s":"12","ap":"-3","d":"D6+1","abilities":[]}]},{"id":"l7-missile-launcher","name":"L7 missile launcher","type":"ranged","profiles":[{"name":"Focused","range":"36\"","a":"1","skill":"4+","s":"9","ap":"-2","d":"D6","abilities":[]},{"name":"Blast","range":"36\"","a":"D6","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Blast"]}]},{"id":"matr-autocannon","name":"MATR autocannon","type":"ranged","profiles":[{"name":"MATR autocannon","range":"24\"","a":"6","skill":"4+","s":"7","ap":"-1","d":"2","abilities":["Assault","Sustained Hits 1"]}]},{"id":"sagitaur-missile-launcher","name":"Sagitaur missile launcher","type":"ranged","profiles":[{"name":"Sagitaur missile launcher","range":"36\"","a":"2","skill":"4+","s":"10","ap":"-3","d":"3","abilities":[]}]},{"id":"twin-bolt-cannon","name":"Twin bolt cannon","type":"ranged","profiles":[{"name":"Twin bolt cannon","range":"36\"","a":"3","skill":"4+","s":"6","ap":"-1","d":"2","abilities":["Sustained Hits 2","Twin-linked"]}]}],"abilities":[{"id":"blistering-advance-leagues-of-votann","name":"Blistering Advance","label":"Blistering Advance","kind":"unit","wargear":null,"phases":["movement","charge"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 1","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"prioritised-efficiency-leagues-of-votann","name":"Prioritised Efficiency","label":"Prioritised Efficiency","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":{"capacity":6,"excluded":[]},"rows":[{"name":"Sagitaur","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-wheels-sagitaur":"Armoured wheels","hylas-beam-cannon":"HYLas beam cannon","l7-missile-launcher":"L7 missile launcher","matr-autocannon":"MATR autocannon","sagitaur-missile-launcher":"Sagitaur missile launcher","twin-bolt-cannon":"Twin bolt cannon"},"loadout":{"rows":[{"name":"Sagitaur","label":"Sagitaur","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-wheels-sagitaur",1],["twin-bolt-cannon",1]]]},{"picks":1,"repeats":false,"choices":[[["hylas-beam-cannon",1]],[["l7-missile-launcher",1],["sagitaur-missile-launcher",1]],[["matr-autocannon",1]]]}],"alternate":[],"template":[["armoured-wheels-sagitaur",1],["hylas-beam-cannon",1],["twin-bolt-cannon",1]],"bare":0,"caps":[["armoured-wheels-sagitaur",1],["hylas-beam-cannon",1],["l7-missile-launcher",1],["matr-autocannon",1],["sagitaur-missile-launcher",1],["twin-bolt-cannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"uthar-the-destined","name":"\u00dbthar the Destined","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","K\u00e2hl","\u00dbthar the Destined"],"factionKeywords":["Leagues of Votann"],"owned":["Infantry","Character","Epic Hero","K\u00e2hl","\u00dbthar the Destined","Leagues of Votann"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,100,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["ancestral-fortune-leagues-of-votann","grim-efficiency-leagues-of-votann","leader","rampart-crest-uthar-the-destined-leagues-of-votann","prioritised-efficiency-leagues-of-votann"],"profiles":[{"name":"\u00dbthar the Destined","stats":{"M":"5\"","T":"5","SV":"3+","W":"5","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"blade-of-the-ancestors","name":"Blade of the Ancestors","type":"melee","profiles":[{"name":"Blade of the Ancestors","range":"Melee","a":"5","skill":"2+","s":"6","ap":"-3","d":"2","abilities":["Devastating Wounds"]}]},{"id":"volkanite-disintegrator-uthar-the-destined","name":"Volkanite disintegrator","type":"ranged","profiles":[{"name":"Volkanite disintegrator","range":"24\"","a":"3","skill":"2+","s":"5","ap":"0","d":"1","abilities":["Devastating Wounds"]}]}],"abilities":[{"id":"ancestral-fortune-leagues-of-votann","name":"Ancestral Fortune","label":"Ancestral Fortune","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"grim-efficiency-leagues-of-votann","name":"Grim Efficiency","label":"Grim Efficiency","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"rampart-crest-uthar-the-destined-leagues-of-votann","name":"Rampart Crest","label":"Rampart Crest","kind":"unit","wargear":"rampart-crest","phases":[],"text":""},{"id":"prioritised-efficiency-leagues-of-votann","name":"Prioritised Efficiency","label":"Prioritised Efficiency","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"\u00dbthar the Destined","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"blade-of-the-ancestors":"Blade of the Ancestors","volkanite-disintegrator-uthar-the-destined":"Volkanite disintegrator","rampart-crest":"Rampart crest"},"loadout":{"rows":[{"name":"\u00dbthar the Destined","label":"\u00dbthar the Destined","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["blade-of-the-ancestors",1],["rampart-crest",1],["volkanite-disintegrator-uthar-the-destined",1]]]}],"alternate":[],"template":[["blade-of-the-ancestors",1],["rampart-crest",1],["volkanite-disintegrator-uthar-the-destined",1]],"bare":0,"caps":[["blade-of-the-ancestors",1],["rampart-crest",1],["volkanite-disintegrator-uthar-the-destined",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["einhyr-hearthguard","hearthkyn-warriors"],"groups":[]}}],"detachments":[{"id":"armoured-trailblazers","name":"Armoured Trailblazers","dp":1,"forceDispositions":["Disruption"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"sagitaur-spearhead-leagues-of-votann","name":"Sagitaur Spearhead","text":"","phases":[]}],"enhancements":[{"id":"saturation-rounds-upgrade-armoured-trailblazers-leagues-of-votann","name":"Saturation Rounds (Upgrade)","cost":15,"detachmentId":"armoured-trailblazers","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["sagitaur",["Leagues of Votann"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"optimised-attack-lines-upgrade-armoured-trailblazers-leagues-of-votann","name":"Optimised Attack Lines (Upgrade)","cost":15,"detachmentId":"armoured-trailblazers","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["sagitaur",["Leagues of Votann"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"coordinated-crossfire-armoured-trailblazers-leagues-of-votann","name":"Coordinated Crossfire","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Sagitaur"],"text":""},{"id":"outflanking-armour-armoured-trailblazers-leagues-of-votann","name":"Outflanking Armour","cp":1,"type":null,"phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Sagitaur"],"text":""},{"id":"built-to-last-armoured-trailblazers-leagues-of-votann","name":"Built to Last","cp":1,"type":null,"phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Sagitaur"],"text":""}]},{"id":"brandfast-oathband","name":"Brandfast Oathband","dp":2,"forceDispositions":["Take and Hold"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"mobile-sensor-relays-leagues-of-votann","name":"Mobile Sensor Relays","text":"","phases":["shooting","fight"]}],"enhancements":[{"id":"tactical-alchemy-brandfast-oathband-leagues-of-votann","name":"Tactical Alchemy","cost":10,"detachmentId":"brandfast-oathband","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["K\u00e2hl"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"trivarg-cyber-implant-brandfast-oathband-leagues-of-votann","name":"Triv\u00e4rg Cyber Implant","cost":40,"detachmentId":"brandfast-oathband","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Leagues of Votann"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"precursive-judgement-brandfast-oathband-leagues-of-votann","name":"Precursive Judgement","cost":15,"detachmentId":"brandfast-oathband","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["K\u00e2hl"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"signature-restoration-brandfast-oathband-leagues-of-votann","name":"Signature Restoration","cost":5,"detachmentId":"brandfast-oathband","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Br\u00f4khyr"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"secure-positions-brandfast-oathband-leagues-of-votann","name":"SECURE POSITIONS","cp":1,"type":"strategic-ploy","phases":["charge","command","fight","movement","shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Leagues of Votann","Transport"],"text":""},{"id":"bastion-running-brandfast-oathband-leagues-of-votann","name":"BASTION RUNNING","cp":1,"type":"battle-tactic","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Hekaton Land Fortress"],"text":""},{"id":"illuminated-priority-brandfast-oathband-leagues-of-votann","name":"ILLUMINATED PRIORITY","cp":1,"type":"wargear","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Leagues of Votann","Vehicle"],"text":""},{"id":"inexorable-efficiency-brandfast-oathband-leagues-of-votann","name":"INEXORABLE EFFICIENCY","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Leagues of Votann"],"text":""},{"id":"opportunistic-escalation-brandfast-oathband-leagues-of-votann","name":"OPPORTUNISTIC ESCALATION","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Leagues of Votann","Vehicle"],"text":""},{"id":"vengeance-flare-brandfast-oathband-leagues-of-votann","name":"VENGEANCE FLARE","cp":2,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"delve-assault-shift","name":"D\u00ealve Assault Shift","dp":2,"forceDispositions":["Purge the Foe"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"fury-from-the-delve-leagues-of-votann","name":"Fury From The D\u00ealve","text":"","phases":["movement"]}],"enhancements":[{"id":"delvewerke-navigator-delve-assault-shift-leagues-of-votann","name":"D\u00ealvewerke Navigator","cost":25,"detachmentId":"delve-assault-shift","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Leagues of Votann"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"multiwave-system-jammer-delve-assault-shift-leagues-of-votann","name":"Multiwave System Jammer","cost":10,"detachmentId":"delve-assault-shift","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Leagues of Votann"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"quake-supervisor-delve-assault-shift-leagues-of-votann","name":"Quake Supervisor","cost":20,"detachmentId":"delve-assault-shift","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Leagues of Votann"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"piledriver-delve-assault-shift-leagues-of-votann","name":"Piledriver","cost":15,"detachmentId":"delve-assault-shift","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Leagues of Votann"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"cyberstimm-infusion-delve-assault-shift-leagues-of-votann","name":"CYBERSTIMM INFUSION","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Beserks","Cthonian"],"text":""},{"id":"unstoppable-force-delve-assault-shift-leagues-of-votann","name":"UNSTOPPABLE FORCE","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Leagues of Votann"],"text":""},{"id":"augmented-assault-delve-assault-shift-leagues-of-votann","name":"AUGMENTED ASSAULT","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Beserks","Cthonian"],"text":""},{"id":"tectonic-fracture-delve-assault-shift-leagues-of-votann","name":"TECTONIC FRACTURE","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Cthonian","Earthshakers"],"text":""},{"id":"weavewerke-buttress-delve-assault-shift-leagues-of-votann","name":"WEAVEW\u00cbRKE BUTTRESS","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Infantry","Leagues of Votann"],"text":""},{"id":"hidden-accessways-delve-assault-shift-leagues-of-votann","name":"HIDDEN ACCESSWAYS","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"farseekers","name":"Farseekers","dp":1,"forceDispositions":["Reconnaissance"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"eye-of-the-hunt-leagues-of-votann","name":"Eye of the Hunt","text":"","phases":[]}],"enhancements":[{"id":"pan-spectral-lockons-upgrade-farseekers-leagues-of-votann","name":"Pan-spectral Lockons (Upgrade)","cost":10,"detachmentId":"farseekers","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Pioneers"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"shroudwerke-talismans-upgrade-farseekers-leagues-of-votann","name":"Shroudw\u00ebrke Talismans (Upgrade)","cost":15,"detachmentId":"farseekers","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Yaegirs"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"no-shot-wasted-farseekers-leagues-of-votann","name":"No Shot Wasted","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Hernkyn"],"text":""},{"id":"economy-of-motion-farseekers-leagues-of-votann","name":"Economy of Motion","cp":1,"type":null,"phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Pioneers"],"text":""},{"id":"scornful-analysis-farseekers-leagues-of-votann","name":"Scornful Analysis","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Hernkyn"],"text":""}]},{"id":"hearthband","name":"Hearthband","dp":3,"forceDispositions":["Reconnaissance","Priority Assets"],"tags":["hearthband"],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"methodical-annihilation-leagues-of-votann","name":"Methodical Annihilation","text":"","phases":["shooting","fight"]}],"enhancements":[{"id":"bastion-shield-hearthband-leagues-of-votann","name":"Bastion Shield","cost":25,"detachmentId":"hearthband","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Leagues of Votann"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"quake-multigenerator-hearthband-leagues-of-votann","name":"Quake Multigenerator","cost":15,"detachmentId":"hearthband","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["K\u00e2hl","Leagues of Votann"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"ironskein-hearthband-leagues-of-votann","name":"Ironskein","cost":10,"detachmentId":"hearthband","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Leagues of Votann"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"high-kahl-hearthband-leagues-of-votann","name":"High K\u00e2hl","cost":30,"detachmentId":"hearthband","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["K\u00e2hl","Leagues of Votann"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"brekkeknots-hearthband-leagues-of-votann","name":"BR\u00cbKKEKNOTS","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"sure-of-purpose-hearthband-leagues-of-votann","name":"SURE OF PURPOSE","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Leagues of Votann"],"text":""},{"id":"superior-craftsmanship-hearthband-leagues-of-votann","name":"SUPERIOR CRAFTSMANSHIP","cp":2,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Leagues of Votann"],"text":""},{"id":"unyielding-aggression-hearthband-leagues-of-votann","name":"UNYIELDING AGGRESSION","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Infantry","Leagues of Votann"],"text":""},{"id":"materialisation-matrices-hearthband-leagues-of-votann","name":"MATERIALISATION MATRICES","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Leagues of Votann"],"text":""},{"id":"fury-of-the-hearth-hearthband-leagues-of-votann","name":"FURY OF THE HEARTH","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Einhyr Hearthguard"],"text":""}]},{"id":"hearthfyre-arsenal","name":"Hearthfyre Arsenal","dp":2,"forceDispositions":["Priority Assets"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"optimal-application-leagues-of-votann","name":"Optimal Application","text":"","phases":["command","shooting","fight"]}],"enhancements":[{"id":"farstrydr-node-hearthfyre-arsenal-leagues-of-votann","name":"F\u00e2rstrydr Node","cost":20,"detachmentId":"hearthfyre-arsenal","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Memnyr Strategist"],["Br\u00f4khyr"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"calculated-tenacity-hearthfyre-arsenal-leagues-of-votann","name":"Calculated Tenacity","cost":15,"detachmentId":"hearthfyre-arsenal","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Br\u00f4khyr"],["Memnyr Strategist"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"mantle-of-elders-hearthfyre-arsenal-leagues-of-votann","name":"Mantle of Elders","cost":10,"detachmentId":"hearthfyre-arsenal","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Memnyr Strategist"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"graviton-vault-hearthfyre-arsenal-leagues-of-votann","name":"Graviton Vault","cost":5,"detachmentId":"hearthfyre-arsenal","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Br\u00f4khyr"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"unwavering-accuracy-hearthfyre-arsenal-leagues-of-votann","name":"UNWAVERING ACCURACY","cp":2,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Br\u00f4khyr","Thunderkyn"],"text":""},{"id":"first-concern-hearthfyre-arsenal-leagues-of-votann","name":"FIRST CONCERN","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"delayed-fire-rounds-hearthfyre-arsenal-leagues-of-votann","name":"DELAYED-FIRE ROUNDS","cp":1,"type":"wargear","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"wall-of-steel-hearthfyre-arsenal-leagues-of-votann","name":"WALL OF STEEL","cp":1,"type":"battle-tactic","phases":["charge"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Ironkin Steeljacks"],"text":""},{"id":"preventative-purge-hearthfyre-arsenal-leagues-of-votann","name":"PREVENTATIVE PURGE","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"cogitated-need-hearthfyre-arsenal-leagues-of-votann","name":"COGITATED NEED","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Ironkin Steeljacks"],"text":""}]},{"id":"hearthguard-covenant","name":"Hearthguard Covenant","dp":1,"forceDispositions":["Priority Assets"],"tags":["hearthband"],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"avatars-of-the-ancestors-leagues-of-votann","name":"Avatars of the Ancestors","text":"","phases":[]}],"enhancements":[{"id":"high-kahl-hearthguard-covenant-leagues-of-votann","name":"High K\u00e2hl","cost":30,"detachmentId":"hearthguard-covenant","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["K\u00e2hl"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"ironskein-hearthguard-covenant-leagues-of-votann","name":"Ironskein","cost":10,"detachmentId":"hearthguard-covenant","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["K\u00e2hl"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"fury-of-the-hearth-hearthguard-covenant-leagues-of-votann","name":"Fury of the Hearth","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"materialisation-matrices-hearthguard-covenant-leagues-of-votann","name":"Materialisation Matrices","cp":1,"type":null,"phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Einhyr Hearthguard"],"text":""},{"id":"brekkeknots-hearthguard-covenant-leagues-of-votann","name":"Br\u00ebkkeknots","cp":1,"type":null,"phases":["shooting","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Einhyr Hearthguard"],"text":""}]},{"id":"mercenary-oathband","name":"Mercenary Oathband","dp":2,"forceDispositions":["Take and Hold"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"ruthless-reinvestment-leagues-of-votann","name":"Ruthless Reinvestment","text":"","phases":["command"]}],"enhancements":[{"id":"mercenary-prospector-mercenary-oathband-leagues-of-votann","name":"Mercenary Prospector","cost":20,"detachmentId":"mercenary-oathband","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["K\u00e2hl"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"metaphysical-brokerage-mercenary-oathband-leagues-of-votann","name":"Metaphysical Brokerage","cost":20,"detachmentId":"mercenary-oathband","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Memnyr Strategist"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"etacarn-sb9-targeting-implant-mercenary-oathband-leagues-of-votann","name":"Etacarn SB9 Targeting Implant","cost":15,"detachmentId":"mercenary-oathband","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Leagues of Votann"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"asset-manipulator-mercenary-oathband-leagues-of-votann","name":"Asset Manipulator","cost":25,"detachmentId":"mercenary-oathband","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Leagues of Votann"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"auxiliary-contract-mercenary-oathband-leagues-of-votann","name":"AUXILIARY CONTRACT","cp":1,"type":"strategic-ploy","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Leagues of Votann"],"text":""},{"id":"optimal-expenditure-mercenary-oathband-leagues-of-votann","name":"OPTIMAL EXPENDITURE","cp":1,"type":"wargear","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Infantry","Leagues of Votann"],"text":""},{"id":"grand-artifice-mercenary-oathband-leagues-of-votann","name":"GRAND ARTIFICE","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Leagues of Votann"],"text":""},{"id":"privateer-arsenal-mercenary-oathband-leagues-of-votann","name":"PRIVATEER ARSENAL","cp":1,"type":"wargear","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Infantry","Leagues of Votann"],"text":""},{"id":"new-horizons-mercenary-oathband-leagues-of-votann","name":"NEW HORIZONS","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"mobile-exploitation-mercenary-oathband-leagues-of-votann","name":"MOBILE EXPLOITATION","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"needgaard-oathband","name":"Needga\u00e2rd Oathband","dp":2,"forceDispositions":["Purge the Foe"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"martial-leverage-leagues-of-votann","name":"Martial Leverage","text":"","phases":[]}],"enhancements":[{"id":"oathbound-speculator-needgaard-oathband-leagues-of-votann","name":"Oathbound Speculator","cost":30,"detachmentId":"needgaard-oathband","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Leagues of Votann"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"dead-reckoning-needgaard-oathband-leagues-of-votann","name":"Dead Reckoning","cost":10,"detachmentId":"needgaard-oathband","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Leagues of Votann"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"iron-ambassador-needgaard-oathband-leagues-of-votann","name":"Iron Ambassador","cost":5,"detachmentId":"needgaard-oathband","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":["autoch-pattern-combi-bolter"],"requiredAbilities":[],"keywordGroups":[["Leagues of Votann"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"ancestral-crest-needgaard-oathband-leagues-of-votann","name":"Ancestral Crest","cost":15,"detachmentId":"needgaard-oathband","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Leagues of Votann"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"void-hardened-needgaard-oathband-leagues-of-votann","name":"VOID HARDENED","cp":1,"type":"wargear","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Leagues of Votann"],"text":""},{"id":"honour-of-the-hold-needgaard-oathband-leagues-of-votann","name":"HONOUR OF THE HOLD","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Leagues of Votann"],"text":""},{"id":"ordered-retreat-needgaard-oathband-leagues-of-votann","name":"ORDERED RETREAT","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Leagues of Votann"],"text":""},{"id":"ancestral-sentence-needgaard-oathband-leagues-of-votann","name":"ANCESTRAL SENTENCE","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Leagues of Votann"],"text":""},{"id":"huntrs-mark-needgaard-oathband-leagues-of-votann","name":"HUNTR\u2019S MARK","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Leagues of Votann"],"text":""},{"id":"reactive-reprisal-needgaard-oathband-leagues-of-votann","name":"REACTIVE REPRISAL","cp":2,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Leagues of Votann"],"text":""}]},{"id":"persecution-prospect","name":"Persecution Prospect","dp":2,"forceDispositions":["Disruption"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"assailed-from-every-angle-leagues-of-votann","name":"Assailed From Every Angle","text":"","phases":["command","movement","shooting"]}],"enhancements":[{"id":"eye-for-weakness-persecution-prospect-leagues-of-votann","name":"Eye for Weakness","cost":25,"detachmentId":"persecution-prospect","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Leagues of Votann"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"writ-of-acquisition-persecution-prospect-leagues-of-votann","name":"Writ of Acquisition","cost":10,"detachmentId":"persecution-prospect","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Leagues of Votann"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"surgical-saboteur-persecution-prospect-leagues-of-votann","name":"Surgical Saboteur","cost":10,"detachmentId":"persecution-prospect","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Leagues of Votann"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"nomad-strategist-persecution-prospect-leagues-of-votann","name":"Nomad Strategist","cost":20,"detachmentId":"persecution-prospect","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Leagues of Votann"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"adaptable-avarice-persecution-prospect-leagues-of-votann","name":"ADAPTABLE AVARICE","cp":1,"type":"strategic-ploy","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Character","Leagues of Votann"],"text":""},{"id":"frontier-momentum-persecution-prospect-leagues-of-votann","name":"FRONTIER MOMENTUM","cp":1,"type":"battle-tactic","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Hernkyn"],"text":""},{"id":"exposed-flaws-persecution-prospect-leagues-of-votann","name":"EXPOSED FLAWS","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Hernkyn"],"text":""},{"id":"ranger-tactics-persecution-prospect-leagues-of-votann","name":"RANGER TACTICS","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Leagues of Votann"],"text":""},{"id":"claimstaker-reflex-persecution-prospect-leagues-of-votann","name":"CLAIMSTAKER REFLEX","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Leagues of Votann"],"text":""},{"id":"dispersed-formation-persecution-prospect-leagues-of-votann","name":"DISPERSED FORMATION","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Leagues of Votann"],"text":""}]}]});
+// Generated by tools/build-data.mjs from @alpaca-software/40kdc-data@1.5.5. Do not edit by hand.
+// Compact tuples:
+//   points:           [models, modelsMax|null, cost, firstCopy|null, lastCopy|null]
+//   detachmentPoints: [detachmentId, models, modelsMax|null, cost, firstCopy|null, lastCopy|null]
+//   wargearCosts:     [itemId, cost per copy]
+//   loadout items:    [itemId, count]; limit points: [fromModels, maxChoices, maxPerChoice|null]; caps: [itemId, max]
+//   sizes[].splits[]: rows = models per loadout row; loadout.rows[r][m] = { mode, picks: [slot][pick] = choice index }
+
+FACTION_LIBRARY.register({
+  id: "leagues-of-votann",
+  name: "Leagues of Votann",
+  parentId: null,
+  keywords: ["Leagues of Votann"],
+  alliance: "Xenos",
+  armyRules: [
+    {
+      id: "prioritised-efficiency-leagues-of-votann",
+      name: "Prioritised Efficiency",
+      sections: [],
+      phases: [],
+      text: "If your Army Faction is LEAGUES OF VOTANN, for the rest of the battle:\n  - At the start of the battle:\n    - Until the start of your next Command phase, friendly LEAGUES OF VOTANN units gain the Hostile Acquisition ability (while the target is within range of an objective marker, add 1 to this unit's Hit rolls; you can re-roll the Charge roll; you can re-roll the Advance roll).\n  - At the end of each phase:\n    - During the Command phase:\n      - If you control one or more home objectives in your territory, you gain 1 YP.\n      - From the second battle round onward:\n        - If you control one or more objectives (excluding home), you gain 1 YP.\n        - If you control 2 or more objectives (excluding home), you gain 1 YP.\n        - If you hold more objectives than your opponent, you gain 1 YP.\n    - During your Command phase:\n      - While you have at most 6 yp pool, until the start of your next Command phase, friendly LEAGUES OF VOTANN units gain the Hostile Acquisition (Prioritised Efficiency) ability.\n    - During your Command phase:\n      - While you have 7 or more yp pool, until the start of your next Command phase, friendly LEAGUES OF VOTANN units gain the Fortify Takeover ability (while this unit is within range of an objective marker you control, add 1 to this unit's Hit rolls; when the attack's S is more than the target's T, unless this unit has the VEHICLE keyword, subtract 1 from the attacking unit's Wound rolls).",
+      generated: true,
+      quality: "approx"
+    }
+  ],
+  keywordLimits: [],
+  choiceGroups: [],
+  units: [
+    {
+      id: "arkanyst-evaluator",
+      name: "Arkanyst Evaluator",
+      aliases: [],
+      bsdata: ["e5c2-d1a0-b54d-65df"],
+      itemRefs: {
+        "116e-d7d8-401d-236c": "close-combat-weapon",
+        "193f-20f1-988a-5a85": "close-combat-weapon",
+        "3b2c-4950-f35b-f75c": "close-combat-weapon",
+        "87d6-434d-8e05-b7b8": "close-combat-weapon",
+        "facf-684d-ff54-cf3d": "close-combat-weapon",
+        "b55e-7811-b05a-5f38": "transmatter-inverter"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Arkanyst Evaluator"],
+      factionKeywords: ["Leagues of Votann"],
+      owned: ["Infantry", "Character", "Arkanyst Evaluator", "Leagues of Votann"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 70, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "resource-transmutation-leagues-of-votann",
+        "science-guild-support-leagues-of-votann",
+        "deadly-demise",
+        "prioritised-efficiency-leagues-of-votann"
+      ],
+      profiles: [{ name: "Arkanyst Evaluator", stats: { M: "5\"", T: "5", SV: "3+", W: "4", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "close-combat-weapon",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "1", skill: "4+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "transmatter-inverter",
+          name: "Transmatter inverter",
+          type: "ranged",
+          profiles: [
+            { name: "Half charge", range: "12\"", a: "3", skill: "2+", s: "8", ap: "-1", d: "1", abilities: ["Rapid Fire 1"] },
+            { name: "Full charge", range: "18\"", a: "3", skill: "2+", s: "8", ap: "-2", d: "2", abilities: ["Hazardous", "Rapid Fire 2"] },
+            {
+              name: "Overcharge",
+              range: "24\"",
+              a: "3",
+              skill: "2+",
+              s: "8",
+              ap: "-3",
+              d: "3",
+              abilities: ["Hazardous", "Overcharge", "Rapid Fire 3"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "resource-transmutation-leagues-of-votann",
+          name: "Resource Transmutation",
+          label: "Resource Transmutation",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "Once per turn, during the Shooting phase, until the end of the phase, this unit's weapons gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "science-guild-support-leagues-of-votann",
+          name: "Science Guild Support",
+          label: "Science Guild Support",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is within 3\" of a friendly INFANTRY LEAGUES OF VOTANN unit without the Lone Operative ability other than this unit, this model gains the Lone Operative ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 1",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "prioritised-efficiency-leagues-of-votann",
+          name: "Prioritised Efficiency",
+          label: "Prioritised Efficiency",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Arkanyst Evaluator",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "close-combat-weapon": "Close combat weapon", "transmatter-inverter": "Transmatter inverter" },
+      loadout: {
+        rows: [
+          {
+            name: "Arkanyst Evaluator",
+            label: "Arkanyst Evaluator",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["close-combat-weapon", 1], ["transmatter-inverter", 1]]] }],
+            alternate: [],
+            template: [],
+            bare: 0,
+            caps: [["close-combat-weapon", 1], ["transmatter-inverter", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "berehk-stornbrow",
+      name: "Berehk Stornbr\u00f6w",
+      aliases: [],
+      bsdata: ["c7ea-1b76-c8c1-4786"],
+      itemRefs: { "fa29-5a42-50c6-9eae": "kromloks-revenge", "a337-b91b-f5af-3682": "warforge-gauntlets" },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Cthonian", "Berehk Stornbr\u00f6w"],
+      factionKeywords: ["Leagues of Votann"],
+      owned: ["Infantry", "Character", "Epic Hero", "Cthonian", "Berehk Stornbr\u00f6w", "Leagues of Votann"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 85, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "break-the-foe-leagues-of-votann",
+        "feel-no-pain",
+        "leader",
+        "relentless-avalanche-leagues-of-votann",
+        "prioritised-efficiency-leagues-of-votann"
+      ],
+      profiles: [{ name: "Berehk Stornbr\u00f6w", stats: { M: "6\"", T: "6", SV: "5+", W: "5", LD: "7+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "kromloks-revenge",
+          name: "Kroml\u00f4k\u2019s Revenge",
+          type: "melee",
+          profiles: [
+            {
+              name: "Graviton strikes",
+              range: "Melee",
+              a: "4",
+              skill: "2+",
+              s: "10",
+              ap: "-2",
+              d: "4",
+              abilities: ["Anti-Monster 3+", "Anti-Vehicle 3+"]
+            },
+            { name: "Plasma sweeps", range: "Melee", a: "8", skill: "2+", s: "7", ap: "-2", d: "2", abilities: [] }
+          ]
+        },
+        {
+          id: "warforge-gauntlets",
+          name: "Warforge Gauntlets",
+          type: "melee",
+          profiles: [
+            { name: "Warforge Gauntlets", range: "Melee", a: "2", skill: "2+", s: "6", ap: "-2", d: "1", abilities: ["Extra Attacks"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "break-the-foe-leagues-of-votann",
+          name: "Break the Foe",
+          label: "Break the Foe",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "Melee weapons equipped by models in this unit gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 4+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "relentless-avalanche-leagues-of-votann",
+          name: "Relentless Avalanche",
+          label: "Relentless Avalanche",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "fight"],
+          text: "You can use this ability: This unit is eligible to be targeted with the Heroic Intervention Stratagem even if it has already been targeted with that Stratagem this phase.\nReduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.\nThis unit's Heroic Intervention ability has no limit on its number of uses, and this use does not count toward that ability's limit for other units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "prioritised-efficiency-leagues-of-votann",
+          name: "Prioritised Efficiency",
+          label: "Prioritised Efficiency",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Berehk Stornbr\u00f6w",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "kromloks-revenge": "Kroml\u00f4k\u2019s Revenge", "warforge-gauntlets": "Warforge Gauntlets" },
+      loadout: {
+        rows: [
+          {
+            name: "Berehk Stornbr\u00f6w",
+            label: "Berehk Stornbr\u00f6w",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["kromloks-revenge", 1], ["warforge-gauntlets", 1]]] }],
+            alternate: [],
+            template: [["kromloks-revenge", 1], ["warforge-gauntlets", 1]],
+            bare: 0,
+            caps: [["kromloks-revenge", 1], ["warforge-gauntlets", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["cthonian-beserks"], groups: [] }
+    },
+    {
+      id: "brokhyr-iron-master",
+      name: "Br\u00f4khyr Iron-master",
+      aliases: [],
+      bsdata: ["8834-b1d1-02b8-b4c1", "8f33-5601-3707-78f4"],
+      itemRefs: {
+        "6d87-904b-e7b7-c26c": "autoch-pattern-bolt-pistol-brokhyr-iron-master",
+        "116e-d7d8-401d-236c": "close-combat-weapon",
+        "193f-20f1-988a-5a85": "close-combat-weapon",
+        "3b2c-4950-f35b-f75c": "close-combat-weapon",
+        "87d6-434d-8e05-b7b8": "close-combat-weapon",
+        "facf-684d-ff54-cf3d": "close-combat-weapon",
+        "65c7-0826-fdc5-4c70": "graviton-hammer",
+        "a8af-1a28-e453-65d7": "graviton-hammer",
+        "0206-aa8c-5d20-9fc5": "graviton-rifle",
+        "d201-9e74-72f6-9b2c": "las-beam-cutter",
+        "4bcb-9e8c-7213-e89c": "manipulator-arms",
+        "6144-22ce-750b-c281": "plasma-torch"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Character", "Infantry", "Br\u00f4khyr", "Iron-master", "Br\u00f4khyr Iron-master"],
+      factionKeywords: ["Leagues of Votann"],
+      owned: ["Character", "Infantry", "Br\u00f4khyr", "Iron-master", "Br\u00f4khyr Iron-master", "Leagues of Votann"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[5, null, 70, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "brokhyr-guild-support-leagues-of-votann",
+        "forgewrought-expertise-leagues-of-votann",
+        "leader",
+        "multispectral-visor-leagues-of-votann",
+        "prioritised-efficiency-leagues-of-votann"
+      ],
+      profiles: [
+        { name: "Br\u00f4khyr Iron-master", stats: { M: "5\"", T: "5", SV: "4+", W: "4", LD: "7+", OC: "1", INV: "-" }, notes: "" },
+        { name: "Ironkin Assistant", stats: { M: "5\"", T: "5", SV: "4+", W: "1", LD: "7+", OC: "1", INV: "-" }, notes: "" },
+        { name: "E-COG", stats: { M: "5\"", T: "5", SV: "4+", W: "1", LD: "7+", OC: "1", INV: "-" }, notes: "" }
+      ],
+      base: "28.5mm",
+      weapons: [
+        {
+          id: "autoch-pattern-bolt-pistol-brokhyr-iron-master",
+          name: "Autoch-pattern bolt pistol",
+          type: "ranged",
+          profiles: [{ name: "Autoch-pattern bolt pistol", range: "12\"", a: "1", skill: "3+", s: "4", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "close-combat-weapon",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "1", skill: "4+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "graviton-hammer",
+          name: "Graviton hammer",
+          type: "melee",
+          profiles: [
+            {
+              name: "Graviton hammer",
+              range: "Melee",
+              a: "3",
+              skill: "4+",
+              s: "9",
+              ap: "-1",
+              d: "3",
+              abilities: ["Anti-Monster 3+", "Anti-Vehicle 3+"]
+            }
+          ]
+        },
+        {
+          id: "graviton-rifle",
+          name: "Graviton rifle",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Graviton rifle",
+              range: "18\"",
+              a: "3",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "3",
+              abilities: ["Anti-Monster 3+", "Anti-Vehicle 3+"]
+            }
+          ]
+        },
+        {
+          id: "las-beam-cutter",
+          name: "Las-beam cutter",
+          type: "ranged",
+          profiles: [{ name: "Las-beam cutter", range: "6\"", a: "1", skill: "4+", s: "6", ap: "-3", d: "1", abilities: [] }]
+        },
+        {
+          id: "manipulator-arms",
+          name: "Manipulator arms",
+          type: "melee",
+          profiles: [{ name: "Manipulator arms", range: "Melee", a: "3", skill: "4+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "plasma-torch",
+          name: "Plasma torch",
+          type: "melee",
+          profiles: [{ name: "Plasma torch", range: "Melee", a: "1", skill: "4+", s: "6", ap: "-3", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "brokhyr-guild-support-leagues-of-votann",
+          name: "Br\u00f4khyr Guild Support",
+          label: "Br\u00f4khyr Guild Support",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this unit is within 3\" of a friendly IRONKIN STEELJACKS or LEAGUES OF VOTANN VEHICLE unit, unless this unit is an attached unit, this unit gains the Lone Operative ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "forgewrought-expertise-leagues-of-votann",
+          name: "Forgewrought Expertise",
+          label: "Forgewrought Expertise",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "At the end of your Movement phase, you can use this ability, select one friendly unit within 3\" of this unit with the LEAGUES OF VOTANN and VEHICLE keywords or with the EXOFRAME or IRONKIN STEELJACKS keyword (each unit can be selected for this ability at most once per turn across your army). That unit regains up to D3 lost wounds.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "multispectral-visor-leagues-of-votann",
+          name: "Multispectral Visor",
+          label: "Multispectral Visor",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While making ranged attacks, you can re-roll Wound rolls of 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "prioritised-efficiency-leagues-of-votann",
+          name: "Prioritised Efficiency",
+          label: "Prioritised Efficiency",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Br\u00f4khyr Iron-master",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Ironkin Assistant",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "E-COG with Autoch-pattern Bolt Pistol",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "E-COG with Plasma Torch",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "E-COG with Manipulator Arms",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "autoch-pattern-bolt-pistol-brokhyr-iron-master": "Autoch-pattern bolt pistol",
+        "close-combat-weapon": "Close combat weapon",
+        "graviton-hammer": "Graviton hammer",
+        "graviton-rifle": "Graviton rifle",
+        "las-beam-cutter": "Las-beam cutter",
+        "manipulator-arms": "Manipulator arms",
+        "plasma-torch": "Plasma torch"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Br\u00f4khyr Iron-master",
+            label: "Br\u00f4khyr Iron-master",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["graviton-hammer", 1], ["graviton-rifle", 1]]] }],
+            alternate: [],
+            template: [["graviton-hammer", 1], ["graviton-rifle", 1]],
+            bare: 0,
+            caps: [["graviton-hammer", 1], ["graviton-rifle", 1]],
+            individual: false
+          },
+          {
+            name: "Ironkin Assistant",
+            label: "Ironkin Assistant",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["close-combat-weapon", 1], ["las-beam-cutter", 1]]] }],
+            alternate: [],
+            template: [["close-combat-weapon", 1], ["las-beam-cutter", 1]],
+            bare: 0,
+            caps: [["close-combat-weapon", 1], ["las-beam-cutter", 1]],
+            individual: false
+          },
+          {
+            name: "E-COG with Autoch-pattern Bolt Pistol",
+            label: "E-COG with Autoch-pattern Bolt Pistol",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["autoch-pattern-bolt-pistol-brokhyr-iron-master", 1], ["close-combat-weapon", 1]]] }
+            ],
+            alternate: [],
+            template: [["autoch-pattern-bolt-pistol-brokhyr-iron-master", 1], ["close-combat-weapon", 1]],
+            bare: 0,
+            caps: [["autoch-pattern-bolt-pistol-brokhyr-iron-master", 1], ["close-combat-weapon", 1]],
+            individual: false
+          },
+          {
+            name: "E-COG with Plasma Torch",
+            label: "E-COG with Plasma Torch",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["plasma-torch", 1]]] }],
+            alternate: [],
+            template: [["plasma-torch", 1]],
+            bare: 0,
+            caps: [["plasma-torch", 1]],
+            individual: false
+          },
+          {
+            name: "E-COG with Manipulator Arms",
+            label: "E-COG with Manipulator Arms",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["manipulator-arms", 1]]] }],
+            alternate: [],
+            template: [["manipulator-arms", 1]],
+            bare: 0,
+            caps: [["manipulator-arms", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 1, 1, 1, 1],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: { ids: ["brokhyr-thunderkyn", "hearthkyn-warriors"], groups: [] }
+    },
+    {
+      id: "brokhyr-thunderkyn",
+      name: "Br\u00f4khyr Thunderkyn",
+      aliases: [],
+      bsdata: ["5a3d-3f3e-69db-816c", "ea1b-99f6-c398-06b1"],
+      itemRefs: {
+        "4d0a-154d-c18d-9b8c": "bolt-cannon",
+        "dd84-5f5f-0c1a-9553": "close-combat-weapon-brokhyr-thunderkyn",
+        "a726-7fd4-2f40-4fa8": "graviton-blast-cannon",
+        "5fbe-6fb1-3b14-a22b": "sp-conversion-beamer"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Exoframe", "Br\u00f4khyr", "Thunderkyn", "Br\u00f4khyr Thunderkyn"],
+      factionKeywords: ["Leagues of Votann"],
+      owned: ["Infantry", "Exoframe", "Br\u00f4khyr", "Thunderkyn", "Br\u00f4khyr Thunderkyn", "Leagues of Votann"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 80, 1, 2], [4, 6, 170, 1, 2], [3, null, 90, 3, null], [4, 6, 180, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["breaching-fire-leagues-of-votann", "prioritised-efficiency-leagues-of-votann"],
+      profiles: [{ name: "Br\u00f4khyr Thunderkyn", stats: { M: "5\"", T: "6", SV: "3+", W: "2", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "bolt-cannon",
+          name: "Bolt cannon",
+          type: "ranged",
+          profiles: [{ name: "Bolt cannon", range: "36\"", a: "3", skill: "4+", s: "6", ap: "-1", d: "2", abilities: ["Sustained Hits 2"] }]
+        },
+        {
+          id: "close-combat-weapon-brokhyr-thunderkyn",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "4+", s: "4", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "graviton-blast-cannon",
+          name: "Graviton blast cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Graviton blast cannon",
+              range: "24\"",
+              a: "3",
+              skill: "4+",
+              s: "5",
+              ap: "-2",
+              d: "3",
+              abilities: ["Anti-Monster 3+", "Anti-Vehicle 3+"]
+            }
+          ]
+        },
+        {
+          id: "sp-conversion-beamer",
+          name: "SP conversion beamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "SP conversion beamer",
+              range: "24\"",
+              a: "2",
+              skill: "4+",
+              s: "7",
+              ap: "-2",
+              d: "3",
+              abilities: ["Conversion", "Lethal Hits"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "breaching-fire-leagues-of-votann",
+          name: "Breaching Fire",
+          label: "Breaching Fire",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the start of your next Shooting phase:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence. That unit cannot benefit from Cover.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "prioritised-efficiency-leagues-of-votann",
+          name: "Prioritised Efficiency",
+          label: "Prioritised Efficiency",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Br\u00f4khyr Thunderkyn",
+          min: 3,
+          max: 6,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "bolt-cannon": "Bolt cannon",
+        "close-combat-weapon-brokhyr-thunderkyn": "Close combat weapon",
+        "graviton-blast-cannon": "Graviton blast cannon",
+        "sp-conversion-beamer": "SP conversion beamer"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Br\u00f4khyr Thunderkyn",
+            label: "Br\u00f4khyr Thunderkyn",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["bolt-cannon", 1]], [["graviton-blast-cannon", 1]], [["sp-conversion-beamer", 1]]] },
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon-brokhyr-thunderkyn", 1]]] }
+            ],
+            alternate: [],
+            template: [["bolt-cannon", 1], ["close-combat-weapon-brokhyr-thunderkyn", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: [
+          {
+            row: "Br\u00f4khyr Thunderkyn",
+            choices: [
+              { items: [["bolt-cannon", 1]], substitute: false },
+              { items: [["graviton-blast-cannon", 1]], substitute: false },
+              { items: [["sp-conversion-beamer", 1]], substitute: false }
+            ]
+          }
+        ]
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }, { mode: "regular", picks: [[0], [0]] }, { mode: "regular", picks: [[0], [0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [4],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [6],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "buri-aegnirssen",
+      name: "Buri Aegnirssen",
+      aliases: [],
+      bsdata: ["b7e1-55fd-9aae-b690"],
+      itemRefs: { "09f0-299c-7d03-57e0": "autoch-pattern-bolt-pistol-buri-aegnirssen", "39f6-836a-02ba-aa31": "bane" },
+      role: "epic-hero",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Buri Aegnirssen"],
+      factionKeywords: ["Leagues of Votann"],
+      owned: ["Infantry", "Character", "Epic Hero", "Buri Aegnirssen", "Leagues of Votann"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 85, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "grudge-fuelled-fortitude-leagues-of-votann",
+        "lone-operative",
+        "stealth",
+        "unhinged-vengeance-leagues-of-votann",
+        "prioritised-efficiency-leagues-of-votann"
+      ],
+      profiles: [{ name: "Buri Aegnirssen", stats: { M: "5\"", T: "6", SV: "3+", W: "5", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "autoch-pattern-bolt-pistol-buri-aegnirssen",
+          name: "Autoch\u2011pattern bolt pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Autoch\u2011pattern bolt pistol", range: "12\"", a: "1", skill: "2+", s: "4", ap: "0", d: "1", abilities: ["Pistol"] }
+          ]
+        },
+        {
+          id: "bane",
+          name: "Bane",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "10", skill: "2+", s: "6", ap: "-2", d: "1", abilities: [] },
+            { name: "Strike", range: "Melee", a: "5", skill: "2+", s: "12", ap: "-3", d: "3", abilities: ["Precision"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "grudge-fuelled-fortitude-leagues-of-votann",
+          name: "Grudge\u2011fuelled Fortitude",
+          label: "Grudge\u2011fuelled Fortitude",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "At the end of each phase, if this model was destroyed this phase (one or more times), the first time this battle per model, roll one D6: on a 2+, this model can be set up on the battlefield as close as possible to where it was destroyed more than 1\" away from all enemy models, with its full wounds remaining.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "lone-operative",
+          name: "Lone Operative",
+          label: "Lone Operative",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "unhinged-vengeance-leagues-of-votann",
+          name: "Unhinged Vengeance",
+          label: "Unhinged Vengeance",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "After an enemy unit shoots, during your opponent's Shooting phase, while the model has lost wounds, until the end of the phase:\n  - This unit can make a Surge move of up to D6\".\n  - Add 2\" to this unit's Surge moves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "prioritised-efficiency-leagues-of-votann",
+          name: "Prioritised Efficiency",
+          label: "Prioritised Efficiency",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Buri Aegnirssen",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "autoch-pattern-bolt-pistol-buri-aegnirssen": "Autoch\u2011pattern bolt pistol", bane: "Bane" },
+      loadout: {
+        rows: [
+          {
+            name: "Buri Aegnirssen",
+            label: "Buri Aegnirssen",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["autoch-pattern-bolt-pistol-buri-aegnirssen", 1], ["bane", 1]]] }],
+            alternate: [],
+            template: [],
+            bare: 0,
+            caps: [["autoch-pattern-bolt-pistol-buri-aegnirssen", 1], ["bane", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "cthonian-beserks",
+      name: "Cthonian Beserks",
+      aliases: [],
+      bsdata: ["415a-e6f6-d17f-d700"],
+      itemRefs: { "8a21-fee6-f357-b914": "mole-grenade-launcher" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Cthonian", "Beserks", "Cthonian Beserks"],
+      factionKeywords: ["Leagues of Votann"],
+      owned: ["Infantry", "Cthonian", "Beserks", "Cthonian Beserks", "Leagues of Votann"],
+      detachmentKeywords: [["Battleline", "delve-assault-shift"]],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 90, null, null], [6, 10, 180, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "cyberstimms-leagues-of-votann",
+        "subterranean-explosives-leagues-of-votann",
+        "feel-no-pain",
+        "prioritised-efficiency-leagues-of-votann"
+      ],
+      profiles: [{ name: "Cthonian Beserks", stats: { M: "6\"", T: "6", SV: "5+", W: "1", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "28.5mm",
+      weapons: [
+        {
+          id: "concussion-maul",
+          name: "Concussion maul",
+          type: "melee",
+          profiles: [
+            {
+              name: "Concussion maul",
+              range: "Melee",
+              a: "3",
+              skill: "4+",
+              s: "5",
+              ap: "-2",
+              d: "3",
+              abilities: ["Anti-Monster 3+", "Anti-Vehicle 3+"]
+            }
+          ]
+        },
+        {
+          id: "heavy-plasma-axe",
+          name: "Heavy plasma axe",
+          type: "melee",
+          profiles: [{ name: "Heavy plasma axe", range: "Melee", a: "3", skill: "4+", s: "7", ap: "-2", d: "3", abilities: [] }]
+        },
+        {
+          id: "mole-grenade-launcher",
+          name: "Mole grenade launcher",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Mole grenade launcher",
+              range: "18\"",
+              a: "D6",
+              skill: "5+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Blast", "Indirect Fire"]
+            }
+          ]
+        },
+        {
+          id: "twin-concussion-gauntlet",
+          name: "Twin concussion gauntlet",
+          type: "melee",
+          profiles: [
+            { name: "Twin concussion gauntlet", range: "Melee", a: "4", skill: "4+", s: "9", ap: "-2", d: "2", abilities: ["Twin-linked"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "cyberstimms-leagues-of-votann",
+          name: "Cyberstimms",
+          label: "Cyberstimms",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "When a model in this unit is destroyed:\n  - Unless the triggering unit has fought this phase, while the Fortify Takeover ability of Prioritised Efficiency is active, roll one D6+1. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.\n  - Unless the triggering unit has fought this phase, unless the Fortify Takeover ability of Prioritised Efficiency is active, roll one D6. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "subterranean-explosives-leagues-of-votann",
+          name: "Subterranean Explosives",
+          label: "Subterranean Explosives",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "shooting"],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the start of your next Shooting phase:\n  - Select one enemy unit without the MONSTER or VEHICLE keyword and that was hit by an attack made by the triggering unit by mole grenade launcher during that shooting sequence. That unit cannot be targeted with the Fire Overwatch Stratagem.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 4+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "prioritised-efficiency-leagues-of-votann",
+          name: "Prioritised Efficiency",
+          label: "Prioritised Efficiency",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Cthonian Beserk",
+          min: 5,
+          max: 10,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "concussion-maul": "Concussion maul",
+        "heavy-plasma-axe": "Heavy plasma axe",
+        "mole-grenade-launcher": "Mole grenade launcher",
+        "twin-concussion-gauntlet": "Twin concussion gauntlet"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Cthonian Beserk",
+            label: "Cthonian Beserk",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["concussion-maul", 1], ["mole-grenade-launcher", 1]],
+                  [["concussion-maul", 1]],
+                  [["heavy-plasma-axe", 1], ["mole-grenade-launcher", 1]],
+                  [["heavy-plasma-axe", 1]],
+                  [["twin-concussion-gauntlet", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["heavy-plasma-axe", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: "Cthonian Beserk", points: [[5, 1, null], [10, 2, null]], choices: [[["mole-grenade-launcher", 1]]] },
+          { row: "Cthonian Beserk", points: [[5, 1, null], [10, 2, null]], choices: [[["twin-concussion-gauntlet", 1]]] }
+        ],
+        uniform: [
+          {
+            row: "Cthonian Beserk",
+            choices: [
+              { items: [], substitute: false },
+              { items: [["concussion-maul", 1]], substitute: false },
+              { items: [["twin-concussion-gauntlet", 1]], substitute: true }
+            ]
+          }
+        ]
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [6],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [7],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [8],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [9],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [10],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "cthonian-earthshakers",
+      name: "Cthonian Earthshakers",
+      aliases: [],
+      bsdata: ["595a-cfac-3b40-710d"],
+      itemRefs: {
+        "1f41-c120-4d44-a3ae": "autoch-pattern-bolt-pistol",
+        "31fd-4b29-165b-4d32": "autoch-pattern-bolt-pistol",
+        "4395-9d32-ee39-52d4": "autoch-pattern-bolt-pistol",
+        "68ee-3933-b74b-fae0": "autoch-pattern-bolt-pistol",
+        "72bf-750f-754e-e69b": "autoch-pattern-bolt-pistol",
+        "7dac-8874-cc2a-0773": "autoch-pattern-bolt-pistol",
+        "9d35-28a5-cd50-3924": "autoch-pattern-bolt-pistol",
+        "dd59-d693-8751-7306": "autoch-pattern-bolt-pistol",
+        "ddf4-b372-1a84-a3a8": "autoch-pattern-bolt-pistol",
+        "f84f-3597-99d4-a082": "autoch-pattern-bolt-pistol",
+        "fd3e-2bdd-bba4-ce14": "autoch-pattern-bolt-pistol",
+        "9170-fbc8-e679-4182": "breacher-ordnance",
+        "ab6b-a217-10b3-e748": "plasma-picks",
+        "84ba-4fd7-04ed-d283": "tremor-shells"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Artillery", "Cthonian", "Earthshakers", "Cthonian Earthshakers"],
+      factionKeywords: ["Leagues of Votann"],
+      owned: ["Infantry", "Artillery", "Cthonian", "Earthshakers", "Cthonian Earthshakers", "Leagues of Votann"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[2, null, 100, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "destabilising-quakes-leagues-of-votann",
+        "geomantic-hunters-leagues-of-votann",
+        "prioritised-efficiency-leagues-of-votann"
+      ],
+      profiles: [{ name: "Cthonian Earthshakers", stats: { M: "4\"", T: "6", SV: "4+", W: "6", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "80mm",
+      weapons: [
+        {
+          id: "autoch-pattern-bolt-pistol",
+          name: "Autoch-pattern bolt pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Autoch-pattern bolt pistol", range: "12\"", a: "1", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Pistol"] }
+          ]
+        },
+        {
+          id: "breacher-ordnance",
+          name: "Breacher ordnance",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Breacher ordnance",
+              range: "24\"",
+              a: "D6+1",
+              skill: "5+",
+              s: "10",
+              ap: "-1",
+              d: "2",
+              abilities: ["Blast", "Heavy", "Indirect Fire"]
+            }
+          ]
+        },
+        {
+          id: "plasma-picks",
+          name: "Plasma picks",
+          type: "melee",
+          profiles: [{ name: "Plasma picks", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "tremor-shells",
+          name: "Tremor shells",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Tremor shells",
+              range: "36\"",
+              a: "D6+4",
+              skill: "5+",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Blast", "Heavy", "Indirect Fire"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "destabilising-quakes-leagues-of-votann",
+          name: "Destabilising Quakes",
+          label: "Destabilising Quakes",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "After this unit resolves its attacks, during your Shooting phase:\n  - Select one enemy unit that was hit by an attack made by the triggering unit by tremor shells during that shooting sequence. That unit must take a Battle-shock test, applying -1 to that test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "geomantic-hunters-leagues-of-votann",
+          name: "Geomantic Hunters",
+          label: "Geomantic Hunters",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "When this unit is selected to shoot, you can use this ability, twice per battle per unit, during your Shooting phase, while making attacks made with breacher ordnance, until the end of the phase, you can re-roll Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "prioritised-efficiency-leagues-of-votann",
+          name: "Prioritised Efficiency",
+          label: "Prioritised Efficiency",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Cthonian Earthshakers",
+          min: 2,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "autoch-pattern-bolt-pistol": "Autoch-pattern bolt pistol",
+        "breacher-ordnance": "Breacher ordnance",
+        "plasma-picks": "Plasma picks",
+        "tremor-shells": "Tremor shells"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Cthonian Earthshakers",
+            label: "Cthonian Earthshakers",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["autoch-pattern-bolt-pistol", 2], ["plasma-picks", 1]]] },
+              { picks: 1, repeats: false, choices: [[["breacher-ordnance", 1]], [["tremor-shells", 1]]] }
+            ],
+            alternate: [],
+            template: [["autoch-pattern-bolt-pistol", 1], ["breacher-ordnance", 1], ["plasma-picks", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: [
+          {
+            row: "Cthonian Earthshakers",
+            choices: [{ items: [["breacher-ordnance", 1]], substitute: false }, { items: [["tremor-shells", 1]], substitute: false }]
+          }
+        ]
+      },
+      sizes: [
+        {
+          models: 2,
+          splits: [
+            { rows: [2], loadout: { rows: [[{ mode: "regular", picks: [[0], [0]] }, { mode: "regular", picks: [[0], [0]] }]], unit: [] } }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "einhyr-champion",
+      name: "Einhyr Champion",
+      aliases: [],
+      bsdata: ["2cc6-e2bf-635f-1260"],
+      itemRefs: {
+        "6a0b-0a93-2494-57f9": "autoch-pattern-combi-bolter",
+        "ac4f-c500-41ba-07cf": "darkstar-axe",
+        "d302-52a9-ef8a-d430": "mass-hammer"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Exoarmour", "Einhyr Champion"],
+      factionKeywords: ["Leagues of Votann"],
+      owned: ["Infantry", "Character", "Exoarmour", "Einhyr Champion", "Leagues of Votann"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 65, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "exemplar-of-the-einhyr-leagues-of-votann",
+        "leader",
+        "mass-driver-accelerators-leagues-of-votann",
+        "teleport-crest-leagues-of-votann",
+        "weavefield-crest-einhyr-champion-leagues-of-votann",
+        "prioritised-efficiency-leagues-of-votann"
+      ],
+      profiles: [{ name: "Einhyr Champion", stats: { M: "5\"", T: "5", SV: "2+", W: "5", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "autoch-pattern-combi-bolter",
+          name: "Autoch-pattern combi-bolter",
+          type: "ranged",
+          profiles: [{ name: "Autoch-pattern combi-bolter", range: "24\"", a: "4", skill: "2+", s: "4", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "darkstar-axe",
+          name: "Darkstar axe",
+          type: "melee",
+          profiles: [{ name: "Darkstar axe", range: "Melee", a: "6", skill: "2+", s: "6", ap: "-3", d: "2", abilities: [] }]
+        },
+        {
+          id: "mass-hammer",
+          name: "Mass hammer",
+          type: "melee",
+          profiles: [{ name: "Mass hammer", range: "Melee", a: "3", skill: "3+", s: "12", ap: "-3", d: "D6+1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "exemplar-of-the-einhyr-leagues-of-votann",
+          name: "Exemplar of the Einhyr",
+          label: "Exemplar of the Einhyr",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "charge"],
+          text: "While this model is leading a unit:\n  - Add 1 to this unit's Advance rolls.\n  - Add 1 to this unit's Charge rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "mass-driver-accelerators-leagues-of-votann",
+          name: "Mass Driver Accelerators",
+          label: "Mass Driver Accelerators",
+          kind: "unit",
+          wargear: null,
+          phases: ["charge"],
+          text: "When this unit ends a Charge move, you can use this ability:\n  - Select one enemy unit that is within Engagement Range of this model:\n    - Roll one D6:\n      - On 1: Nothing happens.\n      - On 2-5: That unit suffers D3 mortal wounds.\n      - On 6: That unit suffers D3+3 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "teleport-crest-leagues-of-votann",
+          name: "Teleport Crest",
+          label: "Teleport Crest",
+          kind: "unit",
+          wargear: "teleport-crest",
+          phases: [],
+          text: "While this model is leading a unit, this unit gains the Deep Strike ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "weavefield-crest-einhyr-champion-leagues-of-votann",
+          name: "Weavefield Crest",
+          label: "Weavefield Crest",
+          kind: "unit",
+          wargear: "weavefield-crest",
+          phases: [],
+          text: "This model has a 4+ invulnerable save.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "prioritised-efficiency-leagues-of-votann",
+          name: "Prioritised Efficiency",
+          label: "Prioritised Efficiency",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Einhyr Champion",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "autoch-pattern-combi-bolter": "Autoch-pattern combi-bolter",
+        "darkstar-axe": "Darkstar axe",
+        "mass-hammer": "Mass hammer",
+        "weavefield-crest": "Weavefield crest",
+        "teleport-crest": "Teleport crest"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Einhyr Champion",
+            label: "Einhyr Champion",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["autoch-pattern-combi-bolter", 1]]] },
+              { picks: 1, repeats: false, choices: [[["darkstar-axe", 1]], [["mass-hammer", 1]]] },
+              { picks: 1, repeats: false, choices: [[["teleport-crest", 1]], [["weavefield-crest", 1]]] }
+            ],
+            alternate: [],
+            template: [["autoch-pattern-combi-bolter", 1], ["mass-hammer", 1], ["weavefield-crest", 1]],
+            bare: 0,
+            caps: [
+              ["autoch-pattern-combi-bolter", 1],
+              ["darkstar-axe", 1],
+              ["mass-hammer", 1],
+              ["teleport-crest", 1],
+              ["weavefield-crest", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [1], [1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["einhyr-hearthguard"], groups: [] }
+    },
+    {
+      id: "einhyr-hearthguard",
+      name: "Einhyr Hearthguard",
+      aliases: [],
+      bsdata: ["09d3-6357-7888-00d9", "ea2c-e140-de98-d555"],
+      itemRefs: {
+        "4af9-1fdc-54b3-617a": "concussion-gauntlet",
+        "62a4-5af9-8d4d-9d0d": "concussion-gauntlet",
+        "58c5-35f8-3823-bf60": "etacarn-plasma-gun",
+        "8619-9766-108e-f579": "etacarn-plasma-gun",
+        "65c7-0826-fdc5-4c70": "graviton-hammer",
+        "a8af-1a28-e453-65d7": "graviton-hammer",
+        "b37a-91d6-b8b2-f879": "plasma-blade-gauntlet",
+        "e5aa-490d-0302-1725": "plasma-blade-gauntlet",
+        "0263-c056-d80a-2192": "volkanite-disintegrator",
+        "ee96-471c-ef12-d689": "volkanite-disintegrator"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Exoarmour", "Einhyr Hearthguard"],
+      factionKeywords: ["Leagues of Votann"],
+      owned: ["Infantry", "Exoarmour", "Einhyr Hearthguard", "Leagues of Votann"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 130, 1, 2], [6, 10, 270, 1, 2], [5, null, 140, 3, null], [6, 10, 280, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "decisive-destruction-leagues-of-votann",
+        "teleport-crest-einhyr-hearthguard-leagues-of-votann",
+        "weavefield-crest-leagues-of-votann",
+        "prioritised-efficiency-leagues-of-votann"
+      ],
+      profiles: [{ name: "Einhyr Hearthguard", stats: { M: "5\"", T: "5", SV: "2+", W: "2", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "concussion-gauntlet",
+          name: "Concussion gauntlet",
+          type: "melee",
+          profiles: [{ name: "Concussion gauntlet", range: "Melee", a: "2", skill: "3+", s: "8", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "etacarn-plasma-gun",
+          name: "EtaCarn plasma gun",
+          type: "ranged",
+          profiles: [
+            { name: "EtaCarn plasma gun", range: "24\"", a: "1", skill: "3+", s: "7", ap: "-3", d: "2", abilities: ["Rapid Fire 1"] }
+          ]
+        },
+        {
+          id: "exoarmour-grenade-launcher",
+          name: "Exoarmour grenade launcher",
+          type: "ranged",
+          profiles: [
+            { name: "Exoarmour grenade launcher", range: "24\"", a: "D3", skill: "3+", s: "3", ap: "0", d: "1", abilities: ["Blast"] }
+          ]
+        },
+        {
+          id: "graviton-hammer",
+          name: "Graviton hammer",
+          type: "melee",
+          profiles: [
+            {
+              name: "Graviton hammer",
+              range: "Melee",
+              a: "3",
+              skill: "4+",
+              s: "9",
+              ap: "-1",
+              d: "3",
+              abilities: ["Anti-Monster 3+", "Anti-Vehicle 3+"]
+            }
+          ]
+        },
+        {
+          id: "plasma-blade-gauntlet",
+          name: "Plasma blade gauntlet",
+          type: "melee",
+          profiles: [{ name: "Plasma blade gauntlet", range: "Melee", a: "3", skill: "3+", s: "6", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "volkanite-disintegrator",
+          name: "Volkanite disintegrator",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Volkanite disintegrator",
+              range: "24\"",
+              a: "3",
+              skill: "3+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Devastating Wounds"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "decisive-destruction-leagues-of-votann",
+          name: "Decisive Destruction",
+          label: "Decisive Destruction",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While making ranged attacks, if the target is the closest eligible target, you can re-roll Hit rolls of 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "teleport-crest-einhyr-hearthguard-leagues-of-votann",
+          name: "Teleport Crest",
+          label: "Teleport Crest",
+          kind: "unit",
+          wargear: "teleport-crest",
+          phases: ["movement"],
+          text: "This unit gains the Deep Strike ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "weavefield-crest-leagues-of-votann",
+          name: "Weavefield crest",
+          label: "Weavefield crest",
+          kind: "unit",
+          wargear: "weavefield-crest",
+          phases: [],
+          text: "This unit has a 5+ invulnerable save.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "prioritised-efficiency-leagues-of-votann",
+          name: "Prioritised Efficiency",
+          label: "Prioritised Efficiency",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Hesyr",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Einhyr Hearthguard",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "concussion-gauntlet": "Concussion gauntlet",
+        "etacarn-plasma-gun": "EtaCarn plasma gun",
+        "exoarmour-grenade-launcher": "Exoarmour grenade launcher",
+        "graviton-hammer": "Graviton hammer",
+        "plasma-blade-gauntlet": "Plasma blade gauntlet",
+        "volkanite-disintegrator": "Volkanite disintegrator",
+        "weavefield-crest": "Weavefield crest",
+        "teleport-crest": "Teleport crest"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Hesyr",
+            label: "Hesyr",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["concussion-gauntlet", 1]], [["graviton-hammer", 1]], [["plasma-blade-gauntlet", 1]]]
+              },
+              { picks: 1, repeats: false, choices: [[["etacarn-plasma-gun", 1]], [["volkanite-disintegrator", 1]]] },
+              { picks: 1, repeats: false, choices: [[["exoarmour-grenade-launcher", 1]]] },
+              { picks: 1, repeats: false, choices: [[["teleport-crest", 1]], [["weavefield-crest", 1]]] }
+            ],
+            alternate: [],
+            template: [["concussion-gauntlet", 1], ["etacarn-plasma-gun", 1], ["exoarmour-grenade-launcher", 1], ["weavefield-crest", 1]],
+            bare: 0,
+            caps: [
+              ["concussion-gauntlet", 1],
+              ["etacarn-plasma-gun", 1],
+              ["exoarmour-grenade-launcher", 1],
+              ["graviton-hammer", 1],
+              ["plasma-blade-gauntlet", 1],
+              ["teleport-crest", 1],
+              ["volkanite-disintegrator", 1],
+              ["weavefield-crest", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Einhyr Hearthguard",
+            label: "Einhyr Hearthguard",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["concussion-gauntlet", 1]], [["plasma-blade-gauntlet", 1]]] },
+              { picks: 1, repeats: false, choices: [[["etacarn-plasma-gun", 1]], [["volkanite-disintegrator", 1]]] },
+              { picks: 1, repeats: false, choices: [[["exoarmour-grenade-launcher", 1]]] }
+            ],
+            alternate: [],
+            template: [["concussion-gauntlet", 1], ["etacarn-plasma-gun", 1], ["exoarmour-grenade-launcher", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: [
+          {
+            row: null,
+            choices: [
+              { items: [["concussion-gauntlet", 1]], substitute: false },
+              { items: [["graviton-hammer", 1]], substitute: true },
+              { items: [["plasma-blade-gauntlet", 1]], substitute: false }
+            ]
+          },
+          {
+            row: null,
+            choices: [
+              { items: [["etacarn-plasma-gun", 1]], substitute: false },
+              { items: [["volkanite-disintegrator", 1]], substitute: false }
+            ]
+          }
+        ]
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0], [0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0], [0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0], [0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0], [0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0], [0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0], [0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "grimnyr",
+      name: "Grimnyr",
+      aliases: [],
+      bsdata: ["6e98-3c8a-32e3-e9f1", "d3a3-2d20-bd7e-6778"],
+      itemRefs: {
+        "b834-a21b-b88c-b267": "ancestral-ward-stave",
+        "ffcf-690c-5fc4-a7bb": "ancestral-wrath",
+        "77d1-ad07-5fa7-0006": "autoch-pattern-bolter",
+        "af62-d6f6-eee1-bde5": "autoch-pattern-bolter",
+        "bfa6-9975-6fdc-d5c6": "autoch-pattern-bolter",
+        "116e-d7d8-401d-236c": "close-combat-weapon",
+        "193f-20f1-988a-5a85": "close-combat-weapon",
+        "3b2c-4950-f35b-f75c": "close-combat-weapon",
+        "87d6-434d-8e05-b7b8": "close-combat-weapon",
+        "facf-684d-ff54-cf3d": "close-combat-weapon"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Psyker", "Grimnyr"],
+      factionKeywords: ["Leagues of Votann"],
+      owned: ["Infantry", "Character", "Psyker", "Grimnyr", "Leagues of Votann"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[3, null, 65, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["fortify-leagues-of-votann", "grimnyrs-regard-leagues-of-votann", "leader", "prioritised-efficiency-leagues-of-votann"],
+      profiles: [
+        { name: "Grimnyr", stats: { M: "5\"", T: "5", SV: "4+", W: "4", LD: "6+", OC: "1", INV: "4+" }, notes: "" },
+        { name: "CORV", stats: { M: "5\"", T: "5", SV: "4+", W: "1", LD: "6+", OC: "1", INV: "4+" }, notes: "" }
+      ],
+      base: "25mm",
+      weapons: [
+        {
+          id: "ancestral-ward-stave",
+          name: "Ancestral ward stave",
+          type: "melee",
+          profiles: [
+            { name: "Ancestral ward stave", range: "Melee", a: "2", skill: "3+", s: "7", ap: "-1", d: "D3", abilities: ["Psychic"] }
+          ]
+        },
+        {
+          id: "ancestral-wrath",
+          name: "Ancestral Wrath",
+          type: "ranged",
+          profiles: [
+            { name: "Witchfire", range: "24\"", a: "3", skill: "3+", s: "6", ap: "-2", d: "D3", abilities: ["Psychic"] },
+            {
+              name: "Focused witchfire",
+              range: "24\"",
+              a: "6",
+              skill: "3+",
+              s: "6",
+              ap: "-2",
+              d: "D3",
+              abilities: ["Hazardous", "Psychic"]
+            }
+          ]
+        },
+        {
+          id: "autoch-pattern-bolter",
+          name: "Autoch-pattern bolter",
+          type: "ranged",
+          profiles: [{ name: "Autoch-pattern bolter", range: "24\"", a: "2", skill: "4+", s: "4", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "close-combat-weapon",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "1", skill: "4+", s: "3", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "fortify-leagues-of-votann",
+          name: "Fortify (Psychic)",
+          label: "Fortify (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is leading a unit, this unit has Feel No Pain 5+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "grimnyrs-regard-leagues-of-votann",
+          name: "Grimnyr\u2019s Regard",
+          label: "Grimnyr\u2019s Regard",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "At the start of each phase, you can use this ability, once per battle, select one friendly LEAGUES OF VOTANN unit within 12\" of this model that is Battle-shocked. That unit is no longer Battle-shocked.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "prioritised-efficiency-leagues-of-votann",
+          name: "Prioritised Efficiency",
+          label: "Prioritised Efficiency",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Grimnyr",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "CORV",
+          min: 2,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "ancestral-ward-stave": "Ancestral ward stave",
+        "ancestral-wrath": "Ancestral Wrath",
+        "autoch-pattern-bolter": "Autoch-pattern bolter",
+        "close-combat-weapon": "Close combat weapon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Grimnyr",
+            label: "Grimnyr",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["ancestral-ward-stave", 1], ["ancestral-wrath", 1]]] }],
+            alternate: [],
+            template: [["ancestral-ward-stave", 1], ["ancestral-wrath", 1]],
+            bare: 0,
+            caps: [["ancestral-ward-stave", 1], ["ancestral-wrath", 1]],
+            individual: false
+          },
+          {
+            name: "CORV",
+            label: "CORV",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["autoch-pattern-bolter", 1], ["close-combat-weapon", 1]]] }],
+            alternate: [],
+            template: [["autoch-pattern-bolter", 1], ["close-combat-weapon", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [1, 2],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[0]] }], [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: { ids: ["hearthkyn-warriors"], groups: [] }
+    },
+    {
+      id: "hearthkyn-warriors",
+      name: "Hearthkyn Warriors",
+      aliases: [],
+      bsdata: ["ba4f-c3f9-6925-af0c"],
+      itemRefs: {
+        "1f41-c120-4d44-a3ae": "autoch-pattern-bolt-pistol",
+        "31fd-4b29-165b-4d32": "autoch-pattern-bolt-pistol",
+        "4395-9d32-ee39-52d4": "autoch-pattern-bolt-pistol",
+        "68ee-3933-b74b-fae0": "autoch-pattern-bolt-pistol",
+        "72bf-750f-754e-e69b": "autoch-pattern-bolt-pistol",
+        "7dac-8874-cc2a-0773": "autoch-pattern-bolt-pistol",
+        "9d35-28a5-cd50-3924": "autoch-pattern-bolt-pistol",
+        "dd59-d693-8751-7306": "autoch-pattern-bolt-pistol",
+        "ddf4-b372-1a84-a3a8": "autoch-pattern-bolt-pistol",
+        "f84f-3597-99d4-a082": "autoch-pattern-bolt-pistol",
+        "fd3e-2bdd-bba4-ce14": "autoch-pattern-bolt-pistol",
+        "77d1-ad07-5fa7-0006": "autoch-pattern-bolter",
+        "af62-d6f6-eee1-bde5": "autoch-pattern-bolter",
+        "bfa6-9975-6fdc-d5c6": "autoch-pattern-bolter",
+        "0fde-fa80-1c8f-95d6": "close-combat-weapon-hearthkyn-warriors",
+        "1e55-382b-6d85-2a16": "close-combat-weapon-hearthkyn-warriors",
+        "207f-7bf7-7995-a38e": "close-combat-weapon-hearthkyn-warriors",
+        "273e-7d80-7b13-9aa2": "close-combat-weapon-hearthkyn-warriors",
+        "4502-5a5d-d48f-398e": "close-combat-weapon-hearthkyn-warriors",
+        "48fc-1885-9225-8b1c": "close-combat-weapon-hearthkyn-warriors",
+        "50c2-759c-861f-8dcb": "close-combat-weapon-hearthkyn-warriors",
+        "88c5-45b5-7075-ee60": "close-combat-weapon-hearthkyn-warriors",
+        "f634-084f-37f4-119d": "close-combat-weapon-hearthkyn-warriors",
+        "76e0-c11f-46d4-56af": "etacarn-plasma-beamer",
+        "f208-b621-a1e5-8031": "hylas-auto-rifle",
+        "9f53-9db4-9901-1577": "hylas-rotary-cannon-hearthkyn-warriors",
+        "4cf5-f766-268e-b5c8": "ion-blaster",
+        "6fc8-4163-7dbd-06cb": "ion-blaster",
+        "5f91-676d-593d-0980": "magna-rail-rifle",
+        "a3cc-6145-2fad-5f97": "plasma-knife",
+        "109f-0d09-6f70-136e": "theyns-melee-weapon",
+        "8dd9-560b-6d2d-1f2b": "theyns-pistol"
+      },
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Battleline", "Grenades", "Hearthkyn Warriors"],
+      factionKeywords: ["Leagues of Votann"],
+      owned: ["Infantry", "Battleline", "Grenades", "Hearthkyn Warriors", "Leagues of Votann"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[10, null, 90, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "feel-no-pain",
+        "luck-has-need-keeps-toil-earns-leagues-of-votann",
+        "panspectral-scanning-leagues-of-votann",
+        "weavefield-crest-leagues-of-votann",
+        "prioritised-efficiency-leagues-of-votann"
+      ],
+      profiles: [{ name: "Hearthkyn Warrior", stats: { M: "5\"", T: "5", SV: "4+", W: "1", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "28.5mm",
+      weapons: [
+        {
+          id: "autoch-pattern-bolt-pistol",
+          name: "Autoch-pattern bolt pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Autoch-pattern bolt pistol", range: "12\"", a: "1", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Pistol"] }
+          ]
+        },
+        {
+          id: "autoch-pattern-bolter",
+          name: "Autoch-pattern bolter",
+          type: "ranged",
+          profiles: [{ name: "Autoch-pattern bolter", range: "24\"", a: "2", skill: "4+", s: "4", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "close-combat-weapon-hearthkyn-warriors",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "1", skill: "4+", s: "4", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "etacarn-plasma-beamer",
+          name: "EtaCarn plasma beamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "EtaCarn plasma beamer",
+              range: "18\"",
+              a: "1",
+              skill: "4+",
+              s: "8",
+              ap: "-3",
+              d: "2",
+              abilities: ["Sustained Hits D3"]
+            }
+          ]
+        },
+        {
+          id: "hylas-auto-rifle",
+          name: "HYLas auto rifle",
+          type: "ranged",
+          profiles: [
+            {
+              name: "HYLas auto rifle",
+              range: "24\"",
+              a: "3",
+              skill: "4+",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Assault", "Rapid Fire 3"]
+            }
+          ]
+        },
+        {
+          id: "hylas-rotary-cannon-hearthkyn-warriors",
+          name: "HYLas rotary cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "HYLas rotary cannon",
+              range: "24\"",
+              a: "6",
+              skill: "5+",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Heavy", "Sustained Hits 1"]
+            }
+          ]
+        },
+        {
+          id: "ion-blaster",
+          name: "Ion blaster",
+          type: "ranged",
+          profiles: [{ name: "Ion blaster", range: "18\"", a: "1", skill: "4+", s: "5", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "l7-missile-launcher-hearthkyn-warriors",
+          name: "L7 missile launcher",
+          type: "ranged",
+          profiles: [
+            { name: "Focused", range: "24\"", a: "1", skill: "4+", s: "9", ap: "-2", d: "D6", abilities: [] },
+            { name: "Blast", range: "24\"", a: "D6", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Blast"] }
+          ]
+        },
+        {
+          id: "magna-rail-rifle",
+          name: "Magna-rail rifle",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Magna-rail rifle",
+              range: "18\"",
+              a: "1",
+              skill: "5+",
+              s: "12",
+              ap: "-3",
+              d: "D3+3",
+              abilities: ["Devastating Wounds", "Heavy"]
+            }
+          ]
+        },
+        {
+          id: "plasma-knife",
+          name: "Plasma knife",
+          type: "melee",
+          profiles: [{ name: "Plasma knife", range: "Melee", a: "2", skill: "4+", s: "4", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "theyns-melee-weapon",
+          name: "Theyn\u2019s melee weapon",
+          type: "melee",
+          profiles: [{ name: "Theyn\u2019s melee weapon", range: "Melee", a: "2", skill: "4+", s: "5", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "theyns-pistol",
+          name: "Theyn\u2019s pistol",
+          type: "ranged",
+          profiles: [{ name: "Theyn\u2019s pistol", range: "12\"", a: "1", skill: "4+", s: "8", ap: "-2", d: "1", abilities: ["Pistol"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 6+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "luck-has-need-keeps-toil-earns-leagues-of-votann",
+          name: "Luck Has. Need Keeps. Toil Earns.",
+          label: "Luck Has. Need Keeps. Toil Earns.",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "At the end of your Command phase, while this unit is within range of an objective marker you control, objective markers this unit controls remain under your control until your opponent's Level of Control over them is greater than yours at the end of a phase.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "panspectral-scanning-leagues-of-votann",
+          name: "Panspectral Scanning",
+          label: "Panspectral Scanning",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While making ranged attacks, you can re-roll Hit rolls of 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "weavefield-crest-leagues-of-votann",
+          name: "Weavefield crest",
+          label: "Weavefield crest",
+          kind: "unit",
+          wargear: "weavefield-crest",
+          phases: [],
+          text: "This unit has a 5+ invulnerable save.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "prioritised-efficiency-leagues-of-votann",
+          name: "Prioritised Efficiency",
+          label: "Prioritised Efficiency",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Theyn",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Hearthkyn Warrior",
+          min: 9,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "autoch-pattern-bolt-pistol": "Autoch-pattern bolt pistol",
+        "autoch-pattern-bolter": "Autoch-pattern bolter",
+        "close-combat-weapon-hearthkyn-warriors": "Close combat weapon",
+        "etacarn-plasma-beamer": "EtaCarn plasma beamer",
+        "hylas-auto-rifle": "HYLas auto rifle",
+        "hylas-rotary-cannon-hearthkyn-warriors": "HYLas rotary cannon",
+        "ion-blaster": "Ion blaster",
+        "l7-missile-launcher-hearthkyn-warriors": "L7 missile launcher",
+        "magna-rail-rifle": "Magna-rail rifle",
+        "plasma-knife": "Plasma knife",
+        "theyns-melee-weapon": "Theyn\u2019s melee weapon",
+        "theyns-pistol": "Theyn\u2019s pistol",
+        "weavefield-crest": "Weavefield crest"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Theyn",
+            label: "Theyn",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["theyns-melee-weapon", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["autoch-pattern-bolt-pistol", 1], ["close-combat-weapon-hearthkyn-warriors", 1], ["weavefield-crest", 1]]]
+              },
+              { picks: 1, repeats: false, choices: [[["autoch-pattern-bolter", 1]], [["ion-blaster", 1]], [["theyns-pistol", 1]]] }
+            ],
+            alternate: [],
+            template: [
+              ["autoch-pattern-bolt-pistol", 1],
+              ["autoch-pattern-bolter", 1],
+              ["close-combat-weapon-hearthkyn-warriors", 1],
+              ["weavefield-crest", 1]
+            ],
+            bare: 0,
+            caps: [
+              ["autoch-pattern-bolt-pistol", 1],
+              ["autoch-pattern-bolter", 1],
+              ["close-combat-weapon-hearthkyn-warriors", 1],
+              ["ion-blaster", 1],
+              ["theyns-melee-weapon", 1],
+              ["theyns-pistol", 1],
+              ["weavefield-crest", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Hearthkyn Warrior",
+            label: "Hearthkyn Warrior",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["autoch-pattern-bolt-pistol", 1], ["close-combat-weapon-hearthkyn-warriors", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["autoch-pattern-bolter", 1]],
+                  [["etacarn-plasma-beamer", 1]],
+                  [["hylas-auto-rifle", 1]],
+                  [["hylas-rotary-cannon-hearthkyn-warriors", 1]],
+                  [["ion-blaster", 1]],
+                  [["l7-missile-launcher-hearthkyn-warriors", 1]],
+                  [["magna-rail-rifle", 1]],
+                  [["plasma-knife", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["autoch-pattern-bolt-pistol", 1], ["autoch-pattern-bolter", 1], ["close-combat-weapon-hearthkyn-warriors", 1]],
+            bare: 0,
+            caps: [
+              ["etacarn-plasma-beamer", 1],
+              ["hylas-auto-rifle", 1],
+              ["hylas-rotary-cannon-hearthkyn-warriors", 1],
+              ["l7-missile-launcher-hearthkyn-warriors", 1],
+              ["magna-rail-rifle", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          {
+            row: "Hearthkyn Warrior",
+            points: [[0, 2, 1]],
+            choices: [
+              [["etacarn-plasma-beamer", 1]],
+              [["hylas-auto-rifle", 1]],
+              [["hylas-rotary-cannon-hearthkyn-warriors", 1]],
+              [["l7-missile-launcher-hearthkyn-warriors", 1]],
+              [["magna-rail-rifle", 1]]
+            ]
+          },
+          { row: "Hearthkyn Warrior", points: [[0, 2, null]], choices: [[["plasma-knife", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "hekaton-land-fortress",
+      name: "Hekaton Land Fortress",
+      aliases: [],
+      bsdata: ["a110-e538-4e85-159b"],
+      itemRefs: {
+        "8376-0494-75e0-8ea2": "armoured-wheels",
+        "542-3f3e-969b-c932": "cyclic-ion-cannon",
+        "d4d5-abd4-b267-340f": "heavy-magna-rail-cannon",
+        "3c12-5387-4d1a-cf2b": "hekaton-warhead",
+        "8d16-a849-dd95-997f": "matr-autocannon",
+        "6a5d-d311-99dc-aa34": "sp-heavy-conversion-beamer",
+        "43cd-5e9f-e550-83e0": "twin-bolt-cannon",
+        "c84b-96c6-419b-fa92": "twin-ion-beamer"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Transport", "Hekaton Land Fortress", "Frame"],
+      factionKeywords: ["Leagues of Votann"],
+      owned: ["Vehicle", "Transport", "Hekaton Land Fortress", "Frame", "Leagues of Votann"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 250, 1, 1], [1, null, 270, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deadly-demise",
+        "multicog-targeting-leagues-of-votann",
+        "damaged",
+        "panspectral-scanner-leagues-of-votann",
+        "prioritised-efficiency-leagues-of-votann"
+      ],
+      profiles: [
+        { name: "Hekaton Land Fortress", stats: { M: "10\"", T: "12", SV: "2+", W: "16", LD: "7+", OC: "5", INV: "-" }, notes: "" }
+      ],
+      base: "Hull",
+      weapons: [
+        {
+          id: "armoured-wheels",
+          name: "Armoured wheels",
+          type: "melee",
+          profiles: [{ name: "Armoured wheels", range: "Melee", a: "6", skill: "4+", s: "8", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "cyclic-ion-cannon",
+          name: "Cyclic ion cannon",
+          type: "ranged",
+          profiles: [{ name: "Cyclic ion cannon", range: "24\"", a: "D6+2", skill: "4+", s: "7", ap: "-2", d: "2", abilities: ["Blast"] }]
+        },
+        {
+          id: "heavy-magna-rail-cannon",
+          name: "Heavy magna-rail cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Heavy magna-rail cannon",
+              range: "30\"",
+              a: "2",
+              skill: "4+",
+              s: "18",
+              ap: "-4",
+              d: "D6+4",
+              abilities: ["Devastating Wounds", "Heavy"]
+            }
+          ]
+        },
+        {
+          id: "hekaton-warhead",
+          name: "Hekaton warhead",
+          type: "ranged",
+          profiles: [
+            { name: "Hekaton warhead", range: "36\"", a: "D6+3", skill: "4+", s: "7", ap: "-2", d: "2", abilities: ["Blast", "One Shot"] }
+          ]
+        },
+        {
+          id: "matr-autocannon",
+          name: "MATR autocannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "MATR autocannon",
+              range: "24\"",
+              a: "6",
+              skill: "4+",
+              s: "7",
+              ap: "-1",
+              d: "2",
+              abilities: ["Assault", "Sustained Hits 1"]
+            }
+          ]
+        },
+        {
+          id: "sp-heavy-conversion-beamer",
+          name: "SP heavy conversion beamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "SP heavy conversion beamer",
+              range: "24\"",
+              a: "4",
+              skill: "4+",
+              s: "10",
+              ap: "-2",
+              d: "4",
+              abilities: ["Conversion", "Lethal Hits"]
+            }
+          ]
+        },
+        {
+          id: "twin-bolt-cannon",
+          name: "Twin bolt cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin bolt cannon",
+              range: "36\"",
+              a: "3",
+              skill: "4+",
+              s: "6",
+              ap: "-1",
+              d: "2",
+              abilities: ["Sustained Hits 2", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "twin-ion-beamer",
+          name: "Twin ion beamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin ion beamer",
+              range: "18\"",
+              a: "D3+1",
+              skill: "4+",
+              s: "8",
+              ap: "-2",
+              d: "1",
+              abilities: ["Blast", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "multicog-targeting-leagues-of-votann",
+          name: "MultiCOG Targeting",
+          label: "MultiCOG Targeting",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While making ranged attacks, you can use this ability:\n  - This model ignores any modifiers to its Ballistic Skill characteristics.\n  - This model ignores any modifiers to its Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-5 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "panspectral-scanner-leagues-of-votann",
+          name: "Panspectral Scanner",
+          label: "Panspectral Scanner",
+          kind: "unit",
+          wargear: "panspectral-scanner",
+          phases: ["shooting"],
+          text: "While making ranged attacks, you can re-roll Hit rolls of 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "prioritised-efficiency-leagues-of-votann",
+          name: "Prioritised Efficiency",
+          label: "Prioritised Efficiency",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 14, excluded: [] },
+      rows: [
+        {
+          name: "Hekaton Land Fortress",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-wheels": "Armoured wheels",
+        "cyclic-ion-cannon": "Cyclic ion cannon",
+        "heavy-magna-rail-cannon": "Heavy magna-rail cannon",
+        "hekaton-warhead": "Hekaton warhead",
+        "matr-autocannon": "MATR autocannon",
+        "sp-heavy-conversion-beamer": "SP heavy conversion beamer",
+        "twin-bolt-cannon": "Twin bolt cannon",
+        "twin-ion-beamer": "Twin ion beamer",
+        "panspectral-scanner": "Panspectral Scanner"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Hekaton Land Fortress",
+            label: "Hekaton Land Fortress",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["armoured-wheels", 1], ["matr-autocannon", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["cyclic-ion-cannon", 1]], [["heavy-magna-rail-cannon", 1]], [["sp-heavy-conversion-beamer", 1]]]
+              },
+              { picks: 1, repeats: false, choices: [[["hekaton-warhead", 1]], [["panspectral-scanner", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["twin-bolt-cannon", 1], ["twin-ion-beamer", 1]], [["twin-bolt-cannon", 2]], [["twin-ion-beamer", 2]]]
+              }
+            ],
+            alternate: [],
+            template: [
+              ["armoured-wheels", 1],
+              ["cyclic-ion-cannon", 1],
+              ["matr-autocannon", 1],
+              ["panspectral-scanner", 1],
+              ["twin-bolt-cannon", 2]
+            ],
+            bare: 0,
+            caps: [
+              ["armoured-wheels", 1],
+              ["cyclic-ion-cannon", 1],
+              ["heavy-magna-rail-cannon", 1],
+              ["hekaton-warhead", 1],
+              ["matr-autocannon", 1],
+              ["panspectral-scanner", 1],
+              ["sp-heavy-conversion-beamer", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [1], [1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "hernkyn-pioneers",
+      name: "Hernkyn Pioneers",
+      aliases: [],
+      bsdata: ["9086-5272-398b-bbce"],
+      itemRefs: {
+        "4a84-915b-cfe5-a091": "bolt-revolver",
+        "76f7-42ea-6b10-b6cf": "bolt-shotgun",
+        "f30d-1121-86f7-3c87": "bolt-shotgun",
+        "fafc-7d5c-f6b6-214b": "bolt-shotgun",
+        "8724-c0e8-4374-79b5": "hylas-rotary-cannon",
+        "de68-654e-878b-596f": "ion-beamer",
+        "c50b-b23c-18b9-b82e": "magna-coil-autocannon",
+        "cb8c-f3cd-d4a8-de89": "magna-coil-autocannon",
+        "a3cc-6145-2fad-5f97": "plasma-knife"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Grenades", "Fly", "Hernkyn", "Pioneers", "Hernkyn Pioneers"],
+      factionKeywords: ["Leagues of Votann"],
+      owned: ["Mounted", "Grenades", "Fly", "Hernkyn", "Pioneers", "Hernkyn Pioneers", "Leagues of Votann"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 85, 1, 2], [4, 6, 170, 1, 2], [3, null, 95, 3, null], [4, 6, 180, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "multiwave-comms-array-leagues-of-votann",
+        "outflanking-mag-riders-leagues-of-votann",
+        "panspectral-scanner-leagues-of-votann",
+        "rollbar-searchlight-leagues-of-votann",
+        "scouts",
+        "prioritised-efficiency-leagues-of-votann"
+      ],
+      profiles: [{ name: "Hernkyn Pioneers", stats: { M: "12\"", T: "6", SV: "4+", W: "3", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "90 x 52.5mm",
+      weapons: [
+        {
+          id: "bolt-revolver",
+          name: "Bolt revolver",
+          type: "ranged",
+          profiles: [{ name: "Bolt revolver", range: "12\"", a: "1", skill: "4+", s: "5", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "bolt-shotgun",
+          name: "Bolt shotgun",
+          type: "ranged",
+          profiles: [{ name: "Bolt shotgun", range: "18\"", a: "2", skill: "4+", s: "5", ap: "0", d: "1", abilities: ["Assault"] }]
+        },
+        {
+          id: "hylas-rotary-cannon",
+          name: "HYLas rotary cannon",
+          type: "ranged",
+          profiles: [
+            { name: "HYLas rotary cannon", range: "24\"", a: "6", skill: "4+", s: "6", ap: "-1", d: "1", abilities: ["Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "ion-beamer",
+          name: "Ion beamer",
+          type: "ranged",
+          profiles: [{ name: "Ion beamer", range: "18\"", a: "D3+1", skill: "4+", s: "8", ap: "-2", d: "1", abilities: ["Blast"] }]
+        },
+        {
+          id: "magna-coil-autocannon",
+          name: "Magna-coil autocannon",
+          type: "ranged",
+          profiles: [{ name: "Magna-coil autocannon", range: "24\"", a: "3", skill: "4+", s: "7", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "plasma-knife",
+          name: "Plasma knife",
+          type: "melee",
+          profiles: [{ name: "Plasma knife", range: "Melee", a: "2", skill: "4+", s: "4", ap: "-2", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "multiwave-comms-array-leagues-of-votann",
+          name: "Multiwave Comms Array",
+          label: "Multiwave Comms Array",
+          kind: "unit",
+          wargear: "multiwave-comms-array",
+          phases: ["command"],
+          text: "Each time you target this unit with a Stratagem, roll one D6: on a 5+, you gain 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "outflanking-mag-riders-leagues-of-votann",
+          name: "Outflanking Mag-Riders",
+          label: "Outflanking Mag-Riders",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "At the end of your opponent's turn, you can use this ability, while this unit is wholly within 9\" of a battlefield edge and this unit is unengaged, this unit can be placed into Strategic Reserves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "panspectral-scanner-leagues-of-votann",
+          name: "Panspectral Scanner",
+          label: "Panspectral Scanner",
+          kind: "unit",
+          wargear: "panspectral-scanner",
+          phases: ["shooting"],
+          text: "While making ranged attacks, you can re-roll Hit rolls of 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "rollbar-searchlight-leagues-of-votann",
+          name: "Rollbar Searchlight",
+          label: "Rollbar Searchlight",
+          kind: "unit",
+          wargear: "rollbar-searchlight",
+          phases: ["shooting"],
+          text: "You can use this ability: While making ranged attacks, this unit ignores any modifiers to its Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 9\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "prioritised-efficiency-leagues-of-votann",
+          name: "Prioritised Efficiency",
+          label: "Prioritised Efficiency",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Hernkyn Pioneer",
+          min: 3,
+          max: 6,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "bolt-revolver": "Bolt revolver",
+        "bolt-shotgun": "Bolt shotgun",
+        "hylas-rotary-cannon": "HYLas rotary cannon",
+        "ion-beamer": "Ion beamer",
+        "magna-coil-autocannon": "Magna-coil autocannon",
+        "plasma-knife": "Plasma knife",
+        "multiwave-comms-array": "Multiwave Comms Array",
+        "panspectral-scanner": "Panspectral Scanner",
+        "rollbar-searchlight": "Rollbar Searchlight"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Hernkyn Pioneer",
+            label: "Hernkyn Pioneer",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [],
+                  [["hylas-rotary-cannon", 1]],
+                  [["ion-beamer", 1]],
+                  [["multiwave-comms-array", 1]],
+                  [["panspectral-scanner", 1]],
+                  [["rollbar-searchlight", 1]]
+                ]
+              },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["bolt-revolver", 1], ["bolt-shotgun", 1], ["magna-coil-autocannon", 1], ["plasma-knife", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["bolt-revolver", 1], ["bolt-shotgun", 1], ["magna-coil-autocannon", 1], ["plasma-knife", 1]],
+            bare: 0,
+            caps: [["multiwave-comms-array", 1], ["panspectral-scanner", 1], ["rollbar-searchlight", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: "Hernkyn Pioneer", points: [[0, 1, null]], choices: [[["multiwave-comms-array", 1]]] },
+          { row: "Hernkyn Pioneer", points: [[0, 1, null]], choices: [[["panspectral-scanner", 1]]] },
+          { row: "Hernkyn Pioneer", points: [[0, 1, null]], choices: [[["rollbar-searchlight", 1]]] },
+          { row: "Hernkyn Pioneer", points: [[3, 1, null], [6, 2, null]], choices: [[["hylas-rotary-cannon", 1]], [["ion-beamer", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }, { mode: "regular", picks: [[0], [0]] }, { mode: "regular", picks: [[0], [0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [4],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [6],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "hernkyn-yaegirs",
+      name: "Hernkyn Yaegirs",
+      aliases: [],
+      bsdata: ["5b0b-c18d-1470-44bb"],
+      itemRefs: {
+        "2d93-285e-b8d1-4f2a": "apm-launcher",
+        "4a84-915b-cfe5-a091": "bolt-revolver",
+        "76f7-42ea-6b10-b6cf": "bolt-shotgun",
+        "f30d-1121-86f7-3c87": "bolt-shotgun",
+        "fafc-7d5c-f6b6-214b": "bolt-shotgun",
+        "ad15-fc45-03eb-59ac": "close-combat-weapon-hernkyn-yaegirs",
+        "359b-a32a-686c-34da": "magna-coil-rifle",
+        "a3cc-6145-2fad-5f97": "plasma-knife"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Grenades", "Hernkyn", "Yaegirs", "Hernkyn Yaegirs"],
+      factionKeywords: ["Leagues of Votann"],
+      owned: ["Infantry", "Grenades", "Hernkyn", "Yaegirs", "Hernkyn Yaegirs", "Leagues of Votann"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[10, null, 90, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["infiltrators", "pragmatic-hunters-leagues-of-votann", "prioritised-efficiency-leagues-of-votann"],
+      profiles: [{ name: "Hernkyn Yaegir", stats: { M: "6\"", T: "5", SV: "5+", W: "1", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "28.5mm",
+      weapons: [
+        {
+          id: "apm-launcher",
+          name: "APM launcher",
+          type: "ranged",
+          profiles: [
+            {
+              name: "APM launcher",
+              range: "24\"",
+              a: "1",
+              skill: "4+",
+              s: "6",
+              ap: "-2",
+              d: "D6",
+              abilities: ["Anti-Monster 3+", "Anti-Vehicle 3+"]
+            }
+          ]
+        },
+        {
+          id: "bolt-revolver",
+          name: "Bolt revolver",
+          type: "ranged",
+          profiles: [{ name: "Bolt revolver", range: "12\"", a: "1", skill: "4+", s: "5", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "bolt-shotgun",
+          name: "Bolt shotgun",
+          type: "ranged",
+          profiles: [{ name: "Bolt shotgun", range: "18\"", a: "2", skill: "4+", s: "5", ap: "0", d: "1", abilities: ["Assault"] }]
+        },
+        {
+          id: "close-combat-weapon-hernkyn-yaegirs",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "1", skill: "4+", s: "4", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "magna-coil-rifle",
+          name: "Magna-coil rifle",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Magna-coil rifle",
+              range: "24\"",
+              a: "1",
+              skill: "4+",
+              s: "5",
+              ap: "-2",
+              d: "2",
+              abilities: ["Ignores Cover", "Precision"]
+            }
+          ]
+        },
+        {
+          id: "plasma-knife",
+          name: "Plasma knife",
+          type: "melee",
+          profiles: [{ name: "Plasma knife", range: "Melee", a: "2", skill: "4+", s: "4", ap: "-2", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "infiltrators",
+          name: "Infiltrators",
+          label: "Infiltrators",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "pragmatic-hunters-leagues-of-votann",
+          name: "Pragmatic Hunters",
+          label: "Pragmatic Hunters",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "Each time an enemy unit ends a move, during your opponent's Movement phase, while the triggering unit is within 8\" of this unit and this unit is unengaged, this unit can make a Normal move of up to D6\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "prioritised-efficiency-leagues-of-votann",
+          name: "Prioritised Efficiency",
+          label: "Prioritised Efficiency",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Yaegir Theyn",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Hernkyn Yaegir",
+          min: 9,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "apm-launcher": "APM launcher",
+        "bolt-revolver": "Bolt revolver",
+        "bolt-shotgun": "Bolt shotgun",
+        "close-combat-weapon-hernkyn-yaegirs": "Close combat weapon",
+        "magna-coil-rifle": "Magna-coil rifle",
+        "plasma-knife": "Plasma knife"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Yaegir Theyn",
+            label: "Yaegir Theyn",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["bolt-revolver", 1], ["plasma-knife", 1]], [["bolt-shotgun", 1]]] },
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon-hernkyn-yaegirs", 1]]] }
+            ],
+            alternate: [],
+            template: [["bolt-shotgun", 1], ["close-combat-weapon-hernkyn-yaegirs", 1]],
+            bare: 0,
+            caps: [["bolt-revolver", 1], ["bolt-shotgun", 1], ["close-combat-weapon-hernkyn-yaegirs", 1], ["plasma-knife", 1]],
+            individual: false
+          },
+          {
+            name: "Hernkyn Yaegir",
+            label: "Hernkyn Yaegir",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["apm-launcher", 1]],
+                  [["bolt-revolver", 1], ["plasma-knife", 1]],
+                  [["bolt-shotgun", 1]],
+                  [["magna-coil-rifle", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon-hernkyn-yaegirs", 1]]] }
+            ],
+            alternate: [],
+            template: [["bolt-shotgun", 1], ["close-combat-weapon-hernkyn-yaegirs", 1]],
+            bare: 0,
+            caps: [["apm-launcher", 1], ["magna-coil-rifle", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: [
+          {
+            row: null,
+            choices: [
+              { items: [["apm-launcher", 1]], substitute: true },
+              { items: [["bolt-revolver", 1], ["plasma-knife", 1]], substitute: false },
+              { items: [["bolt-shotgun", 1]], substitute: false },
+              { items: [["magna-coil-rifle", 1]], substitute: true }
+            ]
+          }
+        ]
+      },
+      sizes: [
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1], [0]] }],
+                  [
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "ironkin-steeljacks-with-heavy-volkanite-disintegrators",
+      name: "Ironkin Steeljacks with Heavy Volkanite Disintegrators",
+      aliases: [],
+      bsdata: ["1e3f-209d-798f-3a42"],
+      itemRefs: {
+        "3bb3-2054-8746-01ca": "autoch-pattern-bolter-ironkin-steeljacks-with-heavy-volkanite-disintegrators",
+        "3909-7f26-8361-4746": "heavy-volkanite-disintegrator",
+        "d428-e12a-3448-2113": "plasma-knife-ironkin-steeljacks-with-heavy-volkanite-disintegrators",
+        "c867-1c31-b019-febb": "plasma-sword"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Ironkin Steeljacks", "Ironkin Steeljacks with Heavy Volkanite Disintegrators"],
+      factionKeywords: ["Leagues of Votann"],
+      owned: ["Infantry", "Ironkin Steeljacks", "Ironkin Steeljacks with Heavy Volkanite Disintegrators", "Leagues of Votann"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 80, 1, 2], [4, 6, 170, 1, 2], [3, null, 90, 3, null], [4, 6, 180, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["preymark-crest-leagues-of-votann", "purge-response-leagues-of-votann", "prioritised-efficiency-leagues-of-votann"],
+      profiles: [{ name: "Ironkin Steeljack", stats: { M: "5\"", T: "6", SV: "2+", W: "3", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "autoch-pattern-bolter-ironkin-steeljacks-with-heavy-volkanite-disintegrators",
+          name: "Autoch-pattern bolter",
+          type: "ranged",
+          profiles: [{ name: "Autoch-pattern bolter", range: "24\"", a: "2", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "heavy-volkanite-disintegrator",
+          name: "Heavy volkanite disintegrator",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Heavy volkanite disintegrator",
+              range: "24\"",
+              a: "6",
+              skill: "4+",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Devastating Wounds"]
+            }
+          ]
+        },
+        {
+          id: "plasma-knife-ironkin-steeljacks-with-heavy-volkanite-disintegrators",
+          name: "Plasma knife",
+          type: "melee",
+          profiles: [{ name: "Plasma knife", range: "Melee", a: "2", skill: "3+", s: "6", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "plasma-sword",
+          name: "Plasma sword",
+          type: "melee",
+          profiles: [
+            { name: "Plasma sword", range: "Melee", a: "6", skill: "3+", s: "6", ap: "-2", d: "1", abilities: ["Sustained Hits 1"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "preymark-crest-leagues-of-votann",
+          name: "Preymark Crest",
+          label: "Preymark Crest",
+          kind: "unit",
+          wargear: "preymark-crest",
+          phases: ["shooting", "fight"],
+          text: "While the target is within range of an objective marker, if the triggering wound roll was a critical, this unit's weapons gain [PRECISION].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "purge-response-leagues-of-votann",
+          name: "Purge Response",
+          label: "Purge Response",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "shooting"],
+          text: "When you target this unit with the Fire Overwatch Stratagem, for this activation:\n  - Unless the Fortify Takeover ability of Prioritised Efficiency is active, this unit's Hit rolls succeed only on an unmodified 5+.\n  - While the Fortify Takeover ability of Prioritised Efficiency is active, this unit's Hit rolls succeed only on an unmodified 4+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "prioritised-efficiency-leagues-of-votann",
+          name: "Prioritised Efficiency",
+          label: "Prioritised Efficiency",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Steeljack Theyn",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Ironkin Steeljack",
+          min: 2,
+          max: 5,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "autoch-pattern-bolter-ironkin-steeljacks-with-heavy-volkanite-disintegrators": "Autoch-pattern bolter",
+        "heavy-volkanite-disintegrator": "Heavy volkanite disintegrator",
+        "plasma-knife-ironkin-steeljacks-with-heavy-volkanite-disintegrators": "Plasma knife",
+        "plasma-sword": "Plasma sword",
+        "preymark-crest": "Preymark Crest"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Steeljack Theyn",
+            label: "Steeljack Theyn",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [
+                    ["autoch-pattern-bolter-ironkin-steeljacks-with-heavy-volkanite-disintegrators", 1],
+                    ["plasma-sword", 1],
+                    ["preymark-crest", 1]
+                  ],
+                  [
+                    ["heavy-volkanite-disintegrator", 1],
+                    ["plasma-knife-ironkin-steeljacks-with-heavy-volkanite-disintegrators", 1],
+                    ["preymark-crest", 1]
+                  ]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [],
+            bare: 0,
+            caps: [
+              ["autoch-pattern-bolter-ironkin-steeljacks-with-heavy-volkanite-disintegrators", 1],
+              ["heavy-volkanite-disintegrator", 1],
+              ["plasma-knife-ironkin-steeljacks-with-heavy-volkanite-disintegrators", 1],
+              ["plasma-sword", 1],
+              ["preymark-crest", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Ironkin Steeljack",
+            label: "Ironkin Steeljack",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["heavy-volkanite-disintegrator", 1], ["plasma-knife-ironkin-steeljacks-with-heavy-volkanite-disintegrators", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["heavy-volkanite-disintegrator", 1], ["plasma-knife-ironkin-steeljacks-with-heavy-volkanite-disintegrators", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [1, 2],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[1]] }], [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [1, 3],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "ironkin-steeljacks-with-melee-weapons",
+      name: "Ironkin Steeljacks with Melee Weapons",
+      aliases: [],
+      bsdata: ["2add-0a08-fbef-8f5e"],
+      itemRefs: {
+        "3bb3-2054-8746-01ca": "autoch-pattern-bolter-ironkin-steeljacks-with-melee-weapons",
+        "1625-bb6a-9990-094c": "concussion-gauntlet-ironkin-steeljacks-with-melee-weapons",
+        "c867-1c31-b019-febb": "plasma-sword"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Ironkin Steeljacks", "Ironkin Steeljacks with Melee Weapons"],
+      factionKeywords: ["Leagues of Votann"],
+      owned: ["Infantry", "Ironkin Steeljacks", "Ironkin Steeljacks with Melee Weapons", "Leagues of Votann"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 75, 1, 2], [4, 6, 150, 1, 2], [3, null, 85, 3, null], [4, 6, 160, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "merciless-eradication-leagues-of-votann",
+        "preymark-crest-leagues-of-votann",
+        "prioritised-efficiency-leagues-of-votann"
+      ],
+      profiles: [{ name: "Ironkin Steeljack", stats: { M: "5\"", T: "6", SV: "2+", W: "3", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "autoch-pattern-bolter-ironkin-steeljacks-with-melee-weapons",
+          name: "Autoch-pattern bolter",
+          type: "ranged",
+          profiles: [{ name: "Autoch-pattern bolter", range: "24\"", a: "2", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "concussion-gauntlet-ironkin-steeljacks-with-melee-weapons",
+          name: "Concussion gauntlet",
+          type: "melee",
+          profiles: [
+            { name: "Concussion gauntlet", range: "Melee", a: "3", skill: "4+", s: "10", ap: "-2", d: "2", abilities: ["Lethal Hits"] }
+          ]
+        },
+        {
+          id: "plasma-sword",
+          name: "Plasma sword",
+          type: "melee",
+          profiles: [
+            { name: "Plasma sword", range: "Melee", a: "6", skill: "3+", s: "6", ap: "-2", d: "1", abilities: ["Sustained Hits 1"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "merciless-eradication-leagues-of-votann",
+          name: "Merciless Eradication",
+          label: "Merciless Eradication",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Each time an enemy unit (excluding MONSTER or VEHICLE units) starts a Fall Back move, while the triggering unit is within Engagement Range of this unit:\n  - While the triggering unit is Battle-shocked, the triggering unit must take a Desperate Escape test, applying -1 to that test.\n  - While the triggering unit is not Battle-shocked, the triggering unit must take a Desperate Escape test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "preymark-crest-leagues-of-votann",
+          name: "Preymark Crest",
+          label: "Preymark Crest",
+          kind: "unit",
+          wargear: "preymark-crest",
+          phases: ["shooting", "fight"],
+          text: "While the target is within range of an objective marker, if the triggering wound roll was a critical, this unit's weapons gain [PRECISION].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "prioritised-efficiency-leagues-of-votann",
+          name: "Prioritised Efficiency",
+          label: "Prioritised Efficiency",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Steeljack Theyn",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Ironkin Steeljack",
+          min: 2,
+          max: 5,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "autoch-pattern-bolter-ironkin-steeljacks-with-melee-weapons": "Autoch-pattern bolter",
+        "concussion-gauntlet-ironkin-steeljacks-with-melee-weapons": "Concussion gauntlet",
+        "plasma-sword": "Plasma sword",
+        "preymark-crest": "Preymark Crest"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Steeljack Theyn",
+            label: "Steeljack Theyn",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [
+                    ["autoch-pattern-bolter-ironkin-steeljacks-with-melee-weapons", 1],
+                    ["concussion-gauntlet-ironkin-steeljacks-with-melee-weapons", 1],
+                    ["preymark-crest", 1]
+                  ],
+                  [["autoch-pattern-bolter-ironkin-steeljacks-with-melee-weapons", 1], ["plasma-sword", 1], ["preymark-crest", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [],
+            bare: 0,
+            caps: [
+              ["autoch-pattern-bolter-ironkin-steeljacks-with-melee-weapons", 1],
+              ["concussion-gauntlet-ironkin-steeljacks-with-melee-weapons", 1],
+              ["plasma-sword", 1],
+              ["preymark-crest", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Ironkin Steeljack",
+            label: "Ironkin Steeljack",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [
+                    ["autoch-pattern-bolter-ironkin-steeljacks-with-melee-weapons", 1],
+                    ["concussion-gauntlet-ironkin-steeljacks-with-melee-weapons", 1]
+                  ],
+                  [["autoch-pattern-bolter-ironkin-steeljacks-with-melee-weapons", 1], ["plasma-sword", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["autoch-pattern-bolter-ironkin-steeljacks-with-melee-weapons", 1], ["plasma-sword", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [1, 2],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[1]] }], [{ mode: "regular", picks: [[1]] }, { mode: "regular", picks: [[1]] }]],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [1, 3],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [{ mode: "regular", picks: [[1]] }, { mode: "regular", picks: [[1]] }, { mode: "regular", picks: [[1]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "kahl",
+      name: "K\u00e2hl",
+      aliases: [],
+      bsdata: ["1b00-2abb-718f-def6"],
+      itemRefs: {
+        "6a0b-0a93-2494-57f9": "autoch-pattern-combi-bolter",
+        "e03d-99af-36d8-3789": "forgewrought-plasma-axe",
+        "d3c6-b12e-a1d6-be7b": "mass-gauntlet",
+        "c675-e98e-8cfd-c5b4": "volkanite-disintegrator-kahl"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "K\u00e2hl"],
+      factionKeywords: ["Leagues of Votann"],
+      owned: ["Infantry", "Character", "K\u00e2hl", "Leagues of Votann"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 65, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "kindred-hero-leagues-of-votann",
+        "leader",
+        "seized-opportunity-leagues-of-votann",
+        "rampart-crest-leagues-of-votann",
+        "teleport-crest-kahl-leagues-of-votann",
+        "prioritised-efficiency-leagues-of-votann"
+      ],
+      profiles: [{ name: "K\u00e2hl", stats: { M: "5\"", T: "5", SV: "3+", W: "4", LD: "7+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "autoch-pattern-combi-bolter",
+          name: "Autoch-pattern combi-bolter",
+          type: "ranged",
+          profiles: [{ name: "Autoch-pattern combi-bolter", range: "24\"", a: "4", skill: "2+", s: "4", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "forgewrought-plasma-axe",
+          name: "Forgewrought plasma axe",
+          type: "melee",
+          profiles: [{ name: "Forgewrought plasma axe", range: "Melee", a: "4", skill: "2+", s: "5", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "mass-gauntlet",
+          name: "Mass gauntlet",
+          type: "melee",
+          profiles: [{ name: "Mass gauntlet", range: "Melee", a: "3", skill: "3+", s: "8", ap: "-3", d: "3", abilities: [] }]
+        },
+        {
+          id: "volkanite-disintegrator-kahl",
+          name: "Volkanite disintegrator",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Volkanite disintegrator",
+              range: "24\"",
+              a: "3",
+              skill: "2+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Devastating Wounds"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "kindred-hero-leagues-of-votann",
+          name: "Kindred Hero",
+          label: "Kindred Hero",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While this model is leading a unit, this unit's weapons gain [LETHAL HITS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "seized-opportunity-leagues-of-votann",
+          name: "Seized Opportunity",
+          label: "Seized Opportunity",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "Each time this unit destroys an enemy unit, you can use this ability, once per phase per army, you gain 1 YP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "rampart-crest-leagues-of-votann",
+          name: "Rampart Crest",
+          label: "Rampart Crest",
+          kind: "unit",
+          wargear: "rampart-crest",
+          phases: [],
+          text: "While this model is leading a unit, this unit has a 5+ invulnerable save.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "teleport-crest-kahl-leagues-of-votann",
+          name: "Teleport Crest",
+          label: "Teleport Crest",
+          kind: "unit",
+          wargear: "teleport-crest",
+          phases: [],
+          text: "While this model is leading a unit, this unit gains the Deep Strike ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "prioritised-efficiency-leagues-of-votann",
+          name: "Prioritised Efficiency",
+          label: "Prioritised Efficiency",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "K\u00e2hl",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "autoch-pattern-combi-bolter": "Autoch-pattern combi-bolter",
+        "forgewrought-plasma-axe": "Forgewrought plasma axe",
+        "mass-gauntlet": "Mass gauntlet",
+        "volkanite-disintegrator-kahl": "Volkanite disintegrator",
+        "rampart-crest": "Rampart crest",
+        "teleport-crest": "Teleport crest"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "K\u00e2hl",
+            label: "K\u00e2hl",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["autoch-pattern-combi-bolter", 1]], [["volkanite-disintegrator-kahl", 1]]] },
+              { picks: 1, repeats: false, choices: [[["forgewrought-plasma-axe", 1]], [["mass-gauntlet", 1]]] },
+              { picks: 1, repeats: false, choices: [[["rampart-crest", 1]], [["teleport-crest", 1]]] }
+            ],
+            alternate: [],
+            template: [["autoch-pattern-combi-bolter", 1], ["forgewrought-plasma-axe", 1], ["rampart-crest", 1]],
+            bare: 0,
+            caps: [
+              ["autoch-pattern-combi-bolter", 1],
+              ["forgewrought-plasma-axe", 1],
+              ["mass-gauntlet", 1],
+              ["rampart-crest", 1],
+              ["teleport-crest", 1],
+              ["volkanite-disintegrator-kahl", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["einhyr-hearthguard", "hearthkyn-warriors"], groups: [] }
+    },
+    {
+      id: "kapricus-carrier",
+      name: "Kapricus Carrier",
+      aliases: [],
+      bsdata: ["cfbc-9eeb-badb-b28c"],
+      itemRefs: {
+        "2152-f5c0-2bd2-d3fc": "armoured-hull",
+        "50f0-1ba3-dbdf-0dd3": "armoured-hull",
+        "c50b-b23c-18b9-b82e": "magna-coil-autocannon",
+        "cb8c-f3cd-d4a8-de89": "magna-coil-autocannon",
+        "9767-47cb-3455-140e": "twin-magna-coil-autocannon"
+      },
+      role: "dedicated-transport",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Fly", "Transport", "Dedicated Transport", "Hernkyn", "Kapricus", "Carrier", "Kapricus Carrier"],
+      factionKeywords: ["Leagues of Votann"],
+      owned: [
+        "Vehicle",
+        "Fly",
+        "Transport",
+        "Dedicated Transport",
+        "Hernkyn",
+        "Kapricus",
+        "Carrier",
+        "Kapricus Carrier",
+        "Leagues of Votann"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 70, 1, 3], [1, null, 80, 4, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deadly-demise",
+        "firing-deck",
+        "scanner-uplinks-leagues-of-votann",
+        "smoke-launcher-leagues-of-votann",
+        "scouts",
+        "prioritised-efficiency-leagues-of-votann"
+      ],
+      profiles: [{ name: "Kapricus Carrier", stats: { M: "12\"", T: "7", SV: "4+", W: "7", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "105 x 70mm",
+      weapons: [
+        {
+          id: "armoured-hull",
+          name: "Armoured hull",
+          type: "melee",
+          profiles: [{ name: "Armoured hull", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "magna-coil-autocannon",
+          name: "Magna-coil autocannon",
+          type: "ranged",
+          profiles: [{ name: "Magna-coil autocannon", range: "24\"", a: "3", skill: "4+", s: "7", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "twin-magna-coil-autocannon",
+          name: "Twin magna\u2011coil autocannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin magna\u2011coil autocannon",
+              range: "24\"",
+              a: "3",
+              skill: "4+",
+              s: "7",
+              ap: "-1",
+              d: "2",
+              abilities: ["Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 1",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "firing-deck",
+          name: "Firing Deck",
+          label: "Firing Deck 5",
+          kind: "core",
+          wargear: null,
+          phases: ["movement", "shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "scanner-uplinks-leagues-of-votann",
+          name: "Scanner Uplinks",
+          label: "Scanner Uplinks",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the start of your next turn:\n  - Select one enemy unit without the MONSTER or VEHICLE keyword and that was hit by an attack made by the triggering unit during that shooting sequence:\n    - That unit is Suppressed.\n    - While this unit is Suppressed, subtract 1 from that unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "smoke-launcher-leagues-of-votann",
+          name: "Smoke Launcher",
+          label: "Smoke Launcher",
+          kind: "unit",
+          wargear: "smoke-launcher",
+          phases: [],
+          text: "This model gains the SMOKE keyword.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 9\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "prioritised-efficiency-leagues-of-votann",
+          name: "Prioritised Efficiency",
+          label: "Prioritised Efficiency",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 5, excluded: [] },
+      rows: [
+        {
+          name: "Kapricus Carrier",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-hull": "Armoured hull",
+        "magna-coil-autocannon": "Magna-coil autocannon",
+        "twin-magna-coil-autocannon": "Twin magna\u2011coil autocannon",
+        "smoke-launcher": "Smoke launcher"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Kapricus Carrier",
+            label: "Kapricus Carrier",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["armoured-hull", 1], ["magna-coil-autocannon", 1], ["smoke-launcher", 1], ["twin-magna-coil-autocannon", 1]],
+                  [["armoured-hull", 1], ["magna-coil-autocannon", 1], ["twin-magna-coil-autocannon", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [],
+            bare: 0,
+            caps: [["armoured-hull", 1], ["magna-coil-autocannon", 1], ["smoke-launcher", 1], ["twin-magna-coil-autocannon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "kapricus-defenders",
+      name: "Kapricus Defenders",
+      aliases: [],
+      bsdata: ["f788-ecf2-9b2e-bc23"],
+      itemRefs: {
+        "2152-f5c0-2bd2-d3fc": "armoured-hull",
+        "50f0-1ba3-dbdf-0dd3": "armoured-hull",
+        "0a28-6bcb-a0bc-b869": "hylas-rotary-cannon-kapricus-defenders",
+        "c96f-9f3d-8a0b-7bda": "magna-rail-cannon",
+        "9767-47cb-3455-140e": "twin-magna-coil-autocannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Fly", "Hernkyn", "Kapricus", "Defenders", "Kapricus Defenders"],
+      factionKeywords: ["Leagues of Votann"],
+      owned: ["Vehicle", "Fly", "Hernkyn", "Kapricus", "Defenders", "Kapricus Defenders", "Leagues of Votann"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 75, 1, 2], [2, null, 150, 1, 2], [1, null, 95, 3, null], [2, null, 170, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "opportunistic-manoeuvre-leagues-of-votann",
+        "deadly-demise",
+        "scouts",
+        "smoke-launcher-leagues-of-votann",
+        "prioritised-efficiency-leagues-of-votann"
+      ],
+      profiles: [{ name: "Kapricus Defenders", stats: { M: "12\"", T: "7", SV: "4+", W: "7", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "105 x 70mm",
+      weapons: [
+        {
+          id: "armoured-hull",
+          name: "Armoured hull",
+          type: "melee",
+          profiles: [{ name: "Armoured hull", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "hylas-rotary-cannon-kapricus-defenders",
+          name: "HYLas rotary cannon",
+          type: "ranged",
+          profiles: [
+            { name: "HYLas rotary cannon", range: "24\"", a: "6", skill: "4+", s: "6", ap: "-1", d: "2", abilities: ["Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "magna-rail-cannon",
+          name: "Magna\u2011rail cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Magna\u2011rail cannon",
+              range: "24\"",
+              a: "1",
+              skill: "4+",
+              s: "14",
+              ap: "-4",
+              d: "D3+3",
+              abilities: ["Devastating Wounds", "Heavy"]
+            }
+          ]
+        },
+        {
+          id: "twin-magna-coil-autocannon",
+          name: "Twin magna\u2011coil autocannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin magna\u2011coil autocannon",
+              range: "24\"",
+              a: "3",
+              skill: "4+",
+              s: "7",
+              ap: "-1",
+              d: "2",
+              abilities: ["Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "opportunistic-manoeuvre-leagues-of-votann",
+          name: "Opportunistic Manoeuvre",
+          label: "Opportunistic Manoeuvre",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "shooting", "charge"],
+          text: "After this unit resolves its attacks, you can use this ability, during your Shooting phase, until the end of the turn:\n  - The triggering unit can make a Normal move of up to D6\".\n  - This unit cannot declare a charge.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 1",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 9\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "smoke-launcher-leagues-of-votann",
+          name: "Smoke Launcher",
+          label: "Smoke Launcher",
+          kind: "unit",
+          wargear: "smoke-launcher",
+          phases: [],
+          text: "This model gains the SMOKE keyword.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "prioritised-efficiency-leagues-of-votann",
+          name: "Prioritised Efficiency",
+          label: "Prioritised Efficiency",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Kapricus Defender",
+          min: 1,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-hull": "Armoured hull",
+        "hylas-rotary-cannon-kapricus-defenders": "HYLas rotary cannon",
+        "magna-rail-cannon": "Magna\u2011rail cannon",
+        "twin-magna-coil-autocannon": "Twin magna\u2011coil autocannon",
+        "smoke-launcher": "Smoke launcher"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Kapricus Defender",
+            label: "Kapricus Defender",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["smoke-launcher", 1]]] },
+              { picks: 1, repeats: false, choices: [[["armoured-hull", 1], ["twin-magna-coil-autocannon", 1]]] },
+              { picks: 1, repeats: false, choices: [[["hylas-rotary-cannon-kapricus-defenders", 1]], [["magna-rail-cannon", 1]]] }
+            ],
+            alternate: [],
+            template: [["armoured-hull", 1], ["magna-rail-cannon", 1], ["twin-magna-coil-autocannon", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        { models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [1]] }]], unit: [] } }] },
+        {
+          models: 2,
+          splits: [
+            {
+              rows: [2],
+              loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [1]] }, { mode: "regular", picks: [[0], [0], [1]] }]], unit: [] }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "memnyr-strategist",
+      name: "Memnyr Strategist",
+      aliases: [],
+      bsdata: ["7932-6aac-cd01-3181"],
+      itemRefs: {
+        "1f41-c120-4d44-a3ae": "autoch-pattern-bolt-pistol",
+        "31fd-4b29-165b-4d32": "autoch-pattern-bolt-pistol",
+        "4395-9d32-ee39-52d4": "autoch-pattern-bolt-pistol",
+        "68ee-3933-b74b-fae0": "autoch-pattern-bolt-pistol",
+        "72bf-750f-754e-e69b": "autoch-pattern-bolt-pistol",
+        "7dac-8874-cc2a-0773": "autoch-pattern-bolt-pistol",
+        "9d35-28a5-cd50-3924": "autoch-pattern-bolt-pistol",
+        "dd59-d693-8751-7306": "autoch-pattern-bolt-pistol",
+        "ddf4-b372-1a84-a3a8": "autoch-pattern-bolt-pistol",
+        "f84f-3597-99d4-a082": "autoch-pattern-bolt-pistol",
+        "fd3e-2bdd-bba4-ce14": "autoch-pattern-bolt-pistol",
+        "116e-d7d8-401d-236c": "close-combat-weapon",
+        "193f-20f1-988a-5a85": "close-combat-weapon",
+        "3b2c-4950-f35b-f75c": "close-combat-weapon",
+        "87d6-434d-8e05-b7b8": "close-combat-weapon",
+        "facf-684d-ff54-cf3d": "close-combat-weapon"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Memnyr Strategist"],
+      factionKeywords: ["Leagues of Votann"],
+      owned: ["Infantry", "Character", "Memnyr Strategist", "Leagues of Votann"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 45, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "computational-mastermind-leagues-of-votann",
+        "leader",
+        "predictive-guidance-leagues-of-votann",
+        "prioritised-efficiency-leagues-of-votann"
+      ],
+      profiles: [{ name: "Memnyr Strategist", stats: { M: "5\"", T: "5", SV: "4+", W: "4", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "autoch-pattern-bolt-pistol",
+          name: "Autoch-pattern bolt pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Autoch-pattern bolt pistol", range: "12\"", a: "1", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Pistol"] }
+          ]
+        },
+        {
+          id: "close-combat-weapon",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "1", skill: "4+", s: "3", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "computational-mastermind-leagues-of-votann",
+          name: "Computational Mastermind",
+          label: "Computational Mastermind",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "During the Command phase, while this unit is within range of an objective marker, if you control one or more objectives, until the end of the phase:\n  Choose one of the following (Spend or Gain Yp):\n    - Spend 1 YP.\n    - You gain 1 YP.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "predictive-guidance-leagues-of-votann",
+          name: "Predictive Guidance",
+          label: "Predictive Guidance",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "shooting", "fight"],
+          text: "When you target this unit with the Fire Overwatch Stratagem, you can use this ability or when you target this unit with the Heroic Intervention Stratagem, you can use this ability, once per battle round per unit, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "prioritised-efficiency-leagues-of-votann",
+          name: "Prioritised Efficiency",
+          label: "Prioritised Efficiency",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Memnyr Strategist",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "autoch-pattern-bolt-pistol": "Autoch-pattern bolt pistol", "close-combat-weapon": "Close combat weapon" },
+      loadout: {
+        rows: [
+          {
+            name: "Memnyr Strategist",
+            label: "Memnyr Strategist",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["autoch-pattern-bolt-pistol", 1], ["close-combat-weapon", 1]]] }],
+            alternate: [],
+            template: [],
+            bare: 0,
+            caps: [["autoch-pattern-bolt-pistol", 1], ["close-combat-weapon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["ironkin-steeljacks-with-heavy-volkanite-disintegrators", "ironkin-steeljacks-with-melee-weapons"], groups: [] }
+    },
+    {
+      id: "sagitaur",
+      name: "Sagitaur",
+      aliases: [],
+      bsdata: ["9655-8367-7467-9e6e"],
+      itemRefs: {
+        "97ff-6dbb-8293-7243": "armoured-wheels-sagitaur",
+        "091e-06fa-a39a-1d8f": "hylas-beam-cannon",
+        "8d16-a849-dd95-997f": "matr-autocannon",
+        "419f-8621-0f24-5f92": "sagitaur-missile-launcher",
+        "43cd-5e9f-e550-83e0": "twin-bolt-cannon"
+      },
+      role: "dedicated-transport",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Transport", "Dedicated Transport", "Sagitaur", "Frame"],
+      factionKeywords: ["Leagues of Votann"],
+      owned: ["Vehicle", "Transport", "Dedicated Transport", "Sagitaur", "Frame", "Leagues of Votann"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 85, 1, 3], [1, null, 95, 4, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["blistering-advance-leagues-of-votann", "deadly-demise", "prioritised-efficiency-leagues-of-votann"],
+      profiles: [{ name: "Sagitaur", stats: { M: "12\"", T: "9", SV: "3+", W: "9", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "Hull",
+      weapons: [
+        {
+          id: "armoured-wheels-sagitaur",
+          name: "Armoured wheels",
+          type: "melee",
+          profiles: [{ name: "Armoured wheels", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "hylas-beam-cannon",
+          name: "HYLas beam cannon",
+          type: "ranged",
+          profiles: [{ name: "HYLas beam cannon", range: "24\"", a: "2", skill: "4+", s: "12", ap: "-3", d: "D6+1", abilities: [] }]
+        },
+        {
+          id: "l7-missile-launcher",
+          name: "L7 missile launcher",
+          type: "ranged",
+          profiles: [
+            { name: "Focused", range: "36\"", a: "1", skill: "4+", s: "9", ap: "-2", d: "D6", abilities: [] },
+            { name: "Blast", range: "36\"", a: "D6", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Blast"] }
+          ]
+        },
+        {
+          id: "matr-autocannon",
+          name: "MATR autocannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "MATR autocannon",
+              range: "24\"",
+              a: "6",
+              skill: "4+",
+              s: "7",
+              ap: "-1",
+              d: "2",
+              abilities: ["Assault", "Sustained Hits 1"]
+            }
+          ]
+        },
+        {
+          id: "sagitaur-missile-launcher",
+          name: "Sagitaur missile launcher",
+          type: "ranged",
+          profiles: [{ name: "Sagitaur missile launcher", range: "36\"", a: "2", skill: "4+", s: "10", ap: "-3", d: "3", abilities: [] }]
+        },
+        {
+          id: "twin-bolt-cannon",
+          name: "Twin bolt cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin bolt cannon",
+              range: "36\"",
+              a: "3",
+              skill: "4+",
+              s: "6",
+              ap: "-1",
+              d: "2",
+              abilities: ["Sustained Hits 2", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "blistering-advance-leagues-of-votann",
+          name: "Blistering Advance",
+          label: "Blistering Advance",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "charge"],
+          text: "Friendly units embarked within this unit are eligible to disembark even if their Transport Advanced this turn; if they do, they count as having made a Normal move that phase, and cannot declare a charge this turn.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 1",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "prioritised-efficiency-leagues-of-votann",
+          name: "Prioritised Efficiency",
+          label: "Prioritised Efficiency",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 6, excluded: [] },
+      rows: [
+        {
+          name: "Sagitaur",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-wheels-sagitaur": "Armoured wheels",
+        "hylas-beam-cannon": "HYLas beam cannon",
+        "l7-missile-launcher": "L7 missile launcher",
+        "matr-autocannon": "MATR autocannon",
+        "sagitaur-missile-launcher": "Sagitaur missile launcher",
+        "twin-bolt-cannon": "Twin bolt cannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Sagitaur",
+            label: "Sagitaur",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["armoured-wheels-sagitaur", 1], ["twin-bolt-cannon", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["hylas-beam-cannon", 1]],
+                  [["l7-missile-launcher", 1], ["sagitaur-missile-launcher", 1]],
+                  [["matr-autocannon", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["armoured-wheels-sagitaur", 1], ["hylas-beam-cannon", 1], ["twin-bolt-cannon", 1]],
+            bare: 0,
+            caps: [
+              ["armoured-wheels-sagitaur", 1],
+              ["hylas-beam-cannon", 1],
+              ["l7-missile-launcher", 1],
+              ["matr-autocannon", 1],
+              ["sagitaur-missile-launcher", 1],
+              ["twin-bolt-cannon", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "uthar-the-destined",
+      name: "\u00dbthar the Destined",
+      aliases: [],
+      bsdata: ["2e6e-95a1-60ad-7b1c"],
+      itemRefs: { "677d-60c2-7663-aa31": "blade-of-the-ancestors", "c675-e98e-8cfd-c5b4": "volkanite-disintegrator-uthar-the-destined" },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "K\u00e2hl", "\u00dbthar the Destined"],
+      factionKeywords: ["Leagues of Votann"],
+      owned: ["Infantry", "Character", "Epic Hero", "K\u00e2hl", "\u00dbthar the Destined", "Leagues of Votann"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 100, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "ancestral-fortune-leagues-of-votann",
+        "grim-efficiency-leagues-of-votann",
+        "leader",
+        "rampart-crest-uthar-the-destined-leagues-of-votann",
+        "prioritised-efficiency-leagues-of-votann"
+      ],
+      profiles: [
+        { name: "\u00dbthar the Destined", stats: { M: "5\"", T: "5", SV: "3+", W: "5", LD: "6+", OC: "1", INV: "4+" }, notes: "" }
+      ],
+      base: "40mm",
+      weapons: [
+        {
+          id: "blade-of-the-ancestors",
+          name: "Blade of the Ancestors",
+          type: "melee",
+          profiles: [
+            {
+              name: "Blade of the Ancestors",
+              range: "Melee",
+              a: "5",
+              skill: "2+",
+              s: "6",
+              ap: "-3",
+              d: "2",
+              abilities: ["Devastating Wounds"]
+            }
+          ]
+        },
+        {
+          id: "volkanite-disintegrator-uthar-the-destined",
+          name: "Volkanite disintegrator",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Volkanite disintegrator",
+              range: "24\"",
+              a: "3",
+              skill: "2+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Devastating Wounds"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "ancestral-fortune-leagues-of-votann",
+          name: "Ancestral Fortune",
+          label: "Ancestral Fortune",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Once per turn per unit, you can use this ability:\n  - Spend 1 YP.\n  Choose one of the following:\n    - One of this unit's Hit rolls counts as 6.\n    - One of this unit's Wound rolls counts as 6.\n    - One of this unit's saving throw rolls counts as 6.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "grim-efficiency-leagues-of-votann",
+          name: "Grim Efficiency",
+          label: "Grim Efficiency",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "When a friendly LEAGUES OF VOTANN unit within 12\" of this model is targeted with a Stratagem, you can use this ability, once per battle round per model, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "rampart-crest-uthar-the-destined-leagues-of-votann",
+          name: "Rampart Crest",
+          label: "Rampart Crest",
+          kind: "unit",
+          wargear: "rampart-crest",
+          phases: [],
+          text: "While this model is leading a unit, this unit has a 5+ invulnerable save.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "prioritised-efficiency-leagues-of-votann",
+          name: "Prioritised Efficiency",
+          label: "Prioritised Efficiency",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "\u00dbthar the Destined",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "blade-of-the-ancestors": "Blade of the Ancestors",
+        "volkanite-disintegrator-uthar-the-destined": "Volkanite disintegrator",
+        "rampart-crest": "Rampart crest"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "\u00dbthar the Destined",
+            label: "\u00dbthar the Destined",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["blade-of-the-ancestors", 1], ["rampart-crest", 1], ["volkanite-disintegrator-uthar-the-destined", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["blade-of-the-ancestors", 1], ["rampart-crest", 1], ["volkanite-disintegrator-uthar-the-destined", 1]],
+            bare: 0,
+            caps: [["blade-of-the-ancestors", 1], ["rampart-crest", 1], ["volkanite-disintegrator-uthar-the-destined", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["einhyr-hearthguard", "hearthkyn-warriors"], groups: [] }
+    }
+  ],
+  detachments: [
+    {
+      id: "armoured-trailblazers",
+      name: "Armoured Trailblazers",
+      dp: 1,
+      forceDispositions: ["Disruption"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "sagitaur-spearhead-leagues-of-votann",
+          name: "Sagitaur Spearhead",
+          phases: [],
+          text: "Friendly SAGITAUR units gain the Scouts 6\" ability.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "saturation-rounds-upgrade-armoured-trailblazers-leagues-of-votann",
+          name: "Saturation Rounds (Upgrade)",
+          cost: 15,
+          detachmentId: "armoured-trailblazers",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["sagitaur", ["Leagues of Votann"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Ranged weapons equipped by models in this unit gain [IGNORES COVER].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "optimised-attack-lines-upgrade-armoured-trailblazers-leagues-of-votann",
+          name: "Optimised Attack Lines (Upgrade)",
+          cost: 15,
+          detachmentId: "armoured-trailblazers",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["sagitaur", ["Leagues of Votann"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit gains the MOBILE keyword.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "coordinated-crossfire-armoured-trailblazers-leagues-of-votann",
+          name: "Coordinated Crossfire",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Sagitaur"],
+          text: "At the start of your Shooting phase, until the end of the phase:\n  - Select one enemy unit (your Coordinated Crossfire Target). Each time a friendly unit makes an attack against it:\n    - While making ranged attacks, you can re-roll Hit rolls of 1.\n    - While making ranged attacks, you can re-roll Wound rolls of 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "outflanking-armour-armoured-trailblazers-leagues-of-votann",
+          name: "Outflanking Armour",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Sagitaur"],
+          text: "At the end of your opponent's Movement phase, from the second battle round onward, this unit can make an Ingress move.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "built-to-last-armoured-trailblazers-leagues-of-votann",
+          name: "Built to Last",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Sagitaur"],
+          text: "When an enemy unit targets a friendly SAGITAUR unit, against ranged attacks, when the attack's S is more than the target's T, until the end of the phase, subtract 1 from the attacking unit's Wound rolls.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "brandfast-oathband",
+      name: "Brandfast Oathband",
+      dp: 2,
+      forceDispositions: ["Take and Hold"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "mobile-sensor-relays-leagues-of-votann",
+          name: "Mobile Sensor Relays",
+          phases: ["shooting", "fight"],
+          text: "Friendly LEAGUES OF VOTANN TRANSPORT units gain the Firebase Control ability:\n  - While a friendly INFANTRY LEAGUES OF VOTANN unit is wholly within 6\" of this unit, ranged weapons equipped by that unit gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "tactical-alchemy-brandfast-oathband-leagues-of-votann",
+          name: "Tactical Alchemy",
+          cost: 10,
+          detachmentId: "brandfast-oathband",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["K\u00e2hl"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "trivarg-cyber-implant-brandfast-oathband-leagues-of-votann",
+          name: "Triv\u00e4rg Cyber Implant",
+          cost: 40,
+          detachmentId: "brandfast-oathband",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Leagues of Votann"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When this unit is selected to shoot, during your Shooting phase, if the triggering unit disembarked from a Transport this turn or while this unit is designated as Trivarg Yp Spent, until the end of the phase:\n  - You can: while this unit is not designated as Trivarg Yp Spent, unless the triggering unit disembarked from a Transport this turn, spend 2 YP; this unit is designated as Trivarg Yp Spent until the end of the phase.\n  - Ranged weapons equipped by models in this unit gain [SUSTAINED HITS 2].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "precursive-judgement-brandfast-oathband-leagues-of-votann",
+          name: "Precursive Judgement",
+          cost: 15,
+          detachmentId: "brandfast-oathband",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["K\u00e2hl"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this unit is wholly within 6\" of a friendly LEAGUES OF VOTANN TRANSPORT unit, for this activation, you can use this ability:\n  - The Fire Overwatch Stratagem that targets this unit costs 0 CP.\n  - This unit's Hit rolls succeed only on an unmodified 5+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "signature-restoration-brandfast-oathband-leagues-of-votann",
+          name: "Signature Restoration",
+          cost: 5,
+          detachmentId: "brandfast-oathband",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Br\u00f4khyr"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "secure-positions-brandfast-oathband-leagues-of-votann",
+          name: "SECURE POSITIONS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["charge", "command", "fight", "movement", "shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Leagues of Votann", "Transport"],
+          text: "At the end of each phase in your turn, until the end of the turn:\n  - Select one friendly LEAGUES OF VOTANN unit embarked within this unit:\n    - That unit is eligible to disembark.\n    - That unit can be set up on the battlefield from its Transport wholly within 6\" of this unit.\n    - That unit cannot declare a charge.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "bastion-running-brandfast-oathband-leagues-of-votann",
+          name: "BASTION RUNNING",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Hekaton Land Fortress"],
+          text: "When this unit ends a Normal or Advance move, until the end of the phase, this unit can move over terrain features as though they were not there; this unit ignores vertical distances when it moves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "illuminated-priority-brandfast-oathband-leagues-of-votann",
+          name: "ILLUMINATED PRIORITY",
+          cp: 1,
+          type: "wargear",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Leagues of Votann", "Vehicle"],
+          text: "After a friendly LEAGUES OF VOTANN VEHICLE unit shoots:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence (your Illuminated Priority Target). Until the end of the phase, each time a friendly unit makes an attack against it, you can re-roll Hit rolls of 1 for attacks made by friendly INFANTRY LEAGUES OF VOTANN models.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "inexorable-efficiency-brandfast-oathband-leagues-of-votann",
+          name: "INEXORABLE EFFICIENCY",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Leagues of Votann"],
+          text: "Until the end of the phase, this unit is eligible to shoot in a turn in which it Fell Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "opportunistic-escalation-brandfast-oathband-leagues-of-votann",
+          name: "OPPORTUNISTIC ESCALATION",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Leagues of Votann", "Vehicle"],
+          text: "After an enemy unit shoots, while the Hostile Acquisition ability of Prioritised Efficiency is active, this unit can make a Normal move of up to D6\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "vengeance-flare-brandfast-oathband-leagues-of-votann",
+          name: "VENGEANCE FLARE",
+          cp: 2,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "delve-assault-shift",
+      name: "D\u00ealve Assault Shift",
+      dp: 2,
+      forceDispositions: ["Purge the Foe"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "fury-from-the-delve-leagues-of-votann",
+          name: "Fury From The D\u00ealve",
+          phases: ["movement"],
+          text: "Friendly BESERKS CTHONIAN units gain the Deep Strike ability.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "delvewerke-navigator-delve-assault-shift-leagues-of-votann",
+          name: "D\u00ealvewerke Navigator",
+          cost: 25,
+          detachmentId: "delve-assault-shift",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Leagues of Votann"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the start of the Reinforcements step, you can use this ability:\n  - Select one friendly BESERKS CTHONIAN unit that is visible to this model:\n    - Spend any number of YP.\n    - Return 1 destroyed model (excluding CHARACTER models) to that unit, each with its full wounds remaining.\n    - Return 1 destroyed model (excluding CHARACTER models) for every 2 you spent to that unit, each with its full wounds remaining.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "multiwave-system-jammer-delve-assault-shift-leagues-of-votann",
+          name: "Multiwave System Jammer",
+          cost: 10,
+          detachmentId: "delve-assault-shift",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Leagues of Votann"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Once per battle per model, during your Movement phase, while this model is on the battlefield, until the end of the phase, you can use this ability:\n  - Select one friendly CTHONIAN unit that is in Strategic Reserves. That unit can be set up on the battlefield, treating the battle round as 1 higher than it is.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "quake-supervisor-delve-assault-shift-leagues-of-votann",
+          name: "Quake Supervisor",
+          cost: 20,
+          detachmentId: "delve-assault-shift",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Leagues of Votann"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this model is within 3\" of a friendly ARTILLERY LEAGUES OF VOTANN unit:\n  - This model gains the Lone Operative ability.\n  - While making ranged attacks, while the target unit is an enemy unit and the target is visible to this model, add 1 to the Hit rolls of friendly ARTILLERY LEAGUES OF VOTANN units within 3\" of this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "piledriver-delve-assault-shift-leagues-of-votann",
+          name: "Piledriver",
+          cost: 15,
+          detachmentId: "delve-assault-shift",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Leagues of Votann"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When this unit is selected to fight, you can use this ability, until the end of the phase:\n  - Spend up to 2 YP.\n  - Add the amount you spent to the Damage characteristic of melee weapons equipped by this model.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "cyberstimm-infusion-delve-assault-shift-leagues-of-votann",
+          name: "CYBERSTIMM INFUSION",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Beserks", "Cthonian"],
+          text: "Until the end of the phase:\n  - You can:\n    - Spend 2 YP.\n    - This unit is designated as Cyberstimm Infusion Yp Spent until the end of the phase.\n  - While the attacking unit is not designated as Cyberstimm Infusion Yp Spent, you can re-roll Wound rolls of 1.\n  - While the attacking unit is designated as Cyberstimm Infusion Yp Spent, you can re-roll Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "unstoppable-force-delve-assault-shift-leagues-of-votann",
+          name: "UNSTOPPABLE FORCE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Leagues of Votann"],
+          text: "When this unit starts a Pile-in or Consolidation move, until the end of the phase, add 3\" to this unit's Pile-in and Consolidation moves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "augmented-assault-delve-assault-shift-leagues-of-votann",
+          name: "AUGMENTED ASSAULT",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Beserks", "Cthonian"],
+          text: "Until the end of the turn:\n  - Spend up to 2 YP.\n  - Add the amount you spent to this unit's Move characteristic.\n  - This unit is eligible to declare a charge in a turn in which it Advanced.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "tectonic-fracture-delve-assault-shift-leagues-of-votann",
+          name: "TECTONIC FRACTURE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Cthonian", "Earthshakers"],
+          text: "After a friendly CTHONIAN EARTHSHAKERS unit shoots, until the start of your next Shooting phase:\n  - You can:\n    - Spend 2 YP.\n    - That unit is YP-spent this use until the start of your next Shooting phase.\n  - Select one enemy unit that was hit by an attack made by the triggering unit this phase:\n    - Subtract 2\" from that unit's Move characteristic.\n    - While this unit is YP-spent this use, subtract 2 from that unit's Charge rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "weavewerke-buttress-delve-assault-shift-leagues-of-votann",
+          name: "WEAVEW\u00cbRKE BUTTRESS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Infantry", "Leagues of Votann"],
+          text: "When an enemy unit targets this unit, while the Hostile Acquisition ability of Prioritised Efficiency is active, until the end of the phase, subtract 1 from the attacking unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "hidden-accessways-delve-assault-shift-leagues-of-votann",
+          name: "HIDDEN ACCESSWAYS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "At the end of your opponent's Fight phase, this unit can be placed into Strategic Reserves.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "farseekers",
+      name: "Farseekers",
+      dp: 1,
+      forceDispositions: ["Reconnaissance"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "eye-of-the-hunt-leagues-of-votann",
+          name: "Eye of the Hunt",
+          phases: [],
+          text: "While the target is within 12\" of this unit, add 1 to friendly HERNKYN units' Hit rolls with ranged weapons.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "pan-spectral-lockons-upgrade-farseekers-leagues-of-votann",
+          name: "Pan-spectral Lockons (Upgrade)",
+          cost: 10,
+          detachmentId: "farseekers",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Pioneers"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "During your Shooting phase, until the end of the phase, you can use this ability:\n  - Select one enemy unit within 12\" of this unit visible to this model:\n    - That unit is Spotted.\n    - While the selected unit is Spotted, add 3\" to that unit's detection range.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "shroudwerke-talismans-upgrade-farseekers-leagues-of-votann",
+          name: "Shroudw\u00ebrke Talismans (Upgrade)",
+          cost: 15,
+          detachmentId: "farseekers",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Yaegirs"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Subtract 3\" from this unit's detection range.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "no-shot-wasted-farseekers-leagues-of-votann",
+          name: "No Shot Wasted",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Hernkyn"],
+          text: "When a friendly HERNKYN unit is selected to shoot, until the end of the phase, ranged weapons equipped by models in that unit gain [LETHAL HITS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "economy-of-motion-farseekers-leagues-of-votann",
+          name: "Economy of Motion",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Pioneers"],
+          text: "Each time an enemy unit ends a move, while the triggering unit is within 8\" of a friendly PIONEERS unit that is unengaged, this unit can make a Normal move of up to D3+3\".",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "scornful-analysis-farseekers-leagues-of-votann",
+          name: "Scornful Analysis",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Hernkyn"],
+          text: "At the start of your Shooting phase, until the end of the phase:\n  - Select one enemy unit visible to this model that is within 12\" of this unit (your Scornful Analysis Target). Each time a friendly unit makes an attack against it, friendly LEAGUES OF VOTANN units' weapons gain [IGNORES COVER].",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "hearthband",
+      name: "Hearthband",
+      dp: 3,
+      forceDispositions: ["Reconnaissance", "Priority Assets"],
+      tags: ["hearthband"],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "methodical-annihilation-leagues-of-votann",
+          name: "Methodical Annihilation",
+          phases: ["shooting", "fight"],
+          text: "If the target is the closest eligible target or while the target is within Engagement Range of the attacking unit:\n  - You can re-roll Wound rolls of 1 for attacks made by friendly LEAGUES OF VOTANN models.\n  - If the attacking unit has the EINHYR HEARTHGUARD, K\u00c2HL or \u00dbTHAR THE DESTINED keyword, improve friendly LEAGUES OF VOTANN models' Armour Penetration characteristic by 1.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "bastion-shield-hearthband-leagues-of-votann",
+          name: "Bastion Shield",
+          cost: 25,
+          detachmentId: "hearthband",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Leagues of Votann"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While making ranged attacks, until the end of the phase:\n  - You can: while this unit is not designated as Bastion Shield Yp Spent, spend 1 YP; this unit is designated as Bastion Shield Yp Spent until the end of the phase.\n  - While the attacking unit is within 12\" of this unit, unless this unit is designated as Bastion Shield Yp Spent and the attacking unit is within 18\" of this unit, worsen the Armour Penetration characteristic of the attacking unit's attacks by 1.\n  - While this unit is designated as Bastion Shield Yp Spent and the attacking unit is within 18\" of this unit, worsen the Armour Penetration characteristic of the attacking unit's attacks by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "quake-multigenerator-hearthband-leagues-of-votann",
+          name: "Quake Multigenerator",
+          cost: 15,
+          detachmentId: "hearthband",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["K\u00e2hl", "Leagues of Votann"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the start of your next turn:\n  - Select one enemy unit without the TITANIC keyword and that was hit by an attack made by the triggering unit during that shooting sequence:\n    - That unit is Suppressed.\n    - While this unit is Suppressed, subtract 1 from that unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "ironskein-hearthband-leagues-of-votann",
+          name: "Ironskein",
+          cost: 10,
+          detachmentId: "hearthband",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Leagues of Votann"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 2 to this model's Wounds characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "high-kahl-hearthband-leagues-of-votann",
+          name: "High K\u00e2hl",
+          cost: 30,
+          detachmentId: "hearthband",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["K\u00e2hl", "Leagues of Votann"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When a model in this unit is destroyed, while making melee attacks, unless that model has fought this phase, roll one D6. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "brekkeknots-hearthband-leagues-of-votann",
+          name: "BR\u00cbKKEKNOTS",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When an enemy unit targets this unit, until the end of the phase, this unit has a 4+ invulnerable save.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "sure-of-purpose-hearthband-leagues-of-votann",
+          name: "SURE OF PURPOSE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Leagues of Votann"],
+          text: "Until the end of the phase, add 3\" to this unit's Pile-in and Consolidation moves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "superior-craftsmanship-hearthband-leagues-of-votann",
+          name: "SUPERIOR CRAFTSMANSHIP",
+          cp: 2,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Leagues of Votann"],
+          text: "Against MONSTER or VEHICLE targets, until the end of the phase, add 1 to this unit's Damage characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "unyielding-aggression-hearthband-leagues-of-votann",
+          name: "UNYIELDING AGGRESSION",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Infantry", "Leagues of Votann"],
+          text: "Each time a friendly INFANTRY LEAGUES OF VOTANN unit Falls Back, until the end of the turn:\n  - That unit is eligible to shoot in a turn in which it Fell Back.\n  - That unit is eligible to declare a charge in a turn in which it Fell Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "materialisation-matrices-hearthband-leagues-of-votann",
+          name: "MATERIALISATION MATRICES",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Leagues of Votann"],
+          text: "At the start of the Reinforcements step:\n  - Until the end of the phase, this unit can be set up on the battlefield using the Deep Strike rules more than 6\" away from all enemy models.\n  - Until the end of the turn, this unit cannot declare a charge.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "fury-of-the-hearth-hearthband-leagues-of-votann",
+          name: "FURY OF THE HEARTH",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Einhyr Hearthguard"],
+          text: "Until the end of the phase:\n  - Improve the Strength characteristic of ranged weapons equipped by models in this unit by 1.\n  - Spend 1 YP.\n  - Ranged weapons equipped by models in this unit gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "hearthfyre-arsenal",
+      name: "Hearthfyre Arsenal",
+      dp: 2,
+      forceDispositions: ["Priority Assets"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "optimal-application-leagues-of-votann",
+          name: "Optimal Application",
+          phases: ["command", "shooting", "fight"],
+          text: "At the end of your Command phase, if you control one or more objectives, you gain 1 YP.\nDuring the Shooting phase:\n  - Spend 1 YP.\n  - You can re-roll Hit rolls of 1.",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "farstrydr-node-hearthfyre-arsenal-leagues-of-votann",
+          name: "F\u00e2rstrydr Node",
+          cost: 20,
+          detachmentId: "hearthfyre-arsenal",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Memnyr Strategist"], ["Br\u00f4khyr"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit gains the Deep Strike ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "calculated-tenacity-hearthfyre-arsenal-leagues-of-votann",
+          name: "Calculated Tenacity",
+          cost: 15,
+          detachmentId: "hearthfyre-arsenal",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Br\u00f4khyr"], ["Memnyr Strategist"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this model is leading a unit, add 1 to this unit's Objective Control characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "mantle-of-elders-hearthfyre-arsenal-leagues-of-votann",
+          name: "Mantle of Elders",
+          cost: 10,
+          detachmentId: "hearthfyre-arsenal",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Memnyr Strategist"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When this unit is selected to shoot, you can use this ability, while this unit is using Optimal Application:\n  - Roll one D6: on a 2+, you gain 1 YP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "graviton-vault-hearthfyre-arsenal-leagues-of-votann",
+          name: "Graviton Vault",
+          cost: 5,
+          detachmentId: "hearthfyre-arsenal",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Br\u00f4khyr"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "After this unit resolves its attacks, during your Shooting phase, during the Fight phase, until the start of your next turn:\n  - Select one enemy unit with the MONSTER or VEHICLE keyword that was hit by an attack made by the triggering unit during that shooting sequence:\n    - That unit is Suppressed.\n    - While this unit is Suppressed, subtract 1 from that unit's Hit rolls.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "unwavering-accuracy-hearthfyre-arsenal-leagues-of-votann",
+          name: "UNWAVERING ACCURACY",
+          cp: 2,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Br\u00f4khyr", "Thunderkyn"],
+          text: "Until the end of the phase:\n  - This unit ignores any modifiers to its Ballistic Skill and Armour Penetration characteristics.\n  - This unit ignores any modifiers to its Hit and Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "first-concern-hearthfyre-arsenal-leagues-of-votann",
+          name: "FIRST CONCERN",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "After a friendly ARKANYST EVALUATOR, BR\u00d4KHYR or IRONKIN STEELJACKS unit shoots, if this unit Remained Stationary this turn, that unit can make a Normal move.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "delayed-fire-rounds-hearthfyre-arsenal-leagues-of-votann",
+          name: "DELAYED-FIRE ROUNDS",
+          cp: 1,
+          type: "wargear",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "After a friendly ARKANYST EVALUATOR, BR\u00d4KHYR or IRONKIN STEELJACKS unit shoots, until the start of your next Shooting phase:\n  - Select one enemy unit without the MONSTER or VEHICLE keyword and that was hit by an attack made by the triggering unit during that shooting sequence:\n    - When the selected unit ends a Normal, Advance or Fall Back move, roll one D6 for each model in the selected unit: for each 1, that unit suffers 1 mortal wound, to a maximum of 6 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "wall-of-steel-hearthfyre-arsenal-leagues-of-votann",
+          name: "WALL OF STEEL",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["charge"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Ironkin Steeljacks"],
+          text: "Each time a friendly IRONKIN STEELJACKS unit ends a Charge move:\n  - You can:\n    - Spend 2 YP.\n    - That unit is YP-spent this use until the end of the phase.\n  - Select one enemy unit without the MONSTER or VEHICLE keyword and that is within Engagement Range of this unit. Roll one D6 for each model in this unit, rolling 2 additional D6 if this unit is YP-spent this use: for each 4+, that unit suffers 1 mortal wound, to a maximum of 6 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "preventative-purge-hearthfyre-arsenal-leagues-of-votann",
+          name: "PREVENTATIVE PURGE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Each time an enemy unit Falls Back, until the end of the phase:\n  - This unit is eligible to shoot as if it were your Shooting phase.\n  - This unit must target the triggering unit with ranged attacks.\n  - Subtract 1 from this unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "cogitated-need-hearthfyre-arsenal-leagues-of-votann",
+          name: "COGITATED NEED",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Ironkin Steeljacks"],
+          text: "At the end of your opponent's Movement phase, this unit can make a Normal move; it must end that move as close as possible to the closest objective marker.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "hearthguard-covenant",
+      name: "Hearthguard Covenant",
+      dp: 1,
+      forceDispositions: ["Priority Assets"],
+      tags: ["hearthband"],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "avatars-of-the-ancestors-leagues-of-votann",
+          name: "Avatars of the Ancestors",
+          phases: [],
+          text: "While making ranged attacks, while the target is within 9\" of the attacking unit, you can re-roll Wound rolls of 1 for attacks made by friendly units with the EINHYR CHAMPION, EINHYR HEARTHGUARD, K\u00c2HL or \u00dbTHAR THE DESTINED keyword.\nYou cannot select this Detachment together with another HEARTHGUARD Detachment.\nYou cannot select this Detachment together with another HEARTHGUARD Detachment.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "high-kahl-hearthguard-covenant-leagues-of-votann",
+          name: "High K\u00e2hl",
+          cost: 30,
+          detachmentId: "hearthguard-covenant",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["K\u00e2hl"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When a model in this unit is destroyed, until the end of the phase, during the Fight phase, unless this unit has fought this phase, roll one D6. On a 4+, leave that model on the battlefield; when its unit is selected to fight, it can fight. Remove it after this unit has fought or at the end of the phase, whichever comes first.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "ironskein-hearthguard-covenant-leagues-of-votann",
+          name: "Ironskein",
+          cost: 10,
+          detachmentId: "hearthguard-covenant",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["K\u00e2hl"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 2 to this model's Wounds characteristic.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      stratagems: [
+        {
+          id: "fury-of-the-hearth-hearthguard-covenant-leagues-of-votann",
+          name: "Fury of the Hearth",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase:\n  - Add 1 to the Strength characteristic of ranged weapons equipped by models in this unit.\n  - Spend 1 YP.\n  - Ranged weapons equipped by models in this unit gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "materialisation-matrices-hearthguard-covenant-leagues-of-votann",
+          name: "Materialisation Matrices",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Einhyr Hearthguard"],
+          text: "When a friendly EINHYR HEARTHGUARD unit is selected to make an Ingress move, while the triggering unit has the Deep Strike ability, until the end of the turn:\n  - That unit can be set up on the battlefield more than 6\" away from all enemy models.\n  - That unit cannot declare a charge.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "brekkeknots-hearthguard-covenant-leagues-of-votann",
+          name: "Br\u00ebkkeknots",
+          cp: 1,
+          type: null,
+          phases: ["shooting", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Einhyr Hearthguard"],
+          text: "When an enemy unit targets a friendly EINHYR HEARTHGUARD unit, until the end of the phase, this unit has a 4+ invulnerable save.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "mercenary-oathband",
+      name: "Mercenary Oathband",
+      dp: 2,
+      forceDispositions: ["Take and Hold"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "ruthless-reinvestment-leagues-of-votann",
+          name: "Ruthless Reinvestment",
+          phases: ["command"],
+          text: "Friendly LEAGUES OF VOTANN units lose the Hostile Acquisition (Prioritised Efficiency) ability and cannot gain it except from this ability.\nFriendly LEAGUES OF VOTANN units lose the Fortify Takeover (Prioritised Efficiency) ability and cannot gain it except from this ability.\nAt the start of the battle, friendly LEAGUES OF VOTANN units gain the Hostile Acquisition (Prioritised Efficiency) ability.\nAt the end of your Command phase, you can use this ability: while you have 3 or more yp pool, spend 3 YP; if friendly LEAGUES OF VOTANN units have exactly one of the Hostile Acquisition (Prioritised Efficiency) and Fortify Takeover (Prioritised Efficiency) abilities, friendly LEAGUES OF VOTANN units simultaneously lose that ability and gain the other.",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "mercenary-prospector-mercenary-oathband-leagues-of-votann",
+          name: "Mercenary Prospector",
+          cost: 20,
+          detachmentId: "mercenary-oathband",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["K\u00e2hl"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Each time an enemy unit is destroyed, you gain 2 YP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "metaphysical-brokerage-mercenary-oathband-leagues-of-votann",
+          name: "Metaphysical Brokerage",
+          cost: 20,
+          detachmentId: "mercenary-oathband",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Memnyr Strategist"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the end of your turn, while this model is on the battlefield, if you gained at most 2 YP this turn, you gain a number of YP equal to the difference between 3 and the YP you gained this turn.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "etacarn-sb9-targeting-implant-mercenary-oathband-leagues-of-votann",
+          name: "Etacarn SB9 Targeting Implant",
+          cost: 15,
+          detachmentId: "mercenary-oathband",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Leagues of Votann"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "You can re-roll Hit rolls of 1.\nWhen this unit is selected to shoot, you can use this ability or when this unit is selected to fight, you can use this ability, until the end of the phase:\n  - Spend 3 YP.\n  - This unit's weapons gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "asset-manipulator-mercenary-oathband-leagues-of-votann",
+          name: "Asset Manipulator",
+          cost: 25,
+          detachmentId: "mercenary-oathband",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Leagues of Votann"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the start of the Command phase, you can use this ability, until the end of the turn:\n  - Spend 3 YP.\n  - While an enemy unit is within 3\" of this model, subtract 1 from that unit's Objective Control characteristic.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "auxiliary-contract-mercenary-oathband-leagues-of-votann",
+          name: "AUXILIARY CONTRACT",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Leagues of Votann"],
+          text: "Until the end of the phase, this unit's weapons gain [PRECISION].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "optimal-expenditure-mercenary-oathband-leagues-of-votann",
+          name: "OPTIMAL EXPENDITURE",
+          cp: 1,
+          type: "wargear",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Infantry", "Leagues of Votann"],
+          text: "Until the end of the phase:\n  - You can:\n    - Spend 3 YP.\n    - This unit is designated as Optimal Expenditure Yp Spent until the end of the phase.\n  - While the attacking unit is not designated as Optimal Expenditure Yp Spent, you can re-roll Hit rolls of 1.\n  - While the attacking unit is not designated as Optimal Expenditure Yp Spent, you can re-roll Wound rolls of 1.\n  - While the attacking unit is designated as Optimal Expenditure Yp Spent, you can re-roll Hit rolls of 1.\n  - While the attacking unit is designated as Optimal Expenditure Yp Spent, you can re-roll Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "grand-artifice-mercenary-oathband-leagues-of-votann",
+          name: "GRAND ARTIFICE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Leagues of Votann"],
+          text: "Each time a friendly LEAGUES OF VOTANN unit Falls Back, until the end of the turn:\n  - That unit is eligible to shoot in a turn in which it Fell Back.\n  - That unit is eligible to declare a charge in a turn in which it Fell Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "privateer-arsenal-mercenary-oathband-leagues-of-votann",
+          name: "PRIVATEER ARSENAL",
+          cp: 1,
+          type: "wargear",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Infantry", "Leagues of Votann"],
+          text: "Until the end of the phase:\n  - You can:\n    - Spend 3 YP.\n    - This unit is designated as Privateer Arsenal Yp Spent until the end of the phase.\n  - While the attacking unit is not designated as Privateer Arsenal Yp Spent, you can re-roll Hit rolls of 1.\n  - While the attacking unit is not designated as Privateer Arsenal Yp Spent, you can re-roll Wound rolls of 1.\n  - While the attacking unit is designated as Privateer Arsenal Yp Spent, you can re-roll Hit rolls.\n  - While the attacking unit is designated as Privateer Arsenal Yp Spent, you can re-roll Wound rolls of 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "new-horizons-mercenary-oathband-leagues-of-votann",
+          name: "NEW HORIZONS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "At the end of your opponent's Fight phase, while the first target is wholly within 6\" of the second target, until the end of the phase, the first target is eligible to embark into the second target.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "mobile-exploitation-mercenary-oathband-leagues-of-votann",
+          name: "MOBILE EXPLOITATION",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "At the end of your opponent's Fight phase:\n  - The first target can be placed into Strategic Reserves.\n  - The second target can be placed into Strategic Reserves.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "needgaard-oathband",
+      name: "Needga\u00e2rd Oathband",
+      dp: 2,
+      forceDispositions: ["Purge the Foe"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "martial-leverage-leagues-of-votann",
+          name: "Martial Leverage",
+          phases: [],
+          text: "Each time an enemy unit is destroyed, you gain 1 YP.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "oathbound-speculator-needgaard-oathband-leagues-of-votann",
+          name: "Oathbound Speculator",
+          cost: 30,
+          detachmentId: "needgaard-oathband",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Leagues of Votann"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "You can re-roll Wound rolls of 1.\nWhen this unit is selected to shoot, you can use this ability or when this unit is selected to fight, you can use this ability, until the end of the phase:\n  - Spend 3 YP.\n  - Add 1 to this unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dead-reckoning-needgaard-oathband-leagues-of-votann",
+          name: "Dead Reckoning",
+          cost: 10,
+          detachmentId: "needgaard-oathband",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Leagues of Votann"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the end of the turn, you can use this ability, while this model is on the battlefield, unless you spent YP this turn, you gain 1 YP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "iron-ambassador-needgaard-oathband-leagues-of-votann",
+          name: "Iron Ambassador",
+          cost: 5,
+          detachmentId: "needgaard-oathband",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: ["autoch-pattern-combi-bolter"],
+          requiredAbilities: [],
+          keywordGroups: [["Leagues of Votann"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When this unit is selected to shoot, you can use this ability, once per battle per model, until the end of the phase:\n  - Spend up to 3 YP.\n  - Add the amount you spent to the Damage characteristic of ranged weapons equipped by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "ancestral-crest-needgaard-oathband-leagues-of-votann",
+          name: "Ancestral Crest",
+          cost: 15,
+          detachmentId: "needgaard-oathband",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Leagues of Votann"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When you target this unit with the Command Re Roll Stratagem, you can use this ability, once per turn per model:\n  - Spend 1 YP.\n  - Reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "void-hardened-needgaard-oathband-leagues-of-votann",
+          name: "VOID HARDENED",
+          cp: 1,
+          type: "wargear",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Leagues of Votann"],
+          text: "When an enemy unit targets this unit, while the Fortify Takeover ability of Prioritised Efficiency is active, until the attacking unit finishes resolving its attacks, worsen the Armour Penetration characteristic of the attacking unit's attacks by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "honour-of-the-hold-needgaard-oathband-leagues-of-votann",
+          name: "HONOUR OF THE HOLD",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Leagues of Votann"],
+          text: "Until the end of the phase:\n  - You can:\n    - Spend 3 YP.\n    - This unit is designated as Honour of the Hold Yp Spent until the end of the phase.\n  - Select one enemy unit that is within Engagement Range of this unit (your Honour of the Hold Target). Until the end of the phase, each time a friendly unit makes an attack against it:\n    - While making melee attacks, while the attacking unit is not designated as Honour of the Hold Yp Spent, improve the Armour Penetration characteristic of that attack by 1 if it is made by this unit.\n    - While making melee attacks, while the attacking unit is designated as Honour of the Hold Yp Spent, improve the Armour Penetration characteristic of that attack by 2 if it is made by this unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "ordered-retreat-needgaard-oathband-leagues-of-votann",
+          name: "ORDERED RETREAT",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Leagues of Votann"],
+          text: "Each time a friendly LEAGUES OF VOTANN unit Falls Back, until the end of the turn:\n  - That unit is eligible to shoot in a turn in which it Fell Back.\n  - That unit is eligible to declare a charge in a turn in which it Fell Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "ancestral-sentence-needgaard-oathband-leagues-of-votann",
+          name: "ANCESTRAL SENTENCE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Leagues of Votann"],
+          text: "Until the end of the phase:\n  - You can:\n    - Spend 3 YP.\n    - This unit is YP-spent this use until the end of the phase.\n  - While this unit is not YP-spent this use, ranged weapons equipped by models in this unit gain [SUSTAINED HITS 1].\n  - While this unit is YP-spent this use, ranged weapons equipped by models in this unit gain [SUSTAINED HITS 2].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "huntrs-mark-needgaard-oathband-leagues-of-votann",
+          name: "HUNTR\u2019S MARK",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Leagues of Votann"],
+          text: "Until the end of the phase:\n  - You can re-roll Hit rolls of 1.\n  - You can re-roll Wound rolls of 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "reactive-reprisal-needgaard-oathband-leagues-of-votann",
+          name: "REACTIVE REPRISAL",
+          cp: 2,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Leagues of Votann"],
+          text: "After an enemy unit shoots, while the Fortify Takeover ability of Prioritised Efficiency is active, until the end of the phase:\n  - If this unit is eligible to shoot, this unit is eligible to shoot as if it were your Shooting phase.\n  - If this unit is eligible to shoot, this unit must target the triggering unit with ranged weapons.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "persecution-prospect",
+      name: "Persecution Prospect",
+      dp: 2,
+      forceDispositions: ["Disruption"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "assailed-from-every-angle-leagues-of-votann",
+          name: "Assailed From Every Angle",
+          phases: ["command", "movement", "shooting"],
+          text: "When this unit is selected to shoot during the Shooting phase, until the end of the battle round:\n  - Select one enemy unit (excluding MONSTER or VEHICLE units). This unit must target that unit with ranged attacks.\n  - If the target was hit by an attack this phase:\n    - While the target is Assailed:\n      - Subtract 2\" from the target's Move characteristic.\n      - Subtract 2 from the target's Charge rolls.\n    - The target gains the assailed keyword.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      enhancements: [
+        {
+          id: "eye-for-weakness-persecution-prospect-leagues-of-votann",
+          name: "Eye for Weakness",
+          cost: 25,
+          detachmentId: "persecution-prospect",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Leagues of Votann"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this unit is Assailed, add 1 to this unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "writ-of-acquisition-persecution-prospect-leagues-of-votann",
+          name: "Writ of Acquisition",
+          cost: 10,
+          detachmentId: "persecution-prospect",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Leagues of Votann"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "After this unit resolves its attacks, during your Shooting phase, you gain 1 YP for each assailed enemy unit hit by those attacks (to a maximum of 3).",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "surgical-saboteur-persecution-prospect-leagues-of-votann",
+          name: "Surgical Saboteur",
+          cost: 10,
+          detachmentId: "persecution-prospect",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Leagues of Votann"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the start of your next Shooting phase:\n  - Select one enemy unit with the MONSTER or VEHICLE keyword that was hit by an attack made by the triggering unit during that shooting sequence. That unit is Pinned.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "nomad-strategist-persecution-prospect-leagues-of-votann",
+          name: "Nomad Strategist",
+          cost: 20,
+          detachmentId: "persecution-prospect",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Leagues of Votann"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "adaptable-avarice-persecution-prospect-leagues-of-votann",
+          name: "ADAPTABLE AVARICE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Character", "Leagues of Votann"],
+          text: "At the start of each phase, you can use this ability, while the Fortify Takeover ability of Prioritised Efficiency is active, until the start of your next turn:\n  - Spend any number of YP.\n  - While you have at most 6 yp pool, if friendly units have exactly one of the Hostile Acquisition (Prioritised Efficiency) and Fortify Takeover (Prioritised Efficiency) abilities, friendly units simultaneously lose that ability and gain the other.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "frontier-momentum-persecution-prospect-leagues-of-votann",
+          name: "FRONTIER MOMENTUM",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Hernkyn"],
+          text: "When this unit starts an Advance move, until the end of the phase, this unit does not make an Advance roll; add 6\" to its Move characteristic instead.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "exposed-flaws-persecution-prospect-leagues-of-votann",
+          name: "EXPOSED FLAWS",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Hernkyn"],
+          text: "Until the end of the phase:\n  - You can:\n    - Spend 2 YP.\n    - This unit is designated as Exposed Flaws Yp Spent until the end of the phase.\n  - While the attacking unit is designated as Exposed Flaws Yp Spent or while that unit is Assailed, you can re-roll Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "ranger-tactics-persecution-prospect-leagues-of-votann",
+          name: "RANGER TACTICS",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Leagues of Votann"],
+          text: "While that unit is Assailed or if this unit has the HERNKYN keyword, until the end of the phase, you can re-roll Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "claimstaker-reflex-persecution-prospect-leagues-of-votann",
+          name: "CLAIMSTAKER REFLEX",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Leagues of Votann"],
+          text: "Each time an enemy unit ends a Normal, Advance or Fall Back move, until the end of the phase:\n  - You can:\n    - Spend 2 YP.\n    - This unit is YP-spent this use until the end of the phase.\n  - While this unit is not YP-spent this use, this unit can make a Normal move of up to D6\".\n  - While this unit is YP-spent this use, this unit can make a Normal move of up to 6\".\n  - This unit cannot embark.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dispersed-formation-persecution-prospect-leagues-of-votann",
+          name: "DISPERSED FORMATION",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Leagues of Votann"],
+          text: "Until the end of the phase:\n  - When an enemy unit targets this unit, this unit gains the Stealth ability.\n  - When an enemy unit selects its targets, this unit has the Benefit of Cover.",
+          generated: true,
+          quality: null
+        }
+      ]
+    }
+  ]
+});

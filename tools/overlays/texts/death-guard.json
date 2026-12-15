@@ -1,0 +1,61 @@
+{
+  "hinweis": "Eigene englische Regeltexte für Regeln ohne Text im Datensatz. 'text' ausfüllen und im Ordner tools/ 'npm run build-data' ausführen. Ausgefüllte Einträge haben Vorrang vor generierten Beschreibungen; ein Eintrag mit 'text' kann auch eine ungenaue generierte Beschreibung ersetzen, dazu den Eintrag mit dem Schlüssel (z. B. \"stratagem:<id>\") von Hand hinzufügen. Leere Einträge werden bei jedem Lauf neu erzeugt.",
+  "entries": {
+    "enhancement:final-ingredient-champions-of-contagion-death-guard": {
+      "name": "Final Ingredient",
+      "where": [
+        "Detachment Champions of Contagion"
+      ],
+      "text": ""
+    },
+    "enhancement:lord-of-the-walking-pox-shamblerot-vectorium-death-guard": {
+      "name": "Lord of the Walking Pox",
+      "where": [
+        "Detachment Shamblerot Vectorium"
+      ],
+      "text": ""
+    },
+    "stratagem:blighted-land-mortarions-hammer-death-guard": {
+      "name": "BLIGHTED LAND",
+      "where": [
+        "Detachment Mortarion’s Hammer"
+      ],
+      "text": ""
+    },
+    "stratagem:grip-of-the-walking-pox-shamblerot-vectorium-death-guard": {
+      "name": "GRIP OF THE WALKING POX",
+      "where": [
+        "Detachment Shamblerot Vectorium"
+      ],
+      "text": ""
+    },
+    "stratagem:leechspore-eruption-virulent-vectorium-death-guard": {
+      "name": "LEECHSPORE ERUPTION",
+      "where": [
+        "Detachment Virulent Vectorium"
+      ],
+      "text": ""
+    },
+    "stratagem:mobile-vector-champions-of-contagion-death-guard": {
+      "name": "MOBILE VECTOR",
+      "where": [
+        "Detachment Champions of Contagion"
+      ],
+      "text": ""
+    },
+    "stratagem:putrid-detonation-virulent-vectorium-death-guard": {
+      "name": "PUTRID DETONATION",
+      "where": [
+        "Detachment Virulent Vectorium"
+      ],
+      "text": ""
+    },
+    "stratagem:shambling-wall-shamblerot-vectorium-death-guard": {
+      "name": "SHAMBLING WALL",
+      "where": [
+        "Detachment Shamblerot Vectorium"
+      ],
+      "text": ""
+    }
+  }
+}

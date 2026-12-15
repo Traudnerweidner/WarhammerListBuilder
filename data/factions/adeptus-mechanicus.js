@@ -1,1 +1,9516 @@
-FACTION_LIBRARY.register({"id":"adeptus-mechanicus","name":"Adeptus Mechanicus","parentId":null,"keywords":["Imperium","Adeptus Mechanicus"],"alliance":"Imperium","armyRules":[{"id":"doctrina-imperatives-adeptus-mechanicus","name":"Doctrina Imperatives","text":"","sections":[],"phases":[]}],"keywordLimits":[],"choiceGroups":[],"units":[{"id":"archaeopter-fusilave","name":"Archaeopter Fusilave","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Aircraft","Fly","Imperium","Skitarii","Archaeopter Fusilave"],"factionKeywords":["Adeptus Mechanicus"],"owned":["Vehicle","Aircraft","Fly","Imperium","Skitarii","Archaeopter Fusilave","Adeptus Mechanicus"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,160,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["bomb-rack-adeptus-mechanicus","deadly-demise","chaff-launcher-adeptus-mechanicus","command-uplink-adeptus-mechanicus","doctrina-imperatives-adeptus-mechanicus"],"profiles":[{"name":"Archaeopter Fusilave","stats":{"M":"-","T":"9","SV":"3+","W":"10","LD":"7+","OC":"-","INV":"-"},"notes":""}],"base":"170 x 109mm","weapons":[{"id":"armoured-hull","name":"Armoured hull","type":"melee","profiles":[{"name":"Armoured hull","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"cognis-heavy-stubber-array","name":"Cognis heavy stubber array","type":"ranged","profiles":[{"name":"Cognis heavy stubber array","range":"36\"","a":"9","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Rapid Fire 9","Sustained Hits 1","Twin-linked"]}]}],"abilities":[{"id":"bomb-rack-adeptus-mechanicus","name":"Bomb Rack","label":"Bomb Rack","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"chaff-launcher-adeptus-mechanicus","name":"Chaff Launcher","label":"Chaff Launcher","kind":"unit","wargear":"chaff-launcher","phases":[],"text":""},{"id":"command-uplink-adeptus-mechanicus","name":"Command Uplink","label":"Command Uplink","kind":"unit","wargear":"command-uplink","phases":["command"],"text":""},{"id":"doctrina-imperatives-adeptus-mechanicus","name":"Doctrina Imperatives","label":"Doctrina Imperatives","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Archaeopter Fusilave","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-hull":"Armoured hull","cognis-heavy-stubber-array":"Cognis heavy stubber array","command-uplink":"Command uplink","chaff-launcher":"Chaff launcher"},"loadout":{"rows":[{"name":"Archaeopter Fusilave","label":"Archaeopter Fusilave","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-hull",1],["cognis-heavy-stubber-array",1]]]},{"picks":1,"repeats":false,"choices":[[["chaff-launcher",1]],[["command-uplink",1]]]}],"alternate":[],"template":[["armoured-hull",1],["cognis-heavy-stubber-array",1],["command-uplink",1]],"bare":0,"caps":[["armoured-hull",1],["chaff-launcher",1],["cognis-heavy-stubber-array",1],["command-uplink",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"archaeopter-stratoraptor","name":"Archaeopter Stratoraptor","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Aircraft","Fly","Imperium","Skitarii","Archaeopter Stratoraptor"],"factionKeywords":["Adeptus Mechanicus"],"owned":["Vehicle","Aircraft","Fly","Imperium","Skitarii","Archaeopter Stratoraptor","Adeptus Mechanicus"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,185,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["chaff-launcher-adeptus-mechanicus","command-uplink-adeptus-mechanicus","deadly-demise","strafing-run-adeptus-mechanicus","doctrina-imperatives-adeptus-mechanicus"],"profiles":[{"name":"Archaeopter Stratoraptor","stats":{"M":"-","T":"9","SV":"3+","W":"10","LD":"7+","OC":"-","INV":"-"},"notes":""}],"base":"170 x 109mm","weapons":[{"id":"armoured-hull","name":"Armoured hull","type":"melee","profiles":[{"name":"Armoured hull","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"cognis-heavy-stubber","name":"Cognis heavy stubber","type":"ranged","profiles":[{"name":"Cognis heavy stubber","range":"36\"","a":"3","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Rapid Fire 3","Sustained Hits 1"]}]},{"id":"heavy-phosphor-blaster","name":"Heavy phosphor blaster","type":"ranged","profiles":[{"name":"Heavy phosphor blaster","range":"36\"","a":"3","skill":"4+","s":"6","ap":"-1","d":"2","abilities":["Ignores Cover"]}]},{"id":"twin-cognis-lascannon","name":"Twin cognis lascannon","type":"ranged","profiles":[{"name":"Twin cognis lascannon","range":"48\"","a":"1","skill":"4+","s":"12","ap":"-3","d":"D6+1","abilities":["Sustained Hits 1","Twin-linked"]}]}],"abilities":[{"id":"chaff-launcher-adeptus-mechanicus","name":"Chaff Launcher","label":"Chaff Launcher","kind":"unit","wargear":"chaff-launcher","phases":[],"text":""},{"id":"command-uplink-adeptus-mechanicus","name":"Command Uplink","label":"Command Uplink","kind":"unit","wargear":"command-uplink","phases":["command"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"strafing-run-adeptus-mechanicus","name":"Strafing Run","label":"Strafing Run","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"doctrina-imperatives-adeptus-mechanicus","name":"Doctrina Imperatives","label":"Doctrina Imperatives","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Archaeopter Stratoraptor","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-hull":"Armoured hull","cognis-heavy-stubber":"Cognis heavy stubber","heavy-phosphor-blaster":"Heavy phosphor blaster","twin-cognis-lascannon":"Twin cognis lascannon","command-uplink":"Command uplink","chaff-launcher":"Chaff launcher"},"loadout":{"rows":[{"name":"Archaeopter Stratoraptor","label":"Archaeopter Stratoraptor","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-hull",1],["cognis-heavy-stubber",2],["heavy-phosphor-blaster",2],["twin-cognis-lascannon",1]]]},{"picks":1,"repeats":false,"choices":[[["chaff-launcher",1]],[["command-uplink",1]]]}],"alternate":[],"template":[["armoured-hull",1],["cognis-heavy-stubber",2],["command-uplink",1],["heavy-phosphor-blaster",2],["twin-cognis-lascannon",1]],"bare":0,"caps":[["armoured-hull",1],["chaff-launcher",1],["command-uplink",1],["twin-cognis-lascannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"archaeopter-transvector","name":"Archaeopter Transvector","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Transport","Fly","Imperium","Skitarii","Archaeopter Transvector"],"factionKeywords":["Adeptus Mechanicus"],"owned":["Vehicle","Transport","Fly","Imperium","Skitarii","Archaeopter Transvector","Adeptus Mechanicus"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,145,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["aerial-deployment-adeptus-mechanicus","deep-strike","deadly-demise","hover","chaff-launcher-adeptus-mechanicus","command-uplink-adeptus-mechanicus","doctrina-imperatives-adeptus-mechanicus"],"profiles":[{"name":"Archaeopter Transvector","stats":{"M":"14\"","T":"9","SV":"3+","W":"10","LD":"7+","OC":"0","INV":"-"},"notes":""}],"base":"170 x 109mm","weapons":[{"id":"armoured-hull","name":"Armoured hull","type":"melee","profiles":[{"name":"Armoured hull","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"cognis-heavy-stubber-array","name":"Cognis heavy stubber array","type":"ranged","profiles":[{"name":"Cognis heavy stubber array","range":"36\"","a":"9","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Rapid Fire 9","Sustained Hits 1","Twin-linked"]}]}],"abilities":[{"id":"aerial-deployment-adeptus-mechanicus","name":"Aerial Deployment","label":"Aerial Deployment","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"hover","name":"Hover","label":"Hover","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"chaff-launcher-adeptus-mechanicus","name":"Chaff Launcher","label":"Chaff Launcher","kind":"unit","wargear":"chaff-launcher","phases":[],"text":""},{"id":"command-uplink-adeptus-mechanicus","name":"Command Uplink","label":"Command Uplink","kind":"unit","wargear":"command-uplink","phases":["command"],"text":""},{"id":"doctrina-imperatives-adeptus-mechanicus","name":"Doctrina Imperatives","label":"Doctrina Imperatives","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":{"capacity":11,"excluded":["Jump Pack"]},"rows":[{"name":"Archaeopter Transvector","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-hull":"Armoured hull","cognis-heavy-stubber-array":"Cognis heavy stubber array","command-uplink":"Command uplink","chaff-launcher":"Chaff launcher"},"loadout":{"rows":[{"name":"Archaeopter Transvector","label":"Archaeopter Transvector","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-hull",1],["cognis-heavy-stubber-array",1]]]},{"picks":1,"repeats":false,"choices":[[["chaff-launcher",1]],[["command-uplink",1]]]}],"alternate":[],"template":[["armoured-hull",1],["cognis-heavy-stubber-array",1],["command-uplink",1]],"bare":0,"caps":[["armoured-hull",1],["chaff-launcher",1],["cognis-heavy-stubber-array",1],["command-uplink",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"belisarius-cawl","name":"Belisarius Cawl","role":"epic-hero","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Character","Epic Hero","Imperium","Tech-Priest","Cult Mechanicus","Belisarius Cawl","Mobile"],"factionKeywords":["Adeptus Mechanicus"],"owned":["Monster","Character","Epic Hero","Imperium","Tech-Priest","Cult Mechanicus","Belisarius Cawl","Mobile","Adeptus Mechanicus"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,220,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["canticles-of-the-omnissiah-adeptus-mechanicus","mechanicus-bodyguard-adeptus-mechanicus","self-repair-mechanisms-adeptus-mechanicus","supreme-commander-adeptus-mechanicus","doctrina-imperatives-adeptus-mechanicus"],"profiles":[{"name":"Belisarius Cawl","stats":{"M":"8\"","T":"8","SV":"2+","W":"10","LD":"6+","OC":"3","INV":"4+"},"notes":""}],"base":"105 x 70mm","weapons":[{"id":"arc-scourge","name":"Arc scourge","type":"melee","profiles":[{"name":"Arc scourge","range":"Melee","a":"4","skill":"2+","s":"5","ap":"-1","d":"1","abilities":["Anti-Vehicle 4+","Devastating Wounds","Extra Attacks"]}]},{"id":"cawls-omnissian-axe","name":"Cawl\u2019s Omnissian axe","type":"melee","profiles":[{"name":"Cawl\u2019s Omnissian axe","range":"Melee","a":"4","skill":"2+","s":"8","ap":"-2","d":"2","abilities":[]}]},{"id":"mechadendrite-hive","name":"Mechadendrite hive","type":"melee","profiles":[{"name":"Mechadendrite hive","range":"Melee","a":"2D6","skill":"3+","s":"4","ap":"0","d":"1","abilities":["Extra Attacks"]}]},{"id":"solar-atomiser","name":"Solar atomiser","type":"ranged","profiles":[{"name":"Solar atomiser","range":"18\"","a":"3","skill":"2+","s":"14","ap":"-4","d":"D6","abilities":["Melta 3"]}]}],"abilities":[{"id":"canticles-of-the-omnissiah-adeptus-mechanicus","name":"Canticles of the Omnissiah","label":"Canticles of the Omnissiah","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"mechanicus-bodyguard-adeptus-mechanicus","name":"Mechanicus Bodyguard","label":"Mechanicus Bodyguard","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"self-repair-mechanisms-adeptus-mechanicus","name":"Self-repair Mechanisms","label":"Self-repair Mechanisms","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"supreme-commander-adeptus-mechanicus","name":"Supreme Commander","label":"Supreme Commander","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"doctrina-imperatives-adeptus-mechanicus","name":"Doctrina Imperatives","label":"Doctrina Imperatives","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Belisarius Cawl","min":1,"max":1,"leader":false,"supreme":true,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"arc-scourge":"Arc scourge","cawls-omnissian-axe":"Cawl\u2019s Omnissian axe","mechadendrite-hive":"Mechadendrite hive","solar-atomiser":"Solar atomiser"},"loadout":{"rows":[{"name":"Belisarius Cawl","label":"Belisarius Cawl","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["arc-scourge",1],["cawls-omnissian-axe",1],["mechadendrite-hive",1],["solar-atomiser",1]]]}],"alternate":[],"template":[["arc-scourge",1],["cawls-omnissian-axe",1],["mechadendrite-hive",1],["solar-atomiser",1]],"bare":0,"caps":[["arc-scourge",1],["cawls-omnissian-axe",1],["mechadendrite-hive",1],["solar-atomiser",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"corpuscarii-electro-priests","name":"Corpuscarii Electro-Priests","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Imperium","Cult Mechanicus","Electro-Priests","Corpuscarii","Corpuscarii Electro-Priests"],"factionKeywords":["Adeptus Mechanicus"],"owned":["Infantry","Imperium","Cult Mechanicus","Electro-Priests","Corpuscarii","Corpuscarii Electro-Priests","Adeptus Mechanicus"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,60,null,null],[6,10,120,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["electro-shock-adeptus-mechanicus","feel-no-pain","doctrina-imperatives-adeptus-mechanicus"],"profiles":[{"name":"Corpuscarii Electro-Priests","stats":{"M":"6\"","T":"3","SV":"7+","W":"1","LD":"7+","OC":"1","INV":"5+"},"notes":""}],"base":"32mm","weapons":[{"id":"electrostatic-gauntlets","name":"Electrostatic gauntlets","type":"ranged","profiles":[{"name":"Ranged","range":"12\"","a":"3","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Pistol","Sustained Hits 2"]},{"name":"Melee","range":"Melee","a":"3","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Sustained Hits 2"]}]}],"abilities":[{"id":"electro-shock-adeptus-mechanicus","name":"Electro-shock","label":"Electro-shock","kind":"unit","wargear":null,"phases":["movement","shooting","charge"],"text":""},{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 5+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"doctrina-imperatives-adeptus-mechanicus","name":"Doctrina Imperatives","label":"Doctrina Imperatives","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Corpuscarii Electro-Priest","min":5,"max":10,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"electrostatic-gauntlets":"Electrostatic gauntlets"},"loadout":{"rows":[{"name":"Corpuscarii Electro-Priest","label":"Corpuscarii Electro-Priest","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["electrostatic-gauntlets",1]]]}],"alternate":[],"template":[["electrostatic-gauntlets",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[7],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[8],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[9],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[10],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"cybernetica-datasmith","name":"Cybernetica Datasmith","role":"character","attachmentRole":"support","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Character","Imperium","Legio Cybernetica","Tech-Priest","Cybernetica Datasmith","Vehicle"],"factionKeywords":["Adeptus Mechanicus"],"owned":["Character","Imperium","Legio Cybernetica","Tech-Priest","Cybernetica Datasmith","Vehicle","Adeptus Mechanicus"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,20,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["battle-protocols-adeptus-mechanicus","data-severed-adeptus-mechanicus","support","doctrina-imperatives-adeptus-mechanicus"],"profiles":[{"name":"Cybernetica Datasmith","stats":{"M":"6\"","T":"4","SV":"2+","W":"3","LD":"7+","OC":"1","INV":"5+"},"notes":""}],"base":"32mm","weapons":[{"id":"mechanicus-pistol","name":"Mechanicus pistol","type":"ranged","profiles":[{"name":"Mechanicus pistol","range":"12\"","a":"1","skill":"3+","s":"6","ap":"-1","d":"1","abilities":["Devastating Wounds","Pistol"]}]},{"id":"power-fist","name":"Power fist","type":"melee","profiles":[{"name":"Power fist","range":"Melee","a":"2","skill":"3+","s":"8","ap":"-2","d":"2","abilities":[]}]}],"abilities":[{"id":"battle-protocols-adeptus-mechanicus","name":"Battle Protocols","label":"Battle Protocols","kind":"unit","wargear":null,"phases":["command","shooting","fight"],"text":""},{"id":"data-severed-adeptus-mechanicus","name":"Data-severed","label":"Data-severed","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"support","name":"Support","label":"Support","kind":"core","wargear":null,"phases":[],"text":""},{"id":"doctrina-imperatives-adeptus-mechanicus","name":"Doctrina Imperatives","label":"Doctrina Imperatives","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Cybernetica Datasmith","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"mechanicus-pistol":"Mechanicus pistol","power-fist":"Power fist"},"loadout":{"rows":[{"name":"Cybernetica Datasmith","label":"Cybernetica Datasmith","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["mechanicus-pistol",1],["power-fist",1]]]}],"alternate":[],"template":[["mechanicus-pistol",1],["power-fist",1]],"bare":0,"caps":[["mechanicus-pistol",1],["power-fist",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["kastelan-robots"],"groups":[]}},{"id":"fulgurite-electro-priests","name":"Fulgurite Electro-Priests","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Imperium","Cult Mechanicus","Electro-Priests","Fulgurite","Fulgurite Electro-Priests"],"factionKeywords":["Adeptus Mechanicus"],"owned":["Infantry","Imperium","Cult Mechanicus","Electro-Priests","Fulgurite","Fulgurite Electro-Priests","Adeptus Mechanicus"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,65,null,null],[6,10,130,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["electro-infusion-adeptus-mechanicus","feel-no-pain","doctrina-imperatives-adeptus-mechanicus"],"profiles":[{"name":"Fulgurite Electro-Priests","stats":{"M":"6\"","T":"3","SV":"7+","W":"1","LD":"7+","OC":"1","INV":"5+"},"notes":""}],"base":"32mm","weapons":[{"id":"electroleech-stave","name":"Electroleech stave","type":"melee","profiles":[{"name":"Electroleech stave","range":"Melee","a":"2","skill":"3+","s":"6","ap":"-1","d":"2","abilities":["Devastating Wounds"]}]}],"abilities":[{"id":"electro-infusion-adeptus-mechanicus","name":"Electro-infusion","label":"Electro-infusion","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 5+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"doctrina-imperatives-adeptus-mechanicus","name":"Doctrina Imperatives","label":"Doctrina Imperatives","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Fulgurite Electro-Priest","min":5,"max":10,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"electroleech-stave":"Electroleech stave"},"loadout":{"rows":[{"name":"Fulgurite Electro-Priest","label":"Fulgurite Electro-Priest","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["electroleech-stave",1]]]}],"alternate":[],"template":[["electroleech-stave",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[7],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[8],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[9],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[10],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"hastarii-exterminators","name":"Hastarii Exterminators","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Imperium","Skitarii","Hastarii","Exterminators","Hastarii Exterminators"],"factionKeywords":["Adeptus Mechanicus"],"owned":["Infantry","Imperium","Skitarii","Hastarii","Exterminators","Hastarii Exterminators","Adeptus Mechanicus"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,100,1,2],[5,null,115,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["broad-spectrum-targeting-augurs-adeptus-mechanicus","doctrina-imperatives-adeptus-mechanicus"],"profiles":[{"name":"Hastarii Exterminator","stats":{"M":"5\"","T":"4","SV":"3+","W":"2","LD":"7+","OC":"1","INV":"5+"},"notes":""}],"base":"32mm","weapons":[{"id":"hastarii-arc-blaster","name":"Hastarii arc blaster","type":"ranged","profiles":[{"name":"Hastarii arc blaster","range":"18\"","a":"1","skill":"4+","s":"6","ap":"-1","d":"2","abilities":["Anti-Vehicle 4+","Devastating Wounds"]}]},{"id":"eradication-caster","name":"Eradication caster","type":"ranged","profiles":[{"name":"dissipated","range":"30\"","a":"2","skill":"4+","s":"5","ap":"-1","d":"2","abilities":["Anti-Infantry 4+"]},{"name":"focused","range":"15\"","a":"2","skill":"4+","s":"5","ap":"-2","d":"2","abilities":["Anti-Infantry 4+"]}]},{"id":"power-weapon-hastarii-exterminators","name":"Power weapon","type":"melee","profiles":[{"name":"Power weapon","range":"Melee","a":"2","skill":"4+","s":"5","ap":"-2","d":"1","abilities":[]}]},{"id":"close-combat-weapon-hastarii-exterminators","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"1","skill":"4+","s":"4","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"broad-spectrum-targeting-augurs-adeptus-mechanicus","name":"Broad\u2011spectrum Targeting Augurs","label":"Broad\u2011spectrum Targeting Augurs","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"doctrina-imperatives-adeptus-mechanicus","name":"Doctrina Imperatives","label":"Doctrina Imperatives","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Hastarii Exterminator Alpha","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Hastarii Exterminator","min":4,"max":4,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"hastarii-arc-blaster":"Hastarii arc blaster","eradication-caster":"Eradication caster","power-weapon-hastarii-exterminators":"Power weapon","close-combat-weapon-hastarii-exterminators":"Close combat weapon"},"loadout":{"rows":[{"name":"Hastarii Exterminator Alpha","label":"Hastarii Exterminator Alpha","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["eradication-caster",1],["hastarii-arc-blaster",1],["power-weapon-hastarii-exterminators",1]]]}],"alternate":[],"template":[["eradication-caster",1],["hastarii-arc-blaster",1],["power-weapon-hastarii-exterminators",1]],"bare":0,"caps":[["eradication-caster",1],["hastarii-arc-blaster",1],["power-weapon-hastarii-exterminators",1]],"individual":false},{"name":"Hastarii Exterminator","label":"Hastarii Exterminator","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-hastarii-exterminators",1],["eradication-caster",1],["hastarii-arc-blaster",1]]]}],"alternate":[],"template":[["close-combat-weapon-hastarii-exterminators",1],["eradication-caster",1],["hastarii-arc-blaster",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"hastarii-fusiliers","name":"Hastarii Fusiliers","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Imperium","Skitarii","Hastarii","Fusiliers","Hastarii Fusiliers"],"factionKeywords":["Adeptus Mechanicus"],"owned":["Infantry","Imperium","Skitarii","Hastarii","Fusiliers","Hastarii Fusiliers","Adeptus Mechanicus"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,105,1,2],[5,null,120,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["monocular-targeting-helms-adeptus-mechanicus","doctrina-imperatives-adeptus-mechanicus"],"profiles":[{"name":"Hastarii Fusilier","stats":{"M":"5\"","T":"4","SV":"3+","W":"2","LD":"7+","OC":"1","INV":"5+"},"notes":""}],"base":"32mm","weapons":[{"id":"neutron-fusil","name":"Neutron fusil","type":"ranged","profiles":[{"name":"Neutron fusil","range":"24\"","a":"1","skill":"4+","s":"12","ap":"-3","d":"D6+1","abilities":[]}]},{"id":"hastarii-phosphor-blaster","name":"Hastarii phosphor blaster","type":"ranged","profiles":[{"name":"Hastarii phosphor blaster","range":"18\"","a":"2","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Ignores Cover"]}]},{"id":"power-weapon-hastarii-fusiliers","name":"Power weapon","type":"melee","profiles":[{"name":"Power weapon","range":"Melee","a":"2","skill":"4+","s":"5","ap":"-2","d":"1","abilities":[]}]},{"id":"close-combat-weapon-hastarii-fusiliers","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"1","skill":"4+","s":"4","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"monocular-targeting-helms-adeptus-mechanicus","name":"Monocular Targeting Helms","label":"Monocular Targeting Helms","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"doctrina-imperatives-adeptus-mechanicus","name":"Doctrina Imperatives","label":"Doctrina Imperatives","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Hastarii Fusilier Alpha","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Hastarii Fusilier","min":4,"max":4,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"neutron-fusil":"Neutron fusil","hastarii-phosphor-blaster":"Hastarii phosphor blaster","power-weapon-hastarii-fusiliers":"Power weapon","close-combat-weapon-hastarii-fusiliers":"Close combat weapon"},"loadout":{"rows":[{"name":"Hastarii Fusilier Alpha","label":"Hastarii Fusilier Alpha","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["hastarii-phosphor-blaster",1],["neutron-fusil",1],["power-weapon-hastarii-fusiliers",1]]]}],"alternate":[],"template":[["hastarii-phosphor-blaster",1],["neutron-fusil",1],["power-weapon-hastarii-fusiliers",1]],"bare":0,"caps":[["hastarii-phosphor-blaster",1],["neutron-fusil",1],["power-weapon-hastarii-fusiliers",1]],"individual":false},{"name":"Hastarii Fusilier","label":"Hastarii Fusilier","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-hastarii-fusiliers",1],["hastarii-phosphor-blaster",1],["neutron-fusil",1]]]}],"alternate":[],"template":[["close-combat-weapon-hastarii-fusiliers",1],["hastarii-phosphor-blaster",1],["neutron-fusil",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"ironstrider-ballistarii","name":"Ironstrider Ballistarii","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Smoke","Imperium","Skitarii","Ironstrider Ballistarii"],"factionKeywords":["Adeptus Mechanicus"],"owned":["Vehicle","Walker","Smoke","Imperium","Skitarii","Ironstrider Ballistarii","Adeptus Mechanicus"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,80,1,2],[2,null,160,1,2],[3,null,250,1,2],[1,null,95,3,null],[2,null,175,3,null],[3,null,265,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[["twin-cognis-lascannon-ironstrider-ballistarii",10]],"abilityIds":["deadly-demise","elevated-strider-adeptus-mechanicus","broad-spectrum-data-tether-adeptus-mechanicus","doctrina-imperatives-adeptus-mechanicus"],"profiles":[{"name":"Ironstrider Ballistarii","stats":{"M":"10\"","T":"7","SV":"3+","W":"7","LD":"7+","OC":"2","INV":"5+"},"notes":""}],"base":"105 x 70mm","weapons":[{"id":"ironstrider-feet","name":"Ironstrider feet","type":"melee","profiles":[{"name":"Ironstrider feet","range":"Melee","a":"3","skill":"4+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"twin-cognis-autocannon","name":"Twin cognis autocannon","type":"ranged","profiles":[{"name":"Twin cognis autocannon","range":"48\"","a":"4","skill":"4+","s":"9","ap":"-1","d":"3","abilities":["Sustained Hits 1","Twin-linked"]}]},{"id":"twin-cognis-lascannon-ironstrider-ballistarii","name":"Twin cognis lascannon","type":"ranged","profiles":[{"name":"Twin cognis lascannon","range":"48\"","a":"2","skill":"4+","s":"12","ap":"-3","d":"D6+1","abilities":["Sustained Hits 1","Twin-linked"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 1","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"elevated-strider-adeptus-mechanicus","name":"Elevated Strider","label":"Elevated Strider","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"broad-spectrum-data-tether-adeptus-mechanicus","name":"Broad Spectrum Data-tether","label":"Broad Spectrum Data-tether","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"doctrina-imperatives-adeptus-mechanicus","name":"Doctrina Imperatives","label":"Doctrina Imperatives","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Ironstrider Ballistarii","min":1,"max":3,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"ironstrider-feet":"Ironstrider feet","twin-cognis-autocannon":"Twin cognis autocannon","twin-cognis-lascannon-ironstrider-ballistarii":"Twin cognis lascannon"},"loadout":{"rows":[{"name":"Ironstrider Ballistarii","label":"Ironstrider Ballistarii","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["ironstrider-feet",1]]]},{"picks":1,"repeats":false,"choices":[[["twin-cognis-autocannon",1]],[["twin-cognis-lascannon-ironstrider-ballistarii",1]]]}],"alternate":[],"template":[["ironstrider-feet",1],["twin-cognis-autocannon",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"kastelan-robots","name":"Kastelan Robots","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Imperium","Legio Cybernetica","Kastelan Robots"],"factionKeywords":["Adeptus Mechanicus"],"owned":["Vehicle","Walker","Imperium","Legio Cybernetica","Kastelan Robots","Adeptus Mechanicus"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[2,null,150,1,2],[3,4,300,1,2],[2,null,180,3,null],[3,4,330,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["repulsor-grid-adeptus-mechanicus","robotic-bodyguard-adeptus-mechanicus","deadly-demise","doctrina-imperatives-adeptus-mechanicus"],"profiles":[{"name":"Kastelan Robots","stats":{"M":"6\"","T":"9","SV":"2+","W":"7","LD":"7+","OC":"2","INV":"5+"},"notes":""}],"base":"60mm","weapons":[{"id":"close-combat-weapon-kastelan-robots","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"heavy-phosphor-blaster","name":"Heavy phosphor blaster","type":"ranged","profiles":[{"name":"Heavy phosphor blaster","range":"36\"","a":"3","skill":"4+","s":"6","ap":"-1","d":"2","abilities":["Ignores Cover"]}]},{"id":"incendine-combustor","name":"Incendine combustor","type":"ranged","profiles":[{"name":"Incendine combustor","range":"12\"","a":"D6","skill":"N/A","s":"6","ap":"-1","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"kastelan-fist","name":"Kastelan fist","type":"melee","profiles":[{"name":"Kastelan fist","range":"Melee","a":"4","skill":"4+","s":"12","ap":"-2","d":"3","abilities":[]}]},{"id":"kastelan-phosphor-blaster","name":"Kastelan phosphor blaster","type":"ranged","profiles":[{"name":"Kastelan phosphor blaster","range":"24\"","a":"3","skill":"4+","s":"6","ap":"-1","d":"1","abilities":["Ignores Cover"]}]},{"id":"twin-kastelan-fist","name":"Twin Kastelan fist","type":"melee","profiles":[{"name":"Twin Kastelan fist","range":"Melee","a":"4","skill":"4+","s":"12","ap":"-2","d":"3","abilities":["Twin-linked"]}]},{"id":"twin-kastelan-phosphor-blaster","name":"Twin Kastelan phosphor blaster","type":"ranged","profiles":[{"name":"Twin Kastelan phosphor blaster","range":"24\"","a":"3","skill":"4+","s":"6","ap":"-1","d":"1","abilities":["Ignores Cover","Twin-linked"]}]}],"abilities":[{"id":"repulsor-grid-adeptus-mechanicus","name":"Repulsor Grid","label":"Repulsor Grid","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"robotic-bodyguard-adeptus-mechanicus","name":"Robotic Bodyguard","label":"Robotic Bodyguard","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 1","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"doctrina-imperatives-adeptus-mechanicus","name":"Doctrina Imperatives","label":"Doctrina Imperatives","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Kastelan Robot","min":2,"max":4,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon-kastelan-robots":"Close combat weapon","heavy-phosphor-blaster":"Heavy phosphor blaster","incendine-combustor":"Incendine combustor","kastelan-fist":"Kastelan fist","kastelan-phosphor-blaster":"Kastelan phosphor blaster","twin-kastelan-fist":"Twin Kastelan fist","twin-kastelan-phosphor-blaster":"Twin Kastelan phosphor blaster"},"loadout":{"rows":[{"name":"Kastelan Robot","label":"Kastelan Robot","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-kastelan-robots",1],["twin-kastelan-phosphor-blaster",1]],[["kastelan-fist",1],["kastelan-phosphor-blaster",1]],[["twin-kastelan-fist",1]]]},{"picks":1,"repeats":false,"choices":[[["heavy-phosphor-blaster",1]],[["incendine-combustor",1]]]}],"alternate":[],"template":[["incendine-combustor",1],["twin-kastelan-fist",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[2],[1]]},{"mode":"regular","picks":[[2],[1]]}]],"unit":[]}}]},{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[2],[1]]},{"mode":"regular","picks":[[2],[1]]},{"mode":"regular","picks":[[2],[1]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[4],"loadout":{"rows":[[{"mode":"regular","picks":[[2],[1]]},{"mode":"regular","picks":[[2],[1]]},{"mode":"regular","picks":[[2],[1]]},{"mode":"regular","picks":[[2],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"kataphron-breachers","name":"Kataphron Breachers","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Imperium","Cult Mechanicus","Kataphron","Breachers","Kataphron Breachers"],"factionKeywords":["Adeptus Mechanicus"],"owned":["Infantry","Imperium","Cult Mechanicus","Kataphron","Breachers","Kataphron Breachers","Adeptus Mechanicus"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,140,null,null],[4,6,290,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["breaching-command-adeptus-mechanicus","doctrina-imperatives-adeptus-mechanicus"],"profiles":[{"name":"Kataphron Breachers","stats":{"M":"5\"","T":"7","SV":"3+","W":"3","LD":"7+","OC":"1","INV":"6+"},"notes":""}],"base":"60mm","weapons":[{"id":"arc-claw","name":"Arc claw","type":"melee","profiles":[{"name":"Arc claw","range":"Melee","a":"4","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Anti-Vehicle 4+"]}]},{"id":"heavy-arc-rifle-kataphron-breachers","name":"Heavy arc rifle","type":"ranged","profiles":[{"name":"Heavy arc rifle","range":"30\"","a":"2","skill":"4+","s":"8","ap":"-2","d":"3","abilities":["Anti-Vehicle 4+","Rapid Fire 2"]}]},{"id":"hydraulic-claw","name":"Hydraulic claw","type":"melee","profiles":[{"name":"Hydraulic claw","range":"Melee","a":"2","skill":"4+","s":"8","ap":"-2","d":"3","abilities":[]}]},{"id":"torsion-cannon","name":"Torsion cannon","type":"ranged","profiles":[{"name":"Torsion cannon","range":"36\"","a":"D3","skill":"4+","s":"6","ap":"-2","d":"2","abilities":["Anti-Infantry 2+","Blast"]}]}],"abilities":[{"id":"breaching-command-adeptus-mechanicus","name":"Breaching Command","label":"Breaching Command","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"doctrina-imperatives-adeptus-mechanicus","name":"Doctrina Imperatives","label":"Doctrina Imperatives","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Kataphron Breacher","min":3,"max":6,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"arc-claw":"Arc claw","heavy-arc-rifle-kataphron-breachers":"Heavy arc rifle","hydraulic-claw":"Hydraulic claw","torsion-cannon":"Torsion cannon"},"loadout":{"rows":[{"name":"Kataphron Breacher","label":"Kataphron Breacher","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["arc-claw",1]],[["hydraulic-claw",1]]]},{"picks":1,"repeats":false,"choices":[[["heavy-arc-rifle-kataphron-breachers",1]],[["torsion-cannon",1]]]}],"alternate":[],"template":[["arc-claw",1],["heavy-arc-rifle-kataphron-breachers",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[4],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":5,"splits":[{"rows":[5],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[6],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"kataphron-destroyers","name":"Kataphron Destroyers","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Imperium","Cult Mechanicus","Kataphron","Destroyers","Kataphron Destroyers"],"factionKeywords":["Adeptus Mechanicus"],"owned":["Infantry","Imperium","Cult Mechanicus","Kataphron","Destroyers","Kataphron Destroyers","Adeptus Mechanicus"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,100,null,null],[4,6,200,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["sentinel-directives-adeptus-mechanicus","doctrina-imperatives-adeptus-mechanicus"],"profiles":[{"name":"Kataphron Destroyers","stats":{"M":"5\"","T":"6","SV":"3+","W":"3","LD":"7+","OC":"1","INV":"6+"},"notes":""}],"base":"60mm","weapons":[{"id":"close-combat-weapon","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"4+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"cognis-flamer","name":"Cognis flamer","type":"ranged","profiles":[{"name":"Cognis flamer","range":"12\"","a":"D6","skill":"N/A","s":"4","ap":"0","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"heavy-grav-cannon","name":"Heavy grav-cannon","type":"ranged","profiles":[{"name":"Heavy grav-cannon","range":"30\"","a":"4","skill":"4+","s":"6","ap":"-1","d":"2","abilities":["Anti-Vehicle 2+"]}]},{"id":"kataphron-plasma-culverin","name":"Kataphron plasma culverin","type":"ranged","profiles":[{"name":"Standard","range":"36\"","a":"4","skill":"4+","s":"7","ap":"-2","d":"1","abilities":[]},{"name":"Supercharge","range":"36\"","a":"4","skill":"4+","s":"8","ap":"-3","d":"2","abilities":["Hazardous"]}]},{"id":"phosphor-blaster","name":"Phosphor blaster","type":"ranged","profiles":[{"name":"Phosphor blaster","range":"24\"","a":"1","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Ignores Cover","Rapid Fire 1"]}]}],"abilities":[{"id":"sentinel-directives-adeptus-mechanicus","name":"Sentinel Directives","label":"Sentinel Directives","kind":"unit","wargear":null,"phases":["command","shooting"],"text":""},{"id":"doctrina-imperatives-adeptus-mechanicus","name":"Doctrina Imperatives","label":"Doctrina Imperatives","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Kataphron Destroyer","min":3,"max":6,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon":"Close combat weapon","cognis-flamer":"Cognis flamer","heavy-grav-cannon":"Heavy grav-cannon","kataphron-plasma-culverin":"Kataphron plasma culverin","phosphor-blaster":"Phosphor blaster"},"loadout":{"rows":[{"name":"Kataphron Destroyer","label":"Kataphron Destroyer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1]]]},{"picks":1,"repeats":false,"choices":[[["cognis-flamer",1]],[["phosphor-blaster",1]]]},{"picks":1,"repeats":false,"choices":[[["heavy-grav-cannon",1]],[["kataphron-plasma-culverin",1]]]}],"alternate":[],"template":[["close-combat-weapon",1],["heavy-grav-cannon",1],["phosphor-blaster",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1],[0]]},{"mode":"regular","picks":[[0],[1],[0]]},{"mode":"regular","picks":[[0],[1],[0]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[4],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1],[0]]},{"mode":"regular","picks":[[0],[1],[0]]},{"mode":"regular","picks":[[0],[1],[0]]},{"mode":"regular","picks":[[0],[1],[0]]}]],"unit":[]}}]},{"models":5,"splits":[{"rows":[5],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1],[0]]},{"mode":"regular","picks":[[0],[1],[0]]},{"mode":"regular","picks":[[0],[1],[0]]},{"mode":"regular","picks":[[0],[1],[0]]},{"mode":"regular","picks":[[0],[1],[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[6],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1],[0]]},{"mode":"regular","picks":[[0],[1],[0]]},{"mode":"regular","picks":[[0],[1],[0]]},{"mode":"regular","picks":[[0],[1],[0]]},{"mode":"regular","picks":[[0],[1],[0]]},{"mode":"regular","picks":[[0],[1],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"onager-dunecrawler","name":"Onager Dunecrawler","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Imperium","Skitarii","Smoke","Onager Dunecrawler"],"factionKeywords":["Adeptus Mechanicus"],"owned":["Vehicle","Walker","Imperium","Skitarii","Smoke","Onager Dunecrawler","Adeptus Mechanicus"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,150,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["broad-spectrum-data-tether-onager-dunecrawler-adeptus-mechanicus","emanatus-force-field-adeptus-mechanicus","scuttling-walker-adeptus-mechanicus","deadly-demise","damaged","doctrina-imperatives-adeptus-mechanicus"],"profiles":[{"name":"Onager Dunecrawler","stats":{"M":"8\"","T":"10","SV":"2+","W":"11","LD":"7+","OC":"3","INV":"4+"},"notes":""}],"base":"130mm","weapons":[{"id":"cognis-heavy-stubber","name":"Cognis heavy stubber","type":"ranged","profiles":[{"name":"Cognis heavy stubber","range":"36\"","a":"3","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Rapid Fire 3","Sustained Hits 1"]}]},{"id":"daedalus-missile-launcher","name":"Daedalus missile launcher","type":"ranged","profiles":[{"name":"Daedalus missile launcher","range":"48\"","a":"2","skill":"4+","s":"10","ap":"-2","d":"D6+1","abilities":["Anti-Fly 2+"]}]},{"id":"dunecrawler-legs","name":"Dunecrawler legs","type":"melee","profiles":[{"name":"Dunecrawler legs","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"eradication-beamer","name":"Eradication beamer","type":"ranged","profiles":[{"name":"Dissipated","range":"36\"","a":"3D3","skill":"4+","s":"9","ap":"-2","d":"2","abilities":["Blast","Sustained Hits 1"]},{"name":"Focused","range":"18\"","a":"3D3","skill":"4+","s":"10","ap":"-3","d":"3","abilities":["Blast","Sustained Hits 1"]}]},{"id":"icarus-array","name":"Icarus array","type":"ranged","profiles":[{"name":"Icarus array","range":"48\"","a":"6","skill":"4+","s":"8","ap":"-1","d":"2","abilities":["Anti-Fly 4+","Twin-linked"]}]},{"id":"neutron-laser","name":"Neutron laser","type":"ranged","profiles":[{"name":"Neutron laser","range":"48\"","a":"3","skill":"4+","s":"16","ap":"-4","d":"D6+2","abilities":["Heavy"]}]},{"id":"twin-onager-heavy-phosphor-blaster","name":"Twin Onager heavy phosphor blaster","type":"ranged","profiles":[{"name":"Twin Onager heavy phosphor blaster","range":"36\"","a":"12","skill":"4+","s":"6","ap":"-1","d":"2","abilities":["Ignores Cover","Twin-linked"]}]}],"abilities":[{"id":"broad-spectrum-data-tether-onager-dunecrawler-adeptus-mechanicus","name":"Broad spectrum data-tether","label":"Broad spectrum data-tether","kind":"unit","wargear":"broad-spectrum-data-tether","phases":["command"],"text":""},{"id":"emanatus-force-field-adeptus-mechanicus","name":"Emanatus Force Field (Aura)","label":"Emanatus Force Field (Aura)","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"scuttling-walker-adeptus-mechanicus","name":"Scuttling Walker","label":"Scuttling Walker","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"doctrina-imperatives-adeptus-mechanicus","name":"Doctrina Imperatives","label":"Doctrina Imperatives","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Onager Dunecrawler","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"cognis-heavy-stubber":"Cognis heavy stubber","daedalus-missile-launcher":"Daedalus missile launcher","dunecrawler-legs":"Dunecrawler legs","eradication-beamer":"Eradication beamer","icarus-array":"Icarus array","neutron-laser":"Neutron laser","twin-onager-heavy-phosphor-blaster":"Twin Onager heavy phosphor blaster","broad-spectrum-data-tether":"Broad spectrum data-tether"},"loadout":{"rows":[{"name":"Onager Dunecrawler","label":"Onager Dunecrawler","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["broad-spectrum-data-tether",1]]]},{"picks":1,"repeats":false,"choices":[[["cognis-heavy-stubber",1],["daedalus-missile-launcher",1],["icarus-array",1]],[["cognis-heavy-stubber",1],["eradication-beamer",1]],[["cognis-heavy-stubber",1],["neutron-laser",1]],[["cognis-heavy-stubber",1],["twin-onager-heavy-phosphor-blaster",1]],[["cognis-heavy-stubber",2],["neutron-laser",1]],[["daedalus-missile-launcher",1],["icarus-array",1]],[["eradication-beamer",1]],[["twin-onager-heavy-phosphor-blaster",1]]]},{"picks":1,"repeats":false,"choices":[[["dunecrawler-legs",1]]]}],"alternate":[],"template":[["dunecrawler-legs",1],["eradication-beamer",1]],"bare":0,"caps":[["broad-spectrum-data-tether",1],["cognis-heavy-stubber",2],["daedalus-missile-launcher",1],["dunecrawler-legs",1],["eradication-beamer",1],["icarus-array",1],["neutron-laser",1],["twin-onager-heavy-phosphor-blaster",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[6],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"pteraxii-skystalkers","name":"Pteraxii Skystalkers","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Fly","Jump Pack","Grenades","Imperium","Skitarii","Pteraxii","Skystalkers","Pteraxii Skystalkers"],"factionKeywords":["Adeptus Mechanicus"],"owned":["Infantry","Fly","Jump Pack","Grenades","Imperium","Skitarii","Pteraxii","Skystalkers","Pteraxii Skystalkers","Adeptus Mechanicus"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,75,1,2],[6,10,150,1,2],[5,null,85,3,null],[6,10,160,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["ride-the-thermals-adeptus-mechanicus","deep-strike","doctrina-imperatives-adeptus-mechanicus"],"profiles":[{"name":"Pteraxii Skystalker","stats":{"M":"12\"","T":"4","SV":"4+","W":"2","LD":"7+","OC":"1","INV":"5+"},"notes":""}],"base":"40mm","weapons":[{"id":"close-combat-weapon-pteraxii-skystalkers","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"4+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"flechette-blaster","name":"Flechette blaster","type":"ranged","profiles":[{"name":"Flechette blaster","range":"12\"","a":"5","skill":"4+","s":"3","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"flechette-carbine","name":"Flechette carbine","type":"ranged","profiles":[{"name":"Flechette carbine","range":"18\"","a":"6","skill":"4+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"taser-goad-pteraxii-skystalkers","name":"Taser goad","type":"melee","profiles":[{"name":"Taser goad","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":["Sustained Hits 2"]}]}],"abilities":[{"id":"ride-the-thermals-adeptus-mechanicus","name":"Ride the Thermals","label":"Ride the Thermals","kind":"unit","wargear":null,"phases":["movement","shooting","charge"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"doctrina-imperatives-adeptus-mechanicus","name":"Doctrina Imperatives","label":"Doctrina Imperatives","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Pteraxii Skystalker Alpha","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Pteraxii Skystalker","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon-pteraxii-skystalkers":"Close combat weapon","flechette-blaster":"Flechette blaster","flechette-carbine":"Flechette carbine","taser-goad-pteraxii-skystalkers":"Taser goad"},"loadout":{"rows":[{"name":"Pteraxii Skystalker Alpha","label":"Pteraxii Skystalker Alpha","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["flechette-blaster",1],["taser-goad-pteraxii-skystalkers",1]]]}],"alternate":[],"template":[["flechette-blaster",1],["taser-goad-pteraxii-skystalkers",1]],"bare":0,"caps":[["flechette-blaster",1],["taser-goad-pteraxii-skystalkers",1]],"individual":false},{"name":"Pteraxii Skystalker","label":"Pteraxii Skystalker","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-pteraxii-skystalkers",1],["flechette-carbine",1]]]}],"alternate":[],"template":[["close-combat-weapon-pteraxii-skystalkers",1],["flechette-carbine",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"pteraxii-sterylizors","name":"Pteraxii Sterylizors","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Fly","Jump Pack","Imperium","Skitarii","Pteraxii","Sterylizors","Pteraxii Sterylizors"],"factionKeywords":["Adeptus Mechanicus"],"owned":["Infantry","Fly","Jump Pack","Imperium","Skitarii","Pteraxii","Sterylizors","Pteraxii Sterylizors","Adeptus Mechanicus"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,75,1,2],[6,10,150,1,2],[5,null,85,3,null],[6,10,160,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["searing-conflagration-adeptus-mechanicus","deep-strike","doctrina-imperatives-adeptus-mechanicus"],"profiles":[{"name":"Pteraxii Sterylizor","stats":{"M":"12\"","T":"4","SV":"4+","W":"2","LD":"7+","OC":"1","INV":"5+"},"notes":""}],"base":"40mm","weapons":[{"id":"flechette-blaster","name":"Flechette blaster","type":"ranged","profiles":[{"name":"Flechette blaster","range":"12\"","a":"5","skill":"4+","s":"3","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"phosphor-torch","name":"Phosphor torch","type":"ranged","profiles":[{"name":"Phosphor torch","range":"12\"","a":"D6","skill":"N/A","s":"4","ap":"0","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"pteraxii-talons","name":"Pteraxii talons","type":"melee","profiles":[{"name":"Pteraxii talons","range":"Melee","a":"2","skill":"4+","s":"4","ap":"0","d":"1","abilities":[]}]},{"id":"taser-goad-pteraxii-sterylizors","name":"Taser goad","type":"melee","profiles":[{"name":"Taser goad","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":["Sustained Hits 2"]}]}],"abilities":[{"id":"searing-conflagration-adeptus-mechanicus","name":"Searing Conflagration","label":"Searing Conflagration","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"doctrina-imperatives-adeptus-mechanicus","name":"Doctrina Imperatives","label":"Doctrina Imperatives","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Pteraxii Sterylizor Alpha","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Pteraxii Sterylizor","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"flechette-blaster":"Flechette blaster","phosphor-torch":"Phosphor torch","pteraxii-talons":"Pteraxii talons","taser-goad-pteraxii-sterylizors":"Taser goad"},"loadout":{"rows":[{"name":"Pteraxii Sterylizor Alpha","label":"Pteraxii Sterylizor Alpha","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["flechette-blaster",1],["pteraxii-talons",1],["taser-goad-pteraxii-sterylizors",1]]]}],"alternate":[],"template":[["flechette-blaster",1],["pteraxii-talons",1],["taser-goad-pteraxii-sterylizors",1]],"bare":0,"caps":[["flechette-blaster",1],["pteraxii-talons",1],["taser-goad-pteraxii-sterylizors",1]],"individual":false},{"name":"Pteraxii Sterylizor","label":"Pteraxii Sterylizor","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["phosphor-torch",1],["pteraxii-talons",1]]]}],"alternate":[],"template":[["phosphor-torch",1],["pteraxii-talons",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"serberys-raiders","name":"Serberys Raiders","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Imperium","Skitarii","Serberys Raiders"],"factionKeywords":["Adeptus Mechanicus"],"owned":["Mounted","Imperium","Skitarii","Serberys Raiders","Adeptus Mechanicus"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,60,null,null],[4,6,105,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["scouts","tactica-obliqua-adeptus-mechanicus","enhanced-data-tether-adeptus-mechanicus","doctrina-imperatives-adeptus-mechanicus"],"profiles":[{"name":"Serberys Raider","stats":{"M":"12\"","T":"4","SV":"4+","W":"2","LD":"7+","OC":"2","INV":"5+"},"notes":""}],"base":"60 x 35.5mm","weapons":[{"id":"cavalry-sabre-and-clawed-limbs","name":"Cavalry sabre and clawed limbs","type":"melee","profiles":[{"name":"Cavalry sabre and clawed limbs","range":"Melee","a":"4","skill":"4+","s":"4","ap":"-1","d":"1","abilities":[]}]},{"id":"galvanic-carbine","name":"Galvanic carbine","type":"ranged","profiles":[{"name":"Galvanic carbine","range":"18\"","a":"3","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Devastating Wounds"]}]},{"id":"mechanicus-pistol-serberys-raiders","name":"Mechanicus pistol","type":"ranged","profiles":[{"name":"Mechanicus pistol","range":"12\"","a":"1","skill":"4+","s":"6","ap":"-1","d":"1","abilities":["Devastating Wounds","Pistol"]}]}],"abilities":[{"id":"scouts","name":"Scouts","label":"Scouts 9\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"tactica-obliqua-adeptus-mechanicus","name":"Tactica Obliqua","label":"Tactica Obliqua","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"enhanced-data-tether-adeptus-mechanicus","name":"Enhanced data-tether","label":"Enhanced data-tether","kind":"unit","wargear":"enhanced-data-tether","phases":["command"],"text":""},{"id":"doctrina-imperatives-adeptus-mechanicus","name":"Doctrina Imperatives","label":"Doctrina Imperatives","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Serberys Raider Alpha","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Serberys Raider","min":2,"max":5,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"cavalry-sabre-and-clawed-limbs":"Cavalry sabre and clawed limbs","galvanic-carbine":"Galvanic carbine","mechanicus-pistol-serberys-raiders":"Mechanicus pistol","enhanced-data-tether":"Enhanced data-tether"},"loadout":{"rows":[{"name":"Serberys Raider Alpha","label":"Serberys Raider Alpha","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["cavalry-sabre-and-clawed-limbs",1],["galvanic-carbine",1],["mechanicus-pistol-serberys-raiders",1]]]}],"alternate":[],"template":[["cavalry-sabre-and-clawed-limbs",1],["galvanic-carbine",1],["mechanicus-pistol-serberys-raiders",1]],"bare":0,"caps":[["cavalry-sabre-and-clawed-limbs",1],["galvanic-carbine",1],["mechanicus-pistol-serberys-raiders",1]],"individual":false},{"name":"Serberys Raider","label":"Serberys Raider","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["enhanced-data-tether",1]]]},{"picks":1,"repeats":false,"choices":[[["cavalry-sabre-and-clawed-limbs",1],["galvanic-carbine",1]]]}],"alternate":[],"template":[["cavalry-sabre-and-clawed-limbs",1],["galvanic-carbine",1]],"bare":0,"caps":[["enhanced-data-tether",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Serberys Raider","points":[[0,1,null]],"choices":[[["enhanced-data-tether",1]]]}],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[1,2],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[1,3],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"serberys-sulphurhounds","name":"Serberys Sulphurhounds","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Imperium","Skitarii","Serberys Sulphurhounds"],"factionKeywords":["Adeptus Mechanicus"],"owned":["Mounted","Imperium","Skitarii","Serberys Sulphurhounds","Adeptus Mechanicus"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,55,null,null],[4,6,95,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["line-breakers-adeptus-mechanicus","doctrina-imperatives-adeptus-mechanicus"],"profiles":[{"name":"Serberys Sulphurhound","stats":{"M":"12\"","T":"4","SV":"4+","W":"2","LD":"7+","OC":"2","INV":"5+"},"notes":""}],"base":"60 x 35.5mm","weapons":[{"id":"cavalry-arc-maul","name":"Cavalry arc maul","type":"melee","profiles":[{"name":"Cavalry arc maul","range":"Melee","a":"1","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Anti-Vehicle 4+","Devastating Wounds","Extra Attacks"]}]},{"id":"clawed-limbs","name":"Clawed limbs","type":"melee","profiles":[{"name":"Clawed limbs","range":"Melee","a":"4","skill":"4+","s":"4","ap":"0","d":"1","abilities":[]}]},{"id":"mechanicus-pistol-serberys-sulphurhounds","name":"Mechanicus pistol","type":"ranged","profiles":[{"name":"Mechanicus pistol","range":"12\"","a":"1","skill":"4+","s":"6","ap":"-1","d":"1","abilities":["Devastating Wounds","Pistol"]}]},{"id":"phosphor-blast-carbine","name":"Phosphor blast carbine","type":"ranged","profiles":[{"name":"Phosphor blast carbine","range":"18\"","a":"D6","skill":"4+","s":"6","ap":"0","d":"1","abilities":["Blast","Ignores Cover"]}]},{"id":"phosphor-pistol","name":"Phosphor pistol","type":"ranged","profiles":[{"name":"Phosphor pistol","range":"12\"","a":"1","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Ignores Cover","Pistol"]}]},{"id":"sulphur-breath","name":"Sulphur breath","type":"ranged","profiles":[{"name":"Sulphur breath","range":"9\"","a":"D6","skill":"N/A","s":"3","ap":"-1","d":"1","abilities":["Ignores Cover","Pistol","Torrent"]}]}],"abilities":[{"id":"line-breakers-adeptus-mechanicus","name":"Line-breakers","label":"Line-breakers","kind":"unit","wargear":null,"phases":["charge"],"text":""},{"id":"doctrina-imperatives-adeptus-mechanicus","name":"Doctrina Imperatives","label":"Doctrina Imperatives","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Serberys Sulphurhound Alpha","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Serberys Sulphurhound","min":2,"max":5,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"cavalry-arc-maul":"Cavalry arc maul","clawed-limbs":"Clawed limbs","mechanicus-pistol-serberys-sulphurhounds":"Mechanicus pistol","phosphor-blast-carbine":"Phosphor blast carbine","phosphor-pistol":"Phosphor pistol","sulphur-breath":"Sulphur breath"},"loadout":{"rows":[{"name":"Serberys Sulphurhound Alpha","label":"Serberys Sulphurhound Alpha","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["cavalry-arc-maul",1],["clawed-limbs",1],["mechanicus-pistol-serberys-sulphurhounds",1],["sulphur-breath",1]]]}],"alternate":[],"template":[["cavalry-arc-maul",1],["clawed-limbs",1],["mechanicus-pistol-serberys-sulphurhounds",1],["sulphur-breath",1]],"bare":0,"caps":[["cavalry-arc-maul",1],["clawed-limbs",1],["mechanicus-pistol-serberys-sulphurhounds",1],["sulphur-breath",1]],"individual":false},{"name":"Serberys Sulphurhound","label":"Serberys Sulphurhound","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["clawed-limbs",1],["sulphur-breath",1]]]},{"picks":1,"repeats":false,"choices":[[["phosphor-blast-carbine",1],["phosphor-pistol",1]],[["phosphor-pistol",2]]]}],"alternate":[],"template":[["clawed-limbs",1],["phosphor-pistol",2],["sulphur-breath",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Serberys Sulphurhound","points":[[3,1,null],[6,2,null]],"choices":[[["phosphor-blast-carbine",1],["phosphor-pistol",1]]]}],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[1,2],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[1,3],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]}]],"unit":[]}}]},{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"servitor-battleclade","name":"Servitor Battleclade","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Imperium","Cult Mechanicus","Servitor Battleclade","Tech-Priest"],"factionKeywords":["Adeptus Mechanicus"],"owned":["Infantry","Imperium","Cult Mechanicus","Servitor Battleclade","Tech-Priest","Adeptus Mechanicus"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[9,null,75,1,2],[9,null,85,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["attached-unit-servitor-battleclade-adeptus-mechanicus","network-override-adeptus-mechanicus","doctrina-imperatives-adeptus-mechanicus"],"profiles":[{"name":"Servitor Underseer","stats":{"M":"6\"","T":"4","SV":"4+","W":"2","LD":"7+","OC":"1","INV":"6+"},"notes":""},{"name":"Combat Servitor","stats":{"M":"6\"","T":"4","SV":"4+","W":"1","LD":"8+","OC":"1","INV":"6+"},"notes":""}],"base":"32mm","weapons":[{"id":"dataspikes","name":"Dataspikes","type":"melee","profiles":[{"name":"Dataspikes","range":"Melee","a":"4","skill":"4+","s":"4","ap":"0","d":"1","abilities":[]}]},{"id":"heavy-arc-rifle","name":"Heavy arc rifle","type":"ranged","profiles":[{"name":"Heavy arc rifle","range":"30\"","a":"1","skill":"4+","s":"8","ap":"-2","d":"3","abilities":["Anti-Vehicle 4+","Rapid Fire 1"]}]},{"id":"heavy-bolter","name":"Heavy bolter","type":"ranged","profiles":[{"name":"Heavy bolter","range":"36\"","a":"3","skill":"4+","s":"5","ap":"-1","d":"2","abilities":["Heavy","Sustained Hits 1"]}]},{"id":"incendine-igniter","name":"Incendine igniter","type":"ranged","profiles":[{"name":"Incendine igniter","range":"12\"","a":"D6","skill":"N/A","s":"3","ap":"0","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"mechanicus-pistol-servitor-battleclade","name":"Mechanicus pistol","type":"ranged","profiles":[{"name":"Mechanicus pistol","range":"12\"","a":"1","skill":"4+","s":"6","ap":"-1","d":"1","abilities":["Devastating Wounds","Pistol"]}]},{"id":"meltagun","name":"Meltagun","type":"ranged","profiles":[{"name":"Meltagun","range":"12\"","a":"1","skill":"4+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2"]}]},{"id":"phosphor-blaster-servitor-battleclade","name":"Phosphor blaster","type":"ranged","profiles":[{"name":"Phosphor blaster","range":"24\"","a":"1","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Ignores Cover","Rapid Fire 1"]}]},{"id":"servo-claw","name":"Servo-claw","type":"melee","profiles":[{"name":"Servo-claw","range":"Melee","a":"2","skill":"4+","s":"4","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"attached-unit-servitor-battleclade-adeptus-mechanicus","name":"ATTACHED UNIT","label":"ATTACHED UNIT","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"network-override-adeptus-mechanicus","name":"Network Override","label":"Network Override","kind":"unit","wargear":null,"phases":["movement","shooting"],"text":""},{"id":"doctrina-imperatives-adeptus-mechanicus","name":"Doctrina Imperatives","label":"Doctrina Imperatives","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Servitor Underseer","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Gun Servitor","min":2,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Combat Servitor","min":6,"max":6,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"dataspikes":"Dataspikes","heavy-arc-rifle":"Heavy arc rifle","heavy-bolter":"Heavy bolter","incendine-igniter":"Incendine igniter","mechanicus-pistol-servitor-battleclade":"Mechanicus pistol","meltagun":"Meltagun","phosphor-blaster-servitor-battleclade":"Phosphor blaster","servo-claw":"Servo-claw"},"loadout":{"rows":[{"name":"Servitor Underseer","label":"Servitor Underseer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["dataspikes",1],["mechanicus-pistol-servitor-battleclade",1]]]}],"alternate":[],"template":[["dataspikes",1],["mechanicus-pistol-servitor-battleclade",1]],"bare":0,"caps":[["dataspikes",1],["mechanicus-pistol-servitor-battleclade",1]],"individual":false},{"name":"Gun Servitor","label":"Gun Servitor","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["heavy-arc-rifle",1],["servo-claw",1]],[["heavy-bolter",1],["servo-claw",1]]]}],"alternate":[],"template":[["servo-claw",1]],"bare":0,"caps":[["heavy-arc-rifle",1],["heavy-bolter",1]],"individual":false},{"name":"Combat Servitor","label":"Combat Servitor","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["incendine-igniter",1],["servo-claw",1]],[["meltagun",1],["servo-claw",1]],[["phosphor-blaster-servitor-battleclade",1],["servo-claw",1]]]}],"alternate":[],"template":[["phosphor-blaster-servitor-battleclade",1],["servo-claw",1]],"bare":0,"caps":[["meltagun",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":null,"points":[[0,1,null]],"choices":[[["meltagun",1]]]},{"row":null,"points":[[0,3,null]],"choices":[[["incendine-igniter",1]]]}],"uniform":[]},"sizes":[{"models":9,"splits":[{"rows":[1,2,6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"sicarian-infiltrators","name":"Sicarian Infiltrators","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Imperium","Skitarii","Sicarian","Infiltrators","Sicarian Infiltrators"],"factionKeywords":["Adeptus Mechanicus"],"owned":["Infantry","Imperium","Skitarii","Sicarian","Infiltrators","Sicarian Infiltrators","Adeptus Mechanicus"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,75,1,2],[6,10,155,1,2],[5,null,85,3,null],[6,10,165,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["infiltrators","neurostatic-interference-adeptus-mechanicus","voices-in-the-code-adeptus-mechanicus","stealth","doctrina-imperatives-adeptus-mechanicus"],"profiles":[{"name":"Sicarian Infiltrator","stats":{"M":"8\"","T":"4","SV":"4+","W":"2","LD":"7+","OC":"1","INV":"5+"},"notes":""}],"base":"40mm","weapons":[{"id":"flechette-blaster","name":"Flechette blaster","type":"ranged","profiles":[{"name":"Flechette blaster","range":"12\"","a":"5","skill":"4+","s":"3","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"power-weapon","name":"Power weapon","type":"melee","profiles":[{"name":"Power weapon","range":"Melee","a":"4","skill":"4+","s":"4","ap":"-2","d":"1","abilities":[]}]},{"id":"stubcarbine","name":"Stubcarbine","type":"ranged","profiles":[{"name":"Stubcarbine","range":"12\"","a":"3","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"taser-goad","name":"Taser goad","type":"melee","profiles":[{"name":"Taser goad","range":"Melee","a":"3","skill":"4+","s":"6","ap":"-1","d":"1","abilities":["Sustained Hits 2"]}]}],"abilities":[{"id":"infiltrators","name":"Infiltrators","label":"Infiltrators","kind":"core","wargear":null,"phases":[],"text":""},{"id":"neurostatic-interference-adeptus-mechanicus","name":"Neurostatic Interference (Aura)","label":"Neurostatic Interference (Aura)","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"voices-in-the-code-adeptus-mechanicus","name":"Voices in the Code","label":"Voices in the Code","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"doctrina-imperatives-adeptus-mechanicus","name":"Doctrina Imperatives","label":"Doctrina Imperatives","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Sicarian Infiltrator Princeps","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Sicarian Infiltrator","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"flechette-blaster":"Flechette blaster","power-weapon":"Power weapon","stubcarbine":"Stubcarbine","taser-goad":"Taser goad"},"loadout":{"rows":[{"name":"Sicarian Infiltrator Princeps","label":"Sicarian Infiltrator Princeps","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["flechette-blaster",1],["taser-goad",1]],[["power-weapon",1],["stubcarbine",1]]]}],"alternate":[],"template":[["power-weapon",1],["stubcarbine",1]],"bare":0,"caps":[["flechette-blaster",1],["power-weapon",1],["stubcarbine",1],["taser-goad",1]],"individual":false},{"name":"Sicarian Infiltrator","label":"Sicarian Infiltrator","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["flechette-blaster",1],["taser-goad",1]],[["power-weapon",1],["stubcarbine",1]]]}],"alternate":[],"template":[["power-weapon",1],["stubcarbine",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"sicarian-ruststalkers","name":"Sicarian Ruststalkers","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Imperium","Skitarii","Sicarian","Ruststalkers","Sicarian Ruststalkers"],"factionKeywords":["Adeptus Mechanicus"],"owned":["Infantry","Imperium","Skitarii","Sicarian","Ruststalkers","Sicarian Ruststalkers","Adeptus Mechanicus"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,75,1,2],[6,10,160,1,2],[5,null,85,3,null],[6,10,170,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["optimised-gait-adeptus-mechanicus","stealth","doctrina-imperatives-adeptus-mechanicus"],"profiles":[{"name":"Sicarian Ruststalker","stats":{"M":"8\"","T":"4","SV":"4+","W":"2","LD":"7+","OC":"1","INV":"5+"},"notes":""}],"base":"40mm","weapons":[{"id":"transonic-blades","name":"Transonic blades","type":"melee","profiles":[{"name":"Transonic blades","range":"Melee","a":"5","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Devastating Wounds","Precision"]}]},{"id":"transonic-blades-and-chordclaw","name":"Transonic blades and chordclaw","type":"melee","profiles":[{"name":"Transonic blades and chordclaw","range":"Melee","a":"5","skill":"4+","s":"5","ap":"-2","d":"1","abilities":["Anti-Infantry 3+","Devastating Wounds","Precision"]}]},{"id":"transonic-razor-and-chordclaw","name":"Transonic razor and chordclaw","type":"melee","profiles":[{"name":"Transonic razor and chordclaw","range":"Melee","a":"3","skill":"4+","s":"5","ap":"-2","d":"2","abilities":["Anti-Infantry 3+","Precision"]}]}],"abilities":[{"id":"optimised-gait-adeptus-mechanicus","name":"Optimised Gait","label":"Optimised Gait","kind":"unit","wargear":null,"phases":["movement","charge"],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"doctrina-imperatives-adeptus-mechanicus","name":"Doctrina Imperatives","label":"Doctrina Imperatives","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Sicarian Ruststalker Princeps","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Sicarian Ruststalker","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"transonic-blades":"Transonic blades","transonic-blades-and-chordclaw":"Transonic blades and chordclaw","transonic-razor-and-chordclaw":"Transonic razor and chordclaw"},"loadout":{"rows":[{"name":"Sicarian Ruststalker Princeps","label":"Sicarian Ruststalker Princeps","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["transonic-blades-and-chordclaw",1]],[["transonic-razor-and-chordclaw",1]]]}],"alternate":[],"template":[["transonic-razor-and-chordclaw",1]],"bare":0,"caps":[["transonic-blades-and-chordclaw",1],["transonic-razor-and-chordclaw",1]],"individual":false},{"name":"Sicarian Ruststalker","label":"Sicarian Ruststalker","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["transonic-blades",1]],[["transonic-razor-and-chordclaw",1]]]}],"alternate":[],"template":[["transonic-razor-and-chordclaw",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"skitarii-marshal","name":"Skitarii Marshal","role":"character","attachmentRole":"support","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Imperium","Skitarii","Marshal","Skitarii Marshal"],"factionKeywords":["Adeptus Mechanicus"],"owned":["Infantry","Character","Imperium","Skitarii","Marshal","Skitarii Marshal","Adeptus Mechanicus"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,35,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["control-edict-adeptus-mechanicus","servo-skull-uplink-adeptus-mechanicus","support","doctrina-imperatives-adeptus-mechanicus"],"profiles":[{"name":"Skitarii Marshal","stats":{"M":"6\"","T":"3","SV":"4+","W":"3","LD":"6+","OC":"1","INV":"5+"},"notes":""}],"base":"32mm","weapons":[{"id":"control-stave","name":"Control stave","type":"melee","profiles":[{"name":"Control stave","range":"Melee","a":"4","skill":"3+","s":"6","ap":"-1","d":"1","abilities":[]}]},{"id":"mechanicus-pistol","name":"Mechanicus pistol","type":"ranged","profiles":[{"name":"Mechanicus pistol","range":"12\"","a":"1","skill":"3+","s":"6","ap":"-1","d":"1","abilities":["Devastating Wounds","Pistol"]}]}],"abilities":[{"id":"control-edict-adeptus-mechanicus","name":"Control Edict","label":"Control Edict","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"servo-skull-uplink-adeptus-mechanicus","name":"Servo-skull Uplink","label":"Servo-skull Uplink","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"support","name":"Support","label":"Support","kind":"core","wargear":null,"phases":[],"text":""},{"id":"doctrina-imperatives-adeptus-mechanicus","name":"Doctrina Imperatives","label":"Doctrina Imperatives","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Skitarii Marshal","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"control-stave":"Control stave","mechanicus-pistol":"Mechanicus pistol"},"loadout":{"rows":[{"name":"Skitarii Marshal","label":"Skitarii Marshal","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["control-stave",1],["mechanicus-pistol",1]]]}],"alternate":[],"template":[["control-stave",1],["mechanicus-pistol",1]],"bare":0,"caps":[["control-stave",1],["mechanicus-pistol",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["hastarii-exterminators","hastarii-fusiliers","skitarii-rangers","skitarii-vanguard"],"groups":[]}},{"id":"skitarii-rangers","name":"Skitarii Rangers","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Battleline","Imperium","Skitarii","Rangers","Skitarii Rangers"],"factionKeywords":["Adeptus Mechanicus"],"owned":["Infantry","Battleline","Imperium","Skitarii","Rangers","Skitarii Rangers","Adeptus Mechanicus"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[10,null,85,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["objective-scouted-adeptus-mechanicus","scouts","enhanced-data-tether-adeptus-mechanicus","omnispex-adeptus-mechanicus","doctrina-imperatives-adeptus-mechanicus"],"profiles":[{"name":"Skitarii Ranger","stats":{"M":"6\"","T":"3","SV":"4+","W":"1","LD":"7+","OC":"2","INV":"5+"},"notes":""}],"base":"25mm","weapons":[{"id":"alpha-combat-weapon","name":"Alpha combat weapon","type":"melee","profiles":[{"name":"Alpha combat weapon","range":"Melee","a":"2","skill":"4+","s":"5","ap":"-1","d":"1","abilities":[]}]},{"id":"arc-rifle","name":"Arc rifle","type":"ranged","profiles":[{"name":"Arc rifle","range":"30\"","a":"1","skill":"4+","s":"8","ap":"-1","d":"D3","abilities":["Anti-Vehicle 4+","Devastating Wounds","Rapid Fire 1"]}]},{"id":"close-combat-weapon-skitarii-rangers","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"1","skill":"4+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"galvanic-rifle","name":"Galvanic rifle","type":"ranged","profiles":[{"name":"Galvanic rifle","range":"30\"","a":"2","skill":"4+","s":"4","ap":"0","d":"1","abilities":[]}]},{"id":"mechanicus-pistol-skitarii-rangers","name":"Mechanicus pistol","type":"ranged","profiles":[{"name":"Mechanicus pistol","range":"12\"","a":"1","skill":"4+","s":"6","ap":"-1","d":"1","abilities":["Devastating Wounds","Pistol"]}]},{"id":"plasma-caliver","name":"Plasma caliver","type":"ranged","profiles":[{"name":"Standard","range":"30\"","a":"2","skill":"4+","s":"7","ap":"-2","d":"1","abilities":[]},{"name":"Supercharge","range":"30\"","a":"2","skill":"4+","s":"8","ap":"-3","d":"2","abilities":["Hazardous"]}]},{"id":"transuranic-arquebus","name":"Transuranic arquebus","type":"ranged","profiles":[{"name":"Transuranic arquebus","range":"36\"","a":"1","skill":"4+","s":"7","ap":"-2","d":"D3","abilities":["Heavy","Precision"]}]}],"abilities":[{"id":"objective-scouted-adeptus-mechanicus","name":"Objective Scouted","label":"Objective Scouted","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 6\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"enhanced-data-tether-adeptus-mechanicus","name":"Enhanced data-tether","label":"Enhanced data-tether","kind":"unit","wargear":"enhanced-data-tether","phases":["command"],"text":""},{"id":"omnispex-adeptus-mechanicus","name":"Omnispex","label":"Omnispex","kind":"unit","wargear":"omnispex","phases":["shooting"],"text":""},{"id":"doctrina-imperatives-adeptus-mechanicus","name":"Doctrina Imperatives","label":"Doctrina Imperatives","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Skitarii Ranger Alpha","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Skitarii Ranger","min":9,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"alpha-combat-weapon":"Alpha combat weapon","arc-rifle":"Arc rifle","close-combat-weapon-skitarii-rangers":"Close combat weapon","galvanic-rifle":"Galvanic rifle","mechanicus-pistol-skitarii-rangers":"Mechanicus pistol","plasma-caliver":"Plasma caliver","transuranic-arquebus":"Transuranic arquebus","enhanced-data-tether":"Enhanced data-tether","omnispex":"Omnispex"},"loadout":{"rows":[{"name":"Skitarii Ranger Alpha","label":"Skitarii Ranger Alpha","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["alpha-combat-weapon",1]]]},{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-skitarii-rangers",1]]]},{"picks":1,"repeats":false,"choices":[[["galvanic-rifle",1]],[["mechanicus-pistol-skitarii-rangers",1]]]}],"alternate":[],"template":[["close-combat-weapon-skitarii-rangers",1],["galvanic-rifle",1]],"bare":0,"caps":[["alpha-combat-weapon",1],["close-combat-weapon-skitarii-rangers",1],["galvanic-rifle",1],["mechanicus-pistol-skitarii-rangers",1]],"individual":false},{"name":"Skitarii Ranger","label":"Skitarii Ranger","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["arc-rifle",1]],[["enhanced-data-tether",1],["galvanic-rifle",1]],[["galvanic-rifle",1],["omnispex",1]],[["galvanic-rifle",1]],[["plasma-caliver",1]],[["transuranic-arquebus",1]]]},{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-skitarii-rangers",1]]]}],"alternate":[],"template":[["close-combat-weapon-skitarii-rangers",1],["galvanic-rifle",1]],"bare":0,"caps":[["arc-rifle",1],["enhanced-data-tether",1],["omnispex",1],["plasma-caliver",1],["transuranic-arquebus",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Skitarii Ranger","points":[[0,1,null]],"choices":[[["arc-rifle",1]]]},{"row":"Skitarii Ranger","points":[[0,1,null]],"choices":[[["enhanced-data-tether",1],["galvanic-rifle",1]],[["galvanic-rifle",1],["omnispex",1]]]},{"row":"Skitarii Ranger","points":[[0,1,null]],"choices":[[["plasma-caliver",1]]]},{"row":"Skitarii Ranger","points":[[0,1,null]],"choices":[[["transuranic-arquebus",1]]]}],"uniform":[]},"sizes":[{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0]]}],[{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"skitarii-vanguard","name":"Skitarii Vanguard","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Battleline","Imperium","Skitarii","Vanguard","Skitarii Vanguard"],"factionKeywords":["Adeptus Mechanicus"],"owned":["Infantry","Battleline","Imperium","Skitarii","Vanguard","Skitarii Vanguard","Adeptus Mechanicus"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[10,null,85,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["enhanced-data-tether-adeptus-mechanicus","omnispex-adeptus-mechanicus","rad-saturation-adeptus-mechanicus","doctrina-imperatives-adeptus-mechanicus"],"profiles":[{"name":"Skitarii Vanguard","stats":{"M":"6\"","T":"3","SV":"4+","W":"1","LD":"7+","OC":"2","INV":"5+"},"notes":""}],"base":"25mm","weapons":[{"id":"alpha-combat-weapon","name":"Alpha combat weapon","type":"melee","profiles":[{"name":"Alpha combat weapon","range":"Melee","a":"2","skill":"4+","s":"5","ap":"-1","d":"1","abilities":[]}]},{"id":"arc-rifle","name":"Arc rifle","type":"ranged","profiles":[{"name":"Arc rifle","range":"30\"","a":"1","skill":"4+","s":"8","ap":"-1","d":"D3","abilities":["Anti-Vehicle 4+","Devastating Wounds","Rapid Fire 1"]}]},{"id":"close-combat-weapon-skitarii-vanguard","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"1","skill":"4+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"mechanicus-pistol-skitarii-vanguard","name":"Mechanicus pistol","type":"ranged","profiles":[{"name":"Mechanicus pistol","range":"12\"","a":"1","skill":"4+","s":"6","ap":"-1","d":"1","abilities":["Devastating Wounds","Pistol"]}]},{"id":"plasma-caliver","name":"Plasma caliver","type":"ranged","profiles":[{"name":"Standard","range":"30\"","a":"2","skill":"4+","s":"7","ap":"-2","d":"1","abilities":[]},{"name":"Supercharge","range":"30\"","a":"2","skill":"4+","s":"8","ap":"-3","d":"2","abilities":["Hazardous"]}]},{"id":"radium-carbine","name":"Radium carbine","type":"ranged","profiles":[{"name":"Radium carbine","range":"18\"","a":"3","skill":"4+","s":"3","ap":"0","d":"1","abilities":["Anti-Infantry 4+"]}]},{"id":"transuranic-arquebus","name":"Transuranic arquebus","type":"ranged","profiles":[{"name":"Transuranic arquebus","range":"36\"","a":"1","skill":"4+","s":"7","ap":"-2","d":"D3","abilities":["Heavy","Precision"]}]}],"abilities":[{"id":"enhanced-data-tether-adeptus-mechanicus","name":"Enhanced data-tether","label":"Enhanced data-tether","kind":"unit","wargear":"enhanced-data-tether","phases":["command"],"text":""},{"id":"omnispex-adeptus-mechanicus","name":"Omnispex","label":"Omnispex","kind":"unit","wargear":"omnispex","phases":["shooting"],"text":""},{"id":"rad-saturation-adeptus-mechanicus","name":"Rad-saturation (Aura)","label":"Rad-saturation (Aura)","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"doctrina-imperatives-adeptus-mechanicus","name":"Doctrina Imperatives","label":"Doctrina Imperatives","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Skitarii Vanguard Alpha","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Skitarii Vanguard","min":9,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"alpha-combat-weapon":"Alpha combat weapon","arc-rifle":"Arc rifle","close-combat-weapon-skitarii-vanguard":"Close combat weapon","mechanicus-pistol-skitarii-vanguard":"Mechanicus pistol","plasma-caliver":"Plasma caliver","radium-carbine":"Radium carbine","transuranic-arquebus":"Transuranic arquebus","enhanced-data-tether":"Enhanced data-tether","omnispex":"Omnispex"},"loadout":{"rows":[{"name":"Skitarii Vanguard Alpha","label":"Skitarii Vanguard Alpha","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["alpha-combat-weapon",1]]]},{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-skitarii-vanguard",1]]]},{"picks":1,"repeats":false,"choices":[[["mechanicus-pistol-skitarii-vanguard",1]],[["radium-carbine",1]]]}],"alternate":[],"template":[["close-combat-weapon-skitarii-vanguard",1],["radium-carbine",1]],"bare":0,"caps":[["alpha-combat-weapon",1],["close-combat-weapon-skitarii-vanguard",1],["mechanicus-pistol-skitarii-vanguard",1],["radium-carbine",1]],"individual":false},{"name":"Skitarii Vanguard","label":"Skitarii Vanguard","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["arc-rifle",1]],[["enhanced-data-tether",1],["radium-carbine",1]],[["omnispex",1],["radium-carbine",1]],[["plasma-caliver",1]],[["radium-carbine",1]],[["transuranic-arquebus",1]]]},{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-skitarii-vanguard",1]]]}],"alternate":[],"template":[["close-combat-weapon-skitarii-vanguard",1],["radium-carbine",1]],"bare":0,"caps":[["arc-rifle",1],["enhanced-data-tether",1],["omnispex",1],["plasma-caliver",1],["transuranic-arquebus",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Skitarii Vanguard","points":[[0,1,null]],"choices":[[["arc-rifle",1]]]},{"row":"Skitarii Vanguard","points":[[0,1,null]],"choices":[[["enhanced-data-tether",1],["radium-carbine",1]],[["omnispex",1],["radium-carbine",1]]]},{"row":"Skitarii Vanguard","points":[[0,1,null]],"choices":[[["plasma-caliver",1]]]},{"row":"Skitarii Vanguard","points":[[0,1,null]],"choices":[[["transuranic-arquebus",1]]]}],"uniform":[]},"sizes":[{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[1]]}],[{"mode":"regular","picks":[[4],[0]]},{"mode":"regular","picks":[[4],[0]]},{"mode":"regular","picks":[[4],[0]]},{"mode":"regular","picks":[[4],[0]]},{"mode":"regular","picks":[[4],[0]]},{"mode":"regular","picks":[[4],[0]]},{"mode":"regular","picks":[[4],[0]]},{"mode":"regular","picks":[[4],[0]]},{"mode":"regular","picks":[[4],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"skorpius-disintegrator","name":"Skorpius Disintegrator","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Imperium","Skitarii","Smoke","Skorpius Disintegrator","Frame"],"factionKeywords":["Adeptus Mechanicus"],"owned":["Vehicle","Imperium","Skitarii","Smoke","Skorpius Disintegrator","Frame","Adeptus Mechanicus"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,160,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[["ferrumite-cannon",10]],"abilityIds":["blistering-salvoes-adeptus-mechanicus","deadly-demise","broad-spectrum-data-tether-skorpius-disintegrator-adeptus-mechanicus","damaged","doctrina-imperatives-adeptus-mechanicus"],"profiles":[{"name":"Skorpius Disintegrator","stats":{"M":"10\"","T":"10","SV":"2+","W":"12","LD":"7+","OC":"3","INV":"-"},"notes":""}],"base":"Hull","weapons":[{"id":"armoured-hull","name":"Armoured hull","type":"melee","profiles":[{"name":"Armoured hull","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"belleros-energy-cannon","name":"Belleros energy cannon","type":"ranged","profiles":[{"name":"Belleros energy cannon","range":"36\"","a":"2D6","skill":"4+","s":"7","ap":"-2","d":"1","abilities":["Blast","Indirect Fire"]}]},{"id":"cognis-heavy-stubber","name":"Cognis heavy stubber","type":"ranged","profiles":[{"name":"Cognis heavy stubber","range":"36\"","a":"3","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Rapid Fire 3","Sustained Hits 1"]}]},{"id":"disruptor-missile-launcher","name":"Disruptor missile launcher","type":"ranged","profiles":[{"name":"Disruptor missile launcher","range":"36\"","a":"3","skill":"4+","s":"9","ap":"-2","d":"D6","abilities":["Twin-linked"]}]},{"id":"ferrumite-cannon","name":"Ferrumite cannon","type":"ranged","profiles":[{"name":"Ferrumite cannon","range":"48\"","a":"3","skill":"4+","s":"12","ap":"-3","d":"D6+1","abilities":[]}]}],"abilities":[{"id":"blistering-salvoes-adeptus-mechanicus","name":"Blistering Salvoes","label":"Blistering Salvoes","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"broad-spectrum-data-tether-skorpius-disintegrator-adeptus-mechanicus","name":"Broad Spectrum Data-tether","label":"Broad Spectrum Data-tether","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"doctrina-imperatives-adeptus-mechanicus","name":"Doctrina Imperatives","label":"Doctrina Imperatives","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Skorpius Disintegrator","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-hull":"Armoured hull","belleros-energy-cannon":"Belleros energy cannon","cognis-heavy-stubber":"Cognis heavy stubber","disruptor-missile-launcher":"Disruptor missile launcher","ferrumite-cannon":"Ferrumite cannon"},"loadout":{"rows":[{"name":"Skorpius Disintegrator","label":"Skorpius Disintegrator","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-hull",1],["cognis-heavy-stubber",3],["disruptor-missile-launcher",1]]]},{"picks":1,"repeats":false,"choices":[[["belleros-energy-cannon",1]],[["ferrumite-cannon",1]]]}],"alternate":[],"template":[["armoured-hull",1],["belleros-energy-cannon",1],["cognis-heavy-stubber",3],["disruptor-missile-launcher",1]],"bare":0,"caps":[["armoured-hull",1],["belleros-energy-cannon",1],["disruptor-missile-launcher",1],["ferrumite-cannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"skorpius-dunerider","name":"Skorpius Dunerider","role":"dedicated-transport","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Transport","Dedicated Transport","Imperium","Skitarii","Smoke","Skorpius Dunerider","Frame"],"factionKeywords":["Adeptus Mechanicus"],"owned":["Vehicle","Transport","Dedicated Transport","Imperium","Skitarii","Smoke","Skorpius Dunerider","Frame","Adeptus Mechanicus"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,75,1,3],[1,null,85,4,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["fire-support-adeptus-mechanicus","firing-deck","deadly-demise","broad-spectrum-data-tether-skorpius-disintegrator-adeptus-mechanicus","doctrina-imperatives-adeptus-mechanicus"],"profiles":[{"name":"Skorpius Dunerider","stats":{"M":"12\"","T":"9","SV":"3+","W":"11","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"Hull","weapons":[{"id":"armoured-hull","name":"Armoured hull","type":"melee","profiles":[{"name":"Armoured hull","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"cognis-heavy-stubber-array","name":"Cognis heavy stubber array","type":"ranged","profiles":[{"name":"Cognis heavy stubber array","range":"36\"","a":"9","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Rapid Fire 9","Sustained Hits 1","Twin-linked"]}]}],"abilities":[{"id":"fire-support-adeptus-mechanicus","name":"Fire Support","label":"Fire Support","kind":"unit","wargear":null,"phases":["movement","shooting","fight"],"text":""},{"id":"firing-deck","name":"Firing Deck","label":"Firing Deck 2","kind":"core","wargear":null,"phases":["movement","shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"broad-spectrum-data-tether-skorpius-disintegrator-adeptus-mechanicus","name":"Broad Spectrum Data-tether","label":"Broad Spectrum Data-tether","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"doctrina-imperatives-adeptus-mechanicus","name":"Doctrina Imperatives","label":"Doctrina Imperatives","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":{"capacity":12,"excluded":["Jump Pack"]},"rows":[{"name":"Skorpius Dunerider","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-hull":"Armoured hull","cognis-heavy-stubber-array":"Cognis heavy stubber array"},"loadout":{"rows":[{"name":"Skorpius Dunerider","label":"Skorpius Dunerider","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-hull",1],["cognis-heavy-stubber-array",1]]]}],"alternate":[],"template":[["armoured-hull",1],["cognis-heavy-stubber-array",1]],"bare":0,"caps":[["armoured-hull",1],["cognis-heavy-stubber-array",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"sydonian-dragoons-with-radium-jezzails","name":"Sydonian Dragoons with Radium Jezzails","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Smoke","Imperium","Skitarii","Sydonian","Dragoons with Radium Jezzails","Sydonian Dragoons with Radium Jezzails"],"factionKeywords":["Adeptus Mechanicus"],"owned":["Vehicle","Walker","Smoke","Imperium","Skitarii","Sydonian","Dragoons with Radium Jezzails","Sydonian Dragoons with Radium Jezzails","Adeptus Mechanicus"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,55,null,null],[2,null,95,null,null],[3,null,140,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["focused-hunters-adeptus-mechanicus","stealth","deadly-demise","broad-spectrum-data-tether-adeptus-mechanicus","doctrina-imperatives-adeptus-mechanicus"],"profiles":[{"name":"Sydonian Dragoons with Radium Jezzails","stats":{"M":"10\"","T":"7","SV":"3+","W":"7","LD":"7+","OC":"2","INV":"5+"},"notes":""}],"base":"105 x 70mm","weapons":[{"id":"ironstrider-feet","name":"Ironstrider feet","type":"melee","profiles":[{"name":"Ironstrider feet","range":"Melee","a":"3","skill":"4+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"phosphor-serpenta","name":"Phosphor serpenta","type":"ranged","profiles":[{"name":"Phosphor serpenta","range":"18\"","a":"1","skill":"4+","s":"5","ap":"-1","d":"2","abilities":["Ignores Cover","Pistol"]}]},{"id":"radium-jezzail","name":"Radium jezzail","type":"ranged","profiles":[{"name":"Radium jezzail","range":"36\"","a":"1","skill":"4+","s":"5","ap":"-2","d":"3","abilities":["Anti-Infantry 3+","Heavy","Precision"]}]}],"abilities":[{"id":"focused-hunters-adeptus-mechanicus","name":"Focused Hunters","label":"Focused Hunters","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 1","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"broad-spectrum-data-tether-adeptus-mechanicus","name":"Broad Spectrum Data-tether","label":"Broad Spectrum Data-tether","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"doctrina-imperatives-adeptus-mechanicus","name":"Doctrina Imperatives","label":"Doctrina Imperatives","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Sydonian Dragoon","min":1,"max":3,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"ironstrider-feet":"Ironstrider feet","phosphor-serpenta":"Phosphor serpenta","radium-jezzail":"Radium jezzail"},"loadout":{"rows":[{"name":"Sydonian Dragoon","label":"Sydonian Dragoon","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["ironstrider-feet",1],["phosphor-serpenta",1],["radium-jezzail",1]]]}],"alternate":[],"template":[["ironstrider-feet",1],["phosphor-serpenta",1],["radium-jezzail",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"sydonian-dragoons-with-taser-lances","name":"Sydonian Dragoons with Taser Lances","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Smoke","Imperium","Skitarii","Sydonian","Dragoons with Taser Lances","Sydonian Dragoons with Taser Lances"],"factionKeywords":["Adeptus Mechanicus"],"owned":["Vehicle","Walker","Smoke","Imperium","Skitarii","Sydonian","Dragoons with Taser Lances","Sydonian Dragoons with Taser Lances","Adeptus Mechanicus"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,60,null,null],[2,null,120,null,null],[3,null,170,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["dynamic-efficiency-adeptus-mechanicus","stealth","deadly-demise","broad-spectrum-data-tether-adeptus-mechanicus","doctrina-imperatives-adeptus-mechanicus"],"profiles":[{"name":"Sydonian Dragoons with Taser Lances","stats":{"M":"10\"","T":"7","SV":"3+","W":"7","LD":"7+","OC":"2","INV":"5+"},"notes":""}],"base":"105 x 70mm","weapons":[{"id":"phosphor-serpenta","name":"Phosphor serpenta","type":"ranged","profiles":[{"name":"Phosphor serpenta","range":"18\"","a":"1","skill":"4+","s":"5","ap":"-1","d":"2","abilities":["Ignores Cover","Pistol"]}]},{"id":"taser-lance","name":"Taser lance","type":"melee","profiles":[{"name":"Taser lance","range":"Melee","a":"4","skill":"4+","s":"7","ap":"-2","d":"2","abilities":["Anti-Walker 2+","Lance","Sustained Hits 2"]}]}],"abilities":[{"id":"dynamic-efficiency-adeptus-mechanicus","name":"Dynamic Efficiency","label":"Dynamic Efficiency","kind":"unit","wargear":null,"phases":["movement","charge"],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 1","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"broad-spectrum-data-tether-adeptus-mechanicus","name":"Broad Spectrum Data-tether","label":"Broad Spectrum Data-tether","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"doctrina-imperatives-adeptus-mechanicus","name":"Doctrina Imperatives","label":"Doctrina Imperatives","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Sydonian Dragoon","min":1,"max":3,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"phosphor-serpenta":"Phosphor serpenta","taser-lance":"Taser lance"},"loadout":{"rows":[{"name":"Sydonian Dragoon","label":"Sydonian Dragoon","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["phosphor-serpenta",1],["taser-lance",1]]]}],"alternate":[],"template":[["phosphor-serpenta",1],["taser-lance",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"sydonian-skatros","name":"Sydonian Skatros","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Imperium","Skitarii","Sydonian","Skatros","Sydonian Skatros"],"factionKeywords":["Adeptus Mechanicus"],"owned":["Infantry","Character","Imperium","Skitarii","Sydonian","Skatros","Sydonian Skatros","Adeptus Mechanicus"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,45,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["achillan-eye-adeptus-mechanicus","dread-snipers-adeptus-mechanicus","lone-operative","sydonian-sentinel-adeptus-mechanicus","stealth","doctrina-imperatives-adeptus-mechanicus"],"profiles":[{"name":"Sydonian Skatros","stats":{"M":"8\"","T":"4","SV":"4+","W":"4","LD":"7+","OC":"1","INV":"5+"},"notes":""}],"base":"40mm","weapons":[{"id":"mechanicus-pistol","name":"Mechanicus pistol","type":"ranged","profiles":[{"name":"Mechanicus pistol","range":"12\"","a":"1","skill":"3+","s":"6","ap":"-1","d":"1","abilities":["Devastating Wounds","Pistol"]}]},{"id":"radium-jezzail-sydonian-skatros","name":"Radium jezzail","type":"ranged","profiles":[{"name":"Radium jezzail","range":"36\"","a":"1","skill":"3+","s":"5","ap":"-2","d":"3","abilities":["Anti-Infantry 3+","Heavy","Precision"]}]},{"id":"skatros-transuranic-arquebus","name":"Skatros transuranic arquebus","type":"ranged","profiles":[{"name":"Skatros transuranic arquebus","range":"36\"","a":"1","skill":"3+","s":"7","ap":"-2","d":"D3","abilities":["Anti-Monster 4+","Anti-Vehicle 4+","Heavy","Precision"]}]},{"id":"sydonian-feet","name":"Sydonian feet","type":"melee","profiles":[{"name":"Sydonian feet","range":"Melee","a":"3","skill":"4+","s":"3","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"achillan-eye-adeptus-mechanicus","name":"Achillan Eye","label":"Achillan Eye","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"dread-snipers-adeptus-mechanicus","name":"Dread Snipers","label":"Dread Snipers","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"lone-operative","name":"Lone Operative","label":"Lone Operative","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"sydonian-sentinel-adeptus-mechanicus","name":"Sydonian Sentinel","label":"Sydonian Sentinel","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"doctrina-imperatives-adeptus-mechanicus","name":"Doctrina Imperatives","label":"Doctrina Imperatives","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Sydonian Skatros","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":true,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"mechanicus-pistol":"Mechanicus pistol","radium-jezzail-sydonian-skatros":"Radium jezzail","skatros-transuranic-arquebus":"Skatros transuranic arquebus","sydonian-feet":"Sydonian feet"},"loadout":{"rows":[{"name":"Sydonian Skatros","label":"Sydonian Skatros","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["mechanicus-pistol",1],["sydonian-feet",1]]]},{"picks":1,"repeats":false,"choices":[[["radium-jezzail-sydonian-skatros",1]],[["skatros-transuranic-arquebus",1]]]}],"alternate":[],"template":[["mechanicus-pistol",1],["radium-jezzail-sydonian-skatros",1],["sydonian-feet",1]],"bare":0,"caps":[["mechanicus-pistol",1],["radium-jezzail-sydonian-skatros",1],["skatros-transuranic-arquebus",1],["sydonian-feet",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"tech-priest-dominus","name":"Tech-Priest Dominus","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Imperium","Cult Mechanicus","Tech-Priest","Dominus","Tech-Priest Dominus"],"factionKeywords":["Adeptus Mechanicus"],"owned":["Infantry","Character","Imperium","Cult Mechanicus","Tech-Priest","Dominus","Tech-Priest Dominus","Adeptus Mechanicus"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,60,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["dataspike-adeptus-mechanicus","leader","lord-of-the-machine-cult-adeptus-mechanicus","doctrina-imperatives-adeptus-mechanicus"],"profiles":[{"name":"Tech-Priest Dominus","stats":{"M":"6\"","T":"4","SV":"2+","W":"4","LD":"7+","OC":"1","INV":"5+"},"notes":""}],"base":"50mm","weapons":[{"id":"eradication-ray","name":"Eradication ray","type":"ranged","profiles":[{"name":"Dissipated","range":"24\"","a":"D3","skill":"3+","s":"6","ap":"-1","d":"1","abilities":[]},{"name":"Focused","range":"12\"","a":"D3","skill":"3+","s":"6","ap":"-2","d":"2","abilities":[]}]},{"id":"macrostubber","name":"Macrostubber","type":"ranged","profiles":[{"name":"Macrostubber","range":"12\"","a":"5","skill":"3+","s":"4","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"omnissian-axe","name":"Omnissian axe","type":"melee","profiles":[{"name":"Omnissian axe","range":"Melee","a":"4","skill":"3+","s":"6","ap":"-2","d":"2","abilities":[]}]},{"id":"phosphor-serpenta-tech-priest-dominus","name":"Phosphor serpenta","type":"ranged","profiles":[{"name":"Phosphor serpenta","range":"18\"","a":"1","skill":"3+","s":"5","ap":"-1","d":"2","abilities":["Ignores Cover","Pistol"]}]},{"id":"volkite-blaster","name":"Volkite blaster","type":"ranged","profiles":[{"name":"Volkite blaster","range":"24\"","a":"3","skill":"3+","s":"5","ap":"0","d":"2","abilities":["Devastating Wounds"]}]}],"abilities":[{"id":"dataspike-adeptus-mechanicus","name":"Dataspike","label":"Dataspike","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"lord-of-the-machine-cult-adeptus-mechanicus","name":"Lord of the Machine Cult","label":"Lord of the Machine Cult","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"doctrina-imperatives-adeptus-mechanicus","name":"Doctrina Imperatives","label":"Doctrina Imperatives","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Tech-Priest Dominus","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"eradication-ray":"Eradication ray","macrostubber":"Macrostubber","omnissian-axe":"Omnissian axe","phosphor-serpenta-tech-priest-dominus":"Phosphor serpenta","volkite-blaster":"Volkite blaster"},"loadout":{"rows":[{"name":"Tech-Priest Dominus","label":"Tech-Priest Dominus","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["eradication-ray",1]],[["volkite-blaster",1]]]},{"picks":1,"repeats":false,"choices":[[["macrostubber",1]],[["phosphor-serpenta-tech-priest-dominus",1]]]},{"picks":1,"repeats":false,"choices":[[["omnissian-axe",1]]]}],"alternate":[],"template":[["macrostubber",1],["omnissian-axe",1],["volkite-blaster",1]],"bare":0,"caps":[["eradication-ray",1],["macrostubber",1],["omnissian-axe",1],["phosphor-serpenta-tech-priest-dominus",1],["volkite-blaster",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["corpuscarii-electro-priests","fulgurite-electro-priests","hastarii-exterminators","hastarii-fusiliers","kataphron-breachers","kataphron-destroyers","servitor-battleclade","skitarii-rangers","skitarii-vanguard"],"groups":[]}},{"id":"tech-priest-enginseer","name":"Tech-Priest Enginseer","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Imperium","Cult Mechanicus","Tech-Priest","Enginseer","Tech-Priest Enginseer"],"factionKeywords":["Adeptus Mechanicus"],"owned":["Infantry","Character","Imperium","Cult Mechanicus","Tech-Priest","Enginseer","Tech-Priest Enginseer","Adeptus Mechanicus"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,55,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["enginseer-adeptus-mechanicus","leader","omnissiahs-blessing-adeptus-mechanicus","vengeance-for-the-omnissiah-adeptus-mechanicus","doctrina-imperatives-adeptus-mechanicus"],"profiles":[{"name":"Tech-Priest Enginseer","stats":{"M":"6\"","T":"4","SV":"3+","W":"3","LD":"7+","OC":"1","INV":"5+"},"notes":""}],"base":"32mm","weapons":[{"id":"mechanicus-pistol","name":"Mechanicus pistol","type":"ranged","profiles":[{"name":"Mechanicus pistol","range":"12\"","a":"1","skill":"3+","s":"6","ap":"-1","d":"1","abilities":["Devastating Wounds","Pistol"]}]},{"id":"omnissian-axe-tech-priest-enginseer","name":"Omnissian axe","type":"melee","profiles":[{"name":"Omnissian axe","range":"Melee","a":"3","skill":"4+","s":"6","ap":"-2","d":"2","abilities":[]}]},{"id":"servo-arm","name":"Servo-arm","type":"melee","profiles":[{"name":"Servo-arm","range":"Melee","a":"1","skill":"4+","s":"6","ap":"-2","d":"2","abilities":["Extra Attacks"]}]}],"abilities":[{"id":"enginseer-adeptus-mechanicus","name":"Enginseer","label":"Enginseer","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"omnissiahs-blessing-adeptus-mechanicus","name":"Omnissiah\u2019s Blessing","label":"Omnissiah\u2019s Blessing","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"vengeance-for-the-omnissiah-adeptus-mechanicus","name":"Vengeance for the Omnissiah","label":"Vengeance for the Omnissiah","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"doctrina-imperatives-adeptus-mechanicus","name":"Doctrina Imperatives","label":"Doctrina Imperatives","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Tech-Priest Enginseer","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"mechanicus-pistol":"Mechanicus pistol","omnissian-axe-tech-priest-enginseer":"Omnissian axe","servo-arm":"Servo-arm"},"loadout":{"rows":[{"name":"Tech-Priest Enginseer","label":"Tech-Priest Enginseer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["mechanicus-pistol",1],["omnissian-axe-tech-priest-enginseer",1],["servo-arm",1]]]}],"alternate":[],"template":[["mechanicus-pistol",1],["omnissian-axe-tech-priest-enginseer",1],["servo-arm",1]],"bare":0,"caps":[["mechanicus-pistol",1],["omnissian-axe-tech-priest-enginseer",1],["servo-arm",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["corpuscarii-electro-priests","fulgurite-electro-priests","kataphron-breachers","kataphron-destroyers","skitarii-rangers","skitarii-vanguard"],"groups":[]}},{"id":"tech-priest-manipulus","name":"Tech-Priest Manipulus","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Imperium","Cult Mechanicus","Tech-Priest","Manipulus","Tech-Priest Manipulus"],"factionKeywords":["Adeptus Mechanicus"],"owned":["Infantry","Character","Imperium","Cult Mechanicus","Tech-Priest","Manipulus","Tech-Priest Manipulus","Adeptus Mechanicus"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,60,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["defend-the-divine-work-adeptus-mechanicus","galvanic-field-adeptus-mechanicus","leader","doctrina-imperatives-adeptus-mechanicus"],"profiles":[{"name":"Tech-Priest Manipulus","stats":{"M":"6\"","T":"4","SV":"2+","W":"4","LD":"7+","OC":"1","INV":"5+"},"notes":""}],"base":"50mm","weapons":[{"id":"magnarail-lance","name":"Magnarail lance","type":"ranged","profiles":[{"name":"Magnarail lance","range":"36\"","a":"1","skill":"3+","s":"7","ap":"-2","d":"3","abilities":["Heavy"]}]},{"id":"omnissian-staff","name":"Omnissian staff","type":"melee","profiles":[{"name":"Omnissian staff","range":"Melee","a":"4","skill":"3+","s":"6","ap":"-1","d":"2","abilities":[]}]},{"id":"transonic-cannon","name":"Transonic cannon","type":"ranged","profiles":[{"name":"Transonic cannon","range":"12\"","a":"D6","skill":"N/A","s":"4","ap":"0","d":"2","abilities":["Devastating Wounds","Torrent"]}]}],"abilities":[{"id":"defend-the-divine-work-adeptus-mechanicus","name":"Defend the Divine Work","label":"Defend the Divine Work","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"galvanic-field-adeptus-mechanicus","name":"Galvanic Field","label":"Galvanic Field","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"doctrina-imperatives-adeptus-mechanicus","name":"Doctrina Imperatives","label":"Doctrina Imperatives","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Tech-Priest Manipulus","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"magnarail-lance":"Magnarail lance","omnissian-staff":"Omnissian staff","transonic-cannon":"Transonic cannon"},"loadout":{"rows":[{"name":"Tech-Priest Manipulus","label":"Tech-Priest Manipulus","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["magnarail-lance",1]],[["transonic-cannon",1]]]},{"picks":1,"repeats":false,"choices":[[["omnissian-staff",1]]]}],"alternate":[],"template":[["magnarail-lance",1],["omnissian-staff",1]],"bare":0,"caps":[["magnarail-lance",1],["omnissian-staff",1],["transonic-cannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["corpuscarii-electro-priests","fulgurite-electro-priests","hastarii-exterminators","hastarii-fusiliers","kataphron-breachers","kataphron-destroyers","servitor-battleclade","skitarii-rangers","skitarii-vanguard"],"groups":[]}},{"id":"technoarcheologist","name":"Technoarcheologist","role":"character","attachmentRole":"support","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Imperium","Cult Mechanicus","Tech-Priest","Technoarcheologist"],"factionKeywords":["Adeptus Mechanicus"],"owned":["Infantry","Character","Imperium","Cult Mechanicus","Tech-Priest","Technoarcheologist","Adeptus Mechanicus"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,45,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["cogitative-instincts-adeptus-mechanicus","seekers-of-divine-arcana-adeptus-mechanicus","support","doctrina-imperatives-adeptus-mechanicus"],"profiles":[{"name":"Technoarcheologist","stats":{"M":"6\"","T":"4","SV":"3+","W":"3","LD":"7+","OC":"1","INV":"5+"},"notes":""}],"base":"32mm","weapons":[{"id":"mechanicus-pistol","name":"Mechanicus pistol","type":"ranged","profiles":[{"name":"Mechanicus pistol","range":"12\"","a":"1","skill":"3+","s":"6","ap":"-1","d":"1","abilities":["Devastating Wounds","Pistol"]}]},{"id":"servo-arc-claw","name":"Servo-arc claw","type":"melee","profiles":[{"name":"Servo-arc claw","range":"Melee","a":"3","skill":"4+","s":"8","ap":"-2","d":"2","abilities":["Anti-Vehicle 4+","Devastating Wounds"]}]}],"abilities":[{"id":"cogitative-instincts-adeptus-mechanicus","name":"Cogitative Instincts","label":"Cogitative Instincts","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"seekers-of-divine-arcana-adeptus-mechanicus","name":"Seekers of Divine Arcana","label":"Seekers of Divine Arcana","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"support","name":"Support","label":"Support","kind":"core","wargear":null,"phases":[],"text":""},{"id":"doctrina-imperatives-adeptus-mechanicus","name":"Doctrina Imperatives","label":"Doctrina Imperatives","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Technoarcheologist","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"mechanicus-pistol":"Mechanicus pistol","servo-arc-claw":"Servo-arc claw"},"loadout":{"rows":[{"name":"Technoarcheologist","label":"Technoarcheologist","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["mechanicus-pistol",1],["servo-arc-claw",1]]]}],"alternate":[],"template":[["mechanicus-pistol",1],["servo-arc-claw",1]],"bare":0,"caps":[["mechanicus-pistol",1],["servo-arc-claw",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["corpuscarii-electro-priests","fulgurite-electro-priests","hastarii-exterminators","hastarii-fusiliers","kataphron-breachers","kataphron-destroyers","servitor-battleclade","skitarii-rangers","skitarii-vanguard"],"groups":[]}},{"id":"thulia-ghuld","name":"Thulia Ghuld","role":"epic-hero","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Character","Epic Hero","Imperium","Cult Mechanicus","Tech-Priest","Thulia Ghuld","Mobile"],"factionKeywords":["Adeptus Mechanicus"],"owned":["Monster","Character","Epic Hero","Imperium","Cult Mechanicus","Tech-Priest","Thulia Ghuld","Mobile","Adeptus Mechanicus"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,180,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["mechanicus-bodyguard-adeptus-mechanicus","rod-of-the-war-forge-adeptus-mechanicus","secutor-of-olympus-adeptus-mechanicus","supreme-commander-adeptus-mechanicus","doctrina-imperatives-adeptus-mechanicus"],"profiles":[{"name":"Thulia Ghuld","stats":{"M":"8\"","T":"8","SV":"2+","W":"10","LD":"6+","OC":"3","INV":"4+"},"notes":""}],"base":"80mm","weapons":[{"id":"jericho-class-conversion-resonator","name":"Jericho\u2011class conversion resonator","type":"ranged","profiles":[{"name":"titanic impact","range":"24\"","a":"2","skill":"2+","s":"12","ap":"-3","d":"D6+2","abilities":["Devastating Wounds"]},{"name":"shockwave","range":"24\"","a":"D6+2","skill":"2+","s":"6","ap":"-2","d":"1","abilities":["Blast","Sustained Hits 1"]}]},{"id":"rod-of-the-war-forge","name":"Rod of the War Forge","type":"melee","profiles":[{"name":"strike","range":"Melee","a":"6","skill":"2+","s":"10","ap":"-2","d":"3","abilities":[]},{"name":"sweep","range":"Melee","a":"12","skill":"2+","s":"6","ap":"-1","d":"1","abilities":[]}]}],"abilities":[{"id":"mechanicus-bodyguard-adeptus-mechanicus","name":"Mechanicus Bodyguard","label":"Mechanicus Bodyguard","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"rod-of-the-war-forge-adeptus-mechanicus","name":"Rod of the War Forge","label":"Rod of the War Forge","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"secutor-of-olympus-adeptus-mechanicus","name":"Secutor of Olympus","label":"Secutor of Olympus","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"supreme-commander-adeptus-mechanicus","name":"Supreme Commander","label":"Supreme Commander","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"doctrina-imperatives-adeptus-mechanicus","name":"Doctrina Imperatives","label":"Doctrina Imperatives","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Thulia Ghuld","min":1,"max":1,"leader":false,"supreme":true,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"jericho-class-conversion-resonator":"Jericho\u2011class conversion resonator","rod-of-the-war-forge":"Rod of the War Forge"},"loadout":{"rows":[{"name":"Thulia Ghuld","label":"Thulia Ghuld","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["jericho-class-conversion-resonator",1],["rod-of-the-war-forge",1]]]}],"alternate":[],"template":[["jericho-class-conversion-resonator",1],["rod-of-the-war-forge",1]],"bare":0,"caps":[["jericho-class-conversion-resonator",1],["rod-of-the-war-forge",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null}],"detachments":[{"id":"cohort-acquisitus","name":"Cohort Acquisitus","dp":1,"forceDispositions":["Reconnaissance"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"noospheric-recon-adeptus-mechanicus","name":"Noospheric Recon","text":"","phases":["shooting"]}],"enhancements":[{"id":"explorator-dispensation-cohort-acquisitus-adeptus-mechanicus","name":"Explorator Dispensation","cost":20,"detachmentId":"cohort-acquisitus","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["skitarii-marshal",["Adeptus Mechanicus"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"stealth-screened-cybercanids-upgrade-cohort-acquisitus-adeptus-mechanicus","name":"Stealth-screened Cybercanids (Upgrade)","cost":15,"detachmentId":"cohort-acquisitus","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["serberys-raiders",["Adeptus Mechanicus"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"repolarised-augurs-cohort-acquisitus-adeptus-mechanicus","name":"REPOLARISED AUGURS","cp":1,"type":null,"phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["RECON AUGURY"],"text":""},{"id":"clandestine-reposition-cohort-acquisitus-adeptus-mechanicus","name":"CLANDESTINE REPOSITION","cp":1,"type":null,"phases":["fight"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"defect-scrutiny-cohort-acquisitus-adeptus-mechanicus","name":"DEFECT SCRUTINY","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Adeptus Mechanicus"],"text":""}]},{"id":"cohort-cybernetica","name":"Cohort Cybernetica","dp":1,"forceDispositions":["Take and Hold"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"cyber-psalm-programming-adeptus-mechanicus","name":"Cyber-psalm Programming","text":"","phases":["command","movement"]}],"enhancements":[{"id":"necromechanic-cohort-cybernetica-adeptus-mechanicus","name":"Necromechanic","cost":20,"detachmentId":"cohort-cybernetica","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Tech-Priest"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"lord-of-machines-cohort-cybernetica-adeptus-mechanicus","name":"Lord of Machines","cost":15,"detachmentId":"cohort-cybernetica","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Tech-Priest"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"emotionless-clarity-cohort-cybernetica-adeptus-mechanicus","name":"Emotionless Clarity","cost":10,"detachmentId":"cohort-cybernetica","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Tech-Priest"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"arch-negator-cohort-cybernetica-adeptus-mechanicus","name":"Arch-negator","cost":5,"detachmentId":"cohort-cybernetica","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Tech-Priest"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"motive-imperative-cohort-cybernetica-adeptus-mechanicus","name":"MOTIVE IMPERATIVE","cp":1,"type":"battle-tactic","phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Adeptus Mechanicus","Vehicle"],"text":""},{"id":"auto-divinatory-targeting-cohort-cybernetica-adeptus-mechanicus","name":"AUTO-DIVINATORY TARGETING","cp":1,"type":"battle-tactic","phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"machine-spirit-resurgent-cohort-cybernetica-adeptus-mechanicus","name":"MACHINE SPIRIT RESURGENT","cp":1,"type":"epic-deed","phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"machine-superiority-cohort-cybernetica-adeptus-mechanicus","name":"MACHINE SUPERIORITY","cp":1,"type":"epic-deed","phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"transcendent-cogitation-cohort-cybernetica-adeptus-mechanicus","name":"TRANSCENDENT COGITATION","cp":1,"type":"strategic-ploy","phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"benevolence-of-the-omnissiah-cohort-cybernetica-adeptus-mechanicus","name":"BENEVOLENCE OF THE OMNISSIAH","cp":1,"type":"battle-tactic","phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"data-psalm-conclave","name":"Data-psalm Conclave","dp":2,"forceDispositions":["Disruption"],"tags":["data-psalm"],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"benedictions-of-the-omnissiah-adeptus-mechanicus","name":"Benedictions of the Omnissiah","text":"","phases":["command","shooting","charge","fight"]}],"enhancements":[{"id":"mechanicus-locum-data-psalm-conclave-adeptus-mechanicus","name":"Mechanicus Locum","cost":5,"detachmentId":"data-psalm-conclave","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Tech-Priest"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"mantle-of-the-gnosticarch-data-psalm-conclave-adeptus-mechanicus","name":"Mantle of the Gnosticarch","cost":10,"detachmentId":"data-psalm-conclave","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Tech-Priest"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"data-blessed-autosermon-data-psalm-conclave-adeptus-mechanicus","name":"Data-blessed Autosermon","cost":15,"detachmentId":"data-psalm-conclave","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Tech-Priest"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"temporcopia-data-psalm-conclave-adeptus-mechanicus","name":"Temporcopia","cost":20,"detachmentId":"data-psalm-conclave","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Tech-Priest"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"incantation-of-the-iron-soul-data-psalm-conclave-adeptus-mechanicus","name":"INCANTATION OF THE IRON SOUL","cp":1,"type":"battle-tactic","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Cult Mechanicus"],"text":""},{"id":"chant-of-the-remorseless-fist-data-psalm-conclave-adeptus-mechanicus","name":"CHANT OF THE REMORSELESS FIST","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Cult Mechanicus"],"text":""},{"id":"verse-of-vengeance-data-psalm-conclave-adeptus-mechanicus","name":"VERSE OF VENGEANCE","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Cult Mechanicus"],"text":""},{"id":"tribute-of-emphatic-veneration-data-psalm-conclave-adeptus-mechanicus","name":"TRIBUTE OF EMPHATIC VENERATION","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"litany-of-the-electromancer-data-psalm-conclave-adeptus-mechanicus","name":"LITANY OF THE ELECTROMANCER","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"luminescent-blessing-data-psalm-conclave-adeptus-mechanicus","name":"LUMINESCENT BLESSING","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Cult Mechanicus"],"text":""}]},{"id":"eradication-cohort","name":"Eradication Cohort","dp":2,"forceDispositions":["Purge the Foe"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"murderous-imperative-adeptus-mechanicus","name":"Murderous Imperative","text":"","phases":["shooting","fight"]}],"enhancements":[{"id":"omnicogitator-eradication-cohort-adeptus-mechanicus","name":"Omnicogitator","cost":25,"detachmentId":"eradication-cohort","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Marshal","Skitarii"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"martial-signatum-amplificator-eradication-cohort-adeptus-mechanicus","name":"Martial Signatum Amplificator","cost":15,"detachmentId":"eradication-cohort","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Tech-Priest"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"belicosa-class-capacitor-vanes-eradication-cohort-adeptus-mechanicus","name":"Belicosa-class Capacitor Vanes","cost":25,"detachmentId":"eradication-cohort","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Adeptus Mechanicus"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"omnissiahs-fury-eradication-cohort-adeptus-mechanicus","name":"Omnissiah\u2019s Fury","cost":10,"detachmentId":"eradication-cohort","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Marshal","Skitarii"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"servo-driven-charge-eradication-cohort-adeptus-mechanicus","name":"SERVO-DRIVEN CHARGE","cp":1,"type":"wargear","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Adeptus Mechanicus"],"text":""},{"id":"unrelenting-aggression-eradication-cohort-adeptus-mechanicus","name":"UNRELENTING AGGRESSION","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Adeptus Mechanicus"],"text":""},{"id":"unshackled-wrath-eradication-cohort-adeptus-mechanicus","name":"UNSHACKLED WRATH","cp":1,"type":"wargear","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"threat-cogitation-targeters-eradication-cohort-adeptus-mechanicus","name":"THREAT-COGITATION TARGETERS","cp":1,"type":"wargear","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Skitarii","Vehicle"],"text":""},{"id":"precision-onslaught-eradication-cohort-adeptus-mechanicus","name":"PRECISION ONSLAUGHT","cp":1,"type":"battle-tactic","phases":["charge"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Sicarian"],"text":""},{"id":"analytic-reprisals-eradication-cohort-adeptus-mechanicus","name":"ANALYTIC REPRISALS","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Infantry","Skitarii"],"text":""}]},{"id":"explorator-maniple","name":"Explorator Maniple","dp":2,"forceDispositions":["Priority Assets"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"acquisition-at-any-cost-adeptus-mechanicus","name":"Acquisition at any Cost","text":"","phases":["command","shooting","fight"]}],"enhancements":[{"id":"magos-explorator-maniple-adeptus-mechanicus","name":"Magos","cost":10,"detachmentId":"explorator-maniple","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Tech-Priest"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"genetor-explorator-maniple-adeptus-mechanicus","name":"Genetor","cost":20,"detachmentId":"explorator-maniple","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Tech-Priest"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"logis-explorator-maniple-adeptus-mechanicus","name":"Logis","cost":15,"detachmentId":"explorator-maniple","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Tech-Priest"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"artisan-explorator-maniple-adeptus-mechanicus","name":"Artisan","cost":10,"detachmentId":"explorator-maniple","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Tech-Priest"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"cached-acquisition-explorator-maniple-adeptus-mechanicus","name":"CACHED ACQUISITION","cp":1,"type":"epic-deed","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Adeptus Mechanicus"],"text":""},{"id":"priority-reclamation-explorator-maniple-adeptus-mechanicus","name":"PRIORITY RECLAMATION","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Adeptus Mechanicus"],"text":""},{"id":"infoslave-skull-explorator-maniple-adeptus-mechanicus","name":"INFOSLAVE SKULL","cp":1,"type":"wargear","phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"auto-oracular-retrieval-explorator-maniple-adeptus-mechanicus","name":"AUTO-ORACULAR RETRIEVAL","cp":2,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Adeptus Mechanicus"],"text":""},{"id":"incense-exhausts-explorator-maniple-adeptus-mechanicus","name":"INCENSE EXHAUSTS","cp":1,"type":"wargear","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"reactive-safeguard-explorator-maniple-adeptus-mechanicus","name":"REACTIVE SAFEGUARD","cp":1,"type":"strategic-ploy","phases":["charge"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"haloscreed-battle-clade","name":"Haloscreed Battle Clade","dp":3,"forceDispositions":["Priority Assets","Purge the Foe"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"noospheric-transference-adeptus-mechanicus","name":"Noospheric Transference","text":"","phases":["command","movement","charge"]}],"enhancements":[{"id":"transoracular-dyad-wafers-haloscreed-battle-clade-adeptus-mechanicus","name":"Transoracular Dyad Wafers","cost":15,"detachmentId":"haloscreed-battle-clade","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Cybernetica Datasmith"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"cognitive-reinforcement-haloscreed-battle-clade-adeptus-mechanicus","name":"Cognitive Reinforcement","cost":30,"detachmentId":"haloscreed-battle-clade","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Adeptus Mechanicus"]],"datasheetGroups":[],"excluded":["Cybernetica Datasmith"],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"sanctified-ordnance-haloscreed-battle-clade-adeptus-mechanicus","name":"Sanctified Ordnance","cost":10,"detachmentId":"haloscreed-battle-clade","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Adeptus Mechanicus"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"inloaded-lethality-haloscreed-battle-clade-adeptus-mechanicus","name":"Inloaded Lethality","cost":15,"detachmentId":"haloscreed-battle-clade","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Manipulus"],["Dominus"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"eradication-protocols-haloscreed-battle-clade-adeptus-mechanicus","name":"ERADICATION PROTOCOLS","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Adeptus Mechanicus"],"text":""},{"id":"targeting-override-haloscreed-battle-clade-adeptus-mechanicus","name":"TARGETING OVERRIDE","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Adeptus Mechanicus"],"text":""},{"id":"neural-overload-haloscreed-battle-clade-adeptus-mechanicus","name":"NEURAL OVERLOAD","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"aggressive-impulse-haloscreed-battle-clade-adeptus-mechanicus","name":"AGGRESSIVE IMPULSE","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Skorpius Dunerider"],"text":""},{"id":"guided-retreat-haloscreed-battle-clade-adeptus-mechanicus","name":"GUIDED RETREAT","cp":1,"type":"battle-tactic","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Adeptus Mechanicus"],"text":""},{"id":"analytical-divination-haloscreed-battle-clade-adeptus-mechanicus","name":"ANALYTICAL DIVINATION","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Adeptus Mechanicus","Infantry"],"text":""}]},{"id":"lords-of-the-forge","name":"Lords of the Forge","dp":2,"forceDispositions":["Priority Assets"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"war-form-mantles-adeptus-mechanicus","name":"War-form Mantles","text":"","phases":["shooting"]}],"enhancements":[{"id":"vinghs-wafers-of-dynamism-lords-of-the-forge-adeptus-mechanicus","name":"Vingh\u2019s Wafers of Dynamism","cost":25,"detachmentId":"lords-of-the-forge","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["cybernetica-datasmith",["Adeptus Mechanicus"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"tl-4-9-lords-of-the-forge-adeptus-mechanicus","name":"TL-4\u00f89","cost":30,"detachmentId":"lords-of-the-forge","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Adeptus Mechanicus","Tech-Priest"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"scriptural-prognosis-lords-of-the-forge-adeptus-mechanicus","name":"SCRIPTURAL PROGNOSIS","cp":1,"type":null,"phases":["shooting","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Tech-Priest"],"text":""},{"id":"overloaded-safeguards-lords-of-the-forge-adeptus-mechanicus","name":"OVERLOADED SAFEGUARDS","cp":1,"type":null,"phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Tech-Priest"],"text":""},{"id":"holy-avarice-lords-of-the-forge-adeptus-mechanicus","name":"HOLY AVARICE","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Tech-Priest"],"text":""}]},{"id":"luminen-auto-choir","name":"Luminen Auto-choir","dp":1,"forceDispositions":["Disruption"],"tags":["data-psalm"],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"cyber-static-canticles-adeptus-mechanicus","name":"Cyber-static Canticles","text":"","phases":["shooting","fight"]}],"enhancements":[{"id":"voltagheist-reliquary-luminen-auto-choir-adeptus-mechanicus","name":"Voltagheist Reliquary","cost":15,"detachmentId":"luminen-auto-choir","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Adeptus Mechanicus","Tech-Priest"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"electromiasmic-brazier-luminen-auto-choir-adeptus-mechanicus","name":"Electromiasmic Brazier","cost":10,"detachmentId":"luminen-auto-choir","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Adeptus Mechanicus","Tech-Priest"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"chant-of-electrotraction-luminen-auto-choir-adeptus-mechanicus","name":"CHANT OF ELECTROTRACTION","cp":1,"type":null,"phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Electro-Priests"],"text":""},{"id":"echoes-of-the-conduit-wars-luminen-auto-choir-adeptus-mechanicus","name":"ECHOES OF THE CONDUIT WARS","cp":1,"type":null,"phases":["shooting","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Electro-Priests"],"text":""},{"id":"momentum-feedback-luminen-auto-choir-adeptus-mechanicus","name":"MOMENTUM FEEDBACK","cp":1,"type":null,"phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Electro-Priests"],"text":""}]},{"id":"rad-zone-corps","name":"Rad-Zone Corps","dp":2,"forceDispositions":["Take and Hold"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"rad-bombardment-adeptus-mechanicus","name":"Rad-Bombardment","text":"","phases":["command"]}],"enhancements":[{"id":"radial-suffusion-rad-zone-corps-adeptus-mechanicus","name":"Radial Suffusion","cost":25,"detachmentId":"rad-zone-corps","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Adeptus Mechanicus"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"malphonic-susurrus-rad-zone-corps-adeptus-mechanicus","name":"Malphonic Susurrus","cost":20,"detachmentId":"rad-zone-corps","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Adeptus Mechanicus"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"peerless-eradicator-rad-zone-corps-adeptus-mechanicus","name":"Peerless Eradicator","cost":20,"detachmentId":"rad-zone-corps","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Adeptus Mechanicus"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"autoclavic-denunciation-rad-zone-corps-adeptus-mechanicus","name":"Autoclavic Denunciation","cost":15,"detachmentId":"rad-zone-corps","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Adeptus Mechanicus"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"baleful-halo-rad-zone-corps-adeptus-mechanicus","name":"BALEFUL HALO","cp":2,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"extinction-order-rad-zone-corps-adeptus-mechanicus","name":"EXTINCTION ORDER","cp":1,"type":"strategic-ploy","phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Tech-Priest"],"text":""},{"id":"aggressor-imperative-rad-zone-corps-adeptus-mechanicus","name":"AGGRESSOR IMPERATIVE","cp":1,"type":"battle-tactic","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"pre-calibrated-purge-solution-rad-zone-corps-adeptus-mechanicus","name":"PRE-CALIBRATED PURGE SOLUTION","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"lethal-dosage-rad-zone-corps-adeptus-mechanicus","name":"LETHAL DOSAGE","cp":1,"type":"wargear","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Adeptus Mechanicus"],"text":""},{"id":"bulwark-imperative-rad-zone-corps-adeptus-mechanicus","name":"BULWARK IMPERATIVE","cp":2,"type":"battle-tactic","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"skitarii-hunter-cohort","name":"Skitarii Hunter Cohort","dp":2,"forceDispositions":["Reconnaissance"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"stealth-optimisation-adeptus-mechanicus","name":"Stealth Optimisation","text":"","phases":["shooting"]}],"enhancements":[{"id":"cantic-thrallnet-skitarii-hunter-cohort-adeptus-mechanicus","name":"Cantic Thrallnet","cost":25,"detachmentId":"skitarii-hunter-cohort","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Marshal"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"clandestine-infiltrator-skitarii-hunter-cohort-adeptus-mechanicus","name":"Clandestine Infiltrator","cost":15,"detachmentId":"skitarii-hunter-cohort","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Skitarii"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"veiled-hunter-skitarii-hunter-cohort-adeptus-mechanicus","name":"Veiled Hunter","cost":10,"detachmentId":"skitarii-hunter-cohort","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Marshal"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"battle-sphere-uplink-skitarii-hunter-cohort-adeptus-mechanicus","name":"Battle-sphere Uplink","cost":25,"detachmentId":"skitarii-hunter-cohort","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Skitarii"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"bionic-endurance-skitarii-hunter-cohort-adeptus-mechanicus","name":"BIONIC ENDURANCE","cp":1,"type":"strategic-ploy","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"binharic-offence-skitarii-hunter-cohort-adeptus-mechanicus","name":"BINHARIC OFFENCE","cp":2,"type":"strategic-ploy","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"expedited-purge-protocol-skitarii-hunter-cohort-adeptus-mechanicus","name":"EXPEDITED PURGE PROTOCOL","cp":1,"type":"strategic-ploy","phases":["charge"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Skitarii"],"text":""},{"id":"isolate-and-destroy-skitarii-hunter-cohort-adeptus-mechanicus","name":"ISOLATE AND DESTROY","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"shroud-protocols-skitarii-hunter-cohort-adeptus-mechanicus","name":"SHROUD PROTOCOLS","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Infantry","Skitarii"],"text":""},{"id":"programmed-withdrawal-skitarii-hunter-cohort-adeptus-mechanicus","name":"PROGRAMMED WITHDRAWAL","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]}]});
+// Generated by tools/build-data.mjs from @alpaca-software/40kdc-data@1.5.5. Do not edit by hand.
+// Compact tuples:
+//   points:           [models, modelsMax|null, cost, firstCopy|null, lastCopy|null]
+//   detachmentPoints: [detachmentId, models, modelsMax|null, cost, firstCopy|null, lastCopy|null]
+//   wargearCosts:     [itemId, cost per copy]
+//   loadout items:    [itemId, count]; limit points: [fromModels, maxChoices, maxPerChoice|null]; caps: [itemId, max]
+//   sizes[].splits[]: rows = models per loadout row; loadout.rows[r][m] = { mode, picks: [slot][pick] = choice index }
+
+FACTION_LIBRARY.register({
+  id: "adeptus-mechanicus",
+  name: "Adeptus Mechanicus",
+  parentId: null,
+  keywords: ["Imperium", "Adeptus Mechanicus"],
+  alliance: "Imperium",
+  armyRules: [
+    {
+      id: "doctrina-imperatives-adeptus-mechanicus",
+      name: "Doctrina Imperatives",
+      sections: [],
+      phases: [],
+      text: "At the start of the battle round, you can use this ability, until the end of the battle round:\n  - Select one:\n    - PROTECTOR IMPERATIVE: Ranged weapons equipped by models in this unit gain [HEAVY]; improve the Ballistic Skill characteristic of ranged weapons equipped by models in this unit by 1; against melee attacks, if this unit has the BATTLELINE keyword or while this unit is within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit, subtract 1 from the attacking unit's Hit rolls.\n    - CONQUEROR IMPERATIVE: Ranged weapons equipped by models in this unit gain [ASSAULT]; improve the Weapon Skill characteristic of melee weapons equipped by models in this unit by 1; if this unit has the BATTLELINE keyword or while this unit is within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit, improve this unit's Armour Penetration characteristic by 1.",
+      generated: true,
+      quality: null
+    }
+  ],
+  keywordLimits: [],
+  choiceGroups: [],
+  units: [
+    {
+      id: "archaeopter-fusilave",
+      name: "Archaeopter Fusilave",
+      aliases: [],
+      bsdata: ["7662-5fde-16f1-5267"],
+      itemRefs: { "eea3-949a-21d2-d33f": "armoured-hull", "5e69-8258-9ee5-3b6b": "cognis-heavy-stubber-array" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Aircraft", "Fly", "Imperium", "Skitarii", "Archaeopter Fusilave"],
+      factionKeywords: ["Adeptus Mechanicus"],
+      owned: ["Vehicle", "Aircraft", "Fly", "Imperium", "Skitarii", "Archaeopter Fusilave", "Adeptus Mechanicus"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 160, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "bomb-rack-adeptus-mechanicus",
+        "deadly-demise",
+        "chaff-launcher-adeptus-mechanicus",
+        "command-uplink-adeptus-mechanicus",
+        "doctrina-imperatives-adeptus-mechanicus"
+      ],
+      profiles: [{ name: "Archaeopter Fusilave", stats: { M: "-", T: "9", SV: "3+", W: "10", LD: "7+", OC: "-", INV: "-" }, notes: "" }],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "armoured-hull",
+          name: "Armoured hull",
+          type: "melee",
+          profiles: [{ name: "Armoured hull", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "cognis-heavy-stubber-array",
+          name: "Cognis heavy stubber array",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Cognis heavy stubber array",
+              range: "36\"",
+              a: "9",
+              skill: "4+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Rapid Fire 9", "Sustained Hits 1", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "bomb-rack-adeptus-mechanicus",
+          name: "Bomb Rack",
+          label: "Bomb Rack",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "At the end of your opponent's Fight phase, select one enemy unit without the Lone Operative ability visible to this model that is within 24\" of this unit. Roll 6 D6: for each 4+, that unit suffers 1 mortal wound.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "chaff-launcher-adeptus-mechanicus",
+          name: "Chaff Launcher",
+          label: "Chaff Launcher",
+          kind: "unit",
+          wargear: "chaff-launcher",
+          phases: [],
+          text: "This model gains the SMOKE keyword.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "command-uplink-adeptus-mechanicus",
+          name: "Command Uplink",
+          label: "Command Uplink",
+          kind: "unit",
+          wargear: "command-uplink",
+          phases: ["command"],
+          text: "Each time you target this unit with a Stratagem, roll one D6: on a 5+, you gain 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "doctrina-imperatives-adeptus-mechanicus",
+          name: "Doctrina Imperatives",
+          label: "Doctrina Imperatives",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Archaeopter Fusilave",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-hull": "Armoured hull",
+        "cognis-heavy-stubber-array": "Cognis heavy stubber array",
+        "command-uplink": "Command uplink",
+        "chaff-launcher": "Chaff launcher"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Archaeopter Fusilave",
+            label: "Archaeopter Fusilave",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["armoured-hull", 1], ["cognis-heavy-stubber-array", 1]]] },
+              { picks: 1, repeats: false, choices: [[["chaff-launcher", 1]], [["command-uplink", 1]]] }
+            ],
+            alternate: [],
+            template: [["armoured-hull", 1], ["cognis-heavy-stubber-array", 1], ["command-uplink", 1]],
+            bare: 0,
+            caps: [["armoured-hull", 1], ["chaff-launcher", 1], ["cognis-heavy-stubber-array", 1], ["command-uplink", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "archaeopter-stratoraptor",
+      name: "Archaeopter Stratoraptor",
+      aliases: [],
+      bsdata: ["d54e-1007-26b5-6a79"],
+      itemRefs: {
+        "eea3-949a-21d2-d33f": "armoured-hull",
+        "1aed-a297-70d2-78b4": "cognis-heavy-stubber",
+        "5f4f-99c8-1bac-711c": "cognis-heavy-stubber",
+        "837a-e87a-1c36-80ba": "cognis-heavy-stubber",
+        "88b0-793f-b85c-680b": "cognis-heavy-stubber",
+        "c2ef-d725-c7b5-577": "heavy-phosphor-blaster",
+        "dbd8-3286-ba4d-3fb9": "heavy-phosphor-blaster",
+        "44e-ae99-4e59-39a1": "twin-cognis-lascannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Aircraft", "Fly", "Imperium", "Skitarii", "Archaeopter Stratoraptor"],
+      factionKeywords: ["Adeptus Mechanicus"],
+      owned: ["Vehicle", "Aircraft", "Fly", "Imperium", "Skitarii", "Archaeopter Stratoraptor", "Adeptus Mechanicus"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 185, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "chaff-launcher-adeptus-mechanicus",
+        "command-uplink-adeptus-mechanicus",
+        "deadly-demise",
+        "strafing-run-adeptus-mechanicus",
+        "doctrina-imperatives-adeptus-mechanicus"
+      ],
+      profiles: [{ name: "Archaeopter Stratoraptor", stats: { M: "-", T: "9", SV: "3+", W: "10", LD: "7+", OC: "-", INV: "-" }, notes: "" }],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "armoured-hull",
+          name: "Armoured hull",
+          type: "melee",
+          profiles: [{ name: "Armoured hull", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "cognis-heavy-stubber",
+          name: "Cognis heavy stubber",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Cognis heavy stubber",
+              range: "36\"",
+              a: "3",
+              skill: "4+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Rapid Fire 3", "Sustained Hits 1"]
+            }
+          ]
+        },
+        {
+          id: "heavy-phosphor-blaster",
+          name: "Heavy phosphor blaster",
+          type: "ranged",
+          profiles: [
+            { name: "Heavy phosphor blaster", range: "36\"", a: "3", skill: "4+", s: "6", ap: "-1", d: "2", abilities: ["Ignores Cover"] }
+          ]
+        },
+        {
+          id: "twin-cognis-lascannon",
+          name: "Twin cognis lascannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin cognis lascannon",
+              range: "48\"",
+              a: "1",
+              skill: "4+",
+              s: "12",
+              ap: "-3",
+              d: "D6+1",
+              abilities: ["Sustained Hits 1", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "chaff-launcher-adeptus-mechanicus",
+          name: "Chaff Launcher",
+          label: "Chaff Launcher",
+          kind: "unit",
+          wargear: "chaff-launcher",
+          phases: [],
+          text: "This model gains the SMOKE keyword.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "command-uplink-adeptus-mechanicus",
+          name: "Command Uplink",
+          label: "Command Uplink",
+          kind: "unit",
+          wargear: "command-uplink",
+          phases: ["command"],
+          text: "Each time you target this unit with a Stratagem, roll one D6: on a 5+, you gain 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "strafing-run-adeptus-mechanicus",
+          name: "Strafing Run",
+          label: "Strafing Run",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While making ranged attacks against a unit that is not a FLY, add 1 to this model's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "doctrina-imperatives-adeptus-mechanicus",
+          name: "Doctrina Imperatives",
+          label: "Doctrina Imperatives",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Archaeopter Stratoraptor",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-hull": "Armoured hull",
+        "cognis-heavy-stubber": "Cognis heavy stubber",
+        "heavy-phosphor-blaster": "Heavy phosphor blaster",
+        "twin-cognis-lascannon": "Twin cognis lascannon",
+        "command-uplink": "Command uplink",
+        "chaff-launcher": "Chaff launcher"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Archaeopter Stratoraptor",
+            label: "Archaeopter Stratoraptor",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["armoured-hull", 1], ["cognis-heavy-stubber", 2], ["heavy-phosphor-blaster", 2], ["twin-cognis-lascannon", 1]]]
+              },
+              { picks: 1, repeats: false, choices: [[["chaff-launcher", 1]], [["command-uplink", 1]]] }
+            ],
+            alternate: [],
+            template: [
+              ["armoured-hull", 1],
+              ["cognis-heavy-stubber", 2],
+              ["command-uplink", 1],
+              ["heavy-phosphor-blaster", 2],
+              ["twin-cognis-lascannon", 1]
+            ],
+            bare: 0,
+            caps: [["armoured-hull", 1], ["chaff-launcher", 1], ["command-uplink", 1], ["twin-cognis-lascannon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "archaeopter-transvector",
+      name: "Archaeopter Transvector",
+      aliases: [],
+      bsdata: ["295-769-8893-2bb0"],
+      itemRefs: { "eea3-949a-21d2-d33f": "armoured-hull", "5e69-8258-9ee5-3b6b": "cognis-heavy-stubber-array" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Transport", "Fly", "Imperium", "Skitarii", "Archaeopter Transvector"],
+      factionKeywords: ["Adeptus Mechanicus"],
+      owned: ["Vehicle", "Transport", "Fly", "Imperium", "Skitarii", "Archaeopter Transvector", "Adeptus Mechanicus"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 145, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "aerial-deployment-adeptus-mechanicus",
+        "deep-strike",
+        "deadly-demise",
+        "hover",
+        "chaff-launcher-adeptus-mechanicus",
+        "command-uplink-adeptus-mechanicus",
+        "doctrina-imperatives-adeptus-mechanicus"
+      ],
+      profiles: [
+        { name: "Archaeopter Transvector", stats: { M: "14\"", T: "9", SV: "3+", W: "10", LD: "7+", OC: "0", INV: "-" }, notes: "" }
+      ],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "armoured-hull",
+          name: "Armoured hull",
+          type: "melee",
+          profiles: [{ name: "Armoured hull", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "cognis-heavy-stubber-array",
+          name: "Cognis heavy stubber array",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Cognis heavy stubber array",
+              range: "36\"",
+              a: "9",
+              skill: "4+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Rapid Fire 9", "Sustained Hits 1", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "aerial-deployment-adeptus-mechanicus",
+          name: "Aerial Deployment",
+          label: "Aerial Deployment",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "During the first battle round, during your Movement phase, this unit can make an Ingress move.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "hover",
+          name: "Hover",
+          label: "Hover",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "chaff-launcher-adeptus-mechanicus",
+          name: "Chaff Launcher",
+          label: "Chaff Launcher",
+          kind: "unit",
+          wargear: "chaff-launcher",
+          phases: [],
+          text: "This model gains the SMOKE keyword.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "command-uplink-adeptus-mechanicus",
+          name: "Command Uplink",
+          label: "Command Uplink",
+          kind: "unit",
+          wargear: "command-uplink",
+          phases: ["command"],
+          text: "Each time you target this unit with a Stratagem, roll one D6: on a 5+, you gain 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "doctrina-imperatives-adeptus-mechanicus",
+          name: "Doctrina Imperatives",
+          label: "Doctrina Imperatives",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 11, excluded: ["Jump Pack"] },
+      rows: [
+        {
+          name: "Archaeopter Transvector",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-hull": "Armoured hull",
+        "cognis-heavy-stubber-array": "Cognis heavy stubber array",
+        "command-uplink": "Command uplink",
+        "chaff-launcher": "Chaff launcher"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Archaeopter Transvector",
+            label: "Archaeopter Transvector",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["armoured-hull", 1], ["cognis-heavy-stubber-array", 1]]] },
+              { picks: 1, repeats: false, choices: [[["chaff-launcher", 1]], [["command-uplink", 1]]] }
+            ],
+            alternate: [],
+            template: [["armoured-hull", 1], ["cognis-heavy-stubber-array", 1], ["command-uplink", 1]],
+            bare: 0,
+            caps: [["armoured-hull", 1], ["chaff-launcher", 1], ["cognis-heavy-stubber-array", 1], ["command-uplink", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "belisarius-cawl",
+      name: "Belisarius Cawl",
+      aliases: [],
+      bsdata: ["1f1e-2989-4762-cf88"],
+      itemRefs: {
+        "2f59-b41c-83be-4efe": "arc-scourge",
+        "4858-7bde-a8d4-e7da": "cawls-omnissian-axe",
+        "665-8af3-4b52-8ac6": "mechadendrite-hive",
+        "238d-d584-47ee-856d": "solar-atomiser"
+      },
+      role: "epic-hero",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Character", "Epic Hero", "Imperium", "Tech-Priest", "Cult Mechanicus", "Belisarius Cawl", "Mobile"],
+      factionKeywords: ["Adeptus Mechanicus"],
+      owned: [
+        "Monster",
+        "Character",
+        "Epic Hero",
+        "Imperium",
+        "Tech-Priest",
+        "Cult Mechanicus",
+        "Belisarius Cawl",
+        "Mobile",
+        "Adeptus Mechanicus"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 220, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "canticles-of-the-omnissiah-adeptus-mechanicus",
+        "mechanicus-bodyguard-adeptus-mechanicus",
+        "self-repair-mechanisms-adeptus-mechanicus",
+        "supreme-commander-adeptus-mechanicus",
+        "doctrina-imperatives-adeptus-mechanicus"
+      ],
+      profiles: [{ name: "Belisarius Cawl", stats: { M: "8\"", T: "8", SV: "2+", W: "10", LD: "6+", OC: "3", INV: "4+" }, notes: "" }],
+      base: "105 x 70mm",
+      weapons: [
+        {
+          id: "arc-scourge",
+          name: "Arc scourge",
+          type: "melee",
+          profiles: [
+            {
+              name: "Arc scourge",
+              range: "Melee",
+              a: "4",
+              skill: "2+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Vehicle 4+", "Devastating Wounds", "Extra Attacks"]
+            }
+          ]
+        },
+        {
+          id: "cawls-omnissian-axe",
+          name: "Cawl\u2019s Omnissian axe",
+          type: "melee",
+          profiles: [{ name: "Cawl\u2019s Omnissian axe", range: "Melee", a: "4", skill: "2+", s: "8", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "mechadendrite-hive",
+          name: "Mechadendrite hive",
+          type: "melee",
+          profiles: [
+            { name: "Mechadendrite hive", range: "Melee", a: "2D6", skill: "3+", s: "4", ap: "0", d: "1", abilities: ["Extra Attacks"] }
+          ]
+        },
+        {
+          id: "solar-atomiser",
+          name: "Solar atomiser",
+          type: "ranged",
+          profiles: [{ name: "Solar atomiser", range: "18\"", a: "3", skill: "2+", s: "14", ap: "-4", d: "D6", abilities: ["Melta 3"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "canticles-of-the-omnissiah-adeptus-mechanicus",
+          name: "Canticles of the Omnissiah",
+          label: "Canticles of the Omnissiah",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "shooting", "fight"],
+          text: "At the start of your Command phase, until the start of your next Command phase:\n  Choose one of the following (Canticles of the Omnissiah Ability):\n    - At the start of your Command phase, until the start of your next Command phase, select one enemy unit; that unit is designated as Machine Vengeance Target; while the target is designated as Machine Vengeance Target, you can re-roll Hit rolls for attacks made by friendly ADEPTUS MECHANICUS units.\n    - This model gains the BATTLELINE keyword; Binharic Courage: while a friendly ADEPTUS MECHANICUS unit is within 6\" of this model, add 1 to that unit's Objective Control characteristic; when this unit takes a Battle-shock test or when this unit takes a Leadership test, add 1 to this unit's Battle-shock rolls; add 1 to this unit's Leadership rolls.\n    - While a friendly ADEPTUS MECHANICUS unit is within 6\" of this model, that unit gains the Stealth ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "mechanicus-bodyguard-adeptus-mechanicus",
+          name: "Mechanicus Bodyguard",
+          label: "Mechanicus Bodyguard",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is within 3\" of a friendly ADEPTUS MECHANICUS unit other than this model, this model gains the Lone Operative ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "self-repair-mechanisms-adeptus-mechanicus",
+          name: "Self-repair Mechanisms",
+          label: "Self-repair Mechanisms",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "At the start of your Command phase, this model regains up to D3 lost wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "supreme-commander-adeptus-mechanicus",
+          name: "Supreme Commander",
+          label: "Supreme Commander",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is friendly, this unit must be your Warlord.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "doctrina-imperatives-adeptus-mechanicus",
+          name: "Doctrina Imperatives",
+          label: "Doctrina Imperatives",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Belisarius Cawl",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: true,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "arc-scourge": "Arc scourge",
+        "cawls-omnissian-axe": "Cawl\u2019s Omnissian axe",
+        "mechadendrite-hive": "Mechadendrite hive",
+        "solar-atomiser": "Solar atomiser"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Belisarius Cawl",
+            label: "Belisarius Cawl",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["arc-scourge", 1], ["cawls-omnissian-axe", 1], ["mechadendrite-hive", 1], ["solar-atomiser", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["arc-scourge", 1], ["cawls-omnissian-axe", 1], ["mechadendrite-hive", 1], ["solar-atomiser", 1]],
+            bare: 0,
+            caps: [["arc-scourge", 1], ["cawls-omnissian-axe", 1], ["mechadendrite-hive", 1], ["solar-atomiser", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "corpuscarii-electro-priests",
+      name: "Corpuscarii Electro-Priests",
+      aliases: [],
+      bsdata: ["879f-86c3-7e40-20f3", "fd5a-f7a3-833c-85b"],
+      itemRefs: { "5e2e-e11c-e23c-d6b8": "electrostatic-gauntlets" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Imperium", "Cult Mechanicus", "Electro-Priests", "Corpuscarii", "Corpuscarii Electro-Priests"],
+      factionKeywords: ["Adeptus Mechanicus"],
+      owned: [
+        "Infantry",
+        "Imperium",
+        "Cult Mechanicus",
+        "Electro-Priests",
+        "Corpuscarii",
+        "Corpuscarii Electro-Priests",
+        "Adeptus Mechanicus"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 60, null, null], [6, 10, 120, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["electro-shock-adeptus-mechanicus", "feel-no-pain", "doctrina-imperatives-adeptus-mechanicus"],
+      profiles: [
+        { name: "Corpuscarii Electro-Priests", stats: { M: "6\"", T: "3", SV: "7+", W: "1", LD: "7+", OC: "1", INV: "5+" }, notes: "" }
+      ],
+      base: "32mm",
+      weapons: [
+        {
+          id: "electrostatic-gauntlets",
+          name: "Electrostatic gauntlets",
+          type: "ranged",
+          profiles: [
+            { name: "Ranged", range: "12\"", a: "3", skill: "3+", s: "5", ap: "0", d: "1", abilities: ["Pistol", "Sustained Hits 2"] },
+            { name: "Melee", range: "Melee", a: "3", skill: "4+", s: "5", ap: "0", d: "1", abilities: ["Sustained Hits 2"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "electro-shock-adeptus-mechanicus",
+          name: "Electro-shock",
+          label: "Electro-shock",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "shooting", "charge"],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the end of your opponent's next turn:\n  - Select one enemy unit without the MONSTER or VEHICLE keyword and that was hit by an attack made by the triggering unit during that shooting sequence:\n    - That unit is Shocked.\n    - While the selected unit is Shocked, subtract 2\" from that unit's Move characteristic.\n    - While the selected unit is Shocked:\n      - Subtract 2 from this unit's Advance rolls.\n      - Subtract 2 from this unit's Charge rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 5+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "doctrina-imperatives-adeptus-mechanicus",
+          name: "Doctrina Imperatives",
+          label: "Doctrina Imperatives",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Corpuscarii Electro-Priest",
+          min: 5,
+          max: 10,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "electrostatic-gauntlets": "Electrostatic gauntlets" },
+      loadout: {
+        rows: [
+          {
+            name: "Corpuscarii Electro-Priest",
+            label: "Corpuscarii Electro-Priest",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["electrostatic-gauntlets", 1]]] }],
+            alternate: [],
+            template: [["electrostatic-gauntlets", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [6],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [7],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [8],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [9],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [10],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "cybernetica-datasmith",
+      name: "Cybernetica Datasmith",
+      aliases: [],
+      bsdata: ["d59d-ef1-9ef8-4f44"],
+      itemRefs: { "2b1f-798d-9bca-4ad9": "mechanicus-pistol", "666c-57c1-9f31-fd7d": "power-fist" },
+      role: "character",
+      attachmentRole: "support",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Character", "Imperium", "Legio Cybernetica", "Tech-Priest", "Cybernetica Datasmith", "Vehicle"],
+      factionKeywords: ["Adeptus Mechanicus"],
+      owned: ["Character", "Imperium", "Legio Cybernetica", "Tech-Priest", "Cybernetica Datasmith", "Vehicle", "Adeptus Mechanicus"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 20, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "battle-protocols-adeptus-mechanicus",
+        "data-severed-adeptus-mechanicus",
+        "support",
+        "doctrina-imperatives-adeptus-mechanicus"
+      ],
+      profiles: [{ name: "Cybernetica Datasmith", stats: { M: "6\"", T: "4", SV: "2+", W: "3", LD: "7+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "mechanicus-pistol",
+          name: "Mechanicus pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Mechanicus pistol",
+              range: "12\"",
+              a: "1",
+              skill: "3+",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Devastating Wounds", "Pistol"]
+            }
+          ]
+        },
+        {
+          id: "power-fist",
+          name: "Power fist",
+          type: "melee",
+          profiles: [{ name: "Power fist", range: "Melee", a: "2", skill: "3+", s: "8", ap: "-2", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "battle-protocols-adeptus-mechanicus",
+          name: "Battle Protocols",
+          label: "Battle Protocols",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "shooting", "fight"],
+          text: "During your Command phase, while this model is leading a KASTELAN ROBOTS unit, for the rest of the battle, you can use this ability:\n  - At the start of the battle, Aegis Protocol is active.\n  - Select one:\n    - Protector Protocol: Add 2 to the Attacks characteristic of ranged weapons equipped by KASTELAN ROBOTS models in this unit.\n    - Conqueror Protocol: Add 2 to the Attacks characteristic of melee weapons equipped by KASTELAN ROBOTS models in this unit.\n    - Aegis Protocol: Add 1 to KASTELAN ROBOTS models in this unit's Toughness characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "data-severed-adeptus-mechanicus",
+          name: "Data-severed",
+          label: "Data-severed",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "If this unit contains at most 0 KASTELAN ROBOT models:\n  - This unit loses the VEHICLE keyword.\n  - This unit gains the INFANTRY keyword.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "support",
+          name: "Support",
+          label: "Support",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "doctrina-imperatives-adeptus-mechanicus",
+          name: "Doctrina Imperatives",
+          label: "Doctrina Imperatives",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Cybernetica Datasmith",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "mechanicus-pistol": "Mechanicus pistol", "power-fist": "Power fist" },
+      loadout: {
+        rows: [
+          {
+            name: "Cybernetica Datasmith",
+            label: "Cybernetica Datasmith",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["mechanicus-pistol", 1], ["power-fist", 1]]] }],
+            alternate: [],
+            template: [["mechanicus-pistol", 1], ["power-fist", 1]],
+            bare: 0,
+            caps: [["mechanicus-pistol", 1], ["power-fist", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["kastelan-robots"], groups: [] }
+    },
+    {
+      id: "fulgurite-electro-priests",
+      name: "Fulgurite Electro-Priests",
+      aliases: [],
+      bsdata: ["6b7d-a39e-1175-d7a3", "841-f339-8086-efe2"],
+      itemRefs: { "c9af-8921-46ec-f6ab": "electroleech-stave" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Imperium", "Cult Mechanicus", "Electro-Priests", "Fulgurite", "Fulgurite Electro-Priests"],
+      factionKeywords: ["Adeptus Mechanicus"],
+      owned: ["Infantry", "Imperium", "Cult Mechanicus", "Electro-Priests", "Fulgurite", "Fulgurite Electro-Priests", "Adeptus Mechanicus"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 65, null, null], [6, 10, 130, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["electro-infusion-adeptus-mechanicus", "feel-no-pain", "doctrina-imperatives-adeptus-mechanicus"],
+      profiles: [
+        { name: "Fulgurite Electro-Priests", stats: { M: "6\"", T: "3", SV: "7+", W: "1", LD: "7+", OC: "1", INV: "5+" }, notes: "" }
+      ],
+      base: "32mm",
+      weapons: [
+        {
+          id: "electroleech-stave",
+          name: "Electroleech stave",
+          type: "melee",
+          profiles: [
+            { name: "Electroleech stave", range: "Melee", a: "2", skill: "3+", s: "6", ap: "-1", d: "2", abilities: ["Devastating Wounds"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "electro-infusion-adeptus-mechanicus",
+          name: "Electro-infusion",
+          label: "Electro-infusion",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this unit is being led by a CHARACTER model, subtract 1 from the attacking unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 5+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "doctrina-imperatives-adeptus-mechanicus",
+          name: "Doctrina Imperatives",
+          label: "Doctrina Imperatives",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Fulgurite Electro-Priest",
+          min: 5,
+          max: 10,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "electroleech-stave": "Electroleech stave" },
+      loadout: {
+        rows: [
+          {
+            name: "Fulgurite Electro-Priest",
+            label: "Fulgurite Electro-Priest",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["electroleech-stave", 1]]] }],
+            alternate: [],
+            template: [["electroleech-stave", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [6],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [7],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [8],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [9],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [10],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "hastarii-exterminators",
+      name: "Hastarii Exterminators",
+      aliases: [],
+      bsdata: ["52d3-71a9-f755-d6aa"],
+      itemRefs: {
+        "bb86-8f79-c3a6-38e0": "hastarii-arc-blaster",
+        "0c59-1c38-271a-07e4": "eradication-caster",
+        "bd70-ac5c-7b91-f46b": "power-weapon-hastarii-exterminators",
+        "83e4-3271-369d-00fd": "close-combat-weapon-hastarii-exterminators"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Imperium", "Skitarii", "Hastarii", "Exterminators", "Hastarii Exterminators"],
+      factionKeywords: ["Adeptus Mechanicus"],
+      owned: ["Infantry", "Imperium", "Skitarii", "Hastarii", "Exterminators", "Hastarii Exterminators", "Adeptus Mechanicus"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 100, 1, 2], [5, null, 115, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["broad-spectrum-targeting-augurs-adeptus-mechanicus", "doctrina-imperatives-adeptus-mechanicus"],
+      profiles: [{ name: "Hastarii Exterminator", stats: { M: "5\"", T: "4", SV: "3+", W: "2", LD: "7+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "hastarii-arc-blaster",
+          name: "Hastarii arc blaster",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Hastarii arc blaster",
+              range: "18\"",
+              a: "1",
+              skill: "4+",
+              s: "6",
+              ap: "-1",
+              d: "2",
+              abilities: ["Anti-Vehicle 4+", "Devastating Wounds"]
+            }
+          ]
+        },
+        {
+          id: "eradication-caster",
+          name: "Eradication caster",
+          type: "ranged",
+          profiles: [
+            { name: "dissipated", range: "30\"", a: "2", skill: "4+", s: "5", ap: "-1", d: "2", abilities: ["Anti-Infantry 4+"] },
+            { name: "focused", range: "15\"", a: "2", skill: "4+", s: "5", ap: "-2", d: "2", abilities: ["Anti-Infantry 4+"] }
+          ]
+        },
+        {
+          id: "power-weapon-hastarii-exterminators",
+          name: "Power weapon",
+          type: "melee",
+          profiles: [{ name: "Power weapon", range: "Melee", a: "2", skill: "4+", s: "5", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "close-combat-weapon-hastarii-exterminators",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "1", skill: "4+", s: "4", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "broad-spectrum-targeting-augurs-adeptus-mechanicus",
+          name: "Broad\u2011spectrum Targeting Augurs",
+          label: "Broad\u2011spectrum Targeting Augurs",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While making attacks made with eradication caster, while the target does not have the MONSTER or VEHICLE keyword, this unit's weapons gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "doctrina-imperatives-adeptus-mechanicus",
+          name: "Doctrina Imperatives",
+          label: "Doctrina Imperatives",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Hastarii Exterminator Alpha",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Hastarii Exterminator",
+          min: 4,
+          max: 4,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "hastarii-arc-blaster": "Hastarii arc blaster",
+        "eradication-caster": "Eradication caster",
+        "power-weapon-hastarii-exterminators": "Power weapon",
+        "close-combat-weapon-hastarii-exterminators": "Close combat weapon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Hastarii Exterminator Alpha",
+            label: "Hastarii Exterminator Alpha",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["eradication-caster", 1], ["hastarii-arc-blaster", 1], ["power-weapon-hastarii-exterminators", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["eradication-caster", 1], ["hastarii-arc-blaster", 1], ["power-weapon-hastarii-exterminators", 1]],
+            bare: 0,
+            caps: [["eradication-caster", 1], ["hastarii-arc-blaster", 1], ["power-weapon-hastarii-exterminators", 1]],
+            individual: false
+          },
+          {
+            name: "Hastarii Exterminator",
+            label: "Hastarii Exterminator",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["close-combat-weapon-hastarii-exterminators", 1], ["eradication-caster", 1], ["hastarii-arc-blaster", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon-hastarii-exterminators", 1], ["eradication-caster", 1], ["hastarii-arc-blaster", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "hastarii-fusiliers",
+      name: "Hastarii Fusiliers",
+      aliases: [],
+      bsdata: ["d653-1ac3-d944-224f"],
+      itemRefs: {
+        "854e-549c-92e6-da85": "neutron-fusil",
+        "0e19-a395-fd6e-b389": "hastarii-phosphor-blaster",
+        "bd70-ac5c-7b91-f46b": "power-weapon-hastarii-fusiliers",
+        "83e4-3271-369d-00fd": "close-combat-weapon-hastarii-fusiliers"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Imperium", "Skitarii", "Hastarii", "Fusiliers", "Hastarii Fusiliers"],
+      factionKeywords: ["Adeptus Mechanicus"],
+      owned: ["Infantry", "Imperium", "Skitarii", "Hastarii", "Fusiliers", "Hastarii Fusiliers", "Adeptus Mechanicus"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 105, 1, 2], [5, null, 120, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["monocular-targeting-helms-adeptus-mechanicus", "doctrina-imperatives-adeptus-mechanicus"],
+      profiles: [{ name: "Hastarii Fusilier", stats: { M: "5\"", T: "4", SV: "3+", W: "2", LD: "7+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "neutron-fusil",
+          name: "Neutron fusil",
+          type: "ranged",
+          profiles: [{ name: "Neutron fusil", range: "24\"", a: "1", skill: "4+", s: "12", ap: "-3", d: "D6+1", abilities: [] }]
+        },
+        {
+          id: "hastarii-phosphor-blaster",
+          name: "Hastarii phosphor blaster",
+          type: "ranged",
+          profiles: [
+            { name: "Hastarii phosphor blaster", range: "18\"", a: "2", skill: "4+", s: "5", ap: "0", d: "1", abilities: ["Ignores Cover"] }
+          ]
+        },
+        {
+          id: "power-weapon-hastarii-fusiliers",
+          name: "Power weapon",
+          type: "melee",
+          profiles: [{ name: "Power weapon", range: "Melee", a: "2", skill: "4+", s: "5", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "close-combat-weapon-hastarii-fusiliers",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "1", skill: "4+", s: "4", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "monocular-targeting-helms-adeptus-mechanicus",
+          name: "Monocular Targeting Helms",
+          label: "Monocular Targeting Helms",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While making attacks made with neutron fusil against MONSTER or VEHICLE targets, this unit's weapons gain [IGNORES COVER].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "doctrina-imperatives-adeptus-mechanicus",
+          name: "Doctrina Imperatives",
+          label: "Doctrina Imperatives",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Hastarii Fusilier Alpha",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Hastarii Fusilier",
+          min: 4,
+          max: 4,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "neutron-fusil": "Neutron fusil",
+        "hastarii-phosphor-blaster": "Hastarii phosphor blaster",
+        "power-weapon-hastarii-fusiliers": "Power weapon",
+        "close-combat-weapon-hastarii-fusiliers": "Close combat weapon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Hastarii Fusilier Alpha",
+            label: "Hastarii Fusilier Alpha",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["hastarii-phosphor-blaster", 1], ["neutron-fusil", 1], ["power-weapon-hastarii-fusiliers", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["hastarii-phosphor-blaster", 1], ["neutron-fusil", 1], ["power-weapon-hastarii-fusiliers", 1]],
+            bare: 0,
+            caps: [["hastarii-phosphor-blaster", 1], ["neutron-fusil", 1], ["power-weapon-hastarii-fusiliers", 1]],
+            individual: false
+          },
+          {
+            name: "Hastarii Fusilier",
+            label: "Hastarii Fusilier",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["close-combat-weapon-hastarii-fusiliers", 1], ["hastarii-phosphor-blaster", 1], ["neutron-fusil", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon-hastarii-fusiliers", 1], ["hastarii-phosphor-blaster", 1], ["neutron-fusil", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "ironstrider-ballistarii",
+      name: "Ironstrider Ballistarii",
+      aliases: [],
+      bsdata: ["7efb-de37-79c4-cccb"],
+      itemRefs: {
+        "a3ad-1621-c20a-7e3a": "ironstrider-feet",
+        "5be8-d319-e2a9-8409": "twin-cognis-autocannon",
+        "f09-36ce-d80d-1464": "twin-cognis-lascannon-ironstrider-ballistarii"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Smoke", "Imperium", "Skitarii", "Ironstrider Ballistarii"],
+      factionKeywords: ["Adeptus Mechanicus"],
+      owned: ["Vehicle", "Walker", "Smoke", "Imperium", "Skitarii", "Ironstrider Ballistarii", "Adeptus Mechanicus"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [
+        [1, null, 80, 1, 2],
+        [2, null, 160, 1, 2],
+        [3, null, 250, 1, 2],
+        [1, null, 95, 3, null],
+        [2, null, 175, 3, null],
+        [3, null, 265, 3, null]
+      ],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [["twin-cognis-lascannon-ironstrider-ballistarii", 10]],
+      abilityIds: [
+        "deadly-demise",
+        "elevated-strider-adeptus-mechanicus",
+        "broad-spectrum-data-tether-adeptus-mechanicus",
+        "doctrina-imperatives-adeptus-mechanicus"
+      ],
+      profiles: [
+        { name: "Ironstrider Ballistarii", stats: { M: "10\"", T: "7", SV: "3+", W: "7", LD: "7+", OC: "2", INV: "5+" }, notes: "" }
+      ],
+      base: "105 x 70mm",
+      weapons: [
+        {
+          id: "ironstrider-feet",
+          name: "Ironstrider feet",
+          type: "melee",
+          profiles: [{ name: "Ironstrider feet", range: "Melee", a: "3", skill: "4+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "twin-cognis-autocannon",
+          name: "Twin cognis autocannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin cognis autocannon",
+              range: "48\"",
+              a: "4",
+              skill: "4+",
+              s: "9",
+              ap: "-1",
+              d: "3",
+              abilities: ["Sustained Hits 1", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "twin-cognis-lascannon-ironstrider-ballistarii",
+          name: "Twin cognis lascannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin cognis lascannon",
+              range: "48\"",
+              a: "2",
+              skill: "4+",
+              s: "12",
+              ap: "-3",
+              d: "D6+1",
+              abilities: ["Sustained Hits 1", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 1",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "elevated-strider-adeptus-mechanicus",
+          name: "Elevated Strider",
+          label: "Elevated Strider",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "You can use this ability: Ranged weapons equipped by models in this unit gain [ASSAULT].\nThis unit is eligible to shoot in a turn in which it Fell Back.\nYou can re-roll the Desperate Escape roll.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "broad-spectrum-data-tether-adeptus-mechanicus",
+          name: "Broad Spectrum Data-tether",
+          label: "Broad Spectrum Data-tether",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Each time you target this unit with a Stratagem, roll one D6: on a 5+, you gain 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "doctrina-imperatives-adeptus-mechanicus",
+          name: "Doctrina Imperatives",
+          label: "Doctrina Imperatives",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Ironstrider Ballistarii",
+          min: 1,
+          max: 3,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "ironstrider-feet": "Ironstrider feet",
+        "twin-cognis-autocannon": "Twin cognis autocannon",
+        "twin-cognis-lascannon-ironstrider-ballistarii": "Twin cognis lascannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Ironstrider Ballistarii",
+            label: "Ironstrider Ballistarii",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["ironstrider-feet", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["twin-cognis-autocannon", 1]], [["twin-cognis-lascannon-ironstrider-ballistarii", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["ironstrider-feet", 1], ["twin-cognis-autocannon", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        { models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0]] }]], unit: [] } }] },
+        {
+          models: 2,
+          splits: [
+            { rows: [2], loadout: { rows: [[{ mode: "regular", picks: [[0], [0]] }, { mode: "regular", picks: [[0], [0]] }]], unit: [] } }
+          ]
+        },
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }, { mode: "regular", picks: [[0], [0]] }, { mode: "regular", picks: [[0], [0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "kastelan-robots",
+      name: "Kastelan Robots",
+      aliases: [],
+      bsdata: ["bd6c-8683-8bc4-962d"],
+      itemRefs: {
+        "57e4-b86b-61f6-c110": "close-combat-weapon-kastelan-robots",
+        "c2ef-d725-c7b5-577": "heavy-phosphor-blaster",
+        "dbd8-3286-ba4d-3fb9": "heavy-phosphor-blaster",
+        "2ce1-75b2-4291-586e": "incendine-combustor",
+        "5a-4af1-f487-152": "kastelan-fist",
+        "b83-7c29-9c53-a8ca": "kastelan-phosphor-blaster",
+        "d92d-2a5e-3dd9-f60f": "twin-kastelan-fist",
+        "fce0-39e8-607b-6436": "twin-kastelan-phosphor-blaster"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Imperium", "Legio Cybernetica", "Kastelan Robots"],
+      factionKeywords: ["Adeptus Mechanicus"],
+      owned: ["Vehicle", "Walker", "Imperium", "Legio Cybernetica", "Kastelan Robots", "Adeptus Mechanicus"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[2, null, 150, 1, 2], [3, 4, 300, 1, 2], [2, null, 180, 3, null], [3, 4, 330, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "repulsor-grid-adeptus-mechanicus",
+        "robotic-bodyguard-adeptus-mechanicus",
+        "deadly-demise",
+        "doctrina-imperatives-adeptus-mechanicus"
+      ],
+      profiles: [{ name: "Kastelan Robots", stats: { M: "6\"", T: "9", SV: "2+", W: "7", LD: "7+", OC: "2", INV: "5+" }, notes: "" }],
+      base: "60mm",
+      weapons: [
+        {
+          id: "close-combat-weapon-kastelan-robots",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "heavy-phosphor-blaster",
+          name: "Heavy phosphor blaster",
+          type: "ranged",
+          profiles: [
+            { name: "Heavy phosphor blaster", range: "36\"", a: "3", skill: "4+", s: "6", ap: "-1", d: "2", abilities: ["Ignores Cover"] }
+          ]
+        },
+        {
+          id: "incendine-combustor",
+          name: "Incendine combustor",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Incendine combustor",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "kastelan-fist",
+          name: "Kastelan fist",
+          type: "melee",
+          profiles: [{ name: "Kastelan fist", range: "Melee", a: "4", skill: "4+", s: "12", ap: "-2", d: "3", abilities: [] }]
+        },
+        {
+          id: "kastelan-phosphor-blaster",
+          name: "Kastelan phosphor blaster",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Kastelan phosphor blaster",
+              range: "24\"",
+              a: "3",
+              skill: "4+",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover"]
+            }
+          ]
+        },
+        {
+          id: "twin-kastelan-fist",
+          name: "Twin Kastelan fist",
+          type: "melee",
+          profiles: [
+            { name: "Twin Kastelan fist", range: "Melee", a: "4", skill: "4+", s: "12", ap: "-2", d: "3", abilities: ["Twin-linked"] }
+          ]
+        },
+        {
+          id: "twin-kastelan-phosphor-blaster",
+          name: "Twin Kastelan phosphor blaster",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin Kastelan phosphor blaster",
+              range: "24\"",
+              a: "3",
+              skill: "4+",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "repulsor-grid-adeptus-mechanicus",
+          name: "Repulsor Grid",
+          label: "Repulsor Grid",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "When an enemy unit targets this unit, until the attacking unit finishes resolving its attacks:\n  - After a saving throw is made, on an unmodified 6:\n    - After that unit shoots, until the end of the phase, the triggering unit suffers 1 mortal wound.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "robotic-bodyguard-adeptus-mechanicus",
+          name: "Robotic Bodyguard",
+          label: "Robotic Bodyguard",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "CYBERNETICA DATASMITH Leader models in this unit gain the following rules:\n  - While this model is leading a unit, this model has Feel No Pain 4+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 1",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "doctrina-imperatives-adeptus-mechanicus",
+          name: "Doctrina Imperatives",
+          label: "Doctrina Imperatives",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Kastelan Robot",
+          min: 2,
+          max: 4,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "close-combat-weapon-kastelan-robots": "Close combat weapon",
+        "heavy-phosphor-blaster": "Heavy phosphor blaster",
+        "incendine-combustor": "Incendine combustor",
+        "kastelan-fist": "Kastelan fist",
+        "kastelan-phosphor-blaster": "Kastelan phosphor blaster",
+        "twin-kastelan-fist": "Twin Kastelan fist",
+        "twin-kastelan-phosphor-blaster": "Twin Kastelan phosphor blaster"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Kastelan Robot",
+            label: "Kastelan Robot",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["close-combat-weapon-kastelan-robots", 1], ["twin-kastelan-phosphor-blaster", 1]],
+                  [["kastelan-fist", 1], ["kastelan-phosphor-blaster", 1]],
+                  [["twin-kastelan-fist", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["heavy-phosphor-blaster", 1]], [["incendine-combustor", 1]]] }
+            ],
+            alternate: [],
+            template: [["incendine-combustor", 1], ["twin-kastelan-fist", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 2,
+          splits: [
+            { rows: [2], loadout: { rows: [[{ mode: "regular", picks: [[2], [1]] }, { mode: "regular", picks: [[2], [1]] }]], unit: [] } }
+          ]
+        },
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[2], [1]] }, { mode: "regular", picks: [[2], [1]] }, { mode: "regular", picks: [[2], [1]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [4],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[2], [1]] },
+                    { mode: "regular", picks: [[2], [1]] },
+                    { mode: "regular", picks: [[2], [1]] },
+                    { mode: "regular", picks: [[2], [1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "kataphron-breachers",
+      name: "Kataphron Breachers",
+      aliases: [],
+      bsdata: ["a46f-848-b87d-4484"],
+      itemRefs: {
+        "1e51-524c-74d0-f9ce": "arc-claw",
+        "382c-f8fa-39ca-fbbe": "heavy-arc-rifle-kataphron-breachers",
+        "5fe7-ace0-822d-6245": "hydraulic-claw",
+        "9baa-729e-6348-20a7": "torsion-cannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Imperium", "Cult Mechanicus", "Kataphron", "Breachers", "Kataphron Breachers"],
+      factionKeywords: ["Adeptus Mechanicus"],
+      owned: ["Infantry", "Imperium", "Cult Mechanicus", "Kataphron", "Breachers", "Kataphron Breachers", "Adeptus Mechanicus"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 140, null, null], [4, 6, 290, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["breaching-command-adeptus-mechanicus", "doctrina-imperatives-adeptus-mechanicus"],
+      profiles: [{ name: "Kataphron Breachers", stats: { M: "5\"", T: "7", SV: "3+", W: "3", LD: "7+", OC: "1", INV: "6+" }, notes: "" }],
+      base: "60mm",
+      weapons: [
+        {
+          id: "arc-claw",
+          name: "Arc claw",
+          type: "melee",
+          profiles: [{ name: "Arc claw", range: "Melee", a: "4", skill: "4+", s: "5", ap: "-1", d: "1", abilities: ["Anti-Vehicle 4+"] }]
+        },
+        {
+          id: "heavy-arc-rifle-kataphron-breachers",
+          name: "Heavy arc rifle",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Heavy arc rifle",
+              range: "30\"",
+              a: "2",
+              skill: "4+",
+              s: "8",
+              ap: "-2",
+              d: "3",
+              abilities: ["Anti-Vehicle 4+", "Rapid Fire 2"]
+            }
+          ]
+        },
+        {
+          id: "hydraulic-claw",
+          name: "Hydraulic claw",
+          type: "melee",
+          profiles: [{ name: "Hydraulic claw", range: "Melee", a: "2", skill: "4+", s: "8", ap: "-2", d: "3", abilities: [] }]
+        },
+        {
+          id: "torsion-cannon",
+          name: "Torsion cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Torsion cannon",
+              range: "36\"",
+              a: "D3",
+              skill: "4+",
+              s: "6",
+              ap: "-2",
+              d: "2",
+              abilities: ["Anti-Infantry 2+", "Blast"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "breaching-command-adeptus-mechanicus",
+          name: "Breaching Command",
+          label: "Breaching Command",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While this unit is not within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit, you can re-roll Hit rolls of 1.\nWhile this unit is within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit, you can re-roll Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "doctrina-imperatives-adeptus-mechanicus",
+          name: "Doctrina Imperatives",
+          label: "Doctrina Imperatives",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Kataphron Breacher",
+          min: 3,
+          max: 6,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "arc-claw": "Arc claw",
+        "heavy-arc-rifle-kataphron-breachers": "Heavy arc rifle",
+        "hydraulic-claw": "Hydraulic claw",
+        "torsion-cannon": "Torsion cannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Kataphron Breacher",
+            label: "Kataphron Breacher",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["arc-claw", 1]], [["hydraulic-claw", 1]]] },
+              { picks: 1, repeats: false, choices: [[["heavy-arc-rifle-kataphron-breachers", 1]], [["torsion-cannon", 1]]] }
+            ],
+            alternate: [],
+            template: [["arc-claw", 1], ["heavy-arc-rifle-kataphron-breachers", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }, { mode: "regular", picks: [[0], [0]] }, { mode: "regular", picks: [[0], [0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [4],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [6],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "kataphron-destroyers",
+      name: "Kataphron Destroyers",
+      aliases: [],
+      bsdata: ["7bee-a476-2167-76e7"],
+      itemRefs: {
+        "9312-3318-7a58-eff8": "close-combat-weapon",
+        "e389-87d4-407d-cad6": "cognis-flamer",
+        "af42-32a5-d02b-4b1e": "heavy-grav-cannon",
+        "a36e-a35f-88ee-2c81": "kataphron-plasma-culverin",
+        "b2e-73de-66cf-7a86": "phosphor-blaster"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Imperium", "Cult Mechanicus", "Kataphron", "Destroyers", "Kataphron Destroyers"],
+      factionKeywords: ["Adeptus Mechanicus"],
+      owned: ["Infantry", "Imperium", "Cult Mechanicus", "Kataphron", "Destroyers", "Kataphron Destroyers", "Adeptus Mechanicus"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 100, null, null], [4, 6, 200, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["sentinel-directives-adeptus-mechanicus", "doctrina-imperatives-adeptus-mechanicus"],
+      profiles: [{ name: "Kataphron Destroyers", stats: { M: "5\"", T: "6", SV: "3+", W: "3", LD: "7+", OC: "1", INV: "6+" }, notes: "" }],
+      base: "60mm",
+      weapons: [
+        {
+          id: "close-combat-weapon",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "4+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "cognis-flamer",
+          name: "Cognis flamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Cognis flamer",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "heavy-grav-cannon",
+          name: "Heavy grav-cannon",
+          type: "ranged",
+          profiles: [
+            { name: "Heavy grav-cannon", range: "30\"", a: "4", skill: "4+", s: "6", ap: "-1", d: "2", abilities: ["Anti-Vehicle 2+"] }
+          ]
+        },
+        {
+          id: "kataphron-plasma-culverin",
+          name: "Kataphron plasma culverin",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "36\"", a: "4", skill: "4+", s: "7", ap: "-2", d: "1", abilities: [] },
+            { name: "Supercharge", range: "36\"", a: "4", skill: "4+", s: "8", ap: "-3", d: "2", abilities: ["Hazardous"] }
+          ]
+        },
+        {
+          id: "phosphor-blaster",
+          name: "Phosphor blaster",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Phosphor blaster",
+              range: "24\"",
+              a: "1",
+              skill: "4+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Ignores Cover", "Rapid Fire 1"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "sentinel-directives-adeptus-mechanicus",
+          name: "Sentinel Directives",
+          label: "Sentinel Directives",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "shooting"],
+          text: "When you target this unit with the Fire Overwatch Stratagem, for this activation, this unit's Hit rolls succeed only on an unmodified 5+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "doctrina-imperatives-adeptus-mechanicus",
+          name: "Doctrina Imperatives",
+          label: "Doctrina Imperatives",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Kataphron Destroyer",
+          min: 3,
+          max: 6,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "close-combat-weapon": "Close combat weapon",
+        "cognis-flamer": "Cognis flamer",
+        "heavy-grav-cannon": "Heavy grav-cannon",
+        "kataphron-plasma-culverin": "Kataphron plasma culverin",
+        "phosphor-blaster": "Phosphor blaster"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Kataphron Destroyer",
+            label: "Kataphron Destroyer",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon", 1]]] },
+              { picks: 1, repeats: false, choices: [[["cognis-flamer", 1]], [["phosphor-blaster", 1]]] },
+              { picks: 1, repeats: false, choices: [[["heavy-grav-cannon", 1]], [["kataphron-plasma-culverin", 1]]] }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon", 1], ["heavy-grav-cannon", 1], ["phosphor-blaster", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [1], [0]] },
+                    { mode: "regular", picks: [[0], [1], [0]] },
+                    { mode: "regular", picks: [[0], [1], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [4],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [1], [0]] },
+                    { mode: "regular", picks: [[0], [1], [0]] },
+                    { mode: "regular", picks: [[0], [1], [0]] },
+                    { mode: "regular", picks: [[0], [1], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [1], [0]] },
+                    { mode: "regular", picks: [[0], [1], [0]] },
+                    { mode: "regular", picks: [[0], [1], [0]] },
+                    { mode: "regular", picks: [[0], [1], [0]] },
+                    { mode: "regular", picks: [[0], [1], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [6],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [1], [0]] },
+                    { mode: "regular", picks: [[0], [1], [0]] },
+                    { mode: "regular", picks: [[0], [1], [0]] },
+                    { mode: "regular", picks: [[0], [1], [0]] },
+                    { mode: "regular", picks: [[0], [1], [0]] },
+                    { mode: "regular", picks: [[0], [1], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "onager-dunecrawler",
+      name: "Onager Dunecrawler",
+      aliases: [],
+      bsdata: ["ea05-4db7-9ee6-7a87"],
+      itemRefs: {
+        "1aed-a297-70d2-78b4": "cognis-heavy-stubber",
+        "5f4f-99c8-1bac-711c": "cognis-heavy-stubber",
+        "837a-e87a-1c36-80ba": "cognis-heavy-stubber",
+        "88b0-793f-b85c-680b": "cognis-heavy-stubber",
+        "342d-3200-dc47-10d6": "daedalus-missile-launcher",
+        "eb85-7ead-6dee-f00f": "dunecrawler-legs",
+        "c5da-3895-2c65-e13f": "eradication-beamer",
+        "64ed-76f0-2e96-70a7": "icarus-array",
+        "613a-1f52-d382-27ea": "neutron-laser",
+        "67d3-0a50-aa82-c444": "twin-onager-heavy-phosphor-blaster"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Imperium", "Skitarii", "Smoke", "Onager Dunecrawler"],
+      factionKeywords: ["Adeptus Mechanicus"],
+      owned: ["Vehicle", "Walker", "Imperium", "Skitarii", "Smoke", "Onager Dunecrawler", "Adeptus Mechanicus"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 150, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "broad-spectrum-data-tether-onager-dunecrawler-adeptus-mechanicus",
+        "emanatus-force-field-adeptus-mechanicus",
+        "scuttling-walker-adeptus-mechanicus",
+        "deadly-demise",
+        "damaged",
+        "doctrina-imperatives-adeptus-mechanicus"
+      ],
+      profiles: [{ name: "Onager Dunecrawler", stats: { M: "8\"", T: "10", SV: "2+", W: "11", LD: "7+", OC: "3", INV: "4+" }, notes: "" }],
+      base: "130mm",
+      weapons: [
+        {
+          id: "cognis-heavy-stubber",
+          name: "Cognis heavy stubber",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Cognis heavy stubber",
+              range: "36\"",
+              a: "3",
+              skill: "4+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Rapid Fire 3", "Sustained Hits 1"]
+            }
+          ]
+        },
+        {
+          id: "daedalus-missile-launcher",
+          name: "Daedalus missile launcher",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Daedalus missile launcher",
+              range: "48\"",
+              a: "2",
+              skill: "4+",
+              s: "10",
+              ap: "-2",
+              d: "D6+1",
+              abilities: ["Anti-Fly 2+"]
+            }
+          ]
+        },
+        {
+          id: "dunecrawler-legs",
+          name: "Dunecrawler legs",
+          type: "melee",
+          profiles: [{ name: "Dunecrawler legs", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "eradication-beamer",
+          name: "Eradication beamer",
+          type: "ranged",
+          profiles: [
+            { name: "Dissipated", range: "36\"", a: "3D3", skill: "4+", s: "9", ap: "-2", d: "2", abilities: ["Blast", "Sustained Hits 1"] },
+            { name: "Focused", range: "18\"", a: "3D3", skill: "4+", s: "10", ap: "-3", d: "3", abilities: ["Blast", "Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "icarus-array",
+          name: "Icarus array",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Icarus array",
+              range: "48\"",
+              a: "6",
+              skill: "4+",
+              s: "8",
+              ap: "-1",
+              d: "2",
+              abilities: ["Anti-Fly 4+", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "neutron-laser",
+          name: "Neutron laser",
+          type: "ranged",
+          profiles: [{ name: "Neutron laser", range: "48\"", a: "3", skill: "4+", s: "16", ap: "-4", d: "D6+2", abilities: ["Heavy"] }]
+        },
+        {
+          id: "twin-onager-heavy-phosphor-blaster",
+          name: "Twin Onager heavy phosphor blaster",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin Onager heavy phosphor blaster",
+              range: "36\"",
+              a: "12",
+              skill: "4+",
+              s: "6",
+              ap: "-1",
+              d: "2",
+              abilities: ["Ignores Cover", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "broad-spectrum-data-tether-onager-dunecrawler-adeptus-mechanicus",
+          name: "Broad spectrum data-tether",
+          label: "Broad spectrum data-tether",
+          kind: "unit",
+          wargear: "broad-spectrum-data-tether",
+          phases: ["command"],
+          text: "This model loses the SMOKE keyword.\nWhen this model's unit is targeted with a Stratagem:\n  - Roll one D6: on a 5+, you gain 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "emanatus-force-field-adeptus-mechanicus",
+          name: "Emanatus Force Field (Aura)",
+          label: "Emanatus Force Field (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "Against ranged attacks, friendly ADEPTUS MECHANICUS BATTLELINE models wholly within 6\" of this model have a 4+ invulnerable save.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "scuttling-walker-adeptus-mechanicus",
+          name: "Scuttling Walker",
+          label: "Scuttling Walker",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "When this unit ends a Normal, Advance or Fall Back move:\n  - The triggering unit can move over friendly Monster models as though they were not there.\n  - The triggering unit can move over friendly Vehicle models as though they were not there.\n  - The triggering unit can move over terrain features 4\" or lower as though they were not there.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "doctrina-imperatives-adeptus-mechanicus",
+          name: "Doctrina Imperatives",
+          label: "Doctrina Imperatives",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Onager Dunecrawler",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "cognis-heavy-stubber": "Cognis heavy stubber",
+        "daedalus-missile-launcher": "Daedalus missile launcher",
+        "dunecrawler-legs": "Dunecrawler legs",
+        "eradication-beamer": "Eradication beamer",
+        "icarus-array": "Icarus array",
+        "neutron-laser": "Neutron laser",
+        "twin-onager-heavy-phosphor-blaster": "Twin Onager heavy phosphor blaster",
+        "broad-spectrum-data-tether": "Broad spectrum data-tether"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Onager Dunecrawler",
+            label: "Onager Dunecrawler",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["broad-spectrum-data-tether", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["cognis-heavy-stubber", 1], ["daedalus-missile-launcher", 1], ["icarus-array", 1]],
+                  [["cognis-heavy-stubber", 1], ["eradication-beamer", 1]],
+                  [["cognis-heavy-stubber", 1], ["neutron-laser", 1]],
+                  [["cognis-heavy-stubber", 1], ["twin-onager-heavy-phosphor-blaster", 1]],
+                  [["cognis-heavy-stubber", 2], ["neutron-laser", 1]],
+                  [["daedalus-missile-launcher", 1], ["icarus-array", 1]],
+                  [["eradication-beamer", 1]],
+                  [["twin-onager-heavy-phosphor-blaster", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["dunecrawler-legs", 1]]] }
+            ],
+            alternate: [],
+            template: [["dunecrawler-legs", 1], ["eradication-beamer", 1]],
+            bare: 0,
+            caps: [
+              ["broad-spectrum-data-tether", 1],
+              ["cognis-heavy-stubber", 2],
+              ["daedalus-missile-launcher", 1],
+              ["dunecrawler-legs", 1],
+              ["eradication-beamer", 1],
+              ["icarus-array", 1],
+              ["neutron-laser", 1],
+              ["twin-onager-heavy-phosphor-blaster", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [6], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "pteraxii-skystalkers",
+      name: "Pteraxii Skystalkers",
+      aliases: [],
+      bsdata: ["7865-a605-b723-6d77", "b31e-5003-5b63-a305"],
+      itemRefs: {
+        "7945-15ed-c94b-ee9f": "close-combat-weapon-pteraxii-skystalkers",
+        "4c80-8cea-7399-3163": "flechette-blaster",
+        "54db-9ff3-de39-a227": "flechette-blaster",
+        "b6b3-dbba-4eb0-ddbf": "flechette-blaster",
+        "be9a-2160-1f3d-8ef3": "flechette-blaster",
+        "c828-49db-5754-890f": "flechette-carbine",
+        "86ee-1a75-6f69-df5f": "taser-goad-pteraxii-skystalkers"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Fly", "Jump Pack", "Grenades", "Imperium", "Skitarii", "Pteraxii", "Skystalkers", "Pteraxii Skystalkers"],
+      factionKeywords: ["Adeptus Mechanicus"],
+      owned: [
+        "Infantry",
+        "Fly",
+        "Jump Pack",
+        "Grenades",
+        "Imperium",
+        "Skitarii",
+        "Pteraxii",
+        "Skystalkers",
+        "Pteraxii Skystalkers",
+        "Adeptus Mechanicus"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 75, 1, 2], [6, 10, 150, 1, 2], [5, null, 85, 3, null], [6, 10, 160, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["ride-the-thermals-adeptus-mechanicus", "deep-strike", "doctrina-imperatives-adeptus-mechanicus"],
+      profiles: [{ name: "Pteraxii Skystalker", stats: { M: "12\"", T: "4", SV: "4+", W: "2", LD: "7+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "close-combat-weapon-pteraxii-skystalkers",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "4+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "flechette-blaster",
+          name: "Flechette blaster",
+          type: "ranged",
+          profiles: [{ name: "Flechette blaster", range: "12\"", a: "5", skill: "4+", s: "3", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "flechette-carbine",
+          name: "Flechette carbine",
+          type: "ranged",
+          profiles: [{ name: "Flechette carbine", range: "18\"", a: "6", skill: "4+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "taser-goad-pteraxii-skystalkers",
+          name: "Taser goad",
+          type: "melee",
+          profiles: [{ name: "Taser goad", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: ["Sustained Hits 2"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "ride-the-thermals-adeptus-mechanicus",
+          name: "Ride the Thermals",
+          label: "Ride the Thermals",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "shooting", "charge"],
+          text: "After this unit resolves its attacks, you can use this ability, during your Shooting phase, while this unit is unengaged, until the end of the turn:\n  Choose one of the following:\n    - The triggering unit can make a Normal move of up to 6\".\n    - The triggering unit can make a Normal move of up to 12\"; it must end that move where this unit is wholly within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit.\n  - This unit cannot declare a charge.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "doctrina-imperatives-adeptus-mechanicus",
+          name: "Doctrina Imperatives",
+          label: "Doctrina Imperatives",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Pteraxii Skystalker Alpha",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Pteraxii Skystalker",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "close-combat-weapon-pteraxii-skystalkers": "Close combat weapon",
+        "flechette-blaster": "Flechette blaster",
+        "flechette-carbine": "Flechette carbine",
+        "taser-goad-pteraxii-skystalkers": "Taser goad"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Pteraxii Skystalker Alpha",
+            label: "Pteraxii Skystalker Alpha",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["flechette-blaster", 1], ["taser-goad-pteraxii-skystalkers", 1]]] }],
+            alternate: [],
+            template: [["flechette-blaster", 1], ["taser-goad-pteraxii-skystalkers", 1]],
+            bare: 0,
+            caps: [["flechette-blaster", 1], ["taser-goad-pteraxii-skystalkers", 1]],
+            individual: false
+          },
+          {
+            name: "Pteraxii Skystalker",
+            label: "Pteraxii Skystalker",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["close-combat-weapon-pteraxii-skystalkers", 1], ["flechette-carbine", 1]]] }],
+            alternate: [],
+            template: [["close-combat-weapon-pteraxii-skystalkers", 1], ["flechette-carbine", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "pteraxii-sterylizors",
+      name: "Pteraxii Sterylizors",
+      aliases: [],
+      bsdata: ["03d8-6f44-ad40-26be", "958-a256-360-8620"],
+      itemRefs: {
+        "4c80-8cea-7399-3163": "flechette-blaster",
+        "54db-9ff3-de39-a227": "flechette-blaster",
+        "b6b3-dbba-4eb0-ddbf": "flechette-blaster",
+        "be9a-2160-1f3d-8ef3": "flechette-blaster",
+        "a745-ca93-af83-a27b": "phosphor-torch",
+        "337d-4987-9971-e764": "pteraxii-talons",
+        "8a8-845b-1f5d-fa41": "pteraxii-talons",
+        "7a82-3e84-8654-4573": "taser-goad-pteraxii-sterylizors"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Fly", "Jump Pack", "Imperium", "Skitarii", "Pteraxii", "Sterylizors", "Pteraxii Sterylizors"],
+      factionKeywords: ["Adeptus Mechanicus"],
+      owned: [
+        "Infantry",
+        "Fly",
+        "Jump Pack",
+        "Imperium",
+        "Skitarii",
+        "Pteraxii",
+        "Sterylizors",
+        "Pteraxii Sterylizors",
+        "Adeptus Mechanicus"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 75, 1, 2], [6, 10, 150, 1, 2], [5, null, 85, 3, null], [6, 10, 160, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["searing-conflagration-adeptus-mechanicus", "deep-strike", "doctrina-imperatives-adeptus-mechanicus"],
+      profiles: [{ name: "Pteraxii Sterylizor", stats: { M: "12\"", T: "4", SV: "4+", W: "2", LD: "7+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "flechette-blaster",
+          name: "Flechette blaster",
+          type: "ranged",
+          profiles: [{ name: "Flechette blaster", range: "12\"", a: "5", skill: "4+", s: "3", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "phosphor-torch",
+          name: "Phosphor torch",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Phosphor torch",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "pteraxii-talons",
+          name: "Pteraxii talons",
+          type: "melee",
+          profiles: [{ name: "Pteraxii talons", range: "Melee", a: "2", skill: "4+", s: "4", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "taser-goad-pteraxii-sterylizors",
+          name: "Taser goad",
+          type: "melee",
+          profiles: [{ name: "Taser goad", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: ["Sustained Hits 2"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "searing-conflagration-adeptus-mechanicus",
+          name: "Searing Conflagration",
+          label: "Searing Conflagration",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While making attacks made with phosphor torch, while the target is within range of an objective marker:\n  - While this unit is not within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit, you can re-roll Wound rolls of 1.\n  - While this unit is within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit, you can re-roll Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "doctrina-imperatives-adeptus-mechanicus",
+          name: "Doctrina Imperatives",
+          label: "Doctrina Imperatives",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Pteraxii Sterylizor Alpha",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Pteraxii Sterylizor",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "flechette-blaster": "Flechette blaster",
+        "phosphor-torch": "Phosphor torch",
+        "pteraxii-talons": "Pteraxii talons",
+        "taser-goad-pteraxii-sterylizors": "Taser goad"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Pteraxii Sterylizor Alpha",
+            label: "Pteraxii Sterylizor Alpha",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["flechette-blaster", 1], ["pteraxii-talons", 1], ["taser-goad-pteraxii-sterylizors", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["flechette-blaster", 1], ["pteraxii-talons", 1], ["taser-goad-pteraxii-sterylizors", 1]],
+            bare: 0,
+            caps: [["flechette-blaster", 1], ["pteraxii-talons", 1], ["taser-goad-pteraxii-sterylizors", 1]],
+            individual: false
+          },
+          {
+            name: "Pteraxii Sterylizor",
+            label: "Pteraxii Sterylizor",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["phosphor-torch", 1], ["pteraxii-talons", 1]]] }],
+            alternate: [],
+            template: [["phosphor-torch", 1], ["pteraxii-talons", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "serberys-raiders",
+      name: "Serberys Raiders",
+      aliases: [],
+      bsdata: ["5797-adb8-930-e832"],
+      itemRefs: {
+        "2148-c025-6e18-ce5b": "galvanic-carbine",
+        "2f9a-9d83-3500-487f": "galvanic-carbine",
+        "a65a-dcac-aebb-3fa2": "galvanic-carbine",
+        "2b1f-798d-9bca-4ad9": "mechanicus-pistol-serberys-raiders"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Imperium", "Skitarii", "Serberys Raiders"],
+      factionKeywords: ["Adeptus Mechanicus"],
+      owned: ["Mounted", "Imperium", "Skitarii", "Serberys Raiders", "Adeptus Mechanicus"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 60, null, null], [4, 6, 105, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "scouts",
+        "tactica-obliqua-adeptus-mechanicus",
+        "enhanced-data-tether-adeptus-mechanicus",
+        "doctrina-imperatives-adeptus-mechanicus"
+      ],
+      profiles: [{ name: "Serberys Raider", stats: { M: "12\"", T: "4", SV: "4+", W: "2", LD: "7+", OC: "2", INV: "5+" }, notes: "" }],
+      base: "60 x 35.5mm",
+      weapons: [
+        {
+          id: "cavalry-sabre-and-clawed-limbs",
+          name: "Cavalry sabre and clawed limbs",
+          type: "melee",
+          profiles: [
+            { name: "Cavalry sabre and clawed limbs", range: "Melee", a: "4", skill: "4+", s: "4", ap: "-1", d: "1", abilities: [] }
+          ]
+        },
+        {
+          id: "galvanic-carbine",
+          name: "Galvanic carbine",
+          type: "ranged",
+          profiles: [
+            { name: "Galvanic carbine", range: "18\"", a: "3", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Devastating Wounds"] }
+          ]
+        },
+        {
+          id: "mechanicus-pistol-serberys-raiders",
+          name: "Mechanicus pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Mechanicus pistol",
+              range: "12\"",
+              a: "1",
+              skill: "4+",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Devastating Wounds", "Pistol"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 9\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "tactica-obliqua-adeptus-mechanicus",
+          name: "Tactica Obliqua",
+          label: "Tactica Obliqua",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "Each time an enemy unit ends a move, you can use this ability, during your opponent's Movement phase, while the triggering unit is within 8\" of this unit and this unit is unengaged:\n  Choose one of the following:\n    - This unit can make a Normal move of up to D6\".\n    - This unit can make a Normal move of up to 6\"; it must end that move where this unit is wholly within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "enhanced-data-tether-adeptus-mechanicus",
+          name: "Enhanced data-tether",
+          label: "Enhanced data-tether",
+          kind: "unit",
+          wargear: "enhanced-data-tether",
+          phases: ["command"],
+          text: "Each time you target this unit with a Stratagem, roll one D6: on a 5+, you gain 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "doctrina-imperatives-adeptus-mechanicus",
+          name: "Doctrina Imperatives",
+          label: "Doctrina Imperatives",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Serberys Raider Alpha",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Serberys Raider",
+          min: 2,
+          max: 5,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "cavalry-sabre-and-clawed-limbs": "Cavalry sabre and clawed limbs",
+        "galvanic-carbine": "Galvanic carbine",
+        "mechanicus-pistol-serberys-raiders": "Mechanicus pistol",
+        "enhanced-data-tether": "Enhanced data-tether"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Serberys Raider Alpha",
+            label: "Serberys Raider Alpha",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["cavalry-sabre-and-clawed-limbs", 1], ["galvanic-carbine", 1], ["mechanicus-pistol-serberys-raiders", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["cavalry-sabre-and-clawed-limbs", 1], ["galvanic-carbine", 1], ["mechanicus-pistol-serberys-raiders", 1]],
+            bare: 0,
+            caps: [["cavalry-sabre-and-clawed-limbs", 1], ["galvanic-carbine", 1], ["mechanicus-pistol-serberys-raiders", 1]],
+            individual: false
+          },
+          {
+            name: "Serberys Raider",
+            label: "Serberys Raider",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["enhanced-data-tether", 1]]] },
+              { picks: 1, repeats: false, choices: [[["cavalry-sabre-and-clawed-limbs", 1], ["galvanic-carbine", 1]]] }
+            ],
+            alternate: [],
+            template: [["cavalry-sabre-and-clawed-limbs", 1], ["galvanic-carbine", 1]],
+            bare: 0,
+            caps: [["enhanced-data-tether", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [{ row: "Serberys Raider", points: [[0, 1, null]], choices: [[["enhanced-data-tether", 1]]] }],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [1, 2],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0], [0]] }, { mode: "regular", picks: [[0], [0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [1, 3],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0], [0]] }, { mode: "regular", picks: [[0], [0]] }, { mode: "regular", picks: [[0], [0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "serberys-sulphurhounds",
+      name: "Serberys Sulphurhounds",
+      aliases: [],
+      bsdata: ["e775-4fe1-832b-95ca"],
+      itemRefs: {
+        "6b9d-69e4-4f5c-5546": "cavalry-arc-maul",
+        "7daf-7fdf-9ddc-3e65": "clawed-limbs",
+        "8550-bbb7-7684-c0d6": "clawed-limbs",
+        "a5c5-cf28-b807-183b": "clawed-limbs",
+        "2b1f-798d-9bca-4ad9": "mechanicus-pistol-serberys-sulphurhounds",
+        "1ac-33a5-48e0-8ee3": "phosphor-blast-carbine",
+        "1062-eb26-46bd-17ac": "phosphor-pistol",
+        "5095-f151-792f-3ea8": "phosphor-pistol",
+        "a6c2-1352-a3b1-8819": "sulphur-breath"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Imperium", "Skitarii", "Serberys Sulphurhounds"],
+      factionKeywords: ["Adeptus Mechanicus"],
+      owned: ["Mounted", "Imperium", "Skitarii", "Serberys Sulphurhounds", "Adeptus Mechanicus"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 55, null, null], [4, 6, 95, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["line-breakers-adeptus-mechanicus", "doctrina-imperatives-adeptus-mechanicus"],
+      profiles: [{ name: "Serberys Sulphurhound", stats: { M: "12\"", T: "4", SV: "4+", W: "2", LD: "7+", OC: "2", INV: "5+" }, notes: "" }],
+      base: "60 x 35.5mm",
+      weapons: [
+        {
+          id: "cavalry-arc-maul",
+          name: "Cavalry arc maul",
+          type: "melee",
+          profiles: [
+            {
+              name: "Cavalry arc maul",
+              range: "Melee",
+              a: "1",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Vehicle 4+", "Devastating Wounds", "Extra Attacks"]
+            }
+          ]
+        },
+        {
+          id: "clawed-limbs",
+          name: "Clawed limbs",
+          type: "melee",
+          profiles: [{ name: "Clawed limbs", range: "Melee", a: "4", skill: "4+", s: "4", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "mechanicus-pistol-serberys-sulphurhounds",
+          name: "Mechanicus pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Mechanicus pistol",
+              range: "12\"",
+              a: "1",
+              skill: "4+",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Devastating Wounds", "Pistol"]
+            }
+          ]
+        },
+        {
+          id: "phosphor-blast-carbine",
+          name: "Phosphor blast carbine",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Phosphor blast carbine",
+              range: "18\"",
+              a: "D6",
+              skill: "4+",
+              s: "6",
+              ap: "0",
+              d: "1",
+              abilities: ["Blast", "Ignores Cover"]
+            }
+          ]
+        },
+        {
+          id: "phosphor-pistol",
+          name: "Phosphor pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Phosphor pistol", range: "12\"", a: "1", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Ignores Cover", "Pistol"] }
+          ]
+        },
+        {
+          id: "sulphur-breath",
+          name: "Sulphur breath",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Sulphur breath",
+              range: "9\"",
+              a: "D6",
+              skill: "N/A",
+              s: "3",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Pistol", "Torrent"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "line-breakers-adeptus-mechanicus",
+          name: "Line-breakers",
+          label: "Line-breakers",
+          kind: "unit",
+          wargear: null,
+          phases: ["charge"],
+          text: "When this unit ends a Charge move:\n  - Select one enemy unit that is within Engagement Range of this unit:\n    - While this unit was within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit at the start of that move, roll one D6 for each friendly model in this unit that is within Engagement Range of the selected unit: for each 2+, that unit suffers 1 mortal wound.\n    - Unless this unit was within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit at the start of that move, roll one D6 for each friendly model in this unit that is within Engagement Range of the selected unit: for each 4+, that unit suffers 1 mortal wound.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "doctrina-imperatives-adeptus-mechanicus",
+          name: "Doctrina Imperatives",
+          label: "Doctrina Imperatives",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Serberys Sulphurhound Alpha",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Serberys Sulphurhound",
+          min: 2,
+          max: 5,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "cavalry-arc-maul": "Cavalry arc maul",
+        "clawed-limbs": "Clawed limbs",
+        "mechanicus-pistol-serberys-sulphurhounds": "Mechanicus pistol",
+        "phosphor-blast-carbine": "Phosphor blast carbine",
+        "phosphor-pistol": "Phosphor pistol",
+        "sulphur-breath": "Sulphur breath"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Serberys Sulphurhound Alpha",
+            label: "Serberys Sulphurhound Alpha",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["cavalry-arc-maul", 1], ["clawed-limbs", 1], ["mechanicus-pistol-serberys-sulphurhounds", 1], ["sulphur-breath", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["cavalry-arc-maul", 1], ["clawed-limbs", 1], ["mechanicus-pistol-serberys-sulphurhounds", 1], ["sulphur-breath", 1]],
+            bare: 0,
+            caps: [["cavalry-arc-maul", 1], ["clawed-limbs", 1], ["mechanicus-pistol-serberys-sulphurhounds", 1], ["sulphur-breath", 1]],
+            individual: false
+          },
+          {
+            name: "Serberys Sulphurhound",
+            label: "Serberys Sulphurhound",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["clawed-limbs", 1], ["sulphur-breath", 1]]] },
+              { picks: 1, repeats: false, choices: [[["phosphor-blast-carbine", 1], ["phosphor-pistol", 1]], [["phosphor-pistol", 2]]] }
+            ],
+            alternate: [],
+            template: [["clawed-limbs", 1], ["phosphor-pistol", 2], ["sulphur-breath", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          {
+            row: "Serberys Sulphurhound",
+            points: [[3, 1, null], [6, 2, null]],
+            choices: [[["phosphor-blast-carbine", 1], ["phosphor-pistol", 1]]]
+          }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [1, 2],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0], [1]] }, { mode: "regular", picks: [[0], [1]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [1, 3],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0], [1]] }, { mode: "regular", picks: [[0], [1]] }, { mode: "regular", picks: [[0], [1]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [1]] },
+                    { mode: "regular", picks: [[0], [1]] },
+                    { mode: "regular", picks: [[0], [1]] },
+                    { mode: "regular", picks: [[0], [1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [1]] },
+                    { mode: "regular", picks: [[0], [1]] },
+                    { mode: "regular", picks: [[0], [1]] },
+                    { mode: "regular", picks: [[0], [1]] },
+                    { mode: "regular", picks: [[0], [1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "servitor-battleclade",
+      name: "Servitor Battleclade",
+      aliases: [],
+      bsdata: ["a523-606f-b05c-851e"],
+      itemRefs: {
+        "8926-fe6e-4429-373e": "dataspikes",
+        "946a-fa82-9a63-1107": "heavy-arc-rifle",
+        "a0bb-2499-8b1f-eb59": "heavy-bolter",
+        "1b91-a7bd-ecb6-007a": "incendine-igniter",
+        "efd7-4f2a-9bb4-25fb": "mechanicus-pistol-servitor-battleclade",
+        "e7bc-d749-3ad4-f055": "meltagun",
+        "02b7-d3d2-abfb-6947": "phosphor-blaster-servitor-battleclade",
+        "4214-35bb-7865-8c51": "servo-claw"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Imperium", "Cult Mechanicus", "Servitor Battleclade", "Tech-Priest"],
+      factionKeywords: ["Adeptus Mechanicus"],
+      owned: ["Infantry", "Imperium", "Cult Mechanicus", "Servitor Battleclade", "Tech-Priest", "Adeptus Mechanicus"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[9, null, 75, 1, 2], [9, null, 85, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "attached-unit-servitor-battleclade-adeptus-mechanicus",
+        "network-override-adeptus-mechanicus",
+        "doctrina-imperatives-adeptus-mechanicus"
+      ],
+      profiles: [
+        { name: "Servitor Underseer", stats: { M: "6\"", T: "4", SV: "4+", W: "2", LD: "7+", OC: "1", INV: "6+" }, notes: "" },
+        { name: "Combat Servitor", stats: { M: "6\"", T: "4", SV: "4+", W: "1", LD: "8+", OC: "1", INV: "6+" }, notes: "" }
+      ],
+      base: "32mm",
+      weapons: [
+        {
+          id: "dataspikes",
+          name: "Dataspikes",
+          type: "melee",
+          profiles: [{ name: "Dataspikes", range: "Melee", a: "4", skill: "4+", s: "4", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "heavy-arc-rifle",
+          name: "Heavy arc rifle",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Heavy arc rifle",
+              range: "30\"",
+              a: "1",
+              skill: "4+",
+              s: "8",
+              ap: "-2",
+              d: "3",
+              abilities: ["Anti-Vehicle 4+", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "heavy-bolter",
+          name: "Heavy bolter",
+          type: "ranged",
+          profiles: [
+            { name: "Heavy bolter", range: "36\"", a: "3", skill: "4+", s: "5", ap: "-1", d: "2", abilities: ["Heavy", "Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "incendine-igniter",
+          name: "Incendine igniter",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Incendine igniter",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "3",
+              ap: "0",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "mechanicus-pistol-servitor-battleclade",
+          name: "Mechanicus pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Mechanicus pistol",
+              range: "12\"",
+              a: "1",
+              skill: "4+",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Devastating Wounds", "Pistol"]
+            }
+          ]
+        },
+        {
+          id: "meltagun",
+          name: "Meltagun",
+          type: "ranged",
+          profiles: [{ name: "Meltagun", range: "12\"", a: "1", skill: "4+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2"] }]
+        },
+        {
+          id: "phosphor-blaster-servitor-battleclade",
+          name: "Phosphor blaster",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Phosphor blaster",
+              range: "24\"",
+              a: "1",
+              skill: "4+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Ignores Cover", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "servo-claw",
+          name: "Servo-claw",
+          type: "melee",
+          profiles: [{ name: "Servo-claw", range: "Melee", a: "2", skill: "4+", s: "4", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "attached-unit-servitor-battleclade-adeptus-mechanicus",
+          name: "ATTACHED UNIT",
+          label: "ATTACHED UNIT",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "A friendly CHARACTER unit with the Leader ability that can be attached to friendly BREACHERS KATAPHRON units can also be attached to this unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "network-override-adeptus-mechanicus",
+          name: "Network Override",
+          label: "Network Override",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "shooting"],
+          text: "If this unit contains one or more TECH-PRIEST models:\n  - This unit is eligible to start an Action even if it Advanced this turn.\n  - This unit is eligible to shoot even if it is performing an Action.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "doctrina-imperatives-adeptus-mechanicus",
+          name: "Doctrina Imperatives",
+          label: "Doctrina Imperatives",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Servitor Underseer",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Gun Servitor",
+          min: 2,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Combat Servitor",
+          min: 6,
+          max: 6,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        dataspikes: "Dataspikes",
+        "heavy-arc-rifle": "Heavy arc rifle",
+        "heavy-bolter": "Heavy bolter",
+        "incendine-igniter": "Incendine igniter",
+        "mechanicus-pistol-servitor-battleclade": "Mechanicus pistol",
+        meltagun: "Meltagun",
+        "phosphor-blaster-servitor-battleclade": "Phosphor blaster",
+        "servo-claw": "Servo-claw"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Servitor Underseer",
+            label: "Servitor Underseer",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["dataspikes", 1], ["mechanicus-pistol-servitor-battleclade", 1]]] }],
+            alternate: [],
+            template: [["dataspikes", 1], ["mechanicus-pistol-servitor-battleclade", 1]],
+            bare: 0,
+            caps: [["dataspikes", 1], ["mechanicus-pistol-servitor-battleclade", 1]],
+            individual: false
+          },
+          {
+            name: "Gun Servitor",
+            label: "Gun Servitor",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["heavy-arc-rifle", 1], ["servo-claw", 1]], [["heavy-bolter", 1], ["servo-claw", 1]]] }
+            ],
+            alternate: [],
+            template: [["servo-claw", 1]],
+            bare: 0,
+            caps: [["heavy-arc-rifle", 1], ["heavy-bolter", 1]],
+            individual: false
+          },
+          {
+            name: "Combat Servitor",
+            label: "Combat Servitor",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["incendine-igniter", 1], ["servo-claw", 1]],
+                  [["meltagun", 1], ["servo-claw", 1]],
+                  [["phosphor-blaster-servitor-battleclade", 1], ["servo-claw", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["phosphor-blaster-servitor-battleclade", 1], ["servo-claw", 1]],
+            bare: 0,
+            caps: [["meltagun", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: null, points: [[0, 1, null]], choices: [[["meltagun", 1]]] },
+          { row: null, points: [[0, 3, null]], choices: [[["incendine-igniter", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 2, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "sicarian-infiltrators",
+      name: "Sicarian Infiltrators",
+      aliases: [],
+      bsdata: ["9b4-26b2-9e6d-a62d"],
+      itemRefs: {
+        "4c80-8cea-7399-3163": "flechette-blaster",
+        "54db-9ff3-de39-a227": "flechette-blaster",
+        "b6b3-dbba-4eb0-ddbf": "flechette-blaster",
+        "be9a-2160-1f3d-8ef3": "flechette-blaster",
+        "be0b-70b8-f27f-eb4f": "power-weapon",
+        "d019-f0f5-3dbc-1ad8": "power-weapon",
+        "4b08-8de2-f3b3-4f53": "stubcarbine",
+        "878a-90bd-8a7a-356d": "stubcarbine",
+        "3312-a16b-d93-3038": "taser-goad",
+        "d4c4-501a-5758-ab3b": "taser-goad"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Imperium", "Skitarii", "Sicarian", "Infiltrators", "Sicarian Infiltrators"],
+      factionKeywords: ["Adeptus Mechanicus"],
+      owned: ["Infantry", "Imperium", "Skitarii", "Sicarian", "Infiltrators", "Sicarian Infiltrators", "Adeptus Mechanicus"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 75, 1, 2], [6, 10, 155, 1, 2], [5, null, 85, 3, null], [6, 10, 165, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "infiltrators",
+        "neurostatic-interference-adeptus-mechanicus",
+        "voices-in-the-code-adeptus-mechanicus",
+        "stealth",
+        "doctrina-imperatives-adeptus-mechanicus"
+      ],
+      profiles: [{ name: "Sicarian Infiltrator", stats: { M: "8\"", T: "4", SV: "4+", W: "2", LD: "7+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "flechette-blaster",
+          name: "Flechette blaster",
+          type: "ranged",
+          profiles: [{ name: "Flechette blaster", range: "12\"", a: "5", skill: "4+", s: "3", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "power-weapon",
+          name: "Power weapon",
+          type: "melee",
+          profiles: [{ name: "Power weapon", range: "Melee", a: "4", skill: "4+", s: "4", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "stubcarbine",
+          name: "Stubcarbine",
+          type: "ranged",
+          profiles: [{ name: "Stubcarbine", range: "12\"", a: "3", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "taser-goad",
+          name: "Taser goad",
+          type: "melee",
+          profiles: [{ name: "Taser goad", range: "Melee", a: "3", skill: "4+", s: "6", ap: "-1", d: "1", abilities: ["Sustained Hits 2"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "infiltrators",
+          name: "Infiltrators",
+          label: "Infiltrators",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "neurostatic-interference-adeptus-mechanicus",
+          name: "Neurostatic Interference (Aura)",
+          label: "Neurostatic Interference (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "When this unit takes a Battle-shock test or when this unit takes a Leadership test, while an enemy unit is within 6\" of this unit, while this unit is not within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit, subtract 1 from that unit's Battle-shock rolls; subtract 1 from that unit's Leadership rolls; while this unit is within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit, subtract 2 from that unit's Battle-shock rolls; subtract 2 from that unit's Leadership rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "voices-in-the-code-adeptus-mechanicus",
+          name: "Voices in the Code",
+          label: "Voices in the Code",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "At the start of the Fight phase, once per phase per army:\n  For each enemy unit: While this unit is within Engagement Range of a friendly unit with the Voices in the Code ability, that unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "doctrina-imperatives-adeptus-mechanicus",
+          name: "Doctrina Imperatives",
+          label: "Doctrina Imperatives",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Sicarian Infiltrator Princeps",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Sicarian Infiltrator",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "flechette-blaster": "Flechette blaster",
+        "power-weapon": "Power weapon",
+        stubcarbine: "Stubcarbine",
+        "taser-goad": "Taser goad"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Sicarian Infiltrator Princeps",
+            label: "Sicarian Infiltrator Princeps",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["flechette-blaster", 1], ["taser-goad", 1]], [["power-weapon", 1], ["stubcarbine", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["power-weapon", 1], ["stubcarbine", 1]],
+            bare: 0,
+            caps: [["flechette-blaster", 1], ["power-weapon", 1], ["stubcarbine", 1], ["taser-goad", 1]],
+            individual: false
+          },
+          {
+            name: "Sicarian Infiltrator",
+            label: "Sicarian Infiltrator",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["flechette-blaster", 1], ["taser-goad", 1]], [["power-weapon", 1], ["stubcarbine", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["power-weapon", 1], ["stubcarbine", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "sicarian-ruststalkers",
+      name: "Sicarian Ruststalkers",
+      aliases: [],
+      bsdata: ["8863-9784-8377-aa7a"],
+      itemRefs: { "d67a-eca6-93a7-3741": "transonic-blades" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Imperium", "Skitarii", "Sicarian", "Ruststalkers", "Sicarian Ruststalkers"],
+      factionKeywords: ["Adeptus Mechanicus"],
+      owned: ["Infantry", "Imperium", "Skitarii", "Sicarian", "Ruststalkers", "Sicarian Ruststalkers", "Adeptus Mechanicus"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 75, 1, 2], [6, 10, 160, 1, 2], [5, null, 85, 3, null], [6, 10, 170, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["optimised-gait-adeptus-mechanicus", "stealth", "doctrina-imperatives-adeptus-mechanicus"],
+      profiles: [{ name: "Sicarian Ruststalker", stats: { M: "8\"", T: "4", SV: "4+", W: "2", LD: "7+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "transonic-blades",
+          name: "Transonic blades",
+          type: "melee",
+          profiles: [
+            {
+              name: "Transonic blades",
+              range: "Melee",
+              a: "5",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Devastating Wounds", "Precision"]
+            }
+          ]
+        },
+        {
+          id: "transonic-blades-and-chordclaw",
+          name: "Transonic blades and chordclaw",
+          type: "melee",
+          profiles: [
+            {
+              name: "Transonic blades and chordclaw",
+              range: "Melee",
+              a: "5",
+              skill: "4+",
+              s: "5",
+              ap: "-2",
+              d: "1",
+              abilities: ["Anti-Infantry 3+", "Devastating Wounds", "Precision"]
+            }
+          ]
+        },
+        {
+          id: "transonic-razor-and-chordclaw",
+          name: "Transonic razor and chordclaw",
+          type: "melee",
+          profiles: [
+            {
+              name: "Transonic razor and chordclaw",
+              range: "Melee",
+              a: "3",
+              skill: "4+",
+              s: "5",
+              ap: "-2",
+              d: "2",
+              abilities: ["Anti-Infantry 3+", "Precision"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "optimised-gait-adeptus-mechanicus",
+          name: "Optimised Gait",
+          label: "Optimised Gait",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "charge"],
+          text: "While this unit is not within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit:\n  - Add 1 to this unit's Advance rolls.\n  - Add 1 to this unit's Charge rolls.\nWhile this unit is within 6\" of a friendly ADEPTUS MECHANICUS BATTLELINE unit:\n  - Add 2 to this unit's Advance rolls.\n  - Add 2 to this unit's Charge rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "doctrina-imperatives-adeptus-mechanicus",
+          name: "Doctrina Imperatives",
+          label: "Doctrina Imperatives",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Sicarian Ruststalker Princeps",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Sicarian Ruststalker",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "transonic-blades": "Transonic blades",
+        "transonic-blades-and-chordclaw": "Transonic blades and chordclaw",
+        "transonic-razor-and-chordclaw": "Transonic razor and chordclaw"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Sicarian Ruststalker Princeps",
+            label: "Sicarian Ruststalker Princeps",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["transonic-blades-and-chordclaw", 1]], [["transonic-razor-and-chordclaw", 1]]] }
+            ],
+            alternate: [],
+            template: [["transonic-razor-and-chordclaw", 1]],
+            bare: 0,
+            caps: [["transonic-blades-and-chordclaw", 1], ["transonic-razor-and-chordclaw", 1]],
+            individual: false
+          },
+          {
+            name: "Sicarian Ruststalker",
+            label: "Sicarian Ruststalker",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["transonic-blades", 1]], [["transonic-razor-and-chordclaw", 1]]] }],
+            alternate: [],
+            template: [["transonic-razor-and-chordclaw", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "skitarii-marshal",
+      name: "Skitarii Marshal",
+      aliases: [],
+      bsdata: ["b897-e4c6-fcb6-6538"],
+      itemRefs: { "4b2c-60bc-169c-ab71": "control-stave", "2b1f-798d-9bca-4ad9": "mechanicus-pistol" },
+      role: "character",
+      attachmentRole: "support",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Imperium", "Skitarii", "Marshal", "Skitarii Marshal"],
+      factionKeywords: ["Adeptus Mechanicus"],
+      owned: ["Infantry", "Character", "Imperium", "Skitarii", "Marshal", "Skitarii Marshal", "Adeptus Mechanicus"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 35, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "control-edict-adeptus-mechanicus",
+        "servo-skull-uplink-adeptus-mechanicus",
+        "support",
+        "doctrina-imperatives-adeptus-mechanicus"
+      ],
+      profiles: [{ name: "Skitarii Marshal", stats: { M: "6\"", T: "3", SV: "4+", W: "3", LD: "6+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "control-stave",
+          name: "Control stave",
+          type: "melee",
+          profiles: [{ name: "Control stave", range: "Melee", a: "4", skill: "3+", s: "6", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "mechanicus-pistol",
+          name: "Mechanicus pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Mechanicus pistol",
+              range: "12\"",
+              a: "1",
+              skill: "3+",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Devastating Wounds", "Pistol"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "control-edict-adeptus-mechanicus",
+          name: "Control Edict",
+          label: "Control Edict",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While this model is leading a unit, you can re-roll Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "servo-skull-uplink-adeptus-mechanicus",
+          name: "Servo-skull Uplink",
+          label: "Servo-skull Uplink",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "At the start of each phase, you can use this ability, once per battle per unit, select one friendly SKITARII unit that is Battle-shocked and within 6\" of this model. That unit is no longer Battle-shocked.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "support",
+          name: "Support",
+          label: "Support",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "doctrina-imperatives-adeptus-mechanicus",
+          name: "Doctrina Imperatives",
+          label: "Doctrina Imperatives",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Skitarii Marshal",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "control-stave": "Control stave", "mechanicus-pistol": "Mechanicus pistol" },
+      loadout: {
+        rows: [
+          {
+            name: "Skitarii Marshal",
+            label: "Skitarii Marshal",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["control-stave", 1], ["mechanicus-pistol", 1]]] }],
+            alternate: [],
+            template: [["control-stave", 1], ["mechanicus-pistol", 1]],
+            bare: 0,
+            caps: [["control-stave", 1], ["mechanicus-pistol", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["hastarii-exterminators", "hastarii-fusiliers", "skitarii-rangers", "skitarii-vanguard"], groups: [] }
+    },
+    {
+      id: "skitarii-rangers",
+      name: "Skitarii Rangers",
+      aliases: [],
+      bsdata: ["de59-f65c-181a-8509"],
+      itemRefs: {
+        "5e8b-2f7f-6ef5-42e3": "alpha-combat-weapon",
+        "835b-874f-522a-ae8c": "alpha-combat-weapon",
+        "9a-5b5-a14a-9136": "arc-rifle",
+        "a3ca-8ea1-d6de-8df2": "arc-rifle",
+        "2f1a-2fc7-2843-549d": "close-combat-weapon-skitarii-rangers",
+        "3d89-dec1-eaa9-47f3": "galvanic-rifle",
+        "5e3b-1117-fcdd-b4d5": "galvanic-rifle",
+        "6483-eb5-46a4-ff63": "galvanic-rifle",
+        "90fb-6049-048b-b4d2": "galvanic-rifle",
+        "2b1f-798d-9bca-4ad9": "mechanicus-pistol-skitarii-rangers",
+        "ab93-64bd-1c95-c6a7": "plasma-caliver",
+        "f660-9cd2-99b9-a1a5": "plasma-caliver",
+        "882-910a-c7c4-13b2": "transuranic-arquebus",
+        "bf9e-7924-6763-2015": "transuranic-arquebus"
+      },
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Battleline", "Imperium", "Skitarii", "Rangers", "Skitarii Rangers"],
+      factionKeywords: ["Adeptus Mechanicus"],
+      owned: ["Infantry", "Battleline", "Imperium", "Skitarii", "Rangers", "Skitarii Rangers", "Adeptus Mechanicus"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[10, null, 85, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "objective-scouted-adeptus-mechanicus",
+        "scouts",
+        "enhanced-data-tether-adeptus-mechanicus",
+        "omnispex-adeptus-mechanicus",
+        "doctrina-imperatives-adeptus-mechanicus"
+      ],
+      profiles: [{ name: "Skitarii Ranger", stats: { M: "6\"", T: "3", SV: "4+", W: "1", LD: "7+", OC: "2", INV: "5+" }, notes: "" }],
+      base: "25mm",
+      weapons: [
+        {
+          id: "alpha-combat-weapon",
+          name: "Alpha combat weapon",
+          type: "melee",
+          profiles: [{ name: "Alpha combat weapon", range: "Melee", a: "2", skill: "4+", s: "5", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "arc-rifle",
+          name: "Arc rifle",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Arc rifle",
+              range: "30\"",
+              a: "1",
+              skill: "4+",
+              s: "8",
+              ap: "-1",
+              d: "D3",
+              abilities: ["Anti-Vehicle 4+", "Devastating Wounds", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "close-combat-weapon-skitarii-rangers",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "1", skill: "4+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "galvanic-rifle",
+          name: "Galvanic rifle",
+          type: "ranged",
+          profiles: [{ name: "Galvanic rifle", range: "30\"", a: "2", skill: "4+", s: "4", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "mechanicus-pistol-skitarii-rangers",
+          name: "Mechanicus pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Mechanicus pistol",
+              range: "12\"",
+              a: "1",
+              skill: "4+",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Devastating Wounds", "Pistol"]
+            }
+          ]
+        },
+        {
+          id: "plasma-caliver",
+          name: "Plasma caliver",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "30\"", a: "2", skill: "4+", s: "7", ap: "-2", d: "1", abilities: [] },
+            { name: "Supercharge", range: "30\"", a: "2", skill: "4+", s: "8", ap: "-3", d: "2", abilities: ["Hazardous"] }
+          ]
+        },
+        {
+          id: "transuranic-arquebus",
+          name: "Transuranic arquebus",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Transuranic arquebus",
+              range: "36\"",
+              a: "1",
+              skill: "4+",
+              s: "7",
+              ap: "-2",
+              d: "D3",
+              abilities: ["Heavy", "Precision"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "objective-scouted-adeptus-mechanicus",
+          name: "Objective Scouted",
+          label: "Objective Scouted",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "At the end of your Command phase, while this unit is within range of an objective marker you control, objective markers this unit controls remain under your control until your opponent's Level of Control over them is greater than yours at the end of a phase.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 6\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "enhanced-data-tether-adeptus-mechanicus",
+          name: "Enhanced data-tether",
+          label: "Enhanced data-tether",
+          kind: "unit",
+          wargear: "enhanced-data-tether",
+          phases: ["command"],
+          text: "Each time you target this unit with a Stratagem, roll one D6: on a 5+, you gain 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "omnispex-adeptus-mechanicus",
+          name: "Omnispex",
+          label: "Omnispex",
+          kind: "unit",
+          wargear: "omnispex",
+          phases: ["shooting"],
+          text: "Ranged weapons equipped by models in this unit gain [IGNORES COVER].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "doctrina-imperatives-adeptus-mechanicus",
+          name: "Doctrina Imperatives",
+          label: "Doctrina Imperatives",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Skitarii Ranger Alpha",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Skitarii Ranger",
+          min: 9,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "alpha-combat-weapon": "Alpha combat weapon",
+        "arc-rifle": "Arc rifle",
+        "close-combat-weapon-skitarii-rangers": "Close combat weapon",
+        "galvanic-rifle": "Galvanic rifle",
+        "mechanicus-pistol-skitarii-rangers": "Mechanicus pistol",
+        "plasma-caliver": "Plasma caliver",
+        "transuranic-arquebus": "Transuranic arquebus",
+        "enhanced-data-tether": "Enhanced data-tether",
+        omnispex: "Omnispex"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Skitarii Ranger Alpha",
+            label: "Skitarii Ranger Alpha",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["alpha-combat-weapon", 1]]] },
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon-skitarii-rangers", 1]]] },
+              { picks: 1, repeats: false, choices: [[["galvanic-rifle", 1]], [["mechanicus-pistol-skitarii-rangers", 1]]] }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon-skitarii-rangers", 1], ["galvanic-rifle", 1]],
+            bare: 0,
+            caps: [
+              ["alpha-combat-weapon", 1],
+              ["close-combat-weapon-skitarii-rangers", 1],
+              ["galvanic-rifle", 1],
+              ["mechanicus-pistol-skitarii-rangers", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Skitarii Ranger",
+            label: "Skitarii Ranger",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["arc-rifle", 1]],
+                  [["enhanced-data-tether", 1], ["galvanic-rifle", 1]],
+                  [["galvanic-rifle", 1], ["omnispex", 1]],
+                  [["galvanic-rifle", 1]],
+                  [["plasma-caliver", 1]],
+                  [["transuranic-arquebus", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon-skitarii-rangers", 1]]] }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon-skitarii-rangers", 1], ["galvanic-rifle", 1]],
+            bare: 0,
+            caps: [["arc-rifle", 1], ["enhanced-data-tether", 1], ["omnispex", 1], ["plasma-caliver", 1], ["transuranic-arquebus", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: "Skitarii Ranger", points: [[0, 1, null]], choices: [[["arc-rifle", 1]]] },
+          {
+            row: "Skitarii Ranger",
+            points: [[0, 1, null]],
+            choices: [[["enhanced-data-tether", 1], ["galvanic-rifle", 1]], [["galvanic-rifle", 1], ["omnispex", 1]]]
+          },
+          { row: "Skitarii Ranger", points: [[0, 1, null]], choices: [[["plasma-caliver", 1]]] },
+          { row: "Skitarii Ranger", points: [[0, 1, null]], choices: [[["transuranic-arquebus", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "skitarii-vanguard",
+      name: "Skitarii Vanguard",
+      aliases: [],
+      bsdata: ["ba33-c21-bddc-ab0"],
+      itemRefs: {
+        "5e8b-2f7f-6ef5-42e3": "alpha-combat-weapon",
+        "835b-874f-522a-ae8c": "alpha-combat-weapon",
+        "9a-5b5-a14a-9136": "arc-rifle",
+        "a3ca-8ea1-d6de-8df2": "arc-rifle",
+        "2f1a-2fc7-2843-549d": "close-combat-weapon-skitarii-vanguard",
+        "2b1f-798d-9bca-4ad9": "mechanicus-pistol-skitarii-vanguard",
+        "ab93-64bd-1c95-c6a7": "plasma-caliver",
+        "f660-9cd2-99b9-a1a5": "plasma-caliver",
+        "23df-6574-ca00-efc8": "radium-carbine",
+        "502d-7261-2f99-a3ac": "radium-carbine",
+        "f5c3-756b-f5d1-6e82": "radium-carbine",
+        "fda9-2b2d-93a0-9363": "radium-carbine",
+        "882-910a-c7c4-13b2": "transuranic-arquebus",
+        "bf9e-7924-6763-2015": "transuranic-arquebus"
+      },
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Battleline", "Imperium", "Skitarii", "Vanguard", "Skitarii Vanguard"],
+      factionKeywords: ["Adeptus Mechanicus"],
+      owned: ["Infantry", "Battleline", "Imperium", "Skitarii", "Vanguard", "Skitarii Vanguard", "Adeptus Mechanicus"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[10, null, 85, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "enhanced-data-tether-adeptus-mechanicus",
+        "omnispex-adeptus-mechanicus",
+        "rad-saturation-adeptus-mechanicus",
+        "doctrina-imperatives-adeptus-mechanicus"
+      ],
+      profiles: [{ name: "Skitarii Vanguard", stats: { M: "6\"", T: "3", SV: "4+", W: "1", LD: "7+", OC: "2", INV: "5+" }, notes: "" }],
+      base: "25mm",
+      weapons: [
+        {
+          id: "alpha-combat-weapon",
+          name: "Alpha combat weapon",
+          type: "melee",
+          profiles: [{ name: "Alpha combat weapon", range: "Melee", a: "2", skill: "4+", s: "5", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "arc-rifle",
+          name: "Arc rifle",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Arc rifle",
+              range: "30\"",
+              a: "1",
+              skill: "4+",
+              s: "8",
+              ap: "-1",
+              d: "D3",
+              abilities: ["Anti-Vehicle 4+", "Devastating Wounds", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "close-combat-weapon-skitarii-vanguard",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "1", skill: "4+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "mechanicus-pistol-skitarii-vanguard",
+          name: "Mechanicus pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Mechanicus pistol",
+              range: "12\"",
+              a: "1",
+              skill: "4+",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Devastating Wounds", "Pistol"]
+            }
+          ]
+        },
+        {
+          id: "plasma-caliver",
+          name: "Plasma caliver",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "30\"", a: "2", skill: "4+", s: "7", ap: "-2", d: "1", abilities: [] },
+            { name: "Supercharge", range: "30\"", a: "2", skill: "4+", s: "8", ap: "-3", d: "2", abilities: ["Hazardous"] }
+          ]
+        },
+        {
+          id: "radium-carbine",
+          name: "Radium carbine",
+          type: "ranged",
+          profiles: [
+            { name: "Radium carbine", range: "18\"", a: "3", skill: "4+", s: "3", ap: "0", d: "1", abilities: ["Anti-Infantry 4+"] }
+          ]
+        },
+        {
+          id: "transuranic-arquebus",
+          name: "Transuranic arquebus",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Transuranic arquebus",
+              range: "36\"",
+              a: "1",
+              skill: "4+",
+              s: "7",
+              ap: "-2",
+              d: "D3",
+              abilities: ["Heavy", "Precision"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "enhanced-data-tether-adeptus-mechanicus",
+          name: "Enhanced data-tether",
+          label: "Enhanced data-tether",
+          kind: "unit",
+          wargear: "enhanced-data-tether",
+          phases: ["command"],
+          text: "Each time you target this unit with a Stratagem, roll one D6: on a 5+, you gain 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "omnispex-adeptus-mechanicus",
+          name: "Omnispex",
+          label: "Omnispex",
+          kind: "unit",
+          wargear: "omnispex",
+          phases: ["shooting"],
+          text: "Ranged weapons equipped by models in this unit gain [IGNORES COVER].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "rad-saturation-adeptus-mechanicus",
+          name: "Rad-saturation (Aura)",
+          label: "Rad-saturation (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "While an enemy unit (excluding VEHICLE units) is within 3\" of this unit, subtract 1 from that unit's Objective Control characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "doctrina-imperatives-adeptus-mechanicus",
+          name: "Doctrina Imperatives",
+          label: "Doctrina Imperatives",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Skitarii Vanguard Alpha",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Skitarii Vanguard",
+          min: 9,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "alpha-combat-weapon": "Alpha combat weapon",
+        "arc-rifle": "Arc rifle",
+        "close-combat-weapon-skitarii-vanguard": "Close combat weapon",
+        "mechanicus-pistol-skitarii-vanguard": "Mechanicus pistol",
+        "plasma-caliver": "Plasma caliver",
+        "radium-carbine": "Radium carbine",
+        "transuranic-arquebus": "Transuranic arquebus",
+        "enhanced-data-tether": "Enhanced data-tether",
+        omnispex: "Omnispex"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Skitarii Vanguard Alpha",
+            label: "Skitarii Vanguard Alpha",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["alpha-combat-weapon", 1]]] },
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon-skitarii-vanguard", 1]]] },
+              { picks: 1, repeats: false, choices: [[["mechanicus-pistol-skitarii-vanguard", 1]], [["radium-carbine", 1]]] }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon-skitarii-vanguard", 1], ["radium-carbine", 1]],
+            bare: 0,
+            caps: [
+              ["alpha-combat-weapon", 1],
+              ["close-combat-weapon-skitarii-vanguard", 1],
+              ["mechanicus-pistol-skitarii-vanguard", 1],
+              ["radium-carbine", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Skitarii Vanguard",
+            label: "Skitarii Vanguard",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["arc-rifle", 1]],
+                  [["enhanced-data-tether", 1], ["radium-carbine", 1]],
+                  [["omnispex", 1], ["radium-carbine", 1]],
+                  [["plasma-caliver", 1]],
+                  [["radium-carbine", 1]],
+                  [["transuranic-arquebus", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon-skitarii-vanguard", 1]]] }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon-skitarii-vanguard", 1], ["radium-carbine", 1]],
+            bare: 0,
+            caps: [["arc-rifle", 1], ["enhanced-data-tether", 1], ["omnispex", 1], ["plasma-caliver", 1], ["transuranic-arquebus", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: "Skitarii Vanguard", points: [[0, 1, null]], choices: [[["arc-rifle", 1]]] },
+          {
+            row: "Skitarii Vanguard",
+            points: [[0, 1, null]],
+            choices: [[["enhanced-data-tether", 1], ["radium-carbine", 1]], [["omnispex", 1], ["radium-carbine", 1]]]
+          },
+          { row: "Skitarii Vanguard", points: [[0, 1, null]], choices: [[["plasma-caliver", 1]]] },
+          { row: "Skitarii Vanguard", points: [[0, 1, null]], choices: [[["transuranic-arquebus", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4], [0]] },
+                    { mode: "regular", picks: [[4], [0]] },
+                    { mode: "regular", picks: [[4], [0]] },
+                    { mode: "regular", picks: [[4], [0]] },
+                    { mode: "regular", picks: [[4], [0]] },
+                    { mode: "regular", picks: [[4], [0]] },
+                    { mode: "regular", picks: [[4], [0]] },
+                    { mode: "regular", picks: [[4], [0]] },
+                    { mode: "regular", picks: [[4], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "skorpius-disintegrator",
+      name: "Skorpius Disintegrator",
+      aliases: [],
+      bsdata: ["3fcc-b6a1-399b-1a29"],
+      itemRefs: {
+        "eea3-949a-21d2-d33f": "armoured-hull",
+        "12a4-c5bd-85c9-ec3f": "belleros-energy-cannon",
+        "1aed-a297-70d2-78b4": "cognis-heavy-stubber",
+        "5f4f-99c8-1bac-711c": "cognis-heavy-stubber",
+        "837a-e87a-1c36-80ba": "cognis-heavy-stubber",
+        "88b0-793f-b85c-680b": "cognis-heavy-stubber",
+        "1911-226b-90f1-d420": "disruptor-missile-launcher",
+        "5059-e78f-c558-c8e8": "ferrumite-cannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Imperium", "Skitarii", "Smoke", "Skorpius Disintegrator", "Frame"],
+      factionKeywords: ["Adeptus Mechanicus"],
+      owned: ["Vehicle", "Imperium", "Skitarii", "Smoke", "Skorpius Disintegrator", "Frame", "Adeptus Mechanicus"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 160, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [["ferrumite-cannon", 10]],
+      abilityIds: [
+        "blistering-salvoes-adeptus-mechanicus",
+        "deadly-demise",
+        "broad-spectrum-data-tether-skorpius-disintegrator-adeptus-mechanicus",
+        "damaged",
+        "doctrina-imperatives-adeptus-mechanicus"
+      ],
+      profiles: [
+        { name: "Skorpius Disintegrator", stats: { M: "10\"", T: "10", SV: "2+", W: "12", LD: "7+", OC: "3", INV: "-" }, notes: "" }
+      ],
+      base: "Hull",
+      weapons: [
+        {
+          id: "armoured-hull",
+          name: "Armoured hull",
+          type: "melee",
+          profiles: [{ name: "Armoured hull", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "belleros-energy-cannon",
+          name: "Belleros energy cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Belleros energy cannon",
+              range: "36\"",
+              a: "2D6",
+              skill: "4+",
+              s: "7",
+              ap: "-2",
+              d: "1",
+              abilities: ["Blast", "Indirect Fire"]
+            }
+          ]
+        },
+        {
+          id: "cognis-heavy-stubber",
+          name: "Cognis heavy stubber",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Cognis heavy stubber",
+              range: "36\"",
+              a: "3",
+              skill: "4+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Rapid Fire 3", "Sustained Hits 1"]
+            }
+          ]
+        },
+        {
+          id: "disruptor-missile-launcher",
+          name: "Disruptor missile launcher",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Disruptor missile launcher",
+              range: "36\"",
+              a: "3",
+              skill: "4+",
+              s: "9",
+              ap: "-2",
+              d: "D6",
+              abilities: ["Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "ferrumite-cannon",
+          name: "Ferrumite cannon",
+          type: "ranged",
+          profiles: [{ name: "Ferrumite cannon", range: "48\"", a: "3", skill: "4+", s: "12", ap: "-3", d: "D6+1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "blistering-salvoes-adeptus-mechanicus",
+          name: "Blistering Salvoes",
+          label: "Blistering Salvoes",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While making attacks made with belleros energy cannon against INFANTRY targets, add 1 to this model's Hit rolls.\nWhile making attacks made with ferrumite cannon against MONSTER or VEHICLE targets, add 1 to this model's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "broad-spectrum-data-tether-skorpius-disintegrator-adeptus-mechanicus",
+          name: "Broad Spectrum Data-tether",
+          label: "Broad Spectrum Data-tether",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Each time you target this unit with a Stratagem, roll one D6: on a 5+, you gain 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "doctrina-imperatives-adeptus-mechanicus",
+          name: "Doctrina Imperatives",
+          label: "Doctrina Imperatives",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Skorpius Disintegrator",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-hull": "Armoured hull",
+        "belleros-energy-cannon": "Belleros energy cannon",
+        "cognis-heavy-stubber": "Cognis heavy stubber",
+        "disruptor-missile-launcher": "Disruptor missile launcher",
+        "ferrumite-cannon": "Ferrumite cannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Skorpius Disintegrator",
+            label: "Skorpius Disintegrator",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["armoured-hull", 1], ["cognis-heavy-stubber", 3], ["disruptor-missile-launcher", 1]]]
+              },
+              { picks: 1, repeats: false, choices: [[["belleros-energy-cannon", 1]], [["ferrumite-cannon", 1]]] }
+            ],
+            alternate: [],
+            template: [["armoured-hull", 1], ["belleros-energy-cannon", 1], ["cognis-heavy-stubber", 3], ["disruptor-missile-launcher", 1]],
+            bare: 0,
+            caps: [["armoured-hull", 1], ["belleros-energy-cannon", 1], ["disruptor-missile-launcher", 1], ["ferrumite-cannon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "skorpius-dunerider",
+      name: "Skorpius Dunerider",
+      aliases: [],
+      bsdata: ["2b9c-3982-701d-f8fd"],
+      itemRefs: { "eea3-949a-21d2-d33f": "armoured-hull", "5e69-8258-9ee5-3b6b": "cognis-heavy-stubber-array" },
+      role: "dedicated-transport",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Transport", "Dedicated Transport", "Imperium", "Skitarii", "Smoke", "Skorpius Dunerider", "Frame"],
+      factionKeywords: ["Adeptus Mechanicus"],
+      owned: [
+        "Vehicle",
+        "Transport",
+        "Dedicated Transport",
+        "Imperium",
+        "Skitarii",
+        "Smoke",
+        "Skorpius Dunerider",
+        "Frame",
+        "Adeptus Mechanicus"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 75, 1, 3], [1, null, 85, 4, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "fire-support-adeptus-mechanicus",
+        "firing-deck",
+        "deadly-demise",
+        "broad-spectrum-data-tether-skorpius-disintegrator-adeptus-mechanicus",
+        "doctrina-imperatives-adeptus-mechanicus"
+      ],
+      profiles: [{ name: "Skorpius Dunerider", stats: { M: "12\"", T: "9", SV: "3+", W: "11", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "Hull",
+      weapons: [
+        {
+          id: "armoured-hull",
+          name: "Armoured hull",
+          type: "melee",
+          profiles: [{ name: "Armoured hull", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "cognis-heavy-stubber-array",
+          name: "Cognis heavy stubber array",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Cognis heavy stubber array",
+              range: "36\"",
+              a: "9",
+              skill: "4+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Rapid Fire 9", "Sustained Hits 1", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "fire-support-adeptus-mechanicus",
+          name: "Fire Support",
+          label: "Fire Support",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "shooting", "fight"],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the end of the phase:\n  - Select one enemy unit that was hit by an attack made by the triggering unit this phase (your Fire Support Target). Until the end of the phase, each time a friendly unit makes an attack against it, if the attacking unit disembarked from this Transport this turn, you can re-roll Wound rolls for attacks made by friendly models.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "firing-deck",
+          name: "Firing Deck",
+          label: "Firing Deck 2",
+          kind: "core",
+          wargear: null,
+          phases: ["movement", "shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "broad-spectrum-data-tether-skorpius-disintegrator-adeptus-mechanicus",
+          name: "Broad Spectrum Data-tether",
+          label: "Broad Spectrum Data-tether",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Each time you target this unit with a Stratagem, roll one D6: on a 5+, you gain 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "doctrina-imperatives-adeptus-mechanicus",
+          name: "Doctrina Imperatives",
+          label: "Doctrina Imperatives",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 12, excluded: ["Jump Pack"] },
+      rows: [
+        {
+          name: "Skorpius Dunerider",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "armoured-hull": "Armoured hull", "cognis-heavy-stubber-array": "Cognis heavy stubber array" },
+      loadout: {
+        rows: [
+          {
+            name: "Skorpius Dunerider",
+            label: "Skorpius Dunerider",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["armoured-hull", 1], ["cognis-heavy-stubber-array", 1]]] }],
+            alternate: [],
+            template: [["armoured-hull", 1], ["cognis-heavy-stubber-array", 1]],
+            bare: 0,
+            caps: [["armoured-hull", 1], ["cognis-heavy-stubber-array", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "sydonian-dragoons-with-radium-jezzails",
+      name: "Sydonian Dragoons with Radium Jezzails",
+      aliases: [],
+      bsdata: ["d99a-6563-8c08-23c"],
+      itemRefs: {
+        "a3ad-1621-c20a-7e3a": "ironstrider-feet",
+        "2b6c-ae66-8e2e-493b": "phosphor-serpenta",
+        "5e77-5d34-8fdd-e7c0": "phosphor-serpenta",
+        "3998-e549-a18a-779f": "radium-jezzail"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: [
+        "Vehicle",
+        "Walker",
+        "Smoke",
+        "Imperium",
+        "Skitarii",
+        "Sydonian",
+        "Dragoons with Radium Jezzails",
+        "Sydonian Dragoons with Radium Jezzails"
+      ],
+      factionKeywords: ["Adeptus Mechanicus"],
+      owned: [
+        "Vehicle",
+        "Walker",
+        "Smoke",
+        "Imperium",
+        "Skitarii",
+        "Sydonian",
+        "Dragoons with Radium Jezzails",
+        "Sydonian Dragoons with Radium Jezzails",
+        "Adeptus Mechanicus"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 55, null, null], [2, null, 95, null, null], [3, null, 140, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "focused-hunters-adeptus-mechanicus",
+        "stealth",
+        "deadly-demise",
+        "broad-spectrum-data-tether-adeptus-mechanicus",
+        "doctrina-imperatives-adeptus-mechanicus"
+      ],
+      profiles: [
+        {
+          name: "Sydonian Dragoons with Radium Jezzails",
+          stats: { M: "10\"", T: "7", SV: "3+", W: "7", LD: "7+", OC: "2", INV: "5+" },
+          notes: ""
+        }
+      ],
+      base: "105 x 70mm",
+      weapons: [
+        {
+          id: "ironstrider-feet",
+          name: "Ironstrider feet",
+          type: "melee",
+          profiles: [{ name: "Ironstrider feet", range: "Melee", a: "3", skill: "4+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "phosphor-serpenta",
+          name: "Phosphor serpenta",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Phosphor serpenta",
+              range: "18\"",
+              a: "1",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "2",
+              abilities: ["Ignores Cover", "Pistol"]
+            }
+          ]
+        },
+        {
+          id: "radium-jezzail",
+          name: "Radium jezzail",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Radium jezzail",
+              range: "36\"",
+              a: "1",
+              skill: "4+",
+              s: "5",
+              ap: "-2",
+              d: "3",
+              abilities: ["Anti-Infantry 3+", "Heavy", "Precision"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "focused-hunters-adeptus-mechanicus",
+          name: "Focused Hunters",
+          label: "Focused Hunters",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "At the start of the battle:\n  - Select one enemy unit (your Focused Hunters Target). For the rest of the battle, each time a friendly unit makes an attack against it, you can re-roll Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 1",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "broad-spectrum-data-tether-adeptus-mechanicus",
+          name: "Broad Spectrum Data-tether",
+          label: "Broad Spectrum Data-tether",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Each time you target this unit with a Stratagem, roll one D6: on a 5+, you gain 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "doctrina-imperatives-adeptus-mechanicus",
+          name: "Doctrina Imperatives",
+          label: "Doctrina Imperatives",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Sydonian Dragoon",
+          min: 1,
+          max: 3,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "ironstrider-feet": "Ironstrider feet", "phosphor-serpenta": "Phosphor serpenta", "radium-jezzail": "Radium jezzail" },
+      loadout: {
+        rows: [
+          {
+            name: "Sydonian Dragoon",
+            label: "Sydonian Dragoon",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["ironstrider-feet", 1], ["phosphor-serpenta", 1], ["radium-jezzail", 1]]] }],
+            alternate: [],
+            template: [["ironstrider-feet", 1], ["phosphor-serpenta", 1], ["radium-jezzail", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        { models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] },
+        {
+          models: 2,
+          splits: [{ rows: [2], loadout: { rows: [[{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]], unit: [] } }]
+        },
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "sydonian-dragoons-with-taser-lances",
+      name: "Sydonian Dragoons with Taser Lances",
+      aliases: [],
+      bsdata: ["3053-c0c1-aedd-b211"],
+      itemRefs: {
+        "2b6c-ae66-8e2e-493b": "phosphor-serpenta",
+        "5e77-5d34-8fdd-e7c0": "phosphor-serpenta",
+        "72ef-df97-e6e7-7e42": "taser-lance"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: [
+        "Vehicle",
+        "Walker",
+        "Smoke",
+        "Imperium",
+        "Skitarii",
+        "Sydonian",
+        "Dragoons with Taser Lances",
+        "Sydonian Dragoons with Taser Lances"
+      ],
+      factionKeywords: ["Adeptus Mechanicus"],
+      owned: [
+        "Vehicle",
+        "Walker",
+        "Smoke",
+        "Imperium",
+        "Skitarii",
+        "Sydonian",
+        "Dragoons with Taser Lances",
+        "Sydonian Dragoons with Taser Lances",
+        "Adeptus Mechanicus"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 60, null, null], [2, null, 120, null, null], [3, null, 170, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "dynamic-efficiency-adeptus-mechanicus",
+        "stealth",
+        "deadly-demise",
+        "broad-spectrum-data-tether-adeptus-mechanicus",
+        "doctrina-imperatives-adeptus-mechanicus"
+      ],
+      profiles: [
+        {
+          name: "Sydonian Dragoons with Taser Lances",
+          stats: { M: "10\"", T: "7", SV: "3+", W: "7", LD: "7+", OC: "2", INV: "5+" },
+          notes: ""
+        }
+      ],
+      base: "105 x 70mm",
+      weapons: [
+        {
+          id: "phosphor-serpenta",
+          name: "Phosphor serpenta",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Phosphor serpenta",
+              range: "18\"",
+              a: "1",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "2",
+              abilities: ["Ignores Cover", "Pistol"]
+            }
+          ]
+        },
+        {
+          id: "taser-lance",
+          name: "Taser lance",
+          type: "melee",
+          profiles: [
+            {
+              name: "Taser lance",
+              range: "Melee",
+              a: "4",
+              skill: "4+",
+              s: "7",
+              ap: "-2",
+              d: "2",
+              abilities: ["Anti-Walker 2+", "Lance", "Sustained Hits 2"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "dynamic-efficiency-adeptus-mechanicus",
+          name: "Dynamic Efficiency",
+          label: "Dynamic Efficiency",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "charge"],
+          text: "You can use this ability: This unit is eligible to declare a charge in a turn in which it Advanced.\nThis unit is eligible to declare a charge in a turn in which it Fell Back.\nYou can re-roll the Desperate Escape roll.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 1",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "broad-spectrum-data-tether-adeptus-mechanicus",
+          name: "Broad Spectrum Data-tether",
+          label: "Broad Spectrum Data-tether",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Each time you target this unit with a Stratagem, roll one D6: on a 5+, you gain 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "doctrina-imperatives-adeptus-mechanicus",
+          name: "Doctrina Imperatives",
+          label: "Doctrina Imperatives",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Sydonian Dragoon",
+          min: 1,
+          max: 3,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "phosphor-serpenta": "Phosphor serpenta", "taser-lance": "Taser lance" },
+      loadout: {
+        rows: [
+          {
+            name: "Sydonian Dragoon",
+            label: "Sydonian Dragoon",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["phosphor-serpenta", 1], ["taser-lance", 1]]] }],
+            alternate: [],
+            template: [["phosphor-serpenta", 1], ["taser-lance", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        { models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] },
+        {
+          models: 2,
+          splits: [{ rows: [2], loadout: { rows: [[{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]], unit: [] } }]
+        },
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "sydonian-skatros",
+      name: "Sydonian Skatros",
+      aliases: [],
+      bsdata: ["52e7-9347-3f16-9eec"],
+      itemRefs: {
+        "2b1f-798d-9bca-4ad9": "mechanicus-pistol",
+        "fe64-bfcb-6a47-dc54": "radium-jezzail-sydonian-skatros",
+        "d1c-d00e-912c-25d8": "skatros-transuranic-arquebus",
+        "de8a-6305-a50b-8f55": "sydonian-feet"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Imperium", "Skitarii", "Sydonian", "Skatros", "Sydonian Skatros"],
+      factionKeywords: ["Adeptus Mechanicus"],
+      owned: ["Infantry", "Character", "Imperium", "Skitarii", "Sydonian", "Skatros", "Sydonian Skatros", "Adeptus Mechanicus"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 45, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "achillan-eye-adeptus-mechanicus",
+        "dread-snipers-adeptus-mechanicus",
+        "lone-operative",
+        "sydonian-sentinel-adeptus-mechanicus",
+        "stealth",
+        "doctrina-imperatives-adeptus-mechanicus"
+      ],
+      profiles: [{ name: "Sydonian Skatros", stats: { M: "8\"", T: "4", SV: "4+", W: "4", LD: "7+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "mechanicus-pistol",
+          name: "Mechanicus pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Mechanicus pistol",
+              range: "12\"",
+              a: "1",
+              skill: "3+",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Devastating Wounds", "Pistol"]
+            }
+          ]
+        },
+        {
+          id: "radium-jezzail-sydonian-skatros",
+          name: "Radium jezzail",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Radium jezzail",
+              range: "36\"",
+              a: "1",
+              skill: "3+",
+              s: "5",
+              ap: "-2",
+              d: "3",
+              abilities: ["Anti-Infantry 3+", "Heavy", "Precision"]
+            }
+          ]
+        },
+        {
+          id: "skatros-transuranic-arquebus",
+          name: "Skatros transuranic arquebus",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Skatros transuranic arquebus",
+              range: "36\"",
+              a: "1",
+              skill: "3+",
+              s: "7",
+              ap: "-2",
+              d: "D3",
+              abilities: ["Anti-Monster 4+", "Anti-Vehicle 4+", "Heavy", "Precision"]
+            }
+          ]
+        },
+        {
+          id: "sydonian-feet",
+          name: "Sydonian feet",
+          type: "melee",
+          profiles: [{ name: "Sydonian feet", range: "Melee", a: "3", skill: "4+", s: "3", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "achillan-eye-adeptus-mechanicus",
+          name: "Achillan Eye",
+          label: "Achillan Eye",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While making attacks made with radium jezzail against INFANTRY targets, you can re-roll Wound rolls for attacks made by this model.\nWhile making attacks made with Skatros transuranic arquebus against MONSTER or VEHICLE targets, you can re-roll Wound rolls for attacks made by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dread-snipers-adeptus-mechanicus",
+          name: "Dread Snipers",
+          label: "Dread Snipers",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "After this unit resolves its attacks, during your Shooting phase:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence. That unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "lone-operative",
+          name: "Lone Operative",
+          label: "Lone Operative",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "sydonian-sentinel-adeptus-mechanicus",
+          name: "Sydonian Sentinel",
+          label: "Sydonian Sentinel",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "This unit cannot be your Warlord.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "doctrina-imperatives-adeptus-mechanicus",
+          name: "Doctrina Imperatives",
+          label: "Doctrina Imperatives",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Sydonian Skatros",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: true,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "mechanicus-pistol": "Mechanicus pistol",
+        "radium-jezzail-sydonian-skatros": "Radium jezzail",
+        "skatros-transuranic-arquebus": "Skatros transuranic arquebus",
+        "sydonian-feet": "Sydonian feet"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Sydonian Skatros",
+            label: "Sydonian Skatros",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["mechanicus-pistol", 1], ["sydonian-feet", 1]]] },
+              { picks: 1, repeats: false, choices: [[["radium-jezzail-sydonian-skatros", 1]], [["skatros-transuranic-arquebus", 1]]] }
+            ],
+            alternate: [],
+            template: [["mechanicus-pistol", 1], ["radium-jezzail-sydonian-skatros", 1], ["sydonian-feet", 1]],
+            bare: 0,
+            caps: [
+              ["mechanicus-pistol", 1],
+              ["radium-jezzail-sydonian-skatros", 1],
+              ["skatros-transuranic-arquebus", 1],
+              ["sydonian-feet", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "tech-priest-dominus",
+      name: "Tech-Priest Dominus",
+      aliases: [],
+      bsdata: ["6424-ed86-9e15-3e14"],
+      itemRefs: {
+        "40ae-6480-a68e-4829": "eradication-ray",
+        "e1d3-cc18-b4cf-acb8": "macrostubber",
+        "4587-20b2-c305-10c6": "omnissian-axe",
+        "15eb-56c3-ec5a-d2bd": "phosphor-serpenta-tech-priest-dominus",
+        "1c7c-e356-69ed-fd6b": "volkite-blaster"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Imperium", "Cult Mechanicus", "Tech-Priest", "Dominus", "Tech-Priest Dominus"],
+      factionKeywords: ["Adeptus Mechanicus"],
+      owned: ["Infantry", "Character", "Imperium", "Cult Mechanicus", "Tech-Priest", "Dominus", "Tech-Priest Dominus", "Adeptus Mechanicus"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 60, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "dataspike-adeptus-mechanicus",
+        "leader",
+        "lord-of-the-machine-cult-adeptus-mechanicus",
+        "doctrina-imperatives-adeptus-mechanicus"
+      ],
+      profiles: [{ name: "Tech-Priest Dominus", stats: { M: "6\"", T: "4", SV: "2+", W: "4", LD: "7+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "50mm",
+      weapons: [
+        {
+          id: "eradication-ray",
+          name: "Eradication ray",
+          type: "ranged",
+          profiles: [
+            { name: "Dissipated", range: "24\"", a: "D3", skill: "3+", s: "6", ap: "-1", d: "1", abilities: [] },
+            { name: "Focused", range: "12\"", a: "D3", skill: "3+", s: "6", ap: "-2", d: "2", abilities: [] }
+          ]
+        },
+        {
+          id: "macrostubber",
+          name: "Macrostubber",
+          type: "ranged",
+          profiles: [{ name: "Macrostubber", range: "12\"", a: "5", skill: "3+", s: "4", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "omnissian-axe",
+          name: "Omnissian axe",
+          type: "melee",
+          profiles: [{ name: "Omnissian axe", range: "Melee", a: "4", skill: "3+", s: "6", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "phosphor-serpenta-tech-priest-dominus",
+          name: "Phosphor serpenta",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Phosphor serpenta",
+              range: "18\"",
+              a: "1",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "2",
+              abilities: ["Ignores Cover", "Pistol"]
+            }
+          ]
+        },
+        {
+          id: "volkite-blaster",
+          name: "Volkite blaster",
+          type: "ranged",
+          profiles: [
+            { name: "Volkite blaster", range: "24\"", a: "3", skill: "3+", s: "5", ap: "0", d: "2", abilities: ["Devastating Wounds"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "dataspike-adeptus-mechanicus",
+          name: "Dataspike",
+          label: "Dataspike",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "At the start of the Fight phase, you can use this ability, until the end of the phase:\n  - Select one enemy VEHICLE unit that is within Engagement Range of this unit:\n    - Roll one D6: on a 4+, that unit suffers D6 mortal wounds; worsen the Weapon Skill characteristic of melee weapons equipped by models in that unit by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "lord-of-the-machine-cult-adeptus-mechanicus",
+          name: "Lord of the Machine Cult",
+          label: "Lord of the Machine Cult",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is leading a unit:\n  - Unless this unit has the ELECTRO-PRIESTS keyword, this unit has Feel No Pain 5+.\n  - If this unit has the ELECTRO-PRIESTS keyword, this unit has Feel No Pain 4+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "doctrina-imperatives-adeptus-mechanicus",
+          name: "Doctrina Imperatives",
+          label: "Doctrina Imperatives",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Tech-Priest Dominus",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "eradication-ray": "Eradication ray",
+        macrostubber: "Macrostubber",
+        "omnissian-axe": "Omnissian axe",
+        "phosphor-serpenta-tech-priest-dominus": "Phosphor serpenta",
+        "volkite-blaster": "Volkite blaster"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Tech-Priest Dominus",
+            label: "Tech-Priest Dominus",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["eradication-ray", 1]], [["volkite-blaster", 1]]] },
+              { picks: 1, repeats: false, choices: [[["macrostubber", 1]], [["phosphor-serpenta-tech-priest-dominus", 1]]] },
+              { picks: 1, repeats: false, choices: [[["omnissian-axe", 1]]] }
+            ],
+            alternate: [],
+            template: [["macrostubber", 1], ["omnissian-axe", 1], ["volkite-blaster", 1]],
+            bare: 0,
+            caps: [
+              ["eradication-ray", 1],
+              ["macrostubber", 1],
+              ["omnissian-axe", 1],
+              ["phosphor-serpenta-tech-priest-dominus", 1],
+              ["volkite-blaster", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1], [0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: [
+          "corpuscarii-electro-priests",
+          "fulgurite-electro-priests",
+          "hastarii-exterminators",
+          "hastarii-fusiliers",
+          "kataphron-breachers",
+          "kataphron-destroyers",
+          "servitor-battleclade",
+          "skitarii-rangers",
+          "skitarii-vanguard"
+        ],
+        groups: []
+      }
+    },
+    {
+      id: "tech-priest-enginseer",
+      name: "Tech-Priest Enginseer",
+      aliases: [],
+      bsdata: ["c0e0-4d86-96d2-ec86"],
+      itemRefs: {
+        "2b1f-798d-9bca-4ad9": "mechanicus-pistol",
+        "f209-cd62-f531-edc0": "omnissian-axe-tech-priest-enginseer",
+        "81fb-325e-49fd-9a6f": "servo-arm"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Imperium", "Cult Mechanicus", "Tech-Priest", "Enginseer", "Tech-Priest Enginseer"],
+      factionKeywords: ["Adeptus Mechanicus"],
+      owned: [
+        "Infantry",
+        "Character",
+        "Imperium",
+        "Cult Mechanicus",
+        "Tech-Priest",
+        "Enginseer",
+        "Tech-Priest Enginseer",
+        "Adeptus Mechanicus"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 55, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "enginseer-adeptus-mechanicus",
+        "leader",
+        "omnissiahs-blessing-adeptus-mechanicus",
+        "vengeance-for-the-omnissiah-adeptus-mechanicus",
+        "doctrina-imperatives-adeptus-mechanicus"
+      ],
+      profiles: [{ name: "Tech-Priest Enginseer", stats: { M: "6\"", T: "4", SV: "3+", W: "3", LD: "7+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "mechanicus-pistol",
+          name: "Mechanicus pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Mechanicus pistol",
+              range: "12\"",
+              a: "1",
+              skill: "3+",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Devastating Wounds", "Pistol"]
+            }
+          ]
+        },
+        {
+          id: "omnissian-axe-tech-priest-enginseer",
+          name: "Omnissian axe",
+          type: "melee",
+          profiles: [{ name: "Omnissian axe", range: "Melee", a: "3", skill: "4+", s: "6", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "servo-arm",
+          name: "Servo-arm",
+          type: "melee",
+          profiles: [{ name: "Servo-arm", range: "Melee", a: "1", skill: "4+", s: "6", ap: "-2", d: "2", abilities: ["Extra Attacks"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "enginseer-adeptus-mechanicus",
+          name: "Enginseer",
+          label: "Enginseer",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is within 3\" of a friendly ADEPTUS MECHANICUS VEHICLE unit, unless this model is leading a unit, this unit gains the Lone Operative ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "omnissiahs-blessing-adeptus-mechanicus",
+          name: "Omnissiah\u2019s Blessing",
+          label: "Omnissiah\u2019s Blessing",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Until the start of your next Command phase:\n  - Select one friendly ADEPTUS MECHANICUS model within 3\" of this model (each model can be selected for this ability at most once per phase across your army):\n    - That model regains up to D3 lost wounds.\n    - If the selected unit has the VEHICLE keyword, that model has Feel No Pain 5+.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "vengeance-for-the-omnissiah-adeptus-mechanicus",
+          name: "Vengeance for the Omnissiah",
+          label: "Vengeance for the Omnissiah",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "When a friendly ADEPTUS MECHANICUS VEHICLE model is destroyed, while that model is within 12\" of this model, for the rest of the battle, set the Attacks characteristic of melee omnissian axe weapons equipped by this model to 6.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "doctrina-imperatives-adeptus-mechanicus",
+          name: "Doctrina Imperatives",
+          label: "Doctrina Imperatives",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Tech-Priest Enginseer",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "mechanicus-pistol": "Mechanicus pistol", "omnissian-axe-tech-priest-enginseer": "Omnissian axe", "servo-arm": "Servo-arm" },
+      loadout: {
+        rows: [
+          {
+            name: "Tech-Priest Enginseer",
+            label: "Tech-Priest Enginseer",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["mechanicus-pistol", 1], ["omnissian-axe-tech-priest-enginseer", 1], ["servo-arm", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["mechanicus-pistol", 1], ["omnissian-axe-tech-priest-enginseer", 1], ["servo-arm", 1]],
+            bare: 0,
+            caps: [["mechanicus-pistol", 1], ["omnissian-axe-tech-priest-enginseer", 1], ["servo-arm", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: [
+          "corpuscarii-electro-priests",
+          "fulgurite-electro-priests",
+          "kataphron-breachers",
+          "kataphron-destroyers",
+          "skitarii-rangers",
+          "skitarii-vanguard"
+        ],
+        groups: []
+      }
+    },
+    {
+      id: "tech-priest-manipulus",
+      name: "Tech-Priest Manipulus",
+      aliases: [],
+      bsdata: ["2d9b-610a-dc4d-15ae"],
+      itemRefs: {
+        "2ee4-fe4c-2b3c-fc7e": "magnarail-lance",
+        "ed2c-31b2-8f67-9f05": "omnissian-staff",
+        "7115-e9c6-3307-e8e4": "transonic-cannon"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Imperium", "Cult Mechanicus", "Tech-Priest", "Manipulus", "Tech-Priest Manipulus"],
+      factionKeywords: ["Adeptus Mechanicus"],
+      owned: [
+        "Infantry",
+        "Character",
+        "Imperium",
+        "Cult Mechanicus",
+        "Tech-Priest",
+        "Manipulus",
+        "Tech-Priest Manipulus",
+        "Adeptus Mechanicus"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 60, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "defend-the-divine-work-adeptus-mechanicus",
+        "galvanic-field-adeptus-mechanicus",
+        "leader",
+        "doctrina-imperatives-adeptus-mechanicus"
+      ],
+      profiles: [{ name: "Tech-Priest Manipulus", stats: { M: "6\"", T: "4", SV: "2+", W: "4", LD: "7+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "50mm",
+      weapons: [
+        {
+          id: "magnarail-lance",
+          name: "Magnarail lance",
+          type: "ranged",
+          profiles: [{ name: "Magnarail lance", range: "36\"", a: "1", skill: "3+", s: "7", ap: "-2", d: "3", abilities: ["Heavy"] }]
+        },
+        {
+          id: "omnissian-staff",
+          name: "Omnissian staff",
+          type: "melee",
+          profiles: [{ name: "Omnissian staff", range: "Melee", a: "4", skill: "3+", s: "6", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "transonic-cannon",
+          name: "Transonic cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Transonic cannon",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "4",
+              ap: "0",
+              d: "2",
+              abilities: ["Devastating Wounds", "Torrent"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "defend-the-divine-work-adeptus-mechanicus",
+          name: "Defend the Divine Work",
+          label: "Defend the Divine Work",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "At the start of each phase, you can use this ability, once per battle per unit, until the end of the phase, this unit has a 4+ invulnerable save.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "galvanic-field-adeptus-mechanicus",
+          name: "Galvanic Field",
+          label: "Galvanic Field",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While this model is leading a unit, this unit's weapons gain [LETHAL HITS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "doctrina-imperatives-adeptus-mechanicus",
+          name: "Doctrina Imperatives",
+          label: "Doctrina Imperatives",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Tech-Priest Manipulus",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "magnarail-lance": "Magnarail lance", "omnissian-staff": "Omnissian staff", "transonic-cannon": "Transonic cannon" },
+      loadout: {
+        rows: [
+          {
+            name: "Tech-Priest Manipulus",
+            label: "Tech-Priest Manipulus",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["magnarail-lance", 1]], [["transonic-cannon", 1]]] },
+              { picks: 1, repeats: false, choices: [[["omnissian-staff", 1]]] }
+            ],
+            alternate: [],
+            template: [["magnarail-lance", 1], ["omnissian-staff", 1]],
+            bare: 0,
+            caps: [["magnarail-lance", 1], ["omnissian-staff", 1], ["transonic-cannon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: [
+          "corpuscarii-electro-priests",
+          "fulgurite-electro-priests",
+          "hastarii-exterminators",
+          "hastarii-fusiliers",
+          "kataphron-breachers",
+          "kataphron-destroyers",
+          "servitor-battleclade",
+          "skitarii-rangers",
+          "skitarii-vanguard"
+        ],
+        groups: []
+      }
+    },
+    {
+      id: "technoarcheologist",
+      name: "Technoarcheologist",
+      aliases: [],
+      bsdata: ["fa82-61cc-aa85-e94c"],
+      itemRefs: { "2b1f-798d-9bca-4ad9": "mechanicus-pistol", "e8bc-4d90-3fd7-d692": "servo-arc-claw" },
+      role: "character",
+      attachmentRole: "support",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Imperium", "Cult Mechanicus", "Tech-Priest", "Technoarcheologist"],
+      factionKeywords: ["Adeptus Mechanicus"],
+      owned: ["Infantry", "Character", "Imperium", "Cult Mechanicus", "Tech-Priest", "Technoarcheologist", "Adeptus Mechanicus"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 45, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "cogitative-instincts-adeptus-mechanicus",
+        "seekers-of-divine-arcana-adeptus-mechanicus",
+        "support",
+        "doctrina-imperatives-adeptus-mechanicus"
+      ],
+      profiles: [{ name: "Technoarcheologist", stats: { M: "6\"", T: "4", SV: "3+", W: "3", LD: "7+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "mechanicus-pistol",
+          name: "Mechanicus pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Mechanicus pistol",
+              range: "12\"",
+              a: "1",
+              skill: "3+",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Devastating Wounds", "Pistol"]
+            }
+          ]
+        },
+        {
+          id: "servo-arc-claw",
+          name: "Servo-arc claw",
+          type: "melee",
+          profiles: [
+            {
+              name: "Servo-arc claw",
+              range: "Melee",
+              a: "3",
+              skill: "4+",
+              s: "8",
+              ap: "-2",
+              d: "2",
+              abilities: ["Anti-Vehicle 4+", "Devastating Wounds"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "cogitative-instincts-adeptus-mechanicus",
+          name: "Cogitative Instincts",
+          label: "Cogitative Instincts",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Enemy units cannot be set up on the battlefield from Strategic Reserves within 12\" of this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "seekers-of-divine-arcana-adeptus-mechanicus",
+          name: "Seekers of Divine Arcana",
+          label: "Seekers of Divine Arcana",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "While this model is leading a unit, add 1 to this unit's Objective Control characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "support",
+          name: "Support",
+          label: "Support",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "doctrina-imperatives-adeptus-mechanicus",
+          name: "Doctrina Imperatives",
+          label: "Doctrina Imperatives",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Technoarcheologist",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "mechanicus-pistol": "Mechanicus pistol", "servo-arc-claw": "Servo-arc claw" },
+      loadout: {
+        rows: [
+          {
+            name: "Technoarcheologist",
+            label: "Technoarcheologist",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["mechanicus-pistol", 1], ["servo-arc-claw", 1]]] }],
+            alternate: [],
+            template: [["mechanicus-pistol", 1], ["servo-arc-claw", 1]],
+            bare: 0,
+            caps: [["mechanicus-pistol", 1], ["servo-arc-claw", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: [
+          "corpuscarii-electro-priests",
+          "fulgurite-electro-priests",
+          "hastarii-exterminators",
+          "hastarii-fusiliers",
+          "kataphron-breachers",
+          "kataphron-destroyers",
+          "servitor-battleclade",
+          "skitarii-rangers",
+          "skitarii-vanguard"
+        ],
+        groups: []
+      }
+    },
+    {
+      id: "thulia-ghuld",
+      name: "Thulia Ghuld",
+      aliases: [],
+      bsdata: ["7135-8430-eb02-ded4"],
+      itemRefs: { "914d-7966-28d3-85fd": "jericho-class-conversion-resonator", "b037-0e67-adac-8eb4": "rod-of-the-war-forge" },
+      role: "epic-hero",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Character", "Epic Hero", "Imperium", "Cult Mechanicus", "Tech-Priest", "Thulia Ghuld", "Mobile"],
+      factionKeywords: ["Adeptus Mechanicus"],
+      owned: [
+        "Monster",
+        "Character",
+        "Epic Hero",
+        "Imperium",
+        "Cult Mechanicus",
+        "Tech-Priest",
+        "Thulia Ghuld",
+        "Mobile",
+        "Adeptus Mechanicus"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 180, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "mechanicus-bodyguard-adeptus-mechanicus",
+        "rod-of-the-war-forge-adeptus-mechanicus",
+        "secutor-of-olympus-adeptus-mechanicus",
+        "supreme-commander-adeptus-mechanicus",
+        "doctrina-imperatives-adeptus-mechanicus"
+      ],
+      profiles: [{ name: "Thulia Ghuld", stats: { M: "8\"", T: "8", SV: "2+", W: "10", LD: "6+", OC: "3", INV: "4+" }, notes: "" }],
+      base: "80mm",
+      weapons: [
+        {
+          id: "jericho-class-conversion-resonator",
+          name: "Jericho\u2011class conversion resonator",
+          type: "ranged",
+          profiles: [
+            { name: "titanic impact", range: "24\"", a: "2", skill: "2+", s: "12", ap: "-3", d: "D6+2", abilities: ["Devastating Wounds"] },
+            { name: "shockwave", range: "24\"", a: "D6+2", skill: "2+", s: "6", ap: "-2", d: "1", abilities: ["Blast", "Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "rod-of-the-war-forge",
+          name: "Rod of the War Forge",
+          type: "melee",
+          profiles: [
+            { name: "strike", range: "Melee", a: "6", skill: "2+", s: "10", ap: "-2", d: "3", abilities: [] },
+            { name: "sweep", range: "Melee", a: "12", skill: "2+", s: "6", ap: "-1", d: "1", abilities: [] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "mechanicus-bodyguard-adeptus-mechanicus",
+          name: "Mechanicus Bodyguard",
+          label: "Mechanicus Bodyguard",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is within 3\" of a friendly ADEPTUS MECHANICUS unit other than this model, this model gains the Lone Operative ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "rod-of-the-war-forge-adeptus-mechanicus",
+          name: "Rod of the War Forge",
+          label: "Rod of the War Forge",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "During your Command phase, until the start of your next Command phase:\n  Choose one of the following:\n    - Until the start of your next Command phase, select one friendly unit with the SKITARII or THULIA GHULD keyword within 6\" of this model; ranged weapons equipped by models in that unit gain [ASSAULT]; that unit is eligible to declare a charge in a turn in which it Advanced.\n    - Until the start of your next Command phase, select one friendly unit with the SKITARII or THULIA GHULD keyword within 6\" of this model; that unit is eligible to shoot in a turn in which it Fell Back; that unit is eligible to declare a charge in a turn in which it Fell Back.\n    - Until the start of your next Command phase, select one friendly unit with the SKITARII or THULIA GHULD keyword within 6\" of this model; the Conqueror Imperative and Protector Imperative options of Doctrina Imperatives are active for that unit (and no other option is).",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "secutor-of-olympus-adeptus-mechanicus",
+          name: "Secutor of Olympus",
+          label: "Secutor of Olympus",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "At the start of your Shooting phase:\n  - Select one enemy VEHICLE unit within 12\" of this model:\n    - Roll one D6: on a 2+, that unit suffers D3+1 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "supreme-commander-adeptus-mechanicus",
+          name: "Supreme Commander",
+          label: "Supreme Commander",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is friendly, this unit must be your Warlord.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "doctrina-imperatives-adeptus-mechanicus",
+          name: "Doctrina Imperatives",
+          label: "Doctrina Imperatives",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Thulia Ghuld",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: true,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "jericho-class-conversion-resonator": "Jericho\u2011class conversion resonator",
+        "rod-of-the-war-forge": "Rod of the War Forge"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Thulia Ghuld",
+            label: "Thulia Ghuld",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["jericho-class-conversion-resonator", 1], ["rod-of-the-war-forge", 1]]] }],
+            alternate: [],
+            template: [["jericho-class-conversion-resonator", 1], ["rod-of-the-war-forge", 1]],
+            bare: 0,
+            caps: [["jericho-class-conversion-resonator", 1], ["rod-of-the-war-forge", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    }
+  ],
+  detachments: [
+    {
+      id: "cohort-acquisitus",
+      name: "Cohort Acquisitus",
+      dp: 1,
+      forceDispositions: ["Reconnaissance"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "noospheric-recon-adeptus-mechanicus",
+          name: "Noospheric Recon",
+          phases: ["shooting"],
+          text: "Friendly units with the INFILTRATORS, PTERAXII, RANGERS, SERBERYS RAIDERS or SERBERYS SULPHURHOUNDS keyword gain the RECON AUGURY keyword.\nFriendly RECON AUGURY units gain the Enhanced Augurs ability:\n  - Until the end of the phase, you can: during your Shooting phase, select one enemy unit visible to this model that is within 12\" of this unit; that unit is Analysed; while the selected unit is Analysed, add 3\" to that unit's detection range.\nApplies to: ADEPTUS MECHANICUS units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "explorator-dispensation-cohort-acquisitus-adeptus-mechanicus",
+          name: "Explorator Dispensation",
+          cost: 20,
+          detachmentId: "cohort-acquisitus",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["skitarii-marshal", ["Adeptus Mechanicus"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit gains the Infiltrators ability.\nApplies to: SKITARII MARSHAL units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "stealth-screened-cybercanids-upgrade-cohort-acquisitus-adeptus-mechanicus",
+          name: "Stealth-screened Cybercanids (Upgrade)",
+          cost: 15,
+          detachmentId: "cohort-acquisitus",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["serberys-raiders", ["Adeptus Mechanicus"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit gains the Lone Operative ability.\nApplies to: SERBERYS RAIDERS units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "repolarised-augurs-cohort-acquisitus-adeptus-mechanicus",
+          name: "REPOLARISED AUGURS",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["RECON AUGURY"],
+          text: "At the start of your opponent's Movement phase, until the end of the turn, subtract 3\" from this unit's detection range.\nApplies to: Recon Augury units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "clandestine-reposition-cohort-acquisitus-adeptus-mechanicus",
+          name: "CLANDESTINE REPOSITION",
+          cp: 1,
+          type: null,
+          phases: ["fight"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "At the end of your opponent's Fight phase, this unit can be placed into Strategic Reserves.\nApplies to: ADEPTUS MECHANICUS units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "defect-scrutiny-cohort-acquisitus-adeptus-mechanicus",
+          name: "DEFECT SCRUTINY",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Mechanicus"],
+          text: "When a friendly ADEPTUS MECHANICUS unit is selected to shoot, until the end of the phase:\n  - Select one enemy unit visible to this model that is within 12\" of a friendly RECON AUGURY unit (your Defect Scrutiny Target). Each time a friendly unit makes an attack against it, ranged weapons equipped by models in that unit gain [IGNORES COVER].\nApplies to: ADEPTUS MECHANICUS units.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "cohort-cybernetica",
+      name: "Cohort Cybernetica",
+      dp: 1,
+      forceDispositions: ["Take and Hold"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "cyber-psalm-programming-adeptus-mechanicus",
+          name: "Cyber-psalm Programming",
+          phases: ["command", "movement"],
+          text: "Add 2\" to friendly LEGIO CYBERNETICA units' Move characteristic.\nWhile a friendly LEGIO CYBERNETICA unit is not Battle-shocked, add 1 to that unit's Objective Control characteristic.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "necromechanic-cohort-cybernetica-adeptus-mechanicus",
+          name: "Necromechanic",
+          cost: 20,
+          detachmentId: "cohort-cybernetica",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Tech-Priest"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "After a saving throw made for a friendly ADEPTUS MECHANICUS VEHICLE or LEGIO CYBERNETICA model is failed, you can use this ability, once per battle round per model, while the triggering model is within 12\" of this model, each time an attack is allocated to the triggering model, change the Damage of that attack to 0.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "lord-of-machines-cohort-cybernetica-adeptus-mechanicus",
+          name: "Lord of Machines",
+          cost: 15,
+          detachmentId: "cohort-cybernetica",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Tech-Priest"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the start of your opponent's Shooting phase, once per turn per model, until the end of the phase:\n  - Select one enemy VEHICLE unit that is within 12\" of this model and visible to this model:\n    - That unit must take a Leadership test.\n    - If the triggering leadership roll succeeded, subtract 1 from that unit's Hit rolls.\n    - If the triggering leadership roll was a failure, that unit cannot shoot.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "emotionless-clarity-cohort-cybernetica-adeptus-mechanicus",
+          name: "Emotionless Clarity",
+          cost: 10,
+          detachmentId: "cohort-cybernetica",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Tech-Priest"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When a friendly ADEPTUS MECHANICUS VEHICLE or LEGIO CYBERNETICA model with the Deadly Demise ability is destroyed, you can use this ability, once per turn per model, while that model is within 12\" of this model, the triggering unit's Deadly Demise rolls automatically succeed.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "arch-negator-cohort-cybernetica-adeptus-mechanicus",
+          name: "Arch-negator",
+          cost: 5,
+          detachmentId: "cohort-cybernetica",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Tech-Priest"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Ranged weapons equipped by this model gain [ANTI-VEHICLE 4+].",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "motive-imperative-cohort-cybernetica-adeptus-mechanicus",
+          name: "MOTIVE IMPERATIVE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Mechanicus", "Vehicle"],
+          text: "Until the start of your next Command phase:\n  - Add 3\" to this unit's Move characteristic.\n  - Add 1 to this unit's Advance rolls.\n  - Add 1 to this unit's Charge rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "auto-divinatory-targeting-cohort-cybernetica-adeptus-mechanicus",
+          name: "AUTO-DIVINATORY TARGETING",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "machine-spirit-resurgent-cohort-cybernetica-adeptus-mechanicus",
+          name: "MACHINE SPIRIT RESURGENT",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the start of your next Command phase:\n  - You can re-roll Hit rolls.\n  - While this unit is Below Half-strength, you can re-roll Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "machine-superiority-cohort-cybernetica-adeptus-mechanicus",
+          name: "MACHINE SUPERIORITY",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the turn:\n  - This unit is eligible to shoot in a turn in which it Fell Back.\n  - This unit ignores any modifiers to its characteristics.\n  - This unit ignores any modifiers to its rolls (except saving throw rolls).",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "transcendent-cogitation-cohort-cybernetica-adeptus-mechanicus",
+          name: "TRANSCENDENT COGITATION",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the start of your next Command phase, the Conqueror Imperative and Protector Imperative options of Doctrina Imperatives are active for this unit (and no other option is).",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "benevolence-of-the-omnissiah-cohort-cybernetica-adeptus-mechanicus",
+          name: "BENEVOLENCE OF THE OMNISSIAH",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the start of your next Command phase:\n  - This unit has Feel No Pain 6+.\n  - This unit has Feel No Pain 5+ against mortal wounds.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "data-psalm-conclave",
+      name: "Data-psalm Conclave",
+      dp: 2,
+      forceDispositions: ["Disruption"],
+      tags: ["data-psalm"],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "benedictions-of-the-omnissiah-adeptus-mechanicus",
+          name: "Benedictions of the Omnissiah",
+          phases: ["command", "shooting", "charge", "fight"],
+          text: "At the start of the battle round, during the first battle round, for the rest of the battle:\n  - Select one (each can be chosen once per battle):\n    - Panegyric Procession: While making ranged attacks, while the attacking unit is a friendly CULT MECHANICUS unit and the target is within half the attacking weapon's range, improve friendly CULT MECHANICUS models' Armour Penetration characteristic by 1.\n    - Citation in Savagery: When a friendly CULT MECHANICUS unit is selected to fight, until the end of the phase, if the triggering unit charged this turn, add 1 to the Attacks characteristic of melee weapons equipped by the triggering unit; add 1 to the Strength characteristic of melee weapons equipped by the triggering unit.",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "mechanicus-locum-data-psalm-conclave-adeptus-mechanicus",
+          name: "Mechanicus Locum",
+          cost: 5,
+          detachmentId: "data-psalm-conclave",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Tech-Priest"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Set this model's Leadership characteristic to 6+.\nAt the start of each phase, you can use this ability, once per battle per model:\n  - Select one friendly CULT MECHANICUS unit that is Battle-shocked and within 12\" of this model. That unit is no longer Battle-shocked.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "mantle-of-the-gnosticarch-data-psalm-conclave-adeptus-mechanicus",
+          name: "Mantle of the Gnosticarch",
+          cost: 10,
+          detachmentId: "data-psalm-conclave",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Tech-Priest"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When damage is allocated to this model, change the Damage characteristic of that attack to 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "data-blessed-autosermon-data-psalm-conclave-adeptus-mechanicus",
+          name: "Data-blessed Autosermon",
+          cost: 15,
+          detachmentId: "data-psalm-conclave",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Tech-Priest"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "temporcopia-data-psalm-conclave-adeptus-mechanicus",
+          name: "Temporcopia",
+          cost: 20,
+          detachmentId: "data-psalm-conclave",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Tech-Priest"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit gains the Fights First ability.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "incantation-of-the-iron-soul-data-psalm-conclave-adeptus-mechanicus",
+          name: "INCANTATION OF THE IRON SOUL",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Cult Mechanicus"],
+          text: "When damage is allocated to a friendly CULT MECHANICUS model, until the end of the phase, CULT MECHANICUS models in this unit have Feel No Pain 4+ against mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "chant-of-the-remorseless-fist-data-psalm-conclave-adeptus-mechanicus",
+          name: "CHANT OF THE REMORSELESS FIST",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Cult Mechanicus"],
+          text: "While making melee attacks, until the end of the phase, add 1 to CULT MECHANICUS models in this unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "verse-of-vengeance-data-psalm-conclave-adeptus-mechanicus",
+          name: "VERSE OF VENGEANCE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Cult Mechanicus"],
+          text: "When an enemy unit targets this unit, until the end of the phase:\n  - When a friendly CULT MECHANICUS model in this unit is destroyed, unless that model has fought this phase, roll one D6. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "tribute-of-emphatic-veneration-data-psalm-conclave-adeptus-mechanicus",
+          name: "TRIBUTE OF EMPHATIC VENERATION",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "At the start of your Movement phase, until the start of your next Command phase:\n  - The second target must take a Battle-shock test.\n  - If the triggering battle shock roll was a failure, subtract 1 from the second target's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "litany-of-the-electromancer-data-psalm-conclave-adeptus-mechanicus",
+          name: "LITANY OF THE ELECTROMANCER",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "luminescent-blessing-data-psalm-conclave-adeptus-mechanicus",
+          name: "LUMINESCENT BLESSING",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Cult Mechanicus"],
+          text: "When an enemy unit targets this unit, until the end of the phase, friendly CULT MECHANICUS models have a 4+ invulnerable save.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "eradication-cohort",
+      name: "Eradication Cohort",
+      dp: 2,
+      forceDispositions: ["Purge the Foe"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "murderous-imperative-adeptus-mechanicus",
+          name: "Murderous Imperative",
+          phases: ["shooting", "fight"],
+          text: "While the Protector Imperative option of Doctrina Imperatives is active, you can re-roll Hit rolls of 1 for attacks made by friendly SKITARII units.\nWhile the Conqueror Imperative option of Doctrina Imperatives is active, you can re-roll Wound rolls of 1 for attacks made by friendly SKITARII units.\nApplies to: SKITARII units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "omnicogitator-eradication-cohort-adeptus-mechanicus",
+          name: "Omnicogitator",
+          cost: 25,
+          detachmentId: "eradication-cohort",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Marshal", "Skitarii"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "The Conqueror Imperative and Protector Imperative options of Doctrina Imperatives are active for this unit (and no other option is).\nApplies to: SKITARII MARSHAL units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "martial-signatum-amplificator-eradication-cohort-adeptus-mechanicus",
+          name: "Martial Signatum Amplificator",
+          cost: 15,
+          detachmentId: "eradication-cohort",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Tech-Priest"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit gains the SKITARII keyword.\nApplies to: TECH-PRIEST units.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "belicosa-class-capacitor-vanes-eradication-cohort-adeptus-mechanicus",
+          name: "Belicosa-class Capacitor Vanes",
+          cost: 25,
+          detachmentId: "eradication-cohort",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Adeptus Mechanicus"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 6\" to the Range characteristic of ranged weapons equipped by models in this unit.\nAdd 1 to the Strength characteristic of ranged weapons equipped by models in this unit.\nApplies to: ADEPTUS MECHANICUS units.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "omnissiahs-fury-eradication-cohort-adeptus-mechanicus",
+          name: "Omnissiah\u2019s Fury",
+          cost: 10,
+          detachmentId: "eradication-cohort",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Marshal", "Skitarii"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 2 to the Attacks characteristic of melee weapons equipped by this model.\nImprove the Armour Penetration characteristic of melee weapons equipped by this model by 1.\nImprove the Damage characteristic of melee weapons equipped by this model by 1.\nApplies to: SKITARII MARSHAL units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "servo-driven-charge-eradication-cohort-adeptus-mechanicus",
+          name: "SERVO-DRIVEN CHARGE",
+          cp: 1,
+          type: "wargear",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Mechanicus"],
+          text: "Until the end of the phase, melee weapons equipped by models in this unit gain [LANCE].\nApplies to: ADEPTUS MECHANICUS units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "unrelenting-aggression-eradication-cohort-adeptus-mechanicus",
+          name: "UNRELENTING AGGRESSION",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Mechanicus"],
+          text: "Each time a friendly ADEPTUS MECHANICUS unit Falls Back, until the end of the turn:\n  - Unless this unit has the SKITARII keyword, that unit is eligible to shoot in a turn in which it Fell Back.\n  - If this unit has the SKITARII keyword:\n    - That unit is eligible to shoot in a turn in which it Fell Back.\n    - That unit is eligible to declare a charge in a turn in which it Fell Back.\nApplies to: ADEPTUS MECHANICUS units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "unshackled-wrath-eradication-cohort-adeptus-mechanicus",
+          name: "UNSHACKLED WRATH",
+          cp: 1,
+          type: "wargear",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase:\n  Choose one of the following:\n    - Ranged weapons equipped by models in this unit gain [SUSTAINED HITS 1].\n    - Ranged weapons equipped by models in this unit gain [LETHAL HITS].\n    - Ranged weapons equipped by models in this unit gain [SUSTAINED HITS 1] and [LETHAL HITS] and [HAZARDOUS].\nApplies to: SKITARII units.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "threat-cogitation-targeters-eradication-cohort-adeptus-mechanicus",
+          name: "THREAT-COGITATION TARGETERS",
+          cp: 1,
+          type: "wargear",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Skitarii", "Vehicle"],
+          text: "While making ranged attacks against MONSTER or VEHICLE targets, until the end of the phase, you can re-roll Damage rolls.\nApplies to: SKITARII VEHICLE units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "precision-onslaught-eradication-cohort-adeptus-mechanicus",
+          name: "PRECISION ONSLAUGHT",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["charge"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Sicarian"],
+          text: "After a friendly SICARIAN unit selects targets for its charge but before it makes a Charge move, until the end of the phase:\n  - When this unit ends a Charge move:\n    - Select one enemy unit that is within Engagement Range of this unit. Roll one D6 for each friendly model in this unit that is within Engagement Range of the selected unit: for each 4+, that unit suffers 1 mortal wound.\nApplies to: SICARIAN units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "analytic-reprisals-eradication-cohort-adeptus-mechanicus",
+          name: "ANALYTIC REPRISALS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Infantry", "Skitarii"],
+          text: "After an enemy unit shoots, until the end of the phase:\n  - If this unit is eligible to shoot, this unit is eligible to shoot as if it were your Shooting phase.\n  - If this unit is eligible to shoot, this unit must target the triggering unit with attacks.\nApplies to: SKITARII INFANTRY units.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "explorator-maniple",
+      name: "Explorator Maniple",
+      dp: 2,
+      forceDispositions: ["Priority Assets"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "acquisition-at-any-cost-adeptus-mechanicus",
+          name: "Acquisition at any Cost",
+          phases: ["command", "shooting", "fight"],
+          text: "While this unit is within range of an objective marker tagged acquisition or while the target is within range of an objective marker tagged acquisition, until the start of your next Command phase, you can re-roll Wound rolls of 1.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      enhancements: [
+        {
+          id: "magos-explorator-maniple-adeptus-mechanicus",
+          name: "Magos",
+          cost: 10,
+          detachmentId: "explorator-maniple",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Tech-Priest"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the end of your Command phase, while this model is within range of an objective marker tagged acquisition:\n  - Roll one D6: on a 4+, you gain 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "genetor-explorator-maniple-adeptus-mechanicus",
+          name: "Genetor",
+          cost: 20,
+          detachmentId: "explorator-maniple",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Tech-Priest"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this model is leading a unit and this unit is within range of an objective marker tagged acquisition, this unit has a 4+ invulnerable save.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "logis-explorator-maniple-adeptus-mechanicus",
+          name: "Logis",
+          cost: 15,
+          detachmentId: "explorator-maniple",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Tech-Priest"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this model is leading a unit and the target is within range of an objective marker tagged acquisition, add 1 to this unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "artisan-explorator-maniple-adeptus-mechanicus",
+          name: "Artisan",
+          cost: 10,
+          detachmentId: "explorator-maniple",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Tech-Priest"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Once per phase per model, while this model is leading a unit and this unit is within range of an objective marker tagged acquisition, you can use this ability:\n  Choose one of the following:\n    - One of this unit's Hit rolls counts as 6.\n    - One of this unit's Wound rolls counts as 6.\n    - One of this unit's saving throw rolls counts as 6.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "cached-acquisition-explorator-maniple-adeptus-mechanicus",
+          name: "CACHED ACQUISITION",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Mechanicus"],
+          text: "When this unit is destroyed, until the end of the phase:\n  - This unit is eligible to be targeted with Stratagems even if it has just been destroyed.\n  - Objective markers this unit controls remain under your control until your opponent's Level of Control over them is greater than yours at the end of a phase.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "priority-reclamation-explorator-maniple-adeptus-mechanicus",
+          name: "PRIORITY RECLAMATION",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Mechanicus"],
+          text: "Each time a friendly ADEPTUS MECHANICUS unit starts a Consolidation move, while this unit is within range of an objective marker tagged acquisition and this unit is not within 3\" of an enemy unit, until the end of the phase, this model can Consolidate up to 6\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "infoslave-skull-explorator-maniple-adeptus-mechanicus",
+          name: "INFOSLAVE SKULL",
+          cp: 1,
+          type: "wargear",
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "auto-oracular-retrieval-explorator-maniple-adeptus-mechanicus",
+          name: "AUTO-ORACULAR RETRIEVAL",
+          cp: 2,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Mechanicus"],
+          text: "While making ranged attacks, while the target is within range of an objective marker tagged acquisition, until the end of the phase, add 1 to this unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "incense-exhausts-explorator-maniple-adeptus-mechanicus",
+          name: "INCENSE EXHAUSTS",
+          cp: 1,
+          type: "wargear",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "reactive-safeguard-explorator-maniple-adeptus-mechanicus",
+          name: "REACTIVE SAFEGUARD",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["charge"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "haloscreed-battle-clade",
+      name: "Haloscreed Battle Clade",
+      dp: 3,
+      forceDispositions: ["Priority Assets", "Purge the Foe"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "noospheric-transference-adeptus-mechanicus",
+          name: "Noospheric Transference",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "During your Command phase, until the start of your next Command phase:\n  - Select one to 1/2/3 (Incursion/Strike Force/Onslaught) friendly ADEPTUS MECHANICUS units:\n    - For each selected unit:\n      - That unit gains the HALO OVERRIDE keyword.\n      Choose one of the following (Override Ability):\n        - Add 2\" to friendly HALO OVERRIDE units' Move characteristic.\n        - Add 1 to friendly HALO OVERRIDE units' Toughness characteristic.\n        - Friendly HALO OVERRIDE units are eligible to declare a charge in a turn in which they Advanced.\n        - Friendly HALO OVERRIDE units gain the Stealth ability.",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "transoracular-dyad-wafers-haloscreed-battle-clade-adeptus-mechanicus",
+          name: "Transoracular Dyad Wafers",
+          cost: 15,
+          detachmentId: "haloscreed-battle-clade",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Cybernetica Datasmith"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this model is attached to a KASTELAN ROBOTS unit, for the rest of the battle:\n  - This unit gains the HALO OVERRIDE keyword.\n  - This unit cannot be selected by the Noospheric Transference ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "cognitive-reinforcement-haloscreed-battle-clade-adeptus-mechanicus",
+          name: "Cognitive Reinforcement",
+          cost: 30,
+          detachmentId: "haloscreed-battle-clade",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Adeptus Mechanicus"]],
+          datasheetGroups: [],
+          excluded: ["Cybernetica Datasmith"],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "The Conqueror Imperative and Protector Imperative options of Doctrina Imperatives are active for this unit (and no other option is).",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "sanctified-ordnance-haloscreed-battle-clade-adeptus-mechanicus",
+          name: "Sanctified Ordnance",
+          cost: 10,
+          detachmentId: "haloscreed-battle-clade",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Adeptus Mechanicus"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 6\" to the Range characteristic of ranged weapons equipped by models in this unit.\nAfter a Hazard roll is made, you can use this ability: you can re-roll the Hazard roll.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "inloaded-lethality-haloscreed-battle-clade-adeptus-mechanicus",
+          name: "Inloaded Lethality",
+          cost: 15,
+          detachmentId: "haloscreed-battle-clade",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Manipulus"], ["Dominus"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 3 to the Attacks characteristic of melee weapons equipped by this model.\nAdd 1 to the Damage characteristic of melee weapons equipped by this model.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "eradication-protocols-haloscreed-battle-clade-adeptus-mechanicus",
+          name: "ERADICATION PROTOCOLS",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Mechanicus"],
+          text: "Until the end of the phase:\n  - You can re-roll Wound rolls of 1.\n  - If this unit has the HALO OVERRIDE keyword, you can re-roll Hit rolls of 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "targeting-override-haloscreed-battle-clade-adeptus-mechanicus",
+          name: "TARGETING OVERRIDE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Mechanicus"],
+          text: "Until the end of the phase, this unit scores Critical Hits on Hit rolls of 5+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "neural-overload-haloscreed-battle-clade-adeptus-mechanicus",
+          name: "NEURAL OVERLOAD",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "aggressive-impulse-haloscreed-battle-clade-adeptus-mechanicus",
+          name: "AGGRESSIVE IMPULSE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Skorpius Dunerider"],
+          text: "When a friendly ADEPTUS MECHANICUS unit disembarks from this Transport, if this unit made a Normal move this turn, until the end of the turn, that unit is eligible to declare a charge even if it disembarked this turn.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "guided-retreat-haloscreed-battle-clade-adeptus-mechanicus",
+          name: "GUIDED RETREAT",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Mechanicus"],
+          text: "When a friendly ADEPTUS MECHANICUS unit is selected to make a Fall Back move, if this unit has the HALO OVERRIDE keyword, until the end of the phase:\n  - You can re-roll the Hazard roll.\n  - That unit is eligible to shoot even if it Fell Back this turn.\n  - That unit is eligible to declare a charge even if it Fell Back this turn.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "analytical-divination-haloscreed-battle-clade-adeptus-mechanicus",
+          name: "ANALYTICAL DIVINATION",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Mechanicus", "Infantry"],
+          text: "Each time an enemy unit ends a Normal, Advance or Fall Back move:\n  - Unless this unit has the HALO OVERRIDE keyword, this unit can make a Normal move of up to D6\".\n  - If this unit has the HALO OVERRIDE keyword, this unit can make a Normal move of up to 6\".",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "lords-of-the-forge",
+      name: "Lords of the Forge",
+      dp: 2,
+      forceDispositions: ["Priority Assets"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "war-form-mantles-adeptus-mechanicus",
+          name: "War-form Mantles",
+          phases: ["shooting"],
+          text: "For the rest of the battle:\n  - Friendly units have a 4+ invulnerable save.\n  - Friendly units have Feel No Pain 5+.\nApplies to: TECH-PRIEST units.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      enhancements: [
+        {
+          id: "vinghs-wafers-of-dynamism-lords-of-the-forge-adeptus-mechanicus",
+          name: "Vingh\u2019s Wafers of Dynamism",
+          cost: 25,
+          detachmentId: "lords-of-the-forge",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["cybernetica-datasmith", ["Adeptus Mechanicus"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the start of the battle round, during the first battle round, while this unit is an attached unit, for the rest of the battle, this unit gains the MOBILE keyword.\nApplies to: CYBERNETICA DATASMITH units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "tl-4-9-lords-of-the-forge-adeptus-mechanicus",
+          name: "TL-4\u00f89",
+          cost: 30,
+          detachmentId: "lords-of-the-forge",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Adeptus Mechanicus", "Tech-Priest"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This model gains 1 TL-4\u00f89 weapon.\nApplies to: TECH-PRIEST units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "scriptural-prognosis-lords-of-the-forge-adeptus-mechanicus",
+          name: "SCRIPTURAL PROGNOSIS",
+          cp: 1,
+          type: null,
+          phases: ["shooting", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Tech-Priest"],
+          text: "When an enemy unit targets a friendly TECH-PRIEST unit, until the attacking unit finishes resolving its attacks, worsen the Armour Penetration characteristic of the attacking unit's attacks by 1.\nApplies to: TECH-PRIEST units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "overloaded-safeguards-lords-of-the-forge-adeptus-mechanicus",
+          name: "OVERLOADED SAFEGUARDS",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Tech-Priest"],
+          text: "When a friendly TECH-PRIEST unit is selected to make a Fall Back move, until the end of the phase:\n  - That unit is eligible to shoot even if it Fell Back this turn.\n  - That unit is eligible to declare a charge even if it Fell Back this turn.\nApplies to: TECH-PRIEST units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "holy-avarice-lords-of-the-forge-adeptus-mechanicus",
+          name: "HOLY AVARICE",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Tech-Priest"],
+          text: "Each time a friendly TECH-PRIEST unit uses action, until the end of the phase, that unit is eligible to shoot even if it is performing an Action.\nApplies to: TECH-PRIEST units.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "luminen-auto-choir",
+      name: "Luminen Auto-choir",
+      dp: 1,
+      forceDispositions: ["Disruption"],
+      tags: ["data-psalm"],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "cyber-static-canticles-adeptus-mechanicus",
+          name: "Cyber-static Canticles",
+          phases: ["shooting", "fight"],
+          text: "For the rest of the battle:\n  - Against CORPUSCARII targets, ranged weapons equipped by friendly units gain [LETHAL HITS].\n  - Against FULGURITE targets:\n    - After a friendly FULGURITE unit fights, the triggering unit regains up to D3 lost wounds.\nApplies to: ADEPTUS MECHANICUS units.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      enhancements: [
+        {
+          id: "voltagheist-reliquary-luminen-auto-choir-adeptus-mechanicus",
+          name: "Voltagheist Reliquary",
+          cost: 15,
+          detachmentId: "luminen-auto-choir",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Adeptus Mechanicus", "Tech-Priest"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Your opponent cannot target this unit with Overwatch.\nApplies to: TECH-PRIEST units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "electromiasmic-brazier-luminen-auto-choir-adeptus-mechanicus",
+          name: "Electromiasmic Brazier",
+          cost: 10,
+          detachmentId: "luminen-auto-choir",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Adeptus Mechanicus", "Tech-Priest"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit gains the Stealth ability.\nApplies to: TECH-PRIEST units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "chant-of-electrotraction-luminen-auto-choir-adeptus-mechanicus",
+          name: "CHANT OF ELECTROTRACTION",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Electro-Priests"],
+          text: "When a friendly ELECTRO-PRIESTS unit is selected to make an Advance move, until the end of the phase, that unit is eligible to declare a charge even if it Advanced this turn.\nApplies to: ELECTRO-PRIESTS units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "echoes-of-the-conduit-wars-luminen-auto-choir-adeptus-mechanicus",
+          name: "ECHOES OF THE CONDUIT WARS",
+          cp: 1,
+          type: null,
+          phases: ["shooting", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Electro-Priests"],
+          text: "When a friendly ELECTRO-PRIESTS unit is selected to shoot or fight, while the target is within range of an objective marker, until the end of the phase:\n  - You can re-roll Hit rolls of 1.\n  - You can re-roll Wound rolls of 1.\nApplies to: ELECTRO-PRIESTS units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "momentum-feedback-luminen-auto-choir-adeptus-mechanicus",
+          name: "MOMENTUM FEEDBACK",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Electro-Priests"],
+          text: "After an enemy unit shoots, if this unit has the ELECTRO-PRIESTS keyword and the triggering unit has selected this unit as a target, this unit can make a Surge move of up to D6\".\nApplies to: ELECTRO-PRIESTS units.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "rad-zone-corps",
+      name: "Rad-Zone Corps",
+      dp: 2,
+      forceDispositions: ["Take and Hold"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "rad-bombardment-adeptus-mechanicus",
+          name: "Rad-Bombardment",
+          phases: ["command"],
+          text: "At the start of the battle round, during the first battle round, for each enemy unit: while this unit is within enemy deployment zone, your opponent chooses one of the following: roll one D6: on a 3+, that unit suffers D3 mortal wounds / that unit is Battle-shocked; roll one D6: on a 5+, that unit suffers D3 mortal wounds.\nAt the start of your Command phase:\n  For each enemy unit:\n    - Roll one D6: on a 3+, from the second battle round onward, during battle rounds 2-5, while this unit is within enemy deployment zone, that unit suffers 1 mortal wound; from the second battle round onward, during battle rounds 2-5, while this unit is within enemy deployment zone, that unit must take a Battle-shock test.",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "radial-suffusion-rad-zone-corps-adeptus-mechanicus",
+          name: "Radial Suffusion",
+          cost: 25,
+          detachmentId: "rad-zone-corps",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Adeptus Mechanicus"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "malphonic-susurrus-rad-zone-corps-adeptus-mechanicus",
+          name: "Malphonic Susurrus",
+          cost: 20,
+          detachmentId: "rad-zone-corps",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Adeptus Mechanicus"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this model is leading a unit, this unit gains the Stealth ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "peerless-eradicator-rad-zone-corps-adeptus-mechanicus",
+          name: "Peerless Eradicator",
+          cost: 20,
+          detachmentId: "rad-zone-corps",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Adeptus Mechanicus"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this model is leading a unit, ranged weapons equipped by models in this unit gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "autoclavic-denunciation-rad-zone-corps-adeptus-mechanicus",
+          name: "Autoclavic Denunciation",
+          cost: 15,
+          detachmentId: "rad-zone-corps",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Adeptus Mechanicus"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Ranged weapons equipped by this model gain [ANTI-INFANTRY 2+].\nRanged weapons equipped by this model gain [ANTI-MONSTER 4+].",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "baleful-halo-rad-zone-corps-adeptus-mechanicus",
+          name: "BALEFUL HALO",
+          cp: 2,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When an enemy unit targets the first target, if the target unit is the same unit as the first target or if the target unit is the same unit as the second target, until the end of the phase, subtract 1 from the attacking unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "extinction-order-rad-zone-corps-adeptus-mechanicus",
+          name: "EXTINCTION ORDER",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Tech-Priest"],
+          text: "Select one objective marker within 24\" of this model (referred to below as the objective marker):\n  For each enemy unit: While this unit is within range of that objective marker, roll one D6: on a 4+, that unit suffers 1 mortal wound; that unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "aggressor-imperative-rad-zone-corps-adeptus-mechanicus",
+          name: "AGGRESSOR IMPERATIVE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Each time the first target starts an Advance move or each time the second target starts an Advance move, until the end of the phase, the triggering unit does not make an Advance roll; add 6\" to its Move characteristic instead.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "pre-calibrated-purge-solution-rad-zone-corps-adeptus-mechanicus",
+          name: "PRE-CALIBRATED PURGE SOLUTION",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "While making ranged attacks, while the target unit is within enemy deployment zone, until the end of the phase:\n  - You can re-roll Hit rolls for attacks made by the first target.\n  - You can re-roll Hit rolls for attacks made by the second target.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "lethal-dosage-rad-zone-corps-adeptus-mechanicus",
+          name: "LETHAL DOSAGE",
+          cp: 1,
+          type: "wargear",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Mechanicus"],
+          text: "Until the end of the phase, ranged weapons equipped by models in this unit gain [LETHAL HITS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "bulwark-imperative-rad-zone-corps-adeptus-mechanicus",
+          name: "BULWARK IMPERATIVE",
+          cp: 2,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When an enemy unit targets the first target, until the end of the phase:\n  - The first target has a 4+ invulnerable save.\n  - The second target has a 4+ invulnerable save.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "skitarii-hunter-cohort",
+      name: "Skitarii Hunter Cohort",
+      dp: 2,
+      forceDispositions: ["Reconnaissance"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "stealth-optimisation-adeptus-mechanicus",
+          name: "Stealth Optimisation",
+          phases: ["shooting"],
+          text: "Friendly INFANTRY SKITARII, IRONSTRIDER BALLISTARII or MOUNTED SKITARII units gain the Stealth ability.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "cantic-thrallnet-skitarii-hunter-cohort-adeptus-mechanicus",
+          name: "Cantic Thrallnet",
+          cost: 25,
+          detachmentId: "skitarii-hunter-cohort",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Marshal"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the start of the battle round, you can use this ability, until the start of the next battle round, select one friendly SKITARII unit that is within 12\" of this model. The Conqueror Imperative and Protector Imperative options of Doctrina Imperatives are active for that unit (and no other option is).",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "clandestine-infiltrator-skitarii-hunter-cohort-adeptus-mechanicus",
+          name: "Clandestine Infiltrator",
+          cost: 15,
+          detachmentId: "skitarii-hunter-cohort",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Skitarii"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit gains the Infiltrators ability.\nThis unit gains the Scouts 6\" ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "veiled-hunter-skitarii-hunter-cohort-adeptus-mechanicus",
+          name: "Veiled Hunter",
+          cost: 10,
+          detachmentId: "skitarii-hunter-cohort",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Marshal"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "After deployment, you can use this ability:\n  - Select up to 3 friendly INFANTRY SKITARII units:\n    - For each selected unit:\n      Choose one of the following:\n        - That unit can be set up on the battlefield.\n        - That unit can be placed into Strategic Reserves, ignoring any limits on units in Strategic Reserves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "battle-sphere-uplink-skitarii-hunter-cohort-adeptus-mechanicus",
+          name: "Battle-sphere Uplink",
+          cost: 25,
+          detachmentId: "skitarii-hunter-cohort",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Skitarii"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "After this unit resolves its attacks, you can use this ability, during your Shooting phase, while this unit is unengaged, until the end of the turn:\n  - The triggering unit can make a Normal move of up to 6\".\n  - The triggering unit cannot declare a charge.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "bionic-endurance-skitarii-hunter-cohort-adeptus-mechanicus",
+          name: "BIONIC ENDURANCE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When an enemy unit targets this unit, until the end of the phase, this unit has Feel No Pain 5+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "binharic-offence-skitarii-hunter-cohort-adeptus-mechanicus",
+          name: "BINHARIC OFFENCE",
+          cp: 2,
+          type: "strategic-ploy",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase:\n  - Improve the first target's Armour Penetration characteristic by 1.\n  - Improve the second target's Armour Penetration characteristic by 1.\n  - The first target must target the third target with attacks.\n  - The second target must target the third target with attacks.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "expedited-purge-protocol-skitarii-hunter-cohort-adeptus-mechanicus",
+          name: "EXPEDITED PURGE PROTOCOL",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["charge"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Skitarii"],
+          text: "Until the end of the phase, this unit is eligible to declare a charge in a turn in which it Advanced.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "isolate-and-destroy-skitarii-hunter-cohort-adeptus-mechanicus",
+          name: "ISOLATE AND DESTROY",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "While the target is not within 6\" of an enemy unit other than the target unit, until the end of the phase, add 1 to this unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "shroud-protocols-skitarii-hunter-cohort-adeptus-mechanicus",
+          name: "SHROUD PROTOCOLS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Infantry", "Skitarii"],
+          text: "When an enemy unit targets this unit, while the attacking unit is within 18\" of this unit, until the end of the phase, enemy units can target this unit with ranged weapons.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "programmed-withdrawal-skitarii-hunter-cohort-adeptus-mechanicus",
+          name: "PROGRAMMED WITHDRAWAL",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "At the end of your opponent's Fight phase:\n  - The first target can be placed into Strategic Reserves.\n  - The second target can be placed into Strategic Reserves.",
+          generated: true,
+          quality: null
+        }
+      ]
+    }
+  ]
+});

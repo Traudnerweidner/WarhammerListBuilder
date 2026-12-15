@@ -1,1 +1,8492 @@
-FACTION_LIBRARY.register({"id":"agents-of-the-imperium","name":"Agents of the Imperium","parentId":null,"keywords":["Imperium","Agents of the Imperium"],"alliance":"Imperium","armyRules":[{"id":"assigned-agents-agents-of-the-imperium","name":"Assigned Agents","text":"","sections":[],"phases":[]}],"keywordLimits":[],"choiceGroups":[],"units":[{"id":"aquila-kill-team","name":"Aquila Kill Team","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Battleline","Imperium","Ordo Xenos","Retinue","Aquila Kill Team","Tacticus","Gravis","Explosives","Kill Team"],"factionKeywords":["Agents of the Imperium"],"owned":["Infantry","Battleline","Imperium","Ordo Xenos","Retinue","Aquila Kill Team","Tacticus","Gravis","Explosives","Kill Team","Agents of the Imperium"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,110,null,null],[10,null,210,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["kill-team-agents-of-the-imperium","death-to-the-alien-agents-of-the-imperium","storm-shield-agents-of-the-imperium"],"profiles":[{"name":"Deathwatch Veteran with Xenophase Blade and Special-issue Bolt Pistol","stats":{"M":"6\"","T":"5","SV":"3+","W":"2","LD":"6+","OC":"2","INV":"-"},"notes":""},{"name":"Gravis Veteran","stats":{"M":"5\"","T":"6","SV":"3+","W":"3","LD":"6+","OC":"2","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"bolt-pistol-aquila-kill-team","name":"Bolt pistol","type":"ranged","profiles":[{"name":"Bolt Pistol","range":"12\"","a":"1","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Close-quarters"]}]},{"id":"frag-cannon-aquila-kill-team","name":"Frag cannon","type":"ranged","profiles":[{"name":"Frag Cannon","range":"18\"","a":"2","skill":"3+","s":"7","ap":"-2","d":"2","abilities":["Blast 1","Heavy","Lethal Hits","Rapid Fire 1"]}]},{"id":"heavy-thunder-hammer","name":"Heavy thunder hammer","type":"melee","profiles":[{"name":"Heavy thunder hammer","range":"Melee","a":"3","skill":"4+","s":"10","ap":"-2","d":"3","abilities":["Devastating Wounds"]}]},{"id":"hellstorm-bolt-rifle","name":"Hellstorm bolt rifle","type":"ranged","profiles":[{"name":"Hellstorm bolt rifle","range":"30\"","a":"2","skill":"3+","s":"5","ap":"-2","d":"2","abilities":["Assault","Heavy","Lethal Hits"]}]},{"id":"infernus-heavy-bolter-aquila-kill-team","name":"Infernus heavy bolter","type":"ranged","profiles":[{"name":"Bolt","range":"36\"","a":"3","skill":"3+","s":"5","ap":"-1","d":"2","abilities":["Heavy","Rapid Fire 2","Sustained Hits 1"]},{"name":"Infernus","range":"12\"","a":"3","skill":"N/A","s":"5","ap":"-1","d":"1","abilities":["Blast 1","Torrent"]}]},{"id":"plasma-incinerator","name":"Plasma incinerator","type":"ranged","profiles":[{"name":"Standard","range":"24\"","a":"2","skill":"3+","s":"7","ap":"-2","d":"2","abilities":["Assault","Rapid Fire 1"]},{"name":"Supercharge","range":"24\"","a":"2","skill":"3+","s":"8","ap":"-3","d":"2","abilities":["Assault","Hazardous","Rapid Fire 1"]}]},{"id":"plasma-pistol-aquila-kill-team","name":"Plasma pistol","type":"ranged","profiles":[{"name":"Standard","range":"12\"","a":"1","skill":"3+","s":"7","ap":"-2","d":"1","abilities":["Close-quarters"]},{"name":"Supercharge","range":"12\"","a":"1","skill":"3+","s":"8","ap":"-3","d":"2","abilities":["Close-quarters","Hazardous"]}]},{"id":"power-weapon-aquila-kill-team","name":"Power weapon","type":"melee","profiles":[{"name":"Power Weapon","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"1","abilities":["Sustained Hits 1"]}]},{"id":"special-issue-bolt-pistol","name":"Special-issue bolt pistol","type":"ranged","profiles":[{"name":"Special-issue Bolt Pistol","range":"18\"","a":"1","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Close-quarters","Lethal Hits","Precision"]}]},{"id":"stalker-bolt-rifle","name":"Stalker bolt rifle","type":"ranged","profiles":[{"name":"Stalker bolt rifle","range":"30\"","a":"2","skill":"3+","s":"5","ap":"-2","d":"2","abilities":["Heavy","Lethal Hits","Precision"]}]},{"id":"xenophase-blade","name":"Xenophase blade","type":"melee","profiles":[{"name":"Xenophase blade","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"1","abilities":["Devastating Wounds"]}]},{"id":"knives-and-fists","name":"Knives and Fists","type":"melee","profiles":[{"name":"Knives and Fists","range":"Melee","a":"3","skill":"3+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"grenade-launcher-aquila-kill-team","name":"Grenade Launcher","type":"ranged","profiles":[{"name":"Frag","range":"24\"","a":"4","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Blast 1"]},{"name":"Krak","range":"24\"","a":"1","skill":"3+","s":"10","ap":"-2","d":"3","abilities":["Rapid Fire 1"]}]},{"id":"deathwatch-marksman-bolt-carbine","name":"Deathwatch marksman bolt carbine","type":"ranged","profiles":[{"name":"Deathwatch marksman bolt carbine","range":"24\"","a":"2","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Heavy","Lethal Hits"]}]}],"abilities":[{"id":"kill-team-agents-of-the-imperium","name":"Kill Team","label":"Kill Team","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"death-to-the-alien-agents-of-the-imperium","name":"Death to the Alien","label":"Death to the Alien","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"storm-shield-agents-of-the-imperium","name":"Storm Shield","label":"Storm Shield","kind":"unit","wargear":"storm-shield","phases":[],"text":""}],"transport":null,"rows":[{"name":"Kill Team Sergeant","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Gravis Veteran","min":1,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Deathwatch Veteran with Heavy Thunder Hammer and Bolt Pistol","min":1,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Deathwatch Veteran with Deathwatch Marksman Bolt Carbine, Special-issue Bolt Pistol and Knives and Fists","min":1,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Deathwatch Veteran with Stalker Bolt Rifle, Bolt Pistol and Knives and Fists","min":1,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Deathwatch Veteran with Xenophase Blade and Special-issue Bolt Pistol","min":0,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"bolt-pistol-aquila-kill-team":"Bolt pistol","frag-cannon-aquila-kill-team":"Frag cannon","heavy-thunder-hammer":"Heavy thunder hammer","hellstorm-bolt-rifle":"Hellstorm bolt rifle","infernus-heavy-bolter-aquila-kill-team":"Infernus heavy bolter","plasma-incinerator":"Plasma incinerator","plasma-pistol-aquila-kill-team":"Plasma pistol","power-weapon-aquila-kill-team":"Power weapon","special-issue-bolt-pistol":"Special-issue bolt pistol","stalker-bolt-rifle":"Stalker bolt rifle","xenophase-blade":"Xenophase blade","knives-and-fists":"Knives and Fists","grenade-launcher-aquila-kill-team":"Grenade Launcher","deathwatch-marksman-bolt-carbine":"Deathwatch marksman bolt carbine","storm-shield":"Storm shield"},"loadout":{"rows":[{"name":"Kill Team Sergeant","label":"Kill Team Sergeant","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["plasma-pistol-aquila-kill-team",1],["power-weapon-aquila-kill-team",1]]]}],"alternate":[],"template":[["plasma-pistol-aquila-kill-team",1],["power-weapon-aquila-kill-team",1]],"bare":0,"caps":[["plasma-pistol-aquila-kill-team",1],["power-weapon-aquila-kill-team",1]],"individual":false},{"name":"Gravis Veteran","label":"Gravis Veteran","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bolt-pistol-aquila-kill-team",1],["frag-cannon-aquila-kill-team",1],["knives-and-fists",1]],[["bolt-pistol-aquila-kill-team",1],["grenade-launcher-aquila-kill-team",1],["hellstorm-bolt-rifle",1],["knives-and-fists",1]],[["bolt-pistol-aquila-kill-team",1],["infernus-heavy-bolter-aquila-kill-team",1],["knives-and-fists",1]]]}],"alternate":[],"template":[["bolt-pistol-aquila-kill-team",1],["infernus-heavy-bolter-aquila-kill-team",1],["knives-and-fists",1]],"bare":0,"caps":[],"individual":false},{"name":"Deathwatch Veteran with Heavy Thunder Hammer and Bolt Pistol","label":"Deathwatch Veteran with Heavy Thunder Hammer and Bolt Pistol","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bolt-pistol-aquila-kill-team",1],["heavy-thunder-hammer",1]],[["bolt-pistol-aquila-kill-team",1],["power-weapon-aquila-kill-team",1],["storm-shield",1]]]}],"alternate":[],"template":[["bolt-pistol-aquila-kill-team",1],["heavy-thunder-hammer",1]],"bare":0,"caps":[],"individual":false},{"name":"Deathwatch Veteran with Deathwatch Marksman Bolt Carbine, Special-issue Bolt Pistol and Knives and Fists","label":"Deathwatch Veteran with Deathwatch Marksman Bolt Carbine, Special-issue Bolt Pistol and Knives and Fists","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["deathwatch-marksman-bolt-carbine",1],["knives-and-fists",1],["special-issue-bolt-pistol",1]]]}],"alternate":[],"template":[["deathwatch-marksman-bolt-carbine",1],["knives-and-fists",1],["special-issue-bolt-pistol",1]],"bare":0,"caps":[],"individual":false},{"name":"Deathwatch Veteran with Stalker Bolt Rifle, Bolt Pistol and Knives and Fists","label":"Deathwatch Veteran with Stalker Bolt Rifle, Bolt Pistol and Knives and Fists","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bolt-pistol-aquila-kill-team",1],["knives-and-fists",1],["plasma-incinerator",1]],[["bolt-pistol-aquila-kill-team",1],["knives-and-fists",1],["stalker-bolt-rifle",1]]]}],"alternate":[],"template":[["bolt-pistol-aquila-kill-team",1],["knives-and-fists",1],["stalker-bolt-rifle",1]],"bare":0,"caps":[],"individual":false},{"name":"Deathwatch Veteran with Xenophase Blade and Special-issue Bolt Pistol","label":"Deathwatch Veteran with Xenophase Blade and Special-issue Bolt Pistol","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["special-issue-bolt-pistol",1],["xenophase-blade",1]]]}],"alternate":[],"template":[["special-issue-bolt-pistol",1],["xenophase-blade",1]],"bare":0,"caps":[["special-issue-bolt-pistol",1],["xenophase-blade",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,1,1,1,1,0],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[2]]}],[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[1]]}],[]],"unit":[]}}]},{"models":10,"splits":[{"rows":[1,2,2,2,2,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"callidus-assassin","name":"Callidus Assassin","role":"epic-hero","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Imperium","Officio Assassinorum","Callidus Assassin"],"factionKeywords":["Agents of the Imperium"],"owned":["Infantry","Character","Epic Hero","Imperium","Officio Assassinorum","Callidus Assassin","Agents of the Imperium"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,100,null,null]],"detachmentPoints":[["veiled-blade-elimination-force",1,null,115,null,null]],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["acrobatic-escape-agents-of-the-imperium","deep-strike","fights-first","infiltrators","lone-operative","shadow-assignment-agents-of-the-imperium","reign-of-confusion-agents-of-the-imperium","assigned-agents-agents-of-the-imperium"],"profiles":[{"name":"Callidus Assassin","stats":{"M":"7\"","T":"4","SV":"6+","W":"4","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"32mm","weapons":[{"id":"neural-shredder","name":"Neural shredder","type":"ranged","profiles":[{"name":"Neural shredder","range":"12\"","a":"D6","skill":"N/A","s":"5","ap":"-2","d":"1","abilities":["Anti-Infantry 2+","Blast 2","Torrent"]}]},{"id":"phase-sword-and-poison-blades","name":"Phase sword and poison blades","type":"melee","profiles":[{"name":"Phase sword and poison blades","range":"Melee","a":"5","skill":"2+","s":"5","ap":"-4","d":"2","abilities":["Lethal Hits","Precision"]}]}],"abilities":[{"id":"acrobatic-escape-agents-of-the-imperium","name":"Acrobatic Escape","label":"Acrobatic Escape","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"fights-first","name":"Fights First","label":"Fights First","kind":"core","wargear":null,"phases":["fight"],"text":""},{"id":"infiltrators","name":"Infiltrators","label":"Infiltrators","kind":"core","wargear":null,"phases":[],"text":""},{"id":"lone-operative","name":"Lone Operative","label":"Lone Operative","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"shadow-assignment-agents-of-the-imperium","name":"Shadow Assignment","label":"Shadow Assignment","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"reign-of-confusion-agents-of-the-imperium","name":"Reign of Confusion","label":"Reign of Confusion","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"assigned-agents-agents-of-the-imperium","name":"Assigned Agents","label":"Assigned Agents","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Callidus Assassin","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":true,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"neural-shredder":"Neural shredder","phase-sword-and-poison-blades":"Phase sword and poison blades"},"loadout":{"rows":[{"name":"Callidus Assassin","label":"Callidus Assassin","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["neural-shredder",1],["phase-sword-and-poison-blades",1]]]}],"alternate":[],"template":[["neural-shredder",1],["phase-sword-and-poison-blades",1]],"bare":0,"caps":[["neural-shredder",1],["phase-sword-and-poison-blades",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"corvus-blackstar","name":"Corvus Blackstar","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Fly","Transport","Imperium","Ordo Xenos","Retinue","Corvus Blackstar","Smoke"],"factionKeywords":["Agents of the Imperium"],"owned":["Vehicle","Fly","Transport","Imperium","Ordo Xenos","Retinue","Corvus Blackstar","Smoke","Agents of the Imperium"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,180,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["auspex-array-agents-of-the-imperium","blackstar-cluster-launcher-agents-of-the-imperium","deadly-demise","hover","stealth","damaged"],"profiles":[{"name":"Corvus Blackstar","stats":{"M":"14\"","T":"10","SV":"3+","W":"14","LD":"6+","OC":"0","INV":"-"},"notes":""}],"base":"120 x 92mm","weapons":[{"id":"armoured-hull","name":"Armoured hull","type":"melee","profiles":[{"name":"Armoured hull","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"blackstar-rocket-launcher","name":"Blackstar rocket launcher","type":"ranged","profiles":[{"name":"Blackstar Rocket Launcher","range":"30\"","a":"4","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Blast 1"]}]},{"id":"stormstrike-missile-launcher","name":"Stormstrike missile launcher","type":"ranged","profiles":[{"name":"Stormstrike missile launcher","range":"48\"","a":"1","skill":"3+","s":"10","ap":"-2","d":"3","abilities":[]}]},{"id":"twin-assault-cannon","name":"Twin assault cannon","type":"ranged","profiles":[{"name":"Twin Assault Cannon","range":"24\"","a":"6","skill":"3+","s":"6","ap":"-2","d":"1","abilities":["Sustained Hits 1","Twin-linked"]}]},{"id":"twin-lascannon","name":"Twin lascannon","type":"ranged","profiles":[{"name":"Twin Lascannon","range":"48\"","a":"1","skill":"3+","s":"12","ap":"-3","d":"D3+3","abilities":["Twin-linked"]}]}],"abilities":[{"id":"auspex-array-agents-of-the-imperium","name":"Auspex Array","label":"Auspex Array","kind":"unit","wargear":"auspex-array","phases":["shooting"],"text":""},{"id":"blackstar-cluster-launcher-agents-of-the-imperium","name":"Blackstar Cluster Launcher","label":"Blackstar Cluster Launcher","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"hover","name":"Hover","label":"Hover","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-5 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""}],"transport":{"capacity":12,"excluded":[]},"rows":[{"name":"Corvus Blackstar","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-hull":"Armoured hull","blackstar-rocket-launcher":"Blackstar rocket launcher","stormstrike-missile-launcher":"Stormstrike missile launcher","twin-assault-cannon":"Twin assault cannon","twin-lascannon":"Twin lascannon","auspex-array":"Auspex array"},"loadout":{"rows":[{"name":"Corvus Blackstar","label":"Corvus Blackstar","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-hull",1],["auspex-array",1]]]},{"picks":1,"repeats":false,"choices":[[["blackstar-rocket-launcher",2]],[["stormstrike-missile-launcher",2]]]},{"picks":1,"repeats":false,"choices":[[["twin-assault-cannon",1]],[["twin-lascannon",1]]]}],"alternate":[],"template":[["armoured-hull",1],["auspex-array",1],["blackstar-rocket-launcher",2],["twin-assault-cannon",1]],"bare":0,"caps":[["armoured-hull",1],["auspex-array",1],["hurricane-bolter",1],["twin-assault-cannon",1],["twin-lascannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"culexus-assassin","name":"Culexus Assassin","role":"epic-hero","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Grenades","Imperium","Officio Assassinorum","Culexus Assassin"],"factionKeywords":["Agents of the Imperium"],"owned":["Infantry","Character","Epic Hero","Grenades","Imperium","Officio Assassinorum","Culexus Assassin","Agents of the Imperium"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,85,null,null]],"detachmentPoints":[["veiled-blade-elimination-force",1,null,95,null,null]],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["abomination-agents-of-the-imperium","etheric-emergence-agents-of-the-imperium","soulless-horror-agents-of-the-imperium","deep-strike","stealth","lone-operative","shadow-assignment-agents-of-the-imperium","assigned-agents-agents-of-the-imperium"],"profiles":[{"name":"Culexus Assassin","stats":{"M":"7\"","T":"4","SV":"6+","W":"4","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"32mm","weapons":[{"id":"animus-speculum","name":"Animus speculum","type":"ranged","profiles":[{"name":"Animus speculum","range":"24\"","a":"3","skill":"2+","s":"5","ap":"-2","d":"D3","abilities":["Anti-Psyker 2+","Assault","Precision","Psychic Assassin"]}]},{"id":"life-draining-touch","name":"Life-draining touch","type":"melee","profiles":[{"name":"Life-draining touch","range":"Melee","a":"4","skill":"2+","s":"4","ap":"-2","d":"2","abilities":["Anti-Psyker 2+","Devastating Wounds","Precision"]}]}],"abilities":[{"id":"abomination-agents-of-the-imperium","name":"Abomination","label":"Abomination","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"etheric-emergence-agents-of-the-imperium","name":"Etheric Emergence","label":"Etheric Emergence","kind":"unit","wargear":null,"phases":["command","movement","charge"],"text":""},{"id":"soulless-horror-agents-of-the-imperium","name":"Soulless Horror (Aura)","label":"Soulless Horror (Aura)","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"lone-operative","name":"Lone Operative","label":"Lone Operative","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"shadow-assignment-agents-of-the-imperium","name":"Shadow Assignment","label":"Shadow Assignment","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"assigned-agents-agents-of-the-imperium","name":"Assigned Agents","label":"Assigned Agents","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Culexus Assassin","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":true,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"animus-speculum":"Animus speculum","life-draining-touch":"Life-draining touch"},"loadout":{"rows":[{"name":"Culexus Assassin","label":"Culexus Assassin","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["animus-speculum",1],["life-draining-touch",1]]]}],"alternate":[],"template":[["animus-speculum",1],["life-draining-touch",1]],"bare":0,"caps":[["animus-speculum",1],["life-draining-touch",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"deathwatch-kill-team","name":"Deathwatch Kill Team","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Battleline","Imperium","Ordo Xenos","Retinue","Kill Team","Explosives","Deathwatch Kill Team"],"factionKeywords":["Agents of the Imperium"],"owned":["Infantry","Battleline","Imperium","Ordo Xenos","Retinue","Kill Team","Explosives","Deathwatch Kill Team","Agents of the Imperium"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,115,null,null],[10,null,220,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["death-to-the-alien-agents-of-the-imperium","storm-shield-agents-of-the-imperium"],"profiles":[{"name":"Watch Sergeant","stats":{"M":"6\"","T":"5","SV":"3+","W":"2","LD":"6+","OC":"2","INV":"-"},"notes":""},{"name":"Deathwatch Veteran","stats":{"M":"6\"","T":"5","SV":"3+","W":"2","LD":"6+","OC":"2","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"black-shield-blades","name":"Black Shield blades","type":"melee","profiles":[{"name":"Black Shield blades","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"1","abilities":["Twin-linked"]}]},{"id":"boltgun","name":"Boltgun","type":"ranged","profiles":[{"name":"Boltgun","range":"24\"","a":"1","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Rapid Fire 1"]}]},{"id":"combi-weapon-deathwatch-kill-team","name":"Combi-weapon","type":"ranged","profiles":[{"name":"Damnatus","range":"12\"","a":"1","skill":"3+","s":"9","ap":"-3","d":"D3+2","abilities":["Melta 2"]},{"name":"Infernus","range":"12\"","a":"3","skill":"N/A","s":"4","ap":"0","d":"1","abilities":["Blast 1","Torrent"]},{"name":"Purgatus","range":"24\"","a":"2","skill":"3+","s":"7","ap":"-2","d":"2","abilities":[]}]},{"id":"deathwatch-shotgun","name":"Deathwatch shotgun","type":"ranged","profiles":[{"name":"Deathwatch Shotgun","range":"18\"","a":"2","skill":"3+","s":"4","ap":"-1","d":"2","abilities":["Assault"]}]},{"id":"frag-cannon","name":"Frag cannon","type":"ranged","profiles":[{"name":"Frag Cannon","range":"18\"","a":"2","skill":"3+","s":"7","ap":"-2","d":"2","abilities":["Blast 1","Heavy","Lethal Hits","Rapid Fire 1"]}]},{"id":"infernus-heavy-bolter","name":"Infernus heavy bolter","type":"ranged","profiles":[{"name":"Bolt","range":"36\"","a":"3","skill":"3+","s":"5","ap":"-1","d":"2","abilities":["Heavy","Rapid Fire 2","Sustained Hits 1"]},{"name":"Infernus","range":"12\"","a":"3","skill":"N/A","s":"5","ap":"-1","d":"1","abilities":["Blast 1","Torrent"]}]},{"id":"power-weapon","name":"Power weapon","type":"melee","profiles":[{"name":"Power weapon","range":"Melee","a":"3","skill":"3+","s":"5","ap":"-2","d":"1","abilities":[]}]},{"id":"stalker-pattern-boltgun","name":"Stalker-pattern boltgun","type":"ranged","profiles":[{"name":"Stalker-pattern Boltgun","range":"24\"","a":"1","skill":"3+","s":"5","ap":"-1","d":"2","abilities":["Heavy","Precision"]}]},{"id":"xenophase-blade","name":"Xenophase blade","type":"melee","profiles":[{"name":"Xenophase blade","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"1","abilities":["Devastating Wounds"]}]},{"id":"knives-and-fists","name":"Knives and Fists","type":"melee","profiles":[{"name":"Knives and Fists","range":"Melee","a":"3","skill":"3+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"heavy-thunder-hammer","name":"Heavy thunder hammer","type":"melee","profiles":[{"name":"Heavy thunder hammer","range":"Melee","a":"3","skill":"4+","s":"10","ap":"-2","d":"3","abilities":["Devastating Wounds"]}]}],"abilities":[{"id":"death-to-the-alien-agents-of-the-imperium","name":"Death to the Alien","label":"Death to the Alien","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"storm-shield-agents-of-the-imperium","name":"Storm Shield","label":"Storm Shield","kind":"unit","wargear":"storm-shield","phases":[],"text":""}],"transport":null,"rows":[{"name":"Watch Sergeant","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Deathwatch Veteran","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"black-shield-blades":"Black Shield blades","boltgun":"Boltgun","combi-weapon-deathwatch-kill-team":"Combi-weapon","deathwatch-shotgun":"Deathwatch shotgun","frag-cannon":"Frag cannon","infernus-heavy-bolter":"Infernus heavy bolter","power-weapon":"Power weapon","stalker-pattern-boltgun":"Stalker-pattern boltgun","xenophase-blade":"Xenophase blade","knives-and-fists":"Knives and Fists","heavy-thunder-hammer":"Heavy thunder hammer","storm-shield":"Storm shield"},"loadout":{"rows":[{"name":"Watch Sergeant","label":"Watch Sergeant","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["boltgun",1],["power-weapon",1]],[["boltgun",1],["xenophase-blade",1]],[["combi-weapon-deathwatch-kill-team",1],["power-weapon",1]],[["combi-weapon-deathwatch-kill-team",1],["xenophase-blade",1]]]}],"alternate":[],"template":[["boltgun",1],["power-weapon",1]],"bare":0,"caps":[["boltgun",1],["combi-weapon-deathwatch-kill-team",1],["power-weapon",1],["xenophase-blade",1]],"individual":false},{"name":"Deathwatch Veteran","label":"Deathwatch Veteran","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["black-shield-blades",1]],[["boltgun",1],["power-weapon",1]],[["boltgun",1],["storm-shield",1]],[["deathwatch-shotgun",1],["knives-and-fists",1]],[["frag-cannon",1],["knives-and-fists",1]],[["heavy-thunder-hammer",1]],[["infernus-heavy-bolter",1],["knives-and-fists",1]],[["knives-and-fists",1],["stalker-pattern-boltgun",1]],[["power-weapon",1],["storm-shield",1]]]}],"alternate":[],"template":[["boltgun",1],["power-weapon",1]],"bare":0,"caps":[["black-shield-blades",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Deathwatch Veteran","points":[[5,1,null],[10,2,null]],"choices":[[["frag-cannon",1]]]},{"row":"Deathwatch Veteran","points":[[5,1,null],[10,2,null]],"choices":[[["infernus-heavy-bolter",1]]]},{"row":"Deathwatch Veteran","points":[[5,1,null],[10,2,null]],"choices":[[["stalker-pattern-boltgun",1]]]},{"row":"Deathwatch Veteran","points":[[5,2,null],[10,4,null]],"choices":[[["deathwatch-shotgun",1]]]},{"row":"Deathwatch Veteran","points":[[5,2,null],[10,4,null]],"choices":[[["heavy-thunder-hammer",1]]]},{"row":"Deathwatch Veteran","points":[[5,2,null],[10,4,null]],"choices":[[["storm-shield",1]]]}],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"eversor-assassin","name":"Eversor Assassin","role":"epic-hero","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Grenades","Imperium","Officio Assassinorum","Eversor Assassin"],"factionKeywords":["Agents of the Imperium"],"owned":["Infantry","Character","Epic Hero","Grenades","Imperium","Officio Assassinorum","Eversor Assassin","Agents of the Imperium"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,100,null,null]],"detachmentPoints":[["veiled-blade-elimination-force",1,null,115,null,null]],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["frenzon-agents-of-the-imperium","overkill-agents-of-the-imperium","scouts","deadly-demise","lone-operative","shadow-assignment-agents-of-the-imperium","assigned-agents-agents-of-the-imperium"],"profiles":[{"name":"Eversor Assassin","stats":{"M":"9\"","T":"4","SV":"6+","W":"4","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"32mm","weapons":[{"id":"executioner-pistol","name":"Executioner pistol","type":"ranged","profiles":[{"name":"Executioner pistol","range":"12\"","a":"4","skill":"2+","s":"4","ap":"0","d":"1","abilities":["Anti-Infantry 3+","Pistol","Precision","Sustained Hits 3"]}]},{"id":"power-sword-and-neuro-gauntlet","name":"Power sword and neuro gauntlet","type":"melee","profiles":[{"name":"Power sword and neuro gauntlet","range":"Melee","a":"6","skill":"2+","s":"5","ap":"-2","d":"2","abilities":["Anti-Infantry 3+","Precision","Sustained Hits 3"]}]}],"abilities":[{"id":"frenzon-agents-of-the-imperium","name":"Frenzon","label":"Frenzon","kind":"unit","wargear":null,"phases":["movement","shooting","charge"],"text":""},{"id":"overkill-agents-of-the-imperium","name":"Overkill","label":"Overkill","kind":"unit","wargear":null,"phases":["movement","fight"],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 9\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"lone-operative","name":"Lone Operative","label":"Lone Operative","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"shadow-assignment-agents-of-the-imperium","name":"Shadow Assignment","label":"Shadow Assignment","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"assigned-agents-agents-of-the-imperium","name":"Assigned Agents","label":"Assigned Agents","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Eversor Assassin","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":true,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"executioner-pistol":"Executioner pistol","power-sword-and-neuro-gauntlet":"Power sword and neuro gauntlet"},"loadout":{"rows":[{"name":"Eversor Assassin","label":"Eversor Assassin","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["executioner-pistol",1],["power-sword-and-neuro-gauntlet",1]]]}],"alternate":[],"template":[["executioner-pistol",1],["power-sword-and-neuro-gauntlet",1]],"bare":0,"caps":[["executioner-pistol",1],["power-sword-and-neuro-gauntlet",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"exaction-squad","name":"Exaction Squad","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Grenades","Imperium","Retinue","Adeptus Arbites","Exaction Squad"],"factionKeywords":["Agents of the Imperium"],"owned":["Infantry","Grenades","Imperium","Retinue","Adeptus Arbites","Exaction Squad","Agents of the Imperium"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[11,null,90,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["arbites-medi-kit-agents-of-the-imperium","imperial-law-agents-of-the-imperium","nuncio-acquila-agents-of-the-imperium","soulguilt-scanner-agents-of-the-imperium","assigned-agents-agents-of-the-imperium"],"profiles":[{"name":"Cyber-mastiff","stats":{"M":"6\"","T":"3","SV":"4+","W":"1","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"28.5mm","weapons":[{"id":"arbites-combat-shotgun","name":"Arbites combat shotgun","type":"ranged","profiles":[{"name":"Arbites combat shotgun","range":"18\"","a":"2","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Assault"]}]},{"id":"arbites-grenade-launcher","name":"Arbites grenade launcher","type":"ranged","profiles":[{"name":"Krak","range":"24\"","a":"1","skill":"4+","s":"9","ap":"-2","d":"D3","abilities":[]},{"name":"Frag","range":"24\"","a":"D3","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Blast"]}]},{"id":"arbites-shotpistol","name":"Arbites shotpistol","type":"ranged","profiles":[{"name":"Arbites shotpistol","range":"12\"","a":"1","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"close-combat-weapon-exaction-squad","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"4+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"excruciator-maul","name":"Excruciator maul","type":"melee","profiles":[{"name":"Excruciator maul","range":"Melee","a":"2","skill":"3+","s":"4","ap":"-1","d":"2","abilities":[]}]},{"id":"executioner-shotgun","name":"Executioner shotgun","type":"ranged","profiles":[{"name":"Executioner shotgun","range":"24\"","a":"1","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Ignores Cover","Precision"]}]},{"id":"heavy-stubber","name":"Heavy stubber","type":"ranged","profiles":[{"name":"Heavy stubber","range":"36\"","a":"3","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Rapid Fire 3"]}]},{"id":"mechanical-bite","name":"Mechanical bite","type":"melee","profiles":[{"name":"Mechanical bite","range":"Melee","a":"3","skill":"4+","s":"4","ap":"0","d":"1","abilities":[]}]},{"id":"webber","name":"Webber","type":"ranged","profiles":[{"name":"Webber","range":"12\"","a":"D6","skill":"N/A","s":"2","ap":"0","d":"1","abilities":["Assault","Devastating Wounds","Torrent"]}]}],"abilities":[{"id":"arbites-medi-kit-agents-of-the-imperium","name":"Arbites Medi-kit","label":"Arbites Medi-kit","kind":"unit","wargear":"arbites-medi-kit","phases":["command"],"text":""},{"id":"imperial-law-agents-of-the-imperium","name":"Imperial Law","label":"Imperial Law","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"nuncio-acquila-agents-of-the-imperium","name":"Nuncio-acquila","label":"Nuncio-acquila","kind":"unit","wargear":"nuncio-acquila","phases":["command"],"text":""},{"id":"soulguilt-scanner-agents-of-the-imperium","name":"Soulguilt Scanner","label":"Soulguilt Scanner","kind":"unit","wargear":"soulguilt-scanner","phases":["shooting"],"text":""},{"id":"assigned-agents-agents-of-the-imperium","name":"Assigned Agents","label":"Assigned Agents","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Proctor-Exactant","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Exaction Vigilant","min":9,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Cyber-mastiff","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"arbites-combat-shotgun":"Arbites combat shotgun","arbites-grenade-launcher":"Arbites grenade launcher","arbites-shotpistol":"Arbites shotpistol","close-combat-weapon-exaction-squad":"Close combat weapon","excruciator-maul":"Excruciator maul","executioner-shotgun":"Executioner shotgun","heavy-stubber":"Heavy stubber","mechanical-bite":"Mechanical bite","webber":"Webber","arbites-medi-kit":"Arbites Medi-kit","soulguilt-scanner":"Soulguilt Scanner","nuncio-acquila":"Nuncio-acquila"},"loadout":{"rows":[{"name":"Proctor-Exactant","label":"Proctor-Exactant","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["nuncio-acquila",1]]]},{"picks":1,"repeats":false,"choices":[[["arbites-combat-shotgun",1],["arbites-shotpistol",1],["close-combat-weapon-exaction-squad",1]]]}],"alternate":[],"template":[["arbites-combat-shotgun",1],["arbites-shotpistol",1],["close-combat-weapon-exaction-squad",1]],"bare":0,"caps":[["arbites-combat-shotgun",1],["arbites-shotpistol",1],["close-combat-weapon-exaction-squad",1],["nuncio-acquila",1]],"individual":false},{"name":"Exaction Vigilant","label":"Exaction Vigilant","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["arbites-combat-shotgun",1],["arbites-medi-kit",1]],[["arbites-combat-shotgun",1],["excruciator-maul",1]],[["arbites-combat-shotgun",1],["soulguilt-scanner",1]],[["arbites-combat-shotgun",1]],[["arbites-grenade-launcher",1]],[["executioner-shotgun",1]],[["heavy-stubber",1]],[["webber",1]]]},{"picks":1,"repeats":false,"choices":[[["arbites-shotpistol",1],["close-combat-weapon-exaction-squad",1]]]}],"alternate":[],"template":[["arbites-combat-shotgun",1],["arbites-shotpistol",1],["close-combat-weapon-exaction-squad",1]],"bare":0,"caps":[["arbites-grenade-launcher",1],["arbites-medi-kit",1],["excruciator-maul",1],["executioner-shotgun",1],["heavy-stubber",1],["soulguilt-scanner",1],["webber",1]],"individual":false},{"name":"Cyber-mastiff","label":"Cyber-mastiff","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["mechanical-bite",1]]]}],"alternate":[],"template":[["mechanical-bite",1]],"bare":0,"caps":[["mechanical-bite",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Exaction Vigilant","points":[[0,1,null]],"choices":[[["arbites-medi-kit",1]]]},{"row":"Exaction Vigilant","points":[[0,1,null]],"choices":[[["excruciator-maul",1]]]},{"row":"Exaction Vigilant","points":[[0,1,null]],"choices":[[["soulguilt-scanner",1]]]},{"row":"Exaction Vigilant","points":[[0,2,null]],"choices":[[["arbites-grenade-launcher",1]],[["executioner-shotgun",1]],[["heavy-stubber",1]],[["webber",1]]]}],"uniform":[]},"sizes":[{"models":11,"splits":[{"rows":[1,9,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]}],[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"grey-knights-terminator-squad","name":"Grey Knights Terminator Squad","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Psyker","Terminator","Grenades","Imperium","Ordo Malleus","Requisitioned","Grey Knights Terminator Squad"],"factionKeywords":["Agents of the Imperium"],"owned":["Infantry","Psyker","Terminator","Grenades","Imperium","Ordo Malleus","Requisitioned","Grey Knights Terminator Squad","Agents of the Imperium"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,175,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[["psycannon",5]],"abilityIds":["ancients-banner-agents-of-the-imperium","hammerhand-agents-of-the-imperium","narthecium-agents-of-the-imperium","rites-of-teleportation-agents-of-the-imperium","deep-strike","assigned-agents-agents-of-the-imperium"],"profiles":[{"name":"Grey Knights Terminators","stats":{"M":"5\"","T":"6","SV":"2+","W":"3","LD":"6+","OC":"2","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"incinerator","name":"Incinerator","type":"ranged","profiles":[{"name":"Incinerator","range":"12\"","a":"D6","skill":"N/A","s":"6","ap":"-1","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"nemesis-force-weapon","name":"Nemesis force weapon","type":"melee","profiles":[{"name":"Nemesis force weapon","range":"Melee","a":"4","skill":"3+","s":"6","ap":"-2","d":"2","abilities":["Psychic"]}]},{"id":"psilencer","name":"Psilencer","type":"ranged","profiles":[{"name":"Psilencer","range":"24\"","a":"6","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Precision","Psychic","Sustained Hits 1"]}]},{"id":"psycannon","name":"Psycannon","type":"ranged","profiles":[{"name":"Psycannon","range":"24\"","a":"3","skill":"3+","s":"8","ap":"-1","d":"2","abilities":["Psychic"]}]},{"id":"storm-bolter-grey-knights-terminator-squad","name":"Storm bolter","type":"ranged","profiles":[{"name":"Storm Bolter","range":"24\"","a":"2","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Rapid Fire 2"]}]}],"abilities":[{"id":"ancients-banner-agents-of-the-imperium","name":"Ancient\u2019s Banner","label":"Ancient\u2019s Banner","kind":"unit","wargear":"ancients-banner","phases":[],"text":""},{"id":"hammerhand-agents-of-the-imperium","name":"Hammerhand (Psychic)","label":"Hammerhand (Psychic)","kind":"unit","wargear":null,"phases":["charge","fight"],"text":""},{"id":"narthecium-agents-of-the-imperium","name":"Narthecium","label":"Narthecium","kind":"unit","wargear":"narthecium","phases":["command"],"text":""},{"id":"rites-of-teleportation-agents-of-the-imperium","name":"Rites of Teleportation","label":"Rites of Teleportation","kind":"unit","wargear":null,"phases":["command","movement"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"assigned-agents-agents-of-the-imperium","name":"Assigned Agents","label":"Assigned Agents","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Terminator Justicar","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Grey Knights Terminators","min":4,"max":4,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"incinerator":"Incinerator","nemesis-force-weapon":"Nemesis force weapon","psilencer":"Psilencer","psycannon":"Psycannon","storm-bolter-grey-knights-terminator-squad":"Storm bolter","ancients-banner":"Ancient's banner","narthecium":"Narthecium"},"loadout":{"rows":[{"name":"Terminator Justicar","label":"Terminator Justicar","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["nemesis-force-weapon",1],["storm-bolter-grey-knights-terminator-squad",1]]]}],"alternate":[],"template":[["nemesis-force-weapon",1],["storm-bolter-grey-knights-terminator-squad",1]],"bare":0,"caps":[["nemesis-force-weapon",1],["storm-bolter-grey-knights-terminator-squad",1]],"individual":false},{"name":"Grey Knights Terminators","label":"Grey Knights Terminators","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["ancients-banner",1],["storm-bolter-grey-knights-terminator-squad",1]],[["incinerator",1]],[["narthecium",1]],[["psilencer",1]],[["psycannon",1]],[["storm-bolter-grey-knights-terminator-squad",1]]]},{"picks":1,"repeats":false,"choices":[[["nemesis-force-weapon",1]]]}],"alternate":[],"template":[["nemesis-force-weapon",1],["storm-bolter-grey-knights-terminator-squad",1]],"bare":0,"caps":[["ancients-banner",1],["incinerator",1],["narthecium",1],["psilencer",1],["psycannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Grey Knights Terminators","points":[[0,1,null]],"choices":[[["incinerator",1]],[["psilencer",1]],[["psycannon",1]]]}],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[5],[0]]},{"mode":"regular","picks":[[5],[0]]},{"mode":"regular","picks":[[5],[0]]},{"mode":"regular","picks":[[5],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"imperial-navy-breachers","name":"Imperial Navy Breachers","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Battleline","Grenades","Smoke","Imperium","Voidfarers","Retinue","Imperial Navy Breachers"],"factionKeywords":["Agents of the Imperium"],"owned":["Infantry","Battleline","Grenades","Smoke","Imperium","Voidfarers","Retinue","Imperial Navy Breachers","Agents of the Imperium"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[10,null,90,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["breaching-team-agents-of-the-imperium","cat-unit-agents-of-the-imperium","endurant-shield-agents-of-the-imperium","gheistskull-agents-of-the-imperium","assigned-agents-agents-of-the-imperium"],"profiles":[{"name":"Navis Armsman","stats":{"M":"6\"","T":"3","SV":"4+","W":"1","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"25mm","weapons":[{"id":"autopistol","name":"Autopistol","type":"ranged","profiles":[{"name":"Autopistol","range":"12\"","a":"1","skill":"4+","s":"3","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"bolt-pistol-imperial-navy-breachers","name":"Bolt pistol","type":"ranged","profiles":[{"name":"Bolt pistol","range":"12\"","a":"1","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"chainfist","name":"Chainfist","type":"melee","profiles":[{"name":"Chainfist","range":"Melee","a":"1","skill":"5+","s":"6","ap":"-2","d":"2","abilities":["Anti-Vehicle 3+"]}]},{"id":"chainsword","name":"Chainsword","type":"melee","profiles":[{"name":"Chainsword","range":"Melee","a":"3","skill":"4+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"close-combat-weapon-imperial-navy-breachers","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"1","skill":"4+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"meltagun","name":"Meltagun","type":"ranged","profiles":[{"name":"Meltagun","range":"12\"","a":"1","skill":"4+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2"]}]},{"id":"navis-heavy-shotgun","name":"Navis heavy shotgun","type":"ranged","profiles":[{"name":"Navis heavy shotgun","range":"12\"","a":"4","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Assault"]}]},{"id":"navis-las-volley","name":"Navis las-volley","type":"ranged","profiles":[{"name":"Navis las-volley","range":"18\"","a":"4","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"navis-shotgun","name":"Navis shotgun","type":"ranged","profiles":[{"name":"Navis shotgun","range":"12\"","a":"2","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Assault"]}]},{"id":"plasma-gun-imperial-navy-breachers","name":"Plasma gun","type":"ranged","profiles":[{"name":"Standard","range":"24\"","a":"1","skill":"4+","s":"7","ap":"-1","d":"1","abilities":["Rapid Fire 1"]},{"name":"Supercharge","range":"24\"","a":"1","skill":"4+","s":"8","ap":"-2","d":"2","abilities":["Hazardous","Rapid Fire 1"]}]},{"id":"power-weapon-imperial-navy-breachers","name":"Power weapon","type":"melee","profiles":[{"name":"Power weapon","range":"Melee","a":"2","skill":"4+","s":"4","ap":"-2","d":"1","abilities":[]}]},{"id":"demolition-charge","name":"Demolition charge","type":"ranged","profiles":[{"name":"Demolition charge","range":"6\"","a":"D6","skill":"5+","s":"9","ap":"-2","d":"2","abilities":["Assault","Blast","Hazardous","One Shot"]}]}],"abilities":[{"id":"breaching-team-agents-of-the-imperium","name":"Breaching Team","label":"Breaching Team","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"cat-unit-agents-of-the-imperium","name":"CAT Unit","label":"CAT Unit","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"endurant-shield-agents-of-the-imperium","name":"Endurant Shield","label":"Endurant Shield","kind":"unit","wargear":"endurant-shield","phases":[],"text":""},{"id":"gheistskull-agents-of-the-imperium","name":"Gheistskull","label":"Gheistskull","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"assigned-agents-agents-of-the-imperium","name":"Assigned Agents","label":"Assigned Agents","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Navis Sergeant-at-Arms","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Navis Armsman","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Navis Armsman","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Navis Armsman","min":7,"max":7,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"autopistol":"Autopistol","bolt-pistol-imperial-navy-breachers":"Bolt pistol","chainfist":"Chainfist","chainsword":"Chainsword","close-combat-weapon-imperial-navy-breachers":"Close combat weapon","meltagun":"Meltagun","navis-heavy-shotgun":"Navis heavy shotgun","navis-las-volley":"Navis las-volley","navis-shotgun":"Navis shotgun","plasma-gun-imperial-navy-breachers":"Plasma gun","power-weapon-imperial-navy-breachers":"Power weapon","demolition-charge":"Demolition charge","endurant-shield":"Endurant Shield"},"loadout":{"rows":[{"name":"Navis Sergeant-at-Arms","label":"Navis Sergeant-at-Arms","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["autopistol",1],["chainsword",1]],[["bolt-pistol-imperial-navy-breachers",1],["power-weapon-imperial-navy-breachers",1]],[["navis-shotgun",1]]]},{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-imperial-navy-breachers",1]]]}],"alternate":[],"template":[["close-combat-weapon-imperial-navy-breachers",1],["navis-shotgun",1]],"bare":0,"caps":[["autopistol",1],["bolt-pistol-imperial-navy-breachers",1],["chainsword",1],["close-combat-weapon-imperial-navy-breachers",1],["navis-shotgun",1],["power-weapon-imperial-navy-breachers",1]],"individual":false},{"name":"Navis Armsman","label":"Navis Armsman","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["demolition-charge",1]]]},{"picks":1,"repeats":false,"choices":[[["autopistol",1],["chainfist",1],["close-combat-weapon-imperial-navy-breachers",1]],[["autopistol",1],["close-combat-weapon-imperial-navy-breachers",1],["power-weapon-imperial-navy-breachers",1]],[["close-combat-weapon-imperial-navy-breachers",1],["endurant-shield",1],["navis-heavy-shotgun",1]],[["close-combat-weapon-imperial-navy-breachers",1],["meltagun",1]],[["close-combat-weapon-imperial-navy-breachers",1],["navis-las-volley",1]],[["close-combat-weapon-imperial-navy-breachers",1],["navis-shotgun",1]],[["close-combat-weapon-imperial-navy-breachers",1],["plasma-gun-imperial-navy-breachers",1]]]}],"alternate":[],"template":[],"bare":0,"caps":[["autopistol",2],["chainfist",1],["demolition-charge",1],["endurant-shield",1],["meltagun",1],["navis-heavy-shotgun",1],["navis-las-volley",1],["plasma-gun-imperial-navy-breachers",1],["power-weapon-imperial-navy-breachers",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[2],[0]]}],[{"mode":"regular","picks":[[0],[2]]},{"mode":"regular","picks":[[0],[4]]},{"mode":"regular","picks":[[0],[5]]},{"mode":"regular","picks":[[0],[5]]},{"mode":"regular","picks":[[0],[5]]},{"mode":"regular","picks":[[0],[5]]},{"mode":"regular","picks":[[0],[5]]},{"mode":"regular","picks":[[0],[5]]},{"mode":"regular","picks":[[0],[5]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"imperial-rhino","name":"Imperial Rhino","role":"dedicated-transport","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Smoke","Transport","Dedicated Transport","Imperium","Imperial Rhino","Frame"],"factionKeywords":["Agents of the Imperium"],"owned":["Vehicle","Smoke","Transport","Dedicated Transport","Imperium","Imperial Rhino","Frame","Agents of the Imperium"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,65,1,3],[1,null,75,4,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["self-repair-agents-of-the-imperium","deadly-demise","firing-deck","assigned-agents-agents-of-the-imperium"],"profiles":[{"name":"Imperial Rhino","stats":{"M":"12\"","T":"9","SV":"3+","W":"10","LD":"6+","OC":"2","INV":"-"},"notes":""}],"base":"Hull","weapons":[{"id":"armoured-tracks","name":"Armoured tracks","type":"melee","profiles":[{"name":"Armoured tracks","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"hunter-killer-missile-imperial-rhino","name":"Hunter-killer missile","type":"ranged","profiles":[{"name":"Hunter-killer missile","range":"48\"","a":"1","skill":"2+","s":"14","ap":"-3","d":"D6","abilities":["One Shot"]}]},{"id":"storm-bolter-imperial-rhino","name":"Storm bolter","type":"ranged","profiles":[{"name":"Storm Bolter","range":"24\"","a":"2","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Rapid Fire 2"]}]}],"abilities":[{"id":"self-repair-agents-of-the-imperium","name":"Self Repair","label":"Self Repair","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"firing-deck","name":"Firing Deck","label":"Firing Deck 2","kind":"core","wargear":null,"phases":["movement","shooting"],"text":""},{"id":"assigned-agents-agents-of-the-imperium","name":"Assigned Agents","label":"Assigned Agents","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":{"capacity":12,"excluded":[]},"rows":[{"name":"Imperial Rhino","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-tracks":"Armoured tracks","hunter-killer-missile-imperial-rhino":"Hunter-killer missile","storm-bolter-imperial-rhino":"Storm bolter"},"loadout":{"rows":[{"name":"Imperial Rhino","label":"Imperial Rhino","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-tracks",1],["hunter-killer-missile-imperial-rhino",1],["storm-bolter-imperial-rhino",1]],[["armoured-tracks",1],["storm-bolter-imperial-rhino",1]]]}],"alternate":[],"template":[["armoured-tracks",1],["storm-bolter-imperial-rhino",1]],"bare":0,"caps":[["armoured-tracks",1],["hunter-killer-missile-imperial-rhino",1],["storm-bolter-imperial-rhino",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"inquisitor","name":"Inquisitor","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Grenades","Imperium","Inquisitor"],"factionKeywords":["Agents of the Imperium"],"owned":["Infantry","Character","Grenades","Imperium","Inquisitor","Agents of the Imperium"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,55,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["blessed-wardings-agents-of-the-imperium","leader","power-of-the-rosette-agents-of-the-imperium","psychic-gifts-agents-of-the-imperium","authority-of-the-inquisition-agents-of-the-imperium","assigned-agents-agents-of-the-imperium"],"profiles":[{"name":"Inquisitor","stats":{"M":"6\"","T":"3","SV":"4+","W":"4","LD":"6+","OC":"1","INV":"5+"},"notes":""}],"base":"32mm","weapons":[{"id":"bolt-pistol","name":"Bolt pistol","type":"ranged","profiles":[{"name":"Bolt pistol","range":"12\"","a":"1","skill":"3+","s":"4","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"combi-weapon","name":"Combi-weapon","type":"ranged","profiles":[{"name":"Combi-weapon","range":"24\"","a":"1","skill":"3+","s":"4","ap":"-2","d":"1","abilities":["Anti-Infantry 4+","Devastating Wounds","Rapid Fire 1"]}]},{"id":"force-weapon","name":"Force weapon","type":"melee","profiles":[{"name":"Force weapon","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"D3","abilities":["Psychic"]}]},{"id":"inquisitorial-melee-weapon","name":"Inquisitorial melee weapon","type":"melee","profiles":[{"name":"Inquisitorial melee weapon","range":"Melee","a":"5","skill":"3+","s":"4","ap":"-2","d":"1","abilities":[]}]},{"id":"psychic-shock-wave","name":"Psychic Shock Wave","type":"ranged","profiles":[{"name":"Psychic Shock Wave","range":"18\"","a":"2D6","skill":"N/A","s":"3","ap":"-2","d":"1","abilities":["Devastating Wounds","Psychic","Torrent"]}]}],"abilities":[{"id":"blessed-wardings-agents-of-the-imperium","name":"Blessed Wardings","label":"Blessed Wardings","kind":"unit","wargear":"blessed-wardings","phases":[],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"power-of-the-rosette-agents-of-the-imperium","name":"Power of the Rosette","label":"Power of the Rosette","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"psychic-gifts-agents-of-the-imperium","name":"Psychic Gifts","label":"Psychic Gifts","kind":"unit","wargear":"psychic-gifts","phases":["command"],"text":""},{"id":"authority-of-the-inquisition-agents-of-the-imperium","name":"Authority of the Inquisition","label":"Authority of the Inquisition","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"assigned-agents-agents-of-the-imperium","name":"Assigned Agents","label":"Assigned Agents","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Inquisitor","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"bolt-pistol":"Bolt pistol","combi-weapon":"Combi-weapon","force-weapon":"Force weapon","inquisitorial-melee-weapon":"Inquisitorial melee weapon","psychic-shock-wave":"Psychic Shock Wave","blessed-wardings":"Blessed wardings","psychic-gifts":"Psychic gifts"},"loadout":{"rows":[{"name":"Inquisitor","label":"Inquisitor","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["blessed-wardings",1],["bolt-pistol",1],["inquisitorial-melee-weapon",1]],[["blessed-wardings",1],["combi-weapon",1],["inquisitorial-melee-weapon",1]],[["bolt-pistol",1],["force-weapon",1],["psychic-gifts",1],["psychic-shock-wave",1]],[["bolt-pistol",1],["inquisitorial-melee-weapon",1],["psychic-gifts",1],["psychic-shock-wave",1]],[["combi-weapon",1],["force-weapon",1],["psychic-gifts",1],["psychic-shock-wave",1]],[["combi-weapon",1],["inquisitorial-melee-weapon",1],["psychic-gifts",1],["psychic-shock-wave",1]]]}],"alternate":[],"template":[["blessed-wardings",1],["bolt-pistol",1],["inquisitorial-melee-weapon",1]],"bare":0,"caps":[["blessed-wardings",1],["bolt-pistol",1],["combi-weapon",1],["force-weapon",1],["inquisitorial-melee-weapon",1],["psychic-gifts",1],["psychic-shock-wave",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["aquila-kill-team","exaction-squad","grey-knights-terminator-squad","imperial-navy-breachers","inquisitorial-agents","sanctifiers","sisters-of-battle-squad","subductor-squad","vigilant-squad","deathwatch-kill-team"],"groups":[]}},{"id":"inquisitor-coteaz","name":"Inquisitor Coteaz","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Psyker","Imperium","Ordo Malleus","Inquisitor","Coteaz","Inquisitor Coteaz"],"factionKeywords":["Agents of the Imperium"],"owned":["Infantry","Character","Epic Hero","Psyker","Imperium","Ordo Malleus","Inquisitor","Coteaz","Inquisitor Coteaz","Agents of the Imperium"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,75,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["glovodan-psyber-eagle-agents-of-the-imperium","leader","malefic-wardings-agents-of-the-imperium","spy-network-agents-of-the-imperium","authority-of-the-inquisition-agents-of-the-imperium","assigned-agents-agents-of-the-imperium"],"profiles":[{"name":"Inquisitor Coteaz","stats":{"M":"6\"","T":"3","SV":"2+","W":"4","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"bolt-pistol","name":"Bolt pistol","type":"ranged","profiles":[{"name":"Bolt pistol","range":"12\"","a":"1","skill":"3+","s":"4","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"nemesis-daemon-hammer","name":"Nemesis daemon hammer","type":"melee","profiles":[{"name":"Nemesis daemon hammer","range":"Melee","a":"3","skill":"3+","s":"9","ap":"-3","d":"3","abilities":["Psychic"]}]},{"id":"psychic-blast","name":"Psychic Blast","type":"ranged","profiles":[{"name":"Psychic Blast","range":"18\"","a":"D6","skill":"3+","s":"3","ap":"-1","d":"1","abilities":["Anti-Daemon 4+","Anti-Infantry 5+","Devastating Wounds","Psychic"]}]}],"abilities":[{"id":"glovodan-psyber-eagle-agents-of-the-imperium","name":"Glovodan Psyber\u2010eagle","label":"Glovodan Psyber\u2010eagle","kind":"unit","wargear":"glovodan-psyber-eagle","phases":["command"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"malefic-wardings-agents-of-the-imperium","name":"Malefic Wardings (Psychic)","label":"Malefic Wardings (Psychic)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"spy-network-agents-of-the-imperium","name":"Spy Network","label":"Spy Network","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"authority-of-the-inquisition-agents-of-the-imperium","name":"Authority of the Inquisition","label":"Authority of the Inquisition","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"assigned-agents-agents-of-the-imperium","name":"Assigned Agents","label":"Assigned Agents","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Inquisitor Coteaz","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"bolt-pistol":"Bolt pistol","nemesis-daemon-hammer":"Nemesis daemon hammer","psychic-blast":"Psychic Blast","glovodan-psyber-eagle":"Glovodan Psyber\u2010eagle"},"loadout":{"rows":[{"name":"Inquisitor Coteaz","label":"Inquisitor Coteaz","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bolt-pistol",1],["glovodan-psyber-eagle",1],["nemesis-daemon-hammer",1],["psychic-blast",1]]]}],"alternate":[],"template":[["bolt-pistol",1],["nemesis-daemon-hammer",1],["psychic-blast",1]],"bare":0,"caps":[["bolt-pistol",1],["glovodan-psyber-eagle",1],["nemesis-daemon-hammer",1],["psychic-blast",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["exaction-squad","grey-knights-terminator-squad","imperial-navy-breachers","inquisitorial-agents","subductor-squad","vigilant-squad","aquila-kill-team","deathwatch-kill-team"],"groups":[]}},{"id":"inquisitor-draxus","name":"Inquisitor Draxus","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Psyker","Grenades","Imperium","Ordo Xenos","Inquisitor","Draxus","Inquisitor Draxus"],"factionKeywords":["Agents of the Imperium"],"owned":["Infantry","Character","Epic Hero","Psyker","Grenades","Imperium","Ordo Xenos","Inquisitor","Draxus","Inquisitor Draxus","Agents of the Imperium"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,75,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["leader","psychic-veil-agents-of-the-imperium","xenos-hunter-agents-of-the-imperium","authority-of-the-inquisition-agents-of-the-imperium","assigned-agents-agents-of-the-imperium"],"profiles":[{"name":"Inquisitor Draxus","stats":{"M":"6\"","T":"3","SV":"3+","W":"4","LD":"6+","OC":"1","INV":"5+"},"notes":""}],"base":"32mm","weapons":[{"id":"dirgesinger","name":"Dirgesinger","type":"ranged","profiles":[{"name":"Dirgesinger","range":"18\"","a":"4","skill":"3+","s":"4","ap":"0","d":"2","abilities":["Anti-Infantry 4+","Assault","Devastating Wounds"]}]},{"id":"power-fist","name":"Power fist","type":"melee","profiles":[{"name":"Power fist","range":"Melee","a":"3","skill":"3+","s":"6","ap":"-2","d":"2","abilities":[]}]},{"id":"psychic-tempest","name":"Psychic Tempest","type":"ranged","profiles":[{"name":"Psychic Tempest","range":"18\"","a":"6","skill":"3+","s":"6","ap":"0","d":"2","abilities":["Psychic","Sustained Hits 2"]}]}],"abilities":[{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"psychic-veil-agents-of-the-imperium","name":"Psychic Veil (Psychic)","label":"Psychic Veil (Psychic)","kind":"unit","wargear":null,"phases":["command","shooting"],"text":""},{"id":"xenos-hunter-agents-of-the-imperium","name":"Xenos Hunter","label":"Xenos Hunter","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"authority-of-the-inquisition-agents-of-the-imperium","name":"Authority of the Inquisition","label":"Authority of the Inquisition","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"assigned-agents-agents-of-the-imperium","name":"Assigned Agents","label":"Assigned Agents","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Inquisitor Draxus","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"dirgesinger":"Dirgesinger","power-fist":"Power fist","psychic-tempest":"Psychic Tempest"},"loadout":{"rows":[{"name":"Inquisitor Draxus","label":"Inquisitor Draxus","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["dirgesinger",1],["power-fist",1],["psychic-tempest",1]]]}],"alternate":[],"template":[["dirgesinger",1],["power-fist",1],["psychic-tempest",1]],"bare":0,"caps":[["dirgesinger",1],["power-fist",1],["psychic-tempest",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["aquila-kill-team","exaction-squad","imperial-navy-breachers","inquisitorial-agents","subductor-squad","vigilant-squad","deathwatch-kill-team"],"groups":[]}},{"id":"inquisitor-greyfax","name":"Inquisitor Greyfax","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Psyker","Grenades","Imperium","Ordo Hereticus","Inquisitor","Greyfax","Inquisitor Greyfax"],"factionKeywords":["Agents of the Imperium"],"owned":["Infantry","Character","Epic Hero","Psyker","Grenades","Imperium","Ordo Hereticus","Inquisitor","Greyfax","Inquisitor Greyfax","Agents of the Imperium"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,65,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["authority-of-the-inquisition-agents-of-the-imperium","leader","no-mercy-agents-of-the-imperium","psyoculum-agents-of-the-imperium","assigned-agents-agents-of-the-imperium"],"profiles":[{"name":"Inquisitor Greyfax","stats":{"M":"6\"","T":"3","SV":"3+","W":"4","LD":"6+","OC":"1","INV":"5+"},"notes":""}],"base":"32mm","weapons":[{"id":"castigation","name":"Castigation","type":"ranged","profiles":[{"name":"Castigation","range":"18\"","a":"1","skill":"3+","s":"8","ap":"-2","d":"3","abilities":["Anti-Character 4+","Devastating Wounds","Precision","Psychic"]}]},{"id":"condemnor-stake","name":"Condemnor stake","type":"ranged","profiles":[{"name":"Condemnor stake","range":"24\"","a":"1","skill":"3+","s":"4","ap":"0","d":"1","abilities":["Anti-Psyker 2+","Devastating Wounds","Precision","Rapid Fire 1"]}]},{"id":"master-crafted-power-sword","name":"Master-crafted power sword","type":"melee","profiles":[{"name":"Master-crafted power sword","range":"Melee","a":"4","skill":"3+","s":"4","ap":"-2","d":"2","abilities":[]}]}],"abilities":[{"id":"authority-of-the-inquisition-agents-of-the-imperium","name":"Authority of the Inquisition","label":"Authority of the Inquisition","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"no-mercy-agents-of-the-imperium","name":"No Mercy","label":"No Mercy","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"psyoculum-agents-of-the-imperium","name":"Psyoculum","label":"Psyoculum","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"assigned-agents-agents-of-the-imperium","name":"Assigned Agents","label":"Assigned Agents","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Inquisitor Greyfax","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"castigation":"Castigation","condemnor-stake":"Condemnor stake","master-crafted-power-sword":"Master-crafted power sword"},"loadout":{"rows":[{"name":"Inquisitor Greyfax","label":"Inquisitor Greyfax","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["castigation",1],["condemnor-stake",1],["master-crafted-power-sword",1]]]}],"alternate":[],"template":[["castigation",1],["condemnor-stake",1],["master-crafted-power-sword",1]],"bare":0,"caps":[["castigation",1],["condemnor-stake",1],["master-crafted-power-sword",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["exaction-squad","imperial-navy-breachers","inquisitorial-agents","sanctifiers","sisters-of-battle-squad","subductor-squad","vigilant-squad","aquila-kill-team","deathwatch-kill-team"],"groups":[]}},{"id":"inquisitor-kroyle","name":"Inquisitor Kroyle","role":"epic-hero","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Character","Epic Hero","Imperium","Grenades","Ordo Xenos","Inquisitor","Kroyle","Inquisitor Kroyle"],"factionKeywords":["Agents of the Imperium"],"owned":["Mounted","Character","Epic Hero","Imperium","Grenades","Ordo Xenos","Inquisitor","Kroyle","Inquisitor Kroyle","Agents of the Imperium"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,100,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["lone-operative","on-my-signal-fire-agents-of-the-imperium","scouts","tox-cycler-agents-of-the-imperium","assigned-agents-agents-of-the-imperium"],"profiles":[{"name":"Inquisitor Kroyle","stats":{"M":"12\"","T":"4","SV":"3+","W":"6","LD":"6+","OC":"2","INV":"4+"},"notes":""}],"base":"60mm","weapons":[{"id":"jindarii-tox-cycler","name":"Jindarii tox\u2011cycler","type":"ranged","profiles":[{"name":"Jindarii tox\u2011cycler","range":"36\"","a":"1","skill":"2+","s":"6","ap":"-2","d":"2","abilities":["Anti-Monster 2+","Heavy","Precision"]}]},{"id":"stubcarbine","name":"Stubcarbine","type":"ranged","profiles":[{"name":"Stubcarbine","range":"12\"","a":"2","skill":"2+","s":"5","ap":"-2","d":"2","abilities":["Pistol"]}]},{"id":"butcher-blade","name":"Butcher blade","type":"melee","profiles":[{"name":"Butcher blade","range":"Melee","a":"5","skill":"3+","s":"4","ap":"-2","d":"1","abilities":[]}]},{"id":"garralisks-claws-and-teeth","name":"Garralisk\u2019s claws and teeth","type":"melee","profiles":[{"name":"Garralisk\u2019s claws and teeth","range":"Melee","a":"4","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Extra Attacks"]}]}],"abilities":[{"id":"lone-operative","name":"Lone Operative","label":"Lone Operative","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"on-my-signal-fire-agents-of-the-imperium","name":"On My Signal, Fire!","label":"On My Signal, Fire!","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 6\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"tox-cycler-agents-of-the-imperium","name":"Tox-cycler","label":"Tox-cycler","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"assigned-agents-agents-of-the-imperium","name":"Assigned Agents","label":"Assigned Agents","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Inquisitor Kroyle","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"jindarii-tox-cycler":"Jindarii tox\u2011cycler","stubcarbine":"Stubcarbine","butcher-blade":"Butcher blade","garralisks-claws-and-teeth":"Garralisk\u2019s claws and teeth"},"loadout":{"rows":[{"name":"Inquisitor Kroyle","label":"Inquisitor Kroyle","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["butcher-blade",1],["garralisks-claws-and-teeth",1],["jindarii-tox-cycler",1],["stubcarbine",1]]]}],"alternate":[],"template":[["butcher-blade",1],["garralisks-claws-and-teeth",1],["jindarii-tox-cycler",1],["stubcarbine",1]],"bare":0,"caps":[["butcher-blade",1],["garralisks-claws-and-teeth",1],["jindarii-tox-cycler",1],["stubcarbine",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"inquisitorial-agents","name":"Inquisitorial Agents","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Grenades","Imperium","Retinue","Inquisitorial Agents"],"factionKeywords":["Agents of the Imperium"],"owned":["Infantry","Grenades","Imperium","Retinue","Inquisitorial Agents","Agents of the Imperium"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[6,null,50,null,null],[7,11,100,null,null],[12,null,100,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["inquisitorial-henchmen-agents-of-the-imperium","loyal-henchmen-agents-of-the-imperium","tome-skull-agents-of-the-imperium","assigned-agents-agents-of-the-imperium"],"profiles":[{"name":"Inquisitorial Agent","stats":{"M":"6\"","T":"3","SV":"5+","W":"1","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"25mm","weapons":[{"id":"agent-firearm","name":"Agent\u2019s Firearm","type":"ranged","profiles":[{"name":"Agent\u2019s Firearm","range":"12\"","a":"1","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Pistol"]}]},{"id":"agent-melee-weapon","name":"Agent melee weapon","type":"melee","profiles":[{"name":"Agent melee weapon","range":"Melee","a":"3","skill":"3+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"eviscerator","name":"Eviscerator","type":"melee","profiles":[{"name":"Eviscerator","range":"Melee","a":"2","skill":"3+","s":"6","ap":"-2","d":"2","abilities":["Devastating Wounds"]}]},{"id":"heavy-bolter-inquisitorial-agents","name":"Heavy bolter","type":"ranged","profiles":[{"name":"Heavy bolter","range":"36\"","a":"3","skill":"4+","s":"5","ap":"-1","d":"2","abilities":["Heavy","Sustained Hits 1"]}]},{"id":"multi-melta","name":"Multi-melta","type":"ranged","profiles":[{"name":"Multi-melta","range":"18\"","a":"2","skill":"4+","s":"9","ap":"-4","d":"D6","abilities":["Heavy","Melta 2"]}]},{"id":"mystic-stave","name":"Mystic stave","type":"melee","profiles":[{"name":"Mystic stave","range":"Melee","a":"2","skill":"3+","s":"5","ap":"-1","d":"D3","abilities":["Anti-Infantry 4+","Psychic"]}]},{"id":"plasma-cannon","name":"Plasma cannon","type":"ranged","profiles":[{"name":"Standard","range":"36\"","a":"D3","skill":"4+","s":"7","ap":"-1","d":"1","abilities":["Blast","Heavy"]},{"name":"Supercharge","range":"36\"","a":"D3","skill":"4+","s":"8","ap":"-2","d":"2","abilities":["Blast","Hazardous","Heavy"]}]},{"id":"plasma-pistol","name":"Plasma pistol","type":"ranged","profiles":[{"name":"Standard","range":"12\"","a":"1","skill":"3+","s":"7","ap":"-1","d":"1","abilities":["Pistol"]},{"name":"Supercharge","range":"12\"","a":"1","skill":"3+","s":"8","ap":"-2","d":"2","abilities":["Hazardous","Pistol"]}]}],"abilities":[{"id":"inquisitorial-henchmen-agents-of-the-imperium","name":"Inquisitorial Henchmen","label":"Inquisitorial Henchmen","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"loyal-henchmen-agents-of-the-imperium","name":"Loyal Henchmen","label":"Loyal Henchmen","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"tome-skull-agents-of-the-imperium","name":"Tome\u2010skull","label":"Tome\u2010skull","kind":"unit","wargear":"tome-skull","phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"assigned-agents-agents-of-the-imperium","name":"Assigned Agents","label":"Assigned Agents","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Inquisitorial Agent","min":5,"max":10,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Gun Servitor","min":1,"max":2,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"agent-firearm":"Agent\u2019s Firearm","agent-melee-weapon":"Agent melee weapon","eviscerator":"Eviscerator","heavy-bolter-inquisitorial-agents":"Heavy bolter","multi-melta":"Multi-melta","mystic-stave":"Mystic stave","plasma-cannon":"Plasma cannon","plasma-pistol":"Plasma pistol","tome-skull":"Tome-skull"},"loadout":{"rows":[{"name":"Inquisitorial Agent","label":"Inquisitorial Agent","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["agent-firearm",1],["agent-melee-weapon",1],["eviscerator",1]],[["agent-firearm",1],["agent-melee-weapon",1],["mystic-stave",1]],[["agent-firearm",1],["agent-melee-weapon",1],["plasma-pistol",1]],[["agent-firearm",1],["agent-melee-weapon",1]]]}],"alternate":[],"template":[["agent-firearm",1],["agent-melee-weapon",1]],"bare":0,"caps":[],"individual":false},{"name":"Gun Servitor","label":"Gun Servitor","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["agent-melee-weapon",1],["heavy-bolter-inquisitorial-agents",1]],[["agent-melee-weapon",1],["multi-melta",1]],[["agent-melee-weapon",1],["plasma-cannon",1]]]}],"alternate":[],"template":[["agent-melee-weapon",1],["heavy-bolter-inquisitorial-agents",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[{"picks":2,"repeats":true,"choices":[[],[["tome-skull",1]]]}],"unitCaps":[],"limits":[{"row":null,"points":[[6,1,null],[11,2,null]],"choices":[[["tome-skull",1]]]},{"row":"Inquisitorial Agent","points":[[0,1,null],[10,2,null]],"choices":[[["eviscerator",1]]]},{"row":"Inquisitorial Agent","points":[[0,1,null],[10,2,null]],"choices":[[["mystic-stave",1]]]},{"row":"Inquisitorial Agent","points":[[5,1,null],[10,2,null]],"choices":[[["plasma-pistol",1]]]}],"uniform":[]},"sizes":[{"models":6,"splits":[{"rows":[5,1],"loadout":{"rows":[[{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]}],[{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":7,"splits":[{"rows":[6,1],"loadout":{"rows":[[{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]}],[{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":8,"splits":[{"rows":[7,1],"loadout":{"rows":[[{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]}],[{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":9,"splits":[{"rows":[8,1],"loadout":{"rows":[[{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]}],[{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":10,"splits":[{"rows":[9,1],"loadout":{"rows":[[{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]}],[{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":11,"splits":[{"rows":[10,1],"loadout":{"rows":[[{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]}],[{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":12,"splits":[{"rows":[10,2],"loadout":{"rows":[[{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]}],"attachChanges":[],"attach":null},{"id":"inquisitorial-chimera","name":"Inquisitorial Chimera","role":"dedicated-transport","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Smoke","Transport","Dedicated Transport","Imperium","Inquisitorial Chimera","Frame"],"factionKeywords":["Agents of the Imperium"],"owned":["Vehicle","Smoke","Transport","Dedicated Transport","Imperium","Inquisitorial Chimera","Frame","Agents of the Imperium"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,60,1,3],[1,null,70,4,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","firing-deck","rapid-deployment-agents-of-the-imperium","assigned-agents-agents-of-the-imperium"],"profiles":[{"name":"Inquisitorial Chimera","stats":{"M":"10\"","T":"9","SV":"3+","W":"11","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"Hull","weapons":[{"id":"armoured-tracks","name":"Armoured tracks","type":"melee","profiles":[{"name":"Armoured tracks","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"heavy-bolter","name":"Heavy bolter","type":"ranged","profiles":[{"name":"Heavy bolter","range":"36\"","a":"3","skill":"4+","s":"5","ap":"-1","d":"2","abilities":["Sustained Hits 1"]}]},{"id":"heavy-flamer","name":"Heavy flamer","type":"ranged","profiles":[{"name":"Heavy flamer","range":"12\"","a":"D6","skill":"N/A","s":"5","ap":"-1","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"heavy-stubber","name":"Heavy stubber","type":"ranged","profiles":[{"name":"Heavy stubber","range":"36\"","a":"3","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Rapid Fire 3"]}]},{"id":"hunter-killer-missile","name":"Hunter-killer missile","type":"ranged","profiles":[{"name":"Hunter-killer missile","range":"48\"","a":"1","skill":"4+","s":"14","ap":"-3","d":"D6","abilities":["One Shot"]}]},{"id":"lasgun-array","name":"Lasgun array","type":"ranged","profiles":[{"name":"Lasgun array","range":"24\"","a":"6","skill":"4+","s":"3","ap":"0","d":"1","abilities":["Rapid Fire 6"]}]},{"id":"multi-laser","name":"Multi-laser","type":"ranged","profiles":[{"name":"Multi-laser","range":"36\"","a":"4","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"storm-bolter","name":"Storm bolter","type":"ranged","profiles":[{"name":"Storm bolter","range":"24\"","a":"2","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Rapid Fire 2"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"firing-deck","name":"Firing Deck","label":"Firing Deck 2","kind":"core","wargear":null,"phases":["movement","shooting"],"text":""},{"id":"rapid-deployment-agents-of-the-imperium","name":"Rapid Deployment","label":"Rapid Deployment","kind":"unit","wargear":null,"phases":["movement","charge"],"text":""},{"id":"assigned-agents-agents-of-the-imperium","name":"Assigned Agents","label":"Assigned Agents","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":{"capacity":13,"excluded":[]},"rows":[{"name":"Inquisitorial Chimera","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-tracks":"Armoured tracks","heavy-bolter":"Heavy bolter","heavy-flamer":"Heavy flamer","heavy-stubber":"Heavy stubber","hunter-killer-missile":"Hunter-killer missile","lasgun-array":"Lasgun array","multi-laser":"Multi-laser","storm-bolter":"Storm bolter"},"loadout":{"rows":[{"name":"Inquisitorial Chimera","label":"Inquisitorial Chimera","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["hunter-killer-missile",1]]]},{"picks":1,"repeats":false,"choices":[[["armoured-tracks",1],["lasgun-array",1]]]},{"picks":1,"repeats":false,"choices":[[["heavy-bolter",1],["heavy-flamer",1],["heavy-stubber",1]],[["heavy-bolter",1],["heavy-flamer",1],["storm-bolter",1]],[["heavy-bolter",1],["heavy-flamer",1]],[["heavy-bolter",1],["heavy-stubber",1],["multi-laser",1]],[["heavy-bolter",1],["multi-laser",1],["storm-bolter",1]],[["heavy-bolter",1],["multi-laser",1]],[["heavy-bolter",2],["heavy-stubber",1]],[["heavy-bolter",2],["storm-bolter",1]],[["heavy-bolter",2]],[["heavy-flamer",1],["heavy-stubber",1],["multi-laser",1]],[["heavy-flamer",1],["multi-laser",1]],[["heavy-flamer",2],["heavy-stubber",1]],[["heavy-flamer",2],["storm-bolter",1]],[["heavy-flamer",2]],[["storm-bolter",1]]]}],"alternate":[],"template":[],"bare":0,"caps":[["armoured-tracks",1],["heavy-bolter",2],["heavy-flamer",2],["heavy-stubber",1],["hunter-killer-missile",1],["lasgun-array",1],["multi-laser",1],["storm-bolter",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[5]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"ministorum-priest","name":"Ministorum Priest","role":"character","attachmentRole":"support","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Imperium","Ordo Hereticus","Ministorum Priest"],"factionKeywords":["Agents of the Imperium"],"owned":["Infantry","Character","Imperium","Ordo Hereticus","Ministorum Priest","Agents of the Imperium"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,40,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["holy-hatred-agents-of-the-imperium","zealot-agents-of-the-imperium","support"],"profiles":[{"name":"Ministorum Priest","stats":{"M":"6\"","T":"3","SV":"6+","W":"3","LD":"7+","OC":"1","INV":"4+"},"notes":""}],"base":"32mm","weapons":[{"id":"holy-pistol","name":"Holy pistol","type":"ranged","profiles":[{"name":"Holy pistol","range":"12\"","a":"3","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"power-weapon-ministorum-priest","name":"Power weapon","type":"melee","profiles":[{"name":"Power weapon","range":"Melee","a":"3","skill":"4+","s":"4","ap":"-2","d":"1","abilities":[]}]},{"id":"zealots-vindictor","name":"Zealot\u2019s vindictor","type":"ranged","profiles":[{"name":"Ranged","range":"12\"","a":"D6","skill":"N/A","s":"5","ap":"0","d":"1","abilities":["Ignores Cover","Torrent"]},{"name":"Melee","range":"Melee","a":"3","skill":"4+","s":"5","ap":"-1","d":"2","abilities":[]}]}],"abilities":[{"id":"holy-hatred-agents-of-the-imperium","name":"Holy Hatred","label":"Holy Hatred","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"zealot-agents-of-the-imperium","name":"Zealot","label":"Zealot","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"support","name":"Support","label":"Support","kind":"core","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Ministorum Priest","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"holy-pistol":"Holy pistol","power-weapon-ministorum-priest":"Power weapon","zealots-vindictor":"Zealot\u2019s vindictor"},"loadout":{"rows":[{"name":"Ministorum Priest","label":"Ministorum Priest","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["holy-pistol",1],["power-weapon-ministorum-priest",1]],[["zealots-vindictor",1]]]}],"alternate":[],"template":[["zealots-vindictor",1]],"bare":0,"caps":[["holy-pistol",1],["power-weapon-ministorum-priest",1],["zealots-vindictor",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["sanctifiers","exaction-squad","imperial-navy-breachers","inquisitorial-agents","sisters-of-battle-squad","subductor-squad","vigilant-squad"],"groups":[]}},{"id":"navigator","name":"Navigator","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Psyker","Imperium","Voidfarers","Navigator"],"factionKeywords":["Agents of the Imperium"],"owned":["Infantry","Character","Psyker","Imperium","Voidfarers","Navigator","Agents of the Imperium"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,60,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["gaze-into-the-empyrean-agents-of-the-imperium","leader","third-eye-agents-of-the-imperium","assigned-agents-agents-of-the-imperium"],"profiles":[{"name":"Navigator","stats":{"M":"6\"","T":"3","SV":"5+","W":"3","LD":"7+","OC":"1","INV":"4+"},"notes":""}],"base":"32mm","weapons":[{"id":"force-orb-cane","name":"Force\u2010orb cane","type":"melee","profiles":[{"name":"Force\u2010orb cane","range":"Melee","a":"3","skill":"4+","s":"6","ap":"-1","d":"D3","abilities":["Psychic"]}]},{"id":"laspistol","name":"Laspistol","type":"ranged","profiles":[{"name":"Laspistol","range":"12\"","a":"1","skill":"4+","s":"3","ap":"0","d":"1","abilities":["Pistol"]}]}],"abilities":[{"id":"gaze-into-the-empyrean-agents-of-the-imperium","name":"Gaze into the Empyrean  (Psychic)","label":"Gaze into the Empyrean  (Psychic)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"third-eye-agents-of-the-imperium","name":"Third Eye (Psychic)","label":"Third Eye (Psychic)","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"assigned-agents-agents-of-the-imperium","name":"Assigned Agents","label":"Assigned Agents","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Navigator","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"force-orb-cane":"Force\u2010orb cane","laspistol":"Laspistol"},"loadout":{"rows":[{"name":"Navigator","label":"Navigator","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["force-orb-cane",1],["laspistol",1]]]}],"alternate":[],"template":[],"bare":0,"caps":[["force-orb-cane",1],["laspistol",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["imperial-navy-breachers","voidsmen-at-arms"],"groups":[]}},{"id":"rogue-trader-entourage","name":"Rogue Trader Entourage","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Grenades","Imperium","Voidfarers","Rogue Trader Entourage","Character"],"factionKeywords":["Agents of the Imperium"],"owned":["Infantry","Grenades","Imperium","Voidfarers","Rogue Trader Entourage","Character","Agents of the Imperium"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[4,null,75,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["backroom-deals-agents-of-the-imperium","healing-serum-agents-of-the-imperium","leader","warrant-of-trade-agents-of-the-imperium","assigned-agents-agents-of-the-imperium"],"profiles":[{"name":"Rogue Trader","stats":{"M":"6\"","T":"3","SV":"4+","W":"4","LD":"6+","OC":"1","INV":"4+"},"notes":""},{"name":"Rejuvenat Adept","stats":{"M":"6\"","T":"3","SV":"4+","W":"2","LD":"7+","OC":"1","INV":"4+"},"notes":""}],"base":"25mm","weapons":[{"id":"close-combat-weapon-rogue-trader-entourage","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"1","skill":"4+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"dartmask","name":"Dartmask","type":"ranged","profiles":[{"name":"Dartmask","range":"12\"","a":"1","skill":"4+","s":"2","ap":"-1","d":"D3","abilities":["Anti-Infantry 2+","Pistol","Precision"]}]},{"id":"death-cult-power-blade","name":"Death Cult power blade","type":"melee","profiles":[{"name":"Death Cult power blade","range":"Melee","a":"5","skill":"2+","s":"4","ap":"-2","d":"1","abilities":["Precision"]}]},{"id":"household-pistol","name":"Household pistol","type":"ranged","profiles":[{"name":"Household pistol","range":"12\"","a":"2","skill":"3+","s":"5","ap":"-2","d":"2","abilities":["Devastating Wounds","Pistol"]}]},{"id":"laspistol","name":"Laspistol","type":"ranged","profiles":[{"name":"Laspistol","range":"12\"","a":"1","skill":"4+","s":"3","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"monomolecular-cane-rapier","name":"Monomolecular cane-rapier","type":"melee","profiles":[{"name":"Monomolecular cane-rapier","range":"Melee","a":"4","skill":"3+","s":"4","ap":"-1","d":"1","abilities":[]}]},{"id":"voltaic-pistol","name":"Voltaic pistol","type":"ranged","profiles":[{"name":"Voltaic pistol","range":"12\"","a":"3","skill":"3+","s":"4","ap":"-2","d":"1","abilities":["Pistol","Sustained Hits 2"]}]}],"abilities":[{"id":"backroom-deals-agents-of-the-imperium","name":"Backroom Deals","label":"Backroom Deals","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"healing-serum-agents-of-the-imperium","name":"Healing serum","label":"Healing serum","kind":"unit","wargear":"healing-serum","phases":["command"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"warrant-of-trade-agents-of-the-imperium","name":"Warrant of Trade","label":"Warrant of Trade","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"assigned-agents-agents-of-the-imperium","name":"Assigned Agents","label":"Assigned Agents","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Rogue Trader","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Death Cult Assassin","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Lectro\u2010Maester","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Rejuvenat Adept","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon-rogue-trader-entourage":"Close combat weapon","dartmask":"Dartmask","death-cult-power-blade":"Death Cult power blade","household-pistol":"Household pistol","laspistol":"Laspistol","monomolecular-cane-rapier":"Monomolecular cane-rapier","voltaic-pistol":"Voltaic pistol","healing-serum":"Healing serum"},"loadout":{"rows":[{"name":"Rogue Trader","label":"Rogue Trader","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["household-pistol",1],["monomolecular-cane-rapier",1]]]}],"alternate":[],"template":[["household-pistol",1],["monomolecular-cane-rapier",1]],"bare":0,"caps":[["household-pistol",1],["monomolecular-cane-rapier",1]],"individual":false},{"name":"Death Cult Assassin","label":"Death Cult Assassin","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["dartmask",1],["death-cult-power-blade",1]]]}],"alternate":[],"template":[["dartmask",1],["death-cult-power-blade",1]],"bare":0,"caps":[["dartmask",1],["death-cult-power-blade",1]],"individual":false},{"name":"Lectro\u2010Maester","label":"Lectro\u2010Maester","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-rogue-trader-entourage",1],["voltaic-pistol",1]]]}],"alternate":[],"template":[["close-combat-weapon-rogue-trader-entourage",1],["voltaic-pistol",1]],"bare":0,"caps":[["close-combat-weapon-rogue-trader-entourage",1],["voltaic-pistol",1]],"individual":false},{"name":"Rejuvenat Adept","label":"Rejuvenat Adept","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-rogue-trader-entourage",1],["healing-serum",1],["laspistol",1]]]}],"alternate":[],"template":[["close-combat-weapon-rogue-trader-entourage",1],["healing-serum",1],["laspistol",1]],"bare":0,"caps":[["close-combat-weapon-rogue-trader-entourage",1],["healing-serum",1],["laspistol",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":4,"splits":[{"rows":[1,1,1,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["imperial-navy-breachers","voidsmen-at-arms"],"groups":[]}},{"id":"sanctifiers","name":"Sanctifiers","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Grenades","Imperium","Retinue","Sanctifiers"],"factionKeywords":["Agents of the Imperium"],"owned":["Infantry","Grenades","Imperium","Retinue","Sanctifiers","Agents of the Imperium"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[9,null,100,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["cherub-agents-of-the-imperium","ministorum-sermon-agents-of-the-imperium","salvationist-medikit-agents-of-the-imperium","scouts","simulacrum-imperialis-agents-of-the-imperium","atttached-unit-agents-of-the-imperium","assigned-agents-agents-of-the-imperium"],"profiles":[{"name":"Miraculist","stats":{"M":"6\"","T":"3","SV":"6+","W":"1","LD":"7+","OC":"1","INV":"5+"},"notes":""},{"name":"Salvationist","stats":{"M":"6\"","T":"3","SV":"6+","W":"1","LD":"7+","OC":"1","INV":"5+"},"notes":""},{"name":"Death Cult Assassin","stats":{"M":"6\"","T":"3","SV":"6+","W":"1","LD":"7+","OC":"1","INV":"5+"},"notes":""},{"name":"Missionary","stats":{"M":"6\"","T":"3","SV":"6+","W":"1","LD":"7+","OC":"1","INV":"5+"},"notes":""},{"name":"Sanctifier","stats":{"M":"6\"","T":"3","SV":"6+","W":"1","LD":"7+","OC":"1","INV":"5+"},"notes":""}],"base":"25mm","weapons":[{"id":"burning-hands","name":"Burning hands","type":"melee","profiles":[{"name":"Burning hands","range":"Melee","a":"1","skill":"2+","s":"6","ap":"-2","d":"3","abilities":["Devastating Wounds"]}]},{"id":"close-combat-weapon","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"3+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"death-cult-blades","name":"Death Cult blades","type":"melee","profiles":[{"name":"Death Cult blades","range":"Melee","a":"4","skill":"2+","s":"4","ap":"-2","d":"1","abilities":["Precision"]}]},{"id":"holy-fire","name":"Holy fire","type":"ranged","profiles":[{"name":"Holy fire","range":"12\"","a":"D6","skill":"N/A","s":"6","ap":"-1","d":"2","abilities":["Ignores Cover","One Shot","Torrent"]}]},{"id":"meltagun","name":"Meltagun","type":"ranged","profiles":[{"name":"Meltagun","range":"12\"","a":"1","skill":"4+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2"]}]},{"id":"ministorum-flamer","name":"Ministorum flamer","type":"ranged","profiles":[{"name":"Ministorum flamer","range":"12\"","a":"D6","skill":"N/A","s":"5","ap":"0","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"ministorum-hand-flamer","name":"Ministorum hand flamer","type":"ranged","profiles":[{"name":"Ministorum hand flamer","range":"12\"","a":"D6","skill":"N/A","s":"4","ap":"0","d":"1","abilities":["Ignores Cover","Pistol","Torrent"]}]},{"id":"plasma-gun","name":"Plasma gun","type":"ranged","profiles":[{"name":"Standard","range":"24\"","a":"1","skill":"4+","s":"7","ap":"-2","d":"1","abilities":["Rapid Fire 1"]},{"name":"Supercharge","range":"24\"","a":"1","skill":"4+","s":"8","ap":"-3","d":"2","abilities":["Hazardous","Rapid Fire 1"]}]},{"id":"sanctifier-melee-weapon","name":"Sanctifier melee weapon","type":"melee","profiles":[{"name":"Sanctifier melee weapon","range":"Melee","a":"3","skill":"3+","s":"3","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"cherub-agents-of-the-imperium","name":"Cherub","label":"Cherub","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"ministorum-sermon-agents-of-the-imperium","name":"Ministorum Sermon","label":"Ministorum Sermon","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"salvationist-medikit-agents-of-the-imperium","name":"Salvationist Medikit","label":"Salvationist Medikit","kind":"unit","wargear":"salvationist-medikit","phases":["command"],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 6\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"simulacrum-imperialis-agents-of-the-imperium","name":"Simulacrum Imperialis","label":"Simulacrum Imperialis","kind":"unit","wargear":"simulacrum-imperialis","phases":["command"],"text":""},{"id":"atttached-unit-agents-of-the-imperium","name":"Atttached Unit","label":"Atttached Unit","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"assigned-agents-agents-of-the-imperium","name":"Assigned Agents","label":"Assigned Agents","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Missionary","min":2,"max":2,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Miraculist","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Salvationist","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Death Cult Assassin","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Sanctifier","min":4,"max":4,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"burning-hands":"Burning hands","close-combat-weapon":"Close combat weapon","death-cult-blades":"Death Cult blades","holy-fire":"Holy fire","meltagun":"Meltagun","ministorum-flamer":"Ministorum flamer","ministorum-hand-flamer":"Ministorum hand flamer","plasma-gun":"Plasma gun","sanctifier-melee-weapon":"Sanctifier melee weapon","salvationist-medikit":"Salvationist Medikit","simulacrum-imperialis":"Simulacrum imperialis"},"loadout":{"rows":[{"name":"Missionary","label":"Missionary","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["holy-fire",1],["plasma-gun",1],["sanctifier-melee-weapon",1]],[["meltagun",1],["sanctifier-melee-weapon",1]],[["ministorum-flamer",1],["sanctifier-melee-weapon",1]],[["plasma-gun",1],["sanctifier-melee-weapon",1]]]}],"alternate":[],"template":[],"bare":0,"caps":[["holy-fire",1],["meltagun",1],["ministorum-flamer",1],["plasma-gun",1]],"individual":false},{"name":"Miraculist","label":"Miraculist","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["burning-hands",1],["holy-fire",1]]]}],"alternate":[],"template":[],"bare":0,"caps":[["burning-hands",1],["holy-fire",1]],"individual":false},{"name":"Salvationist","label":"Salvationist","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1],["salvationist-medikit",1]]]}],"alternate":[],"template":[],"bare":0,"caps":[["close-combat-weapon",1],["salvationist-medikit",1]],"individual":false},{"name":"Death Cult Assassin","label":"Death Cult Assassin","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["death-cult-blades",1]]]}],"alternate":[],"template":[],"bare":0,"caps":[["death-cult-blades",1]],"individual":false},{"name":"Sanctifier","label":"Sanctifier","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1],["ministorum-hand-flamer",1],["simulacrum-imperialis",1]],[["close-combat-weapon",1],["ministorum-hand-flamer",2]],[["ministorum-hand-flamer",1],["sanctifier-melee-weapon",1]]]}],"alternate":[],"template":[],"bare":0,"caps":[["close-combat-weapon",2],["simulacrum-imperialis",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":9,"splits":[{"rows":[2,1,1,1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[3]]}],[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"sisters-of-battle-immolator","name":"Sisters of Battle Immolator","role":"dedicated-transport","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Smoke","Transport","Dedicated Transport","Imperium","Ordo Hereticus","Sisters of Battle Immolator","Frame"],"factionKeywords":["Agents of the Imperium"],"owned":["Vehicle","Smoke","Transport","Dedicated Transport","Imperium","Ordo Hereticus","Sisters of Battle Immolator","Frame","Agents of the Imperium"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,90,1,3],[1,null,100,4,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[["twin-multi-melta",15]],"abilityIds":["purge-and-cleanse-agents-of-the-imperium","deadly-demise","assigned-agents-agents-of-the-imperium"],"profiles":[{"name":"Sisters of Battle Immolator","stats":{"M":"12\"","T":"10","SV":"3+","W":"11","LD":"7+","OC":"2","INV":"6+"},"notes":""}],"base":"Hull","weapons":[{"id":"armoured-tracks","name":"Armoured tracks","type":"melee","profiles":[{"name":"Armoured tracks","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"heavy-bolter-sisters-of-battle-immolator","name":"Heavy bolter","type":"ranged","profiles":[{"name":"Heavy bolter","range":"36\"","a":"3","skill":"3+","s":"5","ap":"-1","d":"2","abilities":["Sustained Hits 1"]}]},{"id":"hunter-killer-missile-sisters-of-battle-immolator","name":"Hunter-killer missile","type":"ranged","profiles":[{"name":"Hunter-killer missile","range":"48\"","a":"1","skill":"2+","s":"14","ap":"-3","d":"D6","abilities":["One Shot"]}]},{"id":"immolation-flamers","name":"Immolation flamers","type":"ranged","profiles":[{"name":"Immolation flamers","range":"18\"","a":"2D6","skill":"N/A","s":"6","ap":"-1","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"twin-heavy-bolter","name":"Twin heavy bolter","type":"ranged","profiles":[{"name":"Twin heavy bolter","range":"36\"","a":"3","skill":"3+","s":"5","ap":"-1","d":"2","abilities":["Sustained Hits 2","Twin-linked"]}]},{"id":"twin-multi-melta","name":"Twin multi-melta","type":"ranged","profiles":[{"name":"Twin multi-melta","range":"18\"","a":"2","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2","Twin-linked"]}]}],"abilities":[{"id":"purge-and-cleanse-agents-of-the-imperium","name":"Purge and Cleanse","label":"Purge and Cleanse","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"assigned-agents-agents-of-the-imperium","name":"Assigned Agents","label":"Assigned Agents","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":{"capacity":6,"excluded":[]},"rows":[{"name":"Sisters of Battle Immolator","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-tracks":"Armoured tracks","heavy-bolter-sisters-of-battle-immolator":"Heavy bolter","hunter-killer-missile-sisters-of-battle-immolator":"Hunter-killer missile","immolation-flamers":"Immolation flamers","twin-heavy-bolter":"Twin heavy bolter","twin-multi-melta":"Twin multi-melta"},"loadout":{"rows":[{"name":"Sisters of Battle Immolator","label":"Sisters of Battle Immolator","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["hunter-killer-missile-sisters-of-battle-immolator",1]]]},{"picks":1,"repeats":false,"choices":[[["armoured-tracks",1],["heavy-bolter-sisters-of-battle-immolator",1]]]},{"picks":1,"repeats":false,"choices":[[["immolation-flamers",1]],[["twin-heavy-bolter",1]],[["twin-multi-melta",1]]]}],"alternate":[],"template":[["armoured-tracks",1],["heavy-bolter-sisters-of-battle-immolator",1],["immolation-flamers",1]],"bare":0,"caps":[["armoured-tracks",1],["heavy-bolter-sisters-of-battle-immolator",1],["hunter-killer-missile-sisters-of-battle-immolator",1],["immolation-flamers",1],["twin-heavy-bolter",1],["twin-multi-melta",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"sisters-of-battle-squad","name":"Sisters of Battle Squad","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Grenades","Imperium","Ordo Hereticus","Requisitioned","Sisters of Battle Squad"],"factionKeywords":["Agents of the Imperium"],"owned":["Infantry","Grenades","Imperium","Ordo Hereticus","Requisitioned","Sisters of Battle Squad","Agents of the Imperium"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[10,null,100,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["defenders-of-the-faith-agents-of-the-imperium","incensor-cherub-agents-of-the-imperium","simulacrum-imperialis-agents-of-the-imperium","assigned-agents-agents-of-the-imperium"],"profiles":[{"name":"Battle Sister","stats":{"M":"6\"","T":"3","SV":"3+","W":"1","LD":"7+","OC":"2","INV":"6+"},"notes":""}],"base":"32mm","weapons":[{"id":"artificer-crafted-storm-bolter","name":"Artificer-crafted storm bolter","type":"ranged","profiles":[{"name":"Artificer-crafted storm bolter","range":"24\"","a":"2","skill":"3+","s":"4","ap":"0","d":"2","abilities":["Rapid Fire 2"]}]},{"id":"bolt-pistol","name":"Bolt pistol","type":"ranged","profiles":[{"name":"Bolt pistol","range":"12\"","a":"1","skill":"3+","s":"4","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"boltgun-sisters-of-battle-squad","name":"Boltgun","type":"ranged","profiles":[{"name":"Boltgun","range":"24\"","a":"1","skill":"3+","s":"4","ap":"0","d":"1","abilities":["Rapid Fire 1"]}]},{"id":"chainsword-sisters-of-battle-squad","name":"Chainsword","type":"melee","profiles":[{"name":"Chainsword","range":"Melee","a":"3","skill":"4+","s":"3","ap":"-1","d":"1","abilities":[]}]},{"id":"close-combat-weapon-sisters-of-battle-squad","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"1","skill":"4+","s":"3","ap":"-1","d":"1","abilities":[]}]},{"id":"combi-weapon-sisters-of-battle-squad","name":"Combi-weapon","type":"ranged","profiles":[{"name":"Combi-weapon","range":"24\"","a":"1","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Anti-Infantry 4+","Devastating Wounds","Rapid Fire 1"]}]},{"id":"condemnor-boltgun","name":"Condemnor boltgun","type":"ranged","profiles":[{"name":"Condemnor boltgun","range":"24\"","a":"1","skill":"3+","s":"4","ap":"0","d":"1","abilities":["Anti-Psyker 2+","Devastating Wounds","Precision","Rapid Fire 1"]}]},{"id":"heavy-bolter-sisters-of-battle-squad","name":"Heavy bolter","type":"ranged","profiles":[{"name":"Heavy bolter","range":"36\"","a":"3","skill":"4+","s":"5","ap":"-1","d":"2","abilities":["Heavy","Sustained Hits 1"]}]},{"id":"inferno-pistol","name":"Inferno pistol","type":"ranged","profiles":[{"name":"Inferno pistol","range":"6\"","a":"1","skill":"3+","s":"8","ap":"-4","d":"D3","abilities":["Melta 2","Pistol"]}]},{"id":"meltagun-sisters-of-battle-squad","name":"Meltagun","type":"ranged","profiles":[{"name":"Meltagun","range":"12\"","a":"1","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2"]}]},{"id":"ministorum-flamer","name":"Ministorum flamer","type":"ranged","profiles":[{"name":"Ministorum flamer","range":"12\"","a":"D6","skill":"N/A","s":"5","ap":"0","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"ministorum-hand-flamer","name":"Ministorum hand flamer","type":"ranged","profiles":[{"name":"Ministorum hand flamer","range":"12\"","a":"D6","skill":"N/A","s":"4","ap":"0","d":"1","abilities":["Ignores Cover","Pistol","Torrent"]}]},{"id":"ministorum-heavy-flamer","name":"Ministorum heavy flamer","type":"ranged","profiles":[{"name":"Ministorum heavy flamer","range":"12\"","a":"D6","skill":"N/A","s":"6","ap":"-1","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"multi-melta","name":"Multi-melta","type":"ranged","profiles":[{"name":"Multi-melta","range":"18\"","a":"2","skill":"4+","s":"9","ap":"-4","d":"D6","abilities":["Heavy","Melta 2"]}]},{"id":"plasma-pistol-sisters-of-battle-squad","name":"Plasma pistol","type":"ranged","profiles":[{"name":"Standard","range":"12\"","a":"1","skill":"3+","s":"7","ap":"-2","d":"1","abilities":["Pistol"]},{"name":"Supercharge","range":"12\"","a":"1","skill":"3+","s":"8","ap":"-3","d":"2","abilities":["Hazardous","Pistol"]}]},{"id":"power-weapon-sisters-of-battle-squad","name":"Power weapon","type":"melee","profiles":[{"name":"Power weapon","range":"Melee","a":"2","skill":"4+","s":"4","ap":"-2","d":"1","abilities":[]}]}],"abilities":[{"id":"defenders-of-the-faith-agents-of-the-imperium","name":"Defenders of the Faith","label":"Defenders of the Faith","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"incensor-cherub-agents-of-the-imperium","name":"Incensor Cherub","label":"Incensor Cherub","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"simulacrum-imperialis-agents-of-the-imperium","name":"Simulacrum Imperialis","label":"Simulacrum Imperialis","kind":"unit","wargear":"simulacrum-imperialis","phases":["command"],"text":""},{"id":"assigned-agents-agents-of-the-imperium","name":"Assigned Agents","label":"Assigned Agents","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Sister Superior","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Battle Sister","min":9,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"artificer-crafted-storm-bolter":"Artificer-crafted storm bolter","bolt-pistol":"Bolt pistol","boltgun-sisters-of-battle-squad":"Boltgun","chainsword-sisters-of-battle-squad":"Chainsword","close-combat-weapon-sisters-of-battle-squad":"Close combat weapon","combi-weapon-sisters-of-battle-squad":"Combi-weapon","condemnor-boltgun":"Condemnor boltgun","heavy-bolter-sisters-of-battle-squad":"Heavy bolter","inferno-pistol":"Inferno pistol","meltagun-sisters-of-battle-squad":"Meltagun","ministorum-flamer":"Ministorum flamer","ministorum-hand-flamer":"Ministorum hand flamer","ministorum-heavy-flamer":"Ministorum heavy flamer","multi-melta":"Multi-melta","plasma-pistol-sisters-of-battle-squad":"Plasma pistol","power-weapon-sisters-of-battle-squad":"Power weapon","simulacrum-imperialis":"Simulacrum imperialis"},"loadout":{"rows":[{"name":"Sister Superior","label":"Sister Superior","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["chainsword-sisters-of-battle-squad",1]],[["power-weapon-sisters-of-battle-squad",1]]]},{"picks":1,"repeats":false,"choices":[[["bolt-pistol",1],["boltgun-sisters-of-battle-squad",1]],[["bolt-pistol",1],["combi-weapon-sisters-of-battle-squad",1]],[["bolt-pistol",1],["condemnor-boltgun",1]],[["bolt-pistol",1],["inferno-pistol",1]],[["bolt-pistol",1],["ministorum-hand-flamer",1]],[["bolt-pistol",1],["plasma-pistol-sisters-of-battle-squad",1]],[["bolt-pistol",2]]]},{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-sisters-of-battle-squad",1]]]}],"alternate":[],"template":[["bolt-pistol",1],["boltgun-sisters-of-battle-squad",1],["close-combat-weapon-sisters-of-battle-squad",1]],"bare":0,"caps":[["bolt-pistol",2],["boltgun-sisters-of-battle-squad",1],["chainsword-sisters-of-battle-squad",1],["close-combat-weapon-sisters-of-battle-squad",1],["combi-weapon-sisters-of-battle-squad",1],["condemnor-boltgun",1],["inferno-pistol",1],["ministorum-hand-flamer",1],["plasma-pistol-sisters-of-battle-squad",1],["power-weapon-sisters-of-battle-squad",1]],"individual":false},{"name":"Battle Sister","label":"Battle Sister","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["artificer-crafted-storm-bolter",1]],[["boltgun-sisters-of-battle-squad",1],["simulacrum-imperialis",1]],[["boltgun-sisters-of-battle-squad",1]],[["heavy-bolter-sisters-of-battle-squad",1]],[["meltagun-sisters-of-battle-squad",1]],[["ministorum-flamer",1]],[["ministorum-heavy-flamer",1]],[["multi-melta",1]]]},{"picks":1,"repeats":false,"choices":[[["bolt-pistol",1],["close-combat-weapon-sisters-of-battle-squad",1]]]}],"alternate":[],"template":[["bolt-pistol",1],["boltgun-sisters-of-battle-squad",1],["close-combat-weapon-sisters-of-battle-squad",1]],"bare":0,"caps":[["artificer-crafted-storm-bolter",2],["heavy-bolter-sisters-of-battle-squad",1],["meltagun-sisters-of-battle-squad",2],["ministorum-flamer",2],["ministorum-heavy-flamer",1],["multi-melta",1],["simulacrum-imperialis",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Battle Sister","points":[[0,1,null]],"choices":[[["artificer-crafted-storm-bolter",1],["heavy-bolter-sisters-of-battle-squad",1]],[["artificer-crafted-storm-bolter",1],["meltagun-sisters-of-battle-squad",1]],[["artificer-crafted-storm-bolter",1],["ministorum-flamer",1]],[["artificer-crafted-storm-bolter",1],["ministorum-heavy-flamer",1]],[["artificer-crafted-storm-bolter",1],["multi-melta",1]],[["artificer-crafted-storm-bolter",1]],[["artificer-crafted-storm-bolter",2]],[["heavy-bolter-sisters-of-battle-squad",1],["meltagun-sisters-of-battle-squad",1]],[["heavy-bolter-sisters-of-battle-squad",1],["ministorum-flamer",1]],[["heavy-bolter-sisters-of-battle-squad",1]],[["meltagun-sisters-of-battle-squad",1],["ministorum-flamer",1]],[["meltagun-sisters-of-battle-squad",1],["ministorum-heavy-flamer",1]],[["meltagun-sisters-of-battle-squad",1],["multi-melta",1]],[["meltagun-sisters-of-battle-squad",1]],[["meltagun-sisters-of-battle-squad",2]],[["ministorum-flamer",1],["ministorum-heavy-flamer",1]],[["ministorum-flamer",1],["multi-melta",1]],[["ministorum-flamer",1]],[["ministorum-flamer",2]],[["ministorum-heavy-flamer",1]],[["multi-melta",1]]]},{"row":"Battle Sister","points":[[0,1,null]],"choices":[[["boltgun-sisters-of-battle-squad",1],["simulacrum-imperialis",1]]]}],"uniform":[]},"sizes":[{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0]]}],[{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"subductor-squad","name":"Subductor Squad","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Grenades","Imperium","Retinue","Adeptus Arbites","Subductor Squad"],"factionKeywords":["Agents of the Imperium"],"owned":["Infantry","Grenades","Imperium","Retinue","Adeptus Arbites","Subductor Squad","Agents of the Imperium"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[11,null,85,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["dedication-to-duty-agents-of-the-imperium","nuncio-acquila-agents-of-the-imperium","assigned-agents-agents-of-the-imperium"],"profiles":[{"name":"Cyber-mastiff","stats":{"M":"6\"","T":"3","SV":"3+","W":"1","LD":"7+","OC":"1","INV":"4+"},"notes":""}],"base":"28.5mm","weapons":[{"id":"arbites-shotpistol","name":"Arbites shotpistol","type":"ranged","profiles":[{"name":"Arbites shotpistol","range":"12\"","a":"1","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"mechanical-bite","name":"Mechanical bite","type":"melee","profiles":[{"name":"Mechanical bite","range":"Melee","a":"3","skill":"4+","s":"4","ap":"0","d":"1","abilities":[]}]},{"id":"shock-maul","name":"Shock maul","type":"melee","profiles":[{"name":"Shock maul","range":"Melee","a":"2","skill":"4+","s":"4","ap":"-1","d":"1","abilities":[]}]}],"abilities":[{"id":"dedication-to-duty-agents-of-the-imperium","name":"Dedication to Duty","label":"Dedication to Duty","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"nuncio-acquila-agents-of-the-imperium","name":"Nuncio-acquila","label":"Nuncio-acquila","kind":"unit","wargear":"nuncio-acquila","phases":["command"],"text":""},{"id":"assigned-agents-agents-of-the-imperium","name":"Assigned Agents","label":"Assigned Agents","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Proctor-Subductor","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Subductor","min":9,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Cyber-mastiff","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"arbites-shotpistol":"Arbites shotpistol","mechanical-bite":"Mechanical bite","shock-maul":"Shock maul","nuncio-acquila":"Nuncio-acquila"},"loadout":{"rows":[{"name":"Proctor-Subductor","label":"Proctor-Subductor","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["nuncio-acquila",1]]]},{"picks":1,"repeats":false,"choices":[[["arbites-shotpistol",1],["shock-maul",1]]]}],"alternate":[],"template":[["arbites-shotpistol",1],["shock-maul",1]],"bare":0,"caps":[["arbites-shotpistol",1],["nuncio-acquila",1],["shock-maul",1]],"individual":false},{"name":"Subductor","label":"Subductor","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["arbites-shotpistol",1],["shock-maul",1]]]}],"alternate":[],"template":[["arbites-shotpistol",1],["shock-maul",1]],"bare":0,"caps":[],"individual":false},{"name":"Cyber-mastiff","label":"Cyber-mastiff","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["mechanical-bite",1]]]}],"alternate":[],"template":[["mechanical-bite",1]],"bare":0,"caps":[["mechanical-bite",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":11,"splits":[{"rows":[1,9,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"vigilant-squad","name":"Vigilant Squad","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Battleline","Grenades","Imperium","Retinue","Adeptus Arbites","Vigilant Squad"],"factionKeywords":["Agents of the Imperium"],"owned":["Infantry","Battleline","Grenades","Imperium","Retinue","Adeptus Arbites","Vigilant Squad","Agents of the Imperium"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[11,null,85,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["merciless-judgement-agents-of-the-imperium","nuncio-acquila-agents-of-the-imperium","assigned-agents-agents-of-the-imperium"],"profiles":[{"name":"Cyber-mastiff","stats":{"M":"6\"","T":"3","SV":"4+","W":"1","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"28.5mm","weapons":[{"id":"arbites-combat-shotgun","name":"Arbites combat shotgun","type":"ranged","profiles":[{"name":"Arbites combat shotgun","range":"18\"","a":"2","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Assault"]}]},{"id":"arbites-grenade-launcher","name":"Arbites grenade launcher","type":"ranged","profiles":[{"name":"Krak","range":"24\"","a":"1","skill":"4+","s":"9","ap":"-2","d":"D3","abilities":[]},{"name":"Frag","range":"24\"","a":"D3","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Blast"]}]},{"id":"arbites-shotpistol","name":"Arbites shotpistol","type":"ranged","profiles":[{"name":"Arbites shotpistol","range":"12\"","a":"1","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"close-combat-weapon-vigilant-squad","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"4+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"executioner-shotgun","name":"Executioner shotgun","type":"ranged","profiles":[{"name":"Executioner shotgun","range":"24\"","a":"1","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Ignores Cover","Precision"]}]},{"id":"heavy-stubber","name":"Heavy stubber","type":"ranged","profiles":[{"name":"Heavy stubber","range":"36\"","a":"3","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Rapid Fire 3"]}]},{"id":"mechanical-bite","name":"Mechanical bite","type":"melee","profiles":[{"name":"Mechanical bite","range":"Melee","a":"3","skill":"4+","s":"4","ap":"0","d":"1","abilities":[]}]},{"id":"webber","name":"Webber","type":"ranged","profiles":[{"name":"Webber","range":"12\"","a":"D6","skill":"N/A","s":"2","ap":"0","d":"1","abilities":["Assault","Devastating Wounds","Torrent"]}]}],"abilities":[{"id":"merciless-judgement-agents-of-the-imperium","name":"Merciless Judgement","label":"Merciless Judgement","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"nuncio-acquila-agents-of-the-imperium","name":"Nuncio-acquila","label":"Nuncio-acquila","kind":"unit","wargear":"nuncio-acquila","phases":["command"],"text":""},{"id":"assigned-agents-agents-of-the-imperium","name":"Assigned Agents","label":"Assigned Agents","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Proctor-Vigilant","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Vigilant","min":9,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Cyber-mastiff","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"arbites-combat-shotgun":"Arbites combat shotgun","arbites-grenade-launcher":"Arbites grenade launcher","arbites-shotpistol":"Arbites shotpistol","close-combat-weapon-vigilant-squad":"Close combat weapon","executioner-shotgun":"Executioner shotgun","heavy-stubber":"Heavy stubber","mechanical-bite":"Mechanical bite","webber":"Webber","nuncio-acquila":"Nuncio-acquila"},"loadout":{"rows":[{"name":"Proctor-Vigilant","label":"Proctor-Vigilant","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["nuncio-acquila",1]]]},{"picks":1,"repeats":false,"choices":[[["arbites-combat-shotgun",1],["arbites-shotpistol",1],["close-combat-weapon-vigilant-squad",1]]]}],"alternate":[],"template":[["arbites-combat-shotgun",1],["arbites-shotpistol",1],["close-combat-weapon-vigilant-squad",1]],"bare":0,"caps":[["arbites-combat-shotgun",1],["arbites-shotpistol",1],["close-combat-weapon-vigilant-squad",1],["nuncio-acquila",1]],"individual":false},{"name":"Vigilant","label":"Vigilant","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["arbites-combat-shotgun",1]],[["arbites-grenade-launcher",1]],[["executioner-shotgun",1]],[["heavy-stubber",1]],[["webber",1]]]},{"picks":1,"repeats":false,"choices":[[["arbites-shotpistol",1],["close-combat-weapon-vigilant-squad",1]]]}],"alternate":[],"template":[["arbites-combat-shotgun",1],["arbites-shotpistol",1],["close-combat-weapon-vigilant-squad",1]],"bare":0,"caps":[["arbites-grenade-launcher",1],["executioner-shotgun",1],["heavy-stubber",1],["webber",1]],"individual":false},{"name":"Cyber-mastiff","label":"Cyber-mastiff","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["mechanical-bite",1]]]}],"alternate":[],"template":[["mechanical-bite",1]],"bare":0,"caps":[["mechanical-bite",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Vigilant","points":[[0,2,null]],"choices":[[["arbites-grenade-launcher",1]],[["executioner-shotgun",1]],[["heavy-stubber",1]],[["webber",1]]]}],"uniform":[]},"sizes":[{"models":11,"splits":[{"rows":[1,9,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"vindicare-assassin","name":"Vindicare Assassin","role":"epic-hero","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Smoke","Imperium","Officio Assassinorum","Vindicare Assassin"],"factionKeywords":["Agents of the Imperium"],"owned":["Infantry","Character","Epic Hero","Smoke","Imperium","Officio Assassinorum","Vindicare Assassin","Agents of the Imperium"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,110,null,null]],"detachmentPoints":[["veiled-blade-elimination-force",1,null,130,null,null]],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["dead-shot-agents-of-the-imperium","shieldbreaker-agents-of-the-imperium","stealth","infiltrators","lone-operative","shadow-assignment-agents-of-the-imperium","assigned-agents-agents-of-the-imperium"],"profiles":[{"name":"Vindicare Assassin","stats":{"M":"7\"","T":"4","SV":"6+","W":"4","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"32mm","weapons":[{"id":"exitus-pistol","name":"Exitus pistol","type":"ranged","profiles":[{"name":"Exitus pistol","range":"12\"","a":"3","skill":"2+","s":"6","ap":"-2","d":"3","abilities":["Devastating Wounds","Ignores Cover","Pistol","Precision"]}]},{"id":"exitus-rifle","name":"Exitus rifle","type":"ranged","profiles":[{"name":"Exitus rifle","range":"48\"","a":"1","skill":"2+","s":"8","ap":"-3","d":"D3+3","abilities":["Devastating Wounds","Heavy","Ignores Cover","Precision"]}]},{"id":"vindicare-combat-knife","name":"Vindicare combat knife","type":"melee","profiles":[{"name":"Vindicare combat knife","range":"Melee","a":"4","skill":"2+","s":"4","ap":"-1","d":"1","abilities":[]}]}],"abilities":[{"id":"dead-shot-agents-of-the-imperium","name":"Dead\u2010shot","label":"Dead\u2010shot","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"shieldbreaker-agents-of-the-imperium","name":"Shieldbreaker","label":"Shieldbreaker","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"infiltrators","name":"Infiltrators","label":"Infiltrators","kind":"core","wargear":null,"phases":[],"text":""},{"id":"lone-operative","name":"Lone Operative","label":"Lone Operative","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"shadow-assignment-agents-of-the-imperium","name":"Shadow Assignment","label":"Shadow Assignment","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"assigned-agents-agents-of-the-imperium","name":"Assigned Agents","label":"Assigned Agents","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Vindicare Assassin","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":true,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"exitus-pistol":"Exitus pistol","exitus-rifle":"Exitus rifle","vindicare-combat-knife":"Vindicare combat knife"},"loadout":{"rows":[{"name":"Vindicare Assassin","label":"Vindicare Assassin","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["exitus-pistol",1],["exitus-rifle",1],["vindicare-combat-knife",1]]]}],"alternate":[],"template":[["exitus-pistol",1],["exitus-rifle",1],["vindicare-combat-knife",1]],"bare":0,"caps":[["exitus-pistol",1],["exitus-rifle",1],["vindicare-combat-knife",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"voidsmen-at-arms","name":"Voidsmen-at-Arms","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Grenades","Imperium","Voidfarers","Retinue","Voidsmen-At-Arms"],"factionKeywords":["Agents of the Imperium"],"owned":["Infantry","Grenades","Imperium","Voidfarers","Retinue","Voidsmen-At-Arms","Agents of the Imperium","Voidsmen-at-Arms"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[6,null,50,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["masters-of-close-confines-agents-of-the-imperium","navy-bodyguard-agents-of-the-imperium","assigned-agents-agents-of-the-imperium"],"profiles":[{"name":"Canid","stats":{"M":"6\"","T":"3","SV":"4+","W":"1","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"25mm","weapons":[{"id":"artificer-shotgun","name":"Artificer shotgun","type":"ranged","profiles":[{"name":"Artificer shotgun","range":"12\"","a":"2","skill":"4+","s":"4","ap":"0","d":"2","abilities":["Assault"]}]},{"id":"close-combat-weapon-voidsmen-at-arms","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"1","skill":"4+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"lasgun","name":"Lasgun","type":"ranged","profiles":[{"name":"Lasgun","range":"24\"","a":"1","skill":"4+","s":"3","ap":"0","d":"1","abilities":["Rapid Fire 1"]}]},{"id":"laspistol","name":"Laspistol","type":"ranged","profiles":[{"name":"Laspistol","range":"12\"","a":"1","skill":"4+","s":"3","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"vicious-bite","name":"Vicious bite","type":"melee","profiles":[{"name":"Vicious bite","range":"Melee","a":"3","skill":"4+","s":"4","ap":"0","d":"1","abilities":[]}]},{"id":"voidsman-rotor-cannon","name":"Voidsman rotor cannon","type":"ranged","profiles":[{"name":"Voidsman rotor cannon","range":"24\"","a":"6","skill":"5+","s":"6","ap":"0","d":"1","abilities":["Heavy","Sustained Hits 1"]}]}],"abilities":[{"id":"masters-of-close-confines-agents-of-the-imperium","name":"Masters of Close Confines","label":"Masters of Close Confines","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"navy-bodyguard-agents-of-the-imperium","name":"Navy Bodyguard","label":"Navy Bodyguard","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"assigned-agents-agents-of-the-imperium","name":"Assigned Agents","label":"Assigned Agents","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Voidmaster","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Voidsman","min":4,"max":4,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Canid","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"artificer-shotgun":"Artificer shotgun","close-combat-weapon-voidsmen-at-arms":"Close combat weapon","lasgun":"Lasgun","laspistol":"Laspistol","vicious-bite":"Vicious bite","voidsman-rotor-cannon":"Voidsman rotor cannon"},"loadout":{"rows":[{"name":"Voidmaster","label":"Voidmaster","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["artificer-shotgun",1],["close-combat-weapon-voidsmen-at-arms",1],["laspistol",1]]]}],"alternate":[],"template":[["artificer-shotgun",1],["close-combat-weapon-voidsmen-at-arms",1],["laspistol",1]],"bare":0,"caps":[["artificer-shotgun",1],["close-combat-weapon-voidsmen-at-arms",1],["laspistol",1]],"individual":false},{"name":"Voidsman","label":"Voidsman","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-voidsmen-at-arms",1],["lasgun",1],["laspistol",1]],[["close-combat-weapon-voidsmen-at-arms",1],["laspistol",1],["voidsman-rotor-cannon",1]]]}],"alternate":[],"template":[["close-combat-weapon-voidsmen-at-arms",1],["lasgun",1],["laspistol",1]],"bare":0,"caps":[],"individual":false},{"name":"Canid","label":"Canid","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["vicious-bite",1]]]}],"alternate":[],"template":[["vicious-bite",1]],"bare":0,"caps":[["vicious-bite",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":6,"splits":[{"rows":[1,4,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"watch-captain-artemis","name":"Watch Captain Artemis","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Imperium","Ordo Xenos","Watch Captain Artemis","Captain","Explosives"],"factionKeywords":["Agents of the Imperium"],"owned":["Infantry","Character","Epic Hero","Imperium","Ordo Xenos","Watch Captain Artemis","Captain","Explosives","Agents of the Imperium"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,75,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["feel-no-pain","leader","tactical-instinct-agents-of-the-imperium","unstoppable-champion-agents-of-the-imperium"],"profiles":[{"name":"Watch Captain Artemis","stats":{"M":"6\"","T":"5","SV":"3+","W":"4","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"32mm","weapons":[{"id":"hellfire-extremis","name":"Hellfire Extremis","type":"ranged","profiles":[{"name":"Hellfire Extremis","range":"12\"","a":"3","skill":"N/A","s":"4","ap":"-1","d":"1","abilities":["Anti-Infantry 4+","Devastating Wounds","Ignores Cover","Torrent"]}]},{"id":"master-crafted-power-weapon","name":"Master-crafted power weapon","type":"melee","profiles":[{"name":"Master-crafted Power Weapon","range":"Melee","a":"6","skill":"2+","s":"6","ap":"-2","d":"2","abilities":[]}]}],"abilities":[{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 6+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"tactical-instinct-agents-of-the-imperium","name":"Tactical Instinct","label":"Tactical Instinct","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"unstoppable-champion-agents-of-the-imperium","name":"Unstoppable Champion","label":"Unstoppable Champion","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""}],"transport":null,"rows":[{"name":"Watch Captain Artemis","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"hellfire-extremis":"Hellfire Extremis","master-crafted-power-weapon":"Master-crafted power weapon"},"loadout":{"rows":[{"name":"Watch Captain Artemis","label":"Watch Captain Artemis","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["hellfire-extremis",1],["master-crafted-power-weapon",1]]]}],"alternate":[],"template":[["hellfire-extremis",1],["master-crafted-power-weapon",1]],"bare":0,"caps":[["hellfire-extremis",1],["master-crafted-power-weapon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["aquila-kill-team","deathwatch-kill-team"],"groups":[]}},{"id":"watch-master","name":"Watch Master","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Imperium","Ordo Xenos","Watch Master","Explosives"],"factionKeywords":["Agents of the Imperium"],"owned":["Infantry","Character","Imperium","Ordo Xenos","Watch Master","Explosives","Agents of the Imperium"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,105,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["leader","strategic-acumen-agents-of-the-imperium","watch-master-agents-of-the-imperium","purgatus-quarry-agents-of-the-imperium"],"profiles":[{"name":"Watch Master","stats":{"M":"6\"","T":"5","SV":"2+","W":"5","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"32mm","weapons":[{"id":"vigil-spear","name":"Vigil spear","type":"ranged","profiles":[{"name":"Vigil Spear","range":"24\"","a":"2","skill":"2+","s":"5","ap":"-1","d":"2","abilities":[]},{"name":"Vigil Spear","range":"Melee","a":"6","skill":"2+","s":"6","ap":"-2","d":"2","abilities":["Lance"]}]}],"abilities":[{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"strategic-acumen-agents-of-the-imperium","name":"Strategic Acumen","label":"Strategic Acumen","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"watch-master-agents-of-the-imperium","name":"Watch Master","label":"Watch Master","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"purgatus-quarry-agents-of-the-imperium","name":"Purgatus Quarry","label":"Purgatus Quarry","kind":"unit","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Watch Master","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"vigil-spear":"Vigil spear"},"loadout":{"rows":[{"name":"Watch Master","label":"Watch Master","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["vigil-spear",1]]]}],"alternate":[],"template":[["vigil-spear",1]],"bare":0,"caps":[["vigil-spear",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["aquila-kill-team","deathwatch-kill-team"],"groups":[]}}],"detachments":[{"id":"imperialis-fleet","name":"Imperialis Fleet","dp":2,"forceDispositions":["Reconnaissance"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"at-all-costs-agents-of-the-imperium","name":"At All Costs","text":"","phases":["command","shooting","fight"]}],"enhancements":[{"id":"digital-weapons-imperialis-fleet-agents-of-the-imperium","name":"Digital Weapons","cost":10,"detachmentId":"imperialis-fleet","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Agents of the Imperium"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"clandestine-operation-imperialis-fleet-agents-of-the-imperium","name":"Clandestine Operation","cost":15,"detachmentId":"imperialis-fleet","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Agents of the Imperium"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"fleetmaster-imperialis-fleet-agents-of-the-imperium","name":"Fleetmaster","cost":20,"detachmentId":"imperialis-fleet","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Voidfarers"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"combat-landers-imperialis-fleet-agents-of-the-imperium","name":"Combat Landers","cost":10,"detachmentId":"imperialis-fleet","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Voidfarers"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"violent-acquisition-imperialis-fleet-agents-of-the-imperium","name":"VIOLENT ACQUISITION","cp":2,"type":"strategic-ploy","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Agents of the Imperium"],"text":""},{"id":"masters-of-the-void-imperialis-fleet-agents-of-the-imperium","name":"MASTERS OF THE VOID","cp":1,"type":"epic-deed","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Character","Voidfarers"],"text":""},{"id":"close-quarters-barrage-imperialis-fleet-agents-of-the-imperium","name":"CLOSE-QUARTERS BARRAGE","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Voidfarers"],"text":""},{"id":"emperors-will-imperialis-fleet-agents-of-the-imperium","name":"EMPEROR\u2019S WILL","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Agents of the Imperium"],"text":""},{"id":"displacer-field-imperialis-fleet-agents-of-the-imperium","name":"DISPLACER FIELD","cp":1,"type":"wargear","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Agents of the Imperium","Character"],"text":""},{"id":"selfless-bodyguard-imperialis-fleet-agents-of-the-imperium","name":"SELFLESS BODYGUARD","cp":1,"type":"epic-deed","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"ordo-hereticus-purgation-force","name":"Ordo Hereticus, Purgation Force","dp":2,"forceDispositions":["Take and Hold"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"root-out-heresy-agents-of-the-imperium","name":"Root out Heresy","text":"","phases":["shooting","fight"]}],"enhancements":[{"id":"liber-heresius-ordo-hereticus-purgation-force-agents-of-the-imperium","name":"Liber Heresius","cost":10,"detachmentId":"ordo-hereticus-purgation-force","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Inquisitor"],["Ministorum Priest"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"no-escape-aura-ordo-hereticus-purgation-force-agents-of-the-imperium","name":"No Escape (Aura)","cost":25,"detachmentId":"ordo-hereticus-purgation-force","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Inquisitor"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"witch-hunter-ordo-hereticus-purgation-force-agents-of-the-imperium","name":"Witch Hunter","cost":15,"detachmentId":"ordo-hereticus-purgation-force","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Inquisitor"],["Ministorum Priest"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"ignis-judicium-ordo-hereticus-purgation-force-agents-of-the-imperium","name":"Ignis Judicium","cost":10,"detachmentId":"ordo-hereticus-purgation-force","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Inquisitor"],["Ministorum Priest"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"stun-grenades-ordo-hereticus-purgation-force-agents-of-the-imperium","name":"STUN GRENADES","cp":1,"type":"wargear","phases":["movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"dispense-justice-ordo-hereticus-purgation-force-agents-of-the-imperium","name":"DISPENSE JUSTICE","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"inviolate-jurisdiction-ordo-hereticus-purgation-force-agents-of-the-imperium","name":"INVIOLATE JURISDICTION","cp":1,"type":"strategic-ploy","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"execution-order-ordo-hereticus-purgation-force-agents-of-the-imperium","name":"EXECUTION ORDER","cp":2,"type":"epic-deed","phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"line-of-fire-ordo-hereticus-purgation-force-agents-of-the-imperium","name":"LINE OF FIRE","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"exact-punishment-ordo-hereticus-purgation-force-agents-of-the-imperium","name":"EXACT PUNISHMENT","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"ordo-malleus-daemon-hunters","name":"Ordo Malleus, Daemon Hunters","dp":2,"forceDispositions":["Priority Assets"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"destroy-the-daemonic-agents-of-the-imperium","name":"Destroy the Daemonic","text":"","phases":["shooting","fight"]}],"enhancements":[{"id":"formidable-resolve-ordo-malleus-daemon-hunters-agents-of-the-imperium","name":"Formidable Resolve","cost":5,"detachmentId":"ordo-malleus-daemon-hunters","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Inquisitor"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"daemon-slayer-ordo-malleus-daemon-hunters-agents-of-the-imperium","name":"Daemon Slayer","cost":10,"detachmentId":"ordo-malleus-daemon-hunters","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Inquisitor"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"grimoire-of-true-names-aura-ordo-malleus-daemon-hunters-agents-of-the-imperium","name":"Grimoire of True Names (Aura)","cost":10,"detachmentId":"ordo-malleus-daemon-hunters","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Inquisitor"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"gift-of-the-prescient-ordo-malleus-daemon-hunters-agents-of-the-imperium","name":"Gift of the Prescient","cost":20,"detachmentId":"ordo-malleus-daemon-hunters","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Inquisitor"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"ritual-of-warding-ordo-malleus-daemon-hunters-agents-of-the-imperium","name":"RITUAL OF WARDING","cp":1,"type":"strategic-ploy","phases":["command"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"rites-of-exorcism-ordo-malleus-daemon-hunters-agents-of-the-imperium","name":"RITES OF EXORCISM","cp":1,"type":"strategic-ploy","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"steel-heart-ordo-malleus-daemon-hunters-agents-of-the-imperium","name":"STEEL HEART","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Grey Knights Terminator Squad"],"text":""},{"id":"truesilver-armour-ordo-malleus-daemon-hunters-agents-of-the-imperium","name":"TRUESILVER ARMOUR","cp":1,"type":"wargear","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Grey Knights Terminator Squad"],"text":""},{"id":"hexagrammic-wards-ordo-malleus-daemon-hunters-agents-of-the-imperium","name":"HEXAGRAMMIC WARDS","cp":1,"type":"wargear","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Ordo Malleus"],"text":""},{"id":"psybolt-ammunition-ordo-malleus-daemon-hunters-agents-of-the-imperium","name":"PSYBOLT AMMUNITION","cp":1,"type":"wargear","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Grey Knights Terminator Squad"],"text":""}]},{"id":"ordo-xenos-alien-hunters","name":"Ordo Xenos, Alien Hunters","dp":2,"forceDispositions":["Purge the Foe"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"deathwatch-mission-tactics-agents-of-the-imperium","name":"Deathwatch Mission Tactics","text":"","phases":["command","shooting","fight"]}],"enhancements":[{"id":"universal-anathema-ordo-xenos-alien-hunters-agents-of-the-imperium","name":"Universal Anathema","cost":10,"detachmentId":"ordo-xenos-alien-hunters","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Agents of the Imperium"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"blackweave-shroud-ordo-xenos-alien-hunters-agents-of-the-imperium","name":"Blackweave Shroud","cost":15,"detachmentId":"ordo-xenos-alien-hunters","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Agents of the Imperium"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"beacon-angelis-ordo-xenos-alien-hunters-agents-of-the-imperium","name":"Beacon Angelis","cost":30,"detachmentId":"ordo-xenos-alien-hunters","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Watch Master"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"amulet-of-auto-chastisement-ordo-xenos-alien-hunters-agents-of-the-imperium","name":"Amulet of Auto-chastisement","cost":25,"detachmentId":"ordo-xenos-alien-hunters","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Watch Master"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"armour-of-contempt-ordo-xenos-alien-hunters-agents-of-the-imperium","name":"ARMOUR OF CONTEMPT","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Deathwatch"],"text":""},{"id":"adaptive-tactics-ordo-xenos-alien-hunters-agents-of-the-imperium","name":"ADAPTIVE TACTICS","cp":1,"type":"strategic-ploy","phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Deathwatch"],"text":""},{"id":"hellfire-rounds-ordo-xenos-alien-hunters-agents-of-the-imperium","name":"HELLFIRE ROUNDS","cp":1,"type":"wargear","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Deathwatch","Infantry"],"text":""},{"id":"dragonfire-rounds-ordo-xenos-alien-hunters-agents-of-the-imperium","name":"DRAGONFIRE ROUNDS","cp":1,"type":"wargear","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Deathwatch","Infantry"],"text":""},{"id":"kraken-rounds-ordo-xenos-alien-hunters-agents-of-the-imperium","name":"KRAKEN ROUNDS","cp":1,"type":"wargear","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"rapid-tactical-relocation-ordo-xenos-alien-hunters-agents-of-the-imperium","name":"RAPID TACTICAL RELOCATION","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"veiled-blade-elimination-force","name":"Veiled Blade Elimination Force","dp":1,"forceDispositions":["Disruption"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"extremis-sanction-agents-of-the-imperium","name":"Extremis Sanction","text":"","phases":["command","movement","shooting","fight"]}],"enhancements":[{"id":"decoy-targets-veiled-blade-elimination-force-agents-of-the-imperium","name":"Decoy Targets","cost":15,"detachmentId":"veiled-blade-elimination-force","upgrade":false,"maxTargets":1,"counts":false,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Agents of the Imperium","Callidus Assassin"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"esoteric-explosives-veiled-blade-elimination-force-agents-of-the-imperium","name":"Esoteric Explosives","cost":10,"detachmentId":"veiled-blade-elimination-force","upgrade":false,"maxTargets":1,"counts":false,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Agents of the Imperium","Culexus Assassin"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"intraneural-biotech-veiled-blade-elimination-force-agents-of-the-imperium","name":"Intraneural Biotech","cost":15,"detachmentId":"veiled-blade-elimination-force","upgrade":false,"maxTargets":1,"counts":false,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Agents of the Imperium","Eversor Assassin"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"micromelta-rounds-veiled-blade-elimination-force-agents-of-the-imperium","name":"Micromelta Rounds","cost":20,"detachmentId":"veiled-blade-elimination-force","upgrade":false,"maxTargets":1,"counts":false,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Agents of the Imperium","Vindicare Assassin"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"prime-target-veiled-blade-elimination-force-agents-of-the-imperium","name":"PRIME TARGET","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"hyperstimms-veiled-blade-elimination-force-agents-of-the-imperium","name":"HYPERSTIMMS","cp":2,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Agents of the Imperium","Character"],"text":""},{"id":"will-sapping-salvo-veiled-blade-elimination-force-agents-of-the-imperium","name":"WILL-SAPPING SALVO","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Agents of the Imperium","Infantry"],"text":""},{"id":"orbital-oversight-veiled-blade-elimination-force-agents-of-the-imperium","name":"ORBITAL OVERSIGHT","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Agents of the Imperium","Infantry"],"text":""},{"id":"blind-grenades-veiled-blade-elimination-force-agents-of-the-imperium","name":"BLIND GRENADES","cp":1,"type":"strategic-ploy","phases":["charge"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"ensnaring-trap-veiled-blade-elimination-force-agents-of-the-imperium","name":"ENSNARING TRAP","cp":1,"type":"strategic-ploy","phases":["charge"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Agents of the Imperium","Infantry"],"text":""}]}]});
+// Generated by tools/build-data.mjs from @alpaca-software/40kdc-data@1.5.5. Do not edit by hand.
+// Compact tuples:
+//   points:           [models, modelsMax|null, cost, firstCopy|null, lastCopy|null]
+//   detachmentPoints: [detachmentId, models, modelsMax|null, cost, firstCopy|null, lastCopy|null]
+//   wargearCosts:     [itemId, cost per copy]
+//   loadout items:    [itemId, count]; limit points: [fromModels, maxChoices, maxPerChoice|null]; caps: [itemId, max]
+//   sizes[].splits[]: rows = models per loadout row; loadout.rows[r][m] = { mode, picks: [slot][pick] = choice index }
+
+FACTION_LIBRARY.register({
+  id: "agents-of-the-imperium",
+  name: "Agents of the Imperium",
+  parentId: null,
+  keywords: ["Imperium", "Agents of the Imperium"],
+  alliance: "Imperium",
+  armyRules: [
+    {
+      id: "assigned-agents-agents-of-the-imperium",
+      name: "Assigned Agents",
+      sections: [],
+      phases: [],
+      text: "Your army can include AGENTS OF THE IMPERIUM units.",
+      generated: true,
+      quality: "provisional"
+    }
+  ],
+  keywordLimits: [],
+  choiceGroups: [],
+  units: [
+    {
+      id: "aquila-kill-team",
+      name: "Aquila Kill Team",
+      aliases: [],
+      bsdata: ["b040-ce24-7e1a-c903"],
+      itemRefs: {
+        "10f4-78f1-477b-ef6e": "frag-cannon-aquila-kill-team",
+        "63a1-3390-1188-47da": "heavy-thunder-hammer",
+        "2509-50f3-832d-1daf": "hellstorm-bolt-rifle",
+        "7227-dd49-014c-a31c": "infernus-heavy-bolter-aquila-kill-team",
+        "16ef-ec6b-7315-b169": "special-issue-bolt-pistol",
+        "de2c-7723-f9e6-f06e": "stalker-bolt-rifle",
+        "9d5f-e4fe-7e41-9705": "xenophase-blade",
+        "ec68-422a-e9e4-fe71": "xenophase-blade",
+        "542e-e8cb-cf58-e32b": "deathwatch-marksman-bolt-carbine"
+      },
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: [
+        "Infantry",
+        "Battleline",
+        "Imperium",
+        "Ordo Xenos",
+        "Retinue",
+        "Aquila Kill Team",
+        "Tacticus",
+        "Gravis",
+        "Explosives",
+        "Kill Team"
+      ],
+      factionKeywords: ["Agents of the Imperium"],
+      owned: [
+        "Infantry",
+        "Battleline",
+        "Imperium",
+        "Ordo Xenos",
+        "Retinue",
+        "Aquila Kill Team",
+        "Tacticus",
+        "Gravis",
+        "Explosives",
+        "Kill Team",
+        "Agents of the Imperium"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 110, null, null], [10, null, 210, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["kill-team-agents-of-the-imperium", "death-to-the-alien-agents-of-the-imperium", "storm-shield-agents-of-the-imperium"],
+      profiles: [
+        {
+          name: "Deathwatch Veteran with Xenophase Blade and Special-issue Bolt Pistol",
+          stats: { M: "6\"", T: "5", SV: "3+", W: "2", LD: "6+", OC: "2", INV: "-" },
+          notes: ""
+        },
+        { name: "Gravis Veteran", stats: { M: "5\"", T: "6", SV: "3+", W: "3", LD: "6+", OC: "2", INV: "-" }, notes: "" }
+      ],
+      base: "32mm",
+      weapons: [
+        {
+          id: "bolt-pistol-aquila-kill-team",
+          name: "Bolt pistol",
+          type: "ranged",
+          profiles: [{ name: "Bolt Pistol", range: "12\"", a: "1", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Close-quarters"] }]
+        },
+        {
+          id: "frag-cannon-aquila-kill-team",
+          name: "Frag cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Frag Cannon",
+              range: "18\"",
+              a: "2",
+              skill: "3+",
+              s: "7",
+              ap: "-2",
+              d: "2",
+              abilities: ["Blast 1", "Heavy", "Lethal Hits", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "heavy-thunder-hammer",
+          name: "Heavy thunder hammer",
+          type: "melee",
+          profiles: [
+            {
+              name: "Heavy thunder hammer",
+              range: "Melee",
+              a: "3",
+              skill: "4+",
+              s: "10",
+              ap: "-2",
+              d: "3",
+              abilities: ["Devastating Wounds"]
+            }
+          ]
+        },
+        {
+          id: "hellstorm-bolt-rifle",
+          name: "Hellstorm bolt rifle",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Hellstorm bolt rifle",
+              range: "30\"",
+              a: "2",
+              skill: "3+",
+              s: "5",
+              ap: "-2",
+              d: "2",
+              abilities: ["Assault", "Heavy", "Lethal Hits"]
+            }
+          ]
+        },
+        {
+          id: "infernus-heavy-bolter-aquila-kill-team",
+          name: "Infernus heavy bolter",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Bolt",
+              range: "36\"",
+              a: "3",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "2",
+              abilities: ["Heavy", "Rapid Fire 2", "Sustained Hits 1"]
+            },
+            { name: "Infernus", range: "12\"", a: "3", skill: "N/A", s: "5", ap: "-1", d: "1", abilities: ["Blast 1", "Torrent"] }
+          ]
+        },
+        {
+          id: "plasma-incinerator",
+          name: "Plasma incinerator",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "24\"", a: "2", skill: "3+", s: "7", ap: "-2", d: "2", abilities: ["Assault", "Rapid Fire 1"] },
+            {
+              name: "Supercharge",
+              range: "24\"",
+              a: "2",
+              skill: "3+",
+              s: "8",
+              ap: "-3",
+              d: "2",
+              abilities: ["Assault", "Hazardous", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "plasma-pistol-aquila-kill-team",
+          name: "Plasma pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "12\"", a: "1", skill: "3+", s: "7", ap: "-2", d: "1", abilities: ["Close-quarters"] },
+            {
+              name: "Supercharge",
+              range: "12\"",
+              a: "1",
+              skill: "3+",
+              s: "8",
+              ap: "-3",
+              d: "2",
+              abilities: ["Close-quarters", "Hazardous"]
+            }
+          ]
+        },
+        {
+          id: "power-weapon-aquila-kill-team",
+          name: "Power weapon",
+          type: "melee",
+          profiles: [
+            { name: "Power Weapon", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-2", d: "1", abilities: ["Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "special-issue-bolt-pistol",
+          name: "Special-issue bolt pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Special-issue Bolt Pistol",
+              range: "18\"",
+              a: "1",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Close-quarters", "Lethal Hits", "Precision"]
+            }
+          ]
+        },
+        {
+          id: "stalker-bolt-rifle",
+          name: "Stalker bolt rifle",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Stalker bolt rifle",
+              range: "30\"",
+              a: "2",
+              skill: "3+",
+              s: "5",
+              ap: "-2",
+              d: "2",
+              abilities: ["Heavy", "Lethal Hits", "Precision"]
+            }
+          ]
+        },
+        {
+          id: "xenophase-blade",
+          name: "Xenophase blade",
+          type: "melee",
+          profiles: [
+            { name: "Xenophase blade", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-2", d: "1", abilities: ["Devastating Wounds"] }
+          ]
+        },
+        {
+          id: "knives-and-fists",
+          name: "Knives and Fists",
+          type: "melee",
+          profiles: [{ name: "Knives and Fists", range: "Melee", a: "3", skill: "3+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "grenade-launcher-aquila-kill-team",
+          name: "Grenade Launcher",
+          type: "ranged",
+          profiles: [
+            { name: "Frag", range: "24\"", a: "4", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Blast 1"] },
+            { name: "Krak", range: "24\"", a: "1", skill: "3+", s: "10", ap: "-2", d: "3", abilities: ["Rapid Fire 1"] }
+          ]
+        },
+        {
+          id: "deathwatch-marksman-bolt-carbine",
+          name: "Deathwatch marksman bolt carbine",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Deathwatch marksman bolt carbine",
+              range: "24\"",
+              a: "2",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Heavy", "Lethal Hits"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "kill-team-agents-of-the-imperium",
+          name: "Kill Team",
+          label: "Kill Team",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "For Transport capacity, each GRAVIS model occupies 2 model spaces.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "death-to-the-alien-agents-of-the-imperium",
+          name: "Death to the Alien",
+          label: "Death to the Alien",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "Choose one of the following:\n  - You can re-roll Hit rolls of 1.\n  - Against a unit that is not a CHAOS or IMPERIUM, you can re-roll Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "storm-shield-agents-of-the-imperium",
+          name: "Storm Shield",
+          label: "Storm Shield",
+          kind: "unit",
+          wargear: "storm-shield",
+          phases: [],
+          text: "This model has a 4+ invulnerable save.",
+          generated: true,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Kill Team Sergeant",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Gravis Veteran",
+          min: 1,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Deathwatch Veteran with Heavy Thunder Hammer and Bolt Pistol",
+          min: 1,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Deathwatch Veteran with Deathwatch Marksman Bolt Carbine, Special-issue Bolt Pistol and Knives and Fists",
+          min: 1,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Deathwatch Veteran with Stalker Bolt Rifle, Bolt Pistol and Knives and Fists",
+          min: 1,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Deathwatch Veteran with Xenophase Blade and Special-issue Bolt Pistol",
+          min: 0,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "bolt-pistol-aquila-kill-team": "Bolt pistol",
+        "frag-cannon-aquila-kill-team": "Frag cannon",
+        "heavy-thunder-hammer": "Heavy thunder hammer",
+        "hellstorm-bolt-rifle": "Hellstorm bolt rifle",
+        "infernus-heavy-bolter-aquila-kill-team": "Infernus heavy bolter",
+        "plasma-incinerator": "Plasma incinerator",
+        "plasma-pistol-aquila-kill-team": "Plasma pistol",
+        "power-weapon-aquila-kill-team": "Power weapon",
+        "special-issue-bolt-pistol": "Special-issue bolt pistol",
+        "stalker-bolt-rifle": "Stalker bolt rifle",
+        "xenophase-blade": "Xenophase blade",
+        "knives-and-fists": "Knives and Fists",
+        "grenade-launcher-aquila-kill-team": "Grenade Launcher",
+        "deathwatch-marksman-bolt-carbine": "Deathwatch marksman bolt carbine",
+        "storm-shield": "Storm shield"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Kill Team Sergeant",
+            label: "Kill Team Sergeant",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["plasma-pistol-aquila-kill-team", 1], ["power-weapon-aquila-kill-team", 1]]] }
+            ],
+            alternate: [],
+            template: [["plasma-pistol-aquila-kill-team", 1], ["power-weapon-aquila-kill-team", 1]],
+            bare: 0,
+            caps: [["plasma-pistol-aquila-kill-team", 1], ["power-weapon-aquila-kill-team", 1]],
+            individual: false
+          },
+          {
+            name: "Gravis Veteran",
+            label: "Gravis Veteran",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["bolt-pistol-aquila-kill-team", 1], ["frag-cannon-aquila-kill-team", 1], ["knives-and-fists", 1]],
+                  [
+                    ["bolt-pistol-aquila-kill-team", 1],
+                    ["grenade-launcher-aquila-kill-team", 1],
+                    ["hellstorm-bolt-rifle", 1],
+                    ["knives-and-fists", 1]
+                  ],
+                  [["bolt-pistol-aquila-kill-team", 1], ["infernus-heavy-bolter-aquila-kill-team", 1], ["knives-and-fists", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["bolt-pistol-aquila-kill-team", 1], ["infernus-heavy-bolter-aquila-kill-team", 1], ["knives-and-fists", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          },
+          {
+            name: "Deathwatch Veteran with Heavy Thunder Hammer and Bolt Pistol",
+            label: "Deathwatch Veteran with Heavy Thunder Hammer and Bolt Pistol",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["bolt-pistol-aquila-kill-team", 1], ["heavy-thunder-hammer", 1]],
+                  [["bolt-pistol-aquila-kill-team", 1], ["power-weapon-aquila-kill-team", 1], ["storm-shield", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["bolt-pistol-aquila-kill-team", 1], ["heavy-thunder-hammer", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          },
+          {
+            name: "Deathwatch Veteran with Deathwatch Marksman Bolt Carbine, Special-issue Bolt Pistol and Knives and Fists",
+            label: "Deathwatch Veteran with Deathwatch Marksman Bolt Carbine, Special-issue Bolt Pistol and Knives and Fists",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["deathwatch-marksman-bolt-carbine", 1], ["knives-and-fists", 1], ["special-issue-bolt-pistol", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["deathwatch-marksman-bolt-carbine", 1], ["knives-and-fists", 1], ["special-issue-bolt-pistol", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          },
+          {
+            name: "Deathwatch Veteran with Stalker Bolt Rifle, Bolt Pistol and Knives and Fists",
+            label: "Deathwatch Veteran with Stalker Bolt Rifle, Bolt Pistol and Knives and Fists",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["bolt-pistol-aquila-kill-team", 1], ["knives-and-fists", 1], ["plasma-incinerator", 1]],
+                  [["bolt-pistol-aquila-kill-team", 1], ["knives-and-fists", 1], ["stalker-bolt-rifle", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["bolt-pistol-aquila-kill-team", 1], ["knives-and-fists", 1], ["stalker-bolt-rifle", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          },
+          {
+            name: "Deathwatch Veteran with Xenophase Blade and Special-issue Bolt Pistol",
+            label: "Deathwatch Veteran with Xenophase Blade and Special-issue Bolt Pistol",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["special-issue-bolt-pistol", 1], ["xenophase-blade", 1]]] }],
+            alternate: [],
+            template: [["special-issue-bolt-pistol", 1], ["xenophase-blade", 1]],
+            bare: 0,
+            caps: [["special-issue-bolt-pistol", 1], ["xenophase-blade", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 1, 1, 1, 1, 0],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[2]] }],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[1]] }],
+                  []
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 2, 2, 2, 2, 1],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[2]] }, { mode: "regular", picks: [[2]] }],
+                  [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[1]] }, { mode: "regular", picks: [[1]] }],
+                  [{ mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "callidus-assassin",
+      name: "Callidus Assassin",
+      aliases: [],
+      bsdata: ["1cfe-be05-5603-133"],
+      itemRefs: { "b9bc-32e4-2345-7bbb": "neural-shredder", "b6c3-9e80-b9da-5691": "phase-sword-and-poison-blades" },
+      role: "epic-hero",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Imperium", "Officio Assassinorum", "Callidus Assassin"],
+      factionKeywords: ["Agents of the Imperium"],
+      owned: ["Infantry", "Character", "Epic Hero", "Imperium", "Officio Assassinorum", "Callidus Assassin", "Agents of the Imperium"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 100, null, null]],
+      detachmentPoints: [["veiled-blade-elimination-force", 1, null, 115, null, null]],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "acrobatic-escape-agents-of-the-imperium",
+        "deep-strike",
+        "fights-first",
+        "infiltrators",
+        "lone-operative",
+        "shadow-assignment-agents-of-the-imperium",
+        "reign-of-confusion-agents-of-the-imperium",
+        "assigned-agents-agents-of-the-imperium"
+      ],
+      profiles: [{ name: "Callidus Assassin", stats: { M: "7\"", T: "4", SV: "6+", W: "4", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "neural-shredder",
+          name: "Neural shredder",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Neural shredder",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "5",
+              ap: "-2",
+              d: "1",
+              abilities: ["Anti-Infantry 2+", "Blast 2", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "phase-sword-and-poison-blades",
+          name: "Phase sword and poison blades",
+          type: "melee",
+          profiles: [
+            {
+              name: "Phase sword and poison blades",
+              range: "Melee",
+              a: "5",
+              skill: "2+",
+              s: "5",
+              ap: "-4",
+              d: "2",
+              abilities: ["Lethal Hits", "Precision"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "acrobatic-escape-agents-of-the-imperium",
+          name: "Acrobatic Escape",
+          label: "Acrobatic Escape",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "At the end of the Fight phase, while this unit is engaged, this unit can Fall Back up to D6\".\nAt the end of your opponent's turn, you can use this ability: while this unit is not within 3\" of an enemy unit, this unit can be placed into Strategic Reserves; it arrives in the Reinforcements step of your next Movement phase, even in the first battle round.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "fights-first",
+          name: "Fights First",
+          label: "Fights First",
+          kind: "core",
+          wargear: null,
+          phases: ["fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "infiltrators",
+          name: "Infiltrators",
+          label: "Infiltrators",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "lone-operative",
+          name: "Lone Operative",
+          label: "Lone Operative",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "shadow-assignment-agents-of-the-imperium",
+          name: "Shadow Assignment",
+          label: "Shadow Assignment",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "This model cannot be your Warlord.\nYour army can include only one OFFICIO ASSASSINORUM unit.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "reign-of-confusion-agents-of-the-imperium",
+          name: "Reign of Confusion",
+          label: "Reign of Confusion",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When an enemy unit within 12\" of this model is targeted with a Stratagem, you can use this ability, once per turn per model, increase the CP cost of that use of the Stratagem by 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "assigned-agents-agents-of-the-imperium",
+          name: "Assigned Agents",
+          label: "Assigned Agents",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Callidus Assassin",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: true,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "neural-shredder": "Neural shredder", "phase-sword-and-poison-blades": "Phase sword and poison blades" },
+      loadout: {
+        rows: [
+          {
+            name: "Callidus Assassin",
+            label: "Callidus Assassin",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["neural-shredder", 1], ["phase-sword-and-poison-blades", 1]]] }],
+            alternate: [],
+            template: [["neural-shredder", 1], ["phase-sword-and-poison-blades", 1]],
+            bare: 0,
+            caps: [["neural-shredder", 1], ["phase-sword-and-poison-blades", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "corvus-blackstar",
+      name: "Corvus Blackstar",
+      aliases: [],
+      bsdata: ["8b98-0ac7-a0ba-dedf"],
+      itemRefs: {
+        "e56f-45e7-fc59-0814": "armoured-hull",
+        "764e-bb7a-1590-2168": "blackstar-rocket-launcher",
+        "5b9e-365b-10dd-a51e": "stormstrike-missile-launcher",
+        "dbfb-a0f3-e4b6-0dfd": "twin-assault-cannon",
+        "e3bd-7e14-38c8-ff49": "twin-lascannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Fly", "Transport", "Imperium", "Ordo Xenos", "Retinue", "Corvus Blackstar", "Smoke"],
+      factionKeywords: ["Agents of the Imperium"],
+      owned: ["Vehicle", "Fly", "Transport", "Imperium", "Ordo Xenos", "Retinue", "Corvus Blackstar", "Smoke", "Agents of the Imperium"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 180, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "auspex-array-agents-of-the-imperium",
+        "blackstar-cluster-launcher-agents-of-the-imperium",
+        "deadly-demise",
+        "hover",
+        "stealth",
+        "damaged"
+      ],
+      profiles: [{ name: "Corvus Blackstar", stats: { M: "14\"", T: "10", SV: "3+", W: "14", LD: "6+", OC: "0", INV: "-" }, notes: "" }],
+      base: "120 x 92mm",
+      weapons: [
+        {
+          id: "armoured-hull",
+          name: "Armoured hull",
+          type: "melee",
+          profiles: [{ name: "Armoured hull", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "blackstar-rocket-launcher",
+          name: "Blackstar rocket launcher",
+          type: "ranged",
+          profiles: [
+            { name: "Blackstar Rocket Launcher", range: "30\"", a: "4", skill: "3+", s: "5", ap: "0", d: "1", abilities: ["Blast 1"] }
+          ]
+        },
+        {
+          id: "stormstrike-missile-launcher",
+          name: "Stormstrike missile launcher",
+          type: "ranged",
+          profiles: [{ name: "Stormstrike missile launcher", range: "48\"", a: "1", skill: "3+", s: "10", ap: "-2", d: "3", abilities: [] }]
+        },
+        {
+          id: "twin-assault-cannon",
+          name: "Twin assault cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin Assault Cannon",
+              range: "24\"",
+              a: "6",
+              skill: "3+",
+              s: "6",
+              ap: "-2",
+              d: "1",
+              abilities: ["Sustained Hits 1", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "twin-lascannon",
+          name: "Twin lascannon",
+          type: "ranged",
+          profiles: [
+            { name: "Twin Lascannon", range: "48\"", a: "1", skill: "3+", s: "12", ap: "-3", d: "D3+3", abilities: ["Twin-linked"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "auspex-array-agents-of-the-imperium",
+          name: "Auspex Array",
+          label: "Auspex Array",
+          kind: "unit",
+          wargear: "auspex-array",
+          phases: ["shooting"],
+          text: "Ranged weapons equipped by models in this unit gain [IGNORES COVER].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "blackstar-cluster-launcher-agents-of-the-imperium",
+          name: "Blackstar Cluster Launcher",
+          label: "Blackstar Cluster Launcher",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "When this unit ends a Normal move, during your Movement phase:\n  - Select up to one enemy unit that was moved over by this unit during that move. Roll 6 D6: for each 4+, that unit suffers 1 mortal wound.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "hover",
+          name: "Hover",
+          label: "Hover",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-5 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 12, excluded: [] },
+      rows: [
+        {
+          name: "Corvus Blackstar",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-hull": "Armoured hull",
+        "blackstar-rocket-launcher": "Blackstar rocket launcher",
+        "stormstrike-missile-launcher": "Stormstrike missile launcher",
+        "twin-assault-cannon": "Twin assault cannon",
+        "twin-lascannon": "Twin lascannon",
+        "auspex-array": "Auspex array"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Corvus Blackstar",
+            label: "Corvus Blackstar",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["armoured-hull", 1], ["auspex-array", 1]]] },
+              { picks: 1, repeats: false, choices: [[["blackstar-rocket-launcher", 2]], [["stormstrike-missile-launcher", 2]]] },
+              { picks: 1, repeats: false, choices: [[["twin-assault-cannon", 1]], [["twin-lascannon", 1]]] }
+            ],
+            alternate: [],
+            template: [["armoured-hull", 1], ["auspex-array", 1], ["blackstar-rocket-launcher", 2], ["twin-assault-cannon", 1]],
+            bare: 0,
+            caps: [["armoured-hull", 1], ["auspex-array", 1], ["hurricane-bolter", 1], ["twin-assault-cannon", 1], ["twin-lascannon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "culexus-assassin",
+      name: "Culexus Assassin",
+      aliases: [],
+      bsdata: ["5e5e-d6b2-6a1c-aa69"],
+      itemRefs: { "4486-d174-e3e4-f7c0": "animus-speculum", "ab80-f600-99d2-4a18": "life-draining-touch" },
+      role: "epic-hero",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Grenades", "Imperium", "Officio Assassinorum", "Culexus Assassin"],
+      factionKeywords: ["Agents of the Imperium"],
+      owned: [
+        "Infantry",
+        "Character",
+        "Epic Hero",
+        "Grenades",
+        "Imperium",
+        "Officio Assassinorum",
+        "Culexus Assassin",
+        "Agents of the Imperium"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 85, null, null]],
+      detachmentPoints: [["veiled-blade-elimination-force", 1, null, 95, null, null]],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "abomination-agents-of-the-imperium",
+        "etheric-emergence-agents-of-the-imperium",
+        "soulless-horror-agents-of-the-imperium",
+        "deep-strike",
+        "stealth",
+        "lone-operative",
+        "shadow-assignment-agents-of-the-imperium",
+        "assigned-agents-agents-of-the-imperium"
+      ],
+      profiles: [{ name: "Culexus Assassin", stats: { M: "7\"", T: "4", SV: "6+", W: "4", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "animus-speculum",
+          name: "Animus speculum",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Animus speculum",
+              range: "24\"",
+              a: "3",
+              skill: "2+",
+              s: "5",
+              ap: "-2",
+              d: "D3",
+              abilities: ["Anti-Psyker 2+", "Assault", "Precision", "Psychic Assassin"]
+            }
+          ]
+        },
+        {
+          id: "life-draining-touch",
+          name: "Life-draining touch",
+          type: "melee",
+          profiles: [
+            {
+              name: "Life-draining touch",
+              range: "Melee",
+              a: "4",
+              skill: "2+",
+              s: "4",
+              ap: "-2",
+              d: "2",
+              abilities: ["Anti-Psyker 2+", "Devastating Wounds", "Precision"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "abomination-agents-of-the-imperium",
+          name: "Abomination",
+          label: "Abomination",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "This model has Feel No Pain 2+ against Psychic Attacks.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "etheric-emergence-agents-of-the-imperium",
+          name: "Etheric Emergence",
+          label: "Etheric Emergence",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "charge"],
+          text: "When this unit is set up, if this unit is using Deep Strike, you can use this ability, during your Movement phase, until the end of the turn:\n  - This model resolves the Etheric Emergence ability now.\n  - This model can be set up on the battlefield more than 6\" away from all enemy models.\n  - The triggering unit cannot declare a charge.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "soulless-horror-agents-of-the-imperium",
+          name: "Soulless Horror (Aura)",
+          label: "Soulless Horror (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "At the start of the Command phase, you can use this ability, once per battle per unit, until the end of the phase:\n  For each enemy unit within 9\" of this model:\n    - Unless this unit has the PSYKER keyword, that unit must take a Battle-shock test, applying -1 to that test.\n    - Unless this unit does not have the PSYKER keyword, if this unit has the PSYKER keyword, that unit must take a Battle-shock test, applying -2 to that test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "lone-operative",
+          name: "Lone Operative",
+          label: "Lone Operative",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "shadow-assignment-agents-of-the-imperium",
+          name: "Shadow Assignment",
+          label: "Shadow Assignment",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "This model cannot be your Warlord.\nYour army can include only one OFFICIO ASSASSINORUM unit.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "assigned-agents-agents-of-the-imperium",
+          name: "Assigned Agents",
+          label: "Assigned Agents",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Culexus Assassin",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: true,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "animus-speculum": "Animus speculum", "life-draining-touch": "Life-draining touch" },
+      loadout: {
+        rows: [
+          {
+            name: "Culexus Assassin",
+            label: "Culexus Assassin",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["animus-speculum", 1], ["life-draining-touch", 1]]] }],
+            alternate: [],
+            template: [["animus-speculum", 1], ["life-draining-touch", 1]],
+            bare: 0,
+            caps: [["animus-speculum", 1], ["life-draining-touch", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "deathwatch-kill-team",
+      name: "Deathwatch Kill Team",
+      aliases: [],
+      bsdata: ["0744-61ce-619d-ffe1"],
+      itemRefs: {
+        "1fe3-6ce2-0b55-838b": "black-shield-blades",
+        "4e7f-360f-88a6-5f62": "boltgun",
+        "b493-f8bb-848f-64fe": "combi-weapon-deathwatch-kill-team",
+        "f8d2-8f54-db0a-79cf": "deathwatch-shotgun",
+        "bfb1-8252-feb3-2cd9": "frag-cannon",
+        "3e1b-5da1-e6d0-220f": "infernus-heavy-bolter",
+        "f6ff-c78a-a5b6-1811": "power-weapon",
+        "c5b3-535d-4e49-4c05": "stalker-pattern-boltgun",
+        "9d5f-e4fe-7e41-9705": "xenophase-blade",
+        "ec68-422a-e9e4-fe71": "xenophase-blade",
+        "63a1-3390-1188-47da": "heavy-thunder-hammer"
+      },
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Battleline", "Imperium", "Ordo Xenos", "Retinue", "Kill Team", "Explosives", "Deathwatch Kill Team"],
+      factionKeywords: ["Agents of the Imperium"],
+      owned: [
+        "Infantry",
+        "Battleline",
+        "Imperium",
+        "Ordo Xenos",
+        "Retinue",
+        "Kill Team",
+        "Explosives",
+        "Deathwatch Kill Team",
+        "Agents of the Imperium"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 115, null, null], [10, null, 220, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["death-to-the-alien-agents-of-the-imperium", "storm-shield-agents-of-the-imperium"],
+      profiles: [
+        { name: "Watch Sergeant", stats: { M: "6\"", T: "5", SV: "3+", W: "2", LD: "6+", OC: "2", INV: "-" }, notes: "" },
+        { name: "Deathwatch Veteran", stats: { M: "6\"", T: "5", SV: "3+", W: "2", LD: "6+", OC: "2", INV: "-" }, notes: "" }
+      ],
+      base: "32mm",
+      weapons: [
+        {
+          id: "black-shield-blades",
+          name: "Black Shield blades",
+          type: "melee",
+          profiles: [
+            { name: "Black Shield blades", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-2", d: "1", abilities: ["Twin-linked"] }
+          ]
+        },
+        {
+          id: "boltgun",
+          name: "Boltgun",
+          type: "ranged",
+          profiles: [{ name: "Boltgun", range: "24\"", a: "1", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Rapid Fire 1"] }]
+        },
+        {
+          id: "combi-weapon-deathwatch-kill-team",
+          name: "Combi-weapon",
+          type: "ranged",
+          profiles: [
+            { name: "Damnatus", range: "12\"", a: "1", skill: "3+", s: "9", ap: "-3", d: "D3+2", abilities: ["Melta 2"] },
+            { name: "Infernus", range: "12\"", a: "3", skill: "N/A", s: "4", ap: "0", d: "1", abilities: ["Blast 1", "Torrent"] },
+            { name: "Purgatus", range: "24\"", a: "2", skill: "3+", s: "7", ap: "-2", d: "2", abilities: [] }
+          ]
+        },
+        {
+          id: "deathwatch-shotgun",
+          name: "Deathwatch shotgun",
+          type: "ranged",
+          profiles: [{ name: "Deathwatch Shotgun", range: "18\"", a: "2", skill: "3+", s: "4", ap: "-1", d: "2", abilities: ["Assault"] }]
+        },
+        {
+          id: "frag-cannon",
+          name: "Frag cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Frag Cannon",
+              range: "18\"",
+              a: "2",
+              skill: "3+",
+              s: "7",
+              ap: "-2",
+              d: "2",
+              abilities: ["Blast 1", "Heavy", "Lethal Hits", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "infernus-heavy-bolter",
+          name: "Infernus heavy bolter",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Bolt",
+              range: "36\"",
+              a: "3",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "2",
+              abilities: ["Heavy", "Rapid Fire 2", "Sustained Hits 1"]
+            },
+            { name: "Infernus", range: "12\"", a: "3", skill: "N/A", s: "5", ap: "-1", d: "1", abilities: ["Blast 1", "Torrent"] }
+          ]
+        },
+        {
+          id: "power-weapon",
+          name: "Power weapon",
+          type: "melee",
+          profiles: [{ name: "Power weapon", range: "Melee", a: "3", skill: "3+", s: "5", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "stalker-pattern-boltgun",
+          name: "Stalker-pattern boltgun",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Stalker-pattern Boltgun",
+              range: "24\"",
+              a: "1",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "2",
+              abilities: ["Heavy", "Precision"]
+            }
+          ]
+        },
+        {
+          id: "xenophase-blade",
+          name: "Xenophase blade",
+          type: "melee",
+          profiles: [
+            { name: "Xenophase blade", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-2", d: "1", abilities: ["Devastating Wounds"] }
+          ]
+        },
+        {
+          id: "knives-and-fists",
+          name: "Knives and Fists",
+          type: "melee",
+          profiles: [{ name: "Knives and Fists", range: "Melee", a: "3", skill: "3+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "heavy-thunder-hammer",
+          name: "Heavy thunder hammer",
+          type: "melee",
+          profiles: [
+            {
+              name: "Heavy thunder hammer",
+              range: "Melee",
+              a: "3",
+              skill: "4+",
+              s: "10",
+              ap: "-2",
+              d: "3",
+              abilities: ["Devastating Wounds"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "death-to-the-alien-agents-of-the-imperium",
+          name: "Death to the Alien",
+          label: "Death to the Alien",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "Choose one of the following:\n  - You can re-roll Hit rolls of 1.\n  - Against a unit that is not a CHAOS or IMPERIUM, you can re-roll Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "storm-shield-agents-of-the-imperium",
+          name: "Storm Shield",
+          label: "Storm Shield",
+          kind: "unit",
+          wargear: "storm-shield",
+          phases: [],
+          text: "This model has a 4+ invulnerable save.",
+          generated: true,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Watch Sergeant",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Deathwatch Veteran",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "black-shield-blades": "Black Shield blades",
+        boltgun: "Boltgun",
+        "combi-weapon-deathwatch-kill-team": "Combi-weapon",
+        "deathwatch-shotgun": "Deathwatch shotgun",
+        "frag-cannon": "Frag cannon",
+        "infernus-heavy-bolter": "Infernus heavy bolter",
+        "power-weapon": "Power weapon",
+        "stalker-pattern-boltgun": "Stalker-pattern boltgun",
+        "xenophase-blade": "Xenophase blade",
+        "knives-and-fists": "Knives and Fists",
+        "heavy-thunder-hammer": "Heavy thunder hammer",
+        "storm-shield": "Storm shield"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Watch Sergeant",
+            label: "Watch Sergeant",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["boltgun", 1], ["power-weapon", 1]],
+                  [["boltgun", 1], ["xenophase-blade", 1]],
+                  [["combi-weapon-deathwatch-kill-team", 1], ["power-weapon", 1]],
+                  [["combi-weapon-deathwatch-kill-team", 1], ["xenophase-blade", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["boltgun", 1], ["power-weapon", 1]],
+            bare: 0,
+            caps: [["boltgun", 1], ["combi-weapon-deathwatch-kill-team", 1], ["power-weapon", 1], ["xenophase-blade", 1]],
+            individual: false
+          },
+          {
+            name: "Deathwatch Veteran",
+            label: "Deathwatch Veteran",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["black-shield-blades", 1]],
+                  [["boltgun", 1], ["power-weapon", 1]],
+                  [["boltgun", 1], ["storm-shield", 1]],
+                  [["deathwatch-shotgun", 1], ["knives-and-fists", 1]],
+                  [["frag-cannon", 1], ["knives-and-fists", 1]],
+                  [["heavy-thunder-hammer", 1]],
+                  [["infernus-heavy-bolter", 1], ["knives-and-fists", 1]],
+                  [["knives-and-fists", 1], ["stalker-pattern-boltgun", 1]],
+                  [["power-weapon", 1], ["storm-shield", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["boltgun", 1], ["power-weapon", 1]],
+            bare: 0,
+            caps: [["black-shield-blades", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: "Deathwatch Veteran", points: [[5, 1, null], [10, 2, null]], choices: [[["frag-cannon", 1]]] },
+          { row: "Deathwatch Veteran", points: [[5, 1, null], [10, 2, null]], choices: [[["infernus-heavy-bolter", 1]]] },
+          { row: "Deathwatch Veteran", points: [[5, 1, null], [10, 2, null]], choices: [[["stalker-pattern-boltgun", 1]]] },
+          { row: "Deathwatch Veteran", points: [[5, 2, null], [10, 4, null]], choices: [[["deathwatch-shotgun", 1]]] },
+          { row: "Deathwatch Veteran", points: [[5, 2, null], [10, 4, null]], choices: [[["heavy-thunder-hammer", 1]]] },
+          { row: "Deathwatch Veteran", points: [[5, 2, null], [10, 4, null]], choices: [[["storm-shield", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "eversor-assassin",
+      name: "Eversor Assassin",
+      aliases: [],
+      bsdata: ["f201-1f4a-b907-d9d1"],
+      itemRefs: { "9b98-dff-2d9a-33cc": "executioner-pistol", "3779-dd93-7ef8-d87e": "power-sword-and-neuro-gauntlet" },
+      role: "epic-hero",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Grenades", "Imperium", "Officio Assassinorum", "Eversor Assassin"],
+      factionKeywords: ["Agents of the Imperium"],
+      owned: [
+        "Infantry",
+        "Character",
+        "Epic Hero",
+        "Grenades",
+        "Imperium",
+        "Officio Assassinorum",
+        "Eversor Assassin",
+        "Agents of the Imperium"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 100, null, null]],
+      detachmentPoints: [["veiled-blade-elimination-force", 1, null, 115, null, null]],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "frenzon-agents-of-the-imperium",
+        "overkill-agents-of-the-imperium",
+        "scouts",
+        "deadly-demise",
+        "lone-operative",
+        "shadow-assignment-agents-of-the-imperium",
+        "assigned-agents-agents-of-the-imperium"
+      ],
+      profiles: [{ name: "Eversor Assassin", stats: { M: "9\"", T: "4", SV: "6+", W: "4", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "executioner-pistol",
+          name: "Executioner pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Executioner pistol",
+              range: "12\"",
+              a: "4",
+              skill: "2+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Anti-Infantry 3+", "Pistol", "Precision", "Sustained Hits 3"]
+            }
+          ]
+        },
+        {
+          id: "power-sword-and-neuro-gauntlet",
+          name: "Power sword and neuro gauntlet",
+          type: "melee",
+          profiles: [
+            {
+              name: "Power sword and neuro gauntlet",
+              range: "Melee",
+              a: "6",
+              skill: "2+",
+              s: "5",
+              ap: "-2",
+              d: "2",
+              abilities: ["Anti-Infantry 3+", "Precision", "Sustained Hits 3"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "frenzon-agents-of-the-imperium",
+          name: "Frenzon",
+          label: "Frenzon",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "shooting", "charge"],
+          text: "Ranged weapons equipped by this model gain [ASSAULT].\nThis model is eligible to declare a charge in a turn in which it Advanced.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "overkill-agents-of-the-imperium",
+          name: "Overkill",
+          label: "Overkill",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "fight"],
+          text: "When this model starts a Normal move, you can use this ability, once per battle per unit, during your Movement phase, until the end of the turn:\n  - Add 6\" to this model's Move characteristic.\n  - Add 3 to the Attacks characteristic of melee weapons equipped by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 9\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "lone-operative",
+          name: "Lone Operative",
+          label: "Lone Operative",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "shadow-assignment-agents-of-the-imperium",
+          name: "Shadow Assignment",
+          label: "Shadow Assignment",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "This model cannot be your Warlord.\nYour army can include only one OFFICIO ASSASSINORUM unit.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "assigned-agents-agents-of-the-imperium",
+          name: "Assigned Agents",
+          label: "Assigned Agents",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Eversor Assassin",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: true,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "executioner-pistol": "Executioner pistol", "power-sword-and-neuro-gauntlet": "Power sword and neuro gauntlet" },
+      loadout: {
+        rows: [
+          {
+            name: "Eversor Assassin",
+            label: "Eversor Assassin",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["executioner-pistol", 1], ["power-sword-and-neuro-gauntlet", 1]]] }],
+            alternate: [],
+            template: [["executioner-pistol", 1], ["power-sword-and-neuro-gauntlet", 1]],
+            bare: 0,
+            caps: [["executioner-pistol", 1], ["power-sword-and-neuro-gauntlet", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "exaction-squad",
+      name: "Exaction Squad",
+      aliases: [],
+      bsdata: ["ec63-524d-55a-3065"],
+      itemRefs: {
+        "9ece-a182-1248-f933": "arbites-combat-shotgun",
+        "722d-4c1a-89c9-481a": "arbites-grenade-launcher",
+        "e330-b914-7599-e35d": "arbites-grenade-launcher",
+        "29d8-67fc-dd00-563": "arbites-shotpistol",
+        "b56e-3b3a-25d-2fea": "close-combat-weapon-exaction-squad",
+        "b637-2bbc-94cd-81e8": "excruciator-maul",
+        "6789-eb6d-7f4e-5e7a": "executioner-shotgun",
+        "83fb-b012-4dde-968d": "executioner-shotgun",
+        "2468-06ef-8baa-e725": "heavy-stubber",
+        "ce19-6e63-68c1-b0b5": "heavy-stubber",
+        "ee0d-72d2-ad37-4b6b": "heavy-stubber",
+        "1400-b625-a13d-9f4d": "mechanical-bite",
+        "c3a5-5520-ca9c-4444": "webber",
+        "f5a8-b008-4de1-5acb": "webber"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Grenades", "Imperium", "Retinue", "Adeptus Arbites", "Exaction Squad"],
+      factionKeywords: ["Agents of the Imperium"],
+      owned: ["Infantry", "Grenades", "Imperium", "Retinue", "Adeptus Arbites", "Exaction Squad", "Agents of the Imperium"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[11, null, 90, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "arbites-medi-kit-agents-of-the-imperium",
+        "imperial-law-agents-of-the-imperium",
+        "nuncio-acquila-agents-of-the-imperium",
+        "soulguilt-scanner-agents-of-the-imperium",
+        "assigned-agents-agents-of-the-imperium"
+      ],
+      profiles: [{ name: "Cyber-mastiff", stats: { M: "6\"", T: "3", SV: "4+", W: "1", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "28.5mm",
+      weapons: [
+        {
+          id: "arbites-combat-shotgun",
+          name: "Arbites combat shotgun",
+          type: "ranged",
+          profiles: [
+            { name: "Arbites combat shotgun", range: "18\"", a: "2", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Assault"] }
+          ]
+        },
+        {
+          id: "arbites-grenade-launcher",
+          name: "Arbites grenade launcher",
+          type: "ranged",
+          profiles: [
+            { name: "Krak", range: "24\"", a: "1", skill: "4+", s: "9", ap: "-2", d: "D3", abilities: [] },
+            { name: "Frag", range: "24\"", a: "D3", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Blast"] }
+          ]
+        },
+        {
+          id: "arbites-shotpistol",
+          name: "Arbites shotpistol",
+          type: "ranged",
+          profiles: [{ name: "Arbites shotpistol", range: "12\"", a: "1", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "close-combat-weapon-exaction-squad",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "4+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "excruciator-maul",
+          name: "Excruciator maul",
+          type: "melee",
+          profiles: [{ name: "Excruciator maul", range: "Melee", a: "2", skill: "3+", s: "4", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "executioner-shotgun",
+          name: "Executioner shotgun",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Executioner shotgun",
+              range: "24\"",
+              a: "1",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Precision"]
+            }
+          ]
+        },
+        {
+          id: "heavy-stubber",
+          name: "Heavy stubber",
+          type: "ranged",
+          profiles: [{ name: "Heavy stubber", range: "36\"", a: "3", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Rapid Fire 3"] }]
+        },
+        {
+          id: "mechanical-bite",
+          name: "Mechanical bite",
+          type: "melee",
+          profiles: [{ name: "Mechanical bite", range: "Melee", a: "3", skill: "4+", s: "4", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "webber",
+          name: "Webber",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Webber",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "2",
+              ap: "0",
+              d: "1",
+              abilities: ["Assault", "Devastating Wounds", "Torrent"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "arbites-medi-kit-agents-of-the-imperium",
+          name: "Arbites Medi-kit",
+          label: "Arbites Medi-kit",
+          kind: "unit",
+          wargear: "arbites-medi-kit",
+          phases: ["command"],
+          text: "At the start of your Command phase, you can use this ability, while this unit is below its Starting Strength, return D3 destroyed EXACTION VIGILANTS models to this unit, each with its full wounds remaining.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "imperial-law-agents-of-the-imperium",
+          name: "Imperial Law",
+          label: "Imperial Law",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "At the start of the battle:\n  - Select one enemy unit (your Imperial Law Target). Each time a friendly unit makes an attack against it, this unit's weapons gain [LETHAL HITS] and [PRECISION].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "nuncio-acquila-agents-of-the-imperium",
+          name: "Nuncio-acquila",
+          label: "Nuncio-acquila",
+          kind: "unit",
+          wargear: "nuncio-acquila",
+          phases: ["command"],
+          text: "Enemy units (excluding MONSTER or VEHICLE units) must take a Battle-shock test.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "soulguilt-scanner-agents-of-the-imperium",
+          name: "Soulguilt Scanner",
+          label: "Soulguilt Scanner",
+          kind: "unit",
+          wargear: "soulguilt-scanner",
+          phases: ["shooting"],
+          text: "Ranged weapons equipped by models in this unit gain [IGNORES COVER].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "assigned-agents-agents-of-the-imperium",
+          name: "Assigned Agents",
+          label: "Assigned Agents",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Proctor-Exactant",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Exaction Vigilant",
+          min: 9,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Cyber-mastiff",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "arbites-combat-shotgun": "Arbites combat shotgun",
+        "arbites-grenade-launcher": "Arbites grenade launcher",
+        "arbites-shotpistol": "Arbites shotpistol",
+        "close-combat-weapon-exaction-squad": "Close combat weapon",
+        "excruciator-maul": "Excruciator maul",
+        "executioner-shotgun": "Executioner shotgun",
+        "heavy-stubber": "Heavy stubber",
+        "mechanical-bite": "Mechanical bite",
+        webber: "Webber",
+        "arbites-medi-kit": "Arbites Medi-kit",
+        "soulguilt-scanner": "Soulguilt Scanner",
+        "nuncio-acquila": "Nuncio-acquila"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Proctor-Exactant",
+            label: "Proctor-Exactant",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["nuncio-acquila", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["arbites-combat-shotgun", 1], ["arbites-shotpistol", 1], ["close-combat-weapon-exaction-squad", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["arbites-combat-shotgun", 1], ["arbites-shotpistol", 1], ["close-combat-weapon-exaction-squad", 1]],
+            bare: 0,
+            caps: [
+              ["arbites-combat-shotgun", 1],
+              ["arbites-shotpistol", 1],
+              ["close-combat-weapon-exaction-squad", 1],
+              ["nuncio-acquila", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Exaction Vigilant",
+            label: "Exaction Vigilant",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["arbites-combat-shotgun", 1], ["arbites-medi-kit", 1]],
+                  [["arbites-combat-shotgun", 1], ["excruciator-maul", 1]],
+                  [["arbites-combat-shotgun", 1], ["soulguilt-scanner", 1]],
+                  [["arbites-combat-shotgun", 1]],
+                  [["arbites-grenade-launcher", 1]],
+                  [["executioner-shotgun", 1]],
+                  [["heavy-stubber", 1]],
+                  [["webber", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["arbites-shotpistol", 1], ["close-combat-weapon-exaction-squad", 1]]] }
+            ],
+            alternate: [],
+            template: [["arbites-combat-shotgun", 1], ["arbites-shotpistol", 1], ["close-combat-weapon-exaction-squad", 1]],
+            bare: 0,
+            caps: [
+              ["arbites-grenade-launcher", 1],
+              ["arbites-medi-kit", 1],
+              ["excruciator-maul", 1],
+              ["executioner-shotgun", 1],
+              ["heavy-stubber", 1],
+              ["soulguilt-scanner", 1],
+              ["webber", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Cyber-mastiff",
+            label: "Cyber-mastiff",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["mechanical-bite", 1]]] }],
+            alternate: [],
+            template: [["mechanical-bite", 1]],
+            bare: 0,
+            caps: [["mechanical-bite", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: "Exaction Vigilant", points: [[0, 1, null]], choices: [[["arbites-medi-kit", 1]]] },
+          { row: "Exaction Vigilant", points: [[0, 1, null]], choices: [[["excruciator-maul", 1]]] },
+          { row: "Exaction Vigilant", points: [[0, 1, null]], choices: [[["soulguilt-scanner", 1]]] },
+          {
+            row: "Exaction Vigilant",
+            points: [[0, 2, null]],
+            choices: [[["arbites-grenade-launcher", 1]], [["executioner-shotgun", 1]], [["heavy-stubber", 1]], [["webber", 1]]]
+          }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 11,
+          splits: [
+            {
+              rows: [1, 9, 1],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] }
+                  ],
+                  [{ mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "grey-knights-terminator-squad",
+      name: "Grey Knights Terminator Squad",
+      aliases: [],
+      bsdata: ["15c0-9294-7eb8-f3a7"],
+      itemRefs: {
+        "6a85-acaa-5393-3946": "incinerator",
+        "a3a7-20c8-4d26-8d37": "nemesis-force-weapon",
+        "5013-de55-3569-469c": "psilencer",
+        "9632-54c3-948d-856d": "psycannon",
+        "ac72-81fa-ea32-15fe": "storm-bolter-grey-knights-terminator-squad"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: [
+        "Infantry",
+        "Psyker",
+        "Terminator",
+        "Grenades",
+        "Imperium",
+        "Ordo Malleus",
+        "Requisitioned",
+        "Grey Knights Terminator Squad"
+      ],
+      factionKeywords: ["Agents of the Imperium"],
+      owned: [
+        "Infantry",
+        "Psyker",
+        "Terminator",
+        "Grenades",
+        "Imperium",
+        "Ordo Malleus",
+        "Requisitioned",
+        "Grey Knights Terminator Squad",
+        "Agents of the Imperium"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 175, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [["psycannon", 5]],
+      abilityIds: [
+        "ancients-banner-agents-of-the-imperium",
+        "hammerhand-agents-of-the-imperium",
+        "narthecium-agents-of-the-imperium",
+        "rites-of-teleportation-agents-of-the-imperium",
+        "deep-strike",
+        "assigned-agents-agents-of-the-imperium"
+      ],
+      profiles: [
+        { name: "Grey Knights Terminators", stats: { M: "5\"", T: "6", SV: "2+", W: "3", LD: "6+", OC: "2", INV: "4+" }, notes: "" }
+      ],
+      base: "40mm",
+      weapons: [
+        {
+          id: "incinerator",
+          name: "Incinerator",
+          type: "ranged",
+          profiles: [
+            { name: "Incinerator", range: "12\"", a: "D6", skill: "N/A", s: "6", ap: "-1", d: "1", abilities: ["Ignores Cover", "Torrent"] }
+          ]
+        },
+        {
+          id: "nemesis-force-weapon",
+          name: "Nemesis force weapon",
+          type: "melee",
+          profiles: [
+            { name: "Nemesis force weapon", range: "Melee", a: "4", skill: "3+", s: "6", ap: "-2", d: "2", abilities: ["Psychic"] }
+          ]
+        },
+        {
+          id: "psilencer",
+          name: "Psilencer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Psilencer",
+              range: "24\"",
+              a: "6",
+              skill: "3+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Precision", "Psychic", "Sustained Hits 1"]
+            }
+          ]
+        },
+        {
+          id: "psycannon",
+          name: "Psycannon",
+          type: "ranged",
+          profiles: [{ name: "Psycannon", range: "24\"", a: "3", skill: "3+", s: "8", ap: "-1", d: "2", abilities: ["Psychic"] }]
+        },
+        {
+          id: "storm-bolter-grey-knights-terminator-squad",
+          name: "Storm bolter",
+          type: "ranged",
+          profiles: [{ name: "Storm Bolter", range: "24\"", a: "2", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Rapid Fire 2"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "ancients-banner-agents-of-the-imperium",
+          name: "Ancient\u2019s Banner",
+          label: "Ancient\u2019s Banner",
+          kind: "unit",
+          wargear: "ancients-banner",
+          phases: [],
+          text: "Add 1 to this unit's Objective Control characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "hammerhand-agents-of-the-imperium",
+          name: "Hammerhand (Psychic)",
+          label: "Hammerhand (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["charge", "fight"],
+          text: "When this unit ends a Charge move, until the end of the turn, melee weapons equipped by models in this unit gain [LETHAL HITS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "narthecium-agents-of-the-imperium",
+          name: "Narthecium",
+          label: "Narthecium",
+          kind: "unit",
+          wargear: "narthecium",
+          phases: ["command"],
+          text: "During your Command phase, you can return 1 destroyed model (excluding CHARACTER models) to this unit, each with its full wounds remaining.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "rites-of-teleportation-agents-of-the-imperium",
+          name: "Rites of Teleportation",
+          label: "Rites of Teleportation",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement"],
+          text: "While this model is leading a unit, this model gains the Deep Strike ability.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "assigned-agents-agents-of-the-imperium",
+          name: "Assigned Agents",
+          label: "Assigned Agents",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Terminator Justicar",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Grey Knights Terminators",
+          min: 4,
+          max: 4,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        incinerator: "Incinerator",
+        "nemesis-force-weapon": "Nemesis force weapon",
+        psilencer: "Psilencer",
+        psycannon: "Psycannon",
+        "storm-bolter-grey-knights-terminator-squad": "Storm bolter",
+        "ancients-banner": "Ancient's banner",
+        narthecium: "Narthecium"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Terminator Justicar",
+            label: "Terminator Justicar",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["nemesis-force-weapon", 1], ["storm-bolter-grey-knights-terminator-squad", 1]]] }
+            ],
+            alternate: [],
+            template: [["nemesis-force-weapon", 1], ["storm-bolter-grey-knights-terminator-squad", 1]],
+            bare: 0,
+            caps: [["nemesis-force-weapon", 1], ["storm-bolter-grey-knights-terminator-squad", 1]],
+            individual: false
+          },
+          {
+            name: "Grey Knights Terminators",
+            label: "Grey Knights Terminators",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["ancients-banner", 1], ["storm-bolter-grey-knights-terminator-squad", 1]],
+                  [["incinerator", 1]],
+                  [["narthecium", 1]],
+                  [["psilencer", 1]],
+                  [["psycannon", 1]],
+                  [["storm-bolter-grey-knights-terminator-squad", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["nemesis-force-weapon", 1]]] }
+            ],
+            alternate: [],
+            template: [["nemesis-force-weapon", 1], ["storm-bolter-grey-knights-terminator-squad", 1]],
+            bare: 0,
+            caps: [["ancients-banner", 1], ["incinerator", 1], ["narthecium", 1], ["psilencer", 1], ["psycannon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          {
+            row: "Grey Knights Terminators",
+            points: [[0, 1, null]],
+            choices: [[["incinerator", 1]], [["psilencer", 1]], [["psycannon", 1]]]
+          }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[5], [0]] },
+                    { mode: "regular", picks: [[5], [0]] },
+                    { mode: "regular", picks: [[5], [0]] },
+                    { mode: "regular", picks: [[5], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "imperial-navy-breachers",
+      name: "Imperial Navy Breachers",
+      aliases: [],
+      bsdata: ["24d5-9987-4d2-b42b"],
+      itemRefs: {
+        "5858-5c8d-737c-d1fa": "autopistol",
+        "77fa-8750-a228-d537": "autopistol",
+        "cbff-ded5-2a01-36bd": "autopistol",
+        "8444-36ee-f589-7b8f": "bolt-pistol-imperial-navy-breachers",
+        "6921-e13e-b94c-dd92": "chainfist",
+        "816f-d136-0701-1043": "chainsword",
+        "cb73-3a77-d189-75d2": "close-combat-weapon-imperial-navy-breachers",
+        "f1ff-e2f6-852a-ec0b": "meltagun",
+        "b6cd-93a-472a-63a1": "navis-heavy-shotgun",
+        "3ac0-b913-12ed-b373": "navis-las-volley",
+        "6282-71c5-92d0-7b86": "plasma-gun-imperial-navy-breachers",
+        "064d-a4f5-2eae-6e5d": "power-weapon-imperial-navy-breachers",
+        "4575-8230-58ca-9df5": "power-weapon-imperial-navy-breachers",
+        "b6dd-8855-9bdc-56fe": "demolition-charge"
+      },
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Battleline", "Grenades", "Smoke", "Imperium", "Voidfarers", "Retinue", "Imperial Navy Breachers"],
+      factionKeywords: ["Agents of the Imperium"],
+      owned: [
+        "Infantry",
+        "Battleline",
+        "Grenades",
+        "Smoke",
+        "Imperium",
+        "Voidfarers",
+        "Retinue",
+        "Imperial Navy Breachers",
+        "Agents of the Imperium"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[10, null, 90, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "breaching-team-agents-of-the-imperium",
+        "cat-unit-agents-of-the-imperium",
+        "endurant-shield-agents-of-the-imperium",
+        "gheistskull-agents-of-the-imperium",
+        "assigned-agents-agents-of-the-imperium"
+      ],
+      profiles: [{ name: "Navis Armsman", stats: { M: "6\"", T: "3", SV: "4+", W: "1", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "25mm",
+      weapons: [
+        {
+          id: "autopistol",
+          name: "Autopistol",
+          type: "ranged",
+          profiles: [{ name: "Autopistol", range: "12\"", a: "1", skill: "4+", s: "3", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "bolt-pistol-imperial-navy-breachers",
+          name: "Bolt pistol",
+          type: "ranged",
+          profiles: [{ name: "Bolt pistol", range: "12\"", a: "1", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "chainfist",
+          name: "Chainfist",
+          type: "melee",
+          profiles: [{ name: "Chainfist", range: "Melee", a: "1", skill: "5+", s: "6", ap: "-2", d: "2", abilities: ["Anti-Vehicle 3+"] }]
+        },
+        {
+          id: "chainsword",
+          name: "Chainsword",
+          type: "melee",
+          profiles: [{ name: "Chainsword", range: "Melee", a: "3", skill: "4+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "close-combat-weapon-imperial-navy-breachers",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "1", skill: "4+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "meltagun",
+          name: "Meltagun",
+          type: "ranged",
+          profiles: [{ name: "Meltagun", range: "12\"", a: "1", skill: "4+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2"] }]
+        },
+        {
+          id: "navis-heavy-shotgun",
+          name: "Navis heavy shotgun",
+          type: "ranged",
+          profiles: [{ name: "Navis heavy shotgun", range: "12\"", a: "4", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Assault"] }]
+        },
+        {
+          id: "navis-las-volley",
+          name: "Navis las-volley",
+          type: "ranged",
+          profiles: [{ name: "Navis las-volley", range: "18\"", a: "4", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "navis-shotgun",
+          name: "Navis shotgun",
+          type: "ranged",
+          profiles: [{ name: "Navis shotgun", range: "12\"", a: "2", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Assault"] }]
+        },
+        {
+          id: "plasma-gun-imperial-navy-breachers",
+          name: "Plasma gun",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "24\"", a: "1", skill: "4+", s: "7", ap: "-1", d: "1", abilities: ["Rapid Fire 1"] },
+            { name: "Supercharge", range: "24\"", a: "1", skill: "4+", s: "8", ap: "-2", d: "2", abilities: ["Hazardous", "Rapid Fire 1"] }
+          ]
+        },
+        {
+          id: "power-weapon-imperial-navy-breachers",
+          name: "Power weapon",
+          type: "melee",
+          profiles: [{ name: "Power weapon", range: "Melee", a: "2", skill: "4+", s: "4", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "demolition-charge",
+          name: "Demolition charge",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Demolition charge",
+              range: "6\"",
+              a: "D6",
+              skill: "5+",
+              s: "9",
+              ap: "-2",
+              d: "2",
+              abilities: ["Assault", "Blast", "Hazardous", "One Shot"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "breaching-team-agents-of-the-imperium",
+          name: "Breaching Team",
+          label: "Breaching Team",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While the target is not within range of an objective marker, you can re-roll Wound rolls of 1.\nWhile the target is within range of an objective marker, you can re-roll Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "cat-unit-agents-of-the-imperium",
+          name: "CAT Unit",
+          label: "CAT Unit",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "When this unit is selected to shoot, once per battle per unit, until the end of the phase, ranged weapons equipped by models in this unit gain [IGNORES COVER].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "endurant-shield-agents-of-the-imperium",
+          name: "Endurant Shield",
+          label: "Endurant Shield",
+          kind: "unit",
+          wargear: "endurant-shield",
+          phases: [],
+          text: "This model has a 4+ invulnerable save.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "gheistskull-agents-of-the-imperium",
+          name: "Gheistskull",
+          label: "Gheistskull",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "This unit can target enemy units within 18\" of this unit visible to this unit with the Explosives Stratagem.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "assigned-agents-agents-of-the-imperium",
+          name: "Assigned Agents",
+          label: "Assigned Agents",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Navis Sergeant-at-Arms",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Navis Armsman",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Navis Armsman",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Navis Armsman",
+          min: 7,
+          max: 7,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        autopistol: "Autopistol",
+        "bolt-pistol-imperial-navy-breachers": "Bolt pistol",
+        chainfist: "Chainfist",
+        chainsword: "Chainsword",
+        "close-combat-weapon-imperial-navy-breachers": "Close combat weapon",
+        meltagun: "Meltagun",
+        "navis-heavy-shotgun": "Navis heavy shotgun",
+        "navis-las-volley": "Navis las-volley",
+        "navis-shotgun": "Navis shotgun",
+        "plasma-gun-imperial-navy-breachers": "Plasma gun",
+        "power-weapon-imperial-navy-breachers": "Power weapon",
+        "demolition-charge": "Demolition charge",
+        "endurant-shield": "Endurant Shield"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Navis Sergeant-at-Arms",
+            label: "Navis Sergeant-at-Arms",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["autopistol", 1], ["chainsword", 1]],
+                  [["bolt-pistol-imperial-navy-breachers", 1], ["power-weapon-imperial-navy-breachers", 1]],
+                  [["navis-shotgun", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon-imperial-navy-breachers", 1]]] }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon-imperial-navy-breachers", 1], ["navis-shotgun", 1]],
+            bare: 0,
+            caps: [
+              ["autopistol", 1],
+              ["bolt-pistol-imperial-navy-breachers", 1],
+              ["chainsword", 1],
+              ["close-combat-weapon-imperial-navy-breachers", 1],
+              ["navis-shotgun", 1],
+              ["power-weapon-imperial-navy-breachers", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Navis Armsman",
+            label: "Navis Armsman",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["demolition-charge", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["autopistol", 1], ["chainfist", 1], ["close-combat-weapon-imperial-navy-breachers", 1]],
+                  [["autopistol", 1], ["close-combat-weapon-imperial-navy-breachers", 1], ["power-weapon-imperial-navy-breachers", 1]],
+                  [["close-combat-weapon-imperial-navy-breachers", 1], ["endurant-shield", 1], ["navis-heavy-shotgun", 1]],
+                  [["close-combat-weapon-imperial-navy-breachers", 1], ["meltagun", 1]],
+                  [["close-combat-weapon-imperial-navy-breachers", 1], ["navis-las-volley", 1]],
+                  [["close-combat-weapon-imperial-navy-breachers", 1], ["navis-shotgun", 1]],
+                  [["close-combat-weapon-imperial-navy-breachers", 1], ["plasma-gun-imperial-navy-breachers", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [],
+            bare: 0,
+            caps: [
+              ["autopistol", 2],
+              ["chainfist", 1],
+              ["demolition-charge", 1],
+              ["endurant-shield", 1],
+              ["meltagun", 1],
+              ["navis-heavy-shotgun", 1],
+              ["navis-las-volley", 1],
+              ["plasma-gun-imperial-navy-breachers", 1],
+              ["power-weapon-imperial-navy-breachers", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[2], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [2]] },
+                    { mode: "regular", picks: [[0], [4]] },
+                    { mode: "regular", picks: [[0], [5]] },
+                    { mode: "regular", picks: [[0], [5]] },
+                    { mode: "regular", picks: [[0], [5]] },
+                    { mode: "regular", picks: [[0], [5]] },
+                    { mode: "regular", picks: [[0], [5]] },
+                    { mode: "regular", picks: [[0], [5]] },
+                    { mode: "regular", picks: [[0], [5]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "imperial-rhino",
+      name: "Imperial Rhino",
+      aliases: [],
+      bsdata: ["cbbd-8e0a-fd90-fa0d"],
+      itemRefs: {
+        "4d82-568a-e3fe-59f3": "armoured-tracks",
+        "996b-13b4-622c-928e": "hunter-killer-missile-imperial-rhino",
+        "f629-44c7-ffd5-1acf": "storm-bolter-imperial-rhino"
+      },
+      role: "dedicated-transport",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Smoke", "Transport", "Dedicated Transport", "Imperium", "Imperial Rhino", "Frame"],
+      factionKeywords: ["Agents of the Imperium"],
+      owned: ["Vehicle", "Smoke", "Transport", "Dedicated Transport", "Imperium", "Imperial Rhino", "Frame", "Agents of the Imperium"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 65, 1, 3], [1, null, 75, 4, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["self-repair-agents-of-the-imperium", "deadly-demise", "firing-deck", "assigned-agents-agents-of-the-imperium"],
+      profiles: [{ name: "Imperial Rhino", stats: { M: "12\"", T: "9", SV: "3+", W: "10", LD: "6+", OC: "2", INV: "-" }, notes: "" }],
+      base: "Hull",
+      weapons: [
+        {
+          id: "armoured-tracks",
+          name: "Armoured tracks",
+          type: "melee",
+          profiles: [{ name: "Armoured tracks", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "hunter-killer-missile-imperial-rhino",
+          name: "Hunter-killer missile",
+          type: "ranged",
+          profiles: [
+            { name: "Hunter-killer missile", range: "48\"", a: "1", skill: "2+", s: "14", ap: "-3", d: "D6", abilities: ["One Shot"] }
+          ]
+        },
+        {
+          id: "storm-bolter-imperial-rhino",
+          name: "Storm bolter",
+          type: "ranged",
+          profiles: [{ name: "Storm Bolter", range: "24\"", a: "2", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Rapid Fire 2"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "self-repair-agents-of-the-imperium",
+          name: "Self Repair",
+          label: "Self Repair",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "At the start of your Command phase, this model regains up to 1 lost wound.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "firing-deck",
+          name: "Firing Deck",
+          label: "Firing Deck 2",
+          kind: "core",
+          wargear: null,
+          phases: ["movement", "shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "assigned-agents-agents-of-the-imperium",
+          name: "Assigned Agents",
+          label: "Assigned Agents",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 12, excluded: [] },
+      rows: [
+        {
+          name: "Imperial Rhino",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-tracks": "Armoured tracks",
+        "hunter-killer-missile-imperial-rhino": "Hunter-killer missile",
+        "storm-bolter-imperial-rhino": "Storm bolter"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Imperial Rhino",
+            label: "Imperial Rhino",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["armoured-tracks", 1], ["hunter-killer-missile-imperial-rhino", 1], ["storm-bolter-imperial-rhino", 1]],
+                  [["armoured-tracks", 1], ["storm-bolter-imperial-rhino", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["armoured-tracks", 1], ["storm-bolter-imperial-rhino", 1]],
+            bare: 0,
+            caps: [["armoured-tracks", 1], ["hunter-killer-missile-imperial-rhino", 1], ["storm-bolter-imperial-rhino", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "inquisitor",
+      name: "Inquisitor",
+      aliases: [],
+      bsdata: ["3e57-b15c-5580-1de1"],
+      itemRefs: {
+        "5314-726f-72ba-9014": "bolt-pistol",
+        "634-7616-fa7e-2f37": "bolt-pistol",
+        "bb9d-69e-3591-4d48": "bolt-pistol",
+        "16ae-4315-5f36-70d7": "combi-weapon",
+        "6666-5835-6d65-3bc6": "force-weapon",
+        "2e49-2565-6661-38fd": "inquisitorial-melee-weapon"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Grenades", "Imperium", "Inquisitor"],
+      factionKeywords: ["Agents of the Imperium"],
+      owned: ["Infantry", "Character", "Grenades", "Imperium", "Inquisitor", "Agents of the Imperium"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 55, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "blessed-wardings-agents-of-the-imperium",
+        "leader",
+        "power-of-the-rosette-agents-of-the-imperium",
+        "psychic-gifts-agents-of-the-imperium",
+        "authority-of-the-inquisition-agents-of-the-imperium",
+        "assigned-agents-agents-of-the-imperium"
+      ],
+      profiles: [{ name: "Inquisitor", stats: { M: "6\"", T: "3", SV: "4+", W: "4", LD: "6+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "bolt-pistol",
+          name: "Bolt pistol",
+          type: "ranged",
+          profiles: [{ name: "Bolt pistol", range: "12\"", a: "1", skill: "3+", s: "4", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "combi-weapon",
+          name: "Combi-weapon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Combi-weapon",
+              range: "24\"",
+              a: "1",
+              skill: "3+",
+              s: "4",
+              ap: "-2",
+              d: "1",
+              abilities: ["Anti-Infantry 4+", "Devastating Wounds", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "force-weapon",
+          name: "Force weapon",
+          type: "melee",
+          profiles: [{ name: "Force weapon", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-2", d: "D3", abilities: ["Psychic"] }]
+        },
+        {
+          id: "inquisitorial-melee-weapon",
+          name: "Inquisitorial melee weapon",
+          type: "melee",
+          profiles: [{ name: "Inquisitorial melee weapon", range: "Melee", a: "5", skill: "3+", s: "4", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "psychic-shock-wave",
+          name: "Psychic Shock Wave",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Psychic Shock Wave",
+              range: "18\"",
+              a: "2D6",
+              skill: "N/A",
+              s: "3",
+              ap: "-2",
+              d: "1",
+              abilities: ["Devastating Wounds", "Psychic", "Torrent"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "blessed-wardings-agents-of-the-imperium",
+          name: "Blessed Wardings",
+          label: "Blessed Wardings",
+          kind: "unit",
+          wargear: "blessed-wardings",
+          phases: [],
+          text: "While this model is leading a unit, this unit has a 6+ invulnerable save.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "power-of-the-rosette-agents-of-the-imperium",
+          name: "Power of the Rosette",
+          label: "Power of the Rosette",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "Each time you target this unit with a Stratagem, roll one D6: on a 3+, you gain 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "psychic-gifts-agents-of-the-imperium",
+          name: "Psychic Gifts",
+          label: "Psychic Gifts",
+          kind: "unit",
+          wargear: "psychic-gifts",
+          phases: ["command"],
+          text: "This model gains the PSYKER keyword.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "authority-of-the-inquisition-agents-of-the-imperium",
+          name: "Authority of the Inquisition",
+          label: "Authority of the Inquisition",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "While this model is leading a unit, this unit is eligible to embark.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "assigned-agents-agents-of-the-imperium",
+          name: "Assigned Agents",
+          label: "Assigned Agents",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Inquisitor",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "bolt-pistol": "Bolt pistol",
+        "combi-weapon": "Combi-weapon",
+        "force-weapon": "Force weapon",
+        "inquisitorial-melee-weapon": "Inquisitorial melee weapon",
+        "psychic-shock-wave": "Psychic Shock Wave",
+        "blessed-wardings": "Blessed wardings",
+        "psychic-gifts": "Psychic gifts"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Inquisitor",
+            label: "Inquisitor",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["blessed-wardings", 1], ["bolt-pistol", 1], ["inquisitorial-melee-weapon", 1]],
+                  [["blessed-wardings", 1], ["combi-weapon", 1], ["inquisitorial-melee-weapon", 1]],
+                  [["bolt-pistol", 1], ["force-weapon", 1], ["psychic-gifts", 1], ["psychic-shock-wave", 1]],
+                  [["bolt-pistol", 1], ["inquisitorial-melee-weapon", 1], ["psychic-gifts", 1], ["psychic-shock-wave", 1]],
+                  [["combi-weapon", 1], ["force-weapon", 1], ["psychic-gifts", 1], ["psychic-shock-wave", 1]],
+                  [["combi-weapon", 1], ["inquisitorial-melee-weapon", 1], ["psychic-gifts", 1], ["psychic-shock-wave", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["blessed-wardings", 1], ["bolt-pistol", 1], ["inquisitorial-melee-weapon", 1]],
+            bare: 0,
+            caps: [
+              ["blessed-wardings", 1],
+              ["bolt-pistol", 1],
+              ["combi-weapon", 1],
+              ["force-weapon", 1],
+              ["inquisitorial-melee-weapon", 1],
+              ["psychic-gifts", 1],
+              ["psychic-shock-wave", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: [
+          "aquila-kill-team",
+          "exaction-squad",
+          "grey-knights-terminator-squad",
+          "imperial-navy-breachers",
+          "inquisitorial-agents",
+          "sanctifiers",
+          "sisters-of-battle-squad",
+          "subductor-squad",
+          "vigilant-squad",
+          "deathwatch-kill-team"
+        ],
+        groups: []
+      }
+    },
+    {
+      id: "inquisitor-coteaz",
+      name: "Inquisitor Coteaz",
+      aliases: [],
+      bsdata: ["264a-fc24-3a98-31dc"],
+      itemRefs: {
+        "5314-726f-72ba-9014": "bolt-pistol",
+        "634-7616-fa7e-2f37": "bolt-pistol",
+        "bb9d-69e-3591-4d48": "bolt-pistol",
+        "a16b-de11-3885-7b13": "nemesis-daemon-hammer",
+        "f9f6-8393-23cc-7f9b": "psychic-blast"
+      },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Psyker", "Imperium", "Ordo Malleus", "Inquisitor", "Coteaz", "Inquisitor Coteaz"],
+      factionKeywords: ["Agents of the Imperium"],
+      owned: [
+        "Infantry",
+        "Character",
+        "Epic Hero",
+        "Psyker",
+        "Imperium",
+        "Ordo Malleus",
+        "Inquisitor",
+        "Coteaz",
+        "Inquisitor Coteaz",
+        "Agents of the Imperium"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 75, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "glovodan-psyber-eagle-agents-of-the-imperium",
+        "leader",
+        "malefic-wardings-agents-of-the-imperium",
+        "spy-network-agents-of-the-imperium",
+        "authority-of-the-inquisition-agents-of-the-imperium",
+        "assigned-agents-agents-of-the-imperium"
+      ],
+      profiles: [{ name: "Inquisitor Coteaz", stats: { M: "6\"", T: "3", SV: "2+", W: "4", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "bolt-pistol",
+          name: "Bolt pistol",
+          type: "ranged",
+          profiles: [{ name: "Bolt pistol", range: "12\"", a: "1", skill: "3+", s: "4", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "nemesis-daemon-hammer",
+          name: "Nemesis daemon hammer",
+          type: "melee",
+          profiles: [
+            { name: "Nemesis daemon hammer", range: "Melee", a: "3", skill: "3+", s: "9", ap: "-3", d: "3", abilities: ["Psychic"] }
+          ]
+        },
+        {
+          id: "psychic-blast",
+          name: "Psychic Blast",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Psychic Blast",
+              range: "18\"",
+              a: "D6",
+              skill: "3+",
+              s: "3",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Daemon 4+", "Anti-Infantry 5+", "Devastating Wounds", "Psychic"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "glovodan-psyber-eagle-agents-of-the-imperium",
+          name: "Glovodan Psyber\u2010eagle",
+          label: "Glovodan Psyber\u2010eagle",
+          kind: "unit",
+          wargear: "glovodan-psyber-eagle",
+          phases: ["command"],
+          text: "During your Command phase, until the start of your next Command phase, you can use this ability:\n  - Select one enemy unit within 18\" of this model. That unit cannot benefit from Cover.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "malefic-wardings-agents-of-the-imperium",
+          name: "Malefic Wardings (Psychic)",
+          label: "Malefic Wardings (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is leading a unit:\n  - This unit has a 6+ invulnerable save.\n  - Against psychic attacks or if the attacking unit has the DAEMON keyword, this unit has a 4+ invulnerable save.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "spy-network-agents-of-the-imperium",
+          name: "Spy Network",
+          label: "Spy Network",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "You gain 1 CP.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "authority-of-the-inquisition-agents-of-the-imperium",
+          name: "Authority of the Inquisition",
+          label: "Authority of the Inquisition",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "While this model is leading a unit, this unit is eligible to embark.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "assigned-agents-agents-of-the-imperium",
+          name: "Assigned Agents",
+          label: "Assigned Agents",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Inquisitor Coteaz",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "bolt-pistol": "Bolt pistol",
+        "nemesis-daemon-hammer": "Nemesis daemon hammer",
+        "psychic-blast": "Psychic Blast",
+        "glovodan-psyber-eagle": "Glovodan Psyber\u2010eagle"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Inquisitor Coteaz",
+            label: "Inquisitor Coteaz",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["bolt-pistol", 1], ["glovodan-psyber-eagle", 1], ["nemesis-daemon-hammer", 1], ["psychic-blast", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["bolt-pistol", 1], ["nemesis-daemon-hammer", 1], ["psychic-blast", 1]],
+            bare: 0,
+            caps: [["bolt-pistol", 1], ["glovodan-psyber-eagle", 1], ["nemesis-daemon-hammer", 1], ["psychic-blast", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: [
+          "exaction-squad",
+          "grey-knights-terminator-squad",
+          "imperial-navy-breachers",
+          "inquisitorial-agents",
+          "subductor-squad",
+          "vigilant-squad",
+          "aquila-kill-team",
+          "deathwatch-kill-team"
+        ],
+        groups: []
+      }
+    },
+    {
+      id: "inquisitor-draxus",
+      name: "Inquisitor Draxus",
+      aliases: [],
+      bsdata: ["f3a6-de9-584e-c394"],
+      itemRefs: { "3584-cda6-536f-db48": "dirgesinger", "c5a0-52da-b031-2d30": "power-fist", "28b8-201-fd89-d63c": "psychic-tempest" },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: [
+        "Infantry",
+        "Character",
+        "Epic Hero",
+        "Psyker",
+        "Grenades",
+        "Imperium",
+        "Ordo Xenos",
+        "Inquisitor",
+        "Draxus",
+        "Inquisitor Draxus"
+      ],
+      factionKeywords: ["Agents of the Imperium"],
+      owned: [
+        "Infantry",
+        "Character",
+        "Epic Hero",
+        "Psyker",
+        "Grenades",
+        "Imperium",
+        "Ordo Xenos",
+        "Inquisitor",
+        "Draxus",
+        "Inquisitor Draxus",
+        "Agents of the Imperium"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 75, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "leader",
+        "psychic-veil-agents-of-the-imperium",
+        "xenos-hunter-agents-of-the-imperium",
+        "authority-of-the-inquisition-agents-of-the-imperium",
+        "assigned-agents-agents-of-the-imperium"
+      ],
+      profiles: [{ name: "Inquisitor Draxus", stats: { M: "6\"", T: "3", SV: "3+", W: "4", LD: "6+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "dirgesinger",
+          name: "Dirgesinger",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Dirgesinger",
+              range: "18\"",
+              a: "4",
+              skill: "3+",
+              s: "4",
+              ap: "0",
+              d: "2",
+              abilities: ["Anti-Infantry 4+", "Assault", "Devastating Wounds"]
+            }
+          ]
+        },
+        {
+          id: "power-fist",
+          name: "Power fist",
+          type: "melee",
+          profiles: [{ name: "Power fist", range: "Melee", a: "3", skill: "3+", s: "6", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "psychic-tempest",
+          name: "Psychic Tempest",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Psychic Tempest",
+              range: "18\"",
+              a: "6",
+              skill: "3+",
+              s: "6",
+              ap: "0",
+              d: "2",
+              abilities: ["Psychic", "Sustained Hits 2"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "psychic-veil-agents-of-the-imperium",
+          name: "Psychic Veil (Psychic)",
+          label: "Psychic Veil (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "shooting"],
+          text: "During your Command phase, until the start of your next Command phase, you can use this ability:\n  - Roll one D6:\n    - On 1: This unit suffers D3 mortal wounds.\n    - On 2-6: While the attacking unit is within 18\" of this unit, enemy units can target this unit with ranged weapons.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "xenos-hunter-agents-of-the-imperium",
+          name: "Xenos Hunter",
+          label: "Xenos Hunter",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While this model is leading a unit against a unit that is not a CHAOS or IMPERIUM, add 1 to this unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "authority-of-the-inquisition-agents-of-the-imperium",
+          name: "Authority of the Inquisition",
+          label: "Authority of the Inquisition",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "While this model is leading a unit, this unit is eligible to embark.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "assigned-agents-agents-of-the-imperium",
+          name: "Assigned Agents",
+          label: "Assigned Agents",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Inquisitor Draxus",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { dirgesinger: "Dirgesinger", "power-fist": "Power fist", "psychic-tempest": "Psychic Tempest" },
+      loadout: {
+        rows: [
+          {
+            name: "Inquisitor Draxus",
+            label: "Inquisitor Draxus",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["dirgesinger", 1], ["power-fist", 1], ["psychic-tempest", 1]]] }],
+            alternate: [],
+            template: [["dirgesinger", 1], ["power-fist", 1], ["psychic-tempest", 1]],
+            bare: 0,
+            caps: [["dirgesinger", 1], ["power-fist", 1], ["psychic-tempest", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: [
+          "aquila-kill-team",
+          "exaction-squad",
+          "imperial-navy-breachers",
+          "inquisitorial-agents",
+          "subductor-squad",
+          "vigilant-squad",
+          "deathwatch-kill-team"
+        ],
+        groups: []
+      }
+    },
+    {
+      id: "inquisitor-greyfax",
+      name: "Inquisitor Greyfax",
+      aliases: [],
+      bsdata: ["6e0e-b9a2-f53d-ad0e"],
+      itemRefs: {
+        "1b76-20c5-ebd1-7c53": "castigation",
+        "bc10-6e03-bc64-c224": "condemnor-stake",
+        "be3a-e062-982e-725": "master-crafted-power-sword"
+      },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: [
+        "Infantry",
+        "Character",
+        "Epic Hero",
+        "Psyker",
+        "Grenades",
+        "Imperium",
+        "Ordo Hereticus",
+        "Inquisitor",
+        "Greyfax",
+        "Inquisitor Greyfax"
+      ],
+      factionKeywords: ["Agents of the Imperium"],
+      owned: [
+        "Infantry",
+        "Character",
+        "Epic Hero",
+        "Psyker",
+        "Grenades",
+        "Imperium",
+        "Ordo Hereticus",
+        "Inquisitor",
+        "Greyfax",
+        "Inquisitor Greyfax",
+        "Agents of the Imperium"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 65, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "authority-of-the-inquisition-agents-of-the-imperium",
+        "leader",
+        "no-mercy-agents-of-the-imperium",
+        "psyoculum-agents-of-the-imperium",
+        "assigned-agents-agents-of-the-imperium"
+      ],
+      profiles: [{ name: "Inquisitor Greyfax", stats: { M: "6\"", T: "3", SV: "3+", W: "4", LD: "6+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "castigation",
+          name: "Castigation",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Castigation",
+              range: "18\"",
+              a: "1",
+              skill: "3+",
+              s: "8",
+              ap: "-2",
+              d: "3",
+              abilities: ["Anti-Character 4+", "Devastating Wounds", "Precision", "Psychic"]
+            }
+          ]
+        },
+        {
+          id: "condemnor-stake",
+          name: "Condemnor stake",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Condemnor stake",
+              range: "24\"",
+              a: "1",
+              skill: "3+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Anti-Psyker 2+", "Devastating Wounds", "Precision", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "master-crafted-power-sword",
+          name: "Master-crafted power sword",
+          type: "melee",
+          profiles: [{ name: "Master-crafted power sword", range: "Melee", a: "4", skill: "3+", s: "4", ap: "-2", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "authority-of-the-inquisition-agents-of-the-imperium",
+          name: "Authority of the Inquisition",
+          label: "Authority of the Inquisition",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "While this model is leading a unit, this unit is eligible to embark.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "no-mercy-agents-of-the-imperium",
+          name: "No Mercy",
+          label: "No Mercy",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While this model is leading a unit and the target unit is Below Half-strength, add 1 to this unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "psyoculum-agents-of-the-imperium",
+          name: "Psyoculum",
+          label: "Psyoculum",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While this model is leading a unit, ranged weapons equipped by models in this unit gain [ANTI-PSYKER 4+].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "assigned-agents-agents-of-the-imperium",
+          name: "Assigned Agents",
+          label: "Assigned Agents",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Inquisitor Greyfax",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        castigation: "Castigation",
+        "condemnor-stake": "Condemnor stake",
+        "master-crafted-power-sword": "Master-crafted power sword"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Inquisitor Greyfax",
+            label: "Inquisitor Greyfax",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["castigation", 1], ["condemnor-stake", 1], ["master-crafted-power-sword", 1]]] }
+            ],
+            alternate: [],
+            template: [["castigation", 1], ["condemnor-stake", 1], ["master-crafted-power-sword", 1]],
+            bare: 0,
+            caps: [["castigation", 1], ["condemnor-stake", 1], ["master-crafted-power-sword", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: [
+          "exaction-squad",
+          "imperial-navy-breachers",
+          "inquisitorial-agents",
+          "sanctifiers",
+          "sisters-of-battle-squad",
+          "subductor-squad",
+          "vigilant-squad",
+          "aquila-kill-team",
+          "deathwatch-kill-team"
+        ],
+        groups: []
+      }
+    },
+    {
+      id: "inquisitor-kroyle",
+      name: "Inquisitor Kroyle",
+      aliases: [],
+      bsdata: ["2a3f-b53b-6ea4-6da9"],
+      itemRefs: {
+        "d697-15e2-40f6-e2f9": "jindarii-tox-cycler",
+        "73bf-b36b-d09a-f166": "stubcarbine",
+        "75e6-175a-f129-33a1": "butcher-blade",
+        "58a8-b639-ba4c-8096": "garralisks-claws-and-teeth"
+      },
+      role: "epic-hero",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Character", "Epic Hero", "Imperium", "Grenades", "Ordo Xenos", "Inquisitor", "Kroyle", "Inquisitor Kroyle"],
+      factionKeywords: ["Agents of the Imperium"],
+      owned: [
+        "Mounted",
+        "Character",
+        "Epic Hero",
+        "Imperium",
+        "Grenades",
+        "Ordo Xenos",
+        "Inquisitor",
+        "Kroyle",
+        "Inquisitor Kroyle",
+        "Agents of the Imperium"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 100, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "lone-operative",
+        "on-my-signal-fire-agents-of-the-imperium",
+        "scouts",
+        "tox-cycler-agents-of-the-imperium",
+        "assigned-agents-agents-of-the-imperium"
+      ],
+      profiles: [{ name: "Inquisitor Kroyle", stats: { M: "12\"", T: "4", SV: "3+", W: "6", LD: "6+", OC: "2", INV: "4+" }, notes: "" }],
+      base: "60mm",
+      weapons: [
+        {
+          id: "jindarii-tox-cycler",
+          name: "Jindarii tox\u2011cycler",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Jindarii tox\u2011cycler",
+              range: "36\"",
+              a: "1",
+              skill: "2+",
+              s: "6",
+              ap: "-2",
+              d: "2",
+              abilities: ["Anti-Monster 2+", "Heavy", "Precision"]
+            }
+          ]
+        },
+        {
+          id: "stubcarbine",
+          name: "Stubcarbine",
+          type: "ranged",
+          profiles: [{ name: "Stubcarbine", range: "12\"", a: "2", skill: "2+", s: "5", ap: "-2", d: "2", abilities: ["Pistol"] }]
+        },
+        {
+          id: "butcher-blade",
+          name: "Butcher blade",
+          type: "melee",
+          profiles: [{ name: "Butcher blade", range: "Melee", a: "5", skill: "3+", s: "4", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "garralisks-claws-and-teeth",
+          name: "Garralisk\u2019s claws and teeth",
+          type: "melee",
+          profiles: [
+            {
+              name: "Garralisk\u2019s claws and teeth",
+              range: "Melee",
+              a: "4",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Extra Attacks"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "lone-operative",
+          name: "Lone Operative",
+          label: "Lone Operative",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "on-my-signal-fire-agents-of-the-imperium",
+          name: "On My Signal, Fire!",
+          label: "On My Signal, Fire!",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "After this unit resolves its attacks, you can use this ability:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence (your On My Signal Fire Target). Until the end of the phase, each time a friendly unit makes an attack against it, you can re-roll Hit rolls for attacks made by friendly AGENTS OF THE IMPERIUM or BATTLELINE IMPERIUM INFANTRY models.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 6\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "tox-cycler-agents-of-the-imperium",
+          name: "Tox-cycler",
+          label: "Tox-cycler",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "If the target was hit by an attack by Jindarii Tox Cycler this phase, for the rest of the battle:\n  - Add 2 to the Strength characteristic of Jindarii Tox Cycler weapons equipped by models in this unit.\n  - Add 2 to the Damage characteristic of Jindarii Tox Cycler weapons equipped by models in this unit.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "assigned-agents-agents-of-the-imperium",
+          name: "Assigned Agents",
+          label: "Assigned Agents",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Inquisitor Kroyle",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "jindarii-tox-cycler": "Jindarii tox\u2011cycler",
+        stubcarbine: "Stubcarbine",
+        "butcher-blade": "Butcher blade",
+        "garralisks-claws-and-teeth": "Garralisk\u2019s claws and teeth"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Inquisitor Kroyle",
+            label: "Inquisitor Kroyle",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["butcher-blade", 1], ["garralisks-claws-and-teeth", 1], ["jindarii-tox-cycler", 1], ["stubcarbine", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["butcher-blade", 1], ["garralisks-claws-and-teeth", 1], ["jindarii-tox-cycler", 1], ["stubcarbine", 1]],
+            bare: 0,
+            caps: [["butcher-blade", 1], ["garralisks-claws-and-teeth", 1], ["jindarii-tox-cycler", 1], ["stubcarbine", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "inquisitorial-agents",
+      name: "Inquisitorial Agents",
+      aliases: [],
+      bsdata: ["4469-7239-717e-9abd"],
+      itemRefs: {
+        "0117-3fb8-aad2-c164": "agent-firearm",
+        "deb9-31fc-d62b-a1dd": "agent-melee-weapon",
+        "c8cb-29df-0f9f-9892": "eviscerator",
+        "5997-f3bb-a31d-9cee": "heavy-bolter-inquisitorial-agents",
+        "ed36-2443-653e-d0c6": "multi-melta",
+        "b7f1-c41e-ac32-6729": "mystic-stave",
+        "9b36-eb98-42ba-ed26": "plasma-cannon",
+        "a5a3-42ef-826a-2408": "plasma-pistol"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Grenades", "Imperium", "Retinue", "Inquisitorial Agents"],
+      factionKeywords: ["Agents of the Imperium"],
+      owned: ["Infantry", "Grenades", "Imperium", "Retinue", "Inquisitorial Agents", "Agents of the Imperium"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[6, null, 50, null, null], [7, 11, 100, null, null], [12, null, 100, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "inquisitorial-henchmen-agents-of-the-imperium",
+        "loyal-henchmen-agents-of-the-imperium",
+        "tome-skull-agents-of-the-imperium",
+        "assigned-agents-agents-of-the-imperium"
+      ],
+      profiles: [{ name: "Inquisitorial Agent", stats: { M: "6\"", T: "3", SV: "5+", W: "1", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "25mm",
+      weapons: [
+        {
+          id: "agent-firearm",
+          name: "Agent\u2019s Firearm",
+          type: "ranged",
+          profiles: [{ name: "Agent\u2019s Firearm", range: "12\"", a: "1", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "agent-melee-weapon",
+          name: "Agent melee weapon",
+          type: "melee",
+          profiles: [{ name: "Agent melee weapon", range: "Melee", a: "3", skill: "3+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "eviscerator",
+          name: "Eviscerator",
+          type: "melee",
+          profiles: [
+            { name: "Eviscerator", range: "Melee", a: "2", skill: "3+", s: "6", ap: "-2", d: "2", abilities: ["Devastating Wounds"] }
+          ]
+        },
+        {
+          id: "heavy-bolter-inquisitorial-agents",
+          name: "Heavy bolter",
+          type: "ranged",
+          profiles: [
+            { name: "Heavy bolter", range: "36\"", a: "3", skill: "4+", s: "5", ap: "-1", d: "2", abilities: ["Heavy", "Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "multi-melta",
+          name: "Multi-melta",
+          type: "ranged",
+          profiles: [
+            { name: "Multi-melta", range: "18\"", a: "2", skill: "4+", s: "9", ap: "-4", d: "D6", abilities: ["Heavy", "Melta 2"] }
+          ]
+        },
+        {
+          id: "mystic-stave",
+          name: "Mystic stave",
+          type: "melee",
+          profiles: [
+            {
+              name: "Mystic stave",
+              range: "Melee",
+              a: "2",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "D3",
+              abilities: ["Anti-Infantry 4+", "Psychic"]
+            }
+          ]
+        },
+        {
+          id: "plasma-cannon",
+          name: "Plasma cannon",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "36\"", a: "D3", skill: "4+", s: "7", ap: "-1", d: "1", abilities: ["Blast", "Heavy"] },
+            {
+              name: "Supercharge",
+              range: "36\"",
+              a: "D3",
+              skill: "4+",
+              s: "8",
+              ap: "-2",
+              d: "2",
+              abilities: ["Blast", "Hazardous", "Heavy"]
+            }
+          ]
+        },
+        {
+          id: "plasma-pistol",
+          name: "Plasma pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "12\"", a: "1", skill: "3+", s: "7", ap: "-1", d: "1", abilities: ["Pistol"] },
+            { name: "Supercharge", range: "12\"", a: "1", skill: "3+", s: "8", ap: "-2", d: "2", abilities: ["Hazardous", "Pistol"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "inquisitorial-henchmen-agents-of-the-imperium",
+          name: "Inquisitorial Henchmen",
+          label: "Inquisitorial Henchmen",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "You can use this ability: Unless your Army Faction is AGENTS OF THE IMPERIUM, your army can include at most 1 friendly INQUISITORIAL AGENTS unit for each friendly INQUISITOR unit in your army; they do not count toward the Retinue limit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "loyal-henchmen-agents-of-the-imperium",
+          name: "Loyal Henchmen",
+          label: "Loyal Henchmen",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this unit is being led by an INQUISITOR model, subtract 1 from the attacking unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "tome-skull-agents-of-the-imperium",
+          name: "Tome\u2010skull",
+          label: "Tome\u2010skull",
+          kind: "unit",
+          wargear: "tome-skull",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "At the start of each phase, you can use this ability, once per battle, enemy units within 6\" must take a Battle-shock test.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "assigned-agents-agents-of-the-imperium",
+          name: "Assigned Agents",
+          label: "Assigned Agents",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Inquisitorial Agent",
+          min: 5,
+          max: 10,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Gun Servitor",
+          min: 1,
+          max: 2,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "agent-firearm": "Agent\u2019s Firearm",
+        "agent-melee-weapon": "Agent melee weapon",
+        eviscerator: "Eviscerator",
+        "heavy-bolter-inquisitorial-agents": "Heavy bolter",
+        "multi-melta": "Multi-melta",
+        "mystic-stave": "Mystic stave",
+        "plasma-cannon": "Plasma cannon",
+        "plasma-pistol": "Plasma pistol",
+        "tome-skull": "Tome-skull"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Inquisitorial Agent",
+            label: "Inquisitorial Agent",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["agent-firearm", 1], ["agent-melee-weapon", 1], ["eviscerator", 1]],
+                  [["agent-firearm", 1], ["agent-melee-weapon", 1], ["mystic-stave", 1]],
+                  [["agent-firearm", 1], ["agent-melee-weapon", 1], ["plasma-pistol", 1]],
+                  [["agent-firearm", 1], ["agent-melee-weapon", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["agent-firearm", 1], ["agent-melee-weapon", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          },
+          {
+            name: "Gun Servitor",
+            label: "Gun Servitor",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["agent-melee-weapon", 1], ["heavy-bolter-inquisitorial-agents", 1]],
+                  [["agent-melee-weapon", 1], ["multi-melta", 1]],
+                  [["agent-melee-weapon", 1], ["plasma-cannon", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["agent-melee-weapon", 1], ["heavy-bolter-inquisitorial-agents", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [{ picks: 2, repeats: true, choices: [[], [["tome-skull", 1]]] }],
+        unitCaps: [],
+        limits: [
+          { row: null, points: [[6, 1, null], [11, 2, null]], choices: [[["tome-skull", 1]]] },
+          { row: "Inquisitorial Agent", points: [[0, 1, null], [10, 2, null]], choices: [[["eviscerator", 1]]] },
+          { row: "Inquisitorial Agent", points: [[0, 1, null], [10, 2, null]], choices: [[["mystic-stave", 1]]] },
+          { row: "Inquisitorial Agent", points: [[5, 1, null], [10, 2, null]], choices: [[["plasma-pistol", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [5, 1],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] }
+                  ],
+                  [{ mode: "regular", picks: [[0]] }]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [6, 1],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] }
+                  ],
+                  [{ mode: "regular", picks: [[0]] }]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [7, 1],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] }
+                  ],
+                  [{ mode: "regular", picks: [[0]] }]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [8, 1],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] }
+                  ],
+                  [{ mode: "regular", picks: [[0]] }]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [9, 1],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] }
+                  ],
+                  [{ mode: "regular", picks: [[0]] }]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 11,
+          splits: [
+            {
+              rows: [10, 1],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] }
+                  ],
+                  [{ mode: "regular", picks: [[0]] }]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 12,
+          splits: [
+            {
+              rows: [10, 2],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] }
+                  ],
+                  [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "inquisitorial-chimera",
+      name: "Inquisitorial Chimera",
+      aliases: [],
+      bsdata: ["ede2-ae50-5f5b-cced"],
+      itemRefs: {
+        "4d82-568a-e3fe-59f3": "armoured-tracks",
+        "9011-f8c8-b4de-3a18": "heavy-bolter",
+        "a7b5-94dc-187c-8350": "heavy-flamer",
+        "2468-06ef-8baa-e725": "heavy-stubber",
+        "ce19-6e63-68c1-b0b5": "heavy-stubber",
+        "ee0d-72d2-ad37-4b6b": "heavy-stubber",
+        "996b-13b4-622c-928e": "hunter-killer-missile",
+        "9d05-881a-09d9-ea6a": "lasgun-array",
+        "4e51-a46b-66ae-48f8": "multi-laser",
+        "a23b-cf3d-2384-5397": "storm-bolter"
+      },
+      role: "dedicated-transport",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Smoke", "Transport", "Dedicated Transport", "Imperium", "Inquisitorial Chimera", "Frame"],
+      factionKeywords: ["Agents of the Imperium"],
+      owned: [
+        "Vehicle",
+        "Smoke",
+        "Transport",
+        "Dedicated Transport",
+        "Imperium",
+        "Inquisitorial Chimera",
+        "Frame",
+        "Agents of the Imperium"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 60, 1, 3], [1, null, 70, 4, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["deadly-demise", "firing-deck", "rapid-deployment-agents-of-the-imperium", "assigned-agents-agents-of-the-imperium"],
+      profiles: [{ name: "Inquisitorial Chimera", stats: { M: "10\"", T: "9", SV: "3+", W: "11", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "Hull",
+      weapons: [
+        {
+          id: "armoured-tracks",
+          name: "Armoured tracks",
+          type: "melee",
+          profiles: [{ name: "Armoured tracks", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "heavy-bolter",
+          name: "Heavy bolter",
+          type: "ranged",
+          profiles: [
+            { name: "Heavy bolter", range: "36\"", a: "3", skill: "4+", s: "5", ap: "-1", d: "2", abilities: ["Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "heavy-flamer",
+          name: "Heavy flamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Heavy flamer",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "heavy-stubber",
+          name: "Heavy stubber",
+          type: "ranged",
+          profiles: [{ name: "Heavy stubber", range: "36\"", a: "3", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Rapid Fire 3"] }]
+        },
+        {
+          id: "hunter-killer-missile",
+          name: "Hunter-killer missile",
+          type: "ranged",
+          profiles: [
+            { name: "Hunter-killer missile", range: "48\"", a: "1", skill: "4+", s: "14", ap: "-3", d: "D6", abilities: ["One Shot"] }
+          ]
+        },
+        {
+          id: "lasgun-array",
+          name: "Lasgun array",
+          type: "ranged",
+          profiles: [{ name: "Lasgun array", range: "24\"", a: "6", skill: "4+", s: "3", ap: "0", d: "1", abilities: ["Rapid Fire 6"] }]
+        },
+        {
+          id: "multi-laser",
+          name: "Multi-laser",
+          type: "ranged",
+          profiles: [{ name: "Multi-laser", range: "36\"", a: "4", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "storm-bolter",
+          name: "Storm bolter",
+          type: "ranged",
+          profiles: [{ name: "Storm bolter", range: "24\"", a: "2", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Rapid Fire 2"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "firing-deck",
+          name: "Firing Deck",
+          label: "Firing Deck 2",
+          kind: "core",
+          wargear: null,
+          phases: ["movement", "shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "rapid-deployment-agents-of-the-imperium",
+          name: "Rapid Deployment",
+          label: "Rapid Deployment",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "charge"],
+          text: "Friendly units embarked within this unit are eligible to disembark even if their Transport Advanced this turn; if they do, they count as having made a Normal move that phase, and cannot declare a charge this turn.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "assigned-agents-agents-of-the-imperium",
+          name: "Assigned Agents",
+          label: "Assigned Agents",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 13, excluded: [] },
+      rows: [
+        {
+          name: "Inquisitorial Chimera",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-tracks": "Armoured tracks",
+        "heavy-bolter": "Heavy bolter",
+        "heavy-flamer": "Heavy flamer",
+        "heavy-stubber": "Heavy stubber",
+        "hunter-killer-missile": "Hunter-killer missile",
+        "lasgun-array": "Lasgun array",
+        "multi-laser": "Multi-laser",
+        "storm-bolter": "Storm bolter"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Inquisitorial Chimera",
+            label: "Inquisitorial Chimera",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["hunter-killer-missile", 1]]] },
+              { picks: 1, repeats: false, choices: [[["armoured-tracks", 1], ["lasgun-array", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["heavy-bolter", 1], ["heavy-flamer", 1], ["heavy-stubber", 1]],
+                  [["heavy-bolter", 1], ["heavy-flamer", 1], ["storm-bolter", 1]],
+                  [["heavy-bolter", 1], ["heavy-flamer", 1]],
+                  [["heavy-bolter", 1], ["heavy-stubber", 1], ["multi-laser", 1]],
+                  [["heavy-bolter", 1], ["multi-laser", 1], ["storm-bolter", 1]],
+                  [["heavy-bolter", 1], ["multi-laser", 1]],
+                  [["heavy-bolter", 2], ["heavy-stubber", 1]],
+                  [["heavy-bolter", 2], ["storm-bolter", 1]],
+                  [["heavy-bolter", 2]],
+                  [["heavy-flamer", 1], ["heavy-stubber", 1], ["multi-laser", 1]],
+                  [["heavy-flamer", 1], ["multi-laser", 1]],
+                  [["heavy-flamer", 2], ["heavy-stubber", 1]],
+                  [["heavy-flamer", 2], ["storm-bolter", 1]],
+                  [["heavy-flamer", 2]],
+                  [["storm-bolter", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [],
+            bare: 0,
+            caps: [
+              ["armoured-tracks", 1],
+              ["heavy-bolter", 2],
+              ["heavy-flamer", 2],
+              ["heavy-stubber", 1],
+              ["hunter-killer-missile", 1],
+              ["lasgun-array", 1],
+              ["multi-laser", 1],
+              ["storm-bolter", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [5]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "ministorum-priest",
+      name: "Ministorum Priest",
+      aliases: [],
+      bsdata: ["7554-37de-cd68-68a7"],
+      itemRefs: {
+        "5e5a-4508-ab6b-fc9d": "holy-pistol",
+        "b472-55d7-a21a-399e": "power-weapon-ministorum-priest",
+        "9d92-f59c-e9fb-6457": "zealots-vindictor"
+      },
+      role: "character",
+      attachmentRole: "support",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Imperium", "Ordo Hereticus", "Ministorum Priest"],
+      factionKeywords: ["Agents of the Imperium"],
+      owned: ["Infantry", "Character", "Imperium", "Ordo Hereticus", "Ministorum Priest", "Agents of the Imperium"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 40, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["holy-hatred-agents-of-the-imperium", "zealot-agents-of-the-imperium", "support"],
+      profiles: [{ name: "Ministorum Priest", stats: { M: "6\"", T: "3", SV: "6+", W: "3", LD: "7+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "holy-pistol",
+          name: "Holy pistol",
+          type: "ranged",
+          profiles: [{ name: "Holy pistol", range: "12\"", a: "3", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "power-weapon-ministorum-priest",
+          name: "Power weapon",
+          type: "melee",
+          profiles: [{ name: "Power weapon", range: "Melee", a: "3", skill: "4+", s: "4", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "zealots-vindictor",
+          name: "Zealot\u2019s vindictor",
+          type: "ranged",
+          profiles: [
+            { name: "Ranged", range: "12\"", a: "D6", skill: "N/A", s: "5", ap: "0", d: "1", abilities: ["Ignores Cover", "Torrent"] },
+            { name: "Melee", range: "Melee", a: "3", skill: "4+", s: "5", ap: "-1", d: "2", abilities: [] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "holy-hatred-agents-of-the-imperium",
+          name: "Holy Hatred",
+          label: "Holy Hatred",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While this model is leading a unit, melee weapons equipped by models in this unit gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "zealot-agents-of-the-imperium",
+          name: "Zealot",
+          label: "Zealot",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "Once per battle per unit, during the Fight phase, until the end of the phase, you can use this ability:\n  - Improve the Attacks characteristic of melee weapons equipped by this model by 3.\n  - Improve the Strength characteristic of melee weapons equipped by this model by 3.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "support",
+          name: "Support",
+          label: "Support",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Ministorum Priest",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "holy-pistol": "Holy pistol",
+        "power-weapon-ministorum-priest": "Power weapon",
+        "zealots-vindictor": "Zealot\u2019s vindictor"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Ministorum Priest",
+            label: "Ministorum Priest",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["holy-pistol", 1], ["power-weapon-ministorum-priest", 1]], [["zealots-vindictor", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["zealots-vindictor", 1]],
+            bare: 0,
+            caps: [["holy-pistol", 1], ["power-weapon-ministorum-priest", 1], ["zealots-vindictor", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: [
+          "sanctifiers",
+          "exaction-squad",
+          "imperial-navy-breachers",
+          "inquisitorial-agents",
+          "sisters-of-battle-squad",
+          "subductor-squad",
+          "vigilant-squad"
+        ],
+        groups: []
+      }
+    },
+    {
+      id: "navigator",
+      name: "Navigator",
+      aliases: [],
+      bsdata: ["55cf-8d86-affd-bc9b"],
+      itemRefs: { "8309-f4fd-e530-94ec": "force-orb-cane", "20bc-c286-7ea2-858b": "laspistol", "7e50-4dc-fae1-c2d4": "laspistol" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Psyker", "Imperium", "Voidfarers", "Navigator"],
+      factionKeywords: ["Agents of the Imperium"],
+      owned: ["Infantry", "Character", "Psyker", "Imperium", "Voidfarers", "Navigator", "Agents of the Imperium"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 60, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "gaze-into-the-empyrean-agents-of-the-imperium",
+        "leader",
+        "third-eye-agents-of-the-imperium",
+        "assigned-agents-agents-of-the-imperium"
+      ],
+      profiles: [{ name: "Navigator", stats: { M: "6\"", T: "3", SV: "5+", W: "3", LD: "7+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "force-orb-cane",
+          name: "Force\u2010orb cane",
+          type: "melee",
+          profiles: [
+            { name: "Force\u2010orb cane", range: "Melee", a: "3", skill: "4+", s: "6", ap: "-1", d: "D3", abilities: ["Psychic"] }
+          ]
+        },
+        {
+          id: "laspistol",
+          name: "Laspistol",
+          type: "ranged",
+          profiles: [{ name: "Laspistol", range: "12\"", a: "1", skill: "4+", s: "3", ap: "0", d: "1", abilities: ["Pistol"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "gaze-into-the-empyrean-agents-of-the-imperium",
+          name: "Gaze into the Empyrean  (Psychic)",
+          label: "Gaze into the Empyrean  (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Enemy units cannot be set up on the battlefield from Strategic Reserves within 12\" of this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "third-eye-agents-of-the-imperium",
+          name: "Third Eye (Psychic)",
+          label: "Third Eye (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "At the start of your Shooting phase, until the end of the phase:\n  - Select one enemy unit that is within 12\" of this model and visible to this model:\n    - If the selected unit has the INFANTRY keyword, that unit must take a Battle-shock test, applying -2 to that test.\n    - Unless the selected unit has the INFANTRY keyword, that unit must take a Battle-shock test.\n    - If the triggering battle shock roll was a failure, that unit suffers 3 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "assigned-agents-agents-of-the-imperium",
+          name: "Assigned Agents",
+          label: "Assigned Agents",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Navigator",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "force-orb-cane": "Force\u2010orb cane", laspistol: "Laspistol" },
+      loadout: {
+        rows: [
+          {
+            name: "Navigator",
+            label: "Navigator",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["force-orb-cane", 1], ["laspistol", 1]]] }],
+            alternate: [],
+            template: [],
+            bare: 0,
+            caps: [["force-orb-cane", 1], ["laspistol", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["imperial-navy-breachers", "voidsmen-at-arms"], groups: [] }
+    },
+    {
+      id: "rogue-trader-entourage",
+      name: "Rogue Trader Entourage",
+      aliases: [],
+      bsdata: ["9360-d8b2-cd92-9e7f"],
+      itemRefs: {
+        "cb73-3a77-d189-75d2": "close-combat-weapon-rogue-trader-entourage",
+        "4892-1903-8b90-a7f1": "dartmask",
+        "8782-4837-c336-c95e": "death-cult-power-blade",
+        "4f7b-c41-7df2-92a0": "household-pistol",
+        "20bc-c286-7ea2-858b": "laspistol",
+        "7e50-4dc-fae1-c2d4": "laspistol",
+        "7d50-22c0-775e-a1ce": "monomolecular-cane-rapier",
+        "40f2-f33c-ac95-3eb8": "voltaic-pistol"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Grenades", "Imperium", "Voidfarers", "Rogue Trader Entourage", "Character"],
+      factionKeywords: ["Agents of the Imperium"],
+      owned: ["Infantry", "Grenades", "Imperium", "Voidfarers", "Rogue Trader Entourage", "Character", "Agents of the Imperium"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[4, null, 75, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "backroom-deals-agents-of-the-imperium",
+        "healing-serum-agents-of-the-imperium",
+        "leader",
+        "warrant-of-trade-agents-of-the-imperium",
+        "assigned-agents-agents-of-the-imperium"
+      ],
+      profiles: [
+        { name: "Rogue Trader", stats: { M: "6\"", T: "3", SV: "4+", W: "4", LD: "6+", OC: "1", INV: "4+" }, notes: "" },
+        { name: "Rejuvenat Adept", stats: { M: "6\"", T: "3", SV: "4+", W: "2", LD: "7+", OC: "1", INV: "4+" }, notes: "" }
+      ],
+      base: "25mm",
+      weapons: [
+        {
+          id: "close-combat-weapon-rogue-trader-entourage",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "1", skill: "4+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "dartmask",
+          name: "Dartmask",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Dartmask",
+              range: "12\"",
+              a: "1",
+              skill: "4+",
+              s: "2",
+              ap: "-1",
+              d: "D3",
+              abilities: ["Anti-Infantry 2+", "Pistol", "Precision"]
+            }
+          ]
+        },
+        {
+          id: "death-cult-power-blade",
+          name: "Death Cult power blade",
+          type: "melee",
+          profiles: [
+            { name: "Death Cult power blade", range: "Melee", a: "5", skill: "2+", s: "4", ap: "-2", d: "1", abilities: ["Precision"] }
+          ]
+        },
+        {
+          id: "household-pistol",
+          name: "Household pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Household pistol",
+              range: "12\"",
+              a: "2",
+              skill: "3+",
+              s: "5",
+              ap: "-2",
+              d: "2",
+              abilities: ["Devastating Wounds", "Pistol"]
+            }
+          ]
+        },
+        {
+          id: "laspistol",
+          name: "Laspistol",
+          type: "ranged",
+          profiles: [{ name: "Laspistol", range: "12\"", a: "1", skill: "4+", s: "3", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "monomolecular-cane-rapier",
+          name: "Monomolecular cane-rapier",
+          type: "melee",
+          profiles: [{ name: "Monomolecular cane-rapier", range: "Melee", a: "4", skill: "3+", s: "4", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "voltaic-pistol",
+          name: "Voltaic pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Voltaic pistol",
+              range: "12\"",
+              a: "3",
+              skill: "3+",
+              s: "4",
+              ap: "-2",
+              d: "1",
+              abilities: ["Pistol", "Sustained Hits 2"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "backroom-deals-agents-of-the-imperium",
+          name: "Backroom Deals",
+          label: "Backroom Deals",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "While this model is leading a unit, this unit gains the Infiltrators ability.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "healing-serum-agents-of-the-imperium",
+          name: "Healing serum",
+          label: "Healing serum",
+          kind: "unit",
+          wargear: "healing-serum",
+          phases: ["command"],
+          text: "At the start of your Command phase, you can use this ability, while this unit is below its Starting Strength, return D3 destroyed models (excluding CHARACTER models) to this unit, each with its full wounds remaining.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "warrant-of-trade-agents-of-the-imperium",
+          name: "Warrant of Trade",
+          label: "Warrant of Trade",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "Select up to 3 friendly IMPERIUM BATTLELINE units. Those units can be removed from the battlefield and set up again.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "assigned-agents-agents-of-the-imperium",
+          name: "Assigned Agents",
+          label: "Assigned Agents",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Rogue Trader",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Death Cult Assassin",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Lectro\u2010Maester",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Rejuvenat Adept",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "close-combat-weapon-rogue-trader-entourage": "Close combat weapon",
+        dartmask: "Dartmask",
+        "death-cult-power-blade": "Death Cult power blade",
+        "household-pistol": "Household pistol",
+        laspistol: "Laspistol",
+        "monomolecular-cane-rapier": "Monomolecular cane-rapier",
+        "voltaic-pistol": "Voltaic pistol",
+        "healing-serum": "Healing serum"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Rogue Trader",
+            label: "Rogue Trader",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["household-pistol", 1], ["monomolecular-cane-rapier", 1]]] }],
+            alternate: [],
+            template: [["household-pistol", 1], ["monomolecular-cane-rapier", 1]],
+            bare: 0,
+            caps: [["household-pistol", 1], ["monomolecular-cane-rapier", 1]],
+            individual: false
+          },
+          {
+            name: "Death Cult Assassin",
+            label: "Death Cult Assassin",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["dartmask", 1], ["death-cult-power-blade", 1]]] }],
+            alternate: [],
+            template: [["dartmask", 1], ["death-cult-power-blade", 1]],
+            bare: 0,
+            caps: [["dartmask", 1], ["death-cult-power-blade", 1]],
+            individual: false
+          },
+          {
+            name: "Lectro\u2010Maester",
+            label: "Lectro\u2010Maester",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["close-combat-weapon-rogue-trader-entourage", 1], ["voltaic-pistol", 1]]] }],
+            alternate: [],
+            template: [["close-combat-weapon-rogue-trader-entourage", 1], ["voltaic-pistol", 1]],
+            bare: 0,
+            caps: [["close-combat-weapon-rogue-trader-entourage", 1], ["voltaic-pistol", 1]],
+            individual: false
+          },
+          {
+            name: "Rejuvenat Adept",
+            label: "Rejuvenat Adept",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["close-combat-weapon-rogue-trader-entourage", 1], ["healing-serum", 1], ["laspistol", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon-rogue-trader-entourage", 1], ["healing-serum", 1], ["laspistol", 1]],
+            bare: 0,
+            caps: [["close-combat-weapon-rogue-trader-entourage", 1], ["healing-serum", 1], ["laspistol", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [1, 1, 1, 1],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: { ids: ["imperial-navy-breachers", "voidsmen-at-arms"], groups: [] }
+    },
+    {
+      id: "sanctifiers",
+      name: "Sanctifiers",
+      aliases: [],
+      bsdata: ["4e74-3710-7a66-9d6c"],
+      itemRefs: {
+        "96d7-9d39-74c3-7b54": "burning-hands",
+        "1212-3a92-d112-1ab0": "close-combat-weapon",
+        "4390-8330-50de-be62": "close-combat-weapon",
+        "cf7f-823a-84d1-af1f": "close-combat-weapon",
+        "05a0-b6ef-1ab3-10af": "death-cult-blades",
+        "882e-6343-ba20-3dcb": "holy-fire",
+        "a02e-51a4-cc11-9623": "holy-fire",
+        "f1ff-e2f6-852a-ec0b": "meltagun",
+        "375e-b143-c7b6-d71e": "ministorum-flamer",
+        "3035-91a8-7c70-8f9c": "ministorum-hand-flamer",
+        "795b-1935-c6c9-7fbc": "ministorum-hand-flamer",
+        "f09e-982f-65f5-728f": "plasma-gun",
+        "e56f-68cb-9b0c-0e28": "sanctifier-melee-weapon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Grenades", "Imperium", "Retinue", "Sanctifiers"],
+      factionKeywords: ["Agents of the Imperium"],
+      owned: ["Infantry", "Grenades", "Imperium", "Retinue", "Sanctifiers", "Agents of the Imperium"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[9, null, 100, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "cherub-agents-of-the-imperium",
+        "ministorum-sermon-agents-of-the-imperium",
+        "salvationist-medikit-agents-of-the-imperium",
+        "scouts",
+        "simulacrum-imperialis-agents-of-the-imperium",
+        "atttached-unit-agents-of-the-imperium",
+        "assigned-agents-agents-of-the-imperium"
+      ],
+      profiles: [
+        { name: "Miraculist", stats: { M: "6\"", T: "3", SV: "6+", W: "1", LD: "7+", OC: "1", INV: "5+" }, notes: "" },
+        { name: "Salvationist", stats: { M: "6\"", T: "3", SV: "6+", W: "1", LD: "7+", OC: "1", INV: "5+" }, notes: "" },
+        { name: "Death Cult Assassin", stats: { M: "6\"", T: "3", SV: "6+", W: "1", LD: "7+", OC: "1", INV: "5+" }, notes: "" },
+        { name: "Missionary", stats: { M: "6\"", T: "3", SV: "6+", W: "1", LD: "7+", OC: "1", INV: "5+" }, notes: "" },
+        { name: "Sanctifier", stats: { M: "6\"", T: "3", SV: "6+", W: "1", LD: "7+", OC: "1", INV: "5+" }, notes: "" }
+      ],
+      base: "25mm",
+      weapons: [
+        {
+          id: "burning-hands",
+          name: "Burning hands",
+          type: "melee",
+          profiles: [
+            { name: "Burning hands", range: "Melee", a: "1", skill: "2+", s: "6", ap: "-2", d: "3", abilities: ["Devastating Wounds"] }
+          ]
+        },
+        {
+          id: "close-combat-weapon",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "3+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "death-cult-blades",
+          name: "Death Cult blades",
+          type: "melee",
+          profiles: [{ name: "Death Cult blades", range: "Melee", a: "4", skill: "2+", s: "4", ap: "-2", d: "1", abilities: ["Precision"] }]
+        },
+        {
+          id: "holy-fire",
+          name: "Holy fire",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Holy fire",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "6",
+              ap: "-1",
+              d: "2",
+              abilities: ["Ignores Cover", "One Shot", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "meltagun",
+          name: "Meltagun",
+          type: "ranged",
+          profiles: [{ name: "Meltagun", range: "12\"", a: "1", skill: "4+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2"] }]
+        },
+        {
+          id: "ministorum-flamer",
+          name: "Ministorum flamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Ministorum flamer",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "ministorum-hand-flamer",
+          name: "Ministorum hand flamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Ministorum hand flamer",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Ignores Cover", "Pistol", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "plasma-gun",
+          name: "Plasma gun",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "24\"", a: "1", skill: "4+", s: "7", ap: "-2", d: "1", abilities: ["Rapid Fire 1"] },
+            { name: "Supercharge", range: "24\"", a: "1", skill: "4+", s: "8", ap: "-3", d: "2", abilities: ["Hazardous", "Rapid Fire 1"] }
+          ]
+        },
+        {
+          id: "sanctifier-melee-weapon",
+          name: "Sanctifier melee weapon",
+          type: "melee",
+          profiles: [{ name: "Sanctifier melee weapon", range: "Melee", a: "3", skill: "3+", s: "3", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "cherub-agents-of-the-imperium",
+          name: "Cherub",
+          label: "Cherub",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "Once per battle per unit, you can use this ability:\n  - The Command Re Roll Stratagem that targets this unit costs 0 CP.\n  - This unit's Command Re Roll ability has no limit on its number of uses, and this use does not count toward that ability's limit for other units.\n  - Place a Cherub marker.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "ministorum-sermon-agents-of-the-imperium",
+          name: "Ministorum Sermon",
+          label: "Ministorum Sermon",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "If this unit has the MINISTORUM PRIEST keyword, while making melee attacks, add 1 to this unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "salvationist-medikit-agents-of-the-imperium",
+          name: "Salvationist Medikit",
+          label: "Salvationist Medikit",
+          kind: "unit",
+          wargear: "salvationist-medikit",
+          phases: ["command"],
+          text: "During your Command phase, while this model is on the battlefield, you can return D3 destroyed models (excluding CHARACTER models) to this unit, each with its full wounds remaining.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 6\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "simulacrum-imperialis-agents-of-the-imperium",
+          name: "Simulacrum Imperialis",
+          label: "Simulacrum Imperialis",
+          kind: "unit",
+          wargear: "simulacrum-imperialis",
+          phases: ["command"],
+          text: "Improve this unit's Leadership characteristic by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "atttached-unit-agents-of-the-imperium",
+          name: "Atttached Unit",
+          label: "Atttached Unit",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "A friendly model with the INQUISITOR or MINISTORUM PRIEST keyword with the Leader ability that can be attached to friendly SISTERS OF BATTLE SQUAD units can also be attached to this unit.\nWhen declaring Battle Formations, Leader models in this unit gain the following rules (while this model is leading a unit, this model gains the Scouts 6\" ability).",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "assigned-agents-agents-of-the-imperium",
+          name: "Assigned Agents",
+          label: "Assigned Agents",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Missionary",
+          min: 2,
+          max: 2,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Miraculist",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Salvationist",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Death Cult Assassin",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Sanctifier",
+          min: 4,
+          max: 4,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "burning-hands": "Burning hands",
+        "close-combat-weapon": "Close combat weapon",
+        "death-cult-blades": "Death Cult blades",
+        "holy-fire": "Holy fire",
+        meltagun: "Meltagun",
+        "ministorum-flamer": "Ministorum flamer",
+        "ministorum-hand-flamer": "Ministorum hand flamer",
+        "plasma-gun": "Plasma gun",
+        "sanctifier-melee-weapon": "Sanctifier melee weapon",
+        "salvationist-medikit": "Salvationist Medikit",
+        "simulacrum-imperialis": "Simulacrum imperialis"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Missionary",
+            label: "Missionary",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["holy-fire", 1], ["plasma-gun", 1], ["sanctifier-melee-weapon", 1]],
+                  [["meltagun", 1], ["sanctifier-melee-weapon", 1]],
+                  [["ministorum-flamer", 1], ["sanctifier-melee-weapon", 1]],
+                  [["plasma-gun", 1], ["sanctifier-melee-weapon", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [],
+            bare: 0,
+            caps: [["holy-fire", 1], ["meltagun", 1], ["ministorum-flamer", 1], ["plasma-gun", 1]],
+            individual: false
+          },
+          {
+            name: "Miraculist",
+            label: "Miraculist",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["burning-hands", 1], ["holy-fire", 1]]] }],
+            alternate: [],
+            template: [],
+            bare: 0,
+            caps: [["burning-hands", 1], ["holy-fire", 1]],
+            individual: false
+          },
+          {
+            name: "Salvationist",
+            label: "Salvationist",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["close-combat-weapon", 1], ["salvationist-medikit", 1]]] }],
+            alternate: [],
+            template: [],
+            bare: 0,
+            caps: [["close-combat-weapon", 1], ["salvationist-medikit", 1]],
+            individual: false
+          },
+          {
+            name: "Death Cult Assassin",
+            label: "Death Cult Assassin",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["death-cult-blades", 1]]] }],
+            alternate: [],
+            template: [],
+            bare: 0,
+            caps: [["death-cult-blades", 1]],
+            individual: false
+          },
+          {
+            name: "Sanctifier",
+            label: "Sanctifier",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["close-combat-weapon", 1], ["ministorum-hand-flamer", 1], ["simulacrum-imperialis", 1]],
+                  [["close-combat-weapon", 1], ["ministorum-hand-flamer", 2]],
+                  [["ministorum-hand-flamer", 1], ["sanctifier-melee-weapon", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [],
+            bare: 0,
+            caps: [["close-combat-weapon", 2], ["simulacrum-imperialis", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [2, 1, 1, 1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[2]] }, { mode: "regular", picks: [[3]] }],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "sisters-of-battle-immolator",
+      name: "Sisters of Battle Immolator",
+      aliases: [],
+      bsdata: ["a5c9-2cb7-d874-8169"],
+      itemRefs: {
+        "4d82-568a-e3fe-59f3": "armoured-tracks",
+        "9011-f8c8-b4de-3a18": "heavy-bolter-sisters-of-battle-immolator",
+        "996b-13b4-622c-928e": "hunter-killer-missile-sisters-of-battle-immolator",
+        "19b7-6386-4bb6-64b1": "immolation-flamers",
+        "a252-b2e5-1d52-2da1": "twin-heavy-bolter",
+        "3703-6aa9-a239-b0af": "twin-multi-melta"
+      },
+      role: "dedicated-transport",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: [
+        "Vehicle",
+        "Smoke",
+        "Transport",
+        "Dedicated Transport",
+        "Imperium",
+        "Ordo Hereticus",
+        "Sisters of Battle Immolator",
+        "Frame"
+      ],
+      factionKeywords: ["Agents of the Imperium"],
+      owned: [
+        "Vehicle",
+        "Smoke",
+        "Transport",
+        "Dedicated Transport",
+        "Imperium",
+        "Ordo Hereticus",
+        "Sisters of Battle Immolator",
+        "Frame",
+        "Agents of the Imperium"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 90, 1, 3], [1, null, 100, 4, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [["twin-multi-melta", 15]],
+      abilityIds: ["purge-and-cleanse-agents-of-the-imperium", "deadly-demise", "assigned-agents-agents-of-the-imperium"],
+      profiles: [
+        { name: "Sisters of Battle Immolator", stats: { M: "12\"", T: "10", SV: "3+", W: "11", LD: "7+", OC: "2", INV: "6+" }, notes: "" }
+      ],
+      base: "Hull",
+      weapons: [
+        {
+          id: "armoured-tracks",
+          name: "Armoured tracks",
+          type: "melee",
+          profiles: [{ name: "Armoured tracks", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "heavy-bolter-sisters-of-battle-immolator",
+          name: "Heavy bolter",
+          type: "ranged",
+          profiles: [
+            { name: "Heavy bolter", range: "36\"", a: "3", skill: "3+", s: "5", ap: "-1", d: "2", abilities: ["Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "hunter-killer-missile-sisters-of-battle-immolator",
+          name: "Hunter-killer missile",
+          type: "ranged",
+          profiles: [
+            { name: "Hunter-killer missile", range: "48\"", a: "1", skill: "2+", s: "14", ap: "-3", d: "D6", abilities: ["One Shot"] }
+          ]
+        },
+        {
+          id: "immolation-flamers",
+          name: "Immolation flamers",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Immolation flamers",
+              range: "18\"",
+              a: "2D6",
+              skill: "N/A",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "twin-heavy-bolter",
+          name: "Twin heavy bolter",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin heavy bolter",
+              range: "36\"",
+              a: "3",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "2",
+              abilities: ["Sustained Hits 2", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "twin-multi-melta",
+          name: "Twin multi-melta",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin multi-melta",
+              range: "18\"",
+              a: "2",
+              skill: "3+",
+              s: "9",
+              ap: "-4",
+              d: "D6",
+              abilities: ["Melta 2", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "purge-and-cleanse-agents-of-the-imperium",
+          name: "Purge and Cleanse",
+          label: "Purge and Cleanse",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "After this unit resolves its attacks, until the end of the phase, select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence. That unit cannot benefit from Cover.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "assigned-agents-agents-of-the-imperium",
+          name: "Assigned Agents",
+          label: "Assigned Agents",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 6, excluded: [] },
+      rows: [
+        {
+          name: "Sisters of Battle Immolator",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-tracks": "Armoured tracks",
+        "heavy-bolter-sisters-of-battle-immolator": "Heavy bolter",
+        "hunter-killer-missile-sisters-of-battle-immolator": "Hunter-killer missile",
+        "immolation-flamers": "Immolation flamers",
+        "twin-heavy-bolter": "Twin heavy bolter",
+        "twin-multi-melta": "Twin multi-melta"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Sisters of Battle Immolator",
+            label: "Sisters of Battle Immolator",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["hunter-killer-missile-sisters-of-battle-immolator", 1]]] },
+              { picks: 1, repeats: false, choices: [[["armoured-tracks", 1], ["heavy-bolter-sisters-of-battle-immolator", 1]]] },
+              { picks: 1, repeats: false, choices: [[["immolation-flamers", 1]], [["twin-heavy-bolter", 1]], [["twin-multi-melta", 1]]] }
+            ],
+            alternate: [],
+            template: [["armoured-tracks", 1], ["heavy-bolter-sisters-of-battle-immolator", 1], ["immolation-flamers", 1]],
+            bare: 0,
+            caps: [
+              ["armoured-tracks", 1],
+              ["heavy-bolter-sisters-of-battle-immolator", 1],
+              ["hunter-killer-missile-sisters-of-battle-immolator", 1],
+              ["immolation-flamers", 1],
+              ["twin-heavy-bolter", 1],
+              ["twin-multi-melta", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "sisters-of-battle-squad",
+      name: "Sisters of Battle Squad",
+      aliases: [],
+      bsdata: ["73fc-a193-7da1-d9c4"],
+      itemRefs: {
+        "3e87-7694-4199-d1bc": "artificer-crafted-storm-bolter",
+        "5314-726f-72ba-9014": "bolt-pistol",
+        "634-7616-fa7e-2f37": "bolt-pistol",
+        "bb9d-69e-3591-4d48": "bolt-pistol",
+        "3eb9-87b7-e40f-3069": "boltgun-sisters-of-battle-squad",
+        "491a-2bbc-b43c-b4d": "boltgun-sisters-of-battle-squad",
+        "6473-407b-5c20-59c2": "chainsword-sisters-of-battle-squad",
+        "5966-8ea2-54a-1edb": "close-combat-weapon-sisters-of-battle-squad",
+        "fe9f-dcad-eee4-90ed": "combi-weapon-sisters-of-battle-squad",
+        "c9db-5c5b-bddf-a265": "condemnor-boltgun",
+        "1f3b-46f4-5972-1e57": "heavy-bolter-sisters-of-battle-squad",
+        "57c2-825c-43a4-639c": "inferno-pistol",
+        "0442-5237-54d9-69d0": "meltagun-sisters-of-battle-squad",
+        "375e-b143-c7b6-d71e": "ministorum-flamer",
+        "3035-91a8-7c70-8f9c": "ministorum-hand-flamer",
+        "795b-1935-c6c9-7fbc": "ministorum-hand-flamer",
+        "20ba-f744-916c-19f4": "ministorum-heavy-flamer",
+        "ed36-2443-653e-d0c6": "multi-melta",
+        "51d5-4da4-dc3a-a312": "plasma-pistol-sisters-of-battle-squad",
+        "618a-ae63-7ca0-45a0": "power-weapon-sisters-of-battle-squad"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Grenades", "Imperium", "Ordo Hereticus", "Requisitioned", "Sisters of Battle Squad"],
+      factionKeywords: ["Agents of the Imperium"],
+      owned: ["Infantry", "Grenades", "Imperium", "Ordo Hereticus", "Requisitioned", "Sisters of Battle Squad", "Agents of the Imperium"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[10, null, 100, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "defenders-of-the-faith-agents-of-the-imperium",
+        "incensor-cherub-agents-of-the-imperium",
+        "simulacrum-imperialis-agents-of-the-imperium",
+        "assigned-agents-agents-of-the-imperium"
+      ],
+      profiles: [{ name: "Battle Sister", stats: { M: "6\"", T: "3", SV: "3+", W: "1", LD: "7+", OC: "2", INV: "6+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "artificer-crafted-storm-bolter",
+          name: "Artificer-crafted storm bolter",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Artificer-crafted storm bolter",
+              range: "24\"",
+              a: "2",
+              skill: "3+",
+              s: "4",
+              ap: "0",
+              d: "2",
+              abilities: ["Rapid Fire 2"]
+            }
+          ]
+        },
+        {
+          id: "bolt-pistol",
+          name: "Bolt pistol",
+          type: "ranged",
+          profiles: [{ name: "Bolt pistol", range: "12\"", a: "1", skill: "3+", s: "4", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "boltgun-sisters-of-battle-squad",
+          name: "Boltgun",
+          type: "ranged",
+          profiles: [{ name: "Boltgun", range: "24\"", a: "1", skill: "3+", s: "4", ap: "0", d: "1", abilities: ["Rapid Fire 1"] }]
+        },
+        {
+          id: "chainsword-sisters-of-battle-squad",
+          name: "Chainsword",
+          type: "melee",
+          profiles: [{ name: "Chainsword", range: "Melee", a: "3", skill: "4+", s: "3", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "close-combat-weapon-sisters-of-battle-squad",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "1", skill: "4+", s: "3", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "combi-weapon-sisters-of-battle-squad",
+          name: "Combi-weapon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Combi-weapon",
+              range: "24\"",
+              a: "1",
+              skill: "4+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Anti-Infantry 4+", "Devastating Wounds", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "condemnor-boltgun",
+          name: "Condemnor boltgun",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Condemnor boltgun",
+              range: "24\"",
+              a: "1",
+              skill: "3+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Anti-Psyker 2+", "Devastating Wounds", "Precision", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "heavy-bolter-sisters-of-battle-squad",
+          name: "Heavy bolter",
+          type: "ranged",
+          profiles: [
+            { name: "Heavy bolter", range: "36\"", a: "3", skill: "4+", s: "5", ap: "-1", d: "2", abilities: ["Heavy", "Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "inferno-pistol",
+          name: "Inferno pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Inferno pistol", range: "6\"", a: "1", skill: "3+", s: "8", ap: "-4", d: "D3", abilities: ["Melta 2", "Pistol"] }
+          ]
+        },
+        {
+          id: "meltagun-sisters-of-battle-squad",
+          name: "Meltagun",
+          type: "ranged",
+          profiles: [{ name: "Meltagun", range: "12\"", a: "1", skill: "3+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2"] }]
+        },
+        {
+          id: "ministorum-flamer",
+          name: "Ministorum flamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Ministorum flamer",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "ministorum-hand-flamer",
+          name: "Ministorum hand flamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Ministorum hand flamer",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Ignores Cover", "Pistol", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "ministorum-heavy-flamer",
+          name: "Ministorum heavy flamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Ministorum heavy flamer",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "multi-melta",
+          name: "Multi-melta",
+          type: "ranged",
+          profiles: [
+            { name: "Multi-melta", range: "18\"", a: "2", skill: "4+", s: "9", ap: "-4", d: "D6", abilities: ["Heavy", "Melta 2"] }
+          ]
+        },
+        {
+          id: "plasma-pistol-sisters-of-battle-squad",
+          name: "Plasma pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "12\"", a: "1", skill: "3+", s: "7", ap: "-2", d: "1", abilities: ["Pistol"] },
+            { name: "Supercharge", range: "12\"", a: "1", skill: "3+", s: "8", ap: "-3", d: "2", abilities: ["Hazardous", "Pistol"] }
+          ]
+        },
+        {
+          id: "power-weapon-sisters-of-battle-squad",
+          name: "Power weapon",
+          type: "melee",
+          profiles: [{ name: "Power weapon", range: "Melee", a: "2", skill: "4+", s: "4", ap: "-2", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "defenders-of-the-faith-agents-of-the-imperium",
+          name: "Defenders of the Faith",
+          label: "Defenders of the Faith",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "At the end of your Command phase, while this unit is within range of an objective marker you control, objective markers this unit controls remain under your control until your opponent's Level of Control over them is greater than yours at the end of a phase.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "incensor-cherub-agents-of-the-imperium",
+          name: "Incensor Cherub",
+          label: "Incensor Cherub",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "Once per battle per unit, you can use this ability:\n  - The Command Re Roll Stratagem that targets this unit costs 0 CP.\n  - This unit is eligible to be targeted with the Command Re Roll Stratagem even if it has already been targeted with that Stratagem this phase.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "simulacrum-imperialis-agents-of-the-imperium",
+          name: "Simulacrum Imperialis",
+          label: "Simulacrum Imperialis",
+          kind: "unit",
+          wargear: "simulacrum-imperialis",
+          phases: ["command"],
+          text: "Improve this unit's Leadership characteristic by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "assigned-agents-agents-of-the-imperium",
+          name: "Assigned Agents",
+          label: "Assigned Agents",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Sister Superior",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Battle Sister",
+          min: 9,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "artificer-crafted-storm-bolter": "Artificer-crafted storm bolter",
+        "bolt-pistol": "Bolt pistol",
+        "boltgun-sisters-of-battle-squad": "Boltgun",
+        "chainsword-sisters-of-battle-squad": "Chainsword",
+        "close-combat-weapon-sisters-of-battle-squad": "Close combat weapon",
+        "combi-weapon-sisters-of-battle-squad": "Combi-weapon",
+        "condemnor-boltgun": "Condemnor boltgun",
+        "heavy-bolter-sisters-of-battle-squad": "Heavy bolter",
+        "inferno-pistol": "Inferno pistol",
+        "meltagun-sisters-of-battle-squad": "Meltagun",
+        "ministorum-flamer": "Ministorum flamer",
+        "ministorum-hand-flamer": "Ministorum hand flamer",
+        "ministorum-heavy-flamer": "Ministorum heavy flamer",
+        "multi-melta": "Multi-melta",
+        "plasma-pistol-sisters-of-battle-squad": "Plasma pistol",
+        "power-weapon-sisters-of-battle-squad": "Power weapon",
+        "simulacrum-imperialis": "Simulacrum imperialis"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Sister Superior",
+            label: "Sister Superior",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[], [["chainsword-sisters-of-battle-squad", 1]], [["power-weapon-sisters-of-battle-squad", 1]]]
+              },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["bolt-pistol", 1], ["boltgun-sisters-of-battle-squad", 1]],
+                  [["bolt-pistol", 1], ["combi-weapon-sisters-of-battle-squad", 1]],
+                  [["bolt-pistol", 1], ["condemnor-boltgun", 1]],
+                  [["bolt-pistol", 1], ["inferno-pistol", 1]],
+                  [["bolt-pistol", 1], ["ministorum-hand-flamer", 1]],
+                  [["bolt-pistol", 1], ["plasma-pistol-sisters-of-battle-squad", 1]],
+                  [["bolt-pistol", 2]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon-sisters-of-battle-squad", 1]]] }
+            ],
+            alternate: [],
+            template: [["bolt-pistol", 1], ["boltgun-sisters-of-battle-squad", 1], ["close-combat-weapon-sisters-of-battle-squad", 1]],
+            bare: 0,
+            caps: [
+              ["bolt-pistol", 2],
+              ["boltgun-sisters-of-battle-squad", 1],
+              ["chainsword-sisters-of-battle-squad", 1],
+              ["close-combat-weapon-sisters-of-battle-squad", 1],
+              ["combi-weapon-sisters-of-battle-squad", 1],
+              ["condemnor-boltgun", 1],
+              ["inferno-pistol", 1],
+              ["ministorum-hand-flamer", 1],
+              ["plasma-pistol-sisters-of-battle-squad", 1],
+              ["power-weapon-sisters-of-battle-squad", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Battle Sister",
+            label: "Battle Sister",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["artificer-crafted-storm-bolter", 1]],
+                  [["boltgun-sisters-of-battle-squad", 1], ["simulacrum-imperialis", 1]],
+                  [["boltgun-sisters-of-battle-squad", 1]],
+                  [["heavy-bolter-sisters-of-battle-squad", 1]],
+                  [["meltagun-sisters-of-battle-squad", 1]],
+                  [["ministorum-flamer", 1]],
+                  [["ministorum-heavy-flamer", 1]],
+                  [["multi-melta", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["bolt-pistol", 1], ["close-combat-weapon-sisters-of-battle-squad", 1]]] }
+            ],
+            alternate: [],
+            template: [["bolt-pistol", 1], ["boltgun-sisters-of-battle-squad", 1], ["close-combat-weapon-sisters-of-battle-squad", 1]],
+            bare: 0,
+            caps: [
+              ["artificer-crafted-storm-bolter", 2],
+              ["heavy-bolter-sisters-of-battle-squad", 1],
+              ["meltagun-sisters-of-battle-squad", 2],
+              ["ministorum-flamer", 2],
+              ["ministorum-heavy-flamer", 1],
+              ["multi-melta", 1],
+              ["simulacrum-imperialis", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          {
+            row: "Battle Sister",
+            points: [[0, 1, null]],
+            choices: [
+              [["artificer-crafted-storm-bolter", 1], ["heavy-bolter-sisters-of-battle-squad", 1]],
+              [["artificer-crafted-storm-bolter", 1], ["meltagun-sisters-of-battle-squad", 1]],
+              [["artificer-crafted-storm-bolter", 1], ["ministorum-flamer", 1]],
+              [["artificer-crafted-storm-bolter", 1], ["ministorum-heavy-flamer", 1]],
+              [["artificer-crafted-storm-bolter", 1], ["multi-melta", 1]],
+              [["artificer-crafted-storm-bolter", 1]],
+              [["artificer-crafted-storm-bolter", 2]],
+              [["heavy-bolter-sisters-of-battle-squad", 1], ["meltagun-sisters-of-battle-squad", 1]],
+              [["heavy-bolter-sisters-of-battle-squad", 1], ["ministorum-flamer", 1]],
+              [["heavy-bolter-sisters-of-battle-squad", 1]],
+              [["meltagun-sisters-of-battle-squad", 1], ["ministorum-flamer", 1]],
+              [["meltagun-sisters-of-battle-squad", 1], ["ministorum-heavy-flamer", 1]],
+              [["meltagun-sisters-of-battle-squad", 1], ["multi-melta", 1]],
+              [["meltagun-sisters-of-battle-squad", 1]],
+              [["meltagun-sisters-of-battle-squad", 2]],
+              [["ministorum-flamer", 1], ["ministorum-heavy-flamer", 1]],
+              [["ministorum-flamer", 1], ["multi-melta", 1]],
+              [["ministorum-flamer", 1]],
+              [["ministorum-flamer", 2]],
+              [["ministorum-heavy-flamer", 1]],
+              [["multi-melta", 1]]
+            ]
+          },
+          {
+            row: "Battle Sister",
+            points: [[0, 1, null]],
+            choices: [[["boltgun-sisters-of-battle-squad", 1], ["simulacrum-imperialis", 1]]]
+          }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "subductor-squad",
+      name: "Subductor Squad",
+      aliases: [],
+      bsdata: ["6db9-cede-3810-f1f0"],
+      itemRefs: {
+        "29d8-67fc-dd00-563": "arbites-shotpistol",
+        "1400-b625-a13d-9f4d": "mechanical-bite",
+        "26c9-40c5-c41b-c2a5": "shock-maul"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Grenades", "Imperium", "Retinue", "Adeptus Arbites", "Subductor Squad"],
+      factionKeywords: ["Agents of the Imperium"],
+      owned: ["Infantry", "Grenades", "Imperium", "Retinue", "Adeptus Arbites", "Subductor Squad", "Agents of the Imperium"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[11, null, 85, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "dedication-to-duty-agents-of-the-imperium",
+        "nuncio-acquila-agents-of-the-imperium",
+        "assigned-agents-agents-of-the-imperium"
+      ],
+      profiles: [{ name: "Cyber-mastiff", stats: { M: "6\"", T: "3", SV: "3+", W: "1", LD: "7+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "28.5mm",
+      weapons: [
+        {
+          id: "arbites-shotpistol",
+          name: "Arbites shotpistol",
+          type: "ranged",
+          profiles: [{ name: "Arbites shotpistol", range: "12\"", a: "1", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "mechanical-bite",
+          name: "Mechanical bite",
+          type: "melee",
+          profiles: [{ name: "Mechanical bite", range: "Melee", a: "3", skill: "4+", s: "4", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "shock-maul",
+          name: "Shock maul",
+          type: "melee",
+          profiles: [{ name: "Shock maul", range: "Melee", a: "2", skill: "4+", s: "4", ap: "-1", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "dedication-to-duty-agents-of-the-imperium",
+          name: "Dedication to Duty",
+          label: "Dedication to Duty",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "When a model in this unit is destroyed, unless the triggering unit has fought this phase, roll one D6. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "nuncio-acquila-agents-of-the-imperium",
+          name: "Nuncio-acquila",
+          label: "Nuncio-acquila",
+          kind: "unit",
+          wargear: "nuncio-acquila",
+          phases: ["command"],
+          text: "Enemy units (excluding MONSTER or VEHICLE units) must take a Battle-shock test.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "assigned-agents-agents-of-the-imperium",
+          name: "Assigned Agents",
+          label: "Assigned Agents",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Proctor-Subductor",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Subductor",
+          min: 9,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Cyber-mastiff",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "arbites-shotpistol": "Arbites shotpistol",
+        "mechanical-bite": "Mechanical bite",
+        "shock-maul": "Shock maul",
+        "nuncio-acquila": "Nuncio-acquila"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Proctor-Subductor",
+            label: "Proctor-Subductor",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["nuncio-acquila", 1]]] },
+              { picks: 1, repeats: false, choices: [[["arbites-shotpistol", 1], ["shock-maul", 1]]] }
+            ],
+            alternate: [],
+            template: [["arbites-shotpistol", 1], ["shock-maul", 1]],
+            bare: 0,
+            caps: [["arbites-shotpistol", 1], ["nuncio-acquila", 1], ["shock-maul", 1]],
+            individual: false
+          },
+          {
+            name: "Subductor",
+            label: "Subductor",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["arbites-shotpistol", 1], ["shock-maul", 1]]] }],
+            alternate: [],
+            template: [["arbites-shotpistol", 1], ["shock-maul", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          },
+          {
+            name: "Cyber-mastiff",
+            label: "Cyber-mastiff",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["mechanical-bite", 1]]] }],
+            alternate: [],
+            template: [["mechanical-bite", 1]],
+            bare: 0,
+            caps: [["mechanical-bite", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 11,
+          splits: [
+            {
+              rows: [1, 9, 1],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ],
+                  [{ mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "vigilant-squad",
+      name: "Vigilant Squad",
+      aliases: [],
+      bsdata: ["d44c-5cde-cb79-3ec3"],
+      itemRefs: {
+        "9ece-a182-1248-f933": "arbites-combat-shotgun",
+        "722d-4c1a-89c9-481a": "arbites-grenade-launcher",
+        "e330-b914-7599-e35d": "arbites-grenade-launcher",
+        "29d8-67fc-dd00-563": "arbites-shotpistol",
+        "b56e-3b3a-25d-2fea": "close-combat-weapon-vigilant-squad",
+        "6789-eb6d-7f4e-5e7a": "executioner-shotgun",
+        "83fb-b012-4dde-968d": "executioner-shotgun",
+        "2468-06ef-8baa-e725": "heavy-stubber",
+        "ce19-6e63-68c1-b0b5": "heavy-stubber",
+        "ee0d-72d2-ad37-4b6b": "heavy-stubber",
+        "1400-b625-a13d-9f4d": "mechanical-bite",
+        "c3a5-5520-ca9c-4444": "webber",
+        "f5a8-b008-4de1-5acb": "webber"
+      },
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Battleline", "Grenades", "Imperium", "Retinue", "Adeptus Arbites", "Vigilant Squad"],
+      factionKeywords: ["Agents of the Imperium"],
+      owned: ["Infantry", "Battleline", "Grenades", "Imperium", "Retinue", "Adeptus Arbites", "Vigilant Squad", "Agents of the Imperium"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[11, null, 85, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "merciless-judgement-agents-of-the-imperium",
+        "nuncio-acquila-agents-of-the-imperium",
+        "assigned-agents-agents-of-the-imperium"
+      ],
+      profiles: [{ name: "Cyber-mastiff", stats: { M: "6\"", T: "3", SV: "4+", W: "1", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "28.5mm",
+      weapons: [
+        {
+          id: "arbites-combat-shotgun",
+          name: "Arbites combat shotgun",
+          type: "ranged",
+          profiles: [
+            { name: "Arbites combat shotgun", range: "18\"", a: "2", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Assault"] }
+          ]
+        },
+        {
+          id: "arbites-grenade-launcher",
+          name: "Arbites grenade launcher",
+          type: "ranged",
+          profiles: [
+            { name: "Krak", range: "24\"", a: "1", skill: "4+", s: "9", ap: "-2", d: "D3", abilities: [] },
+            { name: "Frag", range: "24\"", a: "D3", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Blast"] }
+          ]
+        },
+        {
+          id: "arbites-shotpistol",
+          name: "Arbites shotpistol",
+          type: "ranged",
+          profiles: [{ name: "Arbites shotpistol", range: "12\"", a: "1", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "close-combat-weapon-vigilant-squad",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "4+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "executioner-shotgun",
+          name: "Executioner shotgun",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Executioner shotgun",
+              range: "24\"",
+              a: "1",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Precision"]
+            }
+          ]
+        },
+        {
+          id: "heavy-stubber",
+          name: "Heavy stubber",
+          type: "ranged",
+          profiles: [{ name: "Heavy stubber", range: "36\"", a: "3", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Rapid Fire 3"] }]
+        },
+        {
+          id: "mechanical-bite",
+          name: "Mechanical bite",
+          type: "melee",
+          profiles: [{ name: "Mechanical bite", range: "Melee", a: "3", skill: "4+", s: "4", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "webber",
+          name: "Webber",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Webber",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "2",
+              ap: "0",
+              d: "1",
+              abilities: ["Assault", "Devastating Wounds", "Torrent"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "merciless-judgement-agents-of-the-imperium",
+          name: "Merciless Judgement",
+          label: "Merciless Judgement",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While making ranged attacks, while the target unit is Below Half-strength, add 1 to this unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "nuncio-acquila-agents-of-the-imperium",
+          name: "Nuncio-acquila",
+          label: "Nuncio-acquila",
+          kind: "unit",
+          wargear: "nuncio-acquila",
+          phases: ["command"],
+          text: "Enemy units (excluding MONSTER or VEHICLE units) must take a Battle-shock test.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "assigned-agents-agents-of-the-imperium",
+          name: "Assigned Agents",
+          label: "Assigned Agents",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Proctor-Vigilant",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Vigilant",
+          min: 9,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Cyber-mastiff",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "arbites-combat-shotgun": "Arbites combat shotgun",
+        "arbites-grenade-launcher": "Arbites grenade launcher",
+        "arbites-shotpistol": "Arbites shotpistol",
+        "close-combat-weapon-vigilant-squad": "Close combat weapon",
+        "executioner-shotgun": "Executioner shotgun",
+        "heavy-stubber": "Heavy stubber",
+        "mechanical-bite": "Mechanical bite",
+        webber: "Webber",
+        "nuncio-acquila": "Nuncio-acquila"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Proctor-Vigilant",
+            label: "Proctor-Vigilant",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["nuncio-acquila", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["arbites-combat-shotgun", 1], ["arbites-shotpistol", 1], ["close-combat-weapon-vigilant-squad", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["arbites-combat-shotgun", 1], ["arbites-shotpistol", 1], ["close-combat-weapon-vigilant-squad", 1]],
+            bare: 0,
+            caps: [
+              ["arbites-combat-shotgun", 1],
+              ["arbites-shotpistol", 1],
+              ["close-combat-weapon-vigilant-squad", 1],
+              ["nuncio-acquila", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Vigilant",
+            label: "Vigilant",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["arbites-combat-shotgun", 1]],
+                  [["arbites-grenade-launcher", 1]],
+                  [["executioner-shotgun", 1]],
+                  [["heavy-stubber", 1]],
+                  [["webber", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["arbites-shotpistol", 1], ["close-combat-weapon-vigilant-squad", 1]]] }
+            ],
+            alternate: [],
+            template: [["arbites-combat-shotgun", 1], ["arbites-shotpistol", 1], ["close-combat-weapon-vigilant-squad", 1]],
+            bare: 0,
+            caps: [["arbites-grenade-launcher", 1], ["executioner-shotgun", 1], ["heavy-stubber", 1], ["webber", 1]],
+            individual: false
+          },
+          {
+            name: "Cyber-mastiff",
+            label: "Cyber-mastiff",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["mechanical-bite", 1]]] }],
+            alternate: [],
+            template: [["mechanical-bite", 1]],
+            bare: 0,
+            caps: [["mechanical-bite", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          {
+            row: "Vigilant",
+            points: [[0, 2, null]],
+            choices: [[["arbites-grenade-launcher", 1]], [["executioner-shotgun", 1]], [["heavy-stubber", 1]], [["webber", 1]]]
+          }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 11,
+          splits: [
+            {
+              rows: [1, 9, 1],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ],
+                  [{ mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "vindicare-assassin",
+      name: "Vindicare Assassin",
+      aliases: [],
+      bsdata: ["efa3-2cf5-dcfb-b976"],
+      itemRefs: {
+        "b5a4-fd8b-d27c-3c8f": "exitus-pistol",
+        "3fcf-b21a-af38-1ec7": "exitus-rifle",
+        "96a2-19f1-9b2a-75a9": "vindicare-combat-knife"
+      },
+      role: "epic-hero",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Smoke", "Imperium", "Officio Assassinorum", "Vindicare Assassin"],
+      factionKeywords: ["Agents of the Imperium"],
+      owned: [
+        "Infantry",
+        "Character",
+        "Epic Hero",
+        "Smoke",
+        "Imperium",
+        "Officio Assassinorum",
+        "Vindicare Assassin",
+        "Agents of the Imperium"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 110, null, null]],
+      detachmentPoints: [["veiled-blade-elimination-force", 1, null, 130, null, null]],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "dead-shot-agents-of-the-imperium",
+        "shieldbreaker-agents-of-the-imperium",
+        "stealth",
+        "infiltrators",
+        "lone-operative",
+        "shadow-assignment-agents-of-the-imperium",
+        "assigned-agents-agents-of-the-imperium"
+      ],
+      profiles: [{ name: "Vindicare Assassin", stats: { M: "7\"", T: "4", SV: "6+", W: "4", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "exitus-pistol",
+          name: "Exitus pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Exitus pistol",
+              range: "12\"",
+              a: "3",
+              skill: "2+",
+              s: "6",
+              ap: "-2",
+              d: "3",
+              abilities: ["Devastating Wounds", "Ignores Cover", "Pistol", "Precision"]
+            }
+          ]
+        },
+        {
+          id: "exitus-rifle",
+          name: "Exitus rifle",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Exitus rifle",
+              range: "48\"",
+              a: "1",
+              skill: "2+",
+              s: "8",
+              ap: "-3",
+              d: "D3+3",
+              abilities: ["Devastating Wounds", "Heavy", "Ignores Cover", "Precision"]
+            }
+          ]
+        },
+        {
+          id: "vindicare-combat-knife",
+          name: "Vindicare combat knife",
+          type: "melee",
+          profiles: [{ name: "Vindicare combat knife", range: "Melee", a: "4", skill: "2+", s: "4", ap: "-1", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "dead-shot-agents-of-the-imperium",
+          name: "Dead\u2010shot",
+          label: "Dead\u2010shot",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While making ranged attacks, until the end of the phase, this model loses the Lone Operative ability.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "shieldbreaker-agents-of-the-imperium",
+          name: "Shieldbreaker",
+          label: "Shieldbreaker",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "Until the end of the phase, add 1 to this unit's Wound rolls.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "infiltrators",
+          name: "Infiltrators",
+          label: "Infiltrators",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "lone-operative",
+          name: "Lone Operative",
+          label: "Lone Operative",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "shadow-assignment-agents-of-the-imperium",
+          name: "Shadow Assignment",
+          label: "Shadow Assignment",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "This model cannot be your Warlord.\nYour army can include only one OFFICIO ASSASSINORUM unit.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "assigned-agents-agents-of-the-imperium",
+          name: "Assigned Agents",
+          label: "Assigned Agents",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Vindicare Assassin",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: true,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "exitus-pistol": "Exitus pistol", "exitus-rifle": "Exitus rifle", "vindicare-combat-knife": "Vindicare combat knife" },
+      loadout: {
+        rows: [
+          {
+            name: "Vindicare Assassin",
+            label: "Vindicare Assassin",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["exitus-pistol", 1], ["exitus-rifle", 1], ["vindicare-combat-knife", 1]]] }],
+            alternate: [],
+            template: [["exitus-pistol", 1], ["exitus-rifle", 1], ["vindicare-combat-knife", 1]],
+            bare: 0,
+            caps: [["exitus-pistol", 1], ["exitus-rifle", 1], ["vindicare-combat-knife", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "voidsmen-at-arms",
+      name: "Voidsmen-at-Arms",
+      aliases: [],
+      bsdata: ["3953-4e12-fe7b-97e9"],
+      itemRefs: {
+        "5f83-743d-b10d-b17d": "artificer-shotgun",
+        "cb73-3a77-d189-75d2": "close-combat-weapon-voidsmen-at-arms",
+        "913b-ac47-840d-3ef": "lasgun",
+        "20bc-c286-7ea2-858b": "laspistol",
+        "7e50-4dc-fae1-c2d4": "laspistol",
+        "ffbd-c4a2-6931-d9a9": "vicious-bite",
+        "d611-16db-b90e-c007": "voidsman-rotor-cannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Grenades", "Imperium", "Voidfarers", "Retinue", "Voidsmen-At-Arms"],
+      factionKeywords: ["Agents of the Imperium"],
+      owned: ["Infantry", "Grenades", "Imperium", "Voidfarers", "Retinue", "Voidsmen-At-Arms", "Agents of the Imperium", "Voidsmen-at-Arms"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[6, null, 50, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "masters-of-close-confines-agents-of-the-imperium",
+        "navy-bodyguard-agents-of-the-imperium",
+        "assigned-agents-agents-of-the-imperium"
+      ],
+      profiles: [{ name: "Canid", stats: { M: "6\"", T: "3", SV: "4+", W: "1", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "25mm",
+      weapons: [
+        {
+          id: "artificer-shotgun",
+          name: "Artificer shotgun",
+          type: "ranged",
+          profiles: [{ name: "Artificer shotgun", range: "12\"", a: "2", skill: "4+", s: "4", ap: "0", d: "2", abilities: ["Assault"] }]
+        },
+        {
+          id: "close-combat-weapon-voidsmen-at-arms",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "1", skill: "4+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "lasgun",
+          name: "Lasgun",
+          type: "ranged",
+          profiles: [{ name: "Lasgun", range: "24\"", a: "1", skill: "4+", s: "3", ap: "0", d: "1", abilities: ["Rapid Fire 1"] }]
+        },
+        {
+          id: "laspistol",
+          name: "Laspistol",
+          type: "ranged",
+          profiles: [{ name: "Laspistol", range: "12\"", a: "1", skill: "4+", s: "3", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "vicious-bite",
+          name: "Vicious bite",
+          type: "melee",
+          profiles: [{ name: "Vicious bite", range: "Melee", a: "3", skill: "4+", s: "4", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "voidsman-rotor-cannon",
+          name: "Voidsman rotor cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Voidsman rotor cannon",
+              range: "24\"",
+              a: "6",
+              skill: "5+",
+              s: "6",
+              ap: "0",
+              d: "1",
+              abilities: ["Heavy", "Sustained Hits 1"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "masters-of-close-confines-agents-of-the-imperium",
+          name: "Masters of Close Confines",
+          label: "Masters of Close Confines",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While making ranged attacks, if the target is the closest eligible target, ranged weapons equipped by models in this unit gain [LETHAL HITS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "navy-bodyguard-agents-of-the-imperium",
+          name: "Navy Bodyguard",
+          label: "Navy Bodyguard",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "You can use this ability: Unless your Army Faction is AGENTS OF THE IMPERIUM, your army can include at most 1 friendly VOIDSMEN-AT-ARMS unit for each friendly CHARACTER VOIDFARERS unit in your army; they do not count toward the Retinue limit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "assigned-agents-agents-of-the-imperium",
+          name: "Assigned Agents",
+          label: "Assigned Agents",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Voidmaster",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Voidsman",
+          min: 4,
+          max: 4,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Canid",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "artificer-shotgun": "Artificer shotgun",
+        "close-combat-weapon-voidsmen-at-arms": "Close combat weapon",
+        lasgun: "Lasgun",
+        laspistol: "Laspistol",
+        "vicious-bite": "Vicious bite",
+        "voidsman-rotor-cannon": "Voidsman rotor cannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Voidmaster",
+            label: "Voidmaster",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["artificer-shotgun", 1], ["close-combat-weapon-voidsmen-at-arms", 1], ["laspistol", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["artificer-shotgun", 1], ["close-combat-weapon-voidsmen-at-arms", 1], ["laspistol", 1]],
+            bare: 0,
+            caps: [["artificer-shotgun", 1], ["close-combat-weapon-voidsmen-at-arms", 1], ["laspistol", 1]],
+            individual: false
+          },
+          {
+            name: "Voidsman",
+            label: "Voidsman",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["close-combat-weapon-voidsmen-at-arms", 1], ["lasgun", 1], ["laspistol", 1]],
+                  [["close-combat-weapon-voidsmen-at-arms", 1], ["laspistol", 1], ["voidsman-rotor-cannon", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon-voidsmen-at-arms", 1], ["lasgun", 1], ["laspistol", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          },
+          {
+            name: "Canid",
+            label: "Canid",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["vicious-bite", 1]]] }],
+            alternate: [],
+            template: [["vicious-bite", 1]],
+            bare: 0,
+            caps: [["vicious-bite", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 4, 1],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[1]] }
+                  ],
+                  [{ mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "watch-captain-artemis",
+      name: "Watch Captain Artemis",
+      aliases: [],
+      bsdata: ["f158-1e0b-585b-bf40"],
+      itemRefs: { "843d-94dc-6b7c-7712": "hellfire-extremis", "79aa-e495-e7b9-bdcb": "master-crafted-power-weapon" },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Imperium", "Ordo Xenos", "Watch Captain Artemis", "Captain", "Explosives"],
+      factionKeywords: ["Agents of the Imperium"],
+      owned: [
+        "Infantry",
+        "Character",
+        "Epic Hero",
+        "Imperium",
+        "Ordo Xenos",
+        "Watch Captain Artemis",
+        "Captain",
+        "Explosives",
+        "Agents of the Imperium"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 75, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["feel-no-pain", "leader", "tactical-instinct-agents-of-the-imperium", "unstoppable-champion-agents-of-the-imperium"],
+      profiles: [{ name: "Watch Captain Artemis", stats: { M: "6\"", T: "5", SV: "3+", W: "4", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "hellfire-extremis",
+          name: "Hellfire Extremis",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Hellfire Extremis",
+              range: "12\"",
+              a: "3",
+              skill: "N/A",
+              s: "4",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Infantry 4+", "Devastating Wounds", "Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "master-crafted-power-weapon",
+          name: "Master-crafted power weapon",
+          type: "melee",
+          profiles: [{ name: "Master-crafted Power Weapon", range: "Melee", a: "6", skill: "2+", s: "6", ap: "-2", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 6+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "tactical-instinct-agents-of-the-imperium",
+          name: "Tactical Instinct",
+          label: "Tactical Instinct",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "This unit's weapons gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "unstoppable-champion-agents-of-the-imperium",
+          name: "Unstoppable Champion",
+          label: "Unstoppable Champion",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "At the end of each phase, if this model was destroyed this phase (one or more times), roll one D6: on a 2+, this model can be set up on the battlefield as close as possible to where it was destroyed more than 1\" away from all enemy models, with 3 wounds remaining.",
+          generated: true,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Watch Captain Artemis",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "hellfire-extremis": "Hellfire Extremis", "master-crafted-power-weapon": "Master-crafted power weapon" },
+      loadout: {
+        rows: [
+          {
+            name: "Watch Captain Artemis",
+            label: "Watch Captain Artemis",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["hellfire-extremis", 1], ["master-crafted-power-weapon", 1]]] }],
+            alternate: [],
+            template: [["hellfire-extremis", 1], ["master-crafted-power-weapon", 1]],
+            bare: 0,
+            caps: [["hellfire-extremis", 1], ["master-crafted-power-weapon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["aquila-kill-team", "deathwatch-kill-team"], groups: [] }
+    },
+    {
+      id: "watch-master",
+      name: "Watch Master",
+      aliases: [],
+      bsdata: ["cfa5-df26-a886-9975"],
+      itemRefs: { "dc59-e346-0d3b-eb3c": "vigil-spear" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Imperium", "Ordo Xenos", "Watch Master", "Explosives"],
+      factionKeywords: ["Agents of the Imperium"],
+      owned: ["Infantry", "Character", "Imperium", "Ordo Xenos", "Watch Master", "Explosives", "Agents of the Imperium"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 105, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "leader",
+        "strategic-acumen-agents-of-the-imperium",
+        "watch-master-agents-of-the-imperium",
+        "purgatus-quarry-agents-of-the-imperium"
+      ],
+      profiles: [{ name: "Watch Master", stats: { M: "6\"", T: "5", SV: "2+", W: "5", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "vigil-spear",
+          name: "Vigil spear",
+          type: "ranged",
+          profiles: [
+            { name: "Vigil Spear", range: "24\"", a: "2", skill: "2+", s: "5", ap: "-1", d: "2", abilities: [] },
+            { name: "Vigil Spear", range: "Melee", a: "6", skill: "2+", s: "6", ap: "-2", d: "2", abilities: ["Lance"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "strategic-acumen-agents-of-the-imperium",
+          name: "Strategic Acumen",
+          label: "Strategic Acumen",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "You can use this ability: During your Command phase, until the start of your next Command phase, select one option of Combat Doctrines for this unit, in place of any already active.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "watch-master-agents-of-the-imperium",
+          name: "Watch Master",
+          label: "Watch Master",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Against CHARACTER targets:\n  - You can re-roll Hit rolls of 1 for attacks made by this model.\n  - You can re-roll Wound rolls of 1 for attacks made by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "purgatus-quarry-agents-of-the-imperium",
+          name: "Purgatus Quarry",
+          label: "Purgatus Quarry",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "At the start of the first battle round, you can:\n  - Select up to one enemy unit (referred to below as the hunted selection) (your Hunted target). When your Hunted target is destroyed, you may select up to one enemy unit (referred to below as the hunted selection) to replace it. Only one such designation can be active for this unit. For the rest of the battle, each time a model in this unit makes an attack against it, while this unit is Hunted, you can re-roll Wound rolls of 1.",
+          generated: true,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Watch Master",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "vigil-spear": "Vigil spear" },
+      loadout: {
+        rows: [
+          {
+            name: "Watch Master",
+            label: "Watch Master",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["vigil-spear", 1]]] }],
+            alternate: [],
+            template: [["vigil-spear", 1]],
+            bare: 0,
+            caps: [["vigil-spear", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["aquila-kill-team", "deathwatch-kill-team"], groups: [] }
+    }
+  ],
+  detachments: [
+    {
+      id: "imperialis-fleet",
+      name: "Imperialis Fleet",
+      dp: 2,
+      forceDispositions: ["Reconnaissance"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "at-all-costs-agents-of-the-imperium",
+          name: "At All Costs",
+          phases: ["command", "shooting", "fight"],
+          text: "Until the start of your next Command phase:\n  - At the start of your Command phase:\n    - Select one:\n      - Eliminate At All Costs: At the start of your Command phase, select one enemy unit (your Eliminate At All Costs target); until the start of your next Command phase, each time a friendly unit attacks it, add 1 to this unit's Hit rolls.\n      - Acquire At All Costs: While this unit is within range of an objective marker, add 1 to this unit's Leadership characteristic; add 1 to this unit's Objective Control characteristic; this unit has a 5+ invulnerable save.",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "digital-weapons-imperialis-fleet-agents-of-the-imperium",
+          name: "Digital Weapons",
+          cost: 10,
+          detachmentId: "imperialis-fleet",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Agents of the Imperium"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "clandestine-operation-imperialis-fleet-agents-of-the-imperium",
+          name: "Clandestine Operation",
+          cost: 15,
+          detachmentId: "imperialis-fleet",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Agents of the Imperium"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When declaring Battle Formations, you can use this ability, select up to 3 friendly AGENTS OF THE IMPERIUM INFANTRY units (excluding GREY KNIGHTS TERMINATOR SQUAD units). Those units gain the Infiltrators ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "fleetmaster-imperialis-fleet-agents-of-the-imperium",
+          name: "Fleetmaster",
+          cost: 20,
+          detachmentId: "imperialis-fleet",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Voidfarers"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "You can use this ability: Once per battle round per model, Stratagems that target this unit cost 0 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "combat-landers-imperialis-fleet-agents-of-the-imperium",
+          name: "Combat Landers",
+          cost: 10,
+          detachmentId: "imperialis-fleet",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Voidfarers"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When declaring Battle Formations, you can use this ability, select up to 3 friendly VOIDFARERS units. Those units gain the Deep Strike ability.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "violent-acquisition-imperialis-fleet-agents-of-the-imperium",
+          name: "VIOLENT ACQUISITION",
+          cp: 2,
+          type: "strategic-ploy",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Agents of the Imperium"],
+          text: "While the target is within range of an objective marker, until the end of the phase, this unit's weapons gain [SUSTAINED HITS 1] and [LANCE] and [IGNORES COVER].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "masters-of-the-void-imperialis-fleet-agents-of-the-imperium",
+          name: "MASTERS OF THE VOID",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Character", "Voidfarers"],
+          text: "If a friendly AGENTS OF THE IMPERIUM unit was set up from Strategic Reserves this turn, until the end of the phase, that unit can be set up on the battlefield from Strategic Reserves within your opponent's deployment zone.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "close-quarters-barrage-imperialis-fleet-agents-of-the-imperium",
+          name: "CLOSE-QUARTERS BARRAGE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Voidfarers"],
+          text: "While making ranged attacks, while the target is within 12\" of this unit, until the end of the phase:\n  - Improve this unit's Strength characteristic by 1.\n  - Improve this unit's Armour Penetration characteristic by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "emperors-will-imperialis-fleet-agents-of-the-imperium",
+          name: "EMPEROR\u2019S WILL",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Agents of the Imperium"],
+          text: "Until the end of the phase:\n  - Ranged weapons equipped by models in this unit gain [ASSAULT].\n  - This unit is eligible to shoot in a turn in which it Fell Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "displacer-field-imperialis-fleet-agents-of-the-imperium",
+          name: "DISPLACER FIELD",
+          cp: 1,
+          type: "wargear",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Agents of the Imperium", "Character"],
+          text: "Until the end of the phase:\n  - When an enemy unit targets this unit, this unit has a 4+ invulnerable save.\n  - After that unit has finished making its attacks, while this unit is unengaged, this unit can make a Normal move of up to 6\" (when doing so, its models move as if they had the FLY keyword).",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "selfless-bodyguard-imperialis-fleet-agents-of-the-imperium",
+          name: "SELFLESS BODYGUARD",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "ordo-hereticus-purgation-force",
+      name: "Ordo Hereticus, Purgation Force",
+      dp: 2,
+      forceDispositions: ["Take and Hold"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "root-out-heresy-agents-of-the-imperium",
+          name: "Root out Heresy",
+          phases: ["shooting", "fight"],
+          text: "Ranged weapons equipped by friendly models with the ADEPTUS ARBITES, INQUISITOR, INQUISITORIAL AGENTS or ORDO HERETICUS keyword gain [IGNORES COVER].\nAgainst CHAOS targets, if the target unit contains 5 or more models, the weapons of friendly models with the ADEPTUS ARBITES, INQUISITOR, INQUISITORIAL AGENTS or ORDO HERETICUS keyword gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "liber-heresius-ordo-hereticus-purgation-force-agents-of-the-imperium",
+          name: "Liber Heresius",
+          cost: 10,
+          detachmentId: "ordo-hereticus-purgation-force",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Inquisitor"], ["Ministorum Priest"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "After deployment, you can use this ability:\n  - Select up to 3 friendly AGENTS OF THE IMPERIUM units:\n    - For each selected unit:\n      - That unit can be set up on the battlefield.\n      - That unit can be placed into Strategic Reserves, ignoring any limits on units in Strategic Reserves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "no-escape-aura-ordo-hereticus-purgation-force-agents-of-the-imperium",
+          name: "No Escape (Aura)",
+          cost: 25,
+          detachmentId: "ordo-hereticus-purgation-force",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Inquisitor"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "witch-hunter-ordo-hereticus-purgation-force-agents-of-the-imperium",
+          name: "Witch Hunter",
+          cost: 15,
+          detachmentId: "ordo-hereticus-purgation-force",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Inquisitor"], ["Ministorum Priest"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this model is leading a unit against PSYKER targets, you can re-roll Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "ignis-judicium-ordo-hereticus-purgation-force-agents-of-the-imperium",
+          name: "Ignis Judicium",
+          cost: 10,
+          detachmentId: "ordo-hereticus-purgation-force",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Inquisitor"], ["Ministorum Priest"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Ranged weapons equipped by this model gain [DEVASTATING WOUNDS] and [MELTA 1] and [PRECISION].",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "stun-grenades-ordo-hereticus-purgation-force-agents-of-the-imperium",
+          name: "STUN GRENADES",
+          cp: 1,
+          type: "wargear",
+          phases: ["movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase:\n  - Select one enemy unit (excluding MONSTER or VEHICLE units) that is within 8\" of this unit and visible to this unit:\n    - That unit must take a Battle-shock test.\n    - Subtract 1 from that unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dispense-justice-ordo-hereticus-purgation-force-agents-of-the-imperium",
+          name: "DISPENSE JUSTICE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase, this unit's weapons gain [LETHAL HITS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "inviolate-jurisdiction-ordo-hereticus-purgation-force-agents-of-the-imperium",
+          name: "INVIOLATE JURISDICTION",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When an enemy unit targets this unit, until the end of the phase, this unit has Feel No Pain 5+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "execution-order-ordo-hereticus-purgation-force-agents-of-the-imperium",
+          name: "EXECUTION ORDER",
+          cp: 2,
+          type: "epic-deed",
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Select one enemy CHARACTER unit that is on the battlefield (your Execution Order Target). Until the start of your next Command phase, each time a friendly unit makes an attack against it, this unit's weapons gain [PRECISION].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "line-of-fire-ordo-hereticus-purgation-force-agents-of-the-imperium",
+          name: "LINE OF FIRE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "While the target is within Engagement Range of a friendly unit, unless making ranged attacks made with [BLAST] weapons, while the target is within 12\" of the attacking unit, until the end of the phase, this unit can target enemy units with ranged weapons.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "exact-punishment-ordo-hereticus-purgation-force-agents-of-the-imperium",
+          name: "EXACT PUNISHMENT",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Each time an enemy unit destroys a friendly AGENTS OF THE IMPERIUM unit, until the end of the phase:\n  - After an enemy unit shoots:\n    - This unit is eligible to shoot as if it were your Shooting phase.\n    - This unit must target the triggering unit with attacks.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "ordo-malleus-daemon-hunters",
+      name: "Ordo Malleus, Daemon Hunters",
+      dp: 2,
+      forceDispositions: ["Priority Assets"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "destroy-the-daemonic-agents-of-the-imperium",
+          name: "Destroy the Daemonic",
+          phases: ["shooting", "fight"],
+          text: "You can re-roll Hit rolls of 1 for attacks made by friendly models with the INQUISITOR, INQUISITORIAL AGENTS or ORDO MALLEUS keyword.\nAgainst DAEMON targets, you can re-roll Wound rolls of 1 for attacks made by friendly models with the INQUISITOR, INQUISITORIAL AGENTS or ORDO MALLEUS keyword.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "formidable-resolve-ordo-malleus-daemon-hunters-agents-of-the-imperium",
+          name: "Formidable Resolve",
+          cost: 5,
+          detachmentId: "ordo-malleus-daemon-hunters",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Inquisitor"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Improve this model's Wounds characteristic by 1.\nImprove this model's Leadership characteristic by 1.\nAt the start of each phase, you can use this ability, once per battle per model:\n  - Select one friendly unit that is Battle-shocked and within 12\" of this model. That unit is no longer Battle-shocked.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "daemon-slayer-ordo-malleus-daemon-hunters-agents-of-the-imperium",
+          name: "Daemon Slayer",
+          cost: 10,
+          detachmentId: "ordo-malleus-daemon-hunters",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Inquisitor"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 1 to the Attacks characteristic of melee weapons equipped by this model.\nMelee weapons equipped by this model gain [ANTI-DAEMON 3+].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "grimoire-of-true-names-aura-ordo-malleus-daemon-hunters-agents-of-the-imperium",
+          name: "Grimoire of True Names (Aura)",
+          cost: 10,
+          detachmentId: "ordo-malleus-daemon-hunters",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Inquisitor"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While an enemy unit is within 9\" of this model, worsen that unit's Leadership characteristic by 1.\nWhile an enemy DAEMON unit is within 9\" of this model, subtract 1 from that unit's Hit rolls; subtract 1 from that unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "gift-of-the-prescient-ordo-malleus-daemon-hunters-agents-of-the-imperium",
+          name: "Gift of the Prescient",
+          cost: 20,
+          detachmentId: "ordo-malleus-daemon-hunters",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Inquisitor"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "ritual-of-warding-ordo-malleus-daemon-hunters-agents-of-the-imperium",
+          name: "RITUAL OF WARDING",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "rites-of-exorcism-ordo-malleus-daemon-hunters-agents-of-the-imperium",
+          name: "RITES OF EXORCISM",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Select one enemy DAEMON unit that is within 12\" of this unit and visible to this unit (your Rites of Exorcism Target). Until the end of the phase:\n  - While it is your target, the selected unit must take a Battle-shock test.\n  - Each time a friendly unit makes an attack against it, if the triggering battle shock roll was a failure, friendly AGENTS OF THE IMPERIUM units' weapons gain [DEVASTATING WOUNDS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "steel-heart-ordo-malleus-daemon-hunters-agents-of-the-imperium",
+          name: "STEEL HEART",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Grey Knights Terminator Squad"],
+          text: "Each time a friendly GREY KNIGHTS TERMINATOR SQUAD unit Falls Back, until the end of the turn:\n  - That unit is eligible to shoot in a turn in which it Fell Back.\n  - That unit is eligible to declare a charge in a turn in which it Fell Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "truesilver-armour-ordo-malleus-daemon-hunters-agents-of-the-imperium",
+          name: "TRUESILVER ARMOUR",
+          cp: 1,
+          type: "wargear",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Grey Knights Terminator Squad"],
+          text: "When an enemy unit targets this unit, until the attacking unit finishes resolving its attacks, worsen the Armour Penetration characteristic of the attacking unit's attacks by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "hexagrammic-wards-ordo-malleus-daemon-hunters-agents-of-the-imperium",
+          name: "HEXAGRAMMIC WARDS",
+          cp: 1,
+          type: "wargear",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Ordo Malleus"],
+          text: "When an enemy unit targets this unit, until the end of the phase, weapons with [PSYCHIC] equipped by the triggering unit gain [HAZARDOUS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "psybolt-ammunition-ordo-malleus-daemon-hunters-agents-of-the-imperium",
+          name: "PSYBOLT AMMUNITION",
+          cp: 1,
+          type: "wargear",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Grey Knights Terminator Squad"],
+          text: "Until the end of the phase, ranged weapons equipped by models in this unit gain [LETHAL HITS] and [PSYCHIC].",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "ordo-xenos-alien-hunters",
+      name: "Ordo Xenos, Alien Hunters",
+      dp: 2,
+      forceDispositions: ["Purge the Foe"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "deathwatch-mission-tactics-agents-of-the-imperium",
+          name: "Deathwatch Mission Tactics",
+          phases: ["command", "shooting", "fight"],
+          text: "Until the start of your next Command phase:\n  - At the start of your Command phase:\n    - Select one (each can be chosen once per battle):\n      - Furor Tactics: This unit's weapons gain [SUSTAINED HITS 1].\n      - Malleus Tactics: This unit's weapons gain [LETHAL HITS].\n      - Purgatus Tactics: This unit's weapons gain [PRECISION].",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "universal-anathema-ordo-xenos-alien-hunters-agents-of-the-imperium",
+          name: "Universal Anathema",
+          cost: 10,
+          detachmentId: "ordo-xenos-alien-hunters",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Agents of the Imperium"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Melee weapons equipped by this model gain [ANTI-INFANTRY 2+] and [ANTI-MONSTER 4+].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "blackweave-shroud-ordo-xenos-alien-hunters-agents-of-the-imperium",
+          name: "Blackweave Shroud",
+          cost: 15,
+          detachmentId: "ordo-xenos-alien-hunters",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Agents of the Imperium"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This model has Feel No Pain 4+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "beacon-angelis-ordo-xenos-alien-hunters-agents-of-the-imperium",
+          name: "Beacon Angelis",
+          cost: 30,
+          detachmentId: "ordo-xenos-alien-hunters",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Watch Master"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit gains the Deep Strike ability.\nThe Rapid Ingress Stratagem that targets this unit costs 0 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "amulet-of-auto-chastisement-ordo-xenos-alien-hunters-agents-of-the-imperium",
+          name: "Amulet of Auto-chastisement",
+          cost: 25,
+          detachmentId: "ordo-xenos-alien-hunters",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Watch Master"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the start of your opponent's Shooting phase, until the end of the phase:\n  - Select one enemy VEHICLE unit (excluding TITANIC units) that is within 12\" of this model and visible to this model:\n    - That unit must take a Leadership test.\n    - If the triggering leadership roll succeeded, subtract 1 from that unit's Hit rolls.\n    - If the triggering leadership roll was a failure, that unit cannot shoot.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "armour-of-contempt-ordo-xenos-alien-hunters-agents-of-the-imperium",
+          name: "ARMOUR OF CONTEMPT",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Deathwatch"],
+          text: "When an enemy unit targets this unit, until the attacking unit finishes resolving its attacks, worsen the Armour Penetration characteristic of the attacking unit's attacks by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "adaptive-tactics-ordo-xenos-alien-hunters-agents-of-the-imperium",
+          name: "ADAPTIVE TACTICS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Deathwatch"],
+          text: "Until the start of your next Command phase, select one option of Deathwatch Mission Tactics for this unit, in place of any already active, even if it has already been selected this battle.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "hellfire-rounds-ordo-xenos-alien-hunters-agents-of-the-imperium",
+          name: "HELLFIRE ROUNDS",
+          cp: 1,
+          type: "wargear",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Deathwatch", "Infantry"],
+          text: "Unless this unit has been targeted with the Dragonfire Rounds Ordo Xenos Alien Hunters Stratagem this phase or this unit has been targeted with the Kraken Rounds Ordo Xenos Alien Hunters Stratagem this phase, until the end of the phase, ranged weapons (excluding weapons with [DEVASTATING WOUNDS]) equipped by models in this unit gain [ANTI-INFANTRY 2+] and [ANTI-MONSTER 5+].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dragonfire-rounds-ordo-xenos-alien-hunters-agents-of-the-imperium",
+          name: "DRAGONFIRE ROUNDS",
+          cp: 1,
+          type: "wargear",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Deathwatch", "Infantry"],
+          text: "Unless this unit has been targeted with the Hellfire Rounds Ordo Xenos Alien Hunters Stratagem this phase or this unit has been targeted with the Kraken Rounds Ordo Xenos Alien Hunters Stratagem this phase, until the end of the phase, ranged weapons equipped by models in this unit gain [ASSAULT] and [IGNORES COVER].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "kraken-rounds-ordo-xenos-alien-hunters-agents-of-the-imperium",
+          name: "KRAKEN ROUNDS",
+          cp: 1,
+          type: "wargear",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "rapid-tactical-relocation-ordo-xenos-alien-hunters-agents-of-the-imperium",
+          name: "RAPID TACTICAL RELOCATION",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "At the end of your opponent's Fight phase:\n  - This unit can be placed into Strategic Reserves.\n  - While this unit is unengaged, this unit can be set up on the battlefield in the Reinforcements step of your next Movement phase more than 8\" away from all enemy models.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "veiled-blade-elimination-force",
+      name: "Veiled Blade Elimination Force",
+      dp: 1,
+      forceDispositions: ["Disruption"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "extremis-sanction-agents-of-the-imperium",
+          name: "Extremis Sanction",
+          phases: ["command", "movement", "shooting", "fight"],
+          text: "The number of uses of friendly OFFICIO ASSASSINORUM units' Overkill ability is 2.\nThe number of uses of friendly OFFICIO ASSASSINORUM units' Soulless Horror ability is 2.\nThe number of uses of friendly OFFICIO ASSASSINORUM units' Shieldbreaker ability is 2.",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "decoy-targets-veiled-blade-elimination-force-agents-of-the-imperium",
+          name: "Decoy Targets",
+          cost: 15,
+          detachmentId: "veiled-blade-elimination-force",
+          upgrade: false,
+          maxTargets: 1,
+          counts: false,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Agents of the Imperium", "Callidus Assassin"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Twice per battle, during your Movement phase, for the rest of the battle:\n  - Select up to one friendly INFANTRY unit:\n    - Destroy 1 model in that unit.\n    - This model can be removed from the battlefield and set up again.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "esoteric-explosives-veiled-blade-elimination-force-agents-of-the-imperium",
+          name: "Esoteric Explosives",
+          cost: 10,
+          detachmentId: "veiled-blade-elimination-force",
+          upgrade: false,
+          maxTargets: 1,
+          counts: false,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Agents of the Imperium", "Culexus Assassin"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When you target this unit with the Explosives Stratagem, the threshold of this model's Explosives ability is 3.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "intraneural-biotech-veiled-blade-elimination-force-agents-of-the-imperium",
+          name: "Intraneural Biotech",
+          cost: 15,
+          detachmentId: "veiled-blade-elimination-force",
+          upgrade: false,
+          maxTargets: 1,
+          counts: false,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Agents of the Imperium", "Eversor Assassin"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "The Heroic Intervention Stratagem that targets this model can be used without spending CP.\nThe Counter Offensive Stratagem that targets this model can be used without spending CP.\nThis model is eligible to be targeted with the Heroic Intervention Stratagem even if it has already been targeted with that Stratagem this phase.\nThis model is eligible to be targeted with the Counteroffensive Stratagem even if it has already been targeted with that Stratagem this phase.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "micromelta-rounds-veiled-blade-elimination-force-agents-of-the-imperium",
+          name: "Micromelta Rounds",
+          cost: 20,
+          detachmentId: "veiled-blade-elimination-force",
+          upgrade: false,
+          maxTargets: 1,
+          counts: false,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Agents of the Imperium", "Vindicare Assassin"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Ranged exitus rifle weapons equipped by this model gain [ANTI-MONSTER 4+] and [ANTI-VEHICLE 4+].",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "prime-target-veiled-blade-elimination-force-agents-of-the-imperium",
+          name: "PRIME TARGET",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Against CHARACTER targets, until the end of the phase, you can re-roll Wound rolls of 1.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "hyperstimms-veiled-blade-elimination-force-agents-of-the-imperium",
+          name: "HYPERSTIMMS",
+          cp: 2,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Agents of the Imperium", "Character"],
+          text: "When an enemy unit targets this unit, until the end of the phase:\n  - Add 1 to this unit's Toughness characteristic.\n  - If this unit has the EVERSOR ASSASSIN keyword, this unit has Feel No Pain 4+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "will-sapping-salvo-veiled-blade-elimination-force-agents-of-the-imperium",
+          name: "WILL-SAPPING SALVO",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Agents of the Imperium", "Infantry"],
+          text: "Until the end of the phase, ranged weapons equipped by models in this unit gain [SUSTAINED HITS 1].\nUntil the end of the phase, if this unit has the CULEXUS ASSASSIN keyword, set the Damage characteristic of ranged weapons equipped by models in this unit to 3.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "orbital-oversight-veiled-blade-elimination-force-agents-of-the-imperium",
+          name: "ORBITAL OVERSIGHT",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Agents of the Imperium", "Infantry"],
+          text: "When an enemy unit targets this unit, while the attacking unit is within 18\" of this unit and this unit has the Lone Operative ability and the attacking unit is within 6\" of this unit, until the end of the phase, enemy units can target this unit with ranged weapons.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "blind-grenades-veiled-blade-elimination-force-agents-of-the-imperium",
+          name: "BLIND GRENADES",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["charge"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "After an enemy unit selects targets for its charge but before it makes a Charge move, until the end of the phase:\n  - Unless this unit has the VINDICARE ASSASSIN keyword, subtract 1 from the triggering unit's Charge rolls.\n  - If this unit has the VINDICARE ASSASSIN keyword, subtract 2 from the triggering unit's Charge rolls.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "ensnaring-trap-veiled-blade-elimination-force-agents-of-the-imperium",
+          name: "ENSNARING TRAP",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["charge"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Agents of the Imperium", "Infantry"],
+          text: "At the end of your opponent's Charge phase:\n  - This unit is eligible to declare a charge.\n  - This unit must target enemy units within 6\" of this unit with a charge.\nWhen this unit ends a Charge move, until the end of the turn, if this unit has the CALLIDUS ASSASSIN keyword, while making melee attacks, add 1 to this unit's Wound rolls.",
+          generated: true,
+          quality: "approx"
+        }
+      ]
+    }
+  ]
+});

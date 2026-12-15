@@ -1,1 +1,6789 @@
-FACTION_LIBRARY.register({"id":"world-eaters","name":"World Eaters","parentId":null,"keywords":["Chaos","Khorne","World Eaters"],"alliance":"Chaos","armyRules":[{"id":"blessings-of-khorne-world-eaters","name":"Blessings of Khorne","text":"","sections":[],"phases":[]},{"id":"pact-of-blood-world-eaters","name":"Pact of Blood","text":"","sections":[],"phases":[]}],"keywordLimits":[],"choiceGroups":[],"units":[{"id":"angron","name":"Angron","role":"epic-hero","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Character","Fly","Epic Hero","Chaos","Khorne","Daemon","Primarch","Angron"],"factionKeywords":["World Eaters"],"owned":["Monster","Character","Fly","Epic Hero","Chaos","Khorne","Daemon","Primarch","Angron","World Eaters"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,330,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","deep-strike","reborn-in-blood-world-eaters","supreme-commander-world-eaters","wrathful-presence-world-eaters","damaged","blessings-of-khorne-world-eaters"],"profiles":[{"name":"Angron","stats":{"M":"14\"","T":"11","SV":"2+","W":"16","LD":"5+","OC":"6","INV":"4+"},"notes":""}],"base":"100mm","weapons":[{"id":"samniarius-and-spinegrinder","name":"Samni\u2019arius and Spinegrinder","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"16","skill":"2+","s":"7","ap":"-2","d":"2","abilities":["Devastating Wounds"]},{"name":"Strike","range":"Melee","a":"8","skill":"2+","s":"14","ap":"-3","d":"D6+2","abilities":["Devastating Wounds"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"reborn-in-blood-world-eaters","name":"Reborn in Blood","label":"Reborn in Blood","kind":"unit","wargear":null,"phases":["command","movement","shooting","fight"],"text":""},{"id":"supreme-commander-world-eaters","name":"Supreme Commander","label":"Supreme Commander","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"wrathful-presence-world-eaters","name":"Wrathful Presence","label":"Wrathful Presence","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-6 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"blessings-of-khorne-world-eaters","name":"Blessings of Khorne","label":"Blessings of Khorne","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Angron","min":1,"max":1,"leader":false,"supreme":true,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"samniarius-and-spinegrinder":"Samni\u2019arius and Spinegrinder"},"loadout":{"rows":[{"name":"Angron","label":"Angron","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["samniarius-and-spinegrinder",1]]]}],"alternate":[],"template":[["samniarius-and-spinegrinder",1]],"bare":0,"caps":[["samniarius-and-spinegrinder",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"chaos-land-raider","name":"Chaos Land Raider","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Transport","Smoke","Chaos","Land Raider","Khorne","Frame","Chaos Land Raider"],"factionKeywords":["World Eaters"],"owned":["Vehicle","Transport","Smoke","Chaos","Land Raider","Khorne","Frame","Chaos Land Raider","World Eaters"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,200,1,2],[1,null,220,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["assault-ramp-world-eaters","deadly-demise","damaged","blessings-of-khorne-world-eaters"],"profiles":[{"name":"Chaos Land Raider","stats":{"M":"10\"","T":"12","SV":"2+","W":"16","LD":"6+","OC":"5","INV":"-"},"notes":""}],"base":"Hull","weapons":[{"id":"armoured-tracks","name":"Armoured tracks","type":"melee","profiles":[{"name":"Armoured tracks","range":"Melee","a":"9","skill":"3+","s":"8","ap":"0","d":"1","abilities":[]}]},{"id":"combi-bolter","name":"Combi-bolter","type":"ranged","profiles":[{"name":"Combi-bolter","range":"24\"","a":"2","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Rapid Fire 4"]}]},{"id":"combi-weapon","name":"Combi-weapon","type":"ranged","profiles":[{"name":"Combi-weapon","range":"24\"","a":"1","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Anti-Infantry 4+","Devastating Wounds","Rapid Fire 1"]}]},{"id":"havoc-launcher","name":"Havoc launcher","type":"ranged","profiles":[{"name":"Havoc launcher","range":"48\"","a":"D6","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Blast"]}]},{"id":"soulshatter-lascannon","name":"Soulshatter lascannon","type":"ranged","profiles":[{"name":"Soulshatter lascannon","range":"48\"","a":"2","skill":"4+","s":"12","ap":"-3","d":"D6+1","abilities":["Rapid Fire 2"]}]},{"id":"twin-heavy-bolter","name":"Twin heavy bolter","type":"ranged","profiles":[{"name":"Twin heavy bolter","range":"36\"","a":"3","skill":"4+","s":"5","ap":"-1","d":"2","abilities":["Rapid Fire 2","Sustained Hits 1","Twin-linked"]}]}],"abilities":[{"id":"assault-ramp-world-eaters","name":"Assault Ramp","label":"Assault Ramp","kind":"unit","wargear":null,"phases":["movement","charge"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-5 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"blessings-of-khorne-world-eaters","name":"Blessings of Khorne","label":"Blessings of Khorne","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":{"capacity":14,"excluded":[]},"rows":[{"name":"Chaos Land Raider","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-tracks":"Armoured tracks","combi-bolter":"Combi-bolter","combi-weapon":"Combi-weapon","havoc-launcher":"Havoc launcher","soulshatter-lascannon":"Soulshatter lascannon","twin-heavy-bolter":"Twin heavy bolter"},"loadout":{"rows":[{"name":"Chaos Land Raider","label":"Chaos Land Raider","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["combi-bolter",1]],[["combi-weapon",1]]]},{"picks":1,"repeats":false,"choices":[[],[["havoc-launcher",1]]]},{"picks":1,"repeats":false,"choices":[[["armoured-tracks",1],["soulshatter-lascannon",2],["twin-heavy-bolter",1]]]}],"alternate":[],"template":[["armoured-tracks",1],["soulshatter-lascannon",2],["twin-heavy-bolter",1]],"bare":0,"caps":[["armoured-tracks",1],["combi-bolter",1],["combi-weapon",1],["havoc-launcher",1],["twin-heavy-bolter",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"chaos-predator-annihilator","name":"Chaos Predator Annihilator","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Smoke","Chaos","Predator Annihilator","Khorne","Frame","Chaos Predator Annihilator"],"factionKeywords":["World Eaters"],"owned":["Vehicle","Smoke","Chaos","Predator Annihilator","Khorne","Frame","Chaos Predator Annihilator","World Eaters"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,130,1,2],[1,null,140,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["blood-hungry-annihilator-world-eaters","deadly-demise","damaged","blessings-of-khorne-world-eaters"],"profiles":[{"name":"Chaos Predator Annihilator","stats":{"M":"10\"","T":"10","SV":"3+","W":"11","LD":"6+","OC":"3","INV":"-"},"notes":""}],"base":"Hull","weapons":[{"id":"armoured-tracks-chaos-predator-annihilator","name":"Armoured tracks","type":"melee","profiles":[{"name":"Armoured tracks","range":"Melee","a":"6","skill":"3+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"combi-bolter","name":"Combi-bolter","type":"ranged","profiles":[{"name":"Combi-bolter","range":"24\"","a":"2","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Rapid Fire 4"]}]},{"id":"combi-weapon","name":"Combi-weapon","type":"ranged","profiles":[{"name":"Combi-weapon","range":"24\"","a":"1","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Anti-Infantry 4+","Devastating Wounds","Rapid Fire 1"]}]},{"id":"havoc-launcher","name":"Havoc launcher","type":"ranged","profiles":[{"name":"Havoc launcher","range":"48\"","a":"D6","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Blast"]}]},{"id":"heavy-bolter","name":"Heavy bolter","type":"ranged","profiles":[{"name":"Heavy bolter","range":"36\"","a":"3","skill":"4+","s":"5","ap":"-1","d":"2","abilities":["Rapid Fire 2","Sustained Hits 1"]}]},{"id":"lascannon","name":"Lascannon","type":"ranged","profiles":[{"name":"Lascannon","range":"48\"","a":"1","skill":"4+","s":"12","ap":"-3","d":"D6+1","abilities":[]}]},{"id":"predator-twin-lascannon","name":"Predator twin lascannon","type":"ranged","profiles":[{"name":"Predator twin lascannon","range":"48\"","a":"1","skill":"4+","s":"14","ap":"-3","d":"D6+1","abilities":["Rapid Fire 2","Twin-linked"]}]}],"abilities":[{"id":"blood-hungry-annihilator-world-eaters","name":"Blood-hungry Annihilator","label":"Blood-hungry Annihilator","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"blessings-of-khorne-world-eaters","name":"Blessings of Khorne","label":"Blessings of Khorne","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Chaos Predator Annihilator","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-tracks-chaos-predator-annihilator":"Armoured tracks","combi-bolter":"Combi-bolter","combi-weapon":"Combi-weapon","havoc-launcher":"Havoc launcher","heavy-bolter":"Heavy bolter","lascannon":"Lascannon","predator-twin-lascannon":"Predator twin lascannon"},"loadout":{"rows":[{"name":"Chaos Predator Annihilator","label":"Chaos Predator Annihilator","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["combi-bolter",1]],[["combi-weapon",1]]]},{"picks":1,"repeats":false,"choices":[[],[["havoc-launcher",1]]]},{"picks":1,"repeats":false,"choices":[[],[["heavy-bolter",2]],[["lascannon",2]]]},{"picks":1,"repeats":false,"choices":[[["armoured-tracks-chaos-predator-annihilator",1],["predator-twin-lascannon",1]]]}],"alternate":[],"template":[["armoured-tracks-chaos-predator-annihilator",1],["predator-twin-lascannon",1]],"bare":0,"caps":[["armoured-tracks-chaos-predator-annihilator",1],["combi-bolter",1],["combi-weapon",1],["havoc-launcher",1],["predator-twin-lascannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"chaos-predator-destructor","name":"Chaos Predator Destructor","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Smoke","Chaos","Predator Destructor","Khorne","Frame","Chaos Predator Destructor"],"factionKeywords":["World Eaters"],"owned":["Vehicle","Smoke","Chaos","Predator Destructor","Khorne","Frame","Chaos Predator Destructor","World Eaters"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,130,1,2],[1,null,140,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","punishing-suppression-world-eaters","damaged","blessings-of-khorne-world-eaters"],"profiles":[{"name":"Chaos Predator Destructor","stats":{"M":"10\"","T":"10","SV":"3+","W":"11","LD":"6+","OC":"3","INV":"-"},"notes":""}],"base":"Hull","weapons":[{"id":"armoured-tracks-chaos-predator-destructor","name":"Armoured tracks","type":"melee","profiles":[{"name":"Armoured tracks","range":"Melee","a":"6","skill":"3+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"combi-bolter","name":"Combi-bolter","type":"ranged","profiles":[{"name":"Combi-bolter","range":"24\"","a":"2","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Rapid Fire 4"]}]},{"id":"combi-weapon","name":"Combi-weapon","type":"ranged","profiles":[{"name":"Combi-weapon","range":"24\"","a":"1","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Anti-Infantry 4+","Devastating Wounds","Rapid Fire 1"]}]},{"id":"havoc-launcher","name":"Havoc launcher","type":"ranged","profiles":[{"name":"Havoc launcher","range":"48\"","a":"D6","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Blast"]}]},{"id":"heavy-bolter","name":"Heavy bolter","type":"ranged","profiles":[{"name":"Heavy bolter","range":"36\"","a":"3","skill":"4+","s":"5","ap":"-1","d":"2","abilities":["Rapid Fire 2","Sustained Hits 1"]}]},{"id":"lascannon","name":"Lascannon","type":"ranged","profiles":[{"name":"Lascannon","range":"48\"","a":"1","skill":"4+","s":"12","ap":"-3","d":"D6+1","abilities":[]}]},{"id":"predator-autocannon","name":"Predator autocannon","type":"ranged","profiles":[{"name":"Predator autocannon","range":"48\"","a":"4","skill":"4+","s":"9","ap":"-1","d":"3","abilities":["Rapid Fire 6"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"punishing-suppression-world-eaters","name":"Punishing Suppression","label":"Punishing Suppression","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"blessings-of-khorne-world-eaters","name":"Blessings of Khorne","label":"Blessings of Khorne","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Chaos Predator Destructor","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-tracks-chaos-predator-destructor":"Armoured tracks","combi-bolter":"Combi-bolter","combi-weapon":"Combi-weapon","havoc-launcher":"Havoc launcher","heavy-bolter":"Heavy bolter","lascannon":"Lascannon","predator-autocannon":"Predator autocannon"},"loadout":{"rows":[{"name":"Chaos Predator Destructor","label":"Chaos Predator Destructor","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["combi-bolter",1]],[["combi-weapon",1]]]},{"picks":1,"repeats":false,"choices":[[],[["havoc-launcher",1]]]},{"picks":1,"repeats":false,"choices":[[],[["heavy-bolter",2]],[["lascannon",2]]]},{"picks":1,"repeats":false,"choices":[[["armoured-tracks-chaos-predator-destructor",1],["predator-autocannon",1]]]}],"alternate":[],"template":[["armoured-tracks-chaos-predator-destructor",1],["predator-autocannon",1]],"bare":0,"caps":[["armoured-tracks-chaos-predator-destructor",1],["combi-bolter",1],["combi-weapon",1],["havoc-launcher",1],["predator-autocannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"chaos-rhino","name":"Chaos Rhino","role":"dedicated-transport","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Transport","Dedicated Transport","Smoke","Chaos","Rhino","Khorne","Frame","Chaos Rhino"],"factionKeywords":["World Eaters"],"owned":["Vehicle","Transport","Dedicated Transport","Smoke","Chaos","Rhino","Khorne","Frame","Chaos Rhino","World Eaters"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,75,1,3],[1,null,85,4,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","firing-deck","meet-any-challenge-world-eaters","blessings-of-khorne-world-eaters"],"profiles":[{"name":"Chaos Rhino","stats":{"M":"12\"","T":"9","SV":"3+","W":"10","LD":"6+","OC":"2","INV":"-"},"notes":""}],"base":"Hull","weapons":[{"id":"armoured-tracks-chaos-rhino","name":"Armoured tracks","type":"melee","profiles":[{"name":"Armoured tracks","range":"Melee","a":"6","skill":"3+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"combi-bolter","name":"Combi-bolter","type":"ranged","profiles":[{"name":"Combi-bolter","range":"24\"","a":"2","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Rapid Fire 4"]}]},{"id":"combi-weapon","name":"Combi-weapon","type":"ranged","profiles":[{"name":"Combi-weapon","range":"24\"","a":"1","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Anti-Infantry 4+","Devastating Wounds","Rapid Fire 1"]}]},{"id":"havoc-launcher","name":"Havoc launcher","type":"ranged","profiles":[{"name":"Havoc launcher","range":"48\"","a":"D6","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Blast"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"firing-deck","name":"Firing Deck","label":"Firing Deck 2","kind":"core","wargear":null,"phases":["movement","shooting"],"text":""},{"id":"meet-any-challenge-world-eaters","name":"Meet Any Challenge","label":"Meet Any Challenge","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"blessings-of-khorne-world-eaters","name":"Blessings of Khorne","label":"Blessings of Khorne","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":{"capacity":12,"excluded":[]},"rows":[{"name":"World Eaters Rhino","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-tracks-chaos-rhino":"Armoured tracks","combi-bolter":"Combi-bolter","combi-weapon":"Combi-weapon","havoc-launcher":"Havoc launcher"},"loadout":{"rows":[{"name":"World Eaters Rhino","label":"World Eaters Rhino","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-tracks-chaos-rhino",1]]]},{"picks":1,"repeats":false,"choices":[[["combi-bolter",1],["combi-weapon",1],["havoc-launcher",1]],[["combi-bolter",1],["combi-weapon",1]],[["combi-bolter",1],["havoc-launcher",1]],[["combi-bolter",1]],[["combi-bolter",2],["havoc-launcher",1]],[["combi-bolter",2]],[["combi-weapon",1],["havoc-launcher",1]],[["combi-weapon",1]],[["havoc-launcher",1]]]}],"alternate":[],"template":[["armoured-tracks-chaos-rhino",1],["combi-bolter",1]],"bare":0,"caps":[["armoured-tracks-chaos-rhino",1],["combi-bolter",2],["combi-weapon",1],["havoc-launcher",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[3]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"chaos-spawn","name":"Chaos Spawn","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Beast","Chaos","Chaos Spawn","Spawn","Khorne"],"factionKeywords":["World Eaters"],"owned":["Beast","Chaos","Chaos Spawn","Spawn","Khorne","World Eaters"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[2,null,95,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["feel-no-pain","scouts","to-slake-its-rage-world-eaters","blessings-of-khorne-world-eaters"],"profiles":[{"name":"Chaos Spawn","stats":{"M":"10\"","T":"5","SV":"4+","W":"4","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"50mm","weapons":[{"id":"hideous-mutations","name":"Hideous mutations","type":"melee","profiles":[{"name":"Hideous mutations","range":"Melee","a":"D6+4","skill":"4+","s":"5","ap":"-1","d":"2","abilities":[]}]}],"abilities":[{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 5+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 8\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"to-slake-its-rage-world-eaters","name":"To Slake its Rage","label":"To Slake its Rage","kind":"unit","wargear":null,"phases":["movement","charge"],"text":""},{"id":"blessings-of-khorne-world-eaters","name":"Blessings of Khorne","label":"Blessings of Khorne","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Chaos Spawn","min":2,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"hideous-mutations":"Hideous mutations"},"loadout":{"rows":[{"name":"Chaos Spawn","label":"Chaos Spawn","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["hideous-mutations",1]]]}],"alternate":[],"template":[["hideous-mutations",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"chaos-terminators","name":"Chaos Terminators","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Chaos","Terminator","Terminator Squad","Khorne","Chaos Terminators"],"factionKeywords":["World Eaters"],"owned":["Infantry","Chaos","Terminator","Terminator Squad","Khorne","Chaos Terminators","World Eaters"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,175,1,2],[6,10,350,1,2],[5,null,185,3,null],[6,10,360,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["bloody-fury-world-eaters","deep-strike","blessings-of-khorne-world-eaters"],"profiles":[{"name":"World Eaters Terminator","stats":{"M":"7\"","T":"6","SV":"2+","W":"3","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"accursed-weapon","name":"Accursed weapon","type":"melee","profiles":[{"name":"Accursed weapon","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"1","abilities":[]}]},{"id":"chainfist","name":"Chainfist","type":"melee","profiles":[{"name":"Chainfist","range":"Melee","a":"3","skill":"4+","s":"8","ap":"-3","d":"2","abilities":["Anti-Vehicle 3+"]}]},{"id":"combi-bolter","name":"Combi-bolter","type":"ranged","profiles":[{"name":"Combi-bolter","range":"24\"","a":"2","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Rapid Fire 4"]}]},{"id":"combi-weapon","name":"Combi-weapon","type":"ranged","profiles":[{"name":"Combi-weapon","range":"24\"","a":"1","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Anti-Infantry 4+","Devastating Wounds","Rapid Fire 1"]}]},{"id":"heavy-flamer","name":"Heavy flamer","type":"ranged","profiles":[{"name":"Heavy flamer","range":"12\"","a":"D6","skill":"N/A","s":"5","ap":"-1","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"paired-accursed-weapons","name":"Paired accursed weapons","type":"melee","profiles":[{"name":"Paired accursed weapons","range":"Melee","a":"5","skill":"3+","s":"5","ap":"-2","d":"1","abilities":["Twin-linked"]}]},{"id":"power-fist","name":"Power fist","type":"melee","profiles":[{"name":"Power fist","range":"Melee","a":"3","skill":"3+","s":"8","ap":"-2","d":"2","abilities":[]}]},{"id":"reaper-autocannon-chaos-terminators","name":"Reaper autocannon","type":"ranged","profiles":[{"name":"Reaper autocannon","range":"36\"","a":"4","skill":"4+","s":"7","ap":"-1","d":"1","abilities":["Devastating Wounds","Rapid Fire 2","Sustained Hits 1"]}]}],"abilities":[{"id":"bloody-fury-world-eaters","name":"Bloody Fury","label":"Bloody Fury","kind":"unit","wargear":null,"phases":["shooting","charge"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"blessings-of-khorne-world-eaters","name":"Blessings of Khorne","label":"Blessings of Khorne","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"World Eaters Terminator Champion","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"World Eaters Terminator","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"accursed-weapon":"Accursed weapon","chainfist":"Chainfist","combi-bolter":"Combi-bolter","combi-weapon":"Combi-weapon","heavy-flamer":"Heavy flamer","paired-accursed-weapons":"Paired accursed weapons","power-fist":"Power fist","reaper-autocannon-chaos-terminators":"Reaper autocannon"},"loadout":{"rows":[{"name":"World Eaters Terminator Champion","label":"World Eaters Terminator Champion","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["accursed-weapon",1],["combi-bolter",1]],[["accursed-weapon",1],["combi-weapon",1]],[["chainfist",1],["combi-bolter",1]],[["chainfist",1],["combi-weapon",1]],[["combi-bolter",1],["power-fist",1]],[["combi-weapon",1],["power-fist",1]],[["paired-accursed-weapons",1]]]}],"alternate":[],"template":[["accursed-weapon",1],["combi-bolter",1]],"bare":0,"caps":[["accursed-weapon",1],["chainfist",1],["combi-bolter",1],["combi-weapon",1],["paired-accursed-weapons",1],["power-fist",1]],"individual":false},{"name":"World Eaters Terminator","label":"World Eaters Terminator","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["accursed-weapon",1],["combi-bolter",1]],[["accursed-weapon",1],["combi-weapon",1]],[["accursed-weapon",1],["heavy-flamer",1]],[["accursed-weapon",1],["reaper-autocannon-chaos-terminators",1]],[["chainfist",1],["combi-bolter",1]],[["chainfist",1],["combi-weapon",1]],[["chainfist",1],["heavy-flamer",1]],[["chainfist",1],["reaper-autocannon-chaos-terminators",1]],[["combi-bolter",1],["power-fist",1]],[["combi-weapon",1],["power-fist",1]],[["heavy-flamer",1],["power-fist",1]],[["paired-accursed-weapons",1]],[["power-fist",1],["reaper-autocannon-chaos-terminators",1]]]}],"alternate":[],"template":[["accursed-weapon",1],["combi-bolter",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":null,"points":[[5,1,null],[10,2,null]],"choices":[[["chainfist",1]]]},{"row":null,"points":[[5,1,null],[10,2,null]],"choices":[[["paired-accursed-weapons",1]]]},{"row":null,"points":[[5,3,null],[10,6,null]],"choices":[[["power-fist",1]]]},{"row":"World Eaters Terminator","points":[[5,1,null],[10,2,null]],"choices":[[["heavy-flamer",1]],[["reaper-autocannon-chaos-terminators",1]]]}],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"daemon-prince-of-khorne","name":"Daemon Prince of Khorne","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Character","Chaos","Khorne","Daemon","Daemon Prince","Daemon Prince of Khorne"],"factionKeywords":["World Eaters"],"owned":["Monster","Character","Chaos","Khorne","Daemon","Daemon Prince","Daemon Prince of Khorne","World Eaters"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,200,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","devastating-assault-world-eaters","direct-the-slaughter-world-eaters","lord-of-murder-world-eaters","blessings-of-khorne-world-eaters"],"profiles":[{"name":"Daemon Prince of Khorne","stats":{"M":"10\"","T":"10","SV":"2+","W":"10","LD":"6+","OC":"3","INV":"4+"},"notes":""}],"base":"60mm","weapons":[{"id":"hellforged-weapons","name":"Hellforged weapons","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"16","skill":"2+","s":"6","ap":"-1","d":"1","abilities":[]},{"name":"Strike","range":"Melee","a":"8","skill":"2+","s":"8","ap":"-2","d":"3","abilities":[]}]},{"id":"infernal-cannon","name":"Infernal cannon","type":"ranged","profiles":[{"name":"Infernal cannon","range":"24\"","a":"3","skill":"3+","s":"5","ap":"-1","d":"2","abilities":["Rapid Fire 1"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"devastating-assault-world-eaters","name":"Devastating Assault","label":"Devastating Assault","kind":"unit","wargear":null,"phases":["shooting","charge","fight"],"text":""},{"id":"direct-the-slaughter-world-eaters","name":"Direct the Slaughter","label":"Direct the Slaughter","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"lord-of-murder-world-eaters","name":"Lord of Murder","label":"Lord of Murder","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"blessings-of-khorne-world-eaters","name":"Blessings of Khorne","label":"Blessings of Khorne","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Daemon Prince of Khorne","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"hellforged-weapons":"Hellforged weapons","infernal-cannon":"Infernal cannon"},"loadout":{"rows":[{"name":"Daemon Prince of Khorne","label":"Daemon Prince of Khorne","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["hellforged-weapons",1],["infernal-cannon",1]]]}],"alternate":[],"template":[["hellforged-weapons",1],["infernal-cannon",1]],"bare":0,"caps":[["hellforged-weapons",1],["infernal-cannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"daemon-prince-of-khorne-with-wings","name":"Daemon Prince of Khorne with Wings","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Character","Fly","Chaos","Khorne","Daemon","Daemon Prince","Daemon Prince of Khorne with Wings"],"factionKeywords":["World Eaters"],"owned":["Monster","Character","Fly","Chaos","Khorne","Daemon","Daemon Prince","Daemon Prince of Khorne with Wings","World Eaters"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,170,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["bloodied-terror-world-eaters","deadly-demise","deep-strike","swooping-predator-world-eaters","blessings-of-khorne-world-eaters"],"profiles":[{"name":"Daemon Prince of Khorne with Wings","stats":{"M":"14\"","T":"9","SV":"2+","W":"10","LD":"6+","OC":"3","INV":"4+"},"notes":""}],"base":"60mm","weapons":[{"id":"hellforged-weapons","name":"Hellforged weapons","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"16","skill":"2+","s":"6","ap":"-1","d":"1","abilities":[]},{"name":"Strike","range":"Melee","a":"8","skill":"2+","s":"8","ap":"-2","d":"3","abilities":[]}]},{"id":"infernal-cannon","name":"Infernal cannon","type":"ranged","profiles":[{"name":"Infernal cannon","range":"24\"","a":"3","skill":"3+","s":"5","ap":"-1","d":"2","abilities":["Rapid Fire 1"]}]}],"abilities":[{"id":"bloodied-terror-world-eaters","name":"Bloodied Terror","label":"Bloodied Terror","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"swooping-predator-world-eaters","name":"Swooping Predator","label":"Swooping Predator","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"blessings-of-khorne-world-eaters","name":"Blessings of Khorne","label":"Blessings of Khorne","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Daemon Prince of Khorne with Wings","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"hellforged-weapons":"Hellforged weapons","infernal-cannon":"Infernal cannon"},"loadout":{"rows":[{"name":"Daemon Prince of Khorne with Wings","label":"Daemon Prince of Khorne with Wings","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["hellforged-weapons",1],["infernal-cannon",1]]]}],"alternate":[],"template":[["hellforged-weapons",1],["infernal-cannon",1]],"bare":0,"caps":[["hellforged-weapons",1],["infernal-cannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"defiler","name":"Defiler","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Chaos","Khorne","Daemon","Defiler"],"factionKeywords":["World Eaters"],"owned":["Vehicle","Walker","Chaos","Khorne","Daemon","Defiler","World Eaters"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,270,1,1],[1,null,310,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[["hades-lascannon",15],["heavy-reaper-autocannon",15]],"abilityIds":["deadly-demise","scuttling-walker-world-eaters","unleash-wrath-world-eaters","damaged","blessings-of-khorne-world-eaters"],"profiles":[{"name":"Defiler","stats":{"M":"14\"","T":"11","SV":"3+","W":"18","LD":"6+","OC":"5","INV":"5+"},"notes":""}],"base":"160mm","weapons":[{"id":"ectoplasma-destructor","name":"Ectoplasma destructor","type":"ranged","profiles":[{"name":"Ectoplasma destructor","range":"36\"","a":"D6","skill":"4+","s":"12","ap":"-3","d":"3","abilities":["Blast","Rapid Fire 2"]}]},{"id":"excruciator-cannon","name":"Excruciator cannon","type":"ranged","profiles":[{"name":"Excruciator cannon","range":"36\"","a":"6","skill":"4+","s":"6","ap":"-1","d":"2","abilities":["Rapid Fire 3"]}]},{"id":"heavy-baleflamer","name":"Heavy baleflamer","type":"ranged","profiles":[{"name":"Heavy baleflamer","range":"12\"","a":"D6+3","skill":"N/A","s":"7","ap":"-2","d":"2","abilities":["Ignores Cover","Torrent"]}]},{"id":"hades-battle-cannon","name":"Hades battle cannon","type":"ranged","profiles":[{"name":"Hades battle cannon","range":"48\"","a":"D6+3","skill":"4+","s":"10","ap":"-1","d":"3","abilities":["Blast","Rapid Fire 3"]}]},{"id":"hades-lascannon","name":"Hades lascannon","type":"ranged","profiles":[{"name":"Hades lascannon","range":"48\"","a":"2","skill":"4+","s":"12","ap":"-3","d":"D6+1","abilities":["Rapid Fire 1"]}]},{"id":"heavy-missile-launcher","name":"Heavy missile launcher","type":"ranged","profiles":[{"name":"Krak","range":"48\"","a":"2","skill":"4+","s":"10","ap":"-2","d":"D6+1","abilities":["Rapid Fire 1"]},{"name":"Frag","range":"48\"","a":"2D6","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Blast","Rapid Fire 3"]}]},{"id":"heavy-reaper-autocannon","name":"Heavy reaper autocannon","type":"ranged","profiles":[{"name":"Heavy reaper autocannon","range":"48\"","a":"4","skill":"4+","s":"9","ap":"-1","d":"3","abilities":["Devastating Wounds","Rapid Fire 2","Sustained Hits 1"]}]},{"id":"magma-cutters","name":"Magma cutters","type":"ranged","profiles":[{"name":"Magma cutters","range":"12\"","a":"2","skill":"4+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2","Rapid Fire 1"]}]},{"id":"electroscourge","name":"Electroscourge","type":"melee","profiles":[{"name":"Electroscourge","range":"Melee","a":"7","skill":"3+","s":"12","ap":"-2","d":"2","abilities":["Extra Attacks","Sustained Hits 2"]}]},{"id":"shearing-claws","name":"Shearing claws","type":"melee","profiles":[{"name":"Strike","range":"Melee","a":"6","skill":"3+","s":"16","ap":"-3","d":"D6+1","abilities":[]},{"name":"Sweep","range":"Melee","a":"12","skill":"3+","s":"6","ap":"-2","d":"1","abilities":[]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"scuttling-walker-world-eaters","name":"Scuttling Walker","label":"Scuttling Walker","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"unleash-wrath-world-eaters","name":"Unleash Wrath","label":"Unleash Wrath","kind":"unit","wargear":null,"phases":["shooting","charge"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-6 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"blessings-of-khorne-world-eaters","name":"Blessings of Khorne","label":"Blessings of Khorne","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Defiler","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"ectoplasma-destructor":"Ectoplasma destructor","excruciator-cannon":"Excruciator cannon","heavy-baleflamer":"Heavy baleflamer","hades-battle-cannon":"Hades battle cannon","hades-lascannon":"Hades lascannon","heavy-missile-launcher":"Heavy missile launcher","heavy-reaper-autocannon":"Heavy reaper autocannon","magma-cutters":"Magma cutters","electroscourge":"Electroscourge","shearing-claws":"Shearing claws"},"loadout":{"rows":[{"name":"Defiler","label":"Defiler","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["ectoplasma-destructor",1]],[["hades-battle-cannon",1]]]},{"picks":1,"repeats":false,"choices":[[["electroscourge",1],["hades-lascannon",1]],[["electroscourge",1],["heavy-baleflamer",1]],[["electroscourge",1],["heavy-missile-launcher",1]],[["electroscourge",1],["heavy-reaper-autocannon",1]],[["hades-lascannon",1],["heavy-baleflamer",1]],[["hades-lascannon",1],["heavy-missile-launcher",1]],[["hades-lascannon",1],["heavy-reaper-autocannon",1]],[["hades-lascannon",2]],[["heavy-baleflamer",1],["heavy-missile-launcher",1]],[["heavy-baleflamer",1],["heavy-reaper-autocannon",1]],[["heavy-missile-launcher",1],["heavy-reaper-autocannon",1]],[["heavy-reaper-autocannon",2]]]},{"picks":1,"repeats":false,"choices":[[["excruciator-cannon",2]],[["magma-cutters",2]]]},{"picks":1,"repeats":false,"choices":[[["shearing-claws",1]]]}],"alternate":[],"template":[["excruciator-cannon",1],["hades-battle-cannon",1],["heavy-baleflamer",1],["heavy-missile-launcher",1],["shearing-claws",1]],"bare":0,"caps":[["ectoplasma-destructor",1],["electroscourge",2],["hades-battle-cannon",1],["hades-lascannon",2],["heavy-baleflamer",1],["heavy-missile-launcher",1],["heavy-reaper-autocannon",2],["shearing-claws",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[8],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"eightbound","name":"Eightbound","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Chaos","Khorne","Daemon","Possessed","Eightbound"],"factionKeywords":["World Eaters"],"owned":["Infantry","Chaos","Khorne","Daemon","Possessed","Eightbound","World Eaters"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,125,1,2],[4,6,250,1,2],[3,null,140,3,null],[4,6,265,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["beacons-of-rage-world-eaters","scouts","blessings-of-khorne-world-eaters"],"profiles":[{"name":"Eightbound","stats":{"M":"10\"","T":"6","SV":"3+","W":"3","LD":"6+","OC":"1","INV":"5+"},"notes":""}],"base":"40mm","weapons":[{"id":"chainblades-eightbound","name":"Chainblades","type":"melee","profiles":[{"name":"Chainblades","range":"Melee","a":"5","skill":"3+","s":"8","ap":"-2","d":"2","abilities":[]}]}],"abilities":[{"id":"beacons-of-rage-world-eaters","name":"Beacons of Rage (Aura)","label":"Beacons of Rage (Aura)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 6\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"blessings-of-khorne-world-eaters","name":"Blessings of Khorne","label":"Blessings of Khorne","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Eightbound Champion","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Eightbound","min":2,"max":5,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"chainblades-eightbound":"Chainblades"},"loadout":{"rows":[{"name":"Eightbound Champion","label":"Eightbound Champion","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["chainblades-eightbound",1]]]}],"alternate":[],"template":[["chainblades-eightbound",1]],"bare":0,"caps":[["chainblades-eightbound",1]],"individual":false},{"name":"Eightbound","label":"Eightbound","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["chainblades-eightbound",1]]]}],"alternate":[],"template":[["chainblades-eightbound",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[1,2],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[1,3],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"exalted-eightbound","name":"Exalted Eightbound","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Chaos","Khorne","Daemon","Possessed","Exalted Eightbound"],"factionKeywords":["World Eaters"],"owned":["Infantry","Chaos","Khorne","Daemon","Possessed","Exalted Eightbound","World Eaters"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,130,1,2],[4,6,260,1,2],[3,null,145,3,null],[4,6,275,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deep-strike","rend-and-tear-world-eaters","blessings-of-khorne-world-eaters"],"profiles":[{"name":"Exalted Eightbound","stats":{"M":"10\"","T":"6","SV":"3+","W":"3","LD":"6+","OC":"1","INV":"5+"},"notes":""}],"base":"40mm","weapons":[{"id":"chainblades-exalted-eightbound","name":"Chainblades","type":"melee","profiles":[{"name":"Chainblades","range":"Melee","a":"4","skill":"3+","s":"8","ap":"-3","d":"2","abilities":["Anti-Monster 3+","Anti-Vehicle 3+"]}]}],"abilities":[{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"rend-and-tear-world-eaters","name":"Rend and Tear","label":"Rend and Tear","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"blessings-of-khorne-world-eaters","name":"Blessings of Khorne","label":"Blessings of Khorne","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Exalted Eightbound Champion","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Exalted Eightbound","min":2,"max":5,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"chainblades-exalted-eightbound":"Chainblades"},"loadout":{"rows":[{"name":"Exalted Eightbound Champion","label":"Exalted Eightbound Champion","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["chainblades-exalted-eightbound",1]]]}],"alternate":[],"template":[["chainblades-exalted-eightbound",1]],"bare":0,"caps":[["chainblades-exalted-eightbound",1]],"individual":false},{"name":"Exalted Eightbound","label":"Exalted Eightbound","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["chainblades-exalted-eightbound",1]]]}],"alternate":[],"template":[["chainblades-exalted-eightbound",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[1,2],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[1,3],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"forgefiend","name":"Forgefiend","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Chaos","Daemon","Forgefiend","Khorne"],"factionKeywords":["World Eaters"],"owned":["Vehicle","Walker","Chaos","Daemon","Forgefiend","Khorne","World Eaters"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,140,1,2],[1,null,155,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[["ectoplasma-cannon",5]],"abilityIds":["deadly-demise","furious-onslaught-world-eaters","damaged","blessings-of-khorne-world-eaters"],"profiles":[{"name":"Forgefiend","stats":{"M":"10\"","T":"10","SV":"3+","W":"12","LD":"6+","OC":"3","INV":"5+"},"notes":""}],"base":"120 x 92mm","weapons":[{"id":"forgefiend-jaws","name":"Forgefiend jaws","type":"melee","profiles":[{"name":"Forgefiend jaws","range":"Melee","a":"8","skill":"3+","s":"7","ap":"-1","d":"2","abilities":[]}]},{"id":"hades-autocannon","name":"Hades autocannon","type":"ranged","profiles":[{"name":"Hades autocannon","range":"36\"","a":"6","skill":"4+","s":"8","ap":"-1","d":"2","abilities":["Rapid Fire 4"]}]},{"id":"hades-autocannon","name":"Hades autocannon","type":"ranged","profiles":[{"name":"Hades autocannon","range":"36\"","a":"6","skill":"4+","s":"8","ap":"-1","d":"2","abilities":["Rapid Fire 4"]}]},{"id":"ectoplasma-cannon","name":"Ectoplasma cannon","type":"ranged","profiles":[{"name":"Ectoplasma cannon","range":"36\"","a":"D3","skill":"4+","s":"10","ap":"-3","d":"3","abilities":["Blast","Rapid Fire 1"]}]},{"id":"forgefiend-claws","name":"Forgefiend claws","type":"melee","profiles":[{"name":"Forgefiend claws","range":"Melee","a":"6","skill":"3+","s":"6","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"furious-onslaught-world-eaters","name":"Furious Onslaught","label":"Furious Onslaught","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"blessings-of-khorne-world-eaters","name":"Blessings of Khorne","label":"Blessings of Khorne","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Forgefiend","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"forgefiend-jaws":"Forgefiend jaws","hades-autocannon":"Hades autocannon","ectoplasma-cannon":"Ectoplasma cannon","forgefiend-claws":"Forgefiend claws"},"loadout":{"rows":[{"name":"Forgefiend","label":"Forgefiend","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["ectoplasma-cannon",1],["forgefiend-claws",1],["hades-autocannon",2]],[["ectoplasma-cannon",2],["forgefiend-jaws",1]],[["ectoplasma-cannon",3],["forgefiend-claws",1]],[["forgefiend-jaws",1],["hades-autocannon",2]]]}],"alternate":[],"template":[["forgefiend-jaws",1],["hades-autocannon",2]],"bare":0,"caps":[["forgefiend-claws",1],["forgefiend-jaws",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[3]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"goremongers","name":"Goremongers","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Grenades","Chaos","Khorne","Goremongers"],"factionKeywords":["World Eaters"],"owned":["Infantry","Grenades","Chaos","Khorne","Goremongers","World Eaters"],"detachmentKeywords":[["Battleline","cult-of-blood"]],"choiceKeywords":[],"characterBase":false,"points":[[8,null,70,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["infiltrators","loping-speed-world-eaters","blessings-of-khorne-world-eaters"],"profiles":[{"name":"Goremongers","stats":{"M":"9\"","T":"4","SV":"6+","W":"1","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"autopistol","name":"Autopistol","type":"ranged","profiles":[{"name":"Autopistol","range":"12\"","a":"1","skill":"4+","s":"3","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"blood-harpoon","name":"Blood harpoon","type":"ranged","profiles":[{"name":"Blood harpoon","range":"18\"","a":"1","skill":"4+","s":"5","ap":"-1","d":"2","abilities":["Assault","Sustained Hits D3"]}]},{"id":"chainblade-goremongers","name":"Chainblade","type":"melee","profiles":[{"name":"Chainblade","range":"Melee","a":"3","skill":"4+","s":"3","ap":"0","d":"1","abilities":["Lance"]}]},{"id":"close-combat-weapon-goremongers","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"4+","s":"3","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"infiltrators","name":"Infiltrators","label":"Infiltrators","kind":"core","wargear":null,"phases":[],"text":""},{"id":"loping-speed-world-eaters","name":"Loping Speed","label":"Loping Speed","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"blessings-of-khorne-world-eaters","name":"Blessings of Khorne","label":"Blessings of Khorne","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Blood Herald","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Goremongers","min":7,"max":7,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"autopistol":"Autopistol","blood-harpoon":"Blood harpoon","chainblade-goremongers":"Chainblade","close-combat-weapon-goremongers":"Close combat weapon"},"loadout":{"rows":[{"name":"Blood Herald","label":"Blood Herald","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["autopistol",1],["chainblade-goremongers",1],["close-combat-weapon-goremongers",1]]]}],"alternate":[],"template":[["autopistol",1],["chainblade-goremongers",1],["close-combat-weapon-goremongers",1]],"bare":0,"caps":[["autopistol",1],["chainblade-goremongers",1],["close-combat-weapon-goremongers",1]],"individual":false},{"name":"Goremongers","label":"Goremongers","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["autopistol",1],["blood-harpoon",1],["close-combat-weapon-goremongers",1]],[["autopistol",1],["chainblade-goremongers",1],["close-combat-weapon-goremongers",1]],[["autopistol",2],["close-combat-weapon-goremongers",1]]]}],"alternate":[],"template":[["autopistol",1],["chainblade-goremongers",1],["close-combat-weapon-goremongers",1]],"bare":0,"caps":[["blood-harpoon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"helbrute","name":"Helbrute","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Chaos","Helbrute","Khorne"],"factionKeywords":["World Eaters"],"owned":["Vehicle","Walker","Chaos","Helbrute","Khorne","World Eaters"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,120,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","devoted-to-destruction-world-eaters","frenzy-world-eaters","blessings-of-khorne-world-eaters"],"profiles":[{"name":"Helbrute","stats":{"M":"9\"","T":"9","SV":"2+","W":"8","LD":"6+","OC":"3","INV":"-"},"notes":""}],"base":"60mm","weapons":[{"id":"close-combat-weapon","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"6","skill":"3+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"combi-bolter","name":"Combi-bolter","type":"ranged","profiles":[{"name":"Combi-bolter","range":"24\"","a":"2","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Rapid Fire 4"]}]},{"id":"heavy-flamer","name":"Heavy flamer","type":"ranged","profiles":[{"name":"Heavy flamer","range":"12\"","a":"D6","skill":"N/A","s":"5","ap":"-1","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"helbrute-fist","name":"Helbrute fist","type":"melee","profiles":[{"name":"Helbrute fist","range":"Melee","a":"6","skill":"3+","s":"12","ap":"-2","d":"3","abilities":[]}]},{"id":"helbrute-hammer","name":"Helbrute hammer","type":"melee","profiles":[{"name":"Helbrute hammer","range":"Melee","a":"6","skill":"4+","s":"14","ap":"-3","d":"D6+1","abilities":[]}]},{"id":"missile-launcher","name":"Missile launcher","type":"ranged","profiles":[{"name":"Krak","range":"48\"","a":"1","skill":"4+","s":"9","ap":"-2","d":"D6","abilities":["Rapid Fire 1"]},{"name":"Frag","range":"48\"","a":"D6","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Blast","Rapid Fire 3"]}]},{"id":"multi-melta","name":"Multi-melta","type":"ranged","profiles":[{"name":"Multi-melta","range":"18\"","a":"2","skill":"4+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2","Rapid Fire 1"]}]},{"id":"plasma-cannon","name":"Plasma cannon","type":"ranged","profiles":[{"name":"Plasma cannon","range":"36\"","a":"D3","skill":"4+","s":"8","ap":"-3","d":"3","abilities":["Blast","Hazardous","Rapid Fire D3"]}]},{"id":"power-scourge","name":"Power scourge","type":"melee","profiles":[{"name":"Power scourge","range":"Melee","a":"10","skill":"3+","s":"7","ap":"-1","d":"2","abilities":[]}]},{"id":"twin-autocannon","name":"Twin autocannon","type":"ranged","profiles":[{"name":"Twin autocannon","range":"48\"","a":"2","skill":"4+","s":"9","ap":"-1","d":"3","abilities":["Rapid Fire 2","Twin-linked"]}]},{"id":"twin-heavy-bolter","name":"Twin heavy bolter","type":"ranged","profiles":[{"name":"Twin heavy bolter","range":"36\"","a":"3","skill":"4+","s":"5","ap":"-1","d":"2","abilities":["Rapid Fire 2","Sustained Hits 1","Twin-linked"]}]},{"id":"twin-lascannon","name":"Twin lascannon","type":"ranged","profiles":[{"name":"Twin lascannon","range":"48\"","a":"1","skill":"4+","s":"12","ap":"-3","d":"D6+1","abilities":["Rapid Fire 1","Twin-linked"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 1","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"devoted-to-destruction-world-eaters","name":"Devoted to Destruction","label":"Devoted to Destruction","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"frenzy-world-eaters","name":"Frenzy","label":"Frenzy","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"blessings-of-khorne-world-eaters","name":"Blessings of Khorne","label":"Blessings of Khorne","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Helbrute","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon":"Close combat weapon","combi-bolter":"Combi-bolter","heavy-flamer":"Heavy flamer","helbrute-fist":"Helbrute fist","helbrute-hammer":"Helbrute hammer","missile-launcher":"Missile launcher","multi-melta":"Multi-melta","plasma-cannon":"Plasma cannon","power-scourge":"Power scourge","twin-autocannon":"Twin autocannon","twin-heavy-bolter":"Twin heavy bolter","twin-lascannon":"Twin lascannon"},"loadout":{"rows":[{"name":"Helbrute","label":"Helbrute","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1]]]},{"picks":1,"repeats":false,"choices":[[["combi-bolter",1],["heavy-flamer",1],["helbrute-fist",2]],[["combi-bolter",1],["helbrute-fist",1],["helbrute-hammer",1]],[["combi-bolter",1],["helbrute-fist",1],["missile-launcher",1]],[["combi-bolter",1],["helbrute-fist",1],["multi-melta",1]],[["combi-bolter",1],["helbrute-fist",1],["plasma-cannon",1]],[["combi-bolter",1],["helbrute-fist",1],["power-scourge",1]],[["combi-bolter",1],["helbrute-fist",1],["twin-autocannon",1]],[["combi-bolter",1],["helbrute-fist",1],["twin-heavy-bolter",1]],[["combi-bolter",1],["helbrute-fist",1],["twin-lascannon",1]],[["combi-bolter",1],["helbrute-fist",2]],[["combi-bolter",2],["helbrute-fist",2]],[["heavy-flamer",1],["helbrute-fist",1],["helbrute-hammer",1]],[["heavy-flamer",1],["helbrute-fist",1],["missile-launcher",1]],[["heavy-flamer",1],["helbrute-fist",1],["multi-melta",1]],[["heavy-flamer",1],["helbrute-fist",1],["plasma-cannon",1]],[["heavy-flamer",1],["helbrute-fist",1],["power-scourge",1]],[["heavy-flamer",1],["helbrute-fist",1],["twin-autocannon",1]],[["heavy-flamer",1],["helbrute-fist",1],["twin-heavy-bolter",1]],[["heavy-flamer",1],["helbrute-fist",1],["twin-lascannon",1]],[["heavy-flamer",1],["helbrute-fist",2]],[["heavy-flamer",2],["helbrute-fist",2]],[["helbrute-fist",1],["helbrute-hammer",1]],[["helbrute-fist",1],["missile-launcher",1]],[["helbrute-fist",1],["multi-melta",1]],[["helbrute-fist",1],["plasma-cannon",1]],[["helbrute-fist",1],["power-scourge",1]],[["helbrute-fist",1],["twin-autocannon",1]],[["helbrute-fist",1],["twin-heavy-bolter",1]],[["helbrute-fist",1],["twin-lascannon",1]],[["helbrute-fist",2]],[["helbrute-hammer",1],["multi-melta",1]],[["helbrute-hammer",1],["plasma-cannon",1]],[["helbrute-hammer",1],["twin-autocannon",1]],[["helbrute-hammer",1],["twin-heavy-bolter",1]],[["helbrute-hammer",1],["twin-lascannon",1]],[["missile-launcher",1],["multi-melta",1]],[["missile-launcher",1],["plasma-cannon",1]],[["missile-launcher",1],["twin-autocannon",1]],[["missile-launcher",1],["twin-heavy-bolter",1]],[["missile-launcher",1],["twin-lascannon",1]],[["multi-melta",1],["power-scourge",1]],[["plasma-cannon",1],["power-scourge",1]],[["power-scourge",1],["twin-autocannon",1]],[["power-scourge",1],["twin-heavy-bolter",1]],[["power-scourge",1],["twin-lascannon",1]]]}],"alternate":[],"template":[["close-combat-weapon",1],["missile-launcher",1],["multi-melta",1]],"bare":0,"caps":[["close-combat-weapon",1],["helbrute-fist",2],["helbrute-hammer",1],["missile-launcher",1],["multi-melta",1],["plasma-cannon",1],["power-scourge",1],["twin-autocannon",1],["twin-heavy-bolter",1],["twin-lascannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[35]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"heldrake","name":"Heldrake","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Fly","Chaos","Daemon","Heldrake","Khorne"],"factionKeywords":["World Eaters"],"owned":["Vehicle","Fly","Chaos","Daemon","Heldrake","Khorne","World Eaters"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,175,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["airborne-predator-world-eaters","deadly-demise","hover","damaged","blessings-of-khorne-world-eaters"],"profiles":[{"name":"Heldrake","stats":{"M":"12\"","T":"9","SV":"3+","W":"12","LD":"6+","OC":"0","INV":"5+"},"notes":""}],"base":"120 x 92mm","weapons":[{"id":"baleflamer","name":"Baleflamer","type":"ranged","profiles":[{"name":"Baleflamer","range":"12\"","a":"D6+3","skill":"N/A","s":"6","ap":"-1","d":"2","abilities":["Ignores Cover","Torrent"]}]},{"id":"hades-autocannon","name":"Hades autocannon","type":"ranged","profiles":[{"name":"Hades autocannon","range":"36\"","a":"6","skill":"4+","s":"8","ap":"-1","d":"2","abilities":["Rapid Fire 4"]}]},{"id":"heldrake-claws","name":"Heldrake claws","type":"melee","profiles":[{"name":"Heldrake claws","range":"Melee","a":"6","skill":"3+","s":"7","ap":"-1","d":"2","abilities":["Anti-Fly 2+","Devastating Wounds"]}]}],"abilities":[{"id":"airborne-predator-world-eaters","name":"Airborne Predator","label":"Airborne Predator","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"hover","name":"Hover","label":"Hover","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"blessings-of-khorne-world-eaters","name":"Blessings of Khorne","label":"Blessings of Khorne","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Chaos Heldrake","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"baleflamer":"Baleflamer","hades-autocannon":"Hades autocannon","heldrake-claws":"Heldrake claws"},"loadout":{"rows":[{"name":"Chaos Heldrake","label":"Chaos Heldrake","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["baleflamer",1]],[["hades-autocannon",1]]]},{"picks":1,"repeats":false,"choices":[[["heldrake-claws",1]]]}],"alternate":[],"template":[["hades-autocannon",1],["heldrake-claws",1]],"bare":0,"caps":[["baleflamer",1],["hades-autocannon",1],["heldrake-claws",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"jakhals","name":"Jakhals","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Grenades","Chaos","Khorne","Jakhals"],"factionKeywords":["World Eaters"],"owned":["Infantry","Grenades","Chaos","Khorne","Jakhals","World Eaters"],"detachmentKeywords":[["Battleline","cult-of-blood"]],"choiceKeywords":[],"characterBase":false,"points":[[10,null,65,null,null],[20,null,120,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["icon-of-khorne-world-eaters","objective-ravaged-world-eaters","blessings-of-khorne-world-eaters"],"profiles":[{"name":"Jakhal","stats":{"M":"7\"","T":"4","SV":"6+","W":"1","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"28.5mm","weapons":[{"id":"autopistol","name":"Autopistol","type":"ranged","profiles":[{"name":"Autopistol","range":"12\"","a":"1","skill":"4+","s":"3","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"chainblades","name":"Chainblades","type":"melee","profiles":[{"name":"Chainblades","range":"Melee","a":"3","skill":"4+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"mauler-chainblade","name":"Mauler chainblade","type":"melee","profiles":[{"name":"Mauler chainblade","range":"Melee","a":"3","skill":"5+","s":"4","ap":"-1","d":"2","abilities":[]}]},{"id":"paired-manglers","name":"Paired manglers","type":"melee","profiles":[{"name":"Paired manglers","range":"Melee","a":"4","skill":"4+","s":"4","ap":"0","d":"1","abilities":[]}]},{"id":"skullsmasher-and-mangler","name":"Skullsmasher and mangler","type":"melee","profiles":[{"name":"Skullsmasher and mangler","range":"Melee","a":"2","skill":"4+","s":"4","ap":"-1","d":"2","abilities":[]}]}],"abilities":[{"id":"icon-of-khorne-world-eaters","name":"Icon of Khorne","label":"Icon of Khorne","kind":"unit","wargear":"icon-of-khorne","phases":["command","shooting","fight"],"text":""},{"id":"objective-ravaged-world-eaters","name":"Objective Ravaged","label":"Objective Ravaged","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"blessings-of-khorne-world-eaters","name":"Blessings of Khorne","label":"Blessings of Khorne","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Jakhal Pack Leader","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Dishonoured","min":1,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Jakhal","min":8,"max":17,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"autopistol":"Autopistol","chainblades":"Chainblades","mauler-chainblade":"Mauler chainblade","paired-manglers":"Paired manglers","skullsmasher-and-mangler":"Skullsmasher and mangler","icon-of-khorne":"Icon of Khorne"},"loadout":{"rows":[{"name":"Jakhal Pack Leader","label":"Jakhal Pack Leader","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["autopistol",1],["chainblades",1]]]}],"alternate":[],"template":[["autopistol",1],["chainblades",1]],"bare":0,"caps":[["autopistol",1],["chainblades",1]],"individual":false},{"name":"Dishonoured","label":"Dishonoured","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["paired-manglers",1]],[["skullsmasher-and-mangler",1]]]}],"alternate":[],"template":[["paired-manglers",1]],"bare":0,"caps":[],"individual":false},{"name":"Jakhal","label":"Jakhal","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["icon-of-khorne",1]]]},{"picks":1,"repeats":false,"choices":[[["autopistol",1]]]},{"picks":1,"repeats":false,"choices":[[["chainblades",1]],[["mauler-chainblade",1]]]}],"alternate":[],"template":[["autopistol",1],["chainblades",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Jakhal","points":[[10,1,null],[20,2,null]],"choices":[[["icon-of-khorne",1]]]},{"row":"Jakhal","points":[[10,1,null],[20,2,null]],"choices":[[["mauler-chainblade",1]]]}],"uniform":[]},"sizes":[{"models":10,"splits":[{"rows":[1,1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]},{"models":20,"splits":[{"rows":[1,2,17],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"kharn-the-betrayer","name":"Kh\u00e2rn the Betrayer","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Grenades","Chaos","Khorne","Kh\u00e2rn The Betrayer"],"factionKeywords":["World Eaters"],"owned":["Infantry","Character","Epic Hero","Grenades","Chaos","Khorne","Kh\u00e2rn The Betrayer","World Eaters","Kh\u00e2rn the Betrayer"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,115,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["berzerker-frenzy-world-eaters","leader","legendary-killer-world-eaters","the-betrayer-world-eaters","blessings-of-khorne-world-eaters"],"profiles":[{"name":"Kh\u00e2rn the Betrayer","stats":{"M":"8\"","T":"5","SV":"3+","W":"5","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"gorechild","name":"Gorechild","type":"melee","profiles":[{"name":"Gorechild","range":"Melee","a":"8","skill":"2+","s":"7","ap":"-2","d":"3","abilities":[]}]},{"id":"plasma-pistol","name":"Plasma pistol","type":"ranged","profiles":[{"name":"Standard","range":"12\"","a":"1","skill":"3+","s":"7","ap":"-2","d":"1","abilities":["Pistol"]},{"name":"Supercharge","range":"12\"","a":"1","skill":"3+","s":"8","ap":"-3","d":"2","abilities":["Hazardous","Pistol"]}]}],"abilities":[{"id":"berzerker-frenzy-world-eaters","name":"Berzerker Frenzy","label":"Berzerker Frenzy","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"legendary-killer-world-eaters","name":"Legendary Killer","label":"Legendary Killer","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"the-betrayer-world-eaters","name":"The Betrayer","label":"The Betrayer","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"blessings-of-khorne-world-eaters","name":"Blessings of Khorne","label":"Blessings of Khorne","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Kh\u00e2rn the Betrayer","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"gorechild":"Gorechild","plasma-pistol":"Plasma pistol"},"loadout":{"rows":[{"name":"Kh\u00e2rn the Betrayer","label":"Kh\u00e2rn the Betrayer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["gorechild",1],["plasma-pistol",1]]]}],"alternate":[],"template":[["gorechild",1],["plasma-pistol",1]],"bare":0,"caps":[["gorechild",1],["plasma-pistol",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["khorne-berzerkers"],"groups":[]}},{"id":"khorne-berzerkers","name":"Khorne Berzerkers","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Battleline","Grenades","Chaos","Khorne","Berzerkers","Khorne Berzerkers"],"factionKeywords":["World Eaters"],"owned":["Infantry","Battleline","Grenades","Chaos","Khorne","Berzerkers","Khorne Berzerkers","World Eaters"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[10,null,170,null,null],[11,20,330,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["blood-surge-world-eaters","icon-of-khorne-world-eaters","murderous-charge-world-eaters","blessings-of-khorne-world-eaters"],"profiles":[{"name":"Khorne Berzerker","stats":{"M":"8\"","T":"5","SV":"3+","W":"2","LD":"6+","OC":"2","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"bolt-pistol-khorne-berzerkers","name":"Bolt pistol","type":"ranged","profiles":[{"name":"Bolt pistol","range":"12\"","a":"1","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Pistol"]}]},{"id":"chainblade-khorne-berzerkers","name":"Chainblade","type":"melee","profiles":[{"name":"Chainblade","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-1","d":"1","abilities":[]}]},{"id":"khornate-eviscerator","name":"Khornate eviscerator","type":"melee","profiles":[{"name":"Khornate eviscerator","range":"Melee","a":"3","skill":"3+","s":"8","ap":"-2","d":"2","abilities":[]}]},{"id":"plasma-pistol-khorne-berzerkers","name":"Plasma pistol","type":"ranged","profiles":[{"name":"Standard","range":"12\"","a":"1","skill":"4+","s":"7","ap":"-2","d":"1","abilities":["Pistol"]},{"name":"Supercharge","range":"12\"","a":"1","skill":"4+","s":"8","ap":"-3","d":"2","abilities":["Hazardous","Pistol"]}]}],"abilities":[{"id":"blood-surge-world-eaters","name":"Blood Surge","label":"Blood Surge","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"icon-of-khorne-world-eaters","name":"Icon of Khorne","label":"Icon of Khorne","kind":"unit","wargear":"icon-of-khorne","phases":["command","shooting","fight"],"text":""},{"id":"murderous-charge-world-eaters","name":"Murderous Charge","label":"Murderous Charge","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"blessings-of-khorne-world-eaters","name":"Blessings of Khorne","label":"Blessings of Khorne","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Khorne Berzerker Champion","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Khorne Berzerker","min":9,"max":19,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"bolt-pistol-khorne-berzerkers":"Bolt pistol","chainblade-khorne-berzerkers":"Chainblade","khornate-eviscerator":"Khornate eviscerator","plasma-pistol-khorne-berzerkers":"Plasma pistol","icon-of-khorne":"Icon of Khorne"},"loadout":{"rows":[{"name":"Khorne Berzerker Champion","label":"Khorne Berzerker Champion","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["icon-of-khorne",1]]]},{"picks":1,"repeats":false,"choices":[[["bolt-pistol-khorne-berzerkers",1]],[["plasma-pistol-khorne-berzerkers",1]]]},{"picks":1,"repeats":false,"choices":[[["chainblade-khorne-berzerkers",1]]]}],"alternate":[],"template":[["bolt-pistol-khorne-berzerkers",1],["chainblade-khorne-berzerkers",1]],"bare":0,"caps":[["bolt-pistol-khorne-berzerkers",1],["chainblade-khorne-berzerkers",1],["icon-of-khorne",1],["plasma-pistol-khorne-berzerkers",1]],"individual":false},{"name":"Khorne Berzerker","label":"Khorne Berzerker","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["icon-of-khorne",1]]]},{"picks":1,"repeats":false,"choices":[[["bolt-pistol-khorne-berzerkers",1]],[["plasma-pistol-khorne-berzerkers",1]]]},{"picks":1,"repeats":false,"choices":[[["chainblade-khorne-berzerkers",1]],[["khornate-eviscerator",1]]]}],"alternate":[],"template":[["bolt-pistol-khorne-berzerkers",1],["chainblade-khorne-berzerkers",1]],"bare":0,"caps":[["icon-of-khorne",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":null,"points":[[0,1,null]],"choices":[[["icon-of-khorne",1]]]},{"row":"Khorne Berzerker","points":[[5,1,null],[10,2,null],[15,3,null],[20,4,null]],"choices":[[["khornate-eviscerator",1]]]},{"row":"Khorne Berzerker","points":[[5,1,null],[10,2,null],[15,3,null],[20,4,null]],"choices":[[["plasma-pistol-khorne-berzerkers",1]]]}],"uniform":[]},"sizes":[{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0]]}],[{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]},{"models":11,"splits":[{"rows":[1,10],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0]]}],[{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]},{"models":12,"splits":[{"rows":[1,11],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0]]}],[{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]},{"models":13,"splits":[{"rows":[1,12],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0]]}],[{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]},{"models":14,"splits":[{"rows":[1,13],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0]]}],[{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]},{"models":15,"splits":[{"rows":[1,14],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0]]}],[{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]},{"models":16,"splits":[{"rows":[1,15],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0]]}],[{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]},{"models":17,"splits":[{"rows":[1,16],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0]]}],[{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]},{"models":18,"splits":[{"rows":[1,17],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0]]}],[{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]},{"models":19,"splits":[{"rows":[1,18],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0]]}],[{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]},{"models":20,"splits":[{"rows":[1,19],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0]]}],[{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"khorne-lord-of-skulls","name":"Khorne Lord of Skulls","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Titanic","Towering","Chaos","Khorne","Daemon","Lord of Skulls","Frame","Khorne Lord of Skulls"],"factionKeywords":["World Eaters"],"owned":["Vehicle","Titanic","Towering","Chaos","Khorne","Daemon","Lord of Skulls","Frame","Khorne Lord of Skulls","World Eaters"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,505,1,1],[1,null,535,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","idol-of-blessed-blood-khorne-lord-of-skulls-world-eaters","super-heavy-war-engine-world-eaters","damaged","damaged-objective-control","blessings-of-khorne-world-eaters"],"profiles":[{"name":"Khorne Lord of Skulls","stats":{"M":"12\"","T":"13","SV":"3+","W":"24","LD":"6+","OC":"8","INV":"5+"},"notes":""}],"base":"Hull","weapons":[{"id":"daemongore-cannon","name":"Daemongore cannon","type":"ranged","profiles":[{"name":"Daemongore cannon","range":"18\"","a":"D6","skill":"4+","s":"14","ap":"-4","d":"D6+2","abilities":["Blast","Rapid Fire 3"]}]},{"id":"gorestorm-cannon","name":"Gorestorm cannon","type":"ranged","profiles":[{"name":"Gorestorm cannon","range":"24\"","a":"D6+3","skill":"4+","s":"10","ap":"-2","d":"3","abilities":["Blast","Rapid Fire 3"]}]},{"id":"great-cleaver-of-khorne","name":"Great cleaver of Khorne","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"18","skill":"3+","s":"8","ap":"-2","d":"2","abilities":[]},{"name":"Strike","range":"Melee","a":"6","skill":"3+","s":"16","ap":"-4","d":"8","abilities":[]}]},{"id":"hades-gatling-cannon","name":"Hades gatling cannon","type":"ranged","profiles":[{"name":"Hades gatling cannon","range":"48\"","a":"12","skill":"4+","s":"8","ap":"-2","d":"2","abilities":["Rapid Fire 6","Sustained Hits 1"]}]},{"id":"ichor-cannon","name":"Ichor cannon","type":"ranged","profiles":[{"name":"Ichor cannon","range":"48\"","a":"2D6","skill":"4+","s":"7","ap":"-2","d":"2","abilities":["Blast","Rapid Fire 4"]}]},{"id":"skullhurler","name":"Skullhurler","type":"ranged","profiles":[{"name":"Skullhurler","range":"60\"","a":"2D6","skill":"4+","s":"14","ap":"-3","d":"3","abilities":["Rapid Fire 3"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6+2","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"idol-of-blessed-blood-khorne-lord-of-skulls-world-eaters","name":"Idol of Blessed Blood","label":"Idol of Blessed Blood","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"super-heavy-war-engine-world-eaters","name":"Super-heavy War Engine","label":"Super-heavy War Engine","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-8 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -4 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"blessings-of-khorne-world-eaters","name":"Blessings of Khorne","label":"Blessings of Khorne","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Khorne Lord of Skulls","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"daemongore-cannon":"Daemongore cannon","gorestorm-cannon":"Gorestorm cannon","great-cleaver-of-khorne":"Great cleaver of Khorne","hades-gatling-cannon":"Hades gatling cannon","ichor-cannon":"Ichor cannon","skullhurler":"Skullhurler"},"loadout":{"rows":[{"name":"Khorne Lord of Skulls","label":"Khorne Lord of Skulls","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["daemongore-cannon",1]],[["gorestorm-cannon",1]],[["ichor-cannon",1]]]},{"picks":1,"repeats":false,"choices":[[["great-cleaver-of-khorne",1]]]},{"picks":1,"repeats":false,"choices":[[["hades-gatling-cannon",1]],[["skullhurler",1]]]}],"alternate":[],"template":[["gorestorm-cannon",1],["great-cleaver-of-khorne",1],["hades-gatling-cannon",1]],"bare":0,"caps":[["daemongore-cannon",1],["gorestorm-cannon",1],["great-cleaver-of-khorne",1],["hades-gatling-cannon",1],["ichor-cannon",1],["skullhurler",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"lord-invocatus","name":"Lord Invocatus","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Character","Epic Hero","Chaos","Khorne","Lord Invocatus"],"factionKeywords":["World Eaters"],"owned":["Mounted","Character","Epic Hero","Chaos","Khorne","Lord Invocatus","World Eaters"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,100,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["bloody-stampede-world-eaters","deep-strike","fire-riders-world-eaters","leader","scouts","blessings-of-khorne-world-eaters"],"profiles":[{"name":"Lord Invocatus","stats":{"M":"10\"","T":"6","SV":"3+","W":"8","LD":"6+","OC":"2","INV":"4+"},"notes":""}],"base":"90 x 52.5mm","weapons":[{"id":"bladed-horn","name":"Bladed horn","type":"melee","profiles":[{"name":"Bladed horn","range":"Melee","a":"4","skill":"3+","s":"6","ap":"-1","d":"2","abilities":["Extra Attacks","Lance"]}]},{"id":"bolt-pistol","name":"Bolt pistol","type":"ranged","profiles":[{"name":"Bolt pistol","range":"12\"","a":"1","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Pistol"]}]},{"id":"cowards-bane","name":"Coward\u2019s Bane","type":"melee","profiles":[{"name":"Coward\u2019s Bane","range":"Melee","a":"7","skill":"2+","s":"6","ap":"-2","d":"2","abilities":["Devastating Wounds"]}]}],"abilities":[{"id":"bloody-stampede-world-eaters","name":"Bloody Stampede","label":"Bloody Stampede","kind":"unit","wargear":null,"phases":["charge"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"fire-riders-world-eaters","name":"Fire Riders","label":"Fire Riders","kind":"unit","wargear":null,"phases":["movement","charge"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 6\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"blessings-of-khorne-world-eaters","name":"Blessings of Khorne","label":"Blessings of Khorne","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Lord Invocatus","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"bladed-horn":"Bladed horn","bolt-pistol":"Bolt pistol","cowards-bane":"Coward\u2019s Bane"},"loadout":{"rows":[{"name":"Lord Invocatus","label":"Lord Invocatus","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bladed-horn",1],["bolt-pistol",1],["cowards-bane",1]]]}],"alternate":[],"template":[["bladed-horn",1],["bolt-pistol",1],["cowards-bane",1]],"bare":0,"caps":[["bladed-horn",1],["bolt-pistol",1],["cowards-bane",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["eightbound","exalted-eightbound","khorne-berzerkers"],"groups":[]}},{"id":"lord-on-juggernaut","name":"Lord on Juggernaut","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Character","Chaos","Khorne","Lord on Juggernaut"],"factionKeywords":["World Eaters"],"owned":["Mounted","Character","Chaos","Khorne","Lord on Juggernaut","World Eaters"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,95,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["aggressive-advance-world-eaters","crush-all-who-stand-before-us-world-eaters","leader","blessings-of-khorne-world-eaters"],"profiles":[{"name":"Lord on Juggernaut","stats":{"M":"10\"","T":"6","SV":"3+","W":"7","LD":"6+","OC":"2","INV":"4+"},"notes":""}],"base":"90 x 52.5mm","weapons":[{"id":"bladed-horn","name":"Bladed horn","type":"melee","profiles":[{"name":"Bladed horn","range":"Melee","a":"4","skill":"3+","s":"6","ap":"-1","d":"2","abilities":["Extra Attacks","Lance"]}]},{"id":"exalted-chainblade","name":"Exalted chainblade","type":"melee","profiles":[{"name":"Exalted chainblade","range":"Melee","a":"7","skill":"2+","s":"6","ap":"-1","d":"2","abilities":[]}]},{"id":"plasma-pistol","name":"Plasma pistol","type":"ranged","profiles":[{"name":"Standard","range":"12\"","a":"1","skill":"3+","s":"7","ap":"-2","d":"1","abilities":["Pistol"]},{"name":"Supercharge","range":"12\"","a":"1","skill":"3+","s":"8","ap":"-3","d":"2","abilities":["Hazardous","Pistol"]}]}],"abilities":[{"id":"aggressive-advance-world-eaters","name":"Aggressive Advance","label":"Aggressive Advance","kind":"unit","wargear":null,"phases":["movement","charge"],"text":""},{"id":"crush-all-who-stand-before-us-world-eaters","name":"Crush All Who Stand Before Us","label":"Crush All Who Stand Before Us","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"blessings-of-khorne-world-eaters","name":"Blessings of Khorne","label":"Blessings of Khorne","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"World Eaters Lord on Juggernaut","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"bladed-horn":"Bladed horn","exalted-chainblade":"Exalted chainblade","plasma-pistol":"Plasma pistol"},"loadout":{"rows":[{"name":"World Eaters Lord on Juggernaut","label":"World Eaters Lord on Juggernaut","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bladed-horn",1],["exalted-chainblade",1],["plasma-pistol",1]]]}],"alternate":[],"template":[["bladed-horn",1],["exalted-chainblade",1],["plasma-pistol",1]],"bare":0,"caps":[["bladed-horn",1],["exalted-chainblade",1],["plasma-pistol",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["eightbound","exalted-eightbound","khorne-berzerkers"],"groups":[]}},{"id":"master-of-executions","name":"Master of Executions","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Chaos","Master of Executions","Khorne"],"factionKeywords":["World Eaters"],"owned":["Infantry","Character","Chaos","Master of Executions","Khorne","World Eaters"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,60,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["a-worthy-skull-world-eaters","forwards-for-blood-world-eaters","leader","blessings-of-khorne-world-eaters"],"profiles":[{"name":"Master of Executions","stats":{"M":"8\"","T":"5","SV":"3+","W":"4","LD":"6+","OC":"1","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"axe-of-dismemberment","name":"Axe of dismemberment","type":"melee","profiles":[{"name":"Axe of dismemberment","range":"Melee","a":"5","skill":"2+","s":"7","ap":"-2","d":"2","abilities":["Devastating Wounds","Precision"]}]},{"id":"bolt-pistol","name":"Bolt pistol","type":"ranged","profiles":[{"name":"Bolt pistol","range":"12\"","a":"1","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Pistol"]}]}],"abilities":[{"id":"a-worthy-skull-world-eaters","name":"A Worthy Skull","label":"A Worthy Skull","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"forwards-for-blood-world-eaters","name":"Forwards, for Blood!","label":"Forwards, for Blood!","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"blessings-of-khorne-world-eaters","name":"Blessings of Khorne","label":"Blessings of Khorne","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Master of Executions","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"axe-of-dismemberment":"Axe of dismemberment","bolt-pistol":"Bolt pistol"},"loadout":{"rows":[{"name":"Master of Executions","label":"Master of Executions","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["axe-of-dismemberment",1],["bolt-pistol",1]]]}],"alternate":[],"template":[["axe-of-dismemberment",1],["bolt-pistol",1]],"bare":0,"caps":[["axe-of-dismemberment",1],["bolt-pistol",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["khorne-berzerkers"],"groups":[{"role":"support","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":null,"excludedDetachment":"pactbound-zealots","sharedKeyword":null},{"role":"support","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Chaos Undivided"},{"role":"support","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Nurgle"},{"role":"support","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Khorne"},{"role":"support","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Tzeentch"},{"role":"support","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Slaanesh"}]}},{"id":"maulerfiend","name":"Maulerfiend","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Chaos","Daemon","Maulerfiend","Khorne"],"factionKeywords":["World Eaters"],"owned":["Vehicle","Walker","Chaos","Daemon","Maulerfiend","Khorne","World Eaters"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,140,1,2],[1,null,150,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","savage-exaltation-world-eaters","the-scent-of-blood-world-eaters","damaged","blessings-of-khorne-world-eaters"],"profiles":[{"name":"Maulerfiend","stats":{"M":"12\"","T":"10","SV":"3+","W":"12","LD":"6+","OC":"3","INV":"5+"},"notes":""}],"base":"120 x 92mm","weapons":[{"id":"lasher-tendrils","name":"Lasher tendrils","type":"melee","profiles":[{"name":"Lasher tendrils","range":"Melee","a":"6","skill":"3+","s":"7","ap":"-1","d":"1","abilities":["Extra Attacks"]}]},{"id":"magma-cutter","name":"Magma cutter","type":"ranged","profiles":[{"name":"Magma cutter","range":"6\"","a":"2","skill":"4+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2","Rapid Fire 1"]}]},{"id":"maulerfiend-fists","name":"Maulerfiend fists","type":"melee","profiles":[{"name":"Maulerfiend fists","range":"Melee","a":"8","skill":"3+","s":"14","ap":"-2","d":"D6+1","abilities":[]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"savage-exaltation-world-eaters","name":"Savage Exaltation","label":"Savage Exaltation","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"the-scent-of-blood-world-eaters","name":"The Scent of Blood","label":"The Scent of Blood","kind":"unit","wargear":null,"phases":["charge"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"blessings-of-khorne-world-eaters","name":"Blessings of Khorne","label":"Blessings of Khorne","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Maulerfiend","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"lasher-tendrils":"Lasher tendrils","magma-cutter":"Magma cutter","maulerfiend-fists":"Maulerfiend fists"},"loadout":{"rows":[{"name":"Maulerfiend","label":"Maulerfiend","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["lasher-tendrils",1]],[["magma-cutter",2]]]},{"picks":1,"repeats":false,"choices":[[["maulerfiend-fists",1]]]}],"alternate":[],"template":[["lasher-tendrils",1],["maulerfiend-fists",1]],"bare":0,"caps":[["lasher-tendrils",1],["maulerfiend-fists",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"slaughterbound","name":"Slaughterbound","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Chaos","Khorne","Daemon","Possessed","Slaughterbound"],"factionKeywords":["World Eaters"],"owned":["Infantry","Character","Chaos","Khorne","Daemon","Possessed","Slaughterbound","World Eaters"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,90,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","leader","lord-of-the-eightbound-world-eaters","possessed-lord-world-eaters","rage-eternal-world-eaters","blessings-of-khorne-world-eaters"],"profiles":[{"name":"Slaughterbound","stats":{"M":"10\"","T":"6","SV":"3+","W":"6","LD":"6+","OC":"1","INV":"5+"},"notes":""}],"base":"50mm","weapons":[{"id":"lacerator-and-daemonic-claw","name":"Lacerator and daemonic claw","type":"melee","profiles":[{"name":"Lacerator and daemonic claw","range":"Melee","a":"6","skill":"2+","s":"10","ap":"-2","d":"2","abilities":[]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"lord-of-the-eightbound-world-eaters","name":"Lord of the Eightbound","label":"Lord of the Eightbound","kind":"unit","wargear":null,"phases":["command","movement"],"text":""},{"id":"possessed-lord-world-eaters","name":"Possessed Lord","label":"Possessed Lord","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"rage-eternal-world-eaters","name":"Rage Eternal","label":"Rage Eternal","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"blessings-of-khorne-world-eaters","name":"Blessings of Khorne","label":"Blessings of Khorne","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Slaughterbound","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"lacerator-and-daemonic-claw":"Lacerator and daemonic claw"},"loadout":{"rows":[{"name":"Slaughterbound","label":"Slaughterbound","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["lacerator-and-daemonic-claw",1]]]}],"alternate":[],"template":[],"bare":0,"caps":[["lacerator-and-daemonic-claw",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["eightbound","exalted-eightbound"],"groups":[]}}],"detachments":[{"id":"berzerker-warband","name":"Berzerker Warband","dp":2,"forceDispositions":["Purge the Foe"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"relentless-rage-world-eaters","name":"Relentless Rage","text":"","phases":["shooting","charge","fight"]}],"enhancements":[{"id":"berzerker-glaive-berzerker-warband-world-eaters","name":"Berzerker Glaive","cost":35,"detachmentId":"berzerker-warband","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["World Eaters"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"helm-of-brazen-ire-berzerker-warband-world-eaters","name":"Helm of Brazen Ire","cost":30,"detachmentId":"berzerker-warband","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["World Eaters"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"favoured-of-khorne-berzerker-warband-world-eaters","name":"Favoured of Khorne","cost":20,"detachmentId":"berzerker-warband","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["World Eaters"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"battle-lust-berzerker-warband-world-eaters","name":"Battle-lust","cost":20,"detachmentId":"berzerker-warband","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["World Eaters"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"blood-offering-berzerker-warband-world-eaters","name":"BLOOD OFFERING","cp":1,"type":"epic-deed","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"hack-and-slash-berzerker-warband-world-eaters","name":"HACK AND SLASH","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["World Eaters"],"text":""},{"id":"frenzied-resilience-berzerker-warband-world-eaters","name":"FRENZIED RESILIENCE","cp":2,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["World Eaters"],"text":""},{"id":"skulls-for-the-skull-throne-berzerker-warband-world-eaters","name":"SKULLS FOR THE SKULL THRONE!","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"apoplectic-frenzy-berzerker-warband-world-eaters","name":"APOPLECTIC FRENZY","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Berzerkers","Khorne"],"text":""},{"id":"berzerkers-wrath-berzerker-warband-world-eaters","name":"BERZERKER\u2019S WRATH","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"brazen-engines","name":"Brazen Engines","dp":1,"forceDispositions":["Disruption"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"rampaging-terrors-world-eaters","name":"Rampaging Terrors","text":"","phases":["fight"]}],"enhancements":[{"id":"talons-of-butchery-upgrade-brazen-engines-world-eaters","name":"Talons of Butchery (Upgrade)","cost":20,"detachmentId":"brazen-engines","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["maulerfiend",["World Eaters"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"murder-forged-entity-upgrade-brazen-engines-world-eaters","name":"Murder-forged Entity (Upgrade)","cost":15,"detachmentId":"brazen-engines","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Vehicle","World Eaters"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"apoplectic-clarity-brazen-engines-world-eaters","name":"APOPLECTIC CLARITY","cp":1,"type":null,"phases":["shooting","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Daemon","Vehicle"],"text":""},{"id":"goaded-to-fury-brazen-engines-world-eaters","name":"GOADED TO FURY","cp":1,"type":null,"phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Daemon","Vehicle"],"text":""},{"id":"trail-of-destruction-brazen-engines-world-eaters","name":"TRAIL OF DESTRUCTION","cp":1,"type":null,"phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Daemon","Vehicle"],"text":""}]},{"id":"butchers-of-khorne","name":"Butchers of Khorne","dp":1,"forceDispositions":["Take and Hold"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"adamantine-avalanche-world-eaters","name":"Adamantine Avalanche","text":"","phases":["fight"]}],"enhancements":[{"id":"sanctified-in-slaughter-upgrade-butchers-of-khorne-world-eaters","name":"Sanctified in Slaughter (Upgrade)","cost":15,"detachmentId":"butchers-of-khorne","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Terminator Squad"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"gore-stained-veterans-upgrade-butchers-of-khorne-world-eaters","name":"Gore-stained Veterans (Upgrade)","cost":20,"detachmentId":"butchers-of-khorne","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Terminator Squad"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"wrath-beyond-reason-butchers-of-khorne-world-eaters","name":"WRATH BEYOND REASON","cp":2,"type":null,"phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Terminator Squad"],"text":""},{"id":"focused-ferocity-butchers-of-khorne-world-eaters","name":"FOCUSED FEROCITY","cp":1,"type":null,"phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Terminator Squad"],"text":""},{"id":"a-trophy-for-the-throne-butchers-of-khorne-world-eaters","name":"A TROPHY FOR THE THRONE","cp":1,"type":null,"phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Terminator Squad"],"text":""}]},{"id":"cult-of-blood","name":"Cult of Blood","dp":2,"forceDispositions":["Priority Assets"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"idols-of-khorne-world-eaters","name":"Idols of Khorne","text":"","phases":["command","movement","shooting","charge","fight"]}],"enhancements":[{"id":"chosen-of-the-blood-god-cult-of-blood-world-eaters","name":"Chosen of the Blood God","cost":15,"detachmentId":"cult-of-blood","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Monster","World Eaters"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"butcher-lord-cult-of-blood-world-eaters","name":"Butcher Lord","cost":10,"detachmentId":"cult-of-blood","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Infantry","World Eaters"]],"datasheetGroups":[],"excluded":[],"bodyguards":["goremongers","jakhals"],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"brazen-form-cult-of-blood-world-eaters","name":"Brazen Form","cost":25,"detachmentId":"cult-of-blood","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Monster","World Eaters"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"strategic-slaughter-cult-of-blood-world-eaters","name":"Strategic Slaughter","cost":20,"detachmentId":"cult-of-blood","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["World Eaters"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"bloody-vengeance-cult-of-blood-world-eaters","name":"BLOODY VENGEANCE","cp":1,"type":"epic-deed","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["World Eaters"],"text":""},{"id":"drawn-to-the-slaughter-cult-of-blood-world-eaters","name":"DRAWN TO THE SLAUGHTER","cp":2,"type":"strategic-ploy","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"in-the-shadow-of-brass-idols-cult-of-blood-world-eaters","name":"IN THE SHADOW OF BRASS IDOLS","cp":1,"type":"strategic-ploy","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"bloodthirsty-horde-cult-of-blood-world-eaters","name":"BLOODTHIRSTY HORDE","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"fail-not-the-blood-god-cult-of-blood-world-eaters","name":"FAIL NOT THE BLOOD GOD","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"brazen-idol-cult-of-blood-world-eaters","name":"BRAZEN IDOL","cp":2,"type":"epic-deed","phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"goretrack-onslaught","name":"Goretrack Onslaught","dp":2,"forceDispositions":["Take and Hold"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"rush-to-the-fray-world-eaters","name":"Rush to the Fray","text":"","phases":["movement","charge","fight"]}],"enhancements":[{"id":"murderous-onslaught-goretrack-onslaught-world-eaters","name":"Murderous Onslaught","cost":5,"detachmentId":"goretrack-onslaught","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["World Eaters"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"aggressive-deployment-goretrack-onslaught-world-eaters","name":"Aggressive Deployment","cost":20,"detachmentId":"goretrack-onslaught","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["World Eaters"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"unleash-hell-goretrack-onslaught-world-eaters","name":"Unleash Hell","cost":10,"detachmentId":"goretrack-onslaught","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["World Eaters"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"infernal-infusion-goretrack-onslaught-world-eaters","name":"Infernal Infusion","cost":25,"detachmentId":"goretrack-onslaught","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["World Eaters"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"endless-pursuit-of-violence-goretrack-onslaught-world-eaters","name":"ENDLESS PURSUIT OF VIOLENCE","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"smash-through-goretrack-onslaught-world-eaters","name":"SMASH THROUGH","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Vehicle","World Eaters"],"text":""},{"id":"aggressive-disembarkation-goretrack-onslaught-world-eaters","name":"AGGRESSIVE DISEMBARKATION","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"full-throttle-assault-goretrack-onslaught-world-eaters","name":"FULL-THROTTLE ASSAULT","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Rhino","World Eaters"],"text":""},{"id":"unrelenting-advance-goretrack-onslaught-world-eaters","name":"UNRELENTING ADVANCE","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Vehicle","World Eaters"],"text":""},{"id":"fury-unleashed-goretrack-onslaught-world-eaters","name":"FURY UNLEASHED","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"khorne-daemonkin","name":"Khorne Daemonkin","dp":2,"forceDispositions":["Reconnaissance"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"blood-tithe-world-eaters","name":"Blood Tithe","text":"","phases":["command","shooting","fight"]}],"enhancements":[{"id":"icon-of-war-khorne-daemonkin-world-eaters","name":"Icon of War","cost":25,"detachmentId":"khorne-daemonkin","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["World Eaters"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"blood-forged-armour-khorne-daemonkin-world-eaters","name":"Blood-Forged Armour","cost":20,"detachmentId":"khorne-daemonkin","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["World Eaters"],["Blood Legions"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"disciple-of-khorne-khorne-daemonkin-world-eaters","name":"Disciple of Khorne","cost":15,"detachmentId":"khorne-daemonkin","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":true,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Lord on Juggernaut"]],"datasheetGroups":[],"excluded":[],"bodyguards":["bloodcrushers","flesh-hounds"],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"blade-of-endless-bloodshed-khorne-daemonkin-world-eaters","name":"Blade of Endless Bloodshed","cost":30,"detachmentId":"khorne-daemonkin","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["World Eaters"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"summoned-by-slaughter-khorne-daemonkin-world-eaters","name":"SUMMONED BY SLAUGHTER","cp":1,"type":"strategic-ploy","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Bloodletters"],"text":""},{"id":"daemonic-fury-khorne-daemonkin-world-eaters","name":"DAEMONIC FURY","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Blood Legions"],"text":""},{"id":"a-worthy-skull-khorne-daemonkin-world-eaters","name":"A WORTHY SKULL","cp":1,"type":"epic-deed","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"blessing-of-burning-blood-khorne-daemonkin-world-eaters","name":"BLESSING OF BURNING BLOOD","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"daemontide-khorne-daemonkin-world-eaters","name":"DAEMONTIDE","cp":1,"type":"strategic-ploy","phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"murder-call-khorne-daemonkin-world-eaters","name":"MURDER-CALL","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Blood Legions"],"text":""}]},{"id":"possessed-slaughterband","name":"Possessed Slaughterband","dp":2,"forceDispositions":["Purge the Foe"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"brazen-fury-world-eaters","name":"Brazen Fury","text":"","phases":["shooting"]}],"enhancements":[{"id":"malicious-vigour-possessed-slaughterband-world-eaters","name":"Malicious Vigour","cost":30,"detachmentId":"possessed-slaughterband","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Slaughterbound"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"killing-clarity-possessed-slaughterband-world-eaters","name":"Killing Clarity","cost":15,"detachmentId":"possessed-slaughterband","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Daemon","World Eaters"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"frenzied-focus-possessed-slaughterband-world-eaters","name":"Frenzied Focus","cost":20,"detachmentId":"possessed-slaughterband","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Daemon","World Eaters"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"violent-demise-possessed-slaughterband-world-eaters","name":"Violent Demise","cost":10,"detachmentId":"possessed-slaughterband","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Daemon","World Eaters"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"daemonic-resistance-possessed-slaughterband-world-eaters","name":"DAEMONIC RESISTANCE","cp":2,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Possessed","World Eaters"],"text":""},{"id":"daemonic-strength-possessed-slaughterband-world-eaters","name":"DAEMONIC STRENGTH","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Possessed","World Eaters"],"text":""},{"id":"immortal-fury-possessed-slaughterband-world-eaters","name":"IMMORTAL FURY","cp":2,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Possessed","World Eaters"],"text":""},{"id":"rapid-manifestation-possessed-slaughterband-world-eaters","name":"RAPID MANIFESTATION","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Exalted Eightbound"],"text":""},{"id":"warp-stalkers-possessed-slaughterband-world-eaters","name":"WARP STALKERS","cp":1,"type":"strategic-ploy","phases":["charge","movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Possessed","World Eaters"],"text":""},{"id":"horrifying-violence-possessed-slaughterband-world-eaters","name":"HORRIFYING VIOLENCE","cp":1,"type":"strategic-ploy","phases":["command"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Possessed","World Eaters"],"text":""}]},{"id":"vessels-of-wrath","name":"Vessels of Wrath","dp":1,"forceDispositions":["Priority Assets"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"wrath-of-khorne-world-eaters","name":"Wrath of Khorne","text":"","phases":["fight"]}],"enhancements":[{"id":"archslaughterer-vessels-of-wrath-world-eaters","name":"Archslaughterer","cost":30,"detachmentId":"vessels-of-wrath","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["World Eaters"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"gateways-to-glory-vessels-of-wrath-world-eaters","name":"Gateways to Glory","cost":10,"detachmentId":"vessels-of-wrath","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Daemon Prince","World Eaters"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"scorn-the-witch-vessels-of-wrath-world-eaters","name":"SCORN THE WITCH","cp":1,"type":null,"phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Character","World Eaters"],"text":""},{"id":"aspire-to-infamy-vessels-of-wrath-world-eaters","name":"ASPIRE TO INFAMY","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Character","World Eaters"],"text":""},{"id":"punish-the-craven-vessels-of-wrath-world-eaters","name":"PUNISH THE CRAVEN","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]}]});
+// Generated by tools/build-data.mjs from @alpaca-software/40kdc-data@1.5.5. Do not edit by hand.
+// Compact tuples:
+//   points:           [models, modelsMax|null, cost, firstCopy|null, lastCopy|null]
+//   detachmentPoints: [detachmentId, models, modelsMax|null, cost, firstCopy|null, lastCopy|null]
+//   wargearCosts:     [itemId, cost per copy]
+//   loadout items:    [itemId, count]; limit points: [fromModels, maxChoices, maxPerChoice|null]; caps: [itemId, max]
+//   sizes[].splits[]: rows = models per loadout row; loadout.rows[r][m] = { mode, picks: [slot][pick] = choice index }
+
+FACTION_LIBRARY.register({
+  id: "world-eaters",
+  name: "World Eaters",
+  parentId: null,
+  keywords: ["Chaos", "Khorne", "World Eaters"],
+  alliance: "Chaos",
+  armyRules: [
+    {
+      id: "blessings-of-khorne-world-eaters",
+      name: "Blessings of Khorne",
+      sections: [],
+      phases: [],
+      text: "At the start of the battle round, you can use this ability, once per battle round per army, if your Army Faction is WORLD EATERS, until the end of the battle round:\n  - Roll 8D6; allocate dice to activate up to 2 of the following:\n    - Unbridled Bloodlust (requires pair of 1+): add 1 to this unit's Charge rolls.\n    - Rage-Fuelled Invigoration (requires pair of 2+): add 3\" to this unit's Pile-in and Consolidation moves.\n    - Total Carnage (requires pair of 3+): when a friendly model is destroyed in melee, unless that model has fought this phase, roll one D6. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.\n    - Martial Excellence (requires pair of 4+ or triple of 1+): melee weapons equipped by models in this unit gain [SUSTAINED HITS 1].\n    - Warp Blades (requires pair of 5+ or triple of 2+): melee weapons equipped by models in this unit gain [LETHAL HITS].\n    - Decapitating Strikes (requires pair of 6+ or triple of 3+): while making melee attacks against INFANTRY targets, this unit's weapons gain [DEVASTATING WOUNDS].",
+      generated: true,
+      quality: null
+    },
+    {
+      id: "pact-of-blood-world-eaters",
+      name: "Pact of Blood",
+      sections: [],
+      phases: [],
+      text: "You cannot select Blood Legions as your Army Faction.",
+      generated: true,
+      quality: null
+    }
+  ],
+  keywordLimits: [],
+  choiceGroups: [],
+  units: [
+    {
+      id: "angron",
+      name: "Angron",
+      aliases: [],
+      bsdata: ["f4b8-1179-de57-4d69"],
+      itemRefs: { "3f1f-49de-78f6-e59e": "samniarius-and-spinegrinder" },
+      role: "epic-hero",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Character", "Fly", "Epic Hero", "Chaos", "Khorne", "Daemon", "Primarch", "Angron"],
+      factionKeywords: ["World Eaters"],
+      owned: ["Monster", "Character", "Fly", "Epic Hero", "Chaos", "Khorne", "Daemon", "Primarch", "Angron", "World Eaters"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 330, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deadly-demise",
+        "deep-strike",
+        "reborn-in-blood-world-eaters",
+        "supreme-commander-world-eaters",
+        "wrathful-presence-world-eaters",
+        "damaged",
+        "blessings-of-khorne-world-eaters"
+      ],
+      profiles: [{ name: "Angron", stats: { M: "14\"", T: "11", SV: "2+", W: "16", LD: "5+", OC: "6", INV: "4+" }, notes: "" }],
+      base: "100mm",
+      weapons: [
+        {
+          id: "samniarius-and-spinegrinder",
+          name: "Samni\u2019arius and Spinegrinder",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "16", skill: "2+", s: "7", ap: "-2", d: "2", abilities: ["Devastating Wounds"] },
+            { name: "Strike", range: "Melee", a: "8", skill: "2+", s: "14", ap: "-3", d: "D6+2", abilities: ["Devastating Wounds"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "reborn-in-blood-world-eaters",
+          name: "Reborn in Blood",
+          label: "Reborn in Blood",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "fight"],
+          text: "At the start of the battle round, you can use this ability, while the Blessings of Khorne is active and this model is not on the battlefield:\n  - Spend 3 triple-6s.\n  - This unit cannot use Blessings of Khorne.\n  - Return all destroyed models to this unit, each with 8 wounds remaining.\n  - This unit can be set up on the battlefield using the Deep Strike rules anywhere on the battlefield.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "supreme-commander-world-eaters",
+          name: "Supreme Commander",
+          label: "Supreme Commander",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is friendly, this unit must be your Warlord.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "wrathful-presence-world-eaters",
+          name: "Wrathful Presence",
+          label: "Wrathful Presence",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "fight"],
+          text: "At the start of the battle round, until the end of the battle round:\n  - At the start of the battle round:\n    - Select one:\n      - The Blood God's Favour: While this unit is on the battlefield, you can re-roll up to 6 Blessings of Khorne rolls for this model.\n      - Overwhelming Wrath: The triggering unit takes a Leadership test; if failed, enemy units within 6\" of this model cannot Fall Back.\n      - Driven by Ultimate Rage: Friendly WORLD EATERS units within 6\" of this model ignore any modifiers to their Move characteristics; friendly WORLD EATERS units within 6\" of this model ignore any modifiers to their Advance and Charge rolls; friendly WORLD EATERS units within 6\" of this model ignore any modifiers to their Weapon Skill characteristics with melee weapons; friendly WORLD EATERS units within 6\" of this model ignore any modifiers to their Hit rolls with melee weapons.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-6 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "blessings-of-khorne-world-eaters",
+          name: "Blessings of Khorne",
+          label: "Blessings of Khorne",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Angron",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: true,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "samniarius-and-spinegrinder": "Samni\u2019arius and Spinegrinder" },
+      loadout: {
+        rows: [
+          {
+            name: "Angron",
+            label: "Angron",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["samniarius-and-spinegrinder", 1]]] }],
+            alternate: [],
+            template: [["samniarius-and-spinegrinder", 1]],
+            bare: 0,
+            caps: [["samniarius-and-spinegrinder", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "chaos-land-raider",
+      name: "Chaos Land Raider",
+      aliases: [],
+      bsdata: ["4251-bd4f-f7ac-9487"],
+      itemRefs: {
+        "0850-43da-8b31-3161": "armoured-tracks",
+        "2d4d-9623-1cea-b73a": "combi-bolter",
+        "9cc3-1188-9678-0ee1": "combi-bolter",
+        "0b39-9864-9dd8-6f11": "combi-weapon",
+        "d774-8e7d-6f5f-2ecd": "combi-weapon",
+        "5df1-0d33-8cea-a191": "havoc-launcher",
+        "7ee7-b40e-1886-3b33": "soulshatter-lascannon",
+        "caa8-634e-b7e4-a286": "twin-heavy-bolter"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Transport", "Smoke", "Chaos", "Land Raider", "Khorne", "Frame", "Chaos Land Raider"],
+      factionKeywords: ["World Eaters"],
+      owned: ["Vehicle", "Transport", "Smoke", "Chaos", "Land Raider", "Khorne", "Frame", "Chaos Land Raider", "World Eaters"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 200, 1, 2], [1, null, 220, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["assault-ramp-world-eaters", "deadly-demise", "damaged", "blessings-of-khorne-world-eaters"],
+      profiles: [{ name: "Chaos Land Raider", stats: { M: "10\"", T: "12", SV: "2+", W: "16", LD: "6+", OC: "5", INV: "-" }, notes: "" }],
+      base: "Hull",
+      weapons: [
+        {
+          id: "armoured-tracks",
+          name: "Armoured tracks",
+          type: "melee",
+          profiles: [{ name: "Armoured tracks", range: "Melee", a: "9", skill: "3+", s: "8", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "combi-bolter",
+          name: "Combi-bolter",
+          type: "ranged",
+          profiles: [{ name: "Combi-bolter", range: "24\"", a: "2", skill: "4+", s: "5", ap: "-1", d: "1", abilities: ["Rapid Fire 4"] }]
+        },
+        {
+          id: "combi-weapon",
+          name: "Combi-weapon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Combi-weapon",
+              range: "24\"",
+              a: "1",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Infantry 4+", "Devastating Wounds", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "havoc-launcher",
+          name: "Havoc launcher",
+          type: "ranged",
+          profiles: [{ name: "Havoc launcher", range: "48\"", a: "D6", skill: "4+", s: "5", ap: "0", d: "1", abilities: ["Blast"] }]
+        },
+        {
+          id: "soulshatter-lascannon",
+          name: "Soulshatter lascannon",
+          type: "ranged",
+          profiles: [
+            { name: "Soulshatter lascannon", range: "48\"", a: "2", skill: "4+", s: "12", ap: "-3", d: "D6+1", abilities: ["Rapid Fire 2"] }
+          ]
+        },
+        {
+          id: "twin-heavy-bolter",
+          name: "Twin heavy bolter",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin heavy bolter",
+              range: "36\"",
+              a: "3",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "2",
+              abilities: ["Rapid Fire 2", "Sustained Hits 1", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "assault-ramp-world-eaters",
+          name: "Assault Ramp",
+          label: "Assault Ramp",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "charge"],
+          text: "When a unit disembarks from this Transport, if this model made a Normal move this turn, the triggering unit is eligible to declare a charge even if it disembarked this turn.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-5 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "blessings-of-khorne-world-eaters",
+          name: "Blessings of Khorne",
+          label: "Blessings of Khorne",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 14, excluded: [] },
+      rows: [
+        {
+          name: "Chaos Land Raider",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-tracks": "Armoured tracks",
+        "combi-bolter": "Combi-bolter",
+        "combi-weapon": "Combi-weapon",
+        "havoc-launcher": "Havoc launcher",
+        "soulshatter-lascannon": "Soulshatter lascannon",
+        "twin-heavy-bolter": "Twin heavy bolter"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Chaos Land Raider",
+            label: "Chaos Land Raider",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["combi-bolter", 1]], [["combi-weapon", 1]]] },
+              { picks: 1, repeats: false, choices: [[], [["havoc-launcher", 1]]] },
+              { picks: 1, repeats: false, choices: [[["armoured-tracks", 1], ["soulshatter-lascannon", 2], ["twin-heavy-bolter", 1]]] }
+            ],
+            alternate: [],
+            template: [["armoured-tracks", 1], ["soulshatter-lascannon", 2], ["twin-heavy-bolter", 1]],
+            bare: 0,
+            caps: [["armoured-tracks", 1], ["combi-bolter", 1], ["combi-weapon", 1], ["havoc-launcher", 1], ["twin-heavy-bolter", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "chaos-predator-annihilator",
+      name: "Chaos Predator Annihilator",
+      aliases: [],
+      bsdata: ["497c-f787-5a7e-1020"],
+      itemRefs: {
+        "f76c-0f51-ad33-c118": "armoured-tracks-chaos-predator-annihilator",
+        "2d4d-9623-1cea-b73a": "combi-bolter",
+        "9cc3-1188-9678-0ee1": "combi-bolter",
+        "0b39-9864-9dd8-6f11": "combi-weapon",
+        "d774-8e7d-6f5f-2ecd": "combi-weapon",
+        "5df1-0d33-8cea-a191": "havoc-launcher",
+        "d9ff-9393-e003-112b": "heavy-bolter",
+        "acfe-cf57-f1fe-9c5e": "lascannon",
+        "dadc-2c8c-6a2e-e9d2": "predator-twin-lascannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Smoke", "Chaos", "Predator Annihilator", "Khorne", "Frame", "Chaos Predator Annihilator"],
+      factionKeywords: ["World Eaters"],
+      owned: ["Vehicle", "Smoke", "Chaos", "Predator Annihilator", "Khorne", "Frame", "Chaos Predator Annihilator", "World Eaters"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 130, 1, 2], [1, null, 140, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["blood-hungry-annihilator-world-eaters", "deadly-demise", "damaged", "blessings-of-khorne-world-eaters"],
+      profiles: [
+        { name: "Chaos Predator Annihilator", stats: { M: "10\"", T: "10", SV: "3+", W: "11", LD: "6+", OC: "3", INV: "-" }, notes: "" }
+      ],
+      base: "Hull",
+      weapons: [
+        {
+          id: "armoured-tracks-chaos-predator-annihilator",
+          name: "Armoured tracks",
+          type: "melee",
+          profiles: [{ name: "Armoured tracks", range: "Melee", a: "6", skill: "3+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "combi-bolter",
+          name: "Combi-bolter",
+          type: "ranged",
+          profiles: [{ name: "Combi-bolter", range: "24\"", a: "2", skill: "4+", s: "5", ap: "-1", d: "1", abilities: ["Rapid Fire 4"] }]
+        },
+        {
+          id: "combi-weapon",
+          name: "Combi-weapon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Combi-weapon",
+              range: "24\"",
+              a: "1",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Infantry 4+", "Devastating Wounds", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "havoc-launcher",
+          name: "Havoc launcher",
+          type: "ranged",
+          profiles: [{ name: "Havoc launcher", range: "48\"", a: "D6", skill: "4+", s: "5", ap: "0", d: "1", abilities: ["Blast"] }]
+        },
+        {
+          id: "heavy-bolter",
+          name: "Heavy bolter",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Heavy bolter",
+              range: "36\"",
+              a: "3",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "2",
+              abilities: ["Rapid Fire 2", "Sustained Hits 1"]
+            }
+          ]
+        },
+        {
+          id: "lascannon",
+          name: "Lascannon",
+          type: "ranged",
+          profiles: [{ name: "Lascannon", range: "48\"", a: "1", skill: "4+", s: "12", ap: "-3", d: "D6+1", abilities: [] }]
+        },
+        {
+          id: "predator-twin-lascannon",
+          name: "Predator twin lascannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Predator twin lascannon",
+              range: "48\"",
+              a: "1",
+              skill: "4+",
+              s: "14",
+              ap: "-3",
+              d: "D6+1",
+              abilities: ["Rapid Fire 2", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "blood-hungry-annihilator-world-eaters",
+          name: "Blood-hungry Annihilator",
+          label: "Blood-hungry Annihilator",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "Before a Wound roll is made for an attack made by this model, if the target is the closest eligible target within 18\", while making ranged attacks against MONSTER or VEHICLE targets:\n  - You can re-roll failed Wound rolls for attacks made by this model.\n  - You can re-roll failed Damage rolls for attacks made by this model.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "blessings-of-khorne-world-eaters",
+          name: "Blessings of Khorne",
+          label: "Blessings of Khorne",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Chaos Predator Annihilator",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-tracks-chaos-predator-annihilator": "Armoured tracks",
+        "combi-bolter": "Combi-bolter",
+        "combi-weapon": "Combi-weapon",
+        "havoc-launcher": "Havoc launcher",
+        "heavy-bolter": "Heavy bolter",
+        lascannon: "Lascannon",
+        "predator-twin-lascannon": "Predator twin lascannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Chaos Predator Annihilator",
+            label: "Chaos Predator Annihilator",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["combi-bolter", 1]], [["combi-weapon", 1]]] },
+              { picks: 1, repeats: false, choices: [[], [["havoc-launcher", 1]]] },
+              { picks: 1, repeats: false, choices: [[], [["heavy-bolter", 2]], [["lascannon", 2]]] },
+              { picks: 1, repeats: false, choices: [[["armoured-tracks-chaos-predator-annihilator", 1], ["predator-twin-lascannon", 1]]] }
+            ],
+            alternate: [],
+            template: [["armoured-tracks-chaos-predator-annihilator", 1], ["predator-twin-lascannon", 1]],
+            bare: 0,
+            caps: [
+              ["armoured-tracks-chaos-predator-annihilator", 1],
+              ["combi-bolter", 1],
+              ["combi-weapon", 1],
+              ["havoc-launcher", 1],
+              ["predator-twin-lascannon", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "chaos-predator-destructor",
+      name: "Chaos Predator Destructor",
+      aliases: [],
+      bsdata: ["04a0-269e-3bab-2c61"],
+      itemRefs: {
+        "f76c-0f51-ad33-c118": "armoured-tracks-chaos-predator-destructor",
+        "2d4d-9623-1cea-b73a": "combi-bolter",
+        "9cc3-1188-9678-0ee1": "combi-bolter",
+        "0b39-9864-9dd8-6f11": "combi-weapon",
+        "d774-8e7d-6f5f-2ecd": "combi-weapon",
+        "5df1-0d33-8cea-a191": "havoc-launcher",
+        "d9ff-9393-e003-112b": "heavy-bolter",
+        "acfe-cf57-f1fe-9c5e": "lascannon",
+        "0fbc-05e5-596c-ac82": "predator-autocannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Smoke", "Chaos", "Predator Destructor", "Khorne", "Frame", "Chaos Predator Destructor"],
+      factionKeywords: ["World Eaters"],
+      owned: ["Vehicle", "Smoke", "Chaos", "Predator Destructor", "Khorne", "Frame", "Chaos Predator Destructor", "World Eaters"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 130, 1, 2], [1, null, 140, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["deadly-demise", "punishing-suppression-world-eaters", "damaged", "blessings-of-khorne-world-eaters"],
+      profiles: [
+        { name: "Chaos Predator Destructor", stats: { M: "10\"", T: "10", SV: "3+", W: "11", LD: "6+", OC: "3", INV: "-" }, notes: "" }
+      ],
+      base: "Hull",
+      weapons: [
+        {
+          id: "armoured-tracks-chaos-predator-destructor",
+          name: "Armoured tracks",
+          type: "melee",
+          profiles: [{ name: "Armoured tracks", range: "Melee", a: "6", skill: "3+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "combi-bolter",
+          name: "Combi-bolter",
+          type: "ranged",
+          profiles: [{ name: "Combi-bolter", range: "24\"", a: "2", skill: "4+", s: "5", ap: "-1", d: "1", abilities: ["Rapid Fire 4"] }]
+        },
+        {
+          id: "combi-weapon",
+          name: "Combi-weapon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Combi-weapon",
+              range: "24\"",
+              a: "1",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Infantry 4+", "Devastating Wounds", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "havoc-launcher",
+          name: "Havoc launcher",
+          type: "ranged",
+          profiles: [{ name: "Havoc launcher", range: "48\"", a: "D6", skill: "4+", s: "5", ap: "0", d: "1", abilities: ["Blast"] }]
+        },
+        {
+          id: "heavy-bolter",
+          name: "Heavy bolter",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Heavy bolter",
+              range: "36\"",
+              a: "3",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "2",
+              abilities: ["Rapid Fire 2", "Sustained Hits 1"]
+            }
+          ]
+        },
+        {
+          id: "lascannon",
+          name: "Lascannon",
+          type: "ranged",
+          profiles: [{ name: "Lascannon", range: "48\"", a: "1", skill: "4+", s: "12", ap: "-3", d: "D6+1", abilities: [] }]
+        },
+        {
+          id: "predator-autocannon",
+          name: "Predator autocannon",
+          type: "ranged",
+          profiles: [
+            { name: "Predator autocannon", range: "48\"", a: "4", skill: "4+", s: "9", ap: "-1", d: "3", abilities: ["Rapid Fire 6"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "punishing-suppression-world-eaters",
+          name: "Punishing Suppression",
+          label: "Punishing Suppression",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the start of your next turn:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence and without the MONSTER or VEHICLE keyword:\n    - That unit is Suppressed.\n    - While this unit is Suppressed, subtract 1 from that unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "blessings-of-khorne-world-eaters",
+          name: "Blessings of Khorne",
+          label: "Blessings of Khorne",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Chaos Predator Destructor",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-tracks-chaos-predator-destructor": "Armoured tracks",
+        "combi-bolter": "Combi-bolter",
+        "combi-weapon": "Combi-weapon",
+        "havoc-launcher": "Havoc launcher",
+        "heavy-bolter": "Heavy bolter",
+        lascannon: "Lascannon",
+        "predator-autocannon": "Predator autocannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Chaos Predator Destructor",
+            label: "Chaos Predator Destructor",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["combi-bolter", 1]], [["combi-weapon", 1]]] },
+              { picks: 1, repeats: false, choices: [[], [["havoc-launcher", 1]]] },
+              { picks: 1, repeats: false, choices: [[], [["heavy-bolter", 2]], [["lascannon", 2]]] },
+              { picks: 1, repeats: false, choices: [[["armoured-tracks-chaos-predator-destructor", 1], ["predator-autocannon", 1]]] }
+            ],
+            alternate: [],
+            template: [["armoured-tracks-chaos-predator-destructor", 1], ["predator-autocannon", 1]],
+            bare: 0,
+            caps: [
+              ["armoured-tracks-chaos-predator-destructor", 1],
+              ["combi-bolter", 1],
+              ["combi-weapon", 1],
+              ["havoc-launcher", 1],
+              ["predator-autocannon", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "chaos-rhino",
+      name: "Chaos Rhino",
+      aliases: [],
+      bsdata: ["e849-ce40-ee43-7623"],
+      itemRefs: {
+        "f76c-0f51-ad33-c118": "armoured-tracks-chaos-rhino",
+        "2d4d-9623-1cea-b73a": "combi-bolter",
+        "9cc3-1188-9678-0ee1": "combi-bolter",
+        "0b39-9864-9dd8-6f11": "combi-weapon",
+        "d774-8e7d-6f5f-2ecd": "combi-weapon",
+        "5df1-0d33-8cea-a191": "havoc-launcher"
+      },
+      role: "dedicated-transport",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Transport", "Dedicated Transport", "Smoke", "Chaos", "Rhino", "Khorne", "Frame", "Chaos Rhino"],
+      factionKeywords: ["World Eaters"],
+      owned: ["Vehicle", "Transport", "Dedicated Transport", "Smoke", "Chaos", "Rhino", "Khorne", "Frame", "Chaos Rhino", "World Eaters"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 75, 1, 3], [1, null, 85, 4, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["deadly-demise", "firing-deck", "meet-any-challenge-world-eaters", "blessings-of-khorne-world-eaters"],
+      profiles: [{ name: "Chaos Rhino", stats: { M: "12\"", T: "9", SV: "3+", W: "10", LD: "6+", OC: "2", INV: "-" }, notes: "" }],
+      base: "Hull",
+      weapons: [
+        {
+          id: "armoured-tracks-chaos-rhino",
+          name: "Armoured tracks",
+          type: "melee",
+          profiles: [{ name: "Armoured tracks", range: "Melee", a: "6", skill: "3+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "combi-bolter",
+          name: "Combi-bolter",
+          type: "ranged",
+          profiles: [{ name: "Combi-bolter", range: "24\"", a: "2", skill: "4+", s: "5", ap: "-1", d: "1", abilities: ["Rapid Fire 4"] }]
+        },
+        {
+          id: "combi-weapon",
+          name: "Combi-weapon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Combi-weapon",
+              range: "24\"",
+              a: "1",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Infantry 4+", "Devastating Wounds", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "havoc-launcher",
+          name: "Havoc launcher",
+          type: "ranged",
+          profiles: [{ name: "Havoc launcher", range: "48\"", a: "D6", skill: "4+", s: "5", ap: "0", d: "1", abilities: ["Blast"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "firing-deck",
+          name: "Firing Deck",
+          label: "Firing Deck 2",
+          kind: "core",
+          wargear: null,
+          phases: ["movement", "shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "meet-any-challenge-world-eaters",
+          name: "Meet Any Challenge",
+          label: "Meet Any Challenge",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "When an enemy unit is set up or each time an enemy unit ends a Normal, Advance or Fall Back move, during your opponent's Movement phase, while the triggering unit is within 8\" of this model, until the end of the phase, this unit is eligible to disembark.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "blessings-of-khorne-world-eaters",
+          name: "Blessings of Khorne",
+          label: "Blessings of Khorne",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 12, excluded: [] },
+      rows: [
+        {
+          name: "World Eaters Rhino",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-tracks-chaos-rhino": "Armoured tracks",
+        "combi-bolter": "Combi-bolter",
+        "combi-weapon": "Combi-weapon",
+        "havoc-launcher": "Havoc launcher"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "World Eaters Rhino",
+            label: "World Eaters Rhino",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["armoured-tracks-chaos-rhino", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["combi-bolter", 1], ["combi-weapon", 1], ["havoc-launcher", 1]],
+                  [["combi-bolter", 1], ["combi-weapon", 1]],
+                  [["combi-bolter", 1], ["havoc-launcher", 1]],
+                  [["combi-bolter", 1]],
+                  [["combi-bolter", 2], ["havoc-launcher", 1]],
+                  [["combi-bolter", 2]],
+                  [["combi-weapon", 1], ["havoc-launcher", 1]],
+                  [["combi-weapon", 1]],
+                  [["havoc-launcher", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["armoured-tracks-chaos-rhino", 1], ["combi-bolter", 1]],
+            bare: 0,
+            caps: [["armoured-tracks-chaos-rhino", 1], ["combi-bolter", 2], ["combi-weapon", 1], ["havoc-launcher", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [3]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "chaos-spawn",
+      name: "Chaos Spawn",
+      aliases: [],
+      bsdata: ["a1f0-3ef8-0f56-b54c", "edde-57bf-bccc-d8b2"],
+      itemRefs: { "e532-cf02-3c7d-b319": "hideous-mutations" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Beast", "Chaos", "Chaos Spawn", "Spawn", "Khorne"],
+      factionKeywords: ["World Eaters"],
+      owned: ["Beast", "Chaos", "Chaos Spawn", "Spawn", "Khorne", "World Eaters"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[2, null, 95, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["feel-no-pain", "scouts", "to-slake-its-rage-world-eaters", "blessings-of-khorne-world-eaters"],
+      profiles: [{ name: "Chaos Spawn", stats: { M: "10\"", T: "5", SV: "4+", W: "4", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "50mm",
+      weapons: [
+        {
+          id: "hideous-mutations",
+          name: "Hideous mutations",
+          type: "melee",
+          profiles: [{ name: "Hideous mutations", range: "Melee", a: "D6+4", skill: "4+", s: "5", ap: "-1", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 5+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 8\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "to-slake-its-rage-world-eaters",
+          name: "To Slake its Rage",
+          label: "To Slake its Rage",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "charge"],
+          text: "This unit is eligible to declare a charge in a turn in which it Advanced.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "blessings-of-khorne-world-eaters",
+          name: "Blessings of Khorne",
+          label: "Blessings of Khorne",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Chaos Spawn",
+          min: 2,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "hideous-mutations": "Hideous mutations" },
+      loadout: {
+        rows: [
+          {
+            name: "Chaos Spawn",
+            label: "Chaos Spawn",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["hideous-mutations", 1]]] }],
+            alternate: [],
+            template: [["hideous-mutations", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 2,
+          splits: [{ rows: [2], loadout: { rows: [[{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]], unit: [] } }]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "chaos-terminators",
+      name: "Chaos Terminators",
+      aliases: [],
+      bsdata: ["45f6-8429-a1d9-2a51"],
+      itemRefs: {
+        "67cd-e430-ed37-2d08": "accursed-weapon",
+        "d2a3-be7e-4ec8-f9f6": "chainfist",
+        "2d4d-9623-1cea-b73a": "combi-bolter",
+        "9cc3-1188-9678-0ee1": "combi-bolter",
+        "0b39-9864-9dd8-6f11": "combi-weapon",
+        "d774-8e7d-6f5f-2ecd": "combi-weapon",
+        "1b85-b802-42a2-47bd": "heavy-flamer",
+        "32bc-0724-a7cf-f17c": "paired-accursed-weapons",
+        "a1b4-80b4-e85e-96ec": "power-fist",
+        "f0b2-e942-6896-6acf": "reaper-autocannon-chaos-terminators"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Chaos", "Terminator", "Terminator Squad", "Khorne", "Chaos Terminators"],
+      factionKeywords: ["World Eaters"],
+      owned: ["Infantry", "Chaos", "Terminator", "Terminator Squad", "Khorne", "Chaos Terminators", "World Eaters"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 175, 1, 2], [6, 10, 350, 1, 2], [5, null, 185, 3, null], [6, 10, 360, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["bloody-fury-world-eaters", "deep-strike", "blessings-of-khorne-world-eaters"],
+      profiles: [
+        { name: "World Eaters Terminator", stats: { M: "7\"", T: "6", SV: "2+", W: "3", LD: "6+", OC: "1", INV: "4+" }, notes: "" }
+      ],
+      base: "40mm",
+      weapons: [
+        {
+          id: "accursed-weapon",
+          name: "Accursed weapon",
+          type: "melee",
+          profiles: [{ name: "Accursed weapon", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "chainfist",
+          name: "Chainfist",
+          type: "melee",
+          profiles: [{ name: "Chainfist", range: "Melee", a: "3", skill: "4+", s: "8", ap: "-3", d: "2", abilities: ["Anti-Vehicle 3+"] }]
+        },
+        {
+          id: "combi-bolter",
+          name: "Combi-bolter",
+          type: "ranged",
+          profiles: [{ name: "Combi-bolter", range: "24\"", a: "2", skill: "4+", s: "5", ap: "-1", d: "1", abilities: ["Rapid Fire 4"] }]
+        },
+        {
+          id: "combi-weapon",
+          name: "Combi-weapon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Combi-weapon",
+              range: "24\"",
+              a: "1",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Infantry 4+", "Devastating Wounds", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "heavy-flamer",
+          name: "Heavy flamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Heavy flamer",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "paired-accursed-weapons",
+          name: "Paired accursed weapons",
+          type: "melee",
+          profiles: [
+            { name: "Paired accursed weapons", range: "Melee", a: "5", skill: "3+", s: "5", ap: "-2", d: "1", abilities: ["Twin-linked"] }
+          ]
+        },
+        {
+          id: "power-fist",
+          name: "Power fist",
+          type: "melee",
+          profiles: [{ name: "Power fist", range: "Melee", a: "3", skill: "3+", s: "8", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "reaper-autocannon-chaos-terminators",
+          name: "Reaper autocannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Reaper autocannon",
+              range: "36\"",
+              a: "4",
+              skill: "4+",
+              s: "7",
+              ap: "-1",
+              d: "1",
+              abilities: ["Devastating Wounds", "Rapid Fire 2", "Sustained Hits 1"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "bloody-fury-world-eaters",
+          name: "Bloody Fury",
+          label: "Bloody Fury",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "charge"],
+          text: "Before a Hit roll is made for an attack made by this model, you can use this ability:\n  - While making ranged attacks, if the target is the closest eligible target, you can re-roll failed Hit rolls for attacks made by this model.\n  - If the target is the closest eligible target, you can re-roll a failed Charge roll for this model.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "blessings-of-khorne-world-eaters",
+          name: "Blessings of Khorne",
+          label: "Blessings of Khorne",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "World Eaters Terminator Champion",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "World Eaters Terminator",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "accursed-weapon": "Accursed weapon",
+        chainfist: "Chainfist",
+        "combi-bolter": "Combi-bolter",
+        "combi-weapon": "Combi-weapon",
+        "heavy-flamer": "Heavy flamer",
+        "paired-accursed-weapons": "Paired accursed weapons",
+        "power-fist": "Power fist",
+        "reaper-autocannon-chaos-terminators": "Reaper autocannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "World Eaters Terminator Champion",
+            label: "World Eaters Terminator Champion",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["accursed-weapon", 1], ["combi-bolter", 1]],
+                  [["accursed-weapon", 1], ["combi-weapon", 1]],
+                  [["chainfist", 1], ["combi-bolter", 1]],
+                  [["chainfist", 1], ["combi-weapon", 1]],
+                  [["combi-bolter", 1], ["power-fist", 1]],
+                  [["combi-weapon", 1], ["power-fist", 1]],
+                  [["paired-accursed-weapons", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["accursed-weapon", 1], ["combi-bolter", 1]],
+            bare: 0,
+            caps: [
+              ["accursed-weapon", 1],
+              ["chainfist", 1],
+              ["combi-bolter", 1],
+              ["combi-weapon", 1],
+              ["paired-accursed-weapons", 1],
+              ["power-fist", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "World Eaters Terminator",
+            label: "World Eaters Terminator",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["accursed-weapon", 1], ["combi-bolter", 1]],
+                  [["accursed-weapon", 1], ["combi-weapon", 1]],
+                  [["accursed-weapon", 1], ["heavy-flamer", 1]],
+                  [["accursed-weapon", 1], ["reaper-autocannon-chaos-terminators", 1]],
+                  [["chainfist", 1], ["combi-bolter", 1]],
+                  [["chainfist", 1], ["combi-weapon", 1]],
+                  [["chainfist", 1], ["heavy-flamer", 1]],
+                  [["chainfist", 1], ["reaper-autocannon-chaos-terminators", 1]],
+                  [["combi-bolter", 1], ["power-fist", 1]],
+                  [["combi-weapon", 1], ["power-fist", 1]],
+                  [["heavy-flamer", 1], ["power-fist", 1]],
+                  [["paired-accursed-weapons", 1]],
+                  [["power-fist", 1], ["reaper-autocannon-chaos-terminators", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["accursed-weapon", 1], ["combi-bolter", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: null, points: [[5, 1, null], [10, 2, null]], choices: [[["chainfist", 1]]] },
+          { row: null, points: [[5, 1, null], [10, 2, null]], choices: [[["paired-accursed-weapons", 1]]] },
+          { row: null, points: [[5, 3, null], [10, 6, null]], choices: [[["power-fist", 1]]] },
+          {
+            row: "World Eaters Terminator",
+            points: [[5, 1, null], [10, 2, null]],
+            choices: [[["heavy-flamer", 1]], [["reaper-autocannon-chaos-terminators", 1]]]
+          }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "daemon-prince-of-khorne",
+      name: "Daemon Prince of Khorne",
+      aliases: [],
+      bsdata: ["40c5-9ebd-6d42-2855"],
+      itemRefs: {
+        "3e4b-1a3a-8473-578c": "hellforged-weapons",
+        "3f51-baf4-2e6a-21f2": "hellforged-weapons",
+        "4755-fc43-f6a4-8c1f": "infernal-cannon",
+        "f132-71e1-81e2-5074": "infernal-cannon"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Character", "Chaos", "Khorne", "Daemon", "Daemon Prince", "Daemon Prince of Khorne"],
+      factionKeywords: ["World Eaters"],
+      owned: ["Monster", "Character", "Chaos", "Khorne", "Daemon", "Daemon Prince", "Daemon Prince of Khorne", "World Eaters"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 200, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deadly-demise",
+        "devastating-assault-world-eaters",
+        "direct-the-slaughter-world-eaters",
+        "lord-of-murder-world-eaters",
+        "blessings-of-khorne-world-eaters"
+      ],
+      profiles: [
+        { name: "Daemon Prince of Khorne", stats: { M: "10\"", T: "10", SV: "2+", W: "10", LD: "6+", OC: "3", INV: "4+" }, notes: "" }
+      ],
+      base: "60mm",
+      weapons: [
+        {
+          id: "hellforged-weapons",
+          name: "Hellforged weapons",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "16", skill: "2+", s: "6", ap: "-1", d: "1", abilities: [] },
+            { name: "Strike", range: "Melee", a: "8", skill: "2+", s: "8", ap: "-2", d: "3", abilities: [] }
+          ]
+        },
+        {
+          id: "infernal-cannon",
+          name: "Infernal cannon",
+          type: "ranged",
+          profiles: [{ name: "Infernal cannon", range: "24\"", a: "3", skill: "3+", s: "5", ap: "-1", d: "2", abilities: ["Rapid Fire 1"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "devastating-assault-world-eaters",
+          name: "Devastating Assault",
+          label: "Devastating Assault",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "charge", "fight"],
+          text: "When this unit ends a Charge move, until the end of the turn, hellforged weapons equipped by this model gain [DEVASTATING WOUNDS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "direct-the-slaughter-world-eaters",
+          name: "Direct the Slaughter",
+          label: "Direct the Slaughter",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "Each time you target a friendly WORLD EATERS unit within 12\" of this model with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "lord-of-murder-world-eaters",
+          name: "Lord of Murder",
+          label: "Lord of Murder",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is within 3\" of a friendly INFANTRY WORLD EATERS unit, this model gains the Lone Operative ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "blessings-of-khorne-world-eaters",
+          name: "Blessings of Khorne",
+          label: "Blessings of Khorne",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Daemon Prince of Khorne",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "hellforged-weapons": "Hellforged weapons", "infernal-cannon": "Infernal cannon" },
+      loadout: {
+        rows: [
+          {
+            name: "Daemon Prince of Khorne",
+            label: "Daemon Prince of Khorne",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["hellforged-weapons", 1], ["infernal-cannon", 1]]] }],
+            alternate: [],
+            template: [["hellforged-weapons", 1], ["infernal-cannon", 1]],
+            bare: 0,
+            caps: [["hellforged-weapons", 1], ["infernal-cannon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "daemon-prince-of-khorne-with-wings",
+      name: "Daemon Prince of Khorne with Wings",
+      aliases: [],
+      bsdata: ["0294-61a4-c6ed-b2e8"],
+      itemRefs: {
+        "3e4b-1a3a-8473-578c": "hellforged-weapons",
+        "3f51-baf4-2e6a-21f2": "hellforged-weapons",
+        "4755-fc43-f6a4-8c1f": "infernal-cannon",
+        "f132-71e1-81e2-5074": "infernal-cannon"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Character", "Fly", "Chaos", "Khorne", "Daemon", "Daemon Prince", "Daemon Prince of Khorne with Wings"],
+      factionKeywords: ["World Eaters"],
+      owned: [
+        "Monster",
+        "Character",
+        "Fly",
+        "Chaos",
+        "Khorne",
+        "Daemon",
+        "Daemon Prince",
+        "Daemon Prince of Khorne with Wings",
+        "World Eaters"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 170, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "bloodied-terror-world-eaters",
+        "deadly-demise",
+        "deep-strike",
+        "swooping-predator-world-eaters",
+        "blessings-of-khorne-world-eaters"
+      ],
+      profiles: [
+        {
+          name: "Daemon Prince of Khorne with Wings",
+          stats: { M: "14\"", T: "9", SV: "2+", W: "10", LD: "6+", OC: "3", INV: "4+" },
+          notes: ""
+        }
+      ],
+      base: "60mm",
+      weapons: [
+        {
+          id: "hellforged-weapons",
+          name: "Hellforged weapons",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "16", skill: "2+", s: "6", ap: "-1", d: "1", abilities: [] },
+            { name: "Strike", range: "Melee", a: "8", skill: "2+", s: "8", ap: "-2", d: "3", abilities: [] }
+          ]
+        },
+        {
+          id: "infernal-cannon",
+          name: "Infernal cannon",
+          type: "ranged",
+          profiles: [{ name: "Infernal cannon", range: "24\"", a: "3", skill: "3+", s: "5", ap: "-1", d: "2", abilities: ["Rapid Fire 1"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "bloodied-terror-world-eaters",
+          name: "Bloodied Terror",
+          label: "Bloodied Terror",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "At the start of the Fight phase, until the end of the phase:\n  For each enemy unit within Engagement Range of this model:\n    - While this unit is Below Half-strength, that unit must take a Battle-shock test, applying -1 to that test.\n    - Unless this unit is Below Half-strength, that unit must take a Battle-shock test.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "swooping-predator-world-eaters",
+          name: "Swooping Predator",
+          label: "Swooping Predator",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "When this unit ends a Normal move, you can use this ability, select one enemy unit that was moved over by this model during that move. Roll 6 D6: for each 4+, that unit suffers 1 mortal wound.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "blessings-of-khorne-world-eaters",
+          name: "Blessings of Khorne",
+          label: "Blessings of Khorne",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Daemon Prince of Khorne with Wings",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "hellforged-weapons": "Hellforged weapons", "infernal-cannon": "Infernal cannon" },
+      loadout: {
+        rows: [
+          {
+            name: "Daemon Prince of Khorne with Wings",
+            label: "Daemon Prince of Khorne with Wings",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["hellforged-weapons", 1], ["infernal-cannon", 1]]] }],
+            alternate: [],
+            template: [["hellforged-weapons", 1], ["infernal-cannon", 1]],
+            bare: 0,
+            caps: [["hellforged-weapons", 1], ["infernal-cannon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "defiler",
+      name: "Defiler",
+      aliases: [],
+      bsdata: ["ea51-5575-9e74-9346"],
+      itemRefs: {
+        "0370-b37e-609a-e8f8": "ectoplasma-destructor",
+        "f85e-3dc0-98be-6d4f": "excruciator-cannon",
+        "9289-e765-9eb6-30b5": "heavy-baleflamer",
+        "93ce-bbcf-a32b-577b": "hades-battle-cannon",
+        "1097-7d15-14e0-f8c7": "hades-lascannon",
+        "6792-55bf-deb5-fdee": "heavy-missile-launcher",
+        "8e4e-08dd-0af5-398c": "heavy-reaper-autocannon",
+        "714b-0ff6-2c8d-ac8a": "electroscourge",
+        "b39c-92d1-f763-74a1": "shearing-claws"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Chaos", "Khorne", "Daemon", "Defiler"],
+      factionKeywords: ["World Eaters"],
+      owned: ["Vehicle", "Walker", "Chaos", "Khorne", "Daemon", "Defiler", "World Eaters"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 270, 1, 1], [1, null, 310, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [["hades-lascannon", 15], ["heavy-reaper-autocannon", 15]],
+      abilityIds: [
+        "deadly-demise",
+        "scuttling-walker-world-eaters",
+        "unleash-wrath-world-eaters",
+        "damaged",
+        "blessings-of-khorne-world-eaters"
+      ],
+      profiles: [{ name: "Defiler", stats: { M: "14\"", T: "11", SV: "3+", W: "18", LD: "6+", OC: "5", INV: "5+" }, notes: "" }],
+      base: "160mm",
+      weapons: [
+        {
+          id: "ectoplasma-destructor",
+          name: "Ectoplasma destructor",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Ectoplasma destructor",
+              range: "36\"",
+              a: "D6",
+              skill: "4+",
+              s: "12",
+              ap: "-3",
+              d: "3",
+              abilities: ["Blast", "Rapid Fire 2"]
+            }
+          ]
+        },
+        {
+          id: "excruciator-cannon",
+          name: "Excruciator cannon",
+          type: "ranged",
+          profiles: [
+            { name: "Excruciator cannon", range: "36\"", a: "6", skill: "4+", s: "6", ap: "-1", d: "2", abilities: ["Rapid Fire 3"] }
+          ]
+        },
+        {
+          id: "heavy-baleflamer",
+          name: "Heavy baleflamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Heavy baleflamer",
+              range: "12\"",
+              a: "D6+3",
+              skill: "N/A",
+              s: "7",
+              ap: "-2",
+              d: "2",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "hades-battle-cannon",
+          name: "Hades battle cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Hades battle cannon",
+              range: "48\"",
+              a: "D6+3",
+              skill: "4+",
+              s: "10",
+              ap: "-1",
+              d: "3",
+              abilities: ["Blast", "Rapid Fire 3"]
+            }
+          ]
+        },
+        {
+          id: "hades-lascannon",
+          name: "Hades lascannon",
+          type: "ranged",
+          profiles: [
+            { name: "Hades lascannon", range: "48\"", a: "2", skill: "4+", s: "12", ap: "-3", d: "D6+1", abilities: ["Rapid Fire 1"] }
+          ]
+        },
+        {
+          id: "heavy-missile-launcher",
+          name: "Heavy missile launcher",
+          type: "ranged",
+          profiles: [
+            { name: "Krak", range: "48\"", a: "2", skill: "4+", s: "10", ap: "-2", d: "D6+1", abilities: ["Rapid Fire 1"] },
+            { name: "Frag", range: "48\"", a: "2D6", skill: "4+", s: "5", ap: "-1", d: "1", abilities: ["Blast", "Rapid Fire 3"] }
+          ]
+        },
+        {
+          id: "heavy-reaper-autocannon",
+          name: "Heavy reaper autocannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Heavy reaper autocannon",
+              range: "48\"",
+              a: "4",
+              skill: "4+",
+              s: "9",
+              ap: "-1",
+              d: "3",
+              abilities: ["Devastating Wounds", "Rapid Fire 2", "Sustained Hits 1"]
+            }
+          ]
+        },
+        {
+          id: "magma-cutters",
+          name: "Magma cutters",
+          type: "ranged",
+          profiles: [
+            { name: "Magma cutters", range: "12\"", a: "2", skill: "4+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2", "Rapid Fire 1"] }
+          ]
+        },
+        {
+          id: "electroscourge",
+          name: "Electroscourge",
+          type: "melee",
+          profiles: [
+            {
+              name: "Electroscourge",
+              range: "Melee",
+              a: "7",
+              skill: "3+",
+              s: "12",
+              ap: "-2",
+              d: "2",
+              abilities: ["Extra Attacks", "Sustained Hits 2"]
+            }
+          ]
+        },
+        {
+          id: "shearing-claws",
+          name: "Shearing claws",
+          type: "melee",
+          profiles: [
+            { name: "Strike", range: "Melee", a: "6", skill: "3+", s: "16", ap: "-3", d: "D6+1", abilities: [] },
+            { name: "Sweep", range: "Melee", a: "12", skill: "3+", s: "6", ap: "-2", d: "1", abilities: [] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "scuttling-walker-world-eaters",
+          name: "Scuttling Walker",
+          label: "Scuttling Walker",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "When this unit ends a Normal, Advance or Fall Back move:\n  - This unit can move over non-Titanic models as though they were not there.\n  - This unit can move over terrain features as though they were not there.\n  - The triggering unit is eligible to move even if it is within Engagement Range of enemy units.\n  - The triggering unit cannot end a move within Engagement Range of any enemy unit, during its Normal, Advance and Fall Back moves.\n  - This unit automatically passes Desperate Escape tests.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "unleash-wrath-world-eaters",
+          name: "Unleash Wrath",
+          label: "Unleash Wrath",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "charge"],
+          text: "At the end of your opponent's Movement phase, you can use this ability, while this unit is within 12\" of an enemy unit, until the end of the phase:\n  Choose one of the following (Shoot At or Charge the Arriving Unit):\n    - This model is eligible to shoot as if it were your Shooting phase; this model must target the selected unit with ranged attacks.\n    - This model is eligible to declare a charge; this model must target the selected unit with a charge.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-6 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "blessings-of-khorne-world-eaters",
+          name: "Blessings of Khorne",
+          label: "Blessings of Khorne",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Defiler",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "ectoplasma-destructor": "Ectoplasma destructor",
+        "excruciator-cannon": "Excruciator cannon",
+        "heavy-baleflamer": "Heavy baleflamer",
+        "hades-battle-cannon": "Hades battle cannon",
+        "hades-lascannon": "Hades lascannon",
+        "heavy-missile-launcher": "Heavy missile launcher",
+        "heavy-reaper-autocannon": "Heavy reaper autocannon",
+        "magma-cutters": "Magma cutters",
+        electroscourge: "Electroscourge",
+        "shearing-claws": "Shearing claws"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Defiler",
+            label: "Defiler",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["ectoplasma-destructor", 1]], [["hades-battle-cannon", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["electroscourge", 1], ["hades-lascannon", 1]],
+                  [["electroscourge", 1], ["heavy-baleflamer", 1]],
+                  [["electroscourge", 1], ["heavy-missile-launcher", 1]],
+                  [["electroscourge", 1], ["heavy-reaper-autocannon", 1]],
+                  [["hades-lascannon", 1], ["heavy-baleflamer", 1]],
+                  [["hades-lascannon", 1], ["heavy-missile-launcher", 1]],
+                  [["hades-lascannon", 1], ["heavy-reaper-autocannon", 1]],
+                  [["hades-lascannon", 2]],
+                  [["heavy-baleflamer", 1], ["heavy-missile-launcher", 1]],
+                  [["heavy-baleflamer", 1], ["heavy-reaper-autocannon", 1]],
+                  [["heavy-missile-launcher", 1], ["heavy-reaper-autocannon", 1]],
+                  [["heavy-reaper-autocannon", 2]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["excruciator-cannon", 2]], [["magma-cutters", 2]]] },
+              { picks: 1, repeats: false, choices: [[["shearing-claws", 1]]] }
+            ],
+            alternate: [],
+            template: [
+              ["excruciator-cannon", 1],
+              ["hades-battle-cannon", 1],
+              ["heavy-baleflamer", 1],
+              ["heavy-missile-launcher", 1],
+              ["shearing-claws", 1]
+            ],
+            bare: 0,
+            caps: [
+              ["ectoplasma-destructor", 1],
+              ["electroscourge", 2],
+              ["hades-battle-cannon", 1],
+              ["hades-lascannon", 2],
+              ["heavy-baleflamer", 1],
+              ["heavy-missile-launcher", 1],
+              ["heavy-reaper-autocannon", 2],
+              ["shearing-claws", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1], [8], [0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "eightbound",
+      name: "Eightbound",
+      aliases: [],
+      bsdata: ["7e60-1733-57d1-71f3", "9435-1f44-7e5b-d510"],
+      itemRefs: { "adff-65e7-4566-084b": "chainblades-eightbound", "f8bc-c08c-22f0-8ebb": "chainblades-eightbound" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Chaos", "Khorne", "Daemon", "Possessed", "Eightbound"],
+      factionKeywords: ["World Eaters"],
+      owned: ["Infantry", "Chaos", "Khorne", "Daemon", "Possessed", "Eightbound", "World Eaters"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 125, 1, 2], [4, 6, 250, 1, 2], [3, null, 140, 3, null], [4, 6, 265, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["beacons-of-rage-world-eaters", "scouts", "blessings-of-khorne-world-eaters"],
+      profiles: [{ name: "Eightbound", stats: { M: "10\"", T: "6", SV: "3+", W: "3", LD: "6+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "chainblades-eightbound",
+          name: "Chainblades",
+          type: "melee",
+          profiles: [{ name: "Chainblades", range: "Melee", a: "5", skill: "3+", s: "8", ap: "-2", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "beacons-of-rage-world-eaters",
+          name: "Beacons of Rage (Aura)",
+          label: "Beacons of Rage (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While making melee attacks, while the target does not have the MONSTER or VEHICLE keyword, while a friendly WORLD EATERS unit is within 6\" of this unit, add 1 to that unit's Hit rolls; while the target does not have the MONSTER or VEHICLE keyword and the target unit is Below Half-strength, add 1 to that unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 6\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "blessings-of-khorne-world-eaters",
+          name: "Blessings of Khorne",
+          label: "Blessings of Khorne",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Eightbound Champion",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Eightbound",
+          min: 2,
+          max: 5,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "chainblades-eightbound": "Chainblades" },
+      loadout: {
+        rows: [
+          {
+            name: "Eightbound Champion",
+            label: "Eightbound Champion",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["chainblades-eightbound", 1]]] }],
+            alternate: [],
+            template: [["chainblades-eightbound", 1]],
+            bare: 0,
+            caps: [["chainblades-eightbound", 1]],
+            individual: false
+          },
+          {
+            name: "Eightbound",
+            label: "Eightbound",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["chainblades-eightbound", 1]]] }],
+            alternate: [],
+            template: [["chainblades-eightbound", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [1, 2],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[0]] }], [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [1, 3],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "exalted-eightbound",
+      name: "Exalted Eightbound",
+      aliases: [],
+      bsdata: ["8719-8732-d0be-c527", "9932-3d2b-1e47-d53b"],
+      itemRefs: {},
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Chaos", "Khorne", "Daemon", "Possessed", "Exalted Eightbound"],
+      factionKeywords: ["World Eaters"],
+      owned: ["Infantry", "Chaos", "Khorne", "Daemon", "Possessed", "Exalted Eightbound", "World Eaters"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 130, 1, 2], [4, 6, 260, 1, 2], [3, null, 145, 3, null], [4, 6, 275, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["deep-strike", "rend-and-tear-world-eaters", "blessings-of-khorne-world-eaters"],
+      profiles: [{ name: "Exalted Eightbound", stats: { M: "10\"", T: "6", SV: "3+", W: "3", LD: "6+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "chainblades-exalted-eightbound",
+          name: "Chainblades",
+          type: "melee",
+          profiles: [
+            {
+              name: "Chainblades",
+              range: "Melee",
+              a: "4",
+              skill: "3+",
+              s: "8",
+              ap: "-3",
+              d: "2",
+              abilities: ["Anti-Monster 3+", "Anti-Vehicle 3+"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "rend-and-tear-world-eaters",
+          name: "Rend and Tear",
+          label: "Rend and Tear",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "While making melee attacks against MONSTER or VEHICLE targets, until the end of the phase, improve this unit's Damage characteristic by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "blessings-of-khorne-world-eaters",
+          name: "Blessings of Khorne",
+          label: "Blessings of Khorne",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Exalted Eightbound Champion",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Exalted Eightbound",
+          min: 2,
+          max: 5,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "chainblades-exalted-eightbound": "Chainblades" },
+      loadout: {
+        rows: [
+          {
+            name: "Exalted Eightbound Champion",
+            label: "Exalted Eightbound Champion",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["chainblades-exalted-eightbound", 1]]] }],
+            alternate: [],
+            template: [["chainblades-exalted-eightbound", 1]],
+            bare: 0,
+            caps: [["chainblades-exalted-eightbound", 1]],
+            individual: false
+          },
+          {
+            name: "Exalted Eightbound",
+            label: "Exalted Eightbound",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["chainblades-exalted-eightbound", 1]]] }],
+            alternate: [],
+            template: [["chainblades-exalted-eightbound", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [1, 2],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[0]] }], [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [1, 3],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "forgefiend",
+      name: "Forgefiend",
+      aliases: [],
+      bsdata: ["81e1-b212-69c1-308f"],
+      itemRefs: {
+        "8f32-a7d0-3951-188d": "forgefiend-jaws",
+        "a343-07e9-e8f9-67f2": "hades-autocannon",
+        "a58b-974d-14a0-ece2": "ectoplasma-cannon",
+        "4b2a-4860-aed5-56b6": "forgefiend-claws"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Chaos", "Daemon", "Forgefiend", "Khorne"],
+      factionKeywords: ["World Eaters"],
+      owned: ["Vehicle", "Walker", "Chaos", "Daemon", "Forgefiend", "Khorne", "World Eaters"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 140, 1, 2], [1, null, 155, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [["ectoplasma-cannon", 5]],
+      abilityIds: ["deadly-demise", "furious-onslaught-world-eaters", "damaged", "blessings-of-khorne-world-eaters"],
+      profiles: [{ name: "Forgefiend", stats: { M: "10\"", T: "10", SV: "3+", W: "12", LD: "6+", OC: "3", INV: "5+" }, notes: "" }],
+      base: "120 x 92mm",
+      weapons: [
+        {
+          id: "forgefiend-jaws",
+          name: "Forgefiend jaws",
+          type: "melee",
+          profiles: [{ name: "Forgefiend jaws", range: "Melee", a: "8", skill: "3+", s: "7", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "hades-autocannon",
+          name: "Hades autocannon",
+          type: "ranged",
+          profiles: [
+            { name: "Hades autocannon", range: "36\"", a: "6", skill: "4+", s: "8", ap: "-1", d: "2", abilities: ["Rapid Fire 4"] }
+          ]
+        },
+        {
+          id: "hades-autocannon",
+          name: "Hades autocannon",
+          type: "ranged",
+          profiles: [
+            { name: "Hades autocannon", range: "36\"", a: "6", skill: "4+", s: "8", ap: "-1", d: "2", abilities: ["Rapid Fire 4"] }
+          ]
+        },
+        {
+          id: "ectoplasma-cannon",
+          name: "Ectoplasma cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Ectoplasma cannon",
+              range: "36\"",
+              a: "D3",
+              skill: "4+",
+              s: "10",
+              ap: "-3",
+              d: "3",
+              abilities: ["Blast", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "forgefiend-claws",
+          name: "Forgefiend claws",
+          type: "melee",
+          profiles: [{ name: "Forgefiend claws", range: "Melee", a: "6", skill: "3+", s: "6", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "furious-onslaught-world-eaters",
+          name: "Furious Onslaught",
+          label: "Furious Onslaught",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While making ranged attacks, if the target is the closest eligible target within 18\", you can re-roll Hit rolls for attacks made by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "blessings-of-khorne-world-eaters",
+          name: "Blessings of Khorne",
+          label: "Blessings of Khorne",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Forgefiend",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "forgefiend-jaws": "Forgefiend jaws",
+        "hades-autocannon": "Hades autocannon",
+        "ectoplasma-cannon": "Ectoplasma cannon",
+        "forgefiend-claws": "Forgefiend claws"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Forgefiend",
+            label: "Forgefiend",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["ectoplasma-cannon", 1], ["forgefiend-claws", 1], ["hades-autocannon", 2]],
+                  [["ectoplasma-cannon", 2], ["forgefiend-jaws", 1]],
+                  [["ectoplasma-cannon", 3], ["forgefiend-claws", 1]],
+                  [["forgefiend-jaws", 1], ["hades-autocannon", 2]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["forgefiend-jaws", 1], ["hades-autocannon", 2]],
+            bare: 0,
+            caps: [["forgefiend-claws", 1], ["forgefiend-jaws", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[3]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "goremongers",
+      name: "Goremongers",
+      aliases: [],
+      bsdata: ["b399-9b66-e550-8050"],
+      itemRefs: {
+        "f70d-d0cb-5cb8-3be9": "autopistol",
+        "7f70-72f4-9ff1-f3d2": "blood-harpoon",
+        "81d1-50cc-2825-7475": "chainblade-goremongers",
+        "062f-464f-9cfe-5dce": "close-combat-weapon-goremongers"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Grenades", "Chaos", "Khorne", "Goremongers"],
+      factionKeywords: ["World Eaters"],
+      owned: ["Infantry", "Grenades", "Chaos", "Khorne", "Goremongers", "World Eaters"],
+      detachmentKeywords: [["Battleline", "cult-of-blood"]],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[8, null, 70, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["infiltrators", "loping-speed-world-eaters", "blessings-of-khorne-world-eaters"],
+      profiles: [{ name: "Goremongers", stats: { M: "9\"", T: "4", SV: "6+", W: "1", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "autopistol",
+          name: "Autopistol",
+          type: "ranged",
+          profiles: [{ name: "Autopistol", range: "12\"", a: "1", skill: "4+", s: "3", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "blood-harpoon",
+          name: "Blood harpoon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Blood harpoon",
+              range: "18\"",
+              a: "1",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "2",
+              abilities: ["Assault", "Sustained Hits D3"]
+            }
+          ]
+        },
+        {
+          id: "chainblade-goremongers",
+          name: "Chainblade",
+          type: "melee",
+          profiles: [{ name: "Chainblade", range: "Melee", a: "3", skill: "4+", s: "3", ap: "0", d: "1", abilities: ["Lance"] }]
+        },
+        {
+          id: "close-combat-weapon-goremongers",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "4+", s: "3", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "infiltrators",
+          name: "Infiltrators",
+          label: "Infiltrators",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "loping-speed-world-eaters",
+          name: "Loping Speed",
+          label: "Loping Speed",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "Each time an enemy unit ends a move, during your opponent's Movement phase, while the triggering unit is within 8\" of this unit and this unit is unengaged, this unit can make a Normal move of up to D6\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "blessings-of-khorne-world-eaters",
+          name: "Blessings of Khorne",
+          label: "Blessings of Khorne",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Blood Herald",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Goremongers",
+          min: 7,
+          max: 7,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        autopistol: "Autopistol",
+        "blood-harpoon": "Blood harpoon",
+        "chainblade-goremongers": "Chainblade",
+        "close-combat-weapon-goremongers": "Close combat weapon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Blood Herald",
+            label: "Blood Herald",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["autopistol", 1], ["chainblade-goremongers", 1], ["close-combat-weapon-goremongers", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["autopistol", 1], ["chainblade-goremongers", 1], ["close-combat-weapon-goremongers", 1]],
+            bare: 0,
+            caps: [["autopistol", 1], ["chainblade-goremongers", 1], ["close-combat-weapon-goremongers", 1]],
+            individual: false
+          },
+          {
+            name: "Goremongers",
+            label: "Goremongers",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["autopistol", 1], ["blood-harpoon", 1], ["close-combat-weapon-goremongers", 1]],
+                  [["autopistol", 1], ["chainblade-goremongers", 1], ["close-combat-weapon-goremongers", 1]],
+                  [["autopistol", 2], ["close-combat-weapon-goremongers", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["autopistol", 1], ["chainblade-goremongers", 1], ["close-combat-weapon-goremongers", 1]],
+            bare: 0,
+            caps: [["blood-harpoon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "helbrute",
+      name: "Helbrute",
+      aliases: [],
+      bsdata: ["273a-db24-3f7c-b977"],
+      itemRefs: {
+        "70b-bdff-5001-4b21": "close-combat-weapon",
+        "2d4d-9623-1cea-b73a": "combi-bolter",
+        "9cc3-1188-9678-0ee1": "combi-bolter",
+        "1b85-b802-42a2-47bd": "heavy-flamer",
+        "a9cc-73a1-144c-0d11": "helbrute-hammer",
+        "4b78-28cf-7dee-c426": "missile-launcher",
+        "3ad1-17dc-4185-e273": "multi-melta",
+        "1cc2-ec19-93cd-5374": "plasma-cannon",
+        "3532-2abd-0b96-4bf4": "power-scourge",
+        "6e8b-0b2d-0438-f572": "twin-autocannon",
+        "caa8-634e-b7e4-a286": "twin-heavy-bolter",
+        "0fc2-382a-b387-9634": "twin-lascannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Chaos", "Helbrute", "Khorne"],
+      factionKeywords: ["World Eaters"],
+      owned: ["Vehicle", "Walker", "Chaos", "Helbrute", "Khorne", "World Eaters"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 120, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["deadly-demise", "devoted-to-destruction-world-eaters", "frenzy-world-eaters", "blessings-of-khorne-world-eaters"],
+      profiles: [{ name: "Helbrute", stats: { M: "9\"", T: "9", SV: "2+", W: "8", LD: "6+", OC: "3", INV: "-" }, notes: "" }],
+      base: "60mm",
+      weapons: [
+        {
+          id: "close-combat-weapon",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "6", skill: "3+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "combi-bolter",
+          name: "Combi-bolter",
+          type: "ranged",
+          profiles: [{ name: "Combi-bolter", range: "24\"", a: "2", skill: "4+", s: "5", ap: "-1", d: "1", abilities: ["Rapid Fire 4"] }]
+        },
+        {
+          id: "heavy-flamer",
+          name: "Heavy flamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Heavy flamer",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "helbrute-fist",
+          name: "Helbrute fist",
+          type: "melee",
+          profiles: [{ name: "Helbrute fist", range: "Melee", a: "6", skill: "3+", s: "12", ap: "-2", d: "3", abilities: [] }]
+        },
+        {
+          id: "helbrute-hammer",
+          name: "Helbrute hammer",
+          type: "melee",
+          profiles: [{ name: "Helbrute hammer", range: "Melee", a: "6", skill: "4+", s: "14", ap: "-3", d: "D6+1", abilities: [] }]
+        },
+        {
+          id: "missile-launcher",
+          name: "Missile launcher",
+          type: "ranged",
+          profiles: [
+            { name: "Krak", range: "48\"", a: "1", skill: "4+", s: "9", ap: "-2", d: "D6", abilities: ["Rapid Fire 1"] },
+            { name: "Frag", range: "48\"", a: "D6", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Blast", "Rapid Fire 3"] }
+          ]
+        },
+        {
+          id: "multi-melta",
+          name: "Multi-melta",
+          type: "ranged",
+          profiles: [
+            { name: "Multi-melta", range: "18\"", a: "2", skill: "4+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2", "Rapid Fire 1"] }
+          ]
+        },
+        {
+          id: "plasma-cannon",
+          name: "Plasma cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Plasma cannon",
+              range: "36\"",
+              a: "D3",
+              skill: "4+",
+              s: "8",
+              ap: "-3",
+              d: "3",
+              abilities: ["Blast", "Hazardous", "Rapid Fire D3"]
+            }
+          ]
+        },
+        {
+          id: "power-scourge",
+          name: "Power scourge",
+          type: "melee",
+          profiles: [{ name: "Power scourge", range: "Melee", a: "10", skill: "3+", s: "7", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "twin-autocannon",
+          name: "Twin autocannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin autocannon",
+              range: "48\"",
+              a: "2",
+              skill: "4+",
+              s: "9",
+              ap: "-1",
+              d: "3",
+              abilities: ["Rapid Fire 2", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "twin-heavy-bolter",
+          name: "Twin heavy bolter",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin heavy bolter",
+              range: "36\"",
+              a: "3",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "2",
+              abilities: ["Rapid Fire 2", "Sustained Hits 1", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "twin-lascannon",
+          name: "Twin lascannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin lascannon",
+              range: "48\"",
+              a: "1",
+              skill: "4+",
+              s: "12",
+              ap: "-3",
+              d: "D6+1",
+              abilities: ["Rapid Fire 1", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 1",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "devoted-to-destruction-world-eaters",
+          name: "Devoted to Destruction",
+          label: "Devoted to Destruction",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "If this model is equipped with one weapon named \"Close combat weapon\" and this model is equipped with exactly 2 melee weapons other than \"Close combat weapon\", add 2 to the Attacks characteristic of melee weapons other than \"Close combat weapon\" equipped by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "frenzy-world-eaters",
+          name: "Frenzy",
+          label: "Frenzy",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "When an enemy unit targets this unit, you can use this ability or after the triggering unit resolves its attacks, you can use this ability, once per turn per unit, during the Fight phase, until the end of the phase, this unit is eligible to fight even if it has already fought this phase, and must be the next unit selected to fight.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "blessings-of-khorne-world-eaters",
+          name: "Blessings of Khorne",
+          label: "Blessings of Khorne",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Helbrute",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "close-combat-weapon": "Close combat weapon",
+        "combi-bolter": "Combi-bolter",
+        "heavy-flamer": "Heavy flamer",
+        "helbrute-fist": "Helbrute fist",
+        "helbrute-hammer": "Helbrute hammer",
+        "missile-launcher": "Missile launcher",
+        "multi-melta": "Multi-melta",
+        "plasma-cannon": "Plasma cannon",
+        "power-scourge": "Power scourge",
+        "twin-autocannon": "Twin autocannon",
+        "twin-heavy-bolter": "Twin heavy bolter",
+        "twin-lascannon": "Twin lascannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Helbrute",
+            label: "Helbrute",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["combi-bolter", 1], ["heavy-flamer", 1], ["helbrute-fist", 2]],
+                  [["combi-bolter", 1], ["helbrute-fist", 1], ["helbrute-hammer", 1]],
+                  [["combi-bolter", 1], ["helbrute-fist", 1], ["missile-launcher", 1]],
+                  [["combi-bolter", 1], ["helbrute-fist", 1], ["multi-melta", 1]],
+                  [["combi-bolter", 1], ["helbrute-fist", 1], ["plasma-cannon", 1]],
+                  [["combi-bolter", 1], ["helbrute-fist", 1], ["power-scourge", 1]],
+                  [["combi-bolter", 1], ["helbrute-fist", 1], ["twin-autocannon", 1]],
+                  [["combi-bolter", 1], ["helbrute-fist", 1], ["twin-heavy-bolter", 1]],
+                  [["combi-bolter", 1], ["helbrute-fist", 1], ["twin-lascannon", 1]],
+                  [["combi-bolter", 1], ["helbrute-fist", 2]],
+                  [["combi-bolter", 2], ["helbrute-fist", 2]],
+                  [["heavy-flamer", 1], ["helbrute-fist", 1], ["helbrute-hammer", 1]],
+                  [["heavy-flamer", 1], ["helbrute-fist", 1], ["missile-launcher", 1]],
+                  [["heavy-flamer", 1], ["helbrute-fist", 1], ["multi-melta", 1]],
+                  [["heavy-flamer", 1], ["helbrute-fist", 1], ["plasma-cannon", 1]],
+                  [["heavy-flamer", 1], ["helbrute-fist", 1], ["power-scourge", 1]],
+                  [["heavy-flamer", 1], ["helbrute-fist", 1], ["twin-autocannon", 1]],
+                  [["heavy-flamer", 1], ["helbrute-fist", 1], ["twin-heavy-bolter", 1]],
+                  [["heavy-flamer", 1], ["helbrute-fist", 1], ["twin-lascannon", 1]],
+                  [["heavy-flamer", 1], ["helbrute-fist", 2]],
+                  [["heavy-flamer", 2], ["helbrute-fist", 2]],
+                  [["helbrute-fist", 1], ["helbrute-hammer", 1]],
+                  [["helbrute-fist", 1], ["missile-launcher", 1]],
+                  [["helbrute-fist", 1], ["multi-melta", 1]],
+                  [["helbrute-fist", 1], ["plasma-cannon", 1]],
+                  [["helbrute-fist", 1], ["power-scourge", 1]],
+                  [["helbrute-fist", 1], ["twin-autocannon", 1]],
+                  [["helbrute-fist", 1], ["twin-heavy-bolter", 1]],
+                  [["helbrute-fist", 1], ["twin-lascannon", 1]],
+                  [["helbrute-fist", 2]],
+                  [["helbrute-hammer", 1], ["multi-melta", 1]],
+                  [["helbrute-hammer", 1], ["plasma-cannon", 1]],
+                  [["helbrute-hammer", 1], ["twin-autocannon", 1]],
+                  [["helbrute-hammer", 1], ["twin-heavy-bolter", 1]],
+                  [["helbrute-hammer", 1], ["twin-lascannon", 1]],
+                  [["missile-launcher", 1], ["multi-melta", 1]],
+                  [["missile-launcher", 1], ["plasma-cannon", 1]],
+                  [["missile-launcher", 1], ["twin-autocannon", 1]],
+                  [["missile-launcher", 1], ["twin-heavy-bolter", 1]],
+                  [["missile-launcher", 1], ["twin-lascannon", 1]],
+                  [["multi-melta", 1], ["power-scourge", 1]],
+                  [["plasma-cannon", 1], ["power-scourge", 1]],
+                  [["power-scourge", 1], ["twin-autocannon", 1]],
+                  [["power-scourge", 1], ["twin-heavy-bolter", 1]],
+                  [["power-scourge", 1], ["twin-lascannon", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon", 1], ["missile-launcher", 1], ["multi-melta", 1]],
+            bare: 0,
+            caps: [
+              ["close-combat-weapon", 1],
+              ["helbrute-fist", 2],
+              ["helbrute-hammer", 1],
+              ["missile-launcher", 1],
+              ["multi-melta", 1],
+              ["plasma-cannon", 1],
+              ["power-scourge", 1],
+              ["twin-autocannon", 1],
+              ["twin-heavy-bolter", 1],
+              ["twin-lascannon", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [35]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "heldrake",
+      name: "Heldrake",
+      aliases: [],
+      bsdata: ["de2e-8fae-9d22-24a4"],
+      itemRefs: { "6b8f-4996-bee7-5c3d": "baleflamer", "a343-07e9-e8f9-67f2": "hades-autocannon", "cac7-3a37-c963-8dfa": "heldrake-claws" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Fly", "Chaos", "Daemon", "Heldrake", "Khorne"],
+      factionKeywords: ["World Eaters"],
+      owned: ["Vehicle", "Fly", "Chaos", "Daemon", "Heldrake", "Khorne", "World Eaters"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 175, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["airborne-predator-world-eaters", "deadly-demise", "hover", "damaged", "blessings-of-khorne-world-eaters"],
+      profiles: [{ name: "Heldrake", stats: { M: "12\"", T: "9", SV: "3+", W: "12", LD: "6+", OC: "0", INV: "5+" }, notes: "" }],
+      base: "120 x 92mm",
+      weapons: [
+        {
+          id: "baleflamer",
+          name: "Baleflamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Baleflamer",
+              range: "12\"",
+              a: "D6+3",
+              skill: "N/A",
+              s: "6",
+              ap: "-1",
+              d: "2",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "hades-autocannon",
+          name: "Hades autocannon",
+          type: "ranged",
+          profiles: [
+            { name: "Hades autocannon", range: "36\"", a: "6", skill: "4+", s: "8", ap: "-1", d: "2", abilities: ["Rapid Fire 4"] }
+          ]
+        },
+        {
+          id: "heldrake-claws",
+          name: "Heldrake claws",
+          type: "melee",
+          profiles: [
+            {
+              name: "Heldrake claws",
+              range: "Melee",
+              a: "6",
+              skill: "3+",
+              s: "7",
+              ap: "-1",
+              d: "2",
+              abilities: ["Anti-Fly 2+", "Devastating Wounds"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "airborne-predator-world-eaters",
+          name: "Airborne Predator",
+          label: "Airborne Predator",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "Against FLY targets, add 1 to this model's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "hover",
+          name: "Hover",
+          label: "Hover",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "blessings-of-khorne-world-eaters",
+          name: "Blessings of Khorne",
+          label: "Blessings of Khorne",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Chaos Heldrake",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { baleflamer: "Baleflamer", "hades-autocannon": "Hades autocannon", "heldrake-claws": "Heldrake claws" },
+      loadout: {
+        rows: [
+          {
+            name: "Chaos Heldrake",
+            label: "Chaos Heldrake",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["baleflamer", 1]], [["hades-autocannon", 1]]] },
+              { picks: 1, repeats: false, choices: [[["heldrake-claws", 1]]] }
+            ],
+            alternate: [],
+            template: [["hades-autocannon", 1], ["heldrake-claws", 1]],
+            bare: 0,
+            caps: [["baleflamer", 1], ["hades-autocannon", 1], ["heldrake-claws", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "jakhals",
+      name: "Jakhals",
+      aliases: [],
+      bsdata: ["6f81-4538-a414-251e"],
+      itemRefs: {
+        "f70d-d0cb-5cb8-3be9": "autopistol",
+        "cde4-4b0b-0fa4-766e": "chainblades",
+        "dbcf-0819-c48b-aa09": "mauler-chainblade",
+        "88ee-2f6b-0b00-0852": "paired-manglers",
+        "156d-8941-31e1-40b2": "skullsmasher-and-mangler"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Grenades", "Chaos", "Khorne", "Jakhals"],
+      factionKeywords: ["World Eaters"],
+      owned: ["Infantry", "Grenades", "Chaos", "Khorne", "Jakhals", "World Eaters"],
+      detachmentKeywords: [["Battleline", "cult-of-blood"]],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[10, null, 65, null, null], [20, null, 120, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["icon-of-khorne-world-eaters", "objective-ravaged-world-eaters", "blessings-of-khorne-world-eaters"],
+      profiles: [{ name: "Jakhal", stats: { M: "7\"", T: "4", SV: "6+", W: "1", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "28.5mm",
+      weapons: [
+        {
+          id: "autopistol",
+          name: "Autopistol",
+          type: "ranged",
+          profiles: [{ name: "Autopistol", range: "12\"", a: "1", skill: "4+", s: "3", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "chainblades",
+          name: "Chainblades",
+          type: "melee",
+          profiles: [{ name: "Chainblades", range: "Melee", a: "3", skill: "4+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "mauler-chainblade",
+          name: "Mauler chainblade",
+          type: "melee",
+          profiles: [{ name: "Mauler chainblade", range: "Melee", a: "3", skill: "5+", s: "4", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "paired-manglers",
+          name: "Paired manglers",
+          type: "melee",
+          profiles: [{ name: "Paired manglers", range: "Melee", a: "4", skill: "4+", s: "4", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "skullsmasher-and-mangler",
+          name: "Skullsmasher and mangler",
+          type: "melee",
+          profiles: [{ name: "Skullsmasher and mangler", range: "Melee", a: "2", skill: "4+", s: "4", ap: "-1", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "icon-of-khorne-world-eaters",
+          name: "Icon of Khorne",
+          label: "Icon of Khorne",
+          kind: "unit",
+          wargear: "icon-of-khorne",
+          phases: ["command", "shooting", "fight"],
+          text: "Each time an enemy unit is destroyed, you gain 1 Bloodshed point.\nAdd one rolled D6 to your Blessings of Khorne for each Bloodshed points you have, after which all your Bloodshed points are lost.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "objective-ravaged-world-eaters",
+          name: "Objective Ravaged",
+          label: "Objective Ravaged",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "At the end of your Command phase, while this unit is within range of an objective marker you control, objective markers this unit controls remain under your control until your opponent's Level of Control over them is greater than yours at the end of a phase.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "blessings-of-khorne-world-eaters",
+          name: "Blessings of Khorne",
+          label: "Blessings of Khorne",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Jakhal Pack Leader",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Dishonoured",
+          min: 1,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Jakhal",
+          min: 8,
+          max: 17,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        autopistol: "Autopistol",
+        chainblades: "Chainblades",
+        "mauler-chainblade": "Mauler chainblade",
+        "paired-manglers": "Paired manglers",
+        "skullsmasher-and-mangler": "Skullsmasher and mangler",
+        "icon-of-khorne": "Icon of Khorne"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Jakhal Pack Leader",
+            label: "Jakhal Pack Leader",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["autopistol", 1], ["chainblades", 1]]] }],
+            alternate: [],
+            template: [["autopistol", 1], ["chainblades", 1]],
+            bare: 0,
+            caps: [["autopistol", 1], ["chainblades", 1]],
+            individual: false
+          },
+          {
+            name: "Dishonoured",
+            label: "Dishonoured",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["paired-manglers", 1]], [["skullsmasher-and-mangler", 1]]] }],
+            alternate: [],
+            template: [["paired-manglers", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          },
+          {
+            name: "Jakhal",
+            label: "Jakhal",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["icon-of-khorne", 1]]] },
+              { picks: 1, repeats: false, choices: [[["autopistol", 1]]] },
+              { picks: 1, repeats: false, choices: [[["chainblades", 1]], [["mauler-chainblade", 1]]] }
+            ],
+            alternate: [],
+            template: [["autopistol", 1], ["chainblades", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: "Jakhal", points: [[10, 1, null], [20, 2, null]], choices: [[["icon-of-khorne", 1]]] },
+          { row: "Jakhal", points: [[10, 1, null], [20, 2, null]], choices: [[["mauler-chainblade", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 20,
+          splits: [
+            {
+              rows: [1, 2, 17],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "kharn-the-betrayer",
+      name: "Kh\u00e2rn the Betrayer",
+      aliases: [],
+      bsdata: ["3449-7dac-6ac8-5d51"],
+      itemRefs: { "ee6b-763b-5885-19da": "gorechild", "47e1-9e86-8a80-66e1": "plasma-pistol" },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Grenades", "Chaos", "Khorne", "Kh\u00e2rn The Betrayer"],
+      factionKeywords: ["World Eaters"],
+      owned: [
+        "Infantry",
+        "Character",
+        "Epic Hero",
+        "Grenades",
+        "Chaos",
+        "Khorne",
+        "Kh\u00e2rn The Betrayer",
+        "World Eaters",
+        "Kh\u00e2rn the Betrayer"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 115, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "berzerker-frenzy-world-eaters",
+        "leader",
+        "legendary-killer-world-eaters",
+        "the-betrayer-world-eaters",
+        "blessings-of-khorne-world-eaters"
+      ],
+      profiles: [
+        { name: "Kh\u00e2rn the Betrayer", stats: { M: "8\"", T: "5", SV: "3+", W: "5", LD: "6+", OC: "1", INV: "4+" }, notes: "" }
+      ],
+      base: "40mm",
+      weapons: [
+        {
+          id: "gorechild",
+          name: "Gorechild",
+          type: "melee",
+          profiles: [{ name: "Gorechild", range: "Melee", a: "8", skill: "2+", s: "7", ap: "-2", d: "3", abilities: [] }]
+        },
+        {
+          id: "plasma-pistol",
+          name: "Plasma pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "12\"", a: "1", skill: "3+", s: "7", ap: "-2", d: "1", abilities: ["Pistol"] },
+            { name: "Supercharge", range: "12\"", a: "1", skill: "3+", s: "8", ap: "-3", d: "2", abilities: ["Hazardous", "Pistol"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "berzerker-frenzy-world-eaters",
+          name: "Berzerker Frenzy",
+          label: "Berzerker Frenzy",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "At the end of each phase, if this model was destroyed this phase (one or more times), the first time this battle per model, roll one D6: on a 2+, this model can be set up on the battlefield as close as possible to where it was destroyed more than 1\" away from all enemy models, with 3 wounds remaining.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "legendary-killer-world-eaters",
+          name: "Legendary Killer",
+          label: "Legendary Killer",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "While this model is leading a unit, while making melee attacks:\n  - You can re-roll Hit rolls of 1.\n  - You can re-roll Wound rolls of 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "the-betrayer-world-eaters",
+          name: "The Betrayer",
+          label: "The Betrayer",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "At the end of your Charge phase, while this unit is on the battlefield and this unit is unengaged, if this unit contains one or more BODYGUARD models:\n  - This unit must take a Leadership test.\n  - If the triggering leadership roll was a failure, destroy 1 of the BODYGUARD models in this unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "blessings-of-khorne-world-eaters",
+          name: "Blessings of Khorne",
+          label: "Blessings of Khorne",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Kh\u00e2rn the Betrayer",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { gorechild: "Gorechild", "plasma-pistol": "Plasma pistol" },
+      loadout: {
+        rows: [
+          {
+            name: "Kh\u00e2rn the Betrayer",
+            label: "Kh\u00e2rn the Betrayer",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["gorechild", 1], ["plasma-pistol", 1]]] }],
+            alternate: [],
+            template: [["gorechild", 1], ["plasma-pistol", 1]],
+            bare: 0,
+            caps: [["gorechild", 1], ["plasma-pistol", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["khorne-berzerkers"], groups: [] }
+    },
+    {
+      id: "khorne-berzerkers",
+      name: "Khorne Berzerkers",
+      aliases: ["Khorne Berserkers"],
+      bsdata: ["f909-00c7-8ba4-018a"],
+      itemRefs: {
+        "2ba4-635b-fffd-0f59": "bolt-pistol-khorne-berzerkers",
+        "44b0-1947-ea4a-3005": "chainblade-khorne-berzerkers",
+        "a3b4-f330-4ed9-8314": "khornate-eviscerator"
+      },
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Battleline", "Grenades", "Chaos", "Khorne", "Berzerkers", "Khorne Berzerkers"],
+      factionKeywords: ["World Eaters"],
+      owned: ["Infantry", "Battleline", "Grenades", "Chaos", "Khorne", "Berzerkers", "Khorne Berzerkers", "World Eaters"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[10, null, 170, null, null], [11, 20, 330, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "blood-surge-world-eaters",
+        "icon-of-khorne-world-eaters",
+        "murderous-charge-world-eaters",
+        "blessings-of-khorne-world-eaters"
+      ],
+      profiles: [{ name: "Khorne Berzerker", stats: { M: "8\"", T: "5", SV: "3+", W: "2", LD: "6+", OC: "2", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "bolt-pistol-khorne-berzerkers",
+          name: "Bolt pistol",
+          type: "ranged",
+          profiles: [{ name: "Bolt pistol", range: "12\"", a: "1", skill: "4+", s: "5", ap: "-1", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "chainblade-khorne-berzerkers",
+          name: "Chainblade",
+          type: "melee",
+          profiles: [{ name: "Chainblade", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "khornate-eviscerator",
+          name: "Khornate eviscerator",
+          type: "melee",
+          profiles: [{ name: "Khornate eviscerator", range: "Melee", a: "3", skill: "3+", s: "8", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "plasma-pistol-khorne-berzerkers",
+          name: "Plasma pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "12\"", a: "1", skill: "4+", s: "7", ap: "-2", d: "1", abilities: ["Pistol"] },
+            { name: "Supercharge", range: "12\"", a: "1", skill: "4+", s: "8", ap: "-3", d: "2", abilities: ["Hazardous", "Pistol"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "blood-surge-world-eaters",
+          name: "Blood Surge",
+          label: "Blood Surge",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "After an enemy unit shoots, during your opponent's Shooting phase, if the triggering unit has destroyed one or more models with those attacks, this unit can make a Surge move of up to D6+2\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "icon-of-khorne-world-eaters",
+          name: "Icon of Khorne",
+          label: "Icon of Khorne",
+          kind: "unit",
+          wargear: "icon-of-khorne",
+          phases: ["command", "shooting", "fight"],
+          text: "Each time an enemy unit is destroyed, you gain 1 Bloodshed point.\nAdd one rolled D6 to your Blessings of Khorne for each Bloodshed points you have, after which all your Bloodshed points are lost.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "murderous-charge-world-eaters",
+          name: "Murderous Charge",
+          label: "Murderous Charge",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "If this unit charged this turn, improve the Strength characteristic of melee weapons equipped by models in this unit by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "blessings-of-khorne-world-eaters",
+          name: "Blessings of Khorne",
+          label: "Blessings of Khorne",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Khorne Berzerker Champion",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Khorne Berzerker",
+          min: 9,
+          max: 19,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "bolt-pistol-khorne-berzerkers": "Bolt pistol",
+        "chainblade-khorne-berzerkers": "Chainblade",
+        "khornate-eviscerator": "Khornate eviscerator",
+        "plasma-pistol-khorne-berzerkers": "Plasma pistol",
+        "icon-of-khorne": "Icon of Khorne"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Khorne Berzerker Champion",
+            label: "Khorne Berzerker Champion",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["icon-of-khorne", 1]]] },
+              { picks: 1, repeats: false, choices: [[["bolt-pistol-khorne-berzerkers", 1]], [["plasma-pistol-khorne-berzerkers", 1]]] },
+              { picks: 1, repeats: false, choices: [[["chainblade-khorne-berzerkers", 1]]] }
+            ],
+            alternate: [],
+            template: [["bolt-pistol-khorne-berzerkers", 1], ["chainblade-khorne-berzerkers", 1]],
+            bare: 0,
+            caps: [
+              ["bolt-pistol-khorne-berzerkers", 1],
+              ["chainblade-khorne-berzerkers", 1],
+              ["icon-of-khorne", 1],
+              ["plasma-pistol-khorne-berzerkers", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Khorne Berzerker",
+            label: "Khorne Berzerker",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["icon-of-khorne", 1]]] },
+              { picks: 1, repeats: false, choices: [[["bolt-pistol-khorne-berzerkers", 1]], [["plasma-pistol-khorne-berzerkers", 1]]] },
+              { picks: 1, repeats: false, choices: [[["chainblade-khorne-berzerkers", 1]], [["khornate-eviscerator", 1]]] }
+            ],
+            alternate: [],
+            template: [["bolt-pistol-khorne-berzerkers", 1], ["chainblade-khorne-berzerkers", 1]],
+            bare: 0,
+            caps: [["icon-of-khorne", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: null, points: [[0, 1, null]], choices: [[["icon-of-khorne", 1]]] },
+          {
+            row: "Khorne Berzerker",
+            points: [[5, 1, null], [10, 2, null], [15, 3, null], [20, 4, null]],
+            choices: [[["khornate-eviscerator", 1]]]
+          },
+          {
+            row: "Khorne Berzerker",
+            points: [[5, 1, null], [10, 2, null], [15, 3, null], [20, 4, null]],
+            choices: [[["plasma-pistol-khorne-berzerkers", 1]]]
+          }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 11,
+          splits: [
+            {
+              rows: [1, 10],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 12,
+          splits: [
+            {
+              rows: [1, 11],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 13,
+          splits: [
+            {
+              rows: [1, 12],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 14,
+          splits: [
+            {
+              rows: [1, 13],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 15,
+          splits: [
+            {
+              rows: [1, 14],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 16,
+          splits: [
+            {
+              rows: [1, 15],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 17,
+          splits: [
+            {
+              rows: [1, 16],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 18,
+          splits: [
+            {
+              rows: [1, 17],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 19,
+          splits: [
+            {
+              rows: [1, 18],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 20,
+          splits: [
+            {
+              rows: [1, 19],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "khorne-lord-of-skulls",
+      name: "Khorne Lord of Skulls",
+      aliases: [],
+      bsdata: ["836c-f65b-6bcb-9663"],
+      itemRefs: {
+        "bce4-e2c7-43cb-fe44": "daemongore-cannon",
+        "87f0-f2de-a092-a2ea": "gorestorm-cannon",
+        "a267-97a0-25b1-8036": "great-cleaver-of-khorne",
+        "810b-c236-e372-377f": "hades-gatling-cannon",
+        "8f95-98be-d46d-a76a": "ichor-cannon",
+        "fea5-da94-7ffe-8bbd": "skullhurler"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Titanic", "Towering", "Chaos", "Khorne", "Daemon", "Lord of Skulls", "Frame", "Khorne Lord of Skulls"],
+      factionKeywords: ["World Eaters"],
+      owned: [
+        "Vehicle",
+        "Titanic",
+        "Towering",
+        "Chaos",
+        "Khorne",
+        "Daemon",
+        "Lord of Skulls",
+        "Frame",
+        "Khorne Lord of Skulls",
+        "World Eaters"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 505, 1, 1], [1, null, 535, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deadly-demise",
+        "idol-of-blessed-blood-khorne-lord-of-skulls-world-eaters",
+        "super-heavy-war-engine-world-eaters",
+        "damaged",
+        "damaged-objective-control",
+        "blessings-of-khorne-world-eaters"
+      ],
+      profiles: [
+        { name: "Khorne Lord of Skulls", stats: { M: "12\"", T: "13", SV: "3+", W: "24", LD: "6+", OC: "8", INV: "5+" }, notes: "" }
+      ],
+      base: "Hull",
+      weapons: [
+        {
+          id: "daemongore-cannon",
+          name: "Daemongore cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Daemongore cannon",
+              range: "18\"",
+              a: "D6",
+              skill: "4+",
+              s: "14",
+              ap: "-4",
+              d: "D6+2",
+              abilities: ["Blast", "Rapid Fire 3"]
+            }
+          ]
+        },
+        {
+          id: "gorestorm-cannon",
+          name: "Gorestorm cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Gorestorm cannon",
+              range: "24\"",
+              a: "D6+3",
+              skill: "4+",
+              s: "10",
+              ap: "-2",
+              d: "3",
+              abilities: ["Blast", "Rapid Fire 3"]
+            }
+          ]
+        },
+        {
+          id: "great-cleaver-of-khorne",
+          name: "Great cleaver of Khorne",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "18", skill: "3+", s: "8", ap: "-2", d: "2", abilities: [] },
+            { name: "Strike", range: "Melee", a: "6", skill: "3+", s: "16", ap: "-4", d: "8", abilities: [] }
+          ]
+        },
+        {
+          id: "hades-gatling-cannon",
+          name: "Hades gatling cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Hades gatling cannon",
+              range: "48\"",
+              a: "12",
+              skill: "4+",
+              s: "8",
+              ap: "-2",
+              d: "2",
+              abilities: ["Rapid Fire 6", "Sustained Hits 1"]
+            }
+          ]
+        },
+        {
+          id: "ichor-cannon",
+          name: "Ichor cannon",
+          type: "ranged",
+          profiles: [
+            { name: "Ichor cannon", range: "48\"", a: "2D6", skill: "4+", s: "7", ap: "-2", d: "2", abilities: ["Blast", "Rapid Fire 4"] }
+          ]
+        },
+        {
+          id: "skullhurler",
+          name: "Skullhurler",
+          type: "ranged",
+          profiles: [{ name: "Skullhurler", range: "60\"", a: "2D6", skill: "4+", s: "14", ap: "-3", d: "3", abilities: ["Rapid Fire 3"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6+2",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "idol-of-blessed-blood-khorne-lord-of-skulls-world-eaters",
+          name: "Idol of Blessed Blood",
+          label: "Idol of Blessed Blood",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "At the start of the battle round, while this model is on the battlefield, add a rolled D6 to your Blessings of Khorne.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "super-heavy-war-engine-world-eaters",
+          name: "Super-heavy War Engine",
+          label: "Super-heavy War Engine",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "When this unit ends a Normal, Advance or Fall Back move:\n  - This model can move over non-Titanic models and terrain features 4\" or lower as though they were not there, during its Normal, Advance and Fall Back moves.\n  - The triggering unit is eligible to move even if it is within Engagement Range of enemy units.\n  - The triggering unit cannot end a move within Engagement Range of any enemy unit, during its Normal, Advance and Fall Back moves.\n  - The triggering unit can move over terrain features over 4\" as though they were not there.\nWhen this unit moves through terrain over 4\" tall:\n  - Roll one D6:\n    - On 1: This unit is Battle-shocked.\n    - On 2-6: Nothing happens.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-8 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -4 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "blessings-of-khorne-world-eaters",
+          name: "Blessings of Khorne",
+          label: "Blessings of Khorne",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Khorne Lord of Skulls",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "daemongore-cannon": "Daemongore cannon",
+        "gorestorm-cannon": "Gorestorm cannon",
+        "great-cleaver-of-khorne": "Great cleaver of Khorne",
+        "hades-gatling-cannon": "Hades gatling cannon",
+        "ichor-cannon": "Ichor cannon",
+        skullhurler: "Skullhurler"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Khorne Lord of Skulls",
+            label: "Khorne Lord of Skulls",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["daemongore-cannon", 1]], [["gorestorm-cannon", 1]], [["ichor-cannon", 1]]] },
+              { picks: 1, repeats: false, choices: [[["great-cleaver-of-khorne", 1]]] },
+              { picks: 1, repeats: false, choices: [[["hades-gatling-cannon", 1]], [["skullhurler", 1]]] }
+            ],
+            alternate: [],
+            template: [["gorestorm-cannon", 1], ["great-cleaver-of-khorne", 1], ["hades-gatling-cannon", 1]],
+            bare: 0,
+            caps: [
+              ["daemongore-cannon", 1],
+              ["gorestorm-cannon", 1],
+              ["great-cleaver-of-khorne", 1],
+              ["hades-gatling-cannon", 1],
+              ["ichor-cannon", 1],
+              ["skullhurler", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1], [0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "lord-invocatus",
+      name: "Lord Invocatus",
+      aliases: [],
+      bsdata: ["3b15-b424-2059-71fa"],
+      itemRefs: {
+        "1673-a61f-d5a2-b17c": "bladed-horn",
+        "ce5b-231f-75d2-7b53": "bladed-horn",
+        "c41d-61c0-3e59-01b5": "bolt-pistol",
+        "e702-66b4-58f7-d28a": "bolt-pistol",
+        "9513-0551-c14b-aa72": "cowards-bane"
+      },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Character", "Epic Hero", "Chaos", "Khorne", "Lord Invocatus"],
+      factionKeywords: ["World Eaters"],
+      owned: ["Mounted", "Character", "Epic Hero", "Chaos", "Khorne", "Lord Invocatus", "World Eaters"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 100, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "bloody-stampede-world-eaters",
+        "deep-strike",
+        "fire-riders-world-eaters",
+        "leader",
+        "scouts",
+        "blessings-of-khorne-world-eaters"
+      ],
+      profiles: [{ name: "Lord Invocatus", stats: { M: "10\"", T: "6", SV: "3+", W: "8", LD: "6+", OC: "2", INV: "4+" }, notes: "" }],
+      base: "90 x 52.5mm",
+      weapons: [
+        {
+          id: "bladed-horn",
+          name: "Bladed horn",
+          type: "melee",
+          profiles: [
+            { name: "Bladed horn", range: "Melee", a: "4", skill: "3+", s: "6", ap: "-1", d: "2", abilities: ["Extra Attacks", "Lance"] }
+          ]
+        },
+        {
+          id: "bolt-pistol",
+          name: "Bolt pistol",
+          type: "ranged",
+          profiles: [{ name: "Bolt pistol", range: "12\"", a: "1", skill: "4+", s: "5", ap: "-1", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "cowards-bane",
+          name: "Coward\u2019s Bane",
+          type: "melee",
+          profiles: [
+            { name: "Coward\u2019s Bane", range: "Melee", a: "7", skill: "2+", s: "6", ap: "-2", d: "2", abilities: ["Devastating Wounds"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "bloody-stampede-world-eaters",
+          name: "Bloody Stampede",
+          label: "Bloody Stampede",
+          kind: "unit",
+          wargear: null,
+          phases: ["charge"],
+          text: "When this unit ends a Charge move:\n  - Select one enemy unit that is within Engagement Range of this model:\n    - Roll one D6:\n      - On 1: Nothing happens.\n      - On 2-3: That unit suffers 1 mortal wound.\n      - On 4-5: That unit suffers D3 mortal wounds.\n      - On 6: That unit suffers D3+3 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "fire-riders-world-eaters",
+          name: "Fire Riders",
+          label: "Fire Riders",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "charge"],
+          text: "While this model is leading a unit:\n  - This unit gains the Deep Strike ability.\n  - When this unit ends a Normal, Advance, Fall Back or Charge move, the triggering unit can move over terrain features and models as though they were not there; the triggering unit ignores vertical distances when it moves, during its Normal, Advance, Fall Back and Charge moves.\nWhen this unit ends a Normal, Advance or Fall Back move, while this model is leading a unit, this unit is eligible to move even if it is within Engagement Range of enemy units; this unit cannot end a move within Engagement Range of any enemy unit, during its Normal, Advance and Fall Back moves; this unit automatically passes Desperate Escape tests.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 6\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "blessings-of-khorne-world-eaters",
+          name: "Blessings of Khorne",
+          label: "Blessings of Khorne",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Lord Invocatus",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "bladed-horn": "Bladed horn", "bolt-pistol": "Bolt pistol", "cowards-bane": "Coward\u2019s Bane" },
+      loadout: {
+        rows: [
+          {
+            name: "Lord Invocatus",
+            label: "Lord Invocatus",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["bladed-horn", 1], ["bolt-pistol", 1], ["cowards-bane", 1]]] }],
+            alternate: [],
+            template: [["bladed-horn", 1], ["bolt-pistol", 1], ["cowards-bane", 1]],
+            bare: 0,
+            caps: [["bladed-horn", 1], ["bolt-pistol", 1], ["cowards-bane", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["eightbound", "exalted-eightbound", "khorne-berzerkers"], groups: [] }
+    },
+    {
+      id: "lord-on-juggernaut",
+      name: "Lord on Juggernaut",
+      aliases: [],
+      bsdata: ["ec72-f024-4283-0558"],
+      itemRefs: {
+        "1673-a61f-d5a2-b17c": "bladed-horn",
+        "ce5b-231f-75d2-7b53": "bladed-horn",
+        "4292-1471-4fd6-7dac": "exalted-chainblade",
+        "47e1-9e86-8a80-66e1": "plasma-pistol"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Character", "Chaos", "Khorne", "Lord on Juggernaut"],
+      factionKeywords: ["World Eaters"],
+      owned: ["Mounted", "Character", "Chaos", "Khorne", "Lord on Juggernaut", "World Eaters"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 95, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "aggressive-advance-world-eaters",
+        "crush-all-who-stand-before-us-world-eaters",
+        "leader",
+        "blessings-of-khorne-world-eaters"
+      ],
+      profiles: [{ name: "Lord on Juggernaut", stats: { M: "10\"", T: "6", SV: "3+", W: "7", LD: "6+", OC: "2", INV: "4+" }, notes: "" }],
+      base: "90 x 52.5mm",
+      weapons: [
+        {
+          id: "bladed-horn",
+          name: "Bladed horn",
+          type: "melee",
+          profiles: [
+            { name: "Bladed horn", range: "Melee", a: "4", skill: "3+", s: "6", ap: "-1", d: "2", abilities: ["Extra Attacks", "Lance"] }
+          ]
+        },
+        {
+          id: "exalted-chainblade",
+          name: "Exalted chainblade",
+          type: "melee",
+          profiles: [{ name: "Exalted chainblade", range: "Melee", a: "7", skill: "2+", s: "6", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "plasma-pistol",
+          name: "Plasma pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "12\"", a: "1", skill: "3+", s: "7", ap: "-2", d: "1", abilities: ["Pistol"] },
+            { name: "Supercharge", range: "12\"", a: "1", skill: "3+", s: "8", ap: "-3", d: "2", abilities: ["Hazardous", "Pistol"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "aggressive-advance-world-eaters",
+          name: "Aggressive Advance",
+          label: "Aggressive Advance",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "charge"],
+          text: "While this model is leading a unit:\n  - Set this unit's Move characteristic to 10\".\n  - When this unit ends a Normal, Advance, Fall Back or Charge move, the triggering unit can move over terrain features as though they were not there; the triggering unit ignores vertical distances when it moves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "crush-all-who-stand-before-us-world-eaters",
+          name: "Crush All Who Stand Before Us",
+          label: "Crush All Who Stand Before Us",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "When this unit is selected to fight, until the end of the phase, this unit is eligible to fight from up to 3\" away.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "blessings-of-khorne-world-eaters",
+          name: "Blessings of Khorne",
+          label: "Blessings of Khorne",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "World Eaters Lord on Juggernaut",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "bladed-horn": "Bladed horn", "exalted-chainblade": "Exalted chainblade", "plasma-pistol": "Plasma pistol" },
+      loadout: {
+        rows: [
+          {
+            name: "World Eaters Lord on Juggernaut",
+            label: "World Eaters Lord on Juggernaut",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["bladed-horn", 1], ["exalted-chainblade", 1], ["plasma-pistol", 1]]] }],
+            alternate: [],
+            template: [["bladed-horn", 1], ["exalted-chainblade", 1], ["plasma-pistol", 1]],
+            bare: 0,
+            caps: [["bladed-horn", 1], ["exalted-chainblade", 1], ["plasma-pistol", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["eightbound", "exalted-eightbound", "khorne-berzerkers"], groups: [] }
+    },
+    {
+      id: "master-of-executions",
+      name: "Master of Executions",
+      aliases: [],
+      bsdata: ["1b56-682c-ac33-bc5f"],
+      itemRefs: {
+        "6105-a18c-fcd1-a9da": "axe-of-dismemberment",
+        "c41d-61c0-3e59-01b5": "bolt-pistol",
+        "e702-66b4-58f7-d28a": "bolt-pistol"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Chaos", "Master of Executions", "Khorne"],
+      factionKeywords: ["World Eaters"],
+      owned: ["Infantry", "Character", "Chaos", "Master of Executions", "Khorne", "World Eaters"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 60, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["a-worthy-skull-world-eaters", "forwards-for-blood-world-eaters", "leader", "blessings-of-khorne-world-eaters"],
+      profiles: [{ name: "Master of Executions", stats: { M: "8\"", T: "5", SV: "3+", W: "4", LD: "6+", OC: "1", INV: "-" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "axe-of-dismemberment",
+          name: "Axe of dismemberment",
+          type: "melee",
+          profiles: [
+            {
+              name: "Axe of dismemberment",
+              range: "Melee",
+              a: "5",
+              skill: "2+",
+              s: "7",
+              ap: "-2",
+              d: "2",
+              abilities: ["Devastating Wounds", "Precision"]
+            }
+          ]
+        },
+        {
+          id: "bolt-pistol",
+          name: "Bolt pistol",
+          type: "ranged",
+          profiles: [{ name: "Bolt pistol", range: "12\"", a: "1", skill: "4+", s: "5", ap: "-1", d: "1", abilities: ["Pistol"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "a-worthy-skull-world-eaters",
+          name: "A Worthy Skull",
+          label: "A Worthy Skull",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "While making melee attacks against CHARACTER targets:\n  - You can re-roll Hit rolls for attacks made by this model.\n  - You can re-roll Wound rolls for attacks made by this model.\nEach time this unit destroys an enemy CHARACTER model, you gain 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "forwards-for-blood-world-eaters",
+          name: "Forwards, for Blood!",
+          label: "Forwards, for Blood!",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "While this model is leading a unit:\n  - You can re-roll the Advance roll.\n  - When this unit starts a Surge move, you can use this ability: you can re-roll the Surge roll.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "blessings-of-khorne-world-eaters",
+          name: "Blessings of Khorne",
+          label: "Blessings of Khorne",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Master of Executions",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "axe-of-dismemberment": "Axe of dismemberment", "bolt-pistol": "Bolt pistol" },
+      loadout: {
+        rows: [
+          {
+            name: "Master of Executions",
+            label: "Master of Executions",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["axe-of-dismemberment", 1], ["bolt-pistol", 1]]] }],
+            alternate: [],
+            template: [["axe-of-dismemberment", 1], ["bolt-pistol", 1]],
+            bare: 0,
+            caps: [["axe-of-dismemberment", 1], ["bolt-pistol", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: ["khorne-berzerkers"],
+        groups: [
+          {
+            role: "support",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: null,
+            excludedDetachment: "pactbound-zealots",
+            sharedKeyword: null
+          },
+          {
+            role: "support",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Chaos Undivided"
+          },
+          {
+            role: "support",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Nurgle"
+          },
+          {
+            role: "support",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Khorne"
+          },
+          {
+            role: "support",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Tzeentch"
+          },
+          {
+            role: "support",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Slaanesh"
+          }
+        ]
+      }
+    },
+    {
+      id: "maulerfiend",
+      name: "Maulerfiend",
+      aliases: [],
+      bsdata: ["a619-8a52-be03-3bd5"],
+      itemRefs: {
+        "e3ea-0c3d-1c03-ac0a": "lasher-tendrils",
+        "2c10-cc67-270f-afb9": "magma-cutter",
+        "43f6-5698-23f5-86cb": "magma-cutter",
+        "b6ea-b414-4386-e416": "maulerfiend-fists"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Chaos", "Daemon", "Maulerfiend", "Khorne"],
+      factionKeywords: ["World Eaters"],
+      owned: ["Vehicle", "Walker", "Chaos", "Daemon", "Maulerfiend", "Khorne", "World Eaters"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 140, 1, 2], [1, null, 150, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deadly-demise",
+        "savage-exaltation-world-eaters",
+        "the-scent-of-blood-world-eaters",
+        "damaged",
+        "blessings-of-khorne-world-eaters"
+      ],
+      profiles: [{ name: "Maulerfiend", stats: { M: "12\"", T: "10", SV: "3+", W: "12", LD: "6+", OC: "3", INV: "5+" }, notes: "" }],
+      base: "120 x 92mm",
+      weapons: [
+        {
+          id: "lasher-tendrils",
+          name: "Lasher tendrils",
+          type: "melee",
+          profiles: [
+            { name: "Lasher tendrils", range: "Melee", a: "6", skill: "3+", s: "7", ap: "-1", d: "1", abilities: ["Extra Attacks"] }
+          ]
+        },
+        {
+          id: "magma-cutter",
+          name: "Magma cutter",
+          type: "ranged",
+          profiles: [
+            { name: "Magma cutter", range: "6\"", a: "2", skill: "4+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2", "Rapid Fire 1"] }
+          ]
+        },
+        {
+          id: "maulerfiend-fists",
+          name: "Maulerfiend fists",
+          type: "melee",
+          profiles: [{ name: "Maulerfiend fists", range: "Melee", a: "8", skill: "3+", s: "14", ap: "-2", d: "D6+1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "savage-exaltation-world-eaters",
+          name: "Savage Exaltation",
+          label: "Savage Exaltation",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "While making melee attacks, while the target unit is below its Starting Strength:\n  - Add 1 to this model's Hit rolls.\n  - While the target unit is Below Half-strength, add 1 to this model's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "the-scent-of-blood-world-eaters",
+          name: "The Scent of Blood",
+          label: "The Scent of Blood",
+          kind: "unit",
+          wargear: null,
+          phases: ["charge"],
+          text: "Before a Charge roll is made, during the Charge phase, while this unit is within 9\" of an enemy unit:\n  Choose one of the following (Enemy Weakness Within 9\"):\n    - While an enemy unit within 9\" is below its Starting Strength, add 1 to this unit's Charge rolls.\n    - While an enemy unit within 9\" is Below Half-strength, add 2 to this unit's Charge rolls.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "blessings-of-khorne-world-eaters",
+          name: "Blessings of Khorne",
+          label: "Blessings of Khorne",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Maulerfiend",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "lasher-tendrils": "Lasher tendrils", "magma-cutter": "Magma cutter", "maulerfiend-fists": "Maulerfiend fists" },
+      loadout: {
+        rows: [
+          {
+            name: "Maulerfiend",
+            label: "Maulerfiend",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["lasher-tendrils", 1]], [["magma-cutter", 2]]] },
+              { picks: 1, repeats: false, choices: [[["maulerfiend-fists", 1]]] }
+            ],
+            alternate: [],
+            template: [["lasher-tendrils", 1], ["maulerfiend-fists", 1]],
+            bare: 0,
+            caps: [["lasher-tendrils", 1], ["maulerfiend-fists", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "slaughterbound",
+      name: "Slaughterbound",
+      aliases: [],
+      bsdata: ["71c9-b10b-b55f-483e"],
+      itemRefs: { "a085-ae61-1810-46d0": "lacerator-and-daemonic-claw" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Chaos", "Khorne", "Daemon", "Possessed", "Slaughterbound"],
+      factionKeywords: ["World Eaters"],
+      owned: ["Infantry", "Character", "Chaos", "Khorne", "Daemon", "Possessed", "Slaughterbound", "World Eaters"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 90, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deadly-demise",
+        "leader",
+        "lord-of-the-eightbound-world-eaters",
+        "possessed-lord-world-eaters",
+        "rage-eternal-world-eaters",
+        "blessings-of-khorne-world-eaters"
+      ],
+      profiles: [{ name: "Slaughterbound", stats: { M: "10\"", T: "6", SV: "3+", W: "6", LD: "6+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "50mm",
+      weapons: [
+        {
+          id: "lacerator-and-daemonic-claw",
+          name: "Lacerator and daemonic claw",
+          type: "melee",
+          profiles: [{ name: "Lacerator and daemonic claw", range: "Melee", a: "6", skill: "2+", s: "10", ap: "-2", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "lord-of-the-eightbound-world-eaters",
+          name: "Lord of the Eightbound",
+          label: "Lord of the Eightbound",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement"],
+          text: "When declaring Battle Formations, while this model is attached to a POSSESSED WORLD EATERS unit, for the rest of the battle:\n  - This unit gains the Deep Strike ability.\n  - This unit gains the Scouts 6\" ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "possessed-lord-world-eaters",
+          name: "Possessed Lord",
+          label: "Possessed Lord",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "At the start of the Fight phase, you can use this ability, once per battle per unit, until the end of the phase:\n  - Add 3 to the Attacks characteristic of melee weapons equipped by this model.\n  - Melee weapons equipped by this model gain [DEVASTATING WOUNDS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "rage-eternal-world-eaters",
+          name: "Rage Eternal",
+          label: "Rage Eternal",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "While this model is leading a unit, during your Command phase, you can return 1 destroyed Bodyguard model to this unit, each with its full wounds remaining.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "blessings-of-khorne-world-eaters",
+          name: "Blessings of Khorne",
+          label: "Blessings of Khorne",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Slaughterbound",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "lacerator-and-daemonic-claw": "Lacerator and daemonic claw" },
+      loadout: {
+        rows: [
+          {
+            name: "Slaughterbound",
+            label: "Slaughterbound",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["lacerator-and-daemonic-claw", 1]]] }],
+            alternate: [],
+            template: [],
+            bare: 0,
+            caps: [["lacerator-and-daemonic-claw", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["eightbound", "exalted-eightbound"], groups: [] }
+    }
+  ],
+  detachments: [
+    {
+      id: "berzerker-warband",
+      name: "Berzerker Warband",
+      dp: 2,
+      forceDispositions: ["Purge the Foe"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "relentless-rage-world-eaters",
+          name: "Relentless Rage",
+          phases: ["shooting", "charge", "fight"],
+          text: "Improve the Attacks characteristic of melee weapons equipped by friendly WORLD EATERS units by 1.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "berzerker-glaive-berzerker-warband-world-eaters",
+          name: "Berzerker Glaive",
+          cost: 35,
+          detachmentId: "berzerker-warband",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["World Eaters"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 1 to the Attacks characteristic of melee weapons equipped by this model.\nAdd 1 to the Damage characteristic of melee weapons equipped by this model.\nApplies to: WORLD EATERS units.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "helm-of-brazen-ire-berzerker-warband-world-eaters",
+          name: "Helm of Brazen Ire",
+          cost: 30,
+          detachmentId: "berzerker-warband",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["World Eaters"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When damage is allocated to this model, subtract 1 from the Damage characteristic of that attack.\nApplies to: WORLD EATERS units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "favoured-of-khorne-berzerker-warband-world-eaters",
+          name: "Favoured of Khorne",
+          cost: 20,
+          detachmentId: "berzerker-warband",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["World Eaters"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Before a Blessings of Khorne roll is made, you can use this ability, while this model is on the battlefield, you can re-roll up to 2 Blessings of Khorne rolls.\nApplies to: WORLD EATERS units.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "battle-lust-berzerker-warband-world-eaters",
+          name: "Battle-lust",
+          cost: 20,
+          detachmentId: "berzerker-warband",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["World Eaters"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "You can re-roll the Charge roll.\nWhile the Unbridled Bloodlust option of Blessings of Khorne is active, add 1 to this unit's Charge rolls.\nApplies to: WORLD EATERS units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "blood-offering-berzerker-warband-world-eaters",
+          name: "BLOOD OFFERING",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When this unit is destroyed, if you control one or more objectives, for the rest of the battle, the objective is designated as Remains Under Your Control.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "hack-and-slash-berzerker-warband-world-eaters",
+          name: "HACK AND SLASH",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["World Eaters"],
+          text: "Until the end of the phase, improve the Armour Penetration characteristic of melee weapons equipped by models in this unit by 1.\nApplies to: WORLD EATERS units.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "frenzied-resilience-berzerker-warband-world-eaters",
+          name: "FRENZIED RESILIENCE",
+          cp: 2,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["World Eaters"],
+          text: "When an enemy unit targets this unit, until the end of the phase:\n  - When damage is allocated, subtract 1 from the Damage characteristic of that attack.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "skulls-for-the-skull-throne-berzerker-warband-world-eaters",
+          name: "SKULLS FOR THE SKULL THRONE!",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "During the Fight phase, if one or more enemy units destroyed this turn, until the end of the battle round:\n  - Increase the number that can apply at once of this unit's Blessings of Khorne ability by 1.\n  - This unit resolves the Blessings of Khorne ability now.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "apoplectic-frenzy-berzerker-warband-world-eaters",
+          name: "APOPLECTIC FRENZY",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Berzerkers", "Khorne"],
+          text: "When a friendly BERZERKERS KHORNE unit is selected to make an Advance move, until the end of the turn, that unit is eligible to declare a charge in a turn in which it Advanced.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "berzerkers-wrath-berzerker-warband-world-eaters",
+          name: "BERZERKER\u2019S WRATH",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "During your opponent's Shooting phase, until the end of the phase, this unit can make a Surge move of up to 8\".\nApplies to: KHORNE BERZERKERS units.",
+          generated: true,
+          quality: "provisional"
+        }
+      ]
+    },
+    {
+      id: "brazen-engines",
+      name: "Brazen Engines",
+      dp: 1,
+      forceDispositions: ["Disruption"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "rampaging-terrors-world-eaters",
+          name: "Rampaging Terrors",
+          phases: ["fight"],
+          text: "Friendly DAEMON VEHICLE units gain the Terror of Khorne ability:\n  - At the start of the Fight phase, you can use this ability:\n    - Select one enemy unit that is within Engagement Range of this unit (each unit can be selected for this ability at most once per phase across your army). That unit must take a Battle-shock test, applying -1 to that test.\nYou cannot select this Detachment together with another ONSLAUGHT Detachment.\nApplies to: DAEMON VEHICLE units.",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "talons-of-butchery-upgrade-brazen-engines-world-eaters",
+          name: "Talons of Butchery (Upgrade)",
+          cost: 20,
+          detachmentId: "brazen-engines",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["maulerfiend", ["World Eaters"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Maulerfiend Fists weapons equipped by models in this unit gain [CLEAVE 2].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "murder-forged-entity-upgrade-brazen-engines-world-eaters",
+          name: "Murder-forged Entity (Upgrade)",
+          cost: 15,
+          detachmentId: "brazen-engines",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Vehicle", "World Eaters"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit gains the DAEMON keyword.\nApplies to: WORLD EATERS VEHICLE units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "apoplectic-clarity-brazen-engines-world-eaters",
+          name: "APOPLECTIC CLARITY",
+          cp: 1,
+          type: null,
+          phases: ["shooting", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Daemon", "Vehicle"],
+          text: "When a friendly DAEMON VEHICLE unit is selected to shoot or fight, until the end of the phase:\n  - That unit ignores any modifiers to its Weapon Skill and Ballistic Skill characteristics.\n  - That unit ignores any modifiers to its Hit and Wound rolls.\nApplies to: DAEMON VEHICLE units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "goaded-to-fury-brazen-engines-world-eaters",
+          name: "GOADED TO FURY",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Daemon", "Vehicle"],
+          text: "After an enemy unit shoots, if this unit has the DAEMON and VEHICLE keywords and the triggering unit has selected this unit as a target, this unit can make a Surge move of up to D6\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "trail-of-destruction-brazen-engines-world-eaters",
+          name: "TRAIL OF DESTRUCTION",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Daemon", "Vehicle"],
+          text: "When a friendly DAEMON VEHICLE unit is selected to move, until the end of the phase, that unit gains the MOBILE keyword.\nApplies to: DAEMON VEHICLE units.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "butchers-of-khorne",
+      name: "Butchers of Khorne",
+      dp: 1,
+      forceDispositions: ["Take and Hold"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "adamantine-avalanche-world-eaters",
+          name: "Adamantine Avalanche",
+          phases: ["fight"],
+          text: "At the start of the Fight phase, while a friendly TERMINATOR SQUAD unit is engaged, until the end of the phase, make a new Blessings of Khorne roll and activate one result it allows for friendly TERMINATOR SQUAD units, in addition to any already active.\nApplies to: TERMINATOR SQUAD units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "sanctified-in-slaughter-upgrade-butchers-of-khorne-world-eaters",
+          name: "Sanctified in Slaughter (Upgrade)",
+          cost: 15,
+          detachmentId: "butchers-of-khorne",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Terminator Squad"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 1 to this unit's Objective Control characteristic.\nApplies to: TERMINATOR SQUAD units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "gore-stained-veterans-upgrade-butchers-of-khorne-world-eaters",
+          name: "Gore-stained Veterans (Upgrade)",
+          cost: 20,
+          detachmentId: "butchers-of-khorne",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Terminator Squad"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Improve the Weapon Skill characteristic of melee weapons equipped by models in this unit by 1.\nApplies to: TERMINATOR SQUAD units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "wrath-beyond-reason-butchers-of-khorne-world-eaters",
+          name: "WRATH BEYOND REASON",
+          cp: 2,
+          type: null,
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Terminator Squad"],
+          text: "When an enemy unit targets a friendly TERMINATOR SQUAD unit, against ranged attacks, until the attacking unit finishes resolving its attacks, subtract 1 from the Damage characteristic of the attacking unit's attacks.\nApplies to: TERMINATOR SQUAD units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "focused-ferocity-butchers-of-khorne-world-eaters",
+          name: "FOCUSED FEROCITY",
+          cp: 1,
+          type: null,
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Terminator Squad"],
+          text: "When a friendly TERMINATOR SQUAD unit is selected to fight, until the end of the phase, improve the Attacks characteristic of melee weapons equipped by models in that unit by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "a-trophy-for-the-throne-butchers-of-khorne-world-eaters",
+          name: "A TROPHY FOR THE THRONE",
+          cp: 1,
+          type: null,
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Terminator Squad"],
+          text: "When a friendly TERMINATOR SQUAD unit is selected to fight, while the target is an enemy unit with the MONSTER or VEHICLE keyword, until the end of the phase, add 1 to that unit's Wound rolls.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "cult-of-blood",
+      name: "Cult of Blood",
+      dp: 2,
+      forceDispositions: ["Priority Assets"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "idols-of-khorne-world-eaters",
+          name: "Idols of Khorne",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "At the start of your Command phase, you can use this ability, until the start of your next Command phase:\n  - Select one (each can be chosen once per battle):\n    - Idol of Infinite Rage: While a friendly unit with the GOREMONGERS or JAKHALS keyword is within 6\" of one or more friendly WORLD EATERS MONSTER models (excluding TITANIC models), add 1 to that unit's Hit rolls; add 1 to that unit's Wound rolls; while a friendly unit with the GOREMONGERS or JAKHALS keyword is within 9\" of one or more friendly WORLD EATERS TITANIC models, add 1 to that unit's Hit rolls; add 1 to that unit's Wound rolls.\n    - Idol of Burning Wrath: While a friendly unit with the GOREMONGERS or JAKHALS keyword is within 6\" of one or more friendly WORLD EATERS MONSTER models (excluding TITANIC models), add 1\" to that unit's Move characteristic; add 1 to that unit's Advance rolls; add 1 to that unit's Charge rolls; while a friendly unit with the GOREMONGERS or JAKHALS keyword is within 9\" of one or more friendly WORLD EATERS TITANIC models, add 1\" to that unit's Move characteristic; add 1 to that unit's Advance rolls; add 1 to that unit's Charge rolls.\n    - Idol of Blessed Blood: While a friendly unit with the GOREMONGERS or JAKHALS keyword is within 6\" of one or more friendly WORLD EATERS MONSTER models (excluding TITANIC models), that unit has a 4+ invulnerable save; while a friendly unit with the GOREMONGERS or JAKHALS keyword is within 9\" of one or more friendly WORLD EATERS TITANIC models, that unit has a 4+ invulnerable save.",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "chosen-of-the-blood-god-cult-of-blood-world-eaters",
+          name: "Chosen of the Blood God",
+          cost: 15,
+          detachmentId: "cult-of-blood",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Monster", "World Eaters"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Increase the range of each AURA ability of this model by 3\".\nApplies to: WORLD EATERS MONSTER units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "butcher-lord-cult-of-blood-world-eaters",
+          name: "Butcher Lord",
+          cost: 10,
+          detachmentId: "cult-of-blood",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Infantry", "World Eaters"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: ["goremongers", "jakhals"],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This model gains the Infiltrators ability.\nApplies to: WORLD EATERS INFANTRY units.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "brazen-form-cult-of-blood-world-eaters",
+          name: "Brazen Form",
+          cost: 25,
+          detachmentId: "cult-of-blood",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Monster", "World Eaters"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 1 to this model's Toughness characteristic.\nThis model has Feel No Pain 5+.\nApplies to: WORLD EATERS MONSTER units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "strategic-slaughter-cult-of-blood-world-eaters",
+          name: "Strategic Slaughter",
+          cost: 20,
+          detachmentId: "cult-of-blood",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["World Eaters"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "After deployment, you can use this ability:\n  - Select up to 3 friendly units with the GOREMONGERS or JAKHALS keyword:\n    - For each selected unit:\n      - That unit can be set up on the battlefield.\n      - That unit can be placed into Strategic Reserves, ignoring any limits on units in Strategic Reserves.\nApplies to: WORLD EATERS units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "bloody-vengeance-cult-of-blood-world-eaters",
+          name: "BLOODY VENGEANCE",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["World Eaters"],
+          text: "Each time an enemy unit destroys a unit, for the rest of the battle:\n  - This unit is eligible to be targeted with Stratagems even if it has just been destroyed.\n  - If the target unit has destroyed one or more units this battle, you can re-roll Hit rolls for attacks made by friendly units with the GOREMONGERS or JAKHALS keyword.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "drawn-to-the-slaughter-cult-of-blood-world-eaters",
+          name: "DRAWN TO THE SLAUGHTER",
+          cp: 2,
+          type: "strategic-ploy",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Each time a friendly JAKHALS unit is destroyed, you can use this ability, until the end of the phase, add a new unit identical to that unit to your army in Strategic Reserves.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "in-the-shadow-of-brass-idols-cult-of-blood-world-eaters",
+          name: "IN THE SHADOW OF BRASS IDOLS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When an enemy unit targets this unit, until the end of the phase:\n  - Unless this unit is within 6\" of a friendly MONSTER WORLD EATERS unit or this unit is within 9\" of a friendly TITANIC WORLD EATERS unit, this unit has Feel No Pain 6+.\n  - While this unit is within 6\" of a friendly MONSTER WORLD EATERS unit or while this unit is within 9\" of a friendly TITANIC WORLD EATERS unit, this unit has Feel No Pain 5+.\nApplies to: JAKHALS units.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "bloodthirsty-horde-cult-of-blood-world-eaters",
+          name: "BLOODTHIRSTY HORDE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "During the Fight phase, until the end of the phase, this unit is eligible to fight from up to 3\" away.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "fail-not-the-blood-god-cult-of-blood-world-eaters",
+          name: "FAIL NOT THE BLOOD GOD",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase:\n  - Unless this unit is within 6\" of a friendly MONSTER WORLD EATERS unit or this unit is within 9\" of a friendly TITANIC WORLD EATERS unit, you can re-roll Hit rolls of 1.\n  - While this unit is within 6\" of a friendly MONSTER WORLD EATERS unit or while this unit is within 9\" of a friendly TITANIC WORLD EATERS unit, you can re-roll Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "brazen-idol-cult-of-blood-world-eaters",
+          name: "BRAZEN IDOL",
+          cp: 2,
+          type: "epic-deed",
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Once per battle, during your Command phase, if this unit has the MONSTER or TITANIC keywords, until the start of your next Command phase:\n  Choose one of the following (Idols of Khorne):\n    - The Idol of Infinite Rage option of Idols of Khorne is active for this unit (and no other option is).\n    - The Idol of Burning Wrath option of Idols of Khorne is active for this unit (and no other option is).\n    - The Idol of Blessed Blood option of Idols of Khorne is active for this unit (and no other option is).\nApplies to: WORLD EATERS units.",
+          generated: true,
+          quality: "approx"
+        }
+      ]
+    },
+    {
+      id: "goretrack-onslaught",
+      name: "Goretrack Onslaught",
+      dp: 2,
+      forceDispositions: ["Take and Hold"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "rush-to-the-fray-world-eaters",
+          name: "Rush to the Fray",
+          phases: ["movement", "charge", "fight"],
+          text: "When a friendly WORLD EATERS unit disembarks from a Transport, until the end of the turn:\n  - Add 1 to that unit's Charge rolls.\n  - Melee weapons equipped by that unit gain [LANCE].",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "murderous-onslaught-goretrack-onslaught-world-eaters",
+          name: "Murderous Onslaught",
+          cost: 5,
+          detachmentId: "goretrack-onslaught",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["World Eaters"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "If this unit disembarked from a Transport this turn, until the end of the turn, enemy units cannot target this unit with the Fire Overwatch Stratagem.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "aggressive-deployment-goretrack-onslaught-world-eaters",
+          name: "Aggressive Deployment",
+          cost: 20,
+          detachmentId: "goretrack-onslaught",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["World Eaters"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When declaring Battle Formations, while this model is embarked, if the Transport this unit is embarked within has the DEDICATED TRANSPORT keyword, the Transport this unit is embarked within gains the Scouts 9\" ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "unleash-hell-goretrack-onslaught-world-eaters",
+          name: "Unleash Hell",
+          cost: 10,
+          detachmentId: "goretrack-onslaught",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["World Eaters"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "During your Shooting phase, until the start of your next Command phase:\n  - Select up to one friendly VEHICLE model within 6\" of this model:\n    - After this unit resolves its attacks:\n      - Select one enemy unit (your Suppressed target). Until the start of your next Command phase, while it is your target, subtract 1 from that model's Hit rolls.\nApplies to: WORLD EATERS units.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "infernal-infusion-goretrack-onslaught-world-eaters",
+          name: "Infernal Infusion",
+          cost: 25,
+          detachmentId: "goretrack-onslaught",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["World Eaters"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the start of the Fight phase, you can use this ability, once per battle per model, until the end of the phase, this unit gains the Fights First ability.\nApplies to: WORLD EATERS units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "endless-pursuit-of-violence-goretrack-onslaught-world-eaters",
+          name: "ENDLESS PURSUIT OF VIOLENCE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "At the end of the Fight phase, while the first target is wholly within 6\" of the second target, until the end of the phase, the first target is eligible to embark into the second target.\nApplies to: WORLD EATERS INFANTRY units.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "smash-through-goretrack-onslaught-world-eaters",
+          name: "SMASH THROUGH",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Vehicle", "World Eaters"],
+          text: "When this unit ends a Normal or Advance move, until the end of the phase, this unit can move over terrain features as though they were not there; this unit ignores vertical distances when it moves.\nApplies to: WORLD EATERS VEHICLE units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "aggressive-disembarkation-goretrack-onslaught-world-eaters",
+          name: "AGGRESSIVE DISEMBARKATION",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "During your Movement phase, until the end of the turn:\n  - Select one friendly WORLD EATERS unit that is embarked with this unit. That unit can disembark, ending that move wholly within 6\" of this unit.\nApplies to: WORLD EATERS RHINO units.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "full-throttle-assault-goretrack-onslaught-world-eaters",
+          name: "FULL-THROTTLE ASSAULT",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Rhino", "World Eaters"],
+          text: "When a friendly WORLD EATERS unit disembarks from this Transport, if this unit made a Normal move this phase, until the end of the phase, that unit is eligible to declare a charge even if it disembarked this turn.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "unrelenting-advance-goretrack-onslaught-world-eaters",
+          name: "UNRELENTING ADVANCE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Vehicle", "World Eaters"],
+          text: "After an enemy unit shoots, unless this unit has been targeted with the Fury Unleashed Goretrack Onslaught Stratagem this phase, this unit can make a Normal move of up to 6\".\nApplies to: WORLD EATERS VEHICLE units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "fury-unleashed-goretrack-onslaught-world-eaters",
+          name: "FURY UNLEASHED",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "During your opponent's Shooting phase, until the end of the phase:\n  - Select one friendly KHORNE BERZERKERS unit that is embarked with this unit. That unit can disembark.\n  - This unit can make a Surge move of up to D6+2\".\nApplies to: RHINO units.",
+          generated: true,
+          quality: "approx"
+        }
+      ]
+    },
+    {
+      id: "khorne-daemonkin",
+      name: "Khorne Daemonkin",
+      dp: 2,
+      forceDispositions: ["Reconnaissance"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "blood-tithe-world-eaters",
+          name: "Blood Tithe",
+          phases: ["command", "shooting", "fight"],
+          text: "For the rest of the battle:\n  - Each time an enemy unit is destroyed:\n    - Roll one D6: on a 3+, you gain 1 Blood Tithe point.\n  - At the start of the Command phase:\n    Choose one of the following (Blood Tithe Abilities):\n      - Spend 2 Blood Tithe points; friendly units with the BLOOD LEGIONS or WORLD EATERS keyword have Feel No Pain 5+ against Psychic Attacks and mortal wounds.\n      - Spend 3 Blood Tithe points; melee weapons equipped by friendly BLOOD LEGIONS units gain [LANCE].\n      - Spend 4 Blood Tithe points; friendly BLOOD LEGIONS units have a 4+ invulnerable save.\n      - Spend 5 Blood Tithe points; friendly BLOOD LEGIONS units gain the Blessings of Khorne ability.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      enhancements: [
+        {
+          id: "icon-of-war-khorne-daemonkin-world-eaters",
+          name: "Icon of War",
+          cost: 25,
+          detachmentId: "khorne-daemonkin",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["World Eaters"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While a friendly BLOOD LEGIONS unit is within 6\" of this model, that unit gains the Blessings of Khorne ability; while the Might of Khorne is active, you can re-roll the Battle-shock roll for that unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "blood-forged-armour-khorne-daemonkin-world-eaters",
+          name: "Blood-Forged Armour",
+          cost: 20,
+          detachmentId: "khorne-daemonkin",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["World Eaters"], ["Blood Legions"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Set this model's Save characteristic to 2+.\nBefore this model is removed from play, you gain 1 Blood Tithe point.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "disciple-of-khorne-khorne-daemonkin-world-eaters",
+          name: "Disciple of Khorne",
+          cost: 15,
+          detachmentId: "khorne-daemonkin",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: true,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Lord on Juggernaut"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: ["bloodcrushers", "flesh-hounds"],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This model gains the Deep Strike ability.\nThis model gains the BLOOD LEGIONS keyword, replacing its WORLD EATERS keyword.\nApplies to: LORD ON JUGGERNAUT units.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "blade-of-endless-bloodshed-khorne-daemonkin-world-eaters",
+          name: "Blade of Endless Bloodshed",
+          cost: 30,
+          detachmentId: "khorne-daemonkin",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["World Eaters"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 1 to the Attacks characteristic of melee weapons equipped by this model.\nAdd 1 to the Strength characteristic of melee weapons equipped by this model.\nAdd 1 to the Damage characteristic of melee weapons equipped by this model.\nEach time this unit destroys an enemy unit, while making melee attacks, this unit's Blood Tithe rolls automatically succeed.\nApplies to: WORLD EATERS units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "summoned-by-slaughter-khorne-daemonkin-world-eaters",
+          name: "SUMMONED BY SLAUGHTER",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Bloodletters"],
+          text: "Each time event object is destroyed, once per battle round per army, this unit can be set up on the battlefield wholly within 9\" of that unit more than 6\" away from all enemy models.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "daemonic-fury-khorne-daemonkin-world-eaters",
+          name: "DAEMONIC FURY",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Blood Legions"],
+          text: "At the start of your Fight phase:\n  - Select one friendly WORLD EATERS unit that is within 6\" of this unit:\n    - Until the end of the turn, melee weapons equipped by models in that unit gain [LANCE].\n    - While the Daemonic Rage is active:\n      - Until the end of the phase, melee weapons equipped by models in that unit gain [TWIN LINKED].\nApplies to: Blood Legions units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "a-worthy-skull-khorne-daemonkin-world-eaters",
+          name: "A WORTHY SKULL",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "After a friendly BLOOD LEGIONS or WORLD EATERS unit shoots, you can use this ability, if the triggering unit has destroyed one or more enemy models with the CHARACTER or MONSTER keyword with those attacks:\n  - You gain D3 Blood Tithe points.\n  - Spend one or more Blood Tithe points.\n  - Select one option of Blood Tithe for that unit, in addition to any already active.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "blessing-of-burning-blood-khorne-daemonkin-world-eaters",
+          name: "BLESSING OF BURNING BLOOD",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When an enemy unit targets the second target, until the end of the phase:\n  - The second target has a 5+ invulnerable save.\n  - While the Boon of Blood is active, the second target has a 4+ invulnerable save.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "daemontide-khorne-daemonkin-world-eaters",
+          name: "DAEMONTIDE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "During your Command phase, until the end of the phase:\n  Choose one of the following:\n    - If this unit has the MOUNTED keyword, return 1 destroyed model to friendly units within 6\", each with its full wounds remaining.\n    - If this unit has the BEAST keyword, return D3 destroyed models to friendly units within 6\", each with its full wounds remaining.\n    - If this unit has the INFANTRY keyword, return D6 destroyed models to friendly units within 6\", each with its full wounds remaining.\nApplies to: Blood Legions units.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "murder-call-khorne-daemonkin-world-eaters",
+          name: "MURDER-CALL",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Blood Legions"],
+          text: "At the end of your opponent's Fight phase, this unit can be placed into Strategic Reserves.\nApplies to: Blood Legions units.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "possessed-slaughterband",
+      name: "Possessed Slaughterband",
+      dp: 2,
+      forceDispositions: ["Purge the Foe"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "brazen-fury-world-eaters",
+          name: "Brazen Fury",
+          phases: ["shooting"],
+          text: "After an enemy unit has shot and targeted this unit during your opponent's Shooting phase, you can use this ability, if this unit has the POSSESSED keyword, while the model has lost wounds, until the end of the phase, this unit can make a Surge move of up to D6\".\nApplies to: POSSESSED units.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      enhancements: [
+        {
+          id: "malicious-vigour-possessed-slaughterband-world-eaters",
+          name: "Malicious Vigour",
+          cost: 30,
+          detachmentId: "possessed-slaughterband",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Slaughterbound"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When you use Brazen Fury, this unit's Surge rolls count as 6.\nApplies to: SLAUGHTERBOUND units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "killing-clarity-possessed-slaughterband-world-eaters",
+          name: "Killing Clarity",
+          cost: 15,
+          detachmentId: "possessed-slaughterband",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Daemon", "World Eaters"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Each time this unit destroys an enemy unit, roll one D6: on a 4+, you gain 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "frenzied-focus-possessed-slaughterband-world-eaters",
+          name: "Frenzied Focus",
+          cost: 20,
+          detachmentId: "possessed-slaughterband",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Daemon", "World Eaters"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit scores Critical Hits on Hit rolls of 5+.\nApplies to: WORLD EATERS DAEMON units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "violent-demise-possessed-slaughterband-world-eaters",
+          name: "Violent Demise",
+          cost: 10,
+          detachmentId: "possessed-slaughterband",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Daemon", "World Eaters"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "The threshold of each DEADLY DEMISE ability of this model is 2.\nThis model gains the Deadly Demise D3+1 ability.\nApplies to: WORLD EATERS DAEMON units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "daemonic-resistance-possessed-slaughterband-world-eaters",
+          name: "DAEMONIC RESISTANCE",
+          cp: 2,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Possessed", "World Eaters"],
+          text: "When an enemy unit targets this unit, until the end of the phase, subtract 1 from the attacking unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "daemonic-strength-possessed-slaughterband-world-eaters",
+          name: "DAEMONIC STRENGTH",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Possessed", "World Eaters"],
+          text: "Until the end of the phase:\n  - If this unit has the EIGHTBOUND keyword, while the target does not have the MONSTER or VEHICLE keyword, unless this unit has the EXALTED EIGHTBOUND keyword and the target has the MONSTER or VEHICLE keyword, add 1 to this unit's Damage characteristic.\n  - If this unit has the EXALTED EIGHTBOUND keyword against MONSTER or VEHICLE targets, add 1 to this unit's Damage characteristic.\nApplies to: WORLD EATERS POSSESSED units.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "immortal-fury-possessed-slaughterband-world-eaters",
+          name: "IMMORTAL FURY",
+          cp: 2,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Possessed", "World Eaters"],
+          text: "When an enemy unit targets this unit, until the end of the phase:\n  - When a model in this unit is destroyed, unless the triggering unit has fought this phase, do not remove that model yet; after the attacking unit has finished making its attacks, it can fight; then remove it.\nApplies to: WORLD EATERS POSSESSED units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "rapid-manifestation-possessed-slaughterband-world-eaters",
+          name: "RAPID MANIFESTATION",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Exalted Eightbound"],
+          text: "Until the end of the turn:\n  - This unit can be set up on the battlefield more than 6\" away from all enemy models.\n  - This unit cannot declare a charge.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "warp-stalkers-possessed-slaughterband-world-eaters",
+          name: "WARP STALKERS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["charge", "movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Possessed", "World Eaters"],
+          text: "When this unit ends a Normal, Advance, Fall Back or Charge move, until the end of the phase:\n  - This unit can move over enemy models (excluding MONSTER and VEHICLE models) as though they were not there, during its Normal, Advance, Fall Back and Charge moves.\n  - This model is eligible to move even if it is within Engagement Range of enemy units.\n  - This model cannot end a move within Engagement Range of any enemy unit, during its Normal, Advance and Fall Back moves.\n  - This unit automatically passes Desperate Escape tests.\nApplies to: WORLD EATERS POSSESSED units.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "horrifying-violence-possessed-slaughterband-world-eaters",
+          name: "HORRIFYING VIOLENCE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Possessed", "World Eaters"],
+          text: "For each enemy unit within Engagement Range of this unit: That unit must take a Battle-shock test, applying -1 to that test.\nApplies to: WORLD EATERS POSSESSED units.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "vessels-of-wrath",
+      name: "Vessels of Wrath",
+      dp: 1,
+      forceDispositions: ["Priority Assets"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "wrath-of-khorne-world-eaters",
+          name: "Wrath of Khorne",
+          phases: ["fight"],
+          text: "When a friendly CHARACTER WORLD EATERS unit (excluding EPIC HERO units) is selected to fight, you can use this ability, until the end of the phase:\n  Choose one of the following:\n    - Melee weapons equipped by friendly CHARACTER models in that unit gain [CLEAVE 1].\n    - Improve the Armour Penetration characteristic of melee weapons equipped by friendly CHARACTER models in that unit by 1.\nApplies to: WORLD EATERS CHARACTER units (excluding EPIC HERO units).",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "archslaughterer-vessels-of-wrath-world-eaters",
+          name: "Archslaughterer",
+          cost: 30,
+          detachmentId: "vessels-of-wrath",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["World Eaters"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "You can use this ability: Once per battle per army, during your Command phase, until the start of your next turn, every option of Blessings of Khorne is active for this unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "gateways-to-glory-vessels-of-wrath-world-eaters",
+          name: "Gateways to Glory",
+          cost: 10,
+          detachmentId: "vessels-of-wrath",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Daemon Prince", "World Eaters"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This model gains the MOBILE keyword.\nAdd 1 to this unit's Charge rolls.\nApplies to: WORLD EATERS DAEMON PRINCE units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "scorn-the-witch-vessels-of-wrath-world-eaters",
+          name: "SCORN THE WITCH",
+          cp: 1,
+          type: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Character", "World Eaters"],
+          text: "When damage is allocated to a friendly CHARACTER WORLD EATERS unit (excluding EPIC HERO units), until the end of the phase, this unit has Feel No Pain 4+ against mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "aspire-to-infamy-vessels-of-wrath-world-eaters",
+          name: "ASPIRE TO INFAMY",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Character", "World Eaters"],
+          text: "When a friendly CHARACTER WORLD EATERS unit (excluding EPIC HERO units) is selected to fight, until the end of the phase:\n  - Improve the Attacks characteristic of melee weapons equipped by friendly CHARACTER models in that unit by 1.\n  - Improve the Strength characteristic of melee weapons equipped by friendly CHARACTER models in that unit by 2.\nApplies to: WORLD EATERS CHARACTER units (excluding EPIC HERO units).",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "punish-the-craven-vessels-of-wrath-world-eaters",
+          name: "PUNISH THE CRAVEN",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When an enemy unit is selected to make a Fall Back move during your opponent's Movement phase, you can use this ability, until the end of the phase:\n  - Enemy units must take Desperate Escape tests.\n  - While this unit is Battle-shocked, subtract 1 from enemy units' Desperate Escape rolls.",
+          generated: true,
+          quality: "provisional"
+        }
+      ]
+    }
+  ]
+});

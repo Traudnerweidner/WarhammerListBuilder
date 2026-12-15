@@ -23,8 +23,7 @@ const random = mulberry32(SEED);
 const pick = (list) => list[Math.floor(random() * list.length)];
 const chance = (p) => random() < p;
 
-const indexSource = readFileSync(root + "data/index.js", "utf8");
-const files = [...indexSource.matchAll(/"file":"([^"]+)"/g)].map((match) => match[1]);
+const files = createRuntime(["data/index.js"]).run("FACTION_LIBRARY.index").map((info) => info.file);
 const runtime = createRuntime(["data/index.js", ...files]);
 const R = runtime.ListRules;
 const failures = [];
@@ -246,7 +245,7 @@ for (const info of runtime.run("FACTION_LIBRARY.index")) {
           unitId: entry.unitId,
           modelCount: entry.models,
           isWarlord: state.warlordId === entry.id,
-          keywordOverrides: entry.keywords.slice(),
+          keywordOverrides: R.activeKeywords(R.findUnit(entry.unitId), entry, state.detachments),
           enhancementId: entry.enhancementId,
           leaderBodyguardId: target ? target.unitId : null,
           counts: countsMap(summary.loadouts[index].counts)

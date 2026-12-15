@@ -1,7 +1,7 @@
 {
   "dataset": {
     "name": "@alpaca-software/40kdc-data",
-    "version": "1.5.3",
+    "version": "1.5.5",
     "homepage": "https://40kdc.alpacasoft.dev",
     "edition": "11th",
     "dataslate": "2026-10-14",
@@ -9,40 +9,40 @@
     "label": "Munitorum Field Manual data_version 995 (Codex: Adeptus Custodes; errata to 14 October 2026)"
   },
   "summary": [
-    "adepta-sororitas: 33 units, 8 detachments",
-    "adeptus-astartes: 69 units, 16 detachments",
-    "adeptus-custodes: 24 units, 13 detachments",
-    "adeptus-mechanicus: 34 units, 10 detachments",
-    "aeldari: 57 units, 15 detachments",
-    "agents-of-the-imperium: 29 units, 5 detachments",
-    "astra-militarum: 72 units, 11 detachments",
-    "black-templars: 75 units, 19 detachments",
-    "blood-angels: 83 units, 19 detachments",
-    "chaos-daemons: 53 units, 9 detachments",
-    "chaos-knights: 20 units, 8 detachments",
-    "chaos-space-marines: 54 units, 17 detachments",
-    "dark-angels: 85 units, 19 detachments",
-    "death-guard: 30 units, 9 detachments",
-    "deathwatch: 76 units, 16 detachments",
-    "drukhari: 23 units, 9 detachments",
-    "emperors-children: 18 units, 10 detachments",
-    "genestealer-cults: 24 units, 9 detachments",
-    "grey-knights: 26 units, 9 detachments",
-    "imperial-fists: 71 units, 17 detachments",
-    "imperial-knights: 23 units, 8 detachments",
-    "iron-hands: 71 units, 17 detachments",
-    "leagues-of-votann: 22 units, 10 detachments",
-    "necrons: 52 units, 12 detachments",
-    "orks: 55 units, 15 detachments",
-    "raven-guard: 71 units, 17 detachments",
-    "salamanders: 71 units, 17 detachments",
-    "space-wolves: 88 units, 19 detachments",
-    "tau-empire: 43 units, 7 detachments",
-    "thousand-sons: 28 units, 9 detachments",
-    "tyranids: 52 units, 10 detachments",
-    "ultramarines: 77 units, 17 detachments",
-    "white-scars: 71 units, 17 detachments",
-    "world-eaters: 25 units, 8 detachments"
+    "adepta-sororitas: 33 units, 8 detachments, texts 0 transcribed / 141 generated / 0 missing",
+    "adeptus-astartes: 69 units, 16 detachments, texts 0 transcribed / 219 generated / 0 missing",
+    "adeptus-custodes: 24 units, 13 detachments, texts 0 transcribed / 129 generated / 0 missing",
+    "adeptus-mechanicus: 34 units, 10 detachments, texts 0 transcribed / 158 generated / 8 missing",
+    "aeldari: 57 units, 15 detachments, texts 0 transcribed / 253 generated / 10 missing",
+    "agents-of-the-imperium: 29 units, 5 detachments, texts 0 transcribed / 130 generated / 6 missing",
+    "astra-militarum: 72 units, 11 detachments, texts 0 transcribed / 254 generated / 2 missing",
+    "black-templars: 75 units, 19 detachments, texts 0 transcribed / 251 generated / 0 missing",
+    "blood-angels: 83 units, 19 detachments, texts 0 transcribed / 270 generated / 0 missing",
+    "chaos-daemons: 53 units, 9 detachments, texts 0 transcribed / 207 generated / 6 missing",
+    "chaos-knights: 20 units, 8 detachments, texts 0 transcribed / 110 generated / 0 missing",
+    "chaos-space-marines: 54 units, 17 detachments, texts 0 transcribed / 261 generated / 13 missing",
+    "dark-angels: 85 units, 19 detachments, texts 0 transcribed / 278 generated / 1 missing",
+    "death-guard: 30 units, 9 detachments, texts 0 transcribed / 131 generated / 8 missing",
+    "deathwatch: 76 units, 16 detachments, texts 0 transcribed / 236 generated / 1 missing",
+    "drukhari: 23 units, 9 detachments, texts 0 transcribed / 141 generated / 10 missing",
+    "emperors-children: 18 units, 10 detachments, texts 0 transcribed / 129 generated / 0 missing",
+    "genestealer-cults: 24 units, 9 detachments, texts 0 transcribed / 126 generated / 11 missing",
+    "grey-knights: 26 units, 9 detachments, texts 0 transcribed / 125 generated / 1 missing",
+    "imperial-fists: 71 units, 17 detachments, texts 0 transcribed / 234 generated / 0 missing",
+    "imperial-knights: 23 units, 8 detachments, texts 0 transcribed / 114 generated / 6 missing",
+    "iron-hands: 71 units, 17 detachments, texts 0 transcribed / 235 generated / 0 missing",
+    "leagues-of-votann: 22 units, 10 detachments, texts 0 transcribed / 143 generated / 4 missing",
+    "necrons: 52 units, 12 detachments, texts 0 transcribed / 224 generated / 4 missing",
+    "orks: 55 units, 15 detachments, texts 0 transcribed / 203 generated / 2 missing",
+    "raven-guard: 71 units, 17 detachments, texts 0 transcribed / 234 generated / 0 missing",
+    "salamanders: 71 units, 17 detachments, texts 0 transcribed / 234 generated / 0 missing",
+    "space-wolves: 88 units, 19 detachments, texts 0 transcribed / 289 generated / 0 missing",
+    "tau-empire: 43 units, 7 detachments, texts 0 transcribed / 194 generated / 2 missing",
+    "thousand-sons: 28 units, 9 detachments, texts 0 transcribed / 132 generated / 0 missing",
+    "tyranids: 52 units, 10 detachments, texts 0 transcribed / 173 generated / 5 missing",
+    "ultramarines: 77 units, 17 detachments, texts 0 transcribed / 253 generated / 0 missing",
+    "white-scars: 71 units, 17 detachments, texts 0 transcribed / 234 generated / 0 missing",
+    "world-eaters: 25 units, 8 detachments, texts 0 transcribed / 119 generated / 0 missing"
   ],
   "excluded": [
     "Adeptus Titanicus (adeptus-titanicus): 4 units, 0 detachments",
@@ -52,172 +52,580 @@
     "adepta-sororitas": {
       "notes": [],
       "skipped": [],
-      "missingTexts": []
+      "missingTexts": [],
+      "manual": {
+        "missing": 0,
+        "filled": 0,
+        "unused": 0
+      },
+      "coverage": {
+        "transcribed": 0,
+        "generated": 141,
+        "approx": 12,
+        "provisional": 25,
+        "missing": 0
+      }
     },
     "adeptus-astartes": {
       "notes": [],
       "skipped": [],
-      "missingTexts": []
+      "missingTexts": [],
+      "manual": {
+        "missing": 0,
+        "filled": 0,
+        "unused": 0
+      },
+      "coverage": {
+        "transcribed": 0,
+        "generated": 219,
+        "approx": 0,
+        "provisional": 11,
+        "missing": 0
+      }
     },
     "adeptus-custodes": {
       "notes": [],
       "skipped": [],
-      "missingTexts": []
+      "missingTexts": [],
+      "manual": {
+        "missing": 0,
+        "filled": 0,
+        "unused": 0
+      },
+      "coverage": {
+        "transcribed": 0,
+        "generated": 129,
+        "approx": 1,
+        "provisional": 1,
+        "missing": 0
+      }
     },
     "adeptus-mechanicus": {
       "notes": [],
       "skipped": [],
-      "missingTexts": []
+      "missingTexts": [],
+      "manual": {
+        "missing": 8,
+        "filled": 0,
+        "unused": 0
+      },
+      "coverage": {
+        "transcribed": 0,
+        "generated": 158,
+        "approx": 3,
+        "provisional": 7,
+        "missing": 8
+      }
     },
     "aeldari": {
       "notes": [],
       "skipped": [],
-      "missingTexts": []
+      "missingTexts": [],
+      "manual": {
+        "missing": 10,
+        "filled": 0,
+        "unused": 0
+      },
+      "coverage": {
+        "transcribed": 0,
+        "generated": 253,
+        "approx": 13,
+        "provisional": 24,
+        "missing": 10
+      }
     },
     "agents-of-the-imperium": {
       "notes": [],
       "skipped": [],
-      "missingTexts": []
+      "missingTexts": [],
+      "manual": {
+        "missing": 6,
+        "filled": 0,
+        "unused": 0
+      },
+      "coverage": {
+        "transcribed": 0,
+        "generated": 130,
+        "approx": 14,
+        "provisional": 15,
+        "missing": 6
+      }
     },
     "astra-militarum": {
       "notes": [],
       "skipped": [],
-      "missingTexts": []
+      "missingTexts": [],
+      "manual": {
+        "missing": 2,
+        "filled": 0,
+        "unused": 0
+      },
+      "coverage": {
+        "transcribed": 0,
+        "generated": 254,
+        "approx": 7,
+        "provisional": 24,
+        "missing": 2
+      }
     },
     "black-templars": {
       "notes": [],
       "skipped": [],
-      "missingTexts": []
+      "missingTexts": [],
+      "manual": {
+        "missing": 0,
+        "filled": 0,
+        "unused": 0
+      },
+      "coverage": {
+        "transcribed": 0,
+        "generated": 251,
+        "approx": 0,
+        "provisional": 12,
+        "missing": 0
+      }
     },
     "blood-angels": {
       "notes": [],
       "skipped": [],
-      "missingTexts": []
+      "missingTexts": [],
+      "manual": {
+        "missing": 0,
+        "filled": 0,
+        "unused": 0
+      },
+      "coverage": {
+        "transcribed": 0,
+        "generated": 270,
+        "approx": 1,
+        "provisional": 17,
+        "missing": 0
+      }
     },
     "chaos-daemons": {
       "notes": [],
       "skipped": [],
-      "missingTexts": []
+      "missingTexts": [],
+      "manual": {
+        "missing": 5,
+        "filled": 0,
+        "unused": 0
+      },
+      "coverage": {
+        "transcribed": 0,
+        "generated": 207,
+        "approx": 12,
+        "provisional": 13,
+        "missing": 6
+      }
     },
     "chaos-knights": {
       "notes": [],
       "skipped": [],
-      "missingTexts": []
+      "missingTexts": [],
+      "manual": {
+        "missing": 0,
+        "filled": 0,
+        "unused": 0
+      },
+      "coverage": {
+        "transcribed": 0,
+        "generated": 110,
+        "approx": 5,
+        "provisional": 21,
+        "missing": 0
+      }
     },
     "chaos-space-marines": {
       "notes": [],
       "skipped": [],
-      "missingTexts": []
+      "missingTexts": [],
+      "manual": {
+        "missing": 13,
+        "filled": 0,
+        "unused": 0
+      },
+      "coverage": {
+        "transcribed": 0,
+        "generated": 261,
+        "approx": 19,
+        "provisional": 26,
+        "missing": 13
+      }
     },
     "dark-angels": {
       "notes": [],
       "skipped": [],
-      "missingTexts": []
+      "missingTexts": [],
+      "manual": {
+        "missing": 1,
+        "filled": 0,
+        "unused": 0
+      },
+      "coverage": {
+        "transcribed": 0,
+        "generated": 278,
+        "approx": 0,
+        "provisional": 18,
+        "missing": 1
+      }
     },
     "death-guard": {
       "notes": [],
       "skipped": [],
-      "missingTexts": []
+      "missingTexts": [],
+      "manual": {
+        "missing": 8,
+        "filled": 0,
+        "unused": 0
+      },
+      "coverage": {
+        "transcribed": 0,
+        "generated": 131,
+        "approx": 2,
+        "provisional": 10,
+        "missing": 8
+      }
     },
     "deathwatch": {
       "notes": [],
       "skipped": [],
-      "missingTexts": []
+      "missingTexts": [],
+      "manual": {
+        "missing": 1,
+        "filled": 0,
+        "unused": 0
+      },
+      "coverage": {
+        "transcribed": 0,
+        "generated": 236,
+        "approx": 1,
+        "provisional": 12,
+        "missing": 1
+      }
     },
     "drukhari": {
       "notes": [],
       "skipped": [],
-      "missingTexts": []
+      "missingTexts": [],
+      "manual": {
+        "missing": 10,
+        "filled": 0,
+        "unused": 0
+      },
+      "coverage": {
+        "transcribed": 0,
+        "generated": 141,
+        "approx": 11,
+        "provisional": 10,
+        "missing": 10
+      }
     },
     "emperors-children": {
       "notes": [],
       "skipped": [],
-      "missingTexts": []
+      "missingTexts": [],
+      "manual": {
+        "missing": 0,
+        "filled": 0,
+        "unused": 0
+      },
+      "coverage": {
+        "transcribed": 0,
+        "generated": 129,
+        "approx": 11,
+        "provisional": 16,
+        "missing": 0
+      }
     },
     "genestealer-cults": {
       "notes": [],
       "skipped": [],
-      "missingTexts": []
+      "missingTexts": [],
+      "manual": {
+        "missing": 9,
+        "filled": 0,
+        "unused": 0
+      },
+      "coverage": {
+        "transcribed": 0,
+        "generated": 126,
+        "approx": 8,
+        "provisional": 11,
+        "missing": 11
+      }
     },
     "grey-knights": {
       "notes": [],
       "skipped": [],
-      "missingTexts": []
+      "missingTexts": [],
+      "manual": {
+        "missing": 1,
+        "filled": 0,
+        "unused": 0
+      },
+      "coverage": {
+        "transcribed": 0,
+        "generated": 125,
+        "approx": 1,
+        "provisional": 2,
+        "missing": 1
+      }
     },
     "imperial-fists": {
       "notes": [],
       "skipped": [],
-      "missingTexts": []
+      "missingTexts": [],
+      "manual": {
+        "missing": 0,
+        "filled": 0,
+        "unused": 0
+      },
+      "coverage": {
+        "transcribed": 0,
+        "generated": 234,
+        "approx": 1,
+        "provisional": 12,
+        "missing": 0
+      }
     },
     "imperial-knights": {
       "notes": [],
       "skipped": [],
-      "missingTexts": []
+      "missingTexts": [],
+      "manual": {
+        "missing": 6,
+        "filled": 0,
+        "unused": 0
+      },
+      "coverage": {
+        "transcribed": 0,
+        "generated": 114,
+        "approx": 5,
+        "provisional": 13,
+        "missing": 6
+      }
     },
     "iron-hands": {
       "notes": [],
       "skipped": [],
-      "missingTexts": []
+      "missingTexts": [],
+      "manual": {
+        "missing": 0,
+        "filled": 0,
+        "unused": 0
+      },
+      "coverage": {
+        "transcribed": 0,
+        "generated": 235,
+        "approx": 2,
+        "provisional": 12,
+        "missing": 0
+      }
     },
     "leagues-of-votann": {
       "notes": [],
       "skipped": [],
-      "missingTexts": []
+      "missingTexts": [],
+      "manual": {
+        "missing": 4,
+        "filled": 0,
+        "unused": 0
+      },
+      "coverage": {
+        "transcribed": 0,
+        "generated": 143,
+        "approx": 6,
+        "provisional": 7,
+        "missing": 4
+      }
     },
     "necrons": {
       "notes": [],
       "skipped": [],
-      "missingTexts": []
+      "missingTexts": [],
+      "manual": {
+        "missing": 4,
+        "filled": 0,
+        "unused": 0
+      },
+      "coverage": {
+        "transcribed": 0,
+        "generated": 224,
+        "approx": 13,
+        "provisional": 21,
+        "missing": 4
+      }
     },
     "orks": {
       "notes": [],
       "skipped": [],
-      "missingTexts": []
+      "missingTexts": [],
+      "manual": {
+        "missing": 2,
+        "filled": 0,
+        "unused": 0
+      },
+      "coverage": {
+        "transcribed": 0,
+        "generated": 203,
+        "approx": 1,
+        "provisional": 9,
+        "missing": 2
+      }
     },
     "raven-guard": {
       "notes": [],
       "skipped": [],
-      "missingTexts": []
+      "missingTexts": [],
+      "manual": {
+        "missing": 0,
+        "filled": 0,
+        "unused": 0
+      },
+      "coverage": {
+        "transcribed": 0,
+        "generated": 234,
+        "approx": 0,
+        "provisional": 11,
+        "missing": 0
+      }
     },
     "salamanders": {
       "notes": [],
       "skipped": [],
-      "missingTexts": []
+      "missingTexts": [],
+      "manual": {
+        "missing": 0,
+        "filled": 0,
+        "unused": 0
+      },
+      "coverage": {
+        "transcribed": 0,
+        "generated": 234,
+        "approx": 0,
+        "provisional": 12,
+        "missing": 0
+      }
     },
     "space-wolves": {
       "notes": [],
       "skipped": [],
-      "missingTexts": []
+      "missingTexts": [],
+      "manual": {
+        "missing": 0,
+        "filled": 0,
+        "unused": 0
+      },
+      "coverage": {
+        "transcribed": 0,
+        "generated": 289,
+        "approx": 5,
+        "provisional": 17,
+        "missing": 0
+      }
     },
     "tau-empire": {
       "notes": [],
       "skipped": [],
-      "missingTexts": []
+      "missingTexts": [],
+      "manual": {
+        "missing": 1,
+        "filled": 0,
+        "unused": 0
+      },
+      "coverage": {
+        "transcribed": 0,
+        "generated": 194,
+        "approx": 15,
+        "provisional": 15,
+        "missing": 2
+      }
     },
     "thousand-sons": {
       "notes": [],
       "skipped": [],
-      "missingTexts": []
+      "missingTexts": [],
+      "manual": {
+        "missing": 0,
+        "filled": 0,
+        "unused": 0
+      },
+      "coverage": {
+        "transcribed": 0,
+        "generated": 132,
+        "approx": 19,
+        "provisional": 17,
+        "missing": 0
+      }
     },
     "tyranids": {
       "notes": [],
       "skipped": [],
-      "missingTexts": []
+      "missingTexts": [],
+      "manual": {
+        "missing": 5,
+        "filled": 0,
+        "unused": 0
+      },
+      "coverage": {
+        "transcribed": 0,
+        "generated": 173,
+        "approx": 11,
+        "provisional": 12,
+        "missing": 5
+      }
     },
     "ultramarines": {
       "notes": [],
       "skipped": [],
-      "missingTexts": []
+      "missingTexts": [],
+      "manual": {
+        "missing": 0,
+        "filled": 0,
+        "unused": 0
+      },
+      "coverage": {
+        "transcribed": 0,
+        "generated": 253,
+        "approx": 0,
+        "provisional": 12,
+        "missing": 0
+      }
     },
     "white-scars": {
       "notes": [],
       "skipped": [],
-      "missingTexts": []
+      "missingTexts": [],
+      "manual": {
+        "missing": 0,
+        "filled": 0,
+        "unused": 0
+      },
+      "coverage": {
+        "transcribed": 0,
+        "generated": 234,
+        "approx": 0,
+        "provisional": 11,
+        "missing": 0
+      }
     },
     "world-eaters": {
       "notes": [],
       "skipped": [],
-      "missingTexts": []
+      "missingTexts": [],
+      "manual": {
+        "missing": 0,
+        "filled": 0,
+        "unused": 0
+      },
+      "coverage": {
+        "transcribed": 0,
+        "generated": 119,
+        "approx": 21,
+        "provisional": 17,
+        "missing": 0
+      }
     }
   }
 }

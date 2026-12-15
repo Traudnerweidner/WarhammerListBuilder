@@ -1,1 +1,6213 @@
-FACTION_LIBRARY.register({"id":"adeptus-custodes","name":"Adeptus Custodes","parentId":null,"keywords":["Imperium","Adeptus Custodes"],"alliance":"Imperium","armyRules":[{"id":"aegis-of-the-emperor-adeptus-custodes","name":"Aegis of the Emperor","text":"","sections":[],"phases":[]},{"id":"aquila-commander-adeptus-custodes","name":"Aquila Commander","text":"","sections":[],"phases":[]},{"id":"daughters-of-the-abyss-adeptus-custodes","name":"Daughters of the Abyss","text":"","sections":[],"phases":[]},{"id":"martial-katah-adeptus-custodes","name":"Martial Ka\u2019tah","text":"","sections":[],"phases":[]},{"id":"special-move-types-adeptus-custodes","name":"Special Move Types","text":"","sections":[],"phases":[]}],"keywordLimits":[],"choiceGroups":[],"units":[{"id":"allarus-custodians","name":"Allarus Custodians","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Terminator","Imperium","Allarus Custodians"],"factionKeywords":["Adeptus Custodes"],"owned":["Infantry","Terminator","Imperium","Allarus Custodians","Adeptus Custodes"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[2,null,180,1,2],[3,null,270,1,2],[2,null,210,3,null],[3,null,300,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["vexilla-adeptus-custodes","deep-strike","slayer-of-tyrants-adeptus-custodes","aegis-of-the-emperor-adeptus-custodes","martial-katah-adeptus-custodes"],"profiles":[{"name":"Allarus Custodians","stats":{"M":"7\"","T":"8","SV":"2+","W":"6","LD":"5+","OC":"2","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"balistus-grenade-launcher","name":"Balistus grenade launcher","type":"ranged","profiles":[{"name":"Balistus Grenade Launcher","range":"18\"","a":"3","skill":"2+","s":"5","ap":"-1","d":"1","abilities":["Assault","Blast 1"]}]},{"id":"castellan-axe","name":"Castellan axe","type":"ranged","profiles":[{"name":"Castellan Axe","range":"24\"","a":"2","skill":"2+","s":"5","ap":"-1","d":"2","abilities":["Assault","Rapid Fire 2"]},{"name":"Castellan Axe","range":"Melee","a":"3","skill":"2+","s":"10","ap":"-2","d":"4","abilities":[]}]},{"id":"guardian-spear-allarus-custodians","name":"Guardian spear","type":"melee","profiles":[{"name":"Guardian Spear","range":"Melee","a":"6","skill":"2+","s":"8","ap":"-2","d":"2","abilities":[]},{"name":"Guardian Spear","range":"24\"","a":"2","skill":"2+","s":"5","ap":"-1","d":"2","abilities":["Assault","Rapid Fire 2"]}]}],"abilities":[{"id":"vexilla-adeptus-custodes","name":"Vexilla","label":"Vexilla","kind":"unit","wargear":"vexilla","phases":["command"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"slayer-of-tyrants-adeptus-custodes","name":"Slayer of Tyrants","label":"Slayer of Tyrants","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"aegis-of-the-emperor-adeptus-custodes","name":"Aegis of the Emperor","label":"Aegis of the Emperor","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"martial-katah-adeptus-custodes","name":"Martial Ka\u2019tah","label":"Martial Ka\u2019tah","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Allarus Custodians","min":2,"max":3,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"balistus-grenade-launcher":"Balistus grenade launcher","castellan-axe":"Castellan axe","guardian-spear-allarus-custodians":"Guardian spear","vexilla":"Vexilla"},"loadout":{"rows":[{"name":"Allarus Custodians","label":"Allarus Custodians","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["balistus-grenade-launcher",1],["castellan-axe",1],["vexilla",1]],[["balistus-grenade-launcher",1],["castellan-axe",1]],[["balistus-grenade-launcher",1],["guardian-spear-allarus-custodians",1],["vexilla",1]],[["balistus-grenade-launcher",1],["guardian-spear-allarus-custodians",1]]]}],"alternate":[],"template":[["balistus-grenade-launcher",1],["guardian-spear-allarus-custodians",1]],"bare":0,"caps":[["vexilla",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[{"row":"Allarus Custodians","choices":[{"items":[["castellan-axe",1]],"substitute":false},{"items":[["guardian-spear-allarus-custodians",1]],"substitute":false}]}]},"sizes":[{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]}]],"unit":[]}}]},{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"aquilon-terminators-with-solarite-power-gauntlets","name":"Aquilon Terminators with Solarite Power Gauntlets","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Terminator","Imperium","Aquilon Terminators with Solarite Power Gauntlets"],"factionKeywords":["Adeptus Custodes"],"owned":["Infantry","Terminator","Imperium","Aquilon Terminators with Solarite Power Gauntlets","Adeptus Custodes"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,285,1,2],[3,null,315,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deep-strike","dread-foe-adeptus-custodes","aegis-of-the-emperor-adeptus-custodes","martial-katah-adeptus-custodes"],"profiles":[{"name":"Aquilon Custodians","stats":{"M":"7\"","T":"8","SV":"2+","W":"6","LD":"5+","OC":"2","INV":"4+"},"notes":""}],"base":"50mm","weapons":[{"id":"solerite-power-gauntlet","name":"Solarite Power Gauntlet","type":"melee","profiles":[{"name":"Solarite Power Gauntlet","range":"Melee","a":"5","skill":"2+","s":"10","ap":"-2","d":"3","abilities":[]}]},{"id":"adrathic-combi-destructor","name":"Adrathic Combi-destructor","type":"ranged","profiles":[{"name":"Adrathic Combi-destructor","range":"12\"","a":"2","skill":"2+","s":"5","ap":"-2","d":"3","abilities":[]}]}],"abilities":[{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"dread-foe-adeptus-custodes","name":"Dread Foe","label":"Dread Foe","kind":"unit","wargear":null,"phases":["charge","fight"],"text":""},{"id":"aegis-of-the-emperor-adeptus-custodes","name":"Aegis of the Emperor","label":"Aegis of the Emperor","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"martial-katah-adeptus-custodes","name":"Martial Ka\u2019tah","label":"Martial Ka\u2019tah","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Aquilon Custodians","min":3,"max":3,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"solerite-power-gauntlet":"Solarite Power Gauntlet","adrathic-combi-destructor":"Adrathic Combi-destructor"},"loadout":{"rows":[{"name":"Aquilon Custodians","label":"Aquilon Custodians","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["adrathic-combi-destructor",1],["solerite-power-gauntlet",1]]]}],"alternate":[],"template":[["adrathic-combi-destructor",1],["solerite-power-gauntlet",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"aquilon-terminators-with-solarite-power-talons","name":"Aquilon Terminators with Solarite Power Talons","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Imperium","Infantry","Terminator","Aquilon Terminators with Solarite Power Talons"],"factionKeywords":["Adeptus Custodes"],"owned":["Imperium","Infantry","Terminator","Aquilon Terminators with Solarite Power Talons","Adeptus Custodes"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,275,1,2],[3,null,305,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deep-strike","reap-a-terrible-tally-adeptus-custodes","aegis-of-the-emperor-adeptus-custodes","martial-katah-adeptus-custodes"],"profiles":[{"name":"Aquilon Custodians","stats":{"M":"7\"","T":"8","SV":"2+","W":"6","LD":"5+","OC":"2","INV":"-"},"notes":""}],"base":"50mm","weapons":[{"id":"lastrum-storm-bolter","name":"Lastrum storm bolter","type":"ranged","profiles":[{"name":"Lastrum Storm Bolter","range":"24\"","a":"3","skill":"2+","s":"5","ap":"-1","d":"1","abilities":["Rapid Fire 3"]}]},{"id":"infernus-firepike","name":"Infernus firepike","type":"ranged","profiles":[{"name":"Infernus Firepike","range":"12\"","a":"3","skill":"N/A","s":"5","ap":"-1","d":"1","abilities":["Blast 2","Torrent"]}]},{"id":"solerite-power-talon","name":"Solarite Power Talon","type":"melee","profiles":[{"name":"Solarite Power Talon","range":"Melee","a":"6","skill":"2+","s":"6","ap":"-2","d":"1","abilities":["Sustained Hits 2"]}]}],"abilities":[{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"reap-a-terrible-tally-adeptus-custodes","name":"Reap a Terrible Tally","label":"Reap a Terrible Tally","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"aegis-of-the-emperor-adeptus-custodes","name":"Aegis of the Emperor","label":"Aegis of the Emperor","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"martial-katah-adeptus-custodes","name":"Martial Ka\u2019tah","label":"Martial Ka\u2019tah","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Aquilon Custodians","min":3,"max":3,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"lastrum-storm-bolter":"Lastrum storm bolter","infernus-firepike":"Infernus firepike","solerite-power-talon":"Solarite Power Talon"},"loadout":{"rows":[{"name":"Aquilon Custodians","label":"Aquilon Custodians","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["infernus-firepike",1],["solerite-power-talon",1]],[["lastrum-storm-bolter",1],["solerite-power-talon",1]]]}],"alternate":[],"template":[["lastrum-storm-bolter",1],["solerite-power-talon",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[{"row":"Aquilon Custodians","choices":[{"items":[["infernus-firepike",1]],"substitute":false},{"items":[["lastrum-storm-bolter",1]],"substitute":false}]}]},"sizes":[{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"ares-gunship","name":"Ares Gunship","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Aircraft","Fly","Imperium","Ares Gunship"],"factionKeywords":["Adeptus Custodes"],"owned":["Vehicle","Aircraft","Fly","Imperium","Ares Gunship","Adeptus Custodes"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,580,1,1],[1,null,610,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","infernus-firebombs-adeptus-custodes","damaged","aegis-of-the-emperor-adeptus-custodes"],"profiles":[{"name":"Ares Gunship","stats":{"M":"-","T":"12","SV":"2+","W":"22","LD":"6+","OC":"-","INV":"5+"},"notes":""}],"base":"160mm","weapons":[{"id":"arachnus-heavy-blaze-cannon","name":"Arachnus heavy blaze cannon","type":"ranged","profiles":[{"name":"Arachnus Heavy Blaze Cannon","range":"36\"","a":"4","skill":"2+","s":"12","ap":"-3","d":"D3+3","abilities":[]}]},{"id":"arachnus-magna-blaze-cannon","name":"Arachnus magna-blaze cannon","type":"ranged","profiles":[{"name":"Arachnus Magna-blaze Cannon","range":"48\"","a":"3","skill":"2+","s":"18","ap":"-3","d":"D6+6","abilities":[]}]},{"id":"armoured-hull-ares-gunship","name":"Armoured hull","type":"melee","profiles":[{"name":"Armoured hull","range":"Melee","a":"9","skill":"4+","s":"9","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"infernus-firebombs-adeptus-custodes","name":"Infernus Firebombs","label":"Infernus Firebombs","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-7 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"aegis-of-the-emperor-adeptus-custodes","name":"Aegis of the Emperor","label":"Aegis of the Emperor","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Ares Gunship","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"arachnus-heavy-blaze-cannon":"Arachnus heavy blaze cannon","arachnus-magna-blaze-cannon":"Arachnus magna-blaze cannon","armoured-hull-ares-gunship":"Armoured hull"},"loadout":{"rows":[{"name":"Ares Gunship","label":"Ares Gunship","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["arachnus-heavy-blaze-cannon",2],["arachnus-magna-blaze-cannon",1],["armoured-hull-ares-gunship",1]]]}],"alternate":[],"template":[["arachnus-heavy-blaze-cannon",2],["arachnus-magna-blaze-cannon",1],["armoured-hull-ares-gunship",1]],"bare":0,"caps":[["arachnus-magna-blaze-cannon",1],["armoured-hull-ares-gunship",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"blade-champion","name":"Blade Champion","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Imperium","Blade Champion"],"factionKeywords":["Adeptus Custodes"],"owned":["Infantry","Character","Imperium","Blade Champion","Adeptus Custodes"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,175,1,2],[1,null,195,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deep-strike","leader","swift-onslaught-adeptus-custodes","sword-of-the-throne-adeptus-custodes","aegis-of-the-emperor-adeptus-custodes","martial-katah-adeptus-custodes"],"profiles":[{"name":"Blade Champion","stats":{"M":"8\"","T":"7","SV":"2+","W":"7","LD":"5+","OC":"2","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"vaultswords-blade-champion","name":"Vaultswords","type":"melee","profiles":[{"name":"Behemor","range":"Melee","a":"5","skill":"2+","s":"10","ap":"-3","d":"3","abilities":["Devastating Wounds"]},{"name":"Hurricanis","range":"Melee","a":"10","skill":"2+","s":"6","ap":"-2","d":"1","abilities":["Cleave 1","Sustained Hits 1"]},{"name":"Victus","range":"Melee","a":"8","skill":"2+","s":"8","ap":"-3","d":"2","abilities":["Precision"]}]}],"abilities":[{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"swift-onslaught-adeptus-custodes","name":"Swift Onslaught","label":"Swift Onslaught","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"sword-of-the-throne-adeptus-custodes","name":"Sword of the Throne","label":"Sword of the Throne","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"aegis-of-the-emperor-adeptus-custodes","name":"Aegis of the Emperor","label":"Aegis of the Emperor","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"martial-katah-adeptus-custodes","name":"Martial Ka\u2019tah","label":"Martial Ka\u2019tah","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Blade Champion","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"vaultswords-blade-champion":"Vaultswords"},"loadout":{"rows":[{"name":"Blade Champion","label":"Blade Champion","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["vaultswords-blade-champion",1]]]}],"alternate":[],"template":[["vaultswords-blade-champion",1]],"bare":0,"caps":[["vaultswords-blade-champion",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["custodian-guard-sodality","custodian-wardens","sentinel-guard-sodality"],"groups":[]}},{"id":"caladius-annihilator-grav-tank","name":"Caladius Annihilator Grav\u2011Tank","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Caladius","Fly","Grav-assault","Imperium","Vehicle","Frame","Caladius Annihilator Grav-Tank"],"factionKeywords":["Adeptus Custodes"],"owned":["Caladius","Fly","Grav-assault","Imperium","Vehicle","Frame","Caladius Annihilator Grav-Tank","Adeptus Custodes","Caladius Annihilator Grav\u2011Tank"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,250,1,2],[1,null,280,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["advanced-firepower-adeptus-custodes","damaged","deadly-demise","deep-strike","aegis-of-the-emperor-adeptus-custodes"],"profiles":[{"name":"Caladius Annihilator Grav Tank","stats":{"M":"10\"","T":"11","SV":"2+","W":"14","LD":"5+","OC":"4","INV":"-"},"notes":""}],"base":"150 x 95mm","weapons":[{"id":"twin-lastrum-bolt-cannon","name":"Twin lastrum bolt cannon","type":"ranged","profiles":[{"name":"Twin Lastrum Bolt Cannon","range":"36\"","a":"3","skill":"2+","s":"6","ap":"-2","d":"2","abilities":["Sustained Hits 1","Twin-linked"]}]},{"id":"twin-neutronium-cascade-projectors","name":"Twin Neutronium Cascade Projectors","type":"ranged","profiles":[{"name":"Twin Neutronium Cascade Projectors","range":"12\"","a":"3","skill":"N/A","s":"7","ap":"-2","d":"1","abilities":["Blast 1","Torrent","Twin-linked"]}]},{"id":"arachnus-blaze-carronade","name":"Arachnus Blaze Carronade","type":"ranged","profiles":[{"name":"Arachnus Blaze Carronade","range":"48\"","a":"4","skill":"2+","s":"12","ap":"-3","d":"D6+2","abilities":["Lethal Hits (vs Monster / Vehicle)"]}]},{"id":"armoured-hull","name":"Armoured hull","type":"melee","profiles":[{"name":"Armoured hull","range":"Melee","a":"4","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"advanced-firepower-adeptus-custodes","name":"Advanced Firepower","label":"Advanced Firepower","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-5 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"aegis-of-the-emperor-adeptus-custodes","name":"Aegis of the Emperor","label":"Aegis of the Emperor","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Caladius Annihilator Grav Tank","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"twin-lastrum-bolt-cannon":"Twin lastrum bolt cannon","twin-neutronium-cascade-projectors":"Twin Neutronium Cascade Projectors","arachnus-blaze-carronade":"Arachnus Blaze Carronade","armoured-hull":"Armoured hull"},"loadout":{"rows":[{"name":"Caladius Annihilator Grav Tank","label":"Caladius Annihilator Grav Tank","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["arachnus-blaze-carronade",1],["armoured-hull",1],["twin-lastrum-bolt-cannon",1]],[["arachnus-blaze-carronade",1],["armoured-hull",1],["twin-neutronium-cascade-projectors",1]]]}],"alternate":[],"template":[["arachnus-blaze-carronade",1],["armoured-hull",1],["twin-lastrum-bolt-cannon",1]],"bare":0,"caps":[["arachnus-blaze-carronade",1],["armoured-hull",1],["twin-lastrum-bolt-cannon",1],["twin-neutronium-cascade-projectors",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"caladius-grav-tank","name":"Caladius Grav-tank","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Fly","Imperium","Caladius","Frame","Grav-assault","Caladius Grav-Tank"],"factionKeywords":["Adeptus Custodes"],"owned":["Vehicle","Fly","Imperium","Caladius","Frame","Grav-assault","Caladius Grav-Tank","Adeptus Custodes","Caladius Grav-tank"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,230,1,2],[1,null,260,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","damaged","deep-strike","destructor-optics-adeptus-custodes","aegis-of-the-emperor-adeptus-custodes"],"profiles":[{"name":"Caladius Grav-tank","stats":{"M":"10\"","T":"11","SV":"2+","W":"14","LD":"5+","OC":"4","INV":"5+"},"notes":""}],"base":"150 x 95mm","weapons":[{"id":"armoured-hull","name":"Armoured hull","type":"melee","profiles":[{"name":"Armoured hull","range":"Melee","a":"4","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"twin-lastrum-bolt-cannon","name":"Twin lastrum bolt cannon","type":"ranged","profiles":[{"name":"Twin Lastrum Bolt Cannon","range":"36\"","a":"3","skill":"2+","s":"6","ap":"-2","d":"2","abilities":["Sustained Hits 1","Twin-linked"]}]},{"id":"twin-neutronium-cascade-projectors","name":"Twin Neutronium Cascade Projectors","type":"ranged","profiles":[{"name":"Twin Neutronium Cascade Projectors","range":"12\"","a":"3","skill":"N/A","s":"7","ap":"-2","d":"1","abilities":["Blast 1","Torrent","Twin-linked"]}]},{"id":"iliastus-accelerator-cannon","name":"Iliastus Accelerator Cannon","type":"ranged","profiles":[{"name":"Iliastus Accelerator Cannon","range":"48\"","a":"4","skill":"2+","s":"10","ap":"-1","d":"3","abilities":["Rapid Fire 4","Sustained Hits 1 (not vs Monster / Vehicle)"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-5 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"destructor-optics-adeptus-custodes","name":"Destructor Optics","label":"Destructor Optics","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"aegis-of-the-emperor-adeptus-custodes","name":"Aegis of the Emperor","label":"Aegis of the Emperor","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Caladius Grav-Tank","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-hull":"Armoured hull","twin-lastrum-bolt-cannon":"Twin lastrum bolt cannon","twin-neutronium-cascade-projectors":"Twin Neutronium Cascade Projectors","iliastus-accelerator-cannon":"Iliastus Accelerator Cannon"},"loadout":{"rows":[{"name":"Caladius Grav-Tank","label":"Caladius Grav-Tank","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-hull",1],["iliastus-accelerator-cannon",1],["twin-lastrum-bolt-cannon",1]],[["armoured-hull",1],["iliastus-accelerator-cannon",1],["twin-neutronium-cascade-projectors",1]]]}],"alternate":[],"template":[["armoured-hull",1],["iliastus-accelerator-cannon",1],["twin-lastrum-bolt-cannon",1]],"bare":0,"caps":[["armoured-hull",1],["iliastus-accelerator-cannon",1],["twin-lastrum-bolt-cannon",1],["twin-neutronium-cascade-projectors",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"contemptor-achillus-dreadnought","name":"Contemptor-Achillus Dreadnought","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Imperium","Dreadnought","Contemptor-Achillus Dreadnought"],"factionKeywords":["Adeptus Custodes"],"owned":["Vehicle","Walker","Imperium","Dreadnought","Contemptor-Achillus Dreadnought","Adeptus Custodes"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,230,1,2],[1,null,260,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","damaged","unyielding-ancient-adeptus-custodes","aegis-of-the-emperor-adeptus-custodes","martial-katah-adeptus-custodes"],"profiles":[{"name":"Contemptor-Achillus Dreadnought","stats":{"M":"9\"","T":"10","SV":"2+","W":"12","LD":"5+","OC":"3","INV":"5+"},"notes":""}],"base":"60mm","weapons":[{"id":"lastrum-storm-bolter","name":"Lastrum storm bolter","type":"ranged","profiles":[{"name":"Lastrum Storm Bolter","range":"24\"","a":"3","skill":"2+","s":"5","ap":"-1","d":"1","abilities":["Rapid Fire 3"]}]},{"id":"dreadspear","name":"Dreadspear","type":"ranged","profiles":[{"name":"Dreadspear","range":"18\"","a":"2","skill":"2+","s":"10","ap":"-3","d":"D3+2","abilities":[]},{"name":"Dreadspear","range":"Melee","a":"5","skill":"2+","s":"12","ap":"-3","d":"D3+3","abilities":["Lance"]}]},{"id":"adrathic-combi-destructor","name":"Adrathic Combi-destructor","type":"ranged","profiles":[{"name":"Adrathic Combi-destructor","range":"12\"","a":"2","skill":"2+","s":"5","ap":"-2","d":"3","abilities":[]}]},{"id":"twin-infernus-incinerator","name":"Twin Infernus Incinerator","type":"ranged","profiles":[{"name":"Twin Infernus Incinerator","range":"12\"","a":"3","skill":"N/A","s":"6","ap":"-1","d":"1","abilities":["Blast 2","Torrent","Twin-linked"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"unyielding-ancient-adeptus-custodes","name":"Unyielding Ancient","label":"Unyielding Ancient","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"aegis-of-the-emperor-adeptus-custodes","name":"Aegis of the Emperor","label":"Aegis of the Emperor","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"martial-katah-adeptus-custodes","name":"Martial Ka\u2019tah","label":"Martial Ka\u2019tah","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Contemptor-Achillus Dreadnought","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"lastrum-storm-bolter":"Lastrum storm bolter","dreadspear":"Dreadspear","adrathic-combi-destructor":"Adrathic Combi-destructor","twin-infernus-incinerator":"Twin Infernus Incinerator"},"loadout":{"rows":[{"name":"Contemptor-Achillus Dreadnought","label":"Contemptor-Achillus Dreadnought","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["adrathic-combi-destructor",2],["dreadspear",1]],[["dreadspear",1],["lastrum-storm-bolter",2]],[["dreadspear",1],["twin-infernus-incinerator",2]]]}],"alternate":[],"template":[["dreadspear",1],["lastrum-storm-bolter",2]],"bare":0,"caps":[["dreadspear",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"contemptor-galatus-dreadnought","name":"Contemptor-Galatus Dreadnought","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Imperium","Dreadnought","Contemptor-Galatus Dreadnought"],"factionKeywords":["Adeptus Custodes"],"owned":["Vehicle","Walker","Imperium","Dreadnought","Contemptor-Galatus Dreadnought","Adeptus Custodes"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,220,1,2],[1,null,250,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","damaged","unyielding-ancient-adeptus-custodes","aegis-of-the-emperor-adeptus-custodes","martial-katah-adeptus-custodes"],"profiles":[{"name":"Contemptor-Galatus Dreadnought","stats":{"M":"9\"","T":"10","SV":"2+","W":"12","LD":"5+","OC":"3","INV":"4+"},"notes":""}],"base":"60mm","weapons":[{"id":"warblade","name":"Warblade","type":"ranged","profiles":[{"name":"Warblade","range":"12\"","a":"4","skill":"N/A","s":"6","ap":"-1","d":"2","abilities":["Blast 2","Torrent","Twin-linked"]},{"name":"Warblade","range":"Melee","a":"8","skill":"2+","s":"10","ap":"-2","d":"3","abilities":["Cleave 1","Sustained Hits 1 (not vs Monster / Vehicle)"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"unyielding-ancient-adeptus-custodes","name":"Unyielding Ancient","label":"Unyielding Ancient","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"aegis-of-the-emperor-adeptus-custodes","name":"Aegis of the Emperor","label":"Aegis of the Emperor","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"martial-katah-adeptus-custodes","name":"Martial Ka\u2019tah","label":"Martial Ka\u2019tah","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Contemptor-Galatus Dreadnought","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"warblade":"Warblade"},"loadout":{"rows":[{"name":"Contemptor-Galatus Dreadnought","label":"Contemptor-Galatus Dreadnought","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["warblade",1]]]}],"alternate":[],"template":[["warblade",1]],"bare":0,"caps":[["warblade",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"coronus-grav-carrier","name":"Coronus Grav-carrier","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Transport","Fly","Imperium","Frame","Grav-assault","Coronus Grav-Carrier"],"factionKeywords":["Adeptus Custodes"],"owned":["Vehicle","Transport","Fly","Imperium","Frame","Grav-assault","Coronus Grav-Carrier","Adeptus Custodes","Coronus Grav-carrier"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,225,1,2],[1,null,245,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","damaged","assault-vehicle-adeptus-custodes","deep-strike","repulsor-suspensor-technology-adeptus-custodes","aegis-of-the-emperor-adeptus-custodes"],"profiles":[{"name":"Coronus Grav-carrier","stats":{"M":"12\"","T":"12","SV":"2+","W":"16","LD":"5+","OC":"5","INV":"5+"},"notes":""}],"base":"150 x 95mm","weapons":[{"id":"armoured-hull-coronus-grav-carrier","name":"Armoured hull","type":"melee","profiles":[{"name":"Armoured hull","range":"Melee","a":"6","skill":"4+","s":"8","ap":"0","d":"1","abilities":[]}]},{"id":"twin-arachnus-blaze-cannon","name":"Twin arachnus blaze cannon","type":"ranged","profiles":[{"name":"Twin Arachnus Blaze Cannon","range":"24\"","a":"2","skill":"2+","s":"10","ap":"-3","d":"D3+2","abilities":["Twin-linked"]}]},{"id":"twin-lastrum-bolt-cannon","name":"Twin lastrum bolt cannon","type":"ranged","profiles":[{"name":"Twin Lastrum Bolt Cannon","range":"36\"","a":"3","skill":"2+","s":"6","ap":"-2","d":"2","abilities":["Sustained Hits 1","Twin-linked"]}]},{"id":"twin-neutronium-cascade-projectors","name":"Twin Neutronium Cascade Projectors","type":"ranged","profiles":[{"name":"Twin Neutronium Cascade Projectors","range":"12\"","a":"3","skill":"N/A","s":"7","ap":"-2","d":"1","abilities":["Blast 1","Torrent","Twin-linked"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-6 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"assault-vehicle-adeptus-custodes","name":"Assault Vehicle","label":"Assault Vehicle","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"repulsor-suspensor-technology-adeptus-custodes","name":"Repulsor Suspensor Technology (Once per phase, per unit)","label":"Repulsor Suspensor Technology (Once per phase, per unit)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"aegis-of-the-emperor-adeptus-custodes","name":"Aegis of the Emperor","label":"Aegis of the Emperor","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":{"capacity":8,"excluded":[]},"rows":[{"name":"Coronus Grav-Carrier","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-hull-coronus-grav-carrier":"Armoured hull","twin-arachnus-blaze-cannon":"Twin arachnus blaze cannon","twin-lastrum-bolt-cannon":"Twin lastrum bolt cannon","twin-neutronium-cascade-projectors":"Twin Neutronium Cascade Projectors"},"loadout":{"rows":[{"name":"Coronus Grav-Carrier","label":"Coronus Grav-Carrier","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-hull-coronus-grav-carrier",1],["twin-arachnus-blaze-cannon",1],["twin-lastrum-bolt-cannon",1]],[["armoured-hull-coronus-grav-carrier",1],["twin-arachnus-blaze-cannon",1],["twin-neutronium-cascade-projectors",1]]]}],"alternate":[],"template":[["armoured-hull-coronus-grav-carrier",1],["twin-arachnus-blaze-cannon",1],["twin-lastrum-bolt-cannon",1]],"bare":0,"caps":[["armoured-hull-coronus-grav-carrier",1],["twin-arachnus-blaze-cannon",1],["twin-lastrum-bolt-cannon",1],["twin-neutronium-cascade-projectors",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"custodian-guard-sodality","name":"Custodian Guard Sodality","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Battleline","Imperium","Trusted Sentinel","Custodian Guard Sodality"],"factionKeywords":["Adeptus Custodes"],"owned":["Infantry","Battleline","Imperium","Trusted Sentinel","Custodian Guard Sodality","Adeptus Custodes"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,240,1,3],[3,null,270,4,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deep-strike","vexilla-adeptus-custodes","impenetrable-defence-adeptus-custodes","aegis-of-the-emperor-adeptus-custodes","martial-katah-adeptus-custodes"],"profiles":[{"name":"Custodian Guard","stats":{"M":"8\"","T":"7","SV":"2+","W":"5","LD":"5+","OC":"3","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"guardian-spear-custodian-guard-sodality","name":"Guardian spear","type":"melee","profiles":[{"name":"Guardian Spear","range":"Melee","a":"6","skill":"2+","s":"8","ap":"-2","d":"2","abilities":[]},{"name":"Guardian Spear","range":"24\"","a":"2","skill":"2+","s":"5","ap":"-1","d":"2","abilities":["Assault","Rapid Fire 2"]}]}],"abilities":[{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"vexilla-adeptus-custodes","name":"Vexilla","label":"Vexilla","kind":"unit","wargear":"vexilla","phases":["command"],"text":""},{"id":"impenetrable-defence-adeptus-custodes","name":"Impenetrable Defence","label":"Impenetrable Defence","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"aegis-of-the-emperor-adeptus-custodes","name":"Aegis of the Emperor","label":"Aegis of the Emperor","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"martial-katah-adeptus-custodes","name":"Martial Ka\u2019tah","label":"Martial Ka\u2019tah","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Custodian Guard","min":3,"max":3,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"guardian-spear-custodian-guard-sodality":"Guardian spear","vexilla":"Vexilla"},"loadout":{"rows":[{"name":"Custodian Guard","label":"Custodian Guard","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["vexilla",1]]]},{"picks":1,"repeats":false,"choices":[[["guardian-spear-custodian-guard-sodality",1]]]}],"alternate":[],"template":[["guardian-spear-custodian-guard-sodality",1]],"bare":0,"caps":[["vexilla",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Custodian Guard","points":[[3,1,null]],"choices":[[["vexilla",1]]]}],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"custodian-wardens","name":"Custodian Wardens","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Imperium","Custodian Wardens","Trusted Sentinel"],"factionKeywords":["Adeptus Custodes"],"owned":["Infantry","Imperium","Custodian Wardens","Trusted Sentinel","Adeptus Custodes"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[2,null,200,1,1],[3,null,295,1,1],[2,null,230,2,null],[3,null,325,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["living-fortress-adeptus-custodes","deep-strike","vexilla-adeptus-custodes","aegis-of-the-emperor-adeptus-custodes","martial-katah-adeptus-custodes"],"profiles":[{"name":"Custodian Wardens","stats":{"M":"8\"","T":"7","SV":"2+","W":"6","LD":"5+","OC":"2","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"castellan-axe","name":"Castellan axe","type":"ranged","profiles":[{"name":"Castellan Axe","range":"24\"","a":"2","skill":"2+","s":"5","ap":"-1","d":"2","abilities":["Assault","Rapid Fire 2"]},{"name":"Castellan Axe","range":"Melee","a":"3","skill":"2+","s":"10","ap":"-2","d":"4","abilities":[]}]},{"id":"guardian-spear-custodian-wardens","name":"Guardian spear","type":"melee","profiles":[{"name":"Guardian Spear","range":"Melee","a":"6","skill":"2+","s":"8","ap":"-2","d":"2","abilities":[]},{"name":"Guardian Spear","range":"24\"","a":"2","skill":"2+","s":"5","ap":"-1","d":"2","abilities":["Assault","Rapid Fire 2"]}]}],"abilities":[{"id":"living-fortress-adeptus-custodes","name":"Living Fortress","label":"Living Fortress","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"vexilla-adeptus-custodes","name":"Vexilla","label":"Vexilla","kind":"unit","wargear":"vexilla","phases":["command"],"text":""},{"id":"aegis-of-the-emperor-adeptus-custodes","name":"Aegis of the Emperor","label":"Aegis of the Emperor","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"martial-katah-adeptus-custodes","name":"Martial Ka\u2019tah","label":"Martial Ka\u2019tah","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Custodian Wardens","min":2,"max":3,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"castellan-axe":"Castellan axe","guardian-spear-custodian-wardens":"Guardian spear","vexilla":"Vexilla"},"loadout":{"rows":[{"name":"Custodian Wardens","label":"Custodian Wardens","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["vexilla",1]]]},{"picks":1,"repeats":false,"choices":[[["castellan-axe",1]],[["guardian-spear-custodian-wardens",1]]]}],"alternate":[],"template":[["guardian-spear-custodian-wardens",1]],"bare":0,"caps":[["vexilla",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[{"row":"Custodian Wardens","choices":[{"items":[["castellan-axe",1]],"substitute":false},{"items":[["guardian-spear-custodian-wardens",1]],"substitute":false}]}]},"sizes":[{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]}]],"unit":[]}}]},{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"gyrfalcon-jetbike-sodality","name":"Gyrfalcon Jetbike Sodality","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Fly","Imperium","Gyrfalcon Jetbike Sodality"],"factionKeywords":["Adeptus Custodes"],"owned":["Mounted","Fly","Imperium","Gyrfalcon Jetbike Sodality","Adeptus Custodes"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[2,null,260,1,1],[2,null,280,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["death-blow-adeptus-custodes","deep-strike","aegis-of-the-emperor-adeptus-custodes","martial-katah-adeptus-custodes"],"profiles":[{"name":"Agamatus Custodians","stats":{"M":"12\"","T":"8","SV":"2+","W":"9","LD":"5+","OC":"2","INV":"4+"},"notes":""}],"base":"75 x 42mm","weapons":[{"id":"adrathic-devastator","name":"Adrathic devastator","type":"ranged","profiles":[{"name":"Adrathic Devastator","range":"18\"","a":"3","skill":"2+","s":"8","ap":"-2","d":"3","abilities":[]}]},{"id":"lastrum-bolt-cannon","name":"Lastrum bolt cannon","type":"ranged","profiles":[{"name":"Lastrum Bolt Cannon","range":"36\"","a":"3","skill":"2+","s":"6","ap":"-2","d":"2","abilities":["Sustained Hits 1"]}]},{"id":"solarite-power-lance","name":"Solarite Power Lance","type":"melee","profiles":[{"name":"Solarite Power Lance","range":"Melee","a":"5","skill":"2+","s":"8","ap":"-2","d":"3","abilities":["Lance"]}]},{"id":"arachnus-volley-cannon","name":"Arachnus Volley Cannon","type":"ranged","profiles":[{"name":"Arachnus Volley Cannon","range":"24\"","a":"8","skill":"2+","s":"5","ap":"-1","d":"1","abilities":["Devastating Wounds","Sustained Hits 1"]}]},{"id":"twin-corvae-las-pulser","name":"Twin Corvae Las-pulser","type":"ranged","profiles":[{"name":"Twin Corvae Las-pulser","range":"18\"","a":"1","skill":"2+","s":"10","ap":"-3","d":"D3+2","abilities":["Twin-linked"]}]}],"abilities":[{"id":"death-blow-adeptus-custodes","name":"Death Blow","label":"Death Blow","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"aegis-of-the-emperor-adeptus-custodes","name":"Aegis of the Emperor","label":"Aegis of the Emperor","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"martial-katah-adeptus-custodes","name":"Martial Ka\u2019tah","label":"Martial Ka\u2019tah","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Agamatus Custodians","min":2,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"adrathic-devastator":"Adrathic devastator","lastrum-bolt-cannon":"Lastrum bolt cannon","solarite-power-lance":"Solarite Power Lance","arachnus-volley-cannon":"Arachnus Volley Cannon","twin-corvae-las-pulser":"Twin Corvae Las-pulser"},"loadout":{"rows":[{"name":"Agamatus Custodians","label":"Agamatus Custodians","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["adrathic-devastator",1]],[["arachnus-volley-cannon",1]],[["lastrum-bolt-cannon",1]],[["twin-corvae-las-pulser",1]]]},{"picks":1,"repeats":false,"choices":[[["solarite-power-lance",1]]]}],"alternate":[],"template":[["lastrum-bolt-cannon",1],["solarite-power-lance",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[{"row":"Agamatus Custodians","choices":[{"items":[["adrathic-devastator",1]],"substitute":false},{"items":[["arachnus-volley-cannon",1]],"substitute":false},{"items":[["lastrum-bolt-cannon",1]],"substitute":false},{"items":[["twin-corvae-las-pulser",1]],"substitute":false}]}]},"sizes":[{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"orion-assault-dropship","name":"Orion Assault Dropship","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Transport","Fly","Imperium","Orion Assault Dropship"],"factionKeywords":["Adeptus Custodes"],"owned":["Vehicle","Transport","Fly","Imperium","Orion Assault Dropship","Adeptus Custodes"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,690,1,1],[1,null,740,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["assault-dropship-adeptus-custodes","hover","deadly-demise","damaged","aegis-of-the-emperor-adeptus-custodes"],"profiles":[{"name":"Orion Assault Dropship","stats":{"M":"14\"","T":"12","SV":"2+","W":"22","LD":"6+","OC":"0","INV":"5+"},"notes":""}],"base":"160mm","weapons":[{"id":"arachnus-heavy-blaze-cannon","name":"Arachnus heavy blaze cannon","type":"ranged","profiles":[{"name":"Arachnus Heavy Blaze Cannon","range":"36\"","a":"4","skill":"2+","s":"12","ap":"-3","d":"D3+3","abilities":[]}]},{"id":"armoured-hull-orion-assault-dropship","name":"Armoured hull","type":"melee","profiles":[{"name":"Armoured hull","range":"Melee","a":"9","skill":"4+","s":"9","ap":"0","d":"1","abilities":[]}]},{"id":"spiculus-heavy-bolt-launcher","name":"Spiculus heavy bolt launcher","type":"ranged","profiles":[{"name":"Spiculus Heavy Bolt Launcher","range":"36\"","a":"8","skill":"2+","s":"7","ap":"-1","d":"2","abilities":["Blast 2"]}]},{"id":"twin-lastrum-bolt-cannon","name":"Twin lastrum bolt cannon","type":"ranged","profiles":[{"name":"Twin Lastrum Bolt Cannon","range":"36\"","a":"3","skill":"2+","s":"6","ap":"-2","d":"2","abilities":["Sustained Hits 1","Twin-linked"]}]}],"abilities":[{"id":"assault-dropship-adeptus-custodes","name":"Assault Dropship","label":"Assault Dropship","kind":"unit","wargear":null,"phases":["movement","charge"],"text":""},{"id":"hover","name":"Hover","label":"Hover","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-7 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"aegis-of-the-emperor-adeptus-custodes","name":"Aegis of the Emperor","label":"Aegis of the Emperor","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":{"capacity":12,"excluded":[]},"rows":[{"name":"Orion Assault Dropship","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"arachnus-heavy-blaze-cannon":"Arachnus heavy blaze cannon","armoured-hull-orion-assault-dropship":"Armoured hull","spiculus-heavy-bolt-launcher":"Spiculus heavy bolt launcher","twin-lastrum-bolt-cannon":"Twin lastrum bolt cannon"},"loadout":{"rows":[{"name":"Orion Assault Dropship","label":"Orion Assault Dropship","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["arachnus-heavy-blaze-cannon",2],["armoured-hull-orion-assault-dropship",1],["spiculus-heavy-bolt-launcher",2],["twin-lastrum-bolt-cannon",2]]]}],"alternate":[],"template":[["arachnus-heavy-blaze-cannon",2],["armoured-hull-orion-assault-dropship",1],["spiculus-heavy-bolt-launcher",2],["twin-lastrum-bolt-cannon",2]],"bare":0,"caps":[["armoured-hull-orion-assault-dropship",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"pallas-grav-attack","name":"Pallas Grav-attack","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Fly","Imperium","Frame","Grav-assault","Pallas Grav-Attack"],"factionKeywords":["Adeptus Custodes"],"owned":["Vehicle","Fly","Imperium","Frame","Grav-assault","Pallas Grav-Attack","Adeptus Custodes","Pallas Grav-attack"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,135,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","deep-strike","mobile-hunter-adeptus-custodes","aegis-of-the-emperor-adeptus-custodes"],"profiles":[{"name":"Pallas Grav-attack","stats":{"M":"12\"","T":"9","SV":"2+","W":"10","LD":"5+","OC":"2","INV":"5+"},"notes":""}],"base":"105 x 70mm","weapons":[{"id":"armoured-hull-pallas-grav-attack","name":"Armoured hull","type":"melee","profiles":[{"name":"Armoured hull","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"twin-arachnus-blaze-cannon","name":"Twin arachnus blaze cannon","type":"ranged","profiles":[{"name":"Twin Arachnus Blaze Cannon","range":"24\"","a":"2","skill":"2+","s":"10","ap":"-3","d":"D3+2","abilities":["Twin-linked"]}]},{"id":"twin-iliastus-accelerator-fusil","name":"Twin Iliastus Accelerator Fusil","type":"ranged","profiles":[{"name":"Twin Iliastus Accelerator Fusil","range":"48\"","a":"2","skill":"2+","s":"10","ap":"-1","d":"3","abilities":["Rapid Fire 2","Twin-linked"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 1","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"mobile-hunter-adeptus-custodes","name":"Mobile Hunter","label":"Mobile Hunter","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"aegis-of-the-emperor-adeptus-custodes","name":"Aegis of the Emperor","label":"Aegis of the Emperor","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Pallas Grav-attack","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-hull-pallas-grav-attack":"Armoured hull","twin-arachnus-blaze-cannon":"Twin arachnus blaze cannon","twin-iliastus-accelerator-fusil":"Twin Iliastus Accelerator Fusil"},"loadout":{"rows":[{"name":"Pallas Grav-attack","label":"Pallas Grav-attack","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-hull-pallas-grav-attack",1],["twin-arachnus-blaze-cannon",1]],[["armoured-hull-pallas-grav-attack",1],["twin-iliastus-accelerator-fusil",1]]]}],"alternate":[],"template":[["armoured-hull-pallas-grav-attack",1],["twin-arachnus-blaze-cannon",1]],"bare":0,"caps":[["armoured-hull-pallas-grav-attack",1],["twin-arachnus-blaze-cannon",1],["twin-iliastus-accelerator-fusil",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"sentinel-guard-sodality","name":"Sentinel Guard Sodality","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Battleline","Imperium","Infantry","Trusted Sentinel","Sentinel Guard Sodality"],"factionKeywords":["Adeptus Custodes"],"owned":["Battleline","Imperium","Infantry","Trusted Sentinel","Sentinel Guard Sodality","Adeptus Custodes"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,240,1,3],[3,null,270,4,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deep-strike","praesidium-shield-adeptus-custodes","stand-vigil-adeptus-custodes","vexilla-adeptus-custodes","aegis-of-the-emperor-adeptus-custodes","martial-katah-adeptus-custodes"],"profiles":[{"name":"Custodian Guard","stats":{"M":"8\"","T":"7","SV":"2+","W":"5","LD":"5+","OC":"3","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"sentinel-blade-sentinel-guard-sodality","name":"Sentinel blade","type":"ranged","profiles":[{"name":"Sentinel Blade","range":"12\"","a":"4","skill":"2+","s":"5","ap":"-1","d":"2","abilities":["Assault","Close-quarters"]},{"name":"Sentinel Blade","range":"Melee","a":"5","skill":"2+","s":"6","ap":"-2","d":"2","abilities":[]}]}],"abilities":[{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"praesidium-shield-adeptus-custodes","name":"Praesidium Shield","label":"Praesidium Shield","kind":"unit","wargear":"praesidium-shield","phases":[],"text":""},{"id":"stand-vigil-adeptus-custodes","name":"Stand Vigil","label":"Stand Vigil","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"vexilla-adeptus-custodes","name":"Vexilla","label":"Vexilla","kind":"unit","wargear":"vexilla","phases":["command"],"text":""},{"id":"aegis-of-the-emperor-adeptus-custodes","name":"Aegis of the Emperor","label":"Aegis of the Emperor","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"martial-katah-adeptus-custodes","name":"Martial Ka\u2019tah","label":"Martial Ka\u2019tah","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Custodian Guard","min":3,"max":3,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"sentinel-blade-sentinel-guard-sodality":"Sentinel blade","praesidium-shield":"Praesidium Shield","vexilla":"Vexilla"},"loadout":{"rows":[{"name":"Custodian Guard","label":"Custodian Guard","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["vexilla",1]]]},{"picks":1,"repeats":false,"choices":[[["praesidium-shield",1],["sentinel-blade-sentinel-guard-sodality",1]]]}],"alternate":[],"template":[["praesidium-shield",1],["sentinel-blade-sentinel-guard-sodality",1]],"bare":0,"caps":[["vexilla",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"shield-captain","name":"Shield-Captain","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Imperium","Shield-Captain"],"factionKeywords":["Adeptus Custodes"],"owned":["Infantry","Character","Imperium","Shield-Captain","Adeptus Custodes"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,180,1,1],[1,null,200,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[["praesidium-shield",25]],"abilityIds":["leader","deep-strike","master-of-katahs-adeptus-custodes","praesidium-shield-shield-captain-adeptus-custodes","vengeful-surge-adeptus-custodes","aegis-of-the-emperor-adeptus-custodes","aquila-commander-adeptus-custodes","martial-katah-adeptus-custodes"],"profiles":[{"name":"Shield-Captain","stats":{"M":"8\"","T":"7","SV":"2+","W":"8","LD":"5+","OC":"2","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"castellan-axe-shield-captain","name":"Castellan axe","type":"ranged","profiles":[{"name":"Castellan Axe","range":"24\"","a":"2","skill":"2+","s":"5","ap":"-1","d":"2","abilities":["Assault","Rapid Fire 2"]},{"name":"Castellan Axe","range":"Melee","a":"5","skill":"2+","s":"10","ap":"-2","d":"4","abilities":[]}]},{"id":"guardian-spear-shield-captain","name":"Guardian spear","type":"melee","profiles":[{"name":"Guardian Spear","range":"Melee","a":"8","skill":"2+","s":"8","ap":"-2","d":"2","abilities":["Cleave 1"]},{"name":"Guardian Spear","range":"24\"","a":"2","skill":"2+","s":"5","ap":"-1","d":"2","abilities":["Assault","Rapid Fire 2"]}]},{"id":"pyrithite-spear-shield-captain","name":"Pyrithite spear","type":"melee","profiles":[{"name":"Pyrithite Spear","range":"Melee","a":"8","skill":"2+","s":"8","ap":"-2","d":"2","abilities":["Cleave 1"]},{"name":"Pyrithite Spear","range":"12\"","a":"1","skill":"2+","s":"10","ap":"-3","d":"D3+2","abilities":["Assault","Melta 2"]}]},{"id":"eternity-pattern-paragon-blade","name":"Eternity-pattern Paragon Blade","type":"melee","profiles":[{"name":"Eternity-pattern Paragon Blade","range":"Melee","a":"6","skill":"2+","s":"10","ap":"-3","d":"3","abilities":["Precision"]}]}],"abilities":[{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"master-of-katahs-adeptus-custodes","name":"Master of Ka\u2019tahs (Once per battle round, per unit)","label":"Master of Ka\u2019tahs (Once per battle round, per unit)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"praesidium-shield-shield-captain-adeptus-custodes","name":"Praesidium Shield","label":"Praesidium Shield","kind":"unit","wargear":"praesidium-shield","phases":[],"text":""},{"id":"vengeful-surge-adeptus-custodes","name":"Vengeful Surge (Once per battle, per unit)","label":"Vengeful Surge (Once per battle, per unit)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"aegis-of-the-emperor-adeptus-custodes","name":"Aegis of the Emperor","label":"Aegis of the Emperor","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"aquila-commander-adeptus-custodes","name":"Aquila Commander","label":"Aquila Commander","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"martial-katah-adeptus-custodes","name":"Martial Ka\u2019tah","label":"Martial Ka\u2019tah","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Shield-Captain","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"castellan-axe-shield-captain":"Castellan axe","guardian-spear-shield-captain":"Guardian spear","pyrithite-spear-shield-captain":"Pyrithite spear","eternity-pattern-paragon-blade":"Eternity-pattern Paragon Blade","praesidium-shield":"Praesidium Shield"},"loadout":{"rows":[{"name":"Shield-Captain","label":"Shield-Captain","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["castellan-axe-shield-captain",1]],[["eternity-pattern-paragon-blade",1],["praesidium-shield",1]],[["guardian-spear-shield-captain",1]],[["praesidium-shield",1],["pyrithite-spear-shield-captain",1]]]}],"alternate":[],"template":[["praesidium-shield",1],["pyrithite-spear-shield-captain",1]],"bare":0,"caps":[["castellan-axe-shield-captain",1],["eternity-pattern-paragon-blade",1],["guardian-spear-shield-captain",1],["praesidium-shield",1],["pyrithite-spear-shield-captain",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[3]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["custodian-guard-sodality","custodian-wardens","sentinel-guard-sodality"],"groups":[]}},{"id":"shield-captain-in-allarus-terminator-armour","name":"Shield-Captain in Allarus Terminator Armour","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Terminator","Imperium","Shield-Captain","Shield-Captain in Allarus Terminator Armour"],"factionKeywords":["Adeptus Custodes"],"owned":["Infantry","Character","Terminator","Imperium","Shield-Captain","Shield-Captain in Allarus Terminator Armour","Adeptus Custodes"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,185,1,1],[1,null,205,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["leader","deep-strike","archeotech-teleport-shunter-adeptus-custodes","master-of-katahs-adeptus-custodes","aegis-of-the-emperor-adeptus-custodes","aquila-commander-adeptus-custodes","martial-katah-adeptus-custodes"],"profiles":[{"name":"Shield-Captain in Allarus Terminator Armour","stats":{"M":"7\"","T":"8","SV":"2+","W":"9","LD":"5+","OC":"2","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"balistus-grenade-launcher","name":"Balistus grenade launcher","type":"ranged","profiles":[{"name":"Balistus Grenade Launcher","range":"18\"","a":"3","skill":"2+","s":"5","ap":"-1","d":"1","abilities":["Assault","Blast 1"]}]},{"id":"castellan-axe-shield-captain-in-allarus-terminator-armour","name":"Castellan axe","type":"melee","profiles":[{"name":"Castellan Axe","range":"Melee","a":"5","skill":"2+","s":"10","ap":"-2","d":"4","abilities":[]},{"name":"Castellan Axe","range":"24\"","a":"2","skill":"2+","s":"5","ap":"-1","d":"2","abilities":["Assault","Rapid Fire 2"]}]},{"id":"guardian-spear-shield-captain-in-allarus-terminator-armour","name":"Guardian spear","type":"ranged","profiles":[{"name":"Guardian Spear","range":"24\"","a":"2","skill":"2+","s":"5","ap":"-1","d":"2","abilities":["Assault","Rapid Fire 2"]},{"name":"Guardian Spear","range":"Melee","a":"8","skill":"2+","s":"8","ap":"-2","d":"2","abilities":["Cleave 1"]}]}],"abilities":[{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"archeotech-teleport-shunter-adeptus-custodes","name":"Archeotech Teleport\u2011shunter (Once per battle, per unit)","label":"Archeotech Teleport\u2011shunter (Once per battle, per unit)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"master-of-katahs-adeptus-custodes","name":"Master of Ka\u2019tahs (Once per battle round, per unit)","label":"Master of Ka\u2019tahs (Once per battle round, per unit)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"aegis-of-the-emperor-adeptus-custodes","name":"Aegis of the Emperor","label":"Aegis of the Emperor","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"aquila-commander-adeptus-custodes","name":"Aquila Commander","label":"Aquila Commander","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"martial-katah-adeptus-custodes","name":"Martial Ka\u2019tah","label":"Martial Ka\u2019tah","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Shield-Captain in Allarus Terminator Armour","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"balistus-grenade-launcher":"Balistus grenade launcher","castellan-axe-shield-captain-in-allarus-terminator-armour":"Castellan axe","guardian-spear-shield-captain-in-allarus-terminator-armour":"Guardian spear"},"loadout":{"rows":[{"name":"Shield-Captain in Allarus Terminator Armour","label":"Shield-Captain in Allarus Terminator Armour","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["balistus-grenade-launcher",1],["castellan-axe-shield-captain-in-allarus-terminator-armour",1]],[["balistus-grenade-launcher",1],["guardian-spear-shield-captain-in-allarus-terminator-armour",1]]]}],"alternate":[],"template":[["balistus-grenade-launcher",1],["guardian-spear-shield-captain-in-allarus-terminator-armour",1]],"bare":0,"caps":[["balistus-grenade-launcher",1],["castellan-axe-shield-captain-in-allarus-terminator-armour",1],["guardian-spear-shield-captain-in-allarus-terminator-armour",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["allarus-custodians","aquilon-terminators-with-solarite-power-gauntlets","aquilon-terminators-with-solarite-power-talons"],"groups":[]}},{"id":"shield-captain-on-dawneagle-jetbike","name":"Shield-Captain on Dawneagle Jetbike","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Character","Fly","Imperium","Shield-Captain","Shield-Captain on Dawneagle Jetbike"],"factionKeywords":["Adeptus Custodes"],"owned":["Mounted","Character","Fly","Imperium","Shield-Captain","Shield-Captain on Dawneagle Jetbike","Adeptus Custodes"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,205,1,1],[1,null,225,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["leader","sweeping-advance-adeptus-custodes","deep-strike","master-of-katahs-adeptus-custodes","aegis-of-the-emperor-adeptus-custodes","aquila-commander-adeptus-custodes","martial-katah-adeptus-custodes"],"profiles":[{"name":"Shield-Captain on Dawneagle Jetbike","stats":{"M":"12\"","T":"8","SV":"2+","W":"10","LD":"5+","OC":"2","INV":"4+"},"notes":""}],"base":"75 x 42mm","weapons":[{"id":"interceptor-lance","name":"Interceptor lance","type":"melee","profiles":[{"name":"Interceptor Lance","range":"Melee","a":"8","skill":"2+","s":"8","ap":"-2","d":"2","abilities":["Lance"]}]},{"id":"salvo-launcher","name":"Salvo launcher","type":"ranged","profiles":[{"name":"Salvo Launcher","range":"24\"","a":"2","skill":"2+","s":"10","ap":"-2","d":"D3+2","abilities":[]}]},{"id":"hurricane-bolter","name":"Hurricane Bolter","type":"ranged","profiles":[{"name":"Hurricane Bolter","range":"18\"","a":"3","skill":"2+","s":"5","ap":"-1","d":"2","abilities":["Rapid Fire 3","Twin-linked"]}]}],"abilities":[{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"sweeping-advance-adeptus-custodes","name":"Sweeping Advance","label":"Sweeping Advance","kind":"unit","wargear":null,"phases":["movement","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"master-of-katahs-adeptus-custodes","name":"Master of Ka\u2019tahs (Once per battle round, per unit)","label":"Master of Ka\u2019tahs (Once per battle round, per unit)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"aegis-of-the-emperor-adeptus-custodes","name":"Aegis of the Emperor","label":"Aegis of the Emperor","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"aquila-commander-adeptus-custodes","name":"Aquila Commander","label":"Aquila Commander","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"martial-katah-adeptus-custodes","name":"Martial Ka\u2019tah","label":"Martial Ka\u2019tah","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Shield-Captain on Dawneagle Jetbike","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"interceptor-lance":"Interceptor lance","salvo-launcher":"Salvo launcher","hurricane-bolter":"Hurricane Bolter"},"loadout":{"rows":[{"name":"Shield-Captain on Dawneagle Jetbike","label":"Shield-Captain on Dawneagle Jetbike","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["hurricane-bolter",1],["interceptor-lance",1]],[["interceptor-lance",1],["salvo-launcher",1]]]}],"alternate":[],"template":[["interceptor-lance",1],["salvo-launcher",1]],"bare":0,"caps":[["hurricane-bolter",1],["interceptor-lance",1],["salvo-launcher",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["gyrfalcon-jetbike-sodality","vertus-praetors"],"groups":[]}},{"id":"telemon-heavy-dreadnought","name":"Telemon Heavy Dreadnought","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Imperium","Telemon Heavy Dreadnought","Dreadnought"],"factionKeywords":["Adeptus Custodes"],"owned":["Vehicle","Walker","Imperium","Telemon Heavy Dreadnought","Dreadnought","Adeptus Custodes"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,280,1,1],[1,null,310,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","guardian-eternal-adeptus-custodes","damaged","aegis-of-the-emperor-adeptus-custodes","martial-katah-adeptus-custodes"],"profiles":[{"name":"Telemon Heavy Dreadnought","stats":{"M":"10\"","T":"11","SV":"2+","W":"14","LD":"5+","OC":"4","INV":"4+"},"notes":""}],"base":"100mm","weapons":[{"id":"arachnus-storm-cannon","name":"Arachnus storm cannon","type":"ranged","profiles":[{"name":"Arachnus Storm Cannon","range":"24\"","a":"12","skill":"2+","s":"6","ap":"-1","d":"1","abilities":["Devastating Wounds","Sustained Hits 1"]}]},{"id":"iliastus-accelerator-culverin","name":"Iliastus accelerator culverin","type":"ranged","profiles":[{"name":"Iliastus Accelerator Culverin","range":"48\"","a":"3","skill":"2+","s":"10","ap":"-1","d":"3","abilities":["Rapid Fire 3"]}]},{"id":"spiculus-bolt-launcher","name":"Spiculus bolt launcher","type":"ranged","profiles":[{"name":"Spiculus Bolt Launcher","range":"36\"","a":"6","skill":"2+","s":"5","ap":"-1","d":"1","abilities":["Blast 2"]}]},{"id":"dual-caestus-fists","name":"Dual Caestus Fists","type":"melee","profiles":[{"name":"Dual Caestus Fists","range":"Melee","a":"7","skill":"2+","s":"14","ap":"-3","d":"4","abilities":["Twin-linked"]}]},{"id":"twin-neutronium-cascade-projectors","name":"Twin Neutronium Cascade Projectors","type":"ranged","profiles":[{"name":"Twin Neutronium Cascade Projectors","range":"12\"","a":"3","skill":"N/A","s":"7","ap":"-2","d":"1","abilities":["Blast 1","Torrent","Twin-linked"]}]},{"id":"caestus-fist","name":"Caestus Fist","type":"melee","profiles":[{"name":"Caestus Fist","range":"Melee","a":"5","skill":"2+","s":"14","ap":"-3","d":"4","abilities":[]}]},{"id":"adrathic-desolator","name":"Adrathic Desolator","type":"ranged","profiles":[{"name":"Adrathic Desolator","range":"24\"","a":"4","skill":"2+","s":"10","ap":"-2","d":"4","abilities":[]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"guardian-eternal-adeptus-custodes","name":"Guardian Eternal","label":"Guardian Eternal","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-5 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"aegis-of-the-emperor-adeptus-custodes","name":"Aegis of the Emperor","label":"Aegis of the Emperor","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"martial-katah-adeptus-custodes","name":"Martial Ka\u2019tah","label":"Martial Ka\u2019tah","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Telemon Dreadnought","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"arachnus-storm-cannon":"Arachnus storm cannon","iliastus-accelerator-culverin":"Iliastus accelerator culverin","spiculus-bolt-launcher":"Spiculus bolt launcher","dual-caestus-fists":"Dual Caestus Fists","twin-neutronium-cascade-projectors":"Twin Neutronium Cascade Projectors","caestus-fist":"Caestus Fist","adrathic-desolator":"Adrathic Desolator"},"loadout":{"rows":[{"name":"Telemon Dreadnought","label":"Telemon Dreadnought","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["adrathic-desolator",1],["caestus-fist",1],["spiculus-bolt-launcher",1],["twin-neutronium-cascade-projectors",1]],[["arachnus-storm-cannon",1],["caestus-fist",1],["spiculus-bolt-launcher",1],["twin-neutronium-cascade-projectors",1]],[["caestus-fist",1],["iliastus-accelerator-culverin",1],["spiculus-bolt-launcher",1],["twin-neutronium-cascade-projectors",1]],[["dual-caestus-fists",1],["spiculus-bolt-launcher",1],["twin-neutronium-cascade-projectors",2]]]}],"alternate":[],"template":[["dual-caestus-fists",1],["spiculus-bolt-launcher",1],["twin-neutronium-cascade-projectors",2]],"bare":0,"caps":[["adrathic-desolator",1],["arachnus-storm-cannon",1],["caestus-fist",1],["dual-caestus-fists",1],["iliastus-accelerator-culverin",1],["spiculus-bolt-launcher",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[3]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"trajann-valoris","name":"Trajann Valoris","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Imperium","Trajann Valoris"],"factionKeywords":["Adeptus Custodes"],"owned":["Infantry","Character","Epic Hero","Imperium","Trajann Valoris","Adeptus Custodes"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,265,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["captain-general-adeptus-custodes","leader","moment-shackle-adeptus-custodes","supreme-commander-adeptus-custodes","deep-strike","feel-no-pain","aegis-of-the-emperor-adeptus-custodes","aquila-commander-adeptus-custodes","martial-katah-adeptus-custodes"],"profiles":[{"name":"Trajann Valoris","stats":{"M":"8\"","T":"7","SV":"2+","W":"10","LD":"5+","OC":"2","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"eagles-scream","name":"Eagle\u2019s Scream","type":"ranged","profiles":[{"name":"Eagle\u2019s Scream","range":"24\"","a":"2","skill":"2+","s":"6","ap":"-2","d":"2","abilities":["Assault","Rapid Fire 2"]}]},{"id":"watchers-axe","name":"Watcher\u2019s Axe","type":"melee","profiles":[{"name":"Watcher\u2019s Axe","range":"Melee","a":"6","skill":"2+","s":"12","ap":"-3","d":"4","abilities":["Cleave 1"]}]}],"abilities":[{"id":"captain-general-adeptus-custodes","name":"Captain-General","label":"Captain-General","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"moment-shackle-adeptus-custodes","name":"Moment Shackle","label":"Moment Shackle","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"supreme-commander-adeptus-custodes","name":"Supreme Commander","label":"Supreme Commander","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 5+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"aegis-of-the-emperor-adeptus-custodes","name":"Aegis of the Emperor","label":"Aegis of the Emperor","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"aquila-commander-adeptus-custodes","name":"Aquila Commander","label":"Aquila Commander","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"martial-katah-adeptus-custodes","name":"Martial Ka\u2019tah","label":"Martial Ka\u2019tah","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Trajann Valoris","min":1,"max":1,"leader":false,"supreme":true,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"eagles-scream":"Eagle\u2019s Scream","watchers-axe":"Watcher\u2019s Axe"},"loadout":{"rows":[{"name":"Trajann Valoris","label":"Trajann Valoris","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["eagles-scream",1],["watchers-axe",1]]]}],"alternate":[],"template":[["eagles-scream",1],["watchers-axe",1]],"bare":0,"caps":[["eagles-scream",1],["watchers-axe",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["allarus-custodians","aquilon-terminators-with-solarite-power-gauntlets","aquilon-terminators-with-solarite-power-talons","custodian-guard-sodality","custodian-wardens","sentinel-guard-sodality"],"groups":[]}},{"id":"venatari-with-kinetic-destroyers","name":"Venatari with Kinetic Destroyers","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Explosives","Fly","Imperium","Infantry","Jump Pack","Venatari with Kinetic Destroyers"],"factionKeywords":["Adeptus Custodes"],"owned":["Explosives","Fly","Imperium","Infantry","Jump Pack","Venatari with Kinetic Destroyers","Adeptus Custodes"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,255,1,2],[3,null,280,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deep-strike","neutronium-cascade-mine-adeptus-custodes","strike-from-the-skies-adeptus-custodes","take-wing-adeptus-custodes","aegis-of-the-emperor-adeptus-custodes","martial-katah-adeptus-custodes"],"profiles":[{"name":"Venatari","stats":{"M":"12\"","T":"7","SV":"2+","W":"5","LD":"5+","OC":"2","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"kinetic-destroyer","name":"Kinetic destroyer","type":"ranged","profiles":[{"name":"Kinetic Destroyer","range":"18\"","a":"4","skill":"2+","s":"6","ap":"-2","d":"1","abilities":["Assault","Close-quarters","Sustained Hits 1"]}]},{"id":"tarsus-buckler","name":"Tarsus Buckler","type":"melee","profiles":[{"name":"Tarsus Buckler","range":"Melee","a":"5","skill":"2+","s":"6","ap":"-2","d":"1","abilities":["Sustained Hits 1"]}]}],"abilities":[{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"neutronium-cascade-mine-adeptus-custodes","name":"Neutronium Cascade Mine (Once per battle, per unit)","label":"Neutronium Cascade Mine (Once per battle, per unit)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"strike-from-the-skies-adeptus-custodes","name":"Strike from the Skies","label":"Strike from the Skies","kind":"unit","wargear":null,"phases":["shooting","charge"],"text":""},{"id":"take-wing-adeptus-custodes","name":"Take Wing","label":"Take Wing","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"aegis-of-the-emperor-adeptus-custodes","name":"Aegis of the Emperor","label":"Aegis of the Emperor","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"martial-katah-adeptus-custodes","name":"Martial Ka\u2019tah","label":"Martial Ka\u2019tah","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Venatari","min":3,"max":3,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"kinetic-destroyer":"Kinetic destroyer","tarsus-buckler":"Tarsus Buckler"},"loadout":{"rows":[{"name":"Venatari","label":"Venatari","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["kinetic-destroyer",1],["tarsus-buckler",1]]]}],"alternate":[],"template":[["kinetic-destroyer",1],["tarsus-buckler",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"venatari-with-verutum-lances","name":"Venatari with Verutum Lances","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Fly","Jump Pack","Imperium","Explosives","Venatari with Verutum Lances"],"factionKeywords":["Adeptus Custodes"],"owned":["Infantry","Fly","Jump Pack","Imperium","Explosives","Venatari with Verutum Lances","Adeptus Custodes"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,270,1,2],[3,null,300,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deep-strike","neutronium-cascade-mine-adeptus-custodes","swift-ruin-adeptus-custodes","take-wing-adeptus-custodes","aegis-of-the-emperor-adeptus-custodes","martial-katah-adeptus-custodes"],"profiles":[{"name":"Venatari Custodians","stats":{"M":"12\"","T":"7","SV":"2+","W":"5","LD":"5+","OC":"2","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"verutum-lance","name":"Verutum Lance","type":"melee","profiles":[{"name":"Verutum Lance","range":"Melee","a":"5","skill":"2+","s":"7","ap":"-2","d":"2","abilities":["Lance","Precision"]},{"name":"Verutum Lance","range":"18\"","a":"1","skill":"2+","s":"10","ap":"-2","d":"3","abilities":["Assault"]}]}],"abilities":[{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"neutronium-cascade-mine-adeptus-custodes","name":"Neutronium Cascade Mine (Once per battle, per unit)","label":"Neutronium Cascade Mine (Once per battle, per unit)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"swift-ruin-adeptus-custodes","name":"Swift Ruin (Once per phase, per army)","label":"Swift Ruin (Once per phase, per army)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"take-wing-adeptus-custodes","name":"Take Wing","label":"Take Wing","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"aegis-of-the-emperor-adeptus-custodes","name":"Aegis of the Emperor","label":"Aegis of the Emperor","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"martial-katah-adeptus-custodes","name":"Martial Ka\u2019tah","label":"Martial Ka\u2019tah","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Venatari","min":3,"max":3,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"verutum-lance":"Verutum Lance"},"loadout":{"rows":[{"name":"Venatari","label":"Venatari","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["verutum-lance",1]]]}],"alternate":[],"template":[["verutum-lance",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"vertus-praetors","name":"Vertus Praetors","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Fly","Imperium","Vertus Praetors"],"factionKeywords":["Adeptus Custodes"],"owned":["Mounted","Fly","Imperium","Vertus Praetors","Adeptus Custodes"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[2,null,220,1,1],[3,null,330,1,1],[2,null,240,2,null],[3,null,350,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["quicksilver-execution-adeptus-custodes","deep-strike","aegis-of-the-emperor-adeptus-custodes","martial-katah-adeptus-custodes"],"profiles":[{"name":"Vertus Praetors","stats":{"M":"12\"","T":"8","SV":"2+","W":"7","LD":"5+","OC":"2","INV":"4+"},"notes":""}],"base":"75 x 42mm","weapons":[{"id":"interceptor-lance-vertus-praetors","name":"Interceptor lance","type":"melee","profiles":[{"name":"Interceptor Lance","range":"Melee","a":"6","skill":"2+","s":"8","ap":"-2","d":"2","abilities":["Lance"]}]},{"id":"salvo-launcher","name":"Salvo launcher","type":"ranged","profiles":[{"name":"Salvo Launcher","range":"24\"","a":"2","skill":"2+","s":"10","ap":"-2","d":"D3+2","abilities":[]}]},{"id":"hurricane-bolter","name":"Hurricane Bolter","type":"ranged","profiles":[{"name":"Hurricane Bolter","range":"18\"","a":"3","skill":"2+","s":"5","ap":"-1","d":"2","abilities":["Rapid Fire 3","Twin-linked"]}]}],"abilities":[{"id":"quicksilver-execution-adeptus-custodes","name":"Quicksilver Execution","label":"Quicksilver Execution","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"aegis-of-the-emperor-adeptus-custodes","name":"Aegis of the Emperor","label":"Aegis of the Emperor","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"martial-katah-adeptus-custodes","name":"Martial Ka\u2019tah","label":"Martial Ka\u2019tah","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Vertus Praetors","min":2,"max":3,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"interceptor-lance-vertus-praetors":"Interceptor lance","salvo-launcher":"Salvo launcher","hurricane-bolter":"Hurricane Bolter"},"loadout":{"rows":[{"name":"Vertus Praetors","label":"Vertus Praetors","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["hurricane-bolter",1],["interceptor-lance-vertus-praetors",1]],[["interceptor-lance-vertus-praetors",1],["salvo-launcher",1]]]}],"alternate":[],"template":[["interceptor-lance-vertus-praetors",1],["salvo-launcher",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[{"row":"Vertus Praetors","choices":[{"items":[["hurricane-bolter",1]],"substitute":false},{"items":[["salvo-launcher",1]],"substitute":false}]}]},"sizes":[{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null}],"detachments":[{"id":"aquilan-shield","name":"Aquilan Shield","dp":1,"forceDispositions":["Take and Hold"],"tags":["shield-host"],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"gilded-guardians-adeptus-custodes","name":"Gilded Guardians","text":"","phases":[]}],"enhancements":[{"id":"pareldors-caducatrix-aquilan-shield-adeptus-custodes","name":"Pareldor\u2019s Caducatrix","cost":30,"detachmentId":"aquilan-shield","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Adeptus Custodes"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"not-a-shell-wasted-aquilan-shield-adeptus-custodes","name":"Not a Shell Wasted","cost":10,"detachmentId":"aquilan-shield","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Adeptus Custodes","Infantry"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"rapid-reactions-aquilan-shield-adeptus-custodes","name":"Rapid Reactions","cp":1,"type":null,"phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Adeptus Custodes","Infantry"],"text":""},{"id":"manoeuvre-and-fire-aquilan-shield-adeptus-custodes","name":"Manoeuvre and Fire","cp":1,"type":null,"phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Adeptus Custodes"],"text":""},{"id":"tip-of-the-talon-aquilan-shield-adeptus-custodes","name":"Tip of the Talon","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Adeptus Custodes"],"text":""}]},{"id":"auric-champions","name":"Auric Champions","dp":1,"forceDispositions":["Purge the Foe"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"assemblage-of-might-adeptus-custodes","name":"Assemblage of Might","text":"","phases":["command","shooting","fight"]}],"enhancements":[{"id":"shroud-of-the-hidden-blade-auric-champions-adeptus-custodes","name":"Shroud of the Hidden Blade","cost":20,"detachmentId":"auric-champions","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Adeptus Custodes"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"inspirational-exemplar-auric-champions-adeptus-custodes","name":"Inspirational Exemplar","cost":10,"detachmentId":"auric-champions","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Adeptus Custodes","Infantry"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"superior-creation-auric-champions-adeptus-custodes","name":"Superior Creation","cost":30,"detachmentId":"auric-champions","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Adeptus Custodes","Infantry"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"gilded-champion-auric-champions-adeptus-custodes","name":"Gilded Champion","cp":1,"type":null,"phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Adeptus Custodes","Character"],"text":""},{"id":"duty-unto-death-auric-champions-adeptus-custodes","name":"Duty Unto Death","cp":1,"type":null,"phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Adeptus Custodes"],"text":""}]},{"id":"dread-host","name":"Dread Host","dp":1,"forceDispositions":["Purge the Foe"],"tags":["shield-host"],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"instruments-of-the-emperors-wrath-adeptus-custodes","name":"Instruments of the Emperor\u2019s Wrath","text":"","phases":[]}],"enhancements":[{"id":"auric-exemplar-dread-host-adeptus-custodes","name":"Auric Exemplar","cost":15,"detachmentId":"dread-host","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Adeptus Custodes"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"flawless-bladework-dread-host-adeptus-custodes","name":"Flawless Bladework","cost":15,"detachmentId":"dread-host","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Adeptus Custodes"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"lightning-wrath-dread-host-adeptus-custodes","name":"Lightning Wrath","cp":1,"type":null,"phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Adeptus Custodes"],"text":""},{"id":"golden-light-of-the-moiraides-dread-host-adeptus-custodes","name":"Golden Light of the Moiraides","cp":2,"type":null,"phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Adeptus Custodes"],"text":""},{"id":"preternatural-rapidity-dread-host-adeptus-custodes","name":"Preternatural Rapidity","cp":1,"type":null,"phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Adeptus Custodes"],"text":""}]},{"id":"emissaries-imperatus","name":"Emissaries Imperatus","dp":1,"forceDispositions":["Priority Assets"],"tags":["shield-host"],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"heralds-of-the-throne-adeptus-custodes","name":"Heralds of the Throne","text":"","phases":[]}],"enhancements":[{"id":"auriferous-orb-emissaries-imperatus-adeptus-custodes","name":"Auriferous Orb","cost":20,"detachmentId":"emissaries-imperatus","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Adeptus Custodes"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"edge-of-the-blade-emissaries-imperatus-adeptus-custodes","name":"Edge of the Blade","cost":15,"detachmentId":"emissaries-imperatus","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Adeptus Custodes"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"bearers-of-his-light-emissaries-imperatus-adeptus-custodes","name":"Bearers of His Light","cp":1,"type":null,"phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Adeptus Custodes"],"text":""},{"id":"selfless-service-emissaries-imperatus-adeptus-custodes","name":"Selfless Service","cp":1,"type":null,"phases":["charge"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Adeptus Custodes"],"text":""},{"id":"slayers-of-nightmares-emissaries-imperatus-adeptus-custodes","name":"Slayers of Nightmares","cp":1,"type":null,"phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Adeptus Custodes"],"text":""}]},{"id":"emperors-chosen","name":"Emperor\u2019s Chosen","dp":1,"forceDispositions":["Priority Assets"],"tags":["shield-host"],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"magna-imperator-adeptus-custodes","name":"Magna Imperator","text":"","phases":[]}],"enhancements":[{"id":"radiant-mantle-emperors-chosen-adeptus-custodes","name":"Radiant Mantle","cost":40,"detachmentId":"emperors-chosen","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Adeptus Custodes","Infantry"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"from-the-hall-of-armouries-emperors-chosen-adeptus-custodes","name":"From the Hall of Armouries","cost":15,"detachmentId":"emperors-chosen","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Adeptus Custodes"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"impenetrable-bastion-emperors-chosen-adeptus-custodes","name":"Impenetrable Bastion","cp":1,"type":null,"phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Adeptus Custodes"],"text":""},{"id":"in-auramite-clad-emperors-chosen-adeptus-custodes","name":"In Auramite clad","cp":1,"type":null,"phases":["shooting","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Adeptus Custodes"],"text":""},{"id":"superhuman-focus-emperors-chosen-adeptus-custodes","name":"Superhuman Focus","cp":1,"type":null,"phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Adeptus Custodes"],"text":""}]},{"id":"grav-assault-force","name":"Grav\u2011Assault Force","dp":1,"forceDispositions":["Reconnaissance"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"flare-shields-adeptus-custodes","name":"Flare Shields","text":"","phases":[]}],"enhancements":[{"id":"combat-deployment-upgrade-grav-assault-force-adeptus-custodes","name":"Combat Deployment (Upgrade)","cost":20,"detachmentId":"grav-assault-force","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Grav-assault","Transport"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"anti-gravitic-mobility-upgrade-grav-assault-force-adeptus-custodes","name":"Anti-gravitic Mobility (Upgrade)","cost":15,"detachmentId":"grav-assault-force","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Grav-assault"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"advanced-stabilisers-grav-assault-force-adeptus-custodes","name":"Advanced Stabilisers","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Grav-assault"],"text":""},{"id":"inevitable-annihilation-grav-assault-force-adeptus-custodes","name":"Inevitable Annihilation","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Grav-assault"],"text":""},{"id":"victory-before-death-grav-assault-force-adeptus-custodes","name":"Victory Before Death","cp":1,"type":null,"phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Grav-assault"],"text":""}]},{"id":"guardians-of-the-throne","name":"Guardians of the Throne","dp":3,"forceDispositions":["Priority Assets","Purge the Foe"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"martial-mastery-adeptus-custodes","name":"Martial Mastery","text":"","phases":["command","fight"]}],"enhancements":[{"id":"bane-of-abominations-guardians-of-the-throne-adeptus-custodes","name":"Bane of Abominations","cost":20,"detachmentId":"guardians-of-the-throne","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Adeptus Custodes"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"emperors-light-guardians-of-the-throne-adeptus-custodes","name":"Emperor\u2019s Light","cost":15,"detachmentId":"guardians-of-the-throne","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Adeptus Custodes"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"castellans-mark-guardians-of-the-throne-adeptus-custodes","name":"Castellan\u2019s Mark","cost":25,"detachmentId":"guardians-of-the-throne","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Adeptus Custodes"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"eagles-eye-guardians-of-the-throne-adeptus-custodes","name":"Eagle\u2019s Eye","cost":30,"detachmentId":"guardians-of-the-throne","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Adeptus Custodes"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"prime-target-guardians-of-the-throne-adeptus-custodes","name":"Prime Target","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Adeptus Custodes"],"text":""},{"id":"shield-of-honour-guardians-of-the-throne-adeptus-custodes","name":"Shield of Honour","cp":1,"type":null,"phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"swift-as-the-eagle-guardians-of-the-throne-adeptus-custodes","name":"Swift as the Eagle","cp":1,"type":null,"phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Trusted Sentinel"],"text":""},{"id":"superhuman-focus-guardians-of-the-throne-adeptus-custodes","name":"Superhuman Focus","cp":1,"type":null,"phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Adeptus Custodes"],"text":""},{"id":"in-auramite-clad-guardians-of-the-throne-adeptus-custodes","name":"In Auramite clad","cp":1,"type":null,"phases":["shooting","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Adeptus Custodes"],"text":""},{"id":"unlimited-endurance-guardians-of-the-throne-adeptus-custodes","name":"Unlimited Endurance","cp":1,"type":null,"phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Adeptus Custodes"],"text":""}]},{"id":"honoured-companions","name":"Honoured Companions","dp":1,"forceDispositions":["Take and Hold"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"companions-watch-adeptus-custodes","name":"Companion\u2019s Watch","text":"","phases":[]}],"enhancements":[{"id":"arae-shrike-honoured-companions-adeptus-custodes","name":"Arae-Shrike","cost":20,"detachmentId":"honoured-companions","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Adeptus Custodes","Infantry"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"celeritous-sentries-upgrade-honoured-companions-adeptus-custodes","name":"Celeritous Sentries (Upgrade)","cost":15,"detachmentId":"honoured-companions","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Trusted Sentinel"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"emperors-domain-honoured-companions-adeptus-custodes","name":"Emperor\u2019s Domain","cp":1,"type":null,"phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Trusted Sentinel"],"text":""},{"id":"avenge-the-fallen-honoured-companions-adeptus-custodes","name":"Avenge the Fallen","cp":1,"type":null,"phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Trusted Sentinel"],"text":""},{"id":"swift-as-the-eagle-honoured-companions-adeptus-custodes","name":"Swift as the Eagle","cp":1,"type":null,"phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Trusted Sentinel"],"text":""}]},{"id":"lions-of-the-emperor","name":"Lions of the Emperor","dp":1,"forceDispositions":["Disruption"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"on-gilded-wings-adeptus-custodes","name":"On Gilded Wings","text":"","phases":[]}],"enhancements":[{"id":"lightning-descent-lions-of-the-emperor-adeptus-custodes","name":"Lightning Descent","cost":20,"detachmentId":"lions-of-the-emperor","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["shield-captain-in-allarus-terminator-armour",[]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"leonine-ferocity-lions-of-the-emperor-adeptus-custodes","name":"Leonine Ferocity","cost":20,"detachmentId":"lions-of-the-emperor","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["shield-captain-in-allarus-terminator-armour",[]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"vigil-unending-lions-of-the-emperor-adeptus-custodes","name":"Vigil Unending","cp":2,"type":null,"phases":["shooting","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Adeptus Custodes","Terminator"],"text":""},{"id":"unleash-the-lions-lions-of-the-emperor-adeptus-custodes","name":"UNLEASH THE LIONS","cp":1,"type":"strategic-ploy","phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Adeptus Custodes","Terminator"],"text":""},{"id":"fury-of-the-emperor-lions-of-the-emperor-adeptus-custodes","name":"Fury of the Emperor","cp":1,"type":null,"phases":["charge"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Adeptus Custodes","Terminator"],"text":""}]},{"id":"might-of-the-moritoi","name":"Might of the Moritoi","dp":1,"forceDispositions":["Take and Hold"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"moritoi-ancients-adeptus-custodes","name":"Moritoi Ancients","text":"","phases":["movement","charge"]}],"enhancements":[{"id":"memento-moritoi-one-per-army-upgrade-might-of-the-moritoi-adeptus-custodes","name":"Memento Moritoi (one per army) (Upgrade)","cost":30,"detachmentId":"might-of-the-moritoi","upgrade":true,"maxTargets":1,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Adeptus Custodes","Dreadnought"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"augury-uplink-one-per-army-upgrade-might-of-the-moritoi-adeptus-custodes","name":"Augury Uplink (one per army) (Upgrade)","cost":30,"detachmentId":"might-of-the-moritoi","upgrade":true,"maxTargets":1,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Adeptus Custodes","Dreadnought"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"unceasing-onslaught-might-of-the-moritoi-adeptus-custodes","name":"Unceasing Onslaught","cp":1,"type":null,"phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Adeptus Custodes","Dreadnought"],"text":""},{"id":"honoured-interred-might-of-the-moritoi-adeptus-custodes","name":"Honoured Interred","cp":1,"type":null,"phases":["shooting","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Adeptus Custodes","Dreadnought"],"text":""},{"id":"unstoppable-momentum-might-of-the-moritoi-adeptus-custodes","name":"Unstoppable momentum","cp":1,"type":null,"phases":["movement","charge"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Adeptus Custodes","Dreadnought"],"text":""}]},{"id":"null-maiden-vigil","name":"Null Maiden Vigil","dp":1,"forceDispositions":["Disruption"],"tags":[],"restrictions":null,"grantedWarlords":["knight-centura"],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"silent-sisterhood-adeptus-custodes","name":"Silent Sisterhood","text":"","phases":[]}],"enhancements":[{"id":"oblivion-knight-null-maiden-vigil-adeptus-custodes","name":"Oblivion Knight","cost":15,"detachmentId":"null-maiden-vigil","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Anathema Psykana"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"huntress-eye-null-maiden-vigil-adeptus-custodes","name":"Huntress\u2019 Eye","cost":10,"detachmentId":"null-maiden-vigil","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Anathema Psykana"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"anathema-blademastery-null-maiden-vigil-adeptus-custodes","name":"ANATHEMA BLADEMASTERY","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"psy-chaff-volley-null-maiden-vigil-adeptus-custodes","name":"PSY-CHAFF VOLLEY","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Prosecutor Squad"],"text":""},{"id":"purgation-sweep-null-maiden-vigil-adeptus-custodes","name":"PURGATION SWEEP","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Witchseeker Squad"],"text":""}]},{"id":"shadowkeepers","name":"Shadowkeepers","dp":1,"forceDispositions":["Purge the Foe"],"tags":["shield-host"],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"wardens-of-the-dark-cells-adeptus-custodes","name":"Wardens of the Dark Cells","text":"","phases":[]}],"enhancements":[{"id":"genalchemic-warding-shadowkeepers-adeptus-custodes","name":"Genalchemic Warding","cost":30,"detachmentId":"shadowkeepers","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Adeptus Custodes"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"unstoppable-destroyer-shadowkeepers-adeptus-custodes","name":"Unstoppable Destroyer","cost":25,"detachmentId":"shadowkeepers","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Adeptus Custodes","Infantry"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"grim-responsibility-shadowkeepers-adeptus-custodes","name":"Grim Responsibility","cp":1,"type":null,"phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Adeptus Custodes"],"text":""},{"id":"no-escape-shadowkeepers-adeptus-custodes","name":"No Escape","cp":2,"type":null,"phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Adeptus Custodes","Infantry"],"text":""},{"id":"indomitable-guardians-shadowkeepers-adeptus-custodes","name":"Indomitable Guardians","cp":1,"type":null,"phases":["fight"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Adeptus Custodes"],"text":""}]},{"id":"solar-watch","name":"Solar Watch","dp":1,"forceDispositions":["Reconnaissance"],"tags":["shield-host"],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"talon-sortie-adeptus-custodes","name":"Talon Sortie","text":"","phases":[]}],"enhancements":[{"id":"sally-forth-solar-watch-adeptus-custodes","name":"Sally Forth","cost":30,"detachmentId":"solar-watch","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Adeptus Custodes","Shield-Captain"]],"datasheetGroups":[["shield-captain",[]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"auric-eagle-upgrade-solar-watch-adeptus-custodes","name":"Auric Eagle (Upgrade)","cost":15,"detachmentId":"solar-watch","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Adeptus Custodes","Infantry"],["Adeptus Custodes","Mounted"]],"datasheetGroups":[],"excluded":["Terminator"],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"inexorable-solar-watch-adeptus-custodes","name":"Inexorable","cp":1,"type":null,"phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Adeptus Custodes"],"text":""},{"id":"gravimetric-grenade-solar-watch-adeptus-custodes","name":"Gravimetric Grenade","cp":1,"type":null,"phases":["charge"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Adeptus Custodes"],"text":""},{"id":"at-spears-length-solar-watch-adeptus-custodes","name":"At Spear\u2019s Length","cp":1,"type":null,"phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Adeptus Custodes"],"text":""}]}]});
+// Generated by tools/build-data.mjs from @alpaca-software/40kdc-data@1.5.5. Do not edit by hand.
+// Compact tuples:
+//   points:           [models, modelsMax|null, cost, firstCopy|null, lastCopy|null]
+//   detachmentPoints: [detachmentId, models, modelsMax|null, cost, firstCopy|null, lastCopy|null]
+//   wargearCosts:     [itemId, cost per copy]
+//   loadout items:    [itemId, count]; limit points: [fromModels, maxChoices, maxPerChoice|null]; caps: [itemId, max]
+//   sizes[].splits[]: rows = models per loadout row; loadout.rows[r][m] = { mode, picks: [slot][pick] = choice index }
+
+FACTION_LIBRARY.register({
+  id: "adeptus-custodes",
+  name: "Adeptus Custodes",
+  parentId: null,
+  keywords: ["Imperium", "Adeptus Custodes"],
+  alliance: "Imperium",
+  armyRules: [
+    {
+      id: "aegis-of-the-emperor-adeptus-custodes",
+      name: "Aegis of the Emperor",
+      sections: [],
+      phases: [],
+      text: "Friendly ADEPTUS CUSTODES units with the Aegis of the Emperor ability have Feel No Pain 5+ against mortal wounds.",
+      generated: true,
+      quality: null
+    },
+    {
+      id: "aquila-commander-adeptus-custodes",
+      name: "Aquila Commander",
+      sections: [],
+      phases: [],
+      text: "At the start of the battle round, while this model has the Aquila Commander ability and this model is the Warlord, you gain 1 CP.",
+      generated: true,
+      quality: null
+    },
+    {
+      id: "daughters-of-the-abyss-adeptus-custodes",
+      name: "Daughters of the Abyss",
+      sections: [],
+      phases: [],
+      text: "Friendly ANATHEMA PSYKANA units have Feel No Pain 3+ against Psychic Attacks.\nFriendly ANATHEMA PSYKANA units gain the Psychic Null ability:\n  - While a friendly ADEPTUS CUSTODES unit is within 6\" of this unit, that unit has Feel No Pain 5+ against Psychic Attacks.\nYour army can include ANATHEMA PSYKANA units.\nYou cannot select Anathema Psykana as your Army Faction.\nFriendly ANATHEMA PSYKANA units cannot be your Warlord.",
+      generated: true,
+      quality: null
+    },
+    {
+      id: "martial-katah-adeptus-custodes",
+      name: "Martial Ka\u2019tah",
+      sections: [],
+      phases: [],
+      text: "At the start of your Command phase, friendly ADEPTUS CUSTODES units with the Martial Katah ability are readied.\nYou can: while this unit is readied, select one: Conversai (until the end of the turn, this unit is no longer readied; during your Command phase, this unit is eligible to start an Action even if it is within Engagement Range of enemy units or it is Battle-shocked; this unit is eligible to shoot even if it is performing an Action) / Calistus (when this unit is selected to move, until the end of the phase, this unit is no longer readied; during your Movement phase, this unit can move over models as though they were not there, during its Normal, Advance and Fall Back moves) / Salvus (when this unit is selected to shoot, until the end of the phase, this unit is no longer readied; during your Shooting phase, this unit ignores any modifiers to its Ballistic Skill characteristics; this unit ignores any modifiers to its Hit and Wound rolls) / Dacatarai (at the start of the Fight phase, until the end of the phase, this unit is no longer readied; while making melee attacks against an enemy unit (excluding MONSTER or VEHICLE units), you can re-roll Hit rolls of 1) / Kaptaris (at the start of the Fight phase, until the end of the phase, this unit is no longer readied; against melee attacks, subtract 1 from the attacking unit's Hit rolls) / Rendax (when this unit is selected to fight, until the end of the phase, this unit is no longer readied; during the Fight phase against MONSTER or VEHICLE targets, melee weapons equipped by models in this unit gain [LETHAL HITS]).",
+      generated: true,
+      quality: null
+    },
+    {
+      id: "special-move-types-adeptus-custodes",
+      name: "Special Move Types",
+      sections: [],
+      phases: [],
+      text: "Shock Disembark Move (the Shock mode of a Disembark move):\n  - Each model is set up wholly within 3\" of that Transport.\n  - A unit can make this move only if this unit is embarked and the Transport this unit is embarked within is on the battlefield and this unit did not embark this phase.\n  - After it moves, until the end of the turn, this unit cannot declare a charge.",
+      generated: true,
+      quality: null
+    }
+  ],
+  keywordLimits: [],
+  choiceGroups: [],
+  units: [
+    {
+      id: "allarus-custodians",
+      name: "Allarus Custodians",
+      aliases: [],
+      bsdata: ["c8a6-a4c5-703e-b717"],
+      itemRefs: {
+        "4863-f443-2b45-e18b": "balistus-grenade-launcher",
+        "3b38-fa2c-6bc7-f457": "castellan-axe",
+        "696c-b986-138f-37d5": "castellan-axe",
+        "94b3-ef7f-f71f-c86e": "castellan-axe",
+        "8a20-8c22-9f1a-bfdc": "guardian-spear-allarus-custodians",
+        "9269-d5ba-f2a-c30f": "guardian-spear-allarus-custodians",
+        "ab4a-1a4f-5898-70db": "guardian-spear-allarus-custodians",
+        "e823-5718-f1b6-2702": "guardian-spear-allarus-custodians"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Terminator", "Imperium", "Allarus Custodians"],
+      factionKeywords: ["Adeptus Custodes"],
+      owned: ["Infantry", "Terminator", "Imperium", "Allarus Custodians", "Adeptus Custodes"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[2, null, 180, 1, 2], [3, null, 270, 1, 2], [2, null, 210, 3, null], [3, null, 300, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "vexilla-adeptus-custodes",
+        "deep-strike",
+        "slayer-of-tyrants-adeptus-custodes",
+        "aegis-of-the-emperor-adeptus-custodes",
+        "martial-katah-adeptus-custodes"
+      ],
+      profiles: [{ name: "Allarus Custodians", stats: { M: "7\"", T: "8", SV: "2+", W: "6", LD: "5+", OC: "2", INV: "4+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "balistus-grenade-launcher",
+          name: "Balistus grenade launcher",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Balistus Grenade Launcher",
+              range: "18\"",
+              a: "3",
+              skill: "2+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Assault", "Blast 1"]
+            }
+          ]
+        },
+        {
+          id: "castellan-axe",
+          name: "Castellan axe",
+          type: "ranged",
+          profiles: [
+            { name: "Castellan Axe", range: "24\"", a: "2", skill: "2+", s: "5", ap: "-1", d: "2", abilities: ["Assault", "Rapid Fire 2"] },
+            { name: "Castellan Axe", range: "Melee", a: "3", skill: "2+", s: "10", ap: "-2", d: "4", abilities: [] }
+          ]
+        },
+        {
+          id: "guardian-spear-allarus-custodians",
+          name: "Guardian spear",
+          type: "melee",
+          profiles: [
+            { name: "Guardian Spear", range: "Melee", a: "6", skill: "2+", s: "8", ap: "-2", d: "2", abilities: [] },
+            { name: "Guardian Spear", range: "24\"", a: "2", skill: "2+", s: "5", ap: "-1", d: "2", abilities: ["Assault", "Rapid Fire 2"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "vexilla-adeptus-custodes",
+          name: "Vexilla",
+          label: "Vexilla",
+          kind: "unit",
+          wargear: "vexilla",
+          phases: ["command"],
+          text: "Add 1 to this unit's Objective Control characteristic.\nThis unit ignores any modifiers to its Leadership characteristics.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "slayer-of-tyrants-adeptus-custodes",
+          name: "Slayer of Tyrants",
+          label: "Slayer of Tyrants",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While making melee attacks, when the target's T is more than the attack's T, add 1 to this unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "aegis-of-the-emperor-adeptus-custodes",
+          name: "Aegis of the Emperor",
+          label: "Aegis of the Emperor",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "martial-katah-adeptus-custodes",
+          name: "Martial Ka\u2019tah",
+          label: "Martial Ka\u2019tah",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Allarus Custodians",
+          min: 2,
+          max: 3,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "balistus-grenade-launcher": "Balistus grenade launcher",
+        "castellan-axe": "Castellan axe",
+        "guardian-spear-allarus-custodians": "Guardian spear",
+        vexilla: "Vexilla"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Allarus Custodians",
+            label: "Allarus Custodians",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["balistus-grenade-launcher", 1], ["castellan-axe", 1], ["vexilla", 1]],
+                  [["balistus-grenade-launcher", 1], ["castellan-axe", 1]],
+                  [["balistus-grenade-launcher", 1], ["guardian-spear-allarus-custodians", 1], ["vexilla", 1]],
+                  [["balistus-grenade-launcher", 1], ["guardian-spear-allarus-custodians", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["balistus-grenade-launcher", 1], ["guardian-spear-allarus-custodians", 1]],
+            bare: 0,
+            caps: [["vexilla", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: [
+          {
+            row: "Allarus Custodians",
+            choices: [
+              { items: [["castellan-axe", 1]], substitute: false },
+              { items: [["guardian-spear-allarus-custodians", 1]], substitute: false }
+            ]
+          }
+        ]
+      },
+      sizes: [
+        {
+          models: 2,
+          splits: [{ rows: [2], loadout: { rows: [[{ mode: "regular", picks: [[3]] }, { mode: "regular", picks: [[3]] }]], unit: [] } }]
+        },
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[3]] }, { mode: "regular", picks: [[3]] }, { mode: "regular", picks: [[3]] }]],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "aquilon-terminators-with-solarite-power-gauntlets",
+      name: "Aquilon Terminators with Solarite Power Gauntlets",
+      aliases: [],
+      bsdata: ["03bc-0141-b967-40e0"],
+      itemRefs: { "5ec7-5d19-a18b-25e4": "solerite-power-gauntlet" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Terminator", "Imperium", "Aquilon Terminators with Solarite Power Gauntlets"],
+      factionKeywords: ["Adeptus Custodes"],
+      owned: ["Infantry", "Terminator", "Imperium", "Aquilon Terminators with Solarite Power Gauntlets", "Adeptus Custodes"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 285, 1, 2], [3, null, 315, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["deep-strike", "dread-foe-adeptus-custodes", "aegis-of-the-emperor-adeptus-custodes", "martial-katah-adeptus-custodes"],
+      profiles: [{ name: "Aquilon Custodians", stats: { M: "7\"", T: "8", SV: "2+", W: "6", LD: "5+", OC: "2", INV: "4+" }, notes: "" }],
+      base: "50mm",
+      weapons: [
+        {
+          id: "solerite-power-gauntlet",
+          name: "Solarite Power Gauntlet",
+          type: "melee",
+          profiles: [{ name: "Solarite Power Gauntlet", range: "Melee", a: "5", skill: "2+", s: "10", ap: "-2", d: "3", abilities: [] }]
+        },
+        {
+          id: "adrathic-combi-destructor",
+          name: "Adrathic Combi-destructor",
+          type: "ranged",
+          profiles: [{ name: "Adrathic Combi-destructor", range: "12\"", a: "2", skill: "2+", s: "5", ap: "-2", d: "3", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "dread-foe-adeptus-custodes",
+          name: "Dread Foe",
+          label: "Dread Foe",
+          kind: "unit",
+          wargear: null,
+          phases: ["charge", "fight"],
+          text: "While the target does not have the MONSTER or VEHICLE keyword, improve the Armour Penetration characteristic of melee weapons equipped by models in this unit by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "aegis-of-the-emperor-adeptus-custodes",
+          name: "Aegis of the Emperor",
+          label: "Aegis of the Emperor",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "martial-katah-adeptus-custodes",
+          name: "Martial Ka\u2019tah",
+          label: "Martial Ka\u2019tah",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Aquilon Custodians",
+          min: 3,
+          max: 3,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "solerite-power-gauntlet": "Solarite Power Gauntlet", "adrathic-combi-destructor": "Adrathic Combi-destructor" },
+      loadout: {
+        rows: [
+          {
+            name: "Aquilon Custodians",
+            label: "Aquilon Custodians",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["adrathic-combi-destructor", 1], ["solerite-power-gauntlet", 1]]] }],
+            alternate: [],
+            template: [["adrathic-combi-destructor", 1], ["solerite-power-gauntlet", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "aquilon-terminators-with-solarite-power-talons",
+      name: "Aquilon Terminators with Solarite Power Talons",
+      aliases: [],
+      bsdata: [],
+      itemRefs: {
+        "47e0-7c05-18ba-bb02": "lastrum-storm-bolter",
+        "d9a6-8dbd-2c01-862b": "lastrum-storm-bolter",
+        "3d65-400b-7524-120f": "infernus-firepike",
+        "8ec2-b211-8106-228a": "solerite-power-talon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Imperium", "Infantry", "Terminator", "Aquilon Terminators with Solarite Power Talons"],
+      factionKeywords: ["Adeptus Custodes"],
+      owned: ["Imperium", "Infantry", "Terminator", "Aquilon Terminators with Solarite Power Talons", "Adeptus Custodes"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 275, 1, 2], [3, null, 305, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deep-strike",
+        "reap-a-terrible-tally-adeptus-custodes",
+        "aegis-of-the-emperor-adeptus-custodes",
+        "martial-katah-adeptus-custodes"
+      ],
+      profiles: [{ name: "Aquilon Custodians", stats: { M: "7\"", T: "8", SV: "2+", W: "6", LD: "5+", OC: "2", INV: "-" }, notes: "" }],
+      base: "50mm",
+      weapons: [
+        {
+          id: "lastrum-storm-bolter",
+          name: "Lastrum storm bolter",
+          type: "ranged",
+          profiles: [
+            { name: "Lastrum Storm Bolter", range: "24\"", a: "3", skill: "2+", s: "5", ap: "-1", d: "1", abilities: ["Rapid Fire 3"] }
+          ]
+        },
+        {
+          id: "infernus-firepike",
+          name: "Infernus firepike",
+          type: "ranged",
+          profiles: [
+            { name: "Infernus Firepike", range: "12\"", a: "3", skill: "N/A", s: "5", ap: "-1", d: "1", abilities: ["Blast 2", "Torrent"] }
+          ]
+        },
+        {
+          id: "solerite-power-talon",
+          name: "Solarite Power Talon",
+          type: "melee",
+          profiles: [
+            { name: "Solarite Power Talon", range: "Melee", a: "6", skill: "2+", s: "6", ap: "-2", d: "1", abilities: ["Sustained Hits 2"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "reap-a-terrible-tally-adeptus-custodes",
+          name: "Reap a Terrible Tally",
+          label: "Reap a Terrible Tally",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Against INFANTRY targets:\n  - You can re-roll Hit rolls of 1.\n  - You can re-roll Wound rolls of 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "aegis-of-the-emperor-adeptus-custodes",
+          name: "Aegis of the Emperor",
+          label: "Aegis of the Emperor",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "martial-katah-adeptus-custodes",
+          name: "Martial Ka\u2019tah",
+          label: "Martial Ka\u2019tah",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Aquilon Custodians",
+          min: 3,
+          max: 3,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "lastrum-storm-bolter": "Lastrum storm bolter",
+        "infernus-firepike": "Infernus firepike",
+        "solerite-power-talon": "Solarite Power Talon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Aquilon Custodians",
+            label: "Aquilon Custodians",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["infernus-firepike", 1], ["solerite-power-talon", 1]],
+                  [["lastrum-storm-bolter", 1], ["solerite-power-talon", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["lastrum-storm-bolter", 1], ["solerite-power-talon", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: [
+          {
+            row: "Aquilon Custodians",
+            choices: [{ items: [["infernus-firepike", 1]], substitute: false }, { items: [["lastrum-storm-bolter", 1]], substitute: false }]
+          }
+        ]
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[1]] }, { mode: "regular", picks: [[1]] }, { mode: "regular", picks: [[1]] }]],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "ares-gunship",
+      name: "Ares Gunship",
+      aliases: [],
+      bsdata: ["9335-74d9-ad68-3ff7"],
+      itemRefs: {
+        "953c-6127-3882-9886": "arachnus-heavy-blaze-cannon",
+        "e2de-e984-c73a-ddf3": "arachnus-heavy-blaze-cannon",
+        "5b7f-74c1-88d2-b1e1": "arachnus-magna-blaze-cannon",
+        "f12f-4184-ea9a-efbc": "armoured-hull-ares-gunship"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Aircraft", "Fly", "Imperium", "Ares Gunship"],
+      factionKeywords: ["Adeptus Custodes"],
+      owned: ["Vehicle", "Aircraft", "Fly", "Imperium", "Ares Gunship", "Adeptus Custodes"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 580, 1, 1], [1, null, 610, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["deadly-demise", "infernus-firebombs-adeptus-custodes", "damaged", "aegis-of-the-emperor-adeptus-custodes"],
+      profiles: [{ name: "Ares Gunship", stats: { M: "-", T: "12", SV: "2+", W: "22", LD: "6+", OC: "-", INV: "5+" }, notes: "" }],
+      base: "160mm",
+      weapons: [
+        {
+          id: "arachnus-heavy-blaze-cannon",
+          name: "Arachnus heavy blaze cannon",
+          type: "ranged",
+          profiles: [
+            { name: "Arachnus Heavy Blaze Cannon", range: "36\"", a: "4", skill: "2+", s: "12", ap: "-3", d: "D3+3", abilities: [] }
+          ]
+        },
+        {
+          id: "arachnus-magna-blaze-cannon",
+          name: "Arachnus magna-blaze cannon",
+          type: "ranged",
+          profiles: [
+            { name: "Arachnus Magna-blaze Cannon", range: "48\"", a: "3", skill: "2+", s: "18", ap: "-3", d: "D6+6", abilities: [] }
+          ]
+        },
+        {
+          id: "armoured-hull-ares-gunship",
+          name: "Armoured hull",
+          type: "melee",
+          profiles: [{ name: "Armoured hull", range: "Melee", a: "9", skill: "4+", s: "9", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "infernus-firebombs-adeptus-custodes",
+          name: "Infernus Firebombs",
+          label: "Infernus Firebombs",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "At the end of your opponent's Fight phase, until the end of your next turn:\n  - Select one enemy unit (excluding AIRCRAFT units) without the Lone Operative ability visible to this model that is within 24\" of this unit:\n    - Each time a ranged attack targets that unit, the attacking weapon has [IGNORES COVER].\n    - Roll one D6 for each model in the selected unit: for each 6+, that unit suffers 1 mortal wound, to a maximum of 6 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-7 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "aegis-of-the-emperor-adeptus-custodes",
+          name: "Aegis of the Emperor",
+          label: "Aegis of the Emperor",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Ares Gunship",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "arachnus-heavy-blaze-cannon": "Arachnus heavy blaze cannon",
+        "arachnus-magna-blaze-cannon": "Arachnus magna-blaze cannon",
+        "armoured-hull-ares-gunship": "Armoured hull"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Ares Gunship",
+            label: "Ares Gunship",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["arachnus-heavy-blaze-cannon", 2], ["arachnus-magna-blaze-cannon", 1], ["armoured-hull-ares-gunship", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["arachnus-heavy-blaze-cannon", 2], ["arachnus-magna-blaze-cannon", 1], ["armoured-hull-ares-gunship", 1]],
+            bare: 0,
+            caps: [["arachnus-magna-blaze-cannon", 1], ["armoured-hull-ares-gunship", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "blade-champion",
+      name: "Blade Champion",
+      aliases: [],
+      bsdata: ["48b7-e713-d5b1-f11c"],
+      itemRefs: { "f906-23b-58ce-a3df": "vaultswords-blade-champion" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Imperium", "Blade Champion"],
+      factionKeywords: ["Adeptus Custodes"],
+      owned: ["Infantry", "Character", "Imperium", "Blade Champion", "Adeptus Custodes"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 175, 1, 2], [1, null, 195, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deep-strike",
+        "leader",
+        "swift-onslaught-adeptus-custodes",
+        "sword-of-the-throne-adeptus-custodes",
+        "aegis-of-the-emperor-adeptus-custodes",
+        "martial-katah-adeptus-custodes"
+      ],
+      profiles: [{ name: "Blade Champion", stats: { M: "8\"", T: "7", SV: "2+", W: "7", LD: "5+", OC: "2", INV: "4+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "vaultswords-blade-champion",
+          name: "Vaultswords",
+          type: "melee",
+          profiles: [
+            { name: "Behemor", range: "Melee", a: "5", skill: "2+", s: "10", ap: "-3", d: "3", abilities: ["Devastating Wounds"] },
+            {
+              name: "Hurricanis",
+              range: "Melee",
+              a: "10",
+              skill: "2+",
+              s: "6",
+              ap: "-2",
+              d: "1",
+              abilities: ["Cleave 1", "Sustained Hits 1"]
+            },
+            { name: "Victus", range: "Melee", a: "8", skill: "2+", s: "8", ap: "-3", d: "2", abilities: ["Precision"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "swift-onslaught-adeptus-custodes",
+          name: "Swift Onslaught",
+          label: "Swift Onslaught",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "You can re-roll the Advance roll.\nYou can re-roll the Charge roll.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "sword-of-the-throne-adeptus-custodes",
+          name: "Sword of the Throne",
+          label: "Sword of the Throne",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "At the start of the first battle round:\n  - Select one enemy unit (your Mark target). When your Mark target is destroyed, you must select one enemy unit to replace it. Only one such designation can be active for this unit. For the rest of the battle, each time this model makes an attack against it, while that unit is designated as Mark, add 1 to this model's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "aegis-of-the-emperor-adeptus-custodes",
+          name: "Aegis of the Emperor",
+          label: "Aegis of the Emperor",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "martial-katah-adeptus-custodes",
+          name: "Martial Ka\u2019tah",
+          label: "Martial Ka\u2019tah",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Blade Champion",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "vaultswords-blade-champion": "Vaultswords" },
+      loadout: {
+        rows: [
+          {
+            name: "Blade Champion",
+            label: "Blade Champion",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["vaultswords-blade-champion", 1]]] }],
+            alternate: [],
+            template: [["vaultswords-blade-champion", 1]],
+            bare: 0,
+            caps: [["vaultswords-blade-champion", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["custodian-guard-sodality", "custodian-wardens", "sentinel-guard-sodality"], groups: [] }
+    },
+    {
+      id: "caladius-annihilator-grav-tank",
+      name: "Caladius Annihilator Grav\u2011Tank",
+      aliases: [],
+      bsdata: [],
+      itemRefs: {
+        "62a1-1fa7-70b7-614d": "twin-lastrum-bolt-cannon",
+        "6fdb-341f-d4a6-3946": "twin-lastrum-bolt-cannon",
+        "c403-8089-3eb-cbfc": "twin-lastrum-bolt-cannon",
+        "dca3-638e-52a2-b1b8": "armoured-hull"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Caladius", "Fly", "Grav-assault", "Imperium", "Vehicle", "Frame", "Caladius Annihilator Grav-Tank"],
+      factionKeywords: ["Adeptus Custodes"],
+      owned: [
+        "Caladius",
+        "Fly",
+        "Grav-assault",
+        "Imperium",
+        "Vehicle",
+        "Frame",
+        "Caladius Annihilator Grav-Tank",
+        "Adeptus Custodes",
+        "Caladius Annihilator Grav\u2011Tank"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 250, 1, 2], [1, null, 280, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "advanced-firepower-adeptus-custodes",
+        "damaged",
+        "deadly-demise",
+        "deep-strike",
+        "aegis-of-the-emperor-adeptus-custodes"
+      ],
+      profiles: [
+        { name: "Caladius Annihilator Grav Tank", stats: { M: "10\"", T: "11", SV: "2+", W: "14", LD: "5+", OC: "4", INV: "-" }, notes: "" }
+      ],
+      base: "150 x 95mm",
+      weapons: [
+        {
+          id: "twin-lastrum-bolt-cannon",
+          name: "Twin lastrum bolt cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin Lastrum Bolt Cannon",
+              range: "36\"",
+              a: "3",
+              skill: "2+",
+              s: "6",
+              ap: "-2",
+              d: "2",
+              abilities: ["Sustained Hits 1", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "twin-neutronium-cascade-projectors",
+          name: "Twin Neutronium Cascade Projectors",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin Neutronium Cascade Projectors",
+              range: "12\"",
+              a: "3",
+              skill: "N/A",
+              s: "7",
+              ap: "-2",
+              d: "1",
+              abilities: ["Blast 1", "Torrent", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "arachnus-blaze-carronade",
+          name: "Arachnus Blaze Carronade",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Arachnus Blaze Carronade",
+              range: "48\"",
+              a: "4",
+              skill: "2+",
+              s: "12",
+              ap: "-3",
+              d: "D6+2",
+              abilities: ["Lethal Hits (vs Monster / Vehicle)"]
+            }
+          ]
+        },
+        {
+          id: "armoured-hull",
+          name: "Armoured hull",
+          type: "melee",
+          profiles: [{ name: "Armoured hull", range: "Melee", a: "4", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "advanced-firepower-adeptus-custodes",
+          name: "Advanced Firepower",
+          label: "Advanced Firepower",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While making ranged attacks against an enemy unit with the MONSTER or VEHICLE keyword:\n  - You can re-roll one Hit roll.\n  - You can re-roll one Wound roll.\n  - You can re-roll one Damage roll.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-5 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "aegis-of-the-emperor-adeptus-custodes",
+          name: "Aegis of the Emperor",
+          label: "Aegis of the Emperor",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Caladius Annihilator Grav Tank",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "twin-lastrum-bolt-cannon": "Twin lastrum bolt cannon",
+        "twin-neutronium-cascade-projectors": "Twin Neutronium Cascade Projectors",
+        "arachnus-blaze-carronade": "Arachnus Blaze Carronade",
+        "armoured-hull": "Armoured hull"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Caladius Annihilator Grav Tank",
+            label: "Caladius Annihilator Grav Tank",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["arachnus-blaze-carronade", 1], ["armoured-hull", 1], ["twin-lastrum-bolt-cannon", 1]],
+                  [["arachnus-blaze-carronade", 1], ["armoured-hull", 1], ["twin-neutronium-cascade-projectors", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["arachnus-blaze-carronade", 1], ["armoured-hull", 1], ["twin-lastrum-bolt-cannon", 1]],
+            bare: 0,
+            caps: [
+              ["arachnus-blaze-carronade", 1],
+              ["armoured-hull", 1],
+              ["twin-lastrum-bolt-cannon", 1],
+              ["twin-neutronium-cascade-projectors", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "caladius-grav-tank",
+      name: "Caladius Grav-tank",
+      aliases: [],
+      bsdata: ["3ee2-62a9-af84-1a90"],
+      itemRefs: {
+        "dca3-638e-52a2-b1b8": "armoured-hull",
+        "62a1-1fa7-70b7-614d": "twin-lastrum-bolt-cannon",
+        "6fdb-341f-d4a6-3946": "twin-lastrum-bolt-cannon",
+        "c403-8089-3eb-cbfc": "twin-lastrum-bolt-cannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Fly", "Imperium", "Caladius", "Frame", "Grav-assault", "Caladius Grav-Tank"],
+      factionKeywords: ["Adeptus Custodes"],
+      owned: [
+        "Vehicle",
+        "Fly",
+        "Imperium",
+        "Caladius",
+        "Frame",
+        "Grav-assault",
+        "Caladius Grav-Tank",
+        "Adeptus Custodes",
+        "Caladius Grav-tank"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 230, 1, 2], [1, null, 260, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["deadly-demise", "damaged", "deep-strike", "destructor-optics-adeptus-custodes", "aegis-of-the-emperor-adeptus-custodes"],
+      profiles: [{ name: "Caladius Grav-tank", stats: { M: "10\"", T: "11", SV: "2+", W: "14", LD: "5+", OC: "4", INV: "5+" }, notes: "" }],
+      base: "150 x 95mm",
+      weapons: [
+        {
+          id: "armoured-hull",
+          name: "Armoured hull",
+          type: "melee",
+          profiles: [{ name: "Armoured hull", range: "Melee", a: "4", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "twin-lastrum-bolt-cannon",
+          name: "Twin lastrum bolt cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin Lastrum Bolt Cannon",
+              range: "36\"",
+              a: "3",
+              skill: "2+",
+              s: "6",
+              ap: "-2",
+              d: "2",
+              abilities: ["Sustained Hits 1", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "twin-neutronium-cascade-projectors",
+          name: "Twin Neutronium Cascade Projectors",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin Neutronium Cascade Projectors",
+              range: "12\"",
+              a: "3",
+              skill: "N/A",
+              s: "7",
+              ap: "-2",
+              d: "1",
+              abilities: ["Blast 1", "Torrent", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "iliastus-accelerator-cannon",
+          name: "Iliastus Accelerator Cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Iliastus Accelerator Cannon",
+              range: "48\"",
+              a: "4",
+              skill: "2+",
+              s: "10",
+              ap: "-1",
+              d: "3",
+              abilities: ["Rapid Fire 4", "Sustained Hits 1 (not vs Monster / Vehicle)"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-5 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "destructor-optics-adeptus-custodes",
+          name: "Destructor Optics",
+          label: "Destructor Optics",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While the target does not have the MONSTER or VEHICLE keyword, improve the Armour Penetration characteristic of ranged weapons equipped by models in this unit by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "aegis-of-the-emperor-adeptus-custodes",
+          name: "Aegis of the Emperor",
+          label: "Aegis of the Emperor",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Caladius Grav-Tank",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-hull": "Armoured hull",
+        "twin-lastrum-bolt-cannon": "Twin lastrum bolt cannon",
+        "twin-neutronium-cascade-projectors": "Twin Neutronium Cascade Projectors",
+        "iliastus-accelerator-cannon": "Iliastus Accelerator Cannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Caladius Grav-Tank",
+            label: "Caladius Grav-Tank",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["armoured-hull", 1], ["iliastus-accelerator-cannon", 1], ["twin-lastrum-bolt-cannon", 1]],
+                  [["armoured-hull", 1], ["iliastus-accelerator-cannon", 1], ["twin-neutronium-cascade-projectors", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["armoured-hull", 1], ["iliastus-accelerator-cannon", 1], ["twin-lastrum-bolt-cannon", 1]],
+            bare: 0,
+            caps: [
+              ["armoured-hull", 1],
+              ["iliastus-accelerator-cannon", 1],
+              ["twin-lastrum-bolt-cannon", 1],
+              ["twin-neutronium-cascade-projectors", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "contemptor-achillus-dreadnought",
+      name: "Contemptor-Achillus Dreadnought",
+      aliases: [],
+      bsdata: ["db3b-02cd-87a2-3b52"],
+      itemRefs: { "47e0-7c05-18ba-bb02": "lastrum-storm-bolter", "d9a6-8dbd-2c01-862b": "lastrum-storm-bolter" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Imperium", "Dreadnought", "Contemptor-Achillus Dreadnought"],
+      factionKeywords: ["Adeptus Custodes"],
+      owned: ["Vehicle", "Walker", "Imperium", "Dreadnought", "Contemptor-Achillus Dreadnought", "Adeptus Custodes"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 230, 1, 2], [1, null, 260, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deadly-demise",
+        "damaged",
+        "unyielding-ancient-adeptus-custodes",
+        "aegis-of-the-emperor-adeptus-custodes",
+        "martial-katah-adeptus-custodes"
+      ],
+      profiles: [
+        {
+          name: "Contemptor-Achillus Dreadnought",
+          stats: { M: "9\"", T: "10", SV: "2+", W: "12", LD: "5+", OC: "3", INV: "5+" },
+          notes: ""
+        }
+      ],
+      base: "60mm",
+      weapons: [
+        {
+          id: "lastrum-storm-bolter",
+          name: "Lastrum storm bolter",
+          type: "ranged",
+          profiles: [
+            { name: "Lastrum Storm Bolter", range: "24\"", a: "3", skill: "2+", s: "5", ap: "-1", d: "1", abilities: ["Rapid Fire 3"] }
+          ]
+        },
+        {
+          id: "dreadspear",
+          name: "Dreadspear",
+          type: "ranged",
+          profiles: [
+            { name: "Dreadspear", range: "18\"", a: "2", skill: "2+", s: "10", ap: "-3", d: "D3+2", abilities: [] },
+            { name: "Dreadspear", range: "Melee", a: "5", skill: "2+", s: "12", ap: "-3", d: "D3+3", abilities: ["Lance"] }
+          ]
+        },
+        {
+          id: "adrathic-combi-destructor",
+          name: "Adrathic Combi-destructor",
+          type: "ranged",
+          profiles: [{ name: "Adrathic Combi-destructor", range: "12\"", a: "2", skill: "2+", s: "5", ap: "-2", d: "3", abilities: [] }]
+        },
+        {
+          id: "twin-infernus-incinerator",
+          name: "Twin Infernus Incinerator",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin Infernus Incinerator",
+              range: "12\"",
+              a: "3",
+              skill: "N/A",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Blast 2", "Torrent", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "unyielding-ancient-adeptus-custodes",
+          name: "Unyielding Ancient",
+          label: "Unyielding Ancient",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When the attack's S is more than the target's T, subtract 1 from the attacking unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "aegis-of-the-emperor-adeptus-custodes",
+          name: "Aegis of the Emperor",
+          label: "Aegis of the Emperor",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "martial-katah-adeptus-custodes",
+          name: "Martial Ka\u2019tah",
+          label: "Martial Ka\u2019tah",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Contemptor-Achillus Dreadnought",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "lastrum-storm-bolter": "Lastrum storm bolter",
+        dreadspear: "Dreadspear",
+        "adrathic-combi-destructor": "Adrathic Combi-destructor",
+        "twin-infernus-incinerator": "Twin Infernus Incinerator"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Contemptor-Achillus Dreadnought",
+            label: "Contemptor-Achillus Dreadnought",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["adrathic-combi-destructor", 2], ["dreadspear", 1]],
+                  [["dreadspear", 1], ["lastrum-storm-bolter", 2]],
+                  [["dreadspear", 1], ["twin-infernus-incinerator", 2]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["dreadspear", 1], ["lastrum-storm-bolter", 2]],
+            bare: 0,
+            caps: [["dreadspear", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "contemptor-galatus-dreadnought",
+      name: "Contemptor-Galatus Dreadnought",
+      aliases: [],
+      bsdata: ["4988-d93e-5034-2b3c"],
+      itemRefs: {},
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Imperium", "Dreadnought", "Contemptor-Galatus Dreadnought"],
+      factionKeywords: ["Adeptus Custodes"],
+      owned: ["Vehicle", "Walker", "Imperium", "Dreadnought", "Contemptor-Galatus Dreadnought", "Adeptus Custodes"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 220, 1, 2], [1, null, 250, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deadly-demise",
+        "damaged",
+        "unyielding-ancient-adeptus-custodes",
+        "aegis-of-the-emperor-adeptus-custodes",
+        "martial-katah-adeptus-custodes"
+      ],
+      profiles: [
+        { name: "Contemptor-Galatus Dreadnought", stats: { M: "9\"", T: "10", SV: "2+", W: "12", LD: "5+", OC: "3", INV: "4+" }, notes: "" }
+      ],
+      base: "60mm",
+      weapons: [
+        {
+          id: "warblade",
+          name: "Warblade",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Warblade",
+              range: "12\"",
+              a: "4",
+              skill: "N/A",
+              s: "6",
+              ap: "-1",
+              d: "2",
+              abilities: ["Blast 2", "Torrent", "Twin-linked"]
+            },
+            {
+              name: "Warblade",
+              range: "Melee",
+              a: "8",
+              skill: "2+",
+              s: "10",
+              ap: "-2",
+              d: "3",
+              abilities: ["Cleave 1", "Sustained Hits 1 (not vs Monster / Vehicle)"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "unyielding-ancient-adeptus-custodes",
+          name: "Unyielding Ancient",
+          label: "Unyielding Ancient",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When the attack's S is more than the target's T, subtract 1 from the attacking unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "aegis-of-the-emperor-adeptus-custodes",
+          name: "Aegis of the Emperor",
+          label: "Aegis of the Emperor",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "martial-katah-adeptus-custodes",
+          name: "Martial Ka\u2019tah",
+          label: "Martial Ka\u2019tah",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Contemptor-Galatus Dreadnought",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { warblade: "Warblade" },
+      loadout: {
+        rows: [
+          {
+            name: "Contemptor-Galatus Dreadnought",
+            label: "Contemptor-Galatus Dreadnought",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["warblade", 1]]] }],
+            alternate: [],
+            template: [["warblade", 1]],
+            bare: 0,
+            caps: [["warblade", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "coronus-grav-carrier",
+      name: "Coronus Grav-carrier",
+      aliases: [],
+      bsdata: ["f35e-ef9c-9ef4-77e1"],
+      itemRefs: {
+        "66-f0fd-e679-7c3d": "armoured-hull-coronus-grav-carrier",
+        "2693-63bf-611f-37fe": "twin-arachnus-blaze-cannon",
+        "c515-ed5-b39e-691a": "twin-arachnus-blaze-cannon",
+        "62a1-1fa7-70b7-614d": "twin-lastrum-bolt-cannon",
+        "6fdb-341f-d4a6-3946": "twin-lastrum-bolt-cannon",
+        "c403-8089-3eb-cbfc": "twin-lastrum-bolt-cannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Transport", "Fly", "Imperium", "Frame", "Grav-assault", "Coronus Grav-Carrier"],
+      factionKeywords: ["Adeptus Custodes"],
+      owned: [
+        "Vehicle",
+        "Transport",
+        "Fly",
+        "Imperium",
+        "Frame",
+        "Grav-assault",
+        "Coronus Grav-Carrier",
+        "Adeptus Custodes",
+        "Coronus Grav-carrier"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 225, 1, 2], [1, null, 245, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deadly-demise",
+        "damaged",
+        "assault-vehicle-adeptus-custodes",
+        "deep-strike",
+        "repulsor-suspensor-technology-adeptus-custodes",
+        "aegis-of-the-emperor-adeptus-custodes"
+      ],
+      profiles: [
+        { name: "Coronus Grav-carrier", stats: { M: "12\"", T: "12", SV: "2+", W: "16", LD: "5+", OC: "5", INV: "5+" }, notes: "" }
+      ],
+      base: "150 x 95mm",
+      weapons: [
+        {
+          id: "armoured-hull-coronus-grav-carrier",
+          name: "Armoured hull",
+          type: "melee",
+          profiles: [{ name: "Armoured hull", range: "Melee", a: "6", skill: "4+", s: "8", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "twin-arachnus-blaze-cannon",
+          name: "Twin arachnus blaze cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin Arachnus Blaze Cannon",
+              range: "24\"",
+              a: "2",
+              skill: "2+",
+              s: "10",
+              ap: "-3",
+              d: "D3+2",
+              abilities: ["Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "twin-lastrum-bolt-cannon",
+          name: "Twin lastrum bolt cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin Lastrum Bolt Cannon",
+              range: "36\"",
+              a: "3",
+              skill: "2+",
+              s: "6",
+              ap: "-2",
+              d: "2",
+              abilities: ["Sustained Hits 1", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "twin-neutronium-cascade-projectors",
+          name: "Twin Neutronium Cascade Projectors",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin Neutronium Cascade Projectors",
+              range: "12\"",
+              a: "3",
+              skill: "N/A",
+              s: "7",
+              ap: "-2",
+              d: "1",
+              abilities: ["Blast 1", "Torrent", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-6 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "assault-vehicle-adeptus-custodes",
+          name: "Assault Vehicle",
+          label: "Assault Vehicle",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this unit ends an Advance move, during your Movement phase, friendly units embarked within this unit can disembark using the Shock Disembarkation rules.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "repulsor-suspensor-technology-adeptus-custodes",
+          name: "Repulsor Suspensor Technology (Once per phase, per unit)",
+          label: "Repulsor Suspensor Technology (Once per phase, per unit)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "After an enemy unit shoots, once per phase per unit, during your opponent's Shooting phase, if this unit lost one or more wounds from the triggering attacks, while this unit is unengaged, this unit can make a Normal move of up to D6\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "aegis-of-the-emperor-adeptus-custodes",
+          name: "Aegis of the Emperor",
+          label: "Aegis of the Emperor",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 8, excluded: [] },
+      rows: [
+        {
+          name: "Coronus Grav-Carrier",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-hull-coronus-grav-carrier": "Armoured hull",
+        "twin-arachnus-blaze-cannon": "Twin arachnus blaze cannon",
+        "twin-lastrum-bolt-cannon": "Twin lastrum bolt cannon",
+        "twin-neutronium-cascade-projectors": "Twin Neutronium Cascade Projectors"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Coronus Grav-Carrier",
+            label: "Coronus Grav-Carrier",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["armoured-hull-coronus-grav-carrier", 1], ["twin-arachnus-blaze-cannon", 1], ["twin-lastrum-bolt-cannon", 1]],
+                  [["armoured-hull-coronus-grav-carrier", 1], ["twin-arachnus-blaze-cannon", 1], ["twin-neutronium-cascade-projectors", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["armoured-hull-coronus-grav-carrier", 1], ["twin-arachnus-blaze-cannon", 1], ["twin-lastrum-bolt-cannon", 1]],
+            bare: 0,
+            caps: [
+              ["armoured-hull-coronus-grav-carrier", 1],
+              ["twin-arachnus-blaze-cannon", 1],
+              ["twin-lastrum-bolt-cannon", 1],
+              ["twin-neutronium-cascade-projectors", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "custodian-guard-sodality",
+      name: "Custodian Guard Sodality",
+      aliases: [],
+      bsdata: ["91b3-2e1c-e642-d213"],
+      itemRefs: {
+        "8a20-8c22-9f1a-bfdc": "guardian-spear-custodian-guard-sodality",
+        "9269-d5ba-f2a-c30f": "guardian-spear-custodian-guard-sodality",
+        "ab4a-1a4f-5898-70db": "guardian-spear-custodian-guard-sodality",
+        "e823-5718-f1b6-2702": "guardian-spear-custodian-guard-sodality"
+      },
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Battleline", "Imperium", "Trusted Sentinel", "Custodian Guard Sodality"],
+      factionKeywords: ["Adeptus Custodes"],
+      owned: ["Infantry", "Battleline", "Imperium", "Trusted Sentinel", "Custodian Guard Sodality", "Adeptus Custodes"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 240, 1, 3], [3, null, 270, 4, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deep-strike",
+        "vexilla-adeptus-custodes",
+        "impenetrable-defence-adeptus-custodes",
+        "aegis-of-the-emperor-adeptus-custodes",
+        "martial-katah-adeptus-custodes"
+      ],
+      profiles: [{ name: "Custodian Guard", stats: { M: "8\"", T: "7", SV: "2+", W: "5", LD: "5+", OC: "3", INV: "4+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "guardian-spear-custodian-guard-sodality",
+          name: "Guardian spear",
+          type: "melee",
+          profiles: [
+            { name: "Guardian Spear", range: "Melee", a: "6", skill: "2+", s: "8", ap: "-2", d: "2", abilities: [] },
+            { name: "Guardian Spear", range: "24\"", a: "2", skill: "2+", s: "5", ap: "-1", d: "2", abilities: ["Assault", "Rapid Fire 2"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "vexilla-adeptus-custodes",
+          name: "Vexilla",
+          label: "Vexilla",
+          kind: "unit",
+          wargear: "vexilla",
+          phases: ["command"],
+          text: "Add 1 to this unit's Objective Control characteristic.\nThis unit ignores any modifiers to its Leadership characteristics.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "impenetrable-defence-adeptus-custodes",
+          name: "Impenetrable Defence",
+          label: "Impenetrable Defence",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Against a unit that is not a MONSTER or VEHICLE, while this unit is within range of an objective marker or while the target is within range of an objective marker, this unit's weapons gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "aegis-of-the-emperor-adeptus-custodes",
+          name: "Aegis of the Emperor",
+          label: "Aegis of the Emperor",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "martial-katah-adeptus-custodes",
+          name: "Martial Ka\u2019tah",
+          label: "Martial Ka\u2019tah",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Custodian Guard",
+          min: 3,
+          max: 3,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "guardian-spear-custodian-guard-sodality": "Guardian spear", vexilla: "Vexilla" },
+      loadout: {
+        rows: [
+          {
+            name: "Custodian Guard",
+            label: "Custodian Guard",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["vexilla", 1]]] },
+              { picks: 1, repeats: false, choices: [[["guardian-spear-custodian-guard-sodality", 1]]] }
+            ],
+            alternate: [],
+            template: [["guardian-spear-custodian-guard-sodality", 1]],
+            bare: 0,
+            caps: [["vexilla", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [{ row: "Custodian Guard", points: [[3, 1, null]], choices: [[["vexilla", 1]]] }],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }, { mode: "regular", picks: [[0], [0]] }, { mode: "regular", picks: [[0], [0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "custodian-wardens",
+      name: "Custodian Wardens",
+      aliases: [],
+      bsdata: ["9610-b148-8433-93b8"],
+      itemRefs: {
+        "3b38-fa2c-6bc7-f457": "castellan-axe",
+        "696c-b986-138f-37d5": "castellan-axe",
+        "94b3-ef7f-f71f-c86e": "castellan-axe",
+        "8a20-8c22-9f1a-bfdc": "guardian-spear-custodian-wardens",
+        "9269-d5ba-f2a-c30f": "guardian-spear-custodian-wardens",
+        "ab4a-1a4f-5898-70db": "guardian-spear-custodian-wardens",
+        "e823-5718-f1b6-2702": "guardian-spear-custodian-wardens"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Imperium", "Custodian Wardens", "Trusted Sentinel"],
+      factionKeywords: ["Adeptus Custodes"],
+      owned: ["Infantry", "Imperium", "Custodian Wardens", "Trusted Sentinel", "Adeptus Custodes"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[2, null, 200, 1, 1], [3, null, 295, 1, 1], [2, null, 230, 2, null], [3, null, 325, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "living-fortress-adeptus-custodes",
+        "deep-strike",
+        "vexilla-adeptus-custodes",
+        "aegis-of-the-emperor-adeptus-custodes",
+        "martial-katah-adeptus-custodes"
+      ],
+      profiles: [{ name: "Custodian Wardens", stats: { M: "8\"", T: "7", SV: "2+", W: "6", LD: "5+", OC: "2", INV: "4+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "castellan-axe",
+          name: "Castellan axe",
+          type: "ranged",
+          profiles: [
+            { name: "Castellan Axe", range: "24\"", a: "2", skill: "2+", s: "5", ap: "-1", d: "2", abilities: ["Assault", "Rapid Fire 2"] },
+            { name: "Castellan Axe", range: "Melee", a: "3", skill: "2+", s: "10", ap: "-2", d: "4", abilities: [] }
+          ]
+        },
+        {
+          id: "guardian-spear-custodian-wardens",
+          name: "Guardian spear",
+          type: "melee",
+          profiles: [
+            { name: "Guardian Spear", range: "Melee", a: "6", skill: "2+", s: "8", ap: "-2", d: "2", abilities: [] },
+            { name: "Guardian Spear", range: "24\"", a: "2", skill: "2+", s: "5", ap: "-1", d: "2", abilities: ["Assault", "Rapid Fire 2"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "living-fortress-adeptus-custodes",
+          name: "Living Fortress",
+          label: "Living Fortress",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "Worsen the Armour Penetration characteristic of the attacking unit's attacks by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "vexilla-adeptus-custodes",
+          name: "Vexilla",
+          label: "Vexilla",
+          kind: "unit",
+          wargear: "vexilla",
+          phases: ["command"],
+          text: "Add 1 to this unit's Objective Control characteristic.\nThis unit ignores any modifiers to its Leadership characteristics.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "aegis-of-the-emperor-adeptus-custodes",
+          name: "Aegis of the Emperor",
+          label: "Aegis of the Emperor",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "martial-katah-adeptus-custodes",
+          name: "Martial Ka\u2019tah",
+          label: "Martial Ka\u2019tah",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Custodian Wardens",
+          min: 2,
+          max: 3,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "castellan-axe": "Castellan axe", "guardian-spear-custodian-wardens": "Guardian spear", vexilla: "Vexilla" },
+      loadout: {
+        rows: [
+          {
+            name: "Custodian Wardens",
+            label: "Custodian Wardens",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["vexilla", 1]]] },
+              { picks: 1, repeats: false, choices: [[["castellan-axe", 1]], [["guardian-spear-custodian-wardens", 1]]] }
+            ],
+            alternate: [],
+            template: [["guardian-spear-custodian-wardens", 1]],
+            bare: 0,
+            caps: [["vexilla", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: [
+          {
+            row: "Custodian Wardens",
+            choices: [
+              { items: [["castellan-axe", 1]], substitute: false },
+              { items: [["guardian-spear-custodian-wardens", 1]], substitute: false }
+            ]
+          }
+        ]
+      },
+      sizes: [
+        {
+          models: 2,
+          splits: [
+            { rows: [2], loadout: { rows: [[{ mode: "regular", picks: [[0], [1]] }, { mode: "regular", picks: [[0], [1]] }]], unit: [] } }
+          ]
+        },
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }, { mode: "regular", picks: [[0], [1]] }, { mode: "regular", picks: [[0], [1]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "gyrfalcon-jetbike-sodality",
+      name: "Gyrfalcon Jetbike Sodality",
+      aliases: [],
+      bsdata: ["00ab-41c4-cf52-4ad2"],
+      itemRefs: { "8e79-eebf-91fc-472a": "adrathic-devastator", "5a6-6596-5ea3-1140": "lastrum-bolt-cannon" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Fly", "Imperium", "Gyrfalcon Jetbike Sodality"],
+      factionKeywords: ["Adeptus Custodes"],
+      owned: ["Mounted", "Fly", "Imperium", "Gyrfalcon Jetbike Sodality", "Adeptus Custodes"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[2, null, 260, 1, 1], [2, null, 280, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["death-blow-adeptus-custodes", "deep-strike", "aegis-of-the-emperor-adeptus-custodes", "martial-katah-adeptus-custodes"],
+      profiles: [{ name: "Agamatus Custodians", stats: { M: "12\"", T: "8", SV: "2+", W: "9", LD: "5+", OC: "2", INV: "4+" }, notes: "" }],
+      base: "75 x 42mm",
+      weapons: [
+        {
+          id: "adrathic-devastator",
+          name: "Adrathic devastator",
+          type: "ranged",
+          profiles: [{ name: "Adrathic Devastator", range: "18\"", a: "3", skill: "2+", s: "8", ap: "-2", d: "3", abilities: [] }]
+        },
+        {
+          id: "lastrum-bolt-cannon",
+          name: "Lastrum bolt cannon",
+          type: "ranged",
+          profiles: [
+            { name: "Lastrum Bolt Cannon", range: "36\"", a: "3", skill: "2+", s: "6", ap: "-2", d: "2", abilities: ["Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "solarite-power-lance",
+          name: "Solarite Power Lance",
+          type: "melee",
+          profiles: [{ name: "Solarite Power Lance", range: "Melee", a: "5", skill: "2+", s: "8", ap: "-2", d: "3", abilities: ["Lance"] }]
+        },
+        {
+          id: "arachnus-volley-cannon",
+          name: "Arachnus Volley Cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Arachnus Volley Cannon",
+              range: "24\"",
+              a: "8",
+              skill: "2+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Devastating Wounds", "Sustained Hits 1"]
+            }
+          ]
+        },
+        {
+          id: "twin-corvae-las-pulser",
+          name: "Twin Corvae Las-pulser",
+          type: "ranged",
+          profiles: [
+            { name: "Twin Corvae Las-pulser", range: "18\"", a: "1", skill: "2+", s: "10", ap: "-3", d: "D3+2", abilities: ["Twin-linked"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "death-blow-adeptus-custodes",
+          name: "Death Blow",
+          label: "Death Blow",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "If this unit charged this turn, improve the Armour Penetration characteristic of melee weapons equipped by models in this unit by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "aegis-of-the-emperor-adeptus-custodes",
+          name: "Aegis of the Emperor",
+          label: "Aegis of the Emperor",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "martial-katah-adeptus-custodes",
+          name: "Martial Ka\u2019tah",
+          label: "Martial Ka\u2019tah",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Agamatus Custodians",
+          min: 2,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "adrathic-devastator": "Adrathic devastator",
+        "lastrum-bolt-cannon": "Lastrum bolt cannon",
+        "solarite-power-lance": "Solarite Power Lance",
+        "arachnus-volley-cannon": "Arachnus Volley Cannon",
+        "twin-corvae-las-pulser": "Twin Corvae Las-pulser"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Agamatus Custodians",
+            label: "Agamatus Custodians",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["adrathic-devastator", 1]],
+                  [["arachnus-volley-cannon", 1]],
+                  [["lastrum-bolt-cannon", 1]],
+                  [["twin-corvae-las-pulser", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["solarite-power-lance", 1]]] }
+            ],
+            alternate: [],
+            template: [["lastrum-bolt-cannon", 1], ["solarite-power-lance", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: [
+          {
+            row: "Agamatus Custodians",
+            choices: [
+              { items: [["adrathic-devastator", 1]], substitute: false },
+              { items: [["arachnus-volley-cannon", 1]], substitute: false },
+              { items: [["lastrum-bolt-cannon", 1]], substitute: false },
+              { items: [["twin-corvae-las-pulser", 1]], substitute: false }
+            ]
+          }
+        ]
+      },
+      sizes: [
+        {
+          models: 2,
+          splits: [
+            { rows: [2], loadout: { rows: [[{ mode: "regular", picks: [[2], [0]] }, { mode: "regular", picks: [[2], [0]] }]], unit: [] } }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "orion-assault-dropship",
+      name: "Orion Assault Dropship",
+      aliases: [],
+      bsdata: ["9c1a-7efd-ed36-440e"],
+      itemRefs: {
+        "953c-6127-3882-9886": "arachnus-heavy-blaze-cannon",
+        "e2de-e984-c73a-ddf3": "arachnus-heavy-blaze-cannon",
+        "8448-c4be-d3c9-9982": "armoured-hull-orion-assault-dropship",
+        "5180-f29f-b869-8d25": "spiculus-heavy-bolt-launcher",
+        "62a1-1fa7-70b7-614d": "twin-lastrum-bolt-cannon",
+        "6fdb-341f-d4a6-3946": "twin-lastrum-bolt-cannon",
+        "c403-8089-3eb-cbfc": "twin-lastrum-bolt-cannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Transport", "Fly", "Imperium", "Orion Assault Dropship"],
+      factionKeywords: ["Adeptus Custodes"],
+      owned: ["Vehicle", "Transport", "Fly", "Imperium", "Orion Assault Dropship", "Adeptus Custodes"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 690, 1, 1], [1, null, 740, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["assault-dropship-adeptus-custodes", "hover", "deadly-demise", "damaged", "aegis-of-the-emperor-adeptus-custodes"],
+      profiles: [
+        { name: "Orion Assault Dropship", stats: { M: "14\"", T: "12", SV: "2+", W: "22", LD: "6+", OC: "0", INV: "5+" }, notes: "" }
+      ],
+      base: "160mm",
+      weapons: [
+        {
+          id: "arachnus-heavy-blaze-cannon",
+          name: "Arachnus heavy blaze cannon",
+          type: "ranged",
+          profiles: [
+            { name: "Arachnus Heavy Blaze Cannon", range: "36\"", a: "4", skill: "2+", s: "12", ap: "-3", d: "D3+3", abilities: [] }
+          ]
+        },
+        {
+          id: "armoured-hull-orion-assault-dropship",
+          name: "Armoured hull",
+          type: "melee",
+          profiles: [{ name: "Armoured hull", range: "Melee", a: "9", skill: "4+", s: "9", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "spiculus-heavy-bolt-launcher",
+          name: "Spiculus heavy bolt launcher",
+          type: "ranged",
+          profiles: [
+            { name: "Spiculus Heavy Bolt Launcher", range: "36\"", a: "8", skill: "2+", s: "7", ap: "-1", d: "2", abilities: ["Blast 2"] }
+          ]
+        },
+        {
+          id: "twin-lastrum-bolt-cannon",
+          name: "Twin lastrum bolt cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin Lastrum Bolt Cannon",
+              range: "36\"",
+              a: "3",
+              skill: "2+",
+              s: "6",
+              ap: "-2",
+              d: "2",
+              abilities: ["Sustained Hits 1", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "assault-dropship-adeptus-custodes",
+          name: "Assault Dropship",
+          label: "Assault Dropship",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "charge"],
+          text: "When a friendly ADEPTUS CUSTODES unit embarked within this unit is selected to make a Disembark move using the Tactical Disembarkation rules, during your Movement phase, until the end of the phase, that unit is eligible to declare a charge even if it Advanced this turn.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "hover",
+          name: "Hover",
+          label: "Hover",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-7 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "aegis-of-the-emperor-adeptus-custodes",
+          name: "Aegis of the Emperor",
+          label: "Aegis of the Emperor",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 12, excluded: [] },
+      rows: [
+        {
+          name: "Orion Assault Dropship",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "arachnus-heavy-blaze-cannon": "Arachnus heavy blaze cannon",
+        "armoured-hull-orion-assault-dropship": "Armoured hull",
+        "spiculus-heavy-bolt-launcher": "Spiculus heavy bolt launcher",
+        "twin-lastrum-bolt-cannon": "Twin lastrum bolt cannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Orion Assault Dropship",
+            label: "Orion Assault Dropship",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [
+                    ["arachnus-heavy-blaze-cannon", 2],
+                    ["armoured-hull-orion-assault-dropship", 1],
+                    ["spiculus-heavy-bolt-launcher", 2],
+                    ["twin-lastrum-bolt-cannon", 2]
+                  ]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [
+              ["arachnus-heavy-blaze-cannon", 2],
+              ["armoured-hull-orion-assault-dropship", 1],
+              ["spiculus-heavy-bolt-launcher", 2],
+              ["twin-lastrum-bolt-cannon", 2]
+            ],
+            bare: 0,
+            caps: [["armoured-hull-orion-assault-dropship", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "pallas-grav-attack",
+      name: "Pallas Grav-attack",
+      aliases: [],
+      bsdata: ["06df-2fb2-8dfa-2fce"],
+      itemRefs: {
+        "5645-646-96f-9768": "armoured-hull-pallas-grav-attack",
+        "2693-63bf-611f-37fe": "twin-arachnus-blaze-cannon",
+        "c515-ed5-b39e-691a": "twin-arachnus-blaze-cannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Fly", "Imperium", "Frame", "Grav-assault", "Pallas Grav-Attack"],
+      factionKeywords: ["Adeptus Custodes"],
+      owned: ["Vehicle", "Fly", "Imperium", "Frame", "Grav-assault", "Pallas Grav-Attack", "Adeptus Custodes", "Pallas Grav-attack"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 135, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["deadly-demise", "deep-strike", "mobile-hunter-adeptus-custodes", "aegis-of-the-emperor-adeptus-custodes"],
+      profiles: [{ name: "Pallas Grav-attack", stats: { M: "12\"", T: "9", SV: "2+", W: "10", LD: "5+", OC: "2", INV: "5+" }, notes: "" }],
+      base: "105 x 70mm",
+      weapons: [
+        {
+          id: "armoured-hull-pallas-grav-attack",
+          name: "Armoured hull",
+          type: "melee",
+          profiles: [{ name: "Armoured hull", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "twin-arachnus-blaze-cannon",
+          name: "Twin arachnus blaze cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin Arachnus Blaze Cannon",
+              range: "24\"",
+              a: "2",
+              skill: "2+",
+              s: "10",
+              ap: "-3",
+              d: "D3+2",
+              abilities: ["Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "twin-iliastus-accelerator-fusil",
+          name: "Twin Iliastus Accelerator Fusil",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin Iliastus Accelerator Fusil",
+              range: "48\"",
+              a: "2",
+              skill: "2+",
+              s: "10",
+              ap: "-1",
+              d: "3",
+              abilities: ["Rapid Fire 2", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 1",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "mobile-hunter-adeptus-custodes",
+          name: "Mobile Hunter",
+          label: "Mobile Hunter",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "After this unit resolves its attacks, you can use this ability, during your Shooting phase, until the end of the turn:\n  - This unit can make a Normal move of up to D6\".\n  - This unit cannot declare a charge.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "aegis-of-the-emperor-adeptus-custodes",
+          name: "Aegis of the Emperor",
+          label: "Aegis of the Emperor",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Pallas Grav-attack",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-hull-pallas-grav-attack": "Armoured hull",
+        "twin-arachnus-blaze-cannon": "Twin arachnus blaze cannon",
+        "twin-iliastus-accelerator-fusil": "Twin Iliastus Accelerator Fusil"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Pallas Grav-attack",
+            label: "Pallas Grav-attack",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["armoured-hull-pallas-grav-attack", 1], ["twin-arachnus-blaze-cannon", 1]],
+                  [["armoured-hull-pallas-grav-attack", 1], ["twin-iliastus-accelerator-fusil", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["armoured-hull-pallas-grav-attack", 1], ["twin-arachnus-blaze-cannon", 1]],
+            bare: 0,
+            caps: [["armoured-hull-pallas-grav-attack", 1], ["twin-arachnus-blaze-cannon", 1], ["twin-iliastus-accelerator-fusil", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "sentinel-guard-sodality",
+      name: "Sentinel Guard Sodality",
+      aliases: [],
+      bsdata: [],
+      itemRefs: { "c24c-78c1-8221-eae": "sentinel-blade-sentinel-guard-sodality" },
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Battleline", "Imperium", "Infantry", "Trusted Sentinel", "Sentinel Guard Sodality"],
+      factionKeywords: ["Adeptus Custodes"],
+      owned: ["Battleline", "Imperium", "Infantry", "Trusted Sentinel", "Sentinel Guard Sodality", "Adeptus Custodes"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 240, 1, 3], [3, null, 270, 4, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deep-strike",
+        "praesidium-shield-adeptus-custodes",
+        "stand-vigil-adeptus-custodes",
+        "vexilla-adeptus-custodes",
+        "aegis-of-the-emperor-adeptus-custodes",
+        "martial-katah-adeptus-custodes"
+      ],
+      profiles: [{ name: "Custodian Guard", stats: { M: "8\"", T: "7", SV: "2+", W: "5", LD: "5+", OC: "3", INV: "-" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "sentinel-blade-sentinel-guard-sodality",
+          name: "Sentinel blade",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Sentinel Blade",
+              range: "12\"",
+              a: "4",
+              skill: "2+",
+              s: "5",
+              ap: "-1",
+              d: "2",
+              abilities: ["Assault", "Close-quarters"]
+            },
+            { name: "Sentinel Blade", range: "Melee", a: "5", skill: "2+", s: "6", ap: "-2", d: "2", abilities: [] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "praesidium-shield-adeptus-custodes",
+          name: "Praesidium Shield",
+          label: "Praesidium Shield",
+          kind: "unit",
+          wargear: "praesidium-shield",
+          phases: [],
+          text: "When the attack's S is more than the target's T, subtract 1 from the attacking unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "stand-vigil-adeptus-custodes",
+          name: "Stand Vigil",
+          label: "Stand Vigil",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "Against a unit that is not a MONSTER or VEHICLE, while this unit is within range of an objective marker or while the target is within range of an objective marker, this unit's weapons gain [LETHAL HITS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "vexilla-adeptus-custodes",
+          name: "Vexilla",
+          label: "Vexilla",
+          kind: "unit",
+          wargear: "vexilla",
+          phases: ["command"],
+          text: "Add 1 to this unit's Objective Control characteristic.\nThis unit ignores any modifiers to its Leadership characteristics.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "aegis-of-the-emperor-adeptus-custodes",
+          name: "Aegis of the Emperor",
+          label: "Aegis of the Emperor",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "martial-katah-adeptus-custodes",
+          name: "Martial Ka\u2019tah",
+          label: "Martial Ka\u2019tah",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Custodian Guard",
+          min: 3,
+          max: 3,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "sentinel-blade-sentinel-guard-sodality": "Sentinel blade", "praesidium-shield": "Praesidium Shield", vexilla: "Vexilla" },
+      loadout: {
+        rows: [
+          {
+            name: "Custodian Guard",
+            label: "Custodian Guard",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["vexilla", 1]]] },
+              { picks: 1, repeats: false, choices: [[["praesidium-shield", 1], ["sentinel-blade-sentinel-guard-sodality", 1]]] }
+            ],
+            alternate: [],
+            template: [["praesidium-shield", 1], ["sentinel-blade-sentinel-guard-sodality", 1]],
+            bare: 0,
+            caps: [["vexilla", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }, { mode: "regular", picks: [[0], [0]] }, { mode: "regular", picks: [[0], [0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "shield-captain",
+      name: "Shield-Captain",
+      aliases: [],
+      bsdata: ["b61c-b815-65c0-b1cc"],
+      itemRefs: { "540a-65ba-1752-f217": "castellan-axe-shield-captain", "53df-e02f-5f3e-6a1d": "guardian-spear-shield-captain" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Imperium", "Shield-Captain"],
+      factionKeywords: ["Adeptus Custodes"],
+      owned: ["Infantry", "Character", "Imperium", "Shield-Captain", "Adeptus Custodes"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 180, 1, 1], [1, null, 200, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [["praesidium-shield", 25]],
+      abilityIds: [
+        "leader",
+        "deep-strike",
+        "master-of-katahs-adeptus-custodes",
+        "praesidium-shield-shield-captain-adeptus-custodes",
+        "vengeful-surge-adeptus-custodes",
+        "aegis-of-the-emperor-adeptus-custodes",
+        "aquila-commander-adeptus-custodes",
+        "martial-katah-adeptus-custodes"
+      ],
+      profiles: [{ name: "Shield-Captain", stats: { M: "8\"", T: "7", SV: "2+", W: "8", LD: "5+", OC: "2", INV: "4+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "castellan-axe-shield-captain",
+          name: "Castellan axe",
+          type: "ranged",
+          profiles: [
+            { name: "Castellan Axe", range: "24\"", a: "2", skill: "2+", s: "5", ap: "-1", d: "2", abilities: ["Assault", "Rapid Fire 2"] },
+            { name: "Castellan Axe", range: "Melee", a: "5", skill: "2+", s: "10", ap: "-2", d: "4", abilities: [] }
+          ]
+        },
+        {
+          id: "guardian-spear-shield-captain",
+          name: "Guardian spear",
+          type: "melee",
+          profiles: [
+            { name: "Guardian Spear", range: "Melee", a: "8", skill: "2+", s: "8", ap: "-2", d: "2", abilities: ["Cleave 1"] },
+            { name: "Guardian Spear", range: "24\"", a: "2", skill: "2+", s: "5", ap: "-1", d: "2", abilities: ["Assault", "Rapid Fire 2"] }
+          ]
+        },
+        {
+          id: "pyrithite-spear-shield-captain",
+          name: "Pyrithite spear",
+          type: "melee",
+          profiles: [
+            { name: "Pyrithite Spear", range: "Melee", a: "8", skill: "2+", s: "8", ap: "-2", d: "2", abilities: ["Cleave 1"] },
+            { name: "Pyrithite Spear", range: "12\"", a: "1", skill: "2+", s: "10", ap: "-3", d: "D3+2", abilities: ["Assault", "Melta 2"] }
+          ]
+        },
+        {
+          id: "eternity-pattern-paragon-blade",
+          name: "Eternity-pattern Paragon Blade",
+          type: "melee",
+          profiles: [
+            {
+              name: "Eternity-pattern Paragon Blade",
+              range: "Melee",
+              a: "6",
+              skill: "2+",
+              s: "10",
+              ap: "-3",
+              d: "3",
+              abilities: ["Precision"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "master-of-katahs-adeptus-custodes",
+          name: "Master of Ka\u2019tahs (Once per battle round, per unit)",
+          label: "Master of Ka\u2019tahs (Once per battle round, per unit)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "You can use this ability: Once per battle round per unit, while this unit is not readied, this unit is readied.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "praesidium-shield-shield-captain-adeptus-custodes",
+          name: "Praesidium Shield",
+          label: "Praesidium Shield",
+          kind: "unit",
+          wargear: "praesidium-shield",
+          phases: [],
+          text: "When damage is allocated to this model, subtract 1 from the Damage characteristic of that attack.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "vengeful-surge-adeptus-custodes",
+          name: "Vengeful Surge (Once per battle, per unit)",
+          label: "Vengeful Surge (Once per battle, per unit)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "After an enemy unit shoots, once per battle per unit, during your opponent's Shooting phase, if this unit lost one or more wounds from the triggering attacks, until the end of the phase:\n  - This unit can make a Surge move of up to D6\".\n  - Add 2\" to this unit's Surge moves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "aegis-of-the-emperor-adeptus-custodes",
+          name: "Aegis of the Emperor",
+          label: "Aegis of the Emperor",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "aquila-commander-adeptus-custodes",
+          name: "Aquila Commander",
+          label: "Aquila Commander",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "martial-katah-adeptus-custodes",
+          name: "Martial Ka\u2019tah",
+          label: "Martial Ka\u2019tah",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Shield-Captain",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "castellan-axe-shield-captain": "Castellan axe",
+        "guardian-spear-shield-captain": "Guardian spear",
+        "pyrithite-spear-shield-captain": "Pyrithite spear",
+        "eternity-pattern-paragon-blade": "Eternity-pattern Paragon Blade",
+        "praesidium-shield": "Praesidium Shield"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Shield-Captain",
+            label: "Shield-Captain",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["castellan-axe-shield-captain", 1]],
+                  [["eternity-pattern-paragon-blade", 1], ["praesidium-shield", 1]],
+                  [["guardian-spear-shield-captain", 1]],
+                  [["praesidium-shield", 1], ["pyrithite-spear-shield-captain", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["praesidium-shield", 1], ["pyrithite-spear-shield-captain", 1]],
+            bare: 0,
+            caps: [
+              ["castellan-axe-shield-captain", 1],
+              ["eternity-pattern-paragon-blade", 1],
+              ["guardian-spear-shield-captain", 1],
+              ["praesidium-shield", 1],
+              ["pyrithite-spear-shield-captain", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[3]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["custodian-guard-sodality", "custodian-wardens", "sentinel-guard-sodality"], groups: [] }
+    },
+    {
+      id: "shield-captain-in-allarus-terminator-armour",
+      name: "Shield-Captain in Allarus Terminator Armour",
+      aliases: [],
+      bsdata: ["6319-eeba-b717-bd86"],
+      itemRefs: {
+        "4863-f443-2b45-e18b": "balistus-grenade-launcher",
+        "a576-b3a0-7198-2094": "castellan-axe-shield-captain-in-allarus-terminator-armour",
+        "2f84-3498-e578-8223": "guardian-spear-shield-captain-in-allarus-terminator-armour"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Terminator", "Imperium", "Shield-Captain", "Shield-Captain in Allarus Terminator Armour"],
+      factionKeywords: ["Adeptus Custodes"],
+      owned: [
+        "Infantry",
+        "Character",
+        "Terminator",
+        "Imperium",
+        "Shield-Captain",
+        "Shield-Captain in Allarus Terminator Armour",
+        "Adeptus Custodes"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 185, 1, 1], [1, null, 205, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "leader",
+        "deep-strike",
+        "archeotech-teleport-shunter-adeptus-custodes",
+        "master-of-katahs-adeptus-custodes",
+        "aegis-of-the-emperor-adeptus-custodes",
+        "aquila-commander-adeptus-custodes",
+        "martial-katah-adeptus-custodes"
+      ],
+      profiles: [
+        {
+          name: "Shield-Captain in Allarus Terminator Armour",
+          stats: { M: "7\"", T: "8", SV: "2+", W: "9", LD: "5+", OC: "2", INV: "4+" },
+          notes: ""
+        }
+      ],
+      base: "40mm",
+      weapons: [
+        {
+          id: "balistus-grenade-launcher",
+          name: "Balistus grenade launcher",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Balistus Grenade Launcher",
+              range: "18\"",
+              a: "3",
+              skill: "2+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Assault", "Blast 1"]
+            }
+          ]
+        },
+        {
+          id: "castellan-axe-shield-captain-in-allarus-terminator-armour",
+          name: "Castellan axe",
+          type: "melee",
+          profiles: [
+            { name: "Castellan Axe", range: "Melee", a: "5", skill: "2+", s: "10", ap: "-2", d: "4", abilities: [] },
+            { name: "Castellan Axe", range: "24\"", a: "2", skill: "2+", s: "5", ap: "-1", d: "2", abilities: ["Assault", "Rapid Fire 2"] }
+          ]
+        },
+        {
+          id: "guardian-spear-shield-captain-in-allarus-terminator-armour",
+          name: "Guardian spear",
+          type: "ranged",
+          profiles: [
+            { name: "Guardian Spear", range: "24\"", a: "2", skill: "2+", s: "5", ap: "-1", d: "2", abilities: ["Assault", "Rapid Fire 2"] },
+            { name: "Guardian Spear", range: "Melee", a: "8", skill: "2+", s: "8", ap: "-2", d: "2", abilities: ["Cleave 1"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "archeotech-teleport-shunter-adeptus-custodes",
+          name: "Archeotech Teleport\u2011shunter (Once per battle, per unit)",
+          label: "Archeotech Teleport\u2011shunter (Once per battle, per unit)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Once per battle per unit, during your Movement phase, while this unit is unengaged, unless this unit has been selected to move this phase, until the end of the phase, you can use this ability:\n  - This unit can be placed into Strategic Reserves.\n  - This unit must make an Ingress move.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "master-of-katahs-adeptus-custodes",
+          name: "Master of Ka\u2019tahs (Once per battle round, per unit)",
+          label: "Master of Ka\u2019tahs (Once per battle round, per unit)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "You can use this ability: Once per battle round per unit, while this unit is not readied, this unit is readied.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "aegis-of-the-emperor-adeptus-custodes",
+          name: "Aegis of the Emperor",
+          label: "Aegis of the Emperor",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "aquila-commander-adeptus-custodes",
+          name: "Aquila Commander",
+          label: "Aquila Commander",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "martial-katah-adeptus-custodes",
+          name: "Martial Ka\u2019tah",
+          label: "Martial Ka\u2019tah",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Shield-Captain in Allarus Terminator Armour",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "balistus-grenade-launcher": "Balistus grenade launcher",
+        "castellan-axe-shield-captain-in-allarus-terminator-armour": "Castellan axe",
+        "guardian-spear-shield-captain-in-allarus-terminator-armour": "Guardian spear"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Shield-Captain in Allarus Terminator Armour",
+            label: "Shield-Captain in Allarus Terminator Armour",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["balistus-grenade-launcher", 1], ["castellan-axe-shield-captain-in-allarus-terminator-armour", 1]],
+                  [["balistus-grenade-launcher", 1], ["guardian-spear-shield-captain-in-allarus-terminator-armour", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["balistus-grenade-launcher", 1], ["guardian-spear-shield-captain-in-allarus-terminator-armour", 1]],
+            bare: 0,
+            caps: [
+              ["balistus-grenade-launcher", 1],
+              ["castellan-axe-shield-captain-in-allarus-terminator-armour", 1],
+              ["guardian-spear-shield-captain-in-allarus-terminator-armour", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: ["allarus-custodians", "aquilon-terminators-with-solarite-power-gauntlets", "aquilon-terminators-with-solarite-power-talons"],
+        groups: []
+      }
+    },
+    {
+      id: "shield-captain-on-dawneagle-jetbike",
+      name: "Shield-Captain on Dawneagle Jetbike",
+      aliases: [],
+      bsdata: ["58fa-4a25-a5af-1144"],
+      itemRefs: {
+        "a674-6426-accd-e863": "interceptor-lance",
+        "1576-174e-e5d6-82ea": "salvo-launcher",
+        "267-1ad2-6f36-20c1": "salvo-launcher"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Character", "Fly", "Imperium", "Shield-Captain", "Shield-Captain on Dawneagle Jetbike"],
+      factionKeywords: ["Adeptus Custodes"],
+      owned: ["Mounted", "Character", "Fly", "Imperium", "Shield-Captain", "Shield-Captain on Dawneagle Jetbike", "Adeptus Custodes"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 205, 1, 1], [1, null, 225, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "leader",
+        "sweeping-advance-adeptus-custodes",
+        "deep-strike",
+        "master-of-katahs-adeptus-custodes",
+        "aegis-of-the-emperor-adeptus-custodes",
+        "aquila-commander-adeptus-custodes",
+        "martial-katah-adeptus-custodes"
+      ],
+      profiles: [
+        {
+          name: "Shield-Captain on Dawneagle Jetbike",
+          stats: { M: "12\"", T: "8", SV: "2+", W: "10", LD: "5+", OC: "2", INV: "4+" },
+          notes: ""
+        }
+      ],
+      base: "75 x 42mm",
+      weapons: [
+        {
+          id: "interceptor-lance",
+          name: "Interceptor lance",
+          type: "melee",
+          profiles: [{ name: "Interceptor Lance", range: "Melee", a: "8", skill: "2+", s: "8", ap: "-2", d: "2", abilities: ["Lance"] }]
+        },
+        {
+          id: "salvo-launcher",
+          name: "Salvo launcher",
+          type: "ranged",
+          profiles: [{ name: "Salvo Launcher", range: "24\"", a: "2", skill: "2+", s: "10", ap: "-2", d: "D3+2", abilities: [] }]
+        },
+        {
+          id: "hurricane-bolter",
+          name: "Hurricane Bolter",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Hurricane Bolter",
+              range: "18\"",
+              a: "3",
+              skill: "2+",
+              s: "5",
+              ap: "-1",
+              d: "2",
+              abilities: ["Rapid Fire 3", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "sweeping-advance-adeptus-custodes",
+          name: "Sweeping Advance",
+          label: "Sweeping Advance",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "fight"],
+          text: "At the end of the Fight phase, once per battle per unit, if this unit is eligible to fight:\n  - While this unit is unengaged and this unit is unengaged, this unit can make a Normal move.\n  - While this unit is engaged, this unit can Fall Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "master-of-katahs-adeptus-custodes",
+          name: "Master of Ka\u2019tahs (Once per battle round, per unit)",
+          label: "Master of Ka\u2019tahs (Once per battle round, per unit)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "You can use this ability: Once per battle round per unit, while this unit is not readied, this unit is readied.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "aegis-of-the-emperor-adeptus-custodes",
+          name: "Aegis of the Emperor",
+          label: "Aegis of the Emperor",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "aquila-commander-adeptus-custodes",
+          name: "Aquila Commander",
+          label: "Aquila Commander",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "martial-katah-adeptus-custodes",
+          name: "Martial Ka\u2019tah",
+          label: "Martial Ka\u2019tah",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Shield-Captain on Dawneagle Jetbike",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "interceptor-lance": "Interceptor lance", "salvo-launcher": "Salvo launcher", "hurricane-bolter": "Hurricane Bolter" },
+      loadout: {
+        rows: [
+          {
+            name: "Shield-Captain on Dawneagle Jetbike",
+            label: "Shield-Captain on Dawneagle Jetbike",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["hurricane-bolter", 1], ["interceptor-lance", 1]], [["interceptor-lance", 1], ["salvo-launcher", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["interceptor-lance", 1], ["salvo-launcher", 1]],
+            bare: 0,
+            caps: [["hurricane-bolter", 1], ["interceptor-lance", 1], ["salvo-launcher", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["gyrfalcon-jetbike-sodality", "vertus-praetors"], groups: [] }
+    },
+    {
+      id: "telemon-heavy-dreadnought",
+      name: "Telemon Heavy Dreadnought",
+      aliases: [],
+      bsdata: ["e7d8-1c73-7d03-8b62"],
+      itemRefs: {
+        "bf6b-9538-d9ff-4f9c": "arachnus-storm-cannon",
+        "896a-dae8-2bad-b241": "iliastus-accelerator-culverin",
+        "1189-dcd8-e3ed-7837": "spiculus-bolt-launcher"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Imperium", "Telemon Heavy Dreadnought", "Dreadnought"],
+      factionKeywords: ["Adeptus Custodes"],
+      owned: ["Vehicle", "Walker", "Imperium", "Telemon Heavy Dreadnought", "Dreadnought", "Adeptus Custodes"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 280, 1, 1], [1, null, 310, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deadly-demise",
+        "guardian-eternal-adeptus-custodes",
+        "damaged",
+        "aegis-of-the-emperor-adeptus-custodes",
+        "martial-katah-adeptus-custodes"
+      ],
+      profiles: [
+        { name: "Telemon Heavy Dreadnought", stats: { M: "10\"", T: "11", SV: "2+", W: "14", LD: "5+", OC: "4", INV: "4+" }, notes: "" }
+      ],
+      base: "100mm",
+      weapons: [
+        {
+          id: "arachnus-storm-cannon",
+          name: "Arachnus storm cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Arachnus Storm Cannon",
+              range: "24\"",
+              a: "12",
+              skill: "2+",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Devastating Wounds", "Sustained Hits 1"]
+            }
+          ]
+        },
+        {
+          id: "iliastus-accelerator-culverin",
+          name: "Iliastus accelerator culverin",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Iliastus Accelerator Culverin",
+              range: "48\"",
+              a: "3",
+              skill: "2+",
+              s: "10",
+              ap: "-1",
+              d: "3",
+              abilities: ["Rapid Fire 3"]
+            }
+          ]
+        },
+        {
+          id: "spiculus-bolt-launcher",
+          name: "Spiculus bolt launcher",
+          type: "ranged",
+          profiles: [
+            { name: "Spiculus Bolt Launcher", range: "36\"", a: "6", skill: "2+", s: "5", ap: "-1", d: "1", abilities: ["Blast 2"] }
+          ]
+        },
+        {
+          id: "dual-caestus-fists",
+          name: "Dual Caestus Fists",
+          type: "melee",
+          profiles: [
+            { name: "Dual Caestus Fists", range: "Melee", a: "7", skill: "2+", s: "14", ap: "-3", d: "4", abilities: ["Twin-linked"] }
+          ]
+        },
+        {
+          id: "twin-neutronium-cascade-projectors",
+          name: "Twin Neutronium Cascade Projectors",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin Neutronium Cascade Projectors",
+              range: "12\"",
+              a: "3",
+              skill: "N/A",
+              s: "7",
+              ap: "-2",
+              d: "1",
+              abilities: ["Blast 1", "Torrent", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "caestus-fist",
+          name: "Caestus Fist",
+          type: "melee",
+          profiles: [{ name: "Caestus Fist", range: "Melee", a: "5", skill: "2+", s: "14", ap: "-3", d: "4", abilities: [] }]
+        },
+        {
+          id: "adrathic-desolator",
+          name: "Adrathic Desolator",
+          type: "ranged",
+          profiles: [{ name: "Adrathic Desolator", range: "24\"", a: "4", skill: "2+", s: "10", ap: "-2", d: "4", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "guardian-eternal-adeptus-custodes",
+          name: "Guardian Eternal",
+          label: "Guardian Eternal",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Against ranged attacks, subtract 1 from the Damage characteristic of the attacking unit's attacks.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-5 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "aegis-of-the-emperor-adeptus-custodes",
+          name: "Aegis of the Emperor",
+          label: "Aegis of the Emperor",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "martial-katah-adeptus-custodes",
+          name: "Martial Ka\u2019tah",
+          label: "Martial Ka\u2019tah",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Telemon Dreadnought",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "arachnus-storm-cannon": "Arachnus storm cannon",
+        "iliastus-accelerator-culverin": "Iliastus accelerator culverin",
+        "spiculus-bolt-launcher": "Spiculus bolt launcher",
+        "dual-caestus-fists": "Dual Caestus Fists",
+        "twin-neutronium-cascade-projectors": "Twin Neutronium Cascade Projectors",
+        "caestus-fist": "Caestus Fist",
+        "adrathic-desolator": "Adrathic Desolator"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Telemon Dreadnought",
+            label: "Telemon Dreadnought",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["adrathic-desolator", 1], ["caestus-fist", 1], ["spiculus-bolt-launcher", 1], ["twin-neutronium-cascade-projectors", 1]],
+                  [
+                    ["arachnus-storm-cannon", 1],
+                    ["caestus-fist", 1],
+                    ["spiculus-bolt-launcher", 1],
+                    ["twin-neutronium-cascade-projectors", 1]
+                  ],
+                  [
+                    ["caestus-fist", 1],
+                    ["iliastus-accelerator-culverin", 1],
+                    ["spiculus-bolt-launcher", 1],
+                    ["twin-neutronium-cascade-projectors", 1]
+                  ],
+                  [["dual-caestus-fists", 1], ["spiculus-bolt-launcher", 1], ["twin-neutronium-cascade-projectors", 2]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["dual-caestus-fists", 1], ["spiculus-bolt-launcher", 1], ["twin-neutronium-cascade-projectors", 2]],
+            bare: 0,
+            caps: [
+              ["adrathic-desolator", 1],
+              ["arachnus-storm-cannon", 1],
+              ["caestus-fist", 1],
+              ["dual-caestus-fists", 1],
+              ["iliastus-accelerator-culverin", 1],
+              ["spiculus-bolt-launcher", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[3]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "trajann-valoris",
+      name: "Trajann Valoris",
+      aliases: [],
+      bsdata: ["7d7c-c212-47a3-38e4"],
+      itemRefs: { "b330-bad6-ea21-ecb": "eagles-scream", "5622-c756-d3e8-85ae": "watchers-axe" },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Imperium", "Trajann Valoris"],
+      factionKeywords: ["Adeptus Custodes"],
+      owned: ["Infantry", "Character", "Epic Hero", "Imperium", "Trajann Valoris", "Adeptus Custodes"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 265, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "captain-general-adeptus-custodes",
+        "leader",
+        "moment-shackle-adeptus-custodes",
+        "supreme-commander-adeptus-custodes",
+        "deep-strike",
+        "feel-no-pain",
+        "aegis-of-the-emperor-adeptus-custodes",
+        "aquila-commander-adeptus-custodes",
+        "martial-katah-adeptus-custodes"
+      ],
+      profiles: [{ name: "Trajann Valoris", stats: { M: "8\"", T: "7", SV: "2+", W: "10", LD: "5+", OC: "2", INV: "4+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "eagles-scream",
+          name: "Eagle\u2019s Scream",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Eagle\u2019s Scream",
+              range: "24\"",
+              a: "2",
+              skill: "2+",
+              s: "6",
+              ap: "-2",
+              d: "2",
+              abilities: ["Assault", "Rapid Fire 2"]
+            }
+          ]
+        },
+        {
+          id: "watchers-axe",
+          name: "Watcher\u2019s Axe",
+          type: "melee",
+          profiles: [
+            { name: "Watcher\u2019s Axe", range: "Melee", a: "6", skill: "2+", s: "12", ap: "-3", d: "4", abilities: ["Cleave 1"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "captain-general-adeptus-custodes",
+          name: "Captain-General",
+          label: "Captain-General",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While a friendly ADEPTUS CUSTODES unit (excluding MONSTER or VEHICLE units) is within 6\" of this model, you can re-roll Hit rolls of 1 for attacks made by that unit; you can re-roll Wound rolls of 1 for attacks made by that unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "moment-shackle-adeptus-custodes",
+          name: "Moment Shackle",
+          label: "Moment Shackle",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "At the start of each phase, you can use this ability, once per battle per army, until the end of the phase:\n  Choose one of the following:\n    - Improve the Attacks characteristic of melee Watcher\u2019s Axe weapons equipped by this model by 3.\n    - This model has a 3+ invulnerable save.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "supreme-commander-adeptus-custodes",
+          name: "Supreme Commander",
+          label: "Supreme Commander",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is friendly, this unit must be your Warlord.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 5+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "aegis-of-the-emperor-adeptus-custodes",
+          name: "Aegis of the Emperor",
+          label: "Aegis of the Emperor",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "aquila-commander-adeptus-custodes",
+          name: "Aquila Commander",
+          label: "Aquila Commander",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "martial-katah-adeptus-custodes",
+          name: "Martial Ka\u2019tah",
+          label: "Martial Ka\u2019tah",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Trajann Valoris",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: true,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "eagles-scream": "Eagle\u2019s Scream", "watchers-axe": "Watcher\u2019s Axe" },
+      loadout: {
+        rows: [
+          {
+            name: "Trajann Valoris",
+            label: "Trajann Valoris",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["eagles-scream", 1], ["watchers-axe", 1]]] }],
+            alternate: [],
+            template: [["eagles-scream", 1], ["watchers-axe", 1]],
+            bare: 0,
+            caps: [["eagles-scream", 1], ["watchers-axe", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: [
+          "allarus-custodians",
+          "aquilon-terminators-with-solarite-power-gauntlets",
+          "aquilon-terminators-with-solarite-power-talons",
+          "custodian-guard-sodality",
+          "custodian-wardens",
+          "sentinel-guard-sodality"
+        ],
+        groups: []
+      }
+    },
+    {
+      id: "venatari-with-kinetic-destroyers",
+      name: "Venatari with Kinetic Destroyers",
+      aliases: [],
+      bsdata: [],
+      itemRefs: { "f6ec-876-83ff-8280": "kinetic-destroyer" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Explosives", "Fly", "Imperium", "Infantry", "Jump Pack", "Venatari with Kinetic Destroyers"],
+      factionKeywords: ["Adeptus Custodes"],
+      owned: ["Explosives", "Fly", "Imperium", "Infantry", "Jump Pack", "Venatari with Kinetic Destroyers", "Adeptus Custodes"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 255, 1, 2], [3, null, 280, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deep-strike",
+        "neutronium-cascade-mine-adeptus-custodes",
+        "strike-from-the-skies-adeptus-custodes",
+        "take-wing-adeptus-custodes",
+        "aegis-of-the-emperor-adeptus-custodes",
+        "martial-katah-adeptus-custodes"
+      ],
+      profiles: [{ name: "Venatari", stats: { M: "12\"", T: "7", SV: "2+", W: "5", LD: "5+", OC: "2", INV: "-" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "kinetic-destroyer",
+          name: "Kinetic destroyer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Kinetic Destroyer",
+              range: "18\"",
+              a: "4",
+              skill: "2+",
+              s: "6",
+              ap: "-2",
+              d: "1",
+              abilities: ["Assault", "Close-quarters", "Sustained Hits 1"]
+            }
+          ]
+        },
+        {
+          id: "tarsus-buckler",
+          name: "Tarsus Buckler",
+          type: "melee",
+          profiles: [
+            { name: "Tarsus Buckler", range: "Melee", a: "5", skill: "2+", s: "6", ap: "-2", d: "1", abilities: ["Sustained Hits 1"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "neutronium-cascade-mine-adeptus-custodes",
+          name: "Neutronium Cascade Mine (Once per battle, per unit)",
+          label: "Neutronium Cascade Mine (Once per battle, per unit)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "At the start of each phase, you can use this ability, once per battle per unit:\n  - Select one enemy unit within 3\" of this unit:\n    - Roll one D6: on a 2+, unless the selected unit has the MONSTER or VEHICLE keyword, that unit suffers D3 mortal wounds; if the selected unit has the MONSTER or VEHICLE keyword, that unit suffers 2D3 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "strike-from-the-skies-adeptus-custodes",
+          name: "Strike from the Skies",
+          label: "Strike from the Skies",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "charge"],
+          text: "During your Shooting phase, if this unit made an Ingress move this turn, while making ranged attacks, you can re-roll Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "take-wing-adeptus-custodes",
+          name: "Take Wing",
+          label: "Take Wing",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "At the end of your opponent's Fight phase, you can use this ability, while this unit is unengaged, this unit can be placed into Strategic Reserves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "aegis-of-the-emperor-adeptus-custodes",
+          name: "Aegis of the Emperor",
+          label: "Aegis of the Emperor",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "martial-katah-adeptus-custodes",
+          name: "Martial Ka\u2019tah",
+          label: "Martial Ka\u2019tah",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Venatari",
+          min: 3,
+          max: 3,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "kinetic-destroyer": "Kinetic destroyer", "tarsus-buckler": "Tarsus Buckler" },
+      loadout: {
+        rows: [
+          {
+            name: "Venatari",
+            label: "Venatari",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["kinetic-destroyer", 1], ["tarsus-buckler", 1]]] }],
+            alternate: [],
+            template: [["kinetic-destroyer", 1], ["tarsus-buckler", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "venatari-with-verutum-lances",
+      name: "Venatari with Verutum Lances",
+      aliases: ["Venatari Custodians"],
+      bsdata: ["201e-e502-a8d1-3974"],
+      itemRefs: {},
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Fly", "Jump Pack", "Imperium", "Explosives", "Venatari with Verutum Lances"],
+      factionKeywords: ["Adeptus Custodes"],
+      owned: ["Infantry", "Fly", "Jump Pack", "Imperium", "Explosives", "Venatari with Verutum Lances", "Adeptus Custodes"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 270, 1, 2], [3, null, 300, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deep-strike",
+        "neutronium-cascade-mine-adeptus-custodes",
+        "swift-ruin-adeptus-custodes",
+        "take-wing-adeptus-custodes",
+        "aegis-of-the-emperor-adeptus-custodes",
+        "martial-katah-adeptus-custodes"
+      ],
+      profiles: [{ name: "Venatari Custodians", stats: { M: "12\"", T: "7", SV: "2+", W: "5", LD: "5+", OC: "2", INV: "4+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "verutum-lance",
+          name: "Verutum Lance",
+          type: "melee",
+          profiles: [
+            { name: "Verutum Lance", range: "Melee", a: "5", skill: "2+", s: "7", ap: "-2", d: "2", abilities: ["Lance", "Precision"] },
+            { name: "Verutum Lance", range: "18\"", a: "1", skill: "2+", s: "10", ap: "-2", d: "3", abilities: ["Assault"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "neutronium-cascade-mine-adeptus-custodes",
+          name: "Neutronium Cascade Mine (Once per battle, per unit)",
+          label: "Neutronium Cascade Mine (Once per battle, per unit)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "At the start of each phase, you can use this ability, once per battle per unit:\n  - Select one enemy unit within 3\" of this unit:\n    - Roll one D6: on a 2+, unless the selected unit has the MONSTER or VEHICLE keyword, that unit suffers D3 mortal wounds; if the selected unit has the MONSTER or VEHICLE keyword, that unit suffers 2D3 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "swift-ruin-adeptus-custodes",
+          name: "Swift Ruin (Once per phase, per army)",
+          label: "Swift Ruin (Once per phase, per army)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "You can use this ability: This unit is eligible to be targeted with the Rapid Ingress Stratagem even if it has already been targeted with that Stratagem this phase.\nReduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.\nThis unit's Rapid Ingress ability has no limit on its number of uses, and this use does not count toward that ability's limit for other units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "take-wing-adeptus-custodes",
+          name: "Take Wing",
+          label: "Take Wing",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "At the end of your opponent's Fight phase, you can use this ability, while this unit is unengaged, this unit can be placed into Strategic Reserves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "aegis-of-the-emperor-adeptus-custodes",
+          name: "Aegis of the Emperor",
+          label: "Aegis of the Emperor",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "martial-katah-adeptus-custodes",
+          name: "Martial Ka\u2019tah",
+          label: "Martial Ka\u2019tah",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Venatari",
+          min: 3,
+          max: 3,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "verutum-lance": "Verutum Lance" },
+      loadout: {
+        rows: [
+          {
+            name: "Venatari",
+            label: "Venatari",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["verutum-lance", 1]]] }],
+            alternate: [],
+            template: [["verutum-lance", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "vertus-praetors",
+      name: "Vertus Praetors",
+      aliases: [],
+      bsdata: ["918b-c9ed-7af7-74df"],
+      itemRefs: {
+        "5d80-129-8ba7-4730": "interceptor-lance-vertus-praetors",
+        "e71e-8669-3d94-cc18": "interceptor-lance-vertus-praetors",
+        "1576-174e-e5d6-82ea": "salvo-launcher",
+        "267-1ad2-6f36-20c1": "salvo-launcher"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Fly", "Imperium", "Vertus Praetors"],
+      factionKeywords: ["Adeptus Custodes"],
+      owned: ["Mounted", "Fly", "Imperium", "Vertus Praetors", "Adeptus Custodes"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[2, null, 220, 1, 1], [3, null, 330, 1, 1], [2, null, 240, 2, null], [3, null, 350, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "quicksilver-execution-adeptus-custodes",
+        "deep-strike",
+        "aegis-of-the-emperor-adeptus-custodes",
+        "martial-katah-adeptus-custodes"
+      ],
+      profiles: [{ name: "Vertus Praetors", stats: { M: "12\"", T: "8", SV: "2+", W: "7", LD: "5+", OC: "2", INV: "4+" }, notes: "" }],
+      base: "75 x 42mm",
+      weapons: [
+        {
+          id: "interceptor-lance-vertus-praetors",
+          name: "Interceptor lance",
+          type: "melee",
+          profiles: [{ name: "Interceptor Lance", range: "Melee", a: "6", skill: "2+", s: "8", ap: "-2", d: "2", abilities: ["Lance"] }]
+        },
+        {
+          id: "salvo-launcher",
+          name: "Salvo launcher",
+          type: "ranged",
+          profiles: [{ name: "Salvo Launcher", range: "24\"", a: "2", skill: "2+", s: "10", ap: "-2", d: "D3+2", abilities: [] }]
+        },
+        {
+          id: "hurricane-bolter",
+          name: "Hurricane Bolter",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Hurricane Bolter",
+              range: "18\"",
+              a: "3",
+              skill: "2+",
+              s: "5",
+              ap: "-1",
+              d: "2",
+              abilities: ["Rapid Fire 3", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "quicksilver-execution-adeptus-custodes",
+          name: "Quicksilver Execution",
+          label: "Quicksilver Execution",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "If this unit charged this turn, melee weapons equipped by models in this unit gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "aegis-of-the-emperor-adeptus-custodes",
+          name: "Aegis of the Emperor",
+          label: "Aegis of the Emperor",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "martial-katah-adeptus-custodes",
+          name: "Martial Ka\u2019tah",
+          label: "Martial Ka\u2019tah",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Vertus Praetors",
+          min: 2,
+          max: 3,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "interceptor-lance-vertus-praetors": "Interceptor lance",
+        "salvo-launcher": "Salvo launcher",
+        "hurricane-bolter": "Hurricane Bolter"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Vertus Praetors",
+            label: "Vertus Praetors",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["hurricane-bolter", 1], ["interceptor-lance-vertus-praetors", 1]],
+                  [["interceptor-lance-vertus-praetors", 1], ["salvo-launcher", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["interceptor-lance-vertus-praetors", 1], ["salvo-launcher", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: [
+          {
+            row: "Vertus Praetors",
+            choices: [{ items: [["hurricane-bolter", 1]], substitute: false }, { items: [["salvo-launcher", 1]], substitute: false }]
+          }
+        ]
+      },
+      sizes: [
+        {
+          models: 2,
+          splits: [{ rows: [2], loadout: { rows: [[{ mode: "regular", picks: [[1]] }, { mode: "regular", picks: [[1]] }]], unit: [] } }]
+        },
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[1]] }, { mode: "regular", picks: [[1]] }, { mode: "regular", picks: [[1]] }]],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    }
+  ],
+  detachments: [
+    {
+      id: "aquilan-shield",
+      name: "Aquilan Shield",
+      dp: 1,
+      forceDispositions: ["Take and Hold"],
+      tags: ["shield-host"],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "gilded-guardians-adeptus-custodes",
+          name: "Gilded Guardians",
+          phases: [],
+          text: "While the target is within range of an objective marker, against ranged attacks, while the target is a friendly ADEPTUS CUSTODES unit (excluding MONSTER or VEHICLE units), when the attack's S is more than the target's T, subtract 1 from the attacking unit's Wound rolls.\nWhile the Salvus option of Martial Katah is active, add 6\" to the Range characteristic of ranged weapons equipped by models in this unit.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "pareldors-caducatrix-aquilan-shield-adeptus-custodes",
+          name: "Pareldor\u2019s Caducatrix",
+          cost: 30,
+          detachmentId: "aquilan-shield",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Adeptus Custodes"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the start of each phase, once per battle per army, this model regains up to D3+3 lost wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "not-a-shell-wasted-aquilan-shield-adeptus-custodes",
+          name: "Not a Shell Wasted",
+          cost: 10,
+          detachmentId: "aquilan-shield",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Adeptus Custodes", "Infantry"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Improve the Attacks characteristic of ranged weapons equipped by models in this unit by 1.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "rapid-reactions-aquilan-shield-adeptus-custodes",
+          name: "Rapid Reactions",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Custodes", "Infantry"],
+          text: "Each time an enemy unit Falls Back, until the end of the phase:\n  - While making normal shooting attacks, this unit is eligible to shoot.\n  - While making normal shooting attacks, this unit must target the triggering unit with ranged attacks.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "manoeuvre-and-fire-aquilan-shield-adeptus-custodes",
+          name: "Manoeuvre and Fire",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Custodes"],
+          text: "When a friendly ADEPTUS CUSTODES unit is selected to make a Fall Back move, during your Movement phase, until the end of the phase:\n  - That unit is eligible to shoot in a turn in which it Fell Back.\n  - That unit is eligible to declare a charge in a turn in which it Fell Back.\nApplies to: ADEPTUS CUSTODES units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "tip-of-the-talon-aquilan-shield-adeptus-custodes",
+          name: "Tip of the Talon",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Custodes"],
+          text: "When a friendly ADEPTUS CUSTODES unit is selected to shoot, while the target unit is an enemy unit and the target is within 9\" of this unit, until the end of the phase, improve the Strength characteristic of ranged weapons equipped by models in that unit by 1.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "auric-champions",
+      name: "Auric Champions",
+      dp: 1,
+      forceDispositions: ["Purge the Foe"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "assemblage-of-might-adeptus-custodes",
+          name: "Assemblage of Might",
+          phases: ["command", "shooting", "fight"],
+          text: "During your Command phase, until the start of your next Command phase, you can use this ability:\n  - Select one enemy unit:\n    - That unit is designated as Assemblage of Might.\n    - While the target is designated as Assemblage of Might, add 1 to friendly ADEPTUS CUSTODES CHARACTER models' Wound rolls.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "shroud-of-the-hidden-blade-auric-champions-adeptus-custodes",
+          name: "Shroud of the Hidden Blade",
+          cost: 20,
+          detachmentId: "auric-champions",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Adeptus Custodes"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This model gains the Stealth ability.\nThis model gains the Lone Operative ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "inspirational-exemplar-auric-champions-adeptus-custodes",
+          name: "Inspirational Exemplar",
+          cost: 10,
+          detachmentId: "auric-champions",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Adeptus Custodes", "Infantry"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the start of each phase, you can use this ability, once per battle round per army, select one friendly ADEPTUS CUSTODES unit within 9\" of this model that is Battle-shocked. That unit is no longer Battle-shocked.\nApplies to: ADEPTUS CUSTODES units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "superior-creation-auric-champions-adeptus-custodes",
+          name: "Superior Creation",
+          cost: 30,
+          detachmentId: "auric-champions",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Adeptus Custodes", "Infantry"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the end of each phase, if this model was destroyed this phase (one or more times), once per battle per army, roll one D6: on a 2+, this model must be set up on the battlefield as close as possible to where it was destroyed more than 1\" away from all enemy models, with 3 wounds remaining.\nApplies to: ADEPTUS CUSTODES INFANTRY units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "gilded-champion-auric-champions-adeptus-custodes",
+          name: "Gilded Champion",
+          cp: 1,
+          type: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Custodes", "Character"],
+          text: "Each time a friendly ADEPTUS CUSTODES CHARACTER model uses an ability from its datasheet that can be used once per battle, once per battle per model, increase the number of uses of that ability by 1, but not in the same phase as the use that triggered this.\nApplies to: ADEPTUS CUSTODES CHARACTER units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "duty-unto-death-auric-champions-adeptus-custodes",
+          name: "Duty Unto Death",
+          cp: 1,
+          type: null,
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Custodes"],
+          text: "When an enemy unit targets a friendly ADEPTUS CUSTODES unit, until the end of the phase:\n  - When a model in this unit is destroyed:\n    - Unless this unit has fought this phase, if that model has the CHARACTER keyword, roll one D6+1. On a 3+, leave that model on the battlefield; when its unit is selected to fight, it can fight. Remove it after this unit has fought or at the end of the phase, whichever comes first.\n    - Unless this unit has fought this phase, unless that model has the CHARACTER keyword, roll one D6. On a 3+, leave that model on the battlefield; when its unit is selected to fight, it can fight. Remove it after this unit has fought or at the end of the phase, whichever comes first.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "dread-host",
+      name: "Dread Host",
+      dp: 1,
+      forceDispositions: ["Purge the Foe"],
+      tags: ["shield-host"],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "instruments-of-the-emperors-wrath-adeptus-custodes",
+          name: "Instruments of the Emperor\u2019s Wrath",
+          phases: [],
+          text: "You can re-roll the Charge roll for friendly ADEPTUS CUSTODES units.\nWhile the Dacatarai option of Martial Katah is active, while an enemy unit is within Engagement Range of this unit, subtract 2\" from that unit's Pile-in and Consolidation moves.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "auric-exemplar-dread-host-adeptus-custodes",
+          name: "Auric Exemplar",
+          cost: 15,
+          detachmentId: "dread-host",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Adeptus Custodes"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Melee weapons equipped by this model gain [CLEAVE 1].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "flawless-bladework-dread-host-adeptus-custodes",
+          name: "Flawless Bladework",
+          cost: 15,
+          detachmentId: "dread-host",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Adeptus Custodes"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Melee weapons equipped by this model gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "lightning-wrath-dread-host-adeptus-custodes",
+          name: "Lightning Wrath",
+          cp: 1,
+          type: null,
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Custodes"],
+          text: "When a friendly ADEPTUS CUSTODES unit is selected to make a Pile-in move, that unit can Pile In up to D3+3\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "golden-light-of-the-moiraides-dread-host-adeptus-custodes",
+          name: "Golden Light of the Moiraides",
+          cp: 2,
+          type: null,
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Custodes"],
+          text: "When a friendly ADEPTUS CUSTODES unit is selected to make an Ingress move, until the start of your next turn:\n  - Subtract 1 from the attacking unit's Hit rolls.\n  - Your opponent cannot target that unit with Overwatch.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "preternatural-rapidity-dread-host-adeptus-custodes",
+          name: "Preternatural Rapidity",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Custodes"],
+          text: "Each time a friendly ADEPTUS CUSTODES unit ends an Advance move, until the end of the phase, that unit is eligible to declare a charge even if it Advanced this turn.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "emissaries-imperatus",
+      name: "Emissaries Imperatus",
+      dp: 1,
+      forceDispositions: ["Priority Assets"],
+      tags: ["shield-host"],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "heralds-of-the-throne-adeptus-custodes",
+          name: "Heralds of the Throne",
+          phases: [],
+          text: "Friendly ADEPTUS CUSTODES units gain the Fights First ability.\nWhile the Conversai option of Martial Katah is active:\n  - Until the end of the turn, this unit is eligible to start an Action even if it Advanced this turn or it Fell Back this turn.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "auriferous-orb-emissaries-imperatus-adeptus-custodes",
+          name: "Auriferous Orb",
+          cost: 20,
+          detachmentId: "emissaries-imperatus",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Adeptus Custodes"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This model gains 1 Auriferous Orb Emissaries Imperatus weapon.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "edge-of-the-blade-emissaries-imperatus-adeptus-custodes",
+          name: "Edge of the Blade",
+          cost: 15,
+          detachmentId: "emissaries-imperatus",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Adeptus Custodes"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "If this unit charged this turn:\n  - You can re-roll Hit rolls of 1 for attacks made by this model.\n  - You can re-roll Wound rolls of 1 for attacks made by this model.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "bearers-of-his-light-emissaries-imperatus-adeptus-custodes",
+          name: "Bearers of His Light",
+          cp: 1,
+          type: null,
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Custodes"],
+          text: "When a friendly ADEPTUS CUSTODES unit is selected to fight, until the end of the phase, that unit ignores any modifiers to its Hit and Wound rolls with melee weapons.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "selfless-service-emissaries-imperatus-adeptus-custodes",
+          name: "Selfless Service",
+          cp: 1,
+          type: null,
+          phases: ["charge"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Custodes"],
+          text: "At the end of your opponent's Charge phase, you can use this ability: this unit is eligible to declare a charge.\nBefore a Charge roll is made, this unit's Charge rolls count as 6 if the result is greater than 6 after modifiers.\nWhen a Charge is declared, you can use this ability: this unit can target enemy units with a charge within 6\".",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "slayers-of-nightmares-emissaries-imperatus-adeptus-custodes",
+          name: "Slayers of Nightmares",
+          cp: 1,
+          type: null,
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Custodes"],
+          text: "When a friendly ADEPTUS CUSTODES unit is selected to fight, while making melee attacks, when the target's T is more than the attack's T, until the end of the phase, add 1 to that unit's Wound rolls.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "emperors-chosen",
+      name: "Emperor\u2019s Chosen",
+      dp: 1,
+      forceDispositions: ["Priority Assets"],
+      tags: ["shield-host"],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "magna-imperator-adeptus-custodes",
+          name: "Magna Imperator",
+          phases: [],
+          text: "When a friendly ADEPTUS CUSTODES unit is selected to shoot or fight:\n  - You can re-roll one Hit roll.\n  - You can re-roll one Wound roll.\nYou can: while the Rendax option of Martial Katah is active, select one enemy unit with the MONSTER or VEHICLE keyword that is within Engagement Range of this unit; roll one D6: on 1-2, that unit suffers 1 mortal wound; on 3-5, that unit suffers D3 mortal wounds; on 6, that unit suffers 3 mortal wounds.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "radiant-mantle-emperors-chosen-adeptus-custodes",
+          name: "Radiant Mantle",
+          cost: 40,
+          detachmentId: "emperors-chosen",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Adeptus Custodes", "Infantry"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Subtract 1 from the attacking unit's Hit rolls.\nApplies to: ADEPTUS CUSTODES units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "from-the-hall-of-armouries-emperors-chosen-adeptus-custodes",
+          name: "From the Hall of Armouries",
+          cost: 15,
+          detachmentId: "emperors-chosen",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Adeptus Custodes"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Melee weapons equipped by this model gain [DEVASTATING WOUNDS].\nApplies to: SHIELD-CAPTAIN units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "impenetrable-bastion-emperors-chosen-adeptus-custodes",
+          name: "Impenetrable Bastion",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Custodes"],
+          text: "At the end of your Movement phase:\n  - Select one objective marker your unit controls: that objective marker remains under your control until your opponent's Level of Control over it is greater than yours at the end of a phase.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "in-auramite-clad-emperors-chosen-adeptus-custodes",
+          name: "In Auramite clad",
+          cp: 1,
+          type: null,
+          phases: ["shooting", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Custodes"],
+          text: "When an enemy unit targets a friendly ADEPTUS CUSTODES unit (excluding CUSTODIAN WARDENS units), until the attacking unit finishes resolving its attacks, worsen the Armour Penetration characteristic of the attacking unit's attacks by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "superhuman-focus-emperors-chosen-adeptus-custodes",
+          name: "Superhuman Focus",
+          cp: 1,
+          type: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Custodes"],
+          text: "At the end of each phase, once per battle round per unit, this unit is readied.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "grav-assault-force",
+      name: "Grav\u2011Assault Force",
+      dp: 1,
+      forceDispositions: ["Reconnaissance"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "flare-shields-adeptus-custodes",
+          name: "Flare Shields",
+          phases: [],
+          text: "Against ranged attacks, friendly GRAV-ASSAULT units have a 4+ invulnerable save.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "combat-deployment-upgrade-grav-assault-force-adeptus-custodes",
+          name: "Combat Deployment (Upgrade)",
+          cost: 20,
+          detachmentId: "grav-assault-force",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Grav-assault", "Transport"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When a friendly ADEPTUS CUSTODES unit embarked within this unit is selected to make a Disembark move, until the end of the turn:\n  - You can re-roll the Charge roll for that unit.\n  - Your opponent cannot target that unit with Overwatch.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "anti-gravitic-mobility-upgrade-grav-assault-force-adeptus-custodes",
+          name: "Anti-gravitic Mobility (Upgrade)",
+          cost: 15,
+          detachmentId: "grav-assault-force",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Grav-assault"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When this unit ends a Fall Back move, this unit is eligible to shoot even if it Fell Back this turn.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "advanced-stabilisers-grav-assault-force-adeptus-custodes",
+          name: "Advanced Stabilisers",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Grav-assault"],
+          text: "When a friendly GRAV-ASSAULT unit is selected to shoot, until the end of the phase, ranged weapons equipped by models in that unit gain [ASSAULT].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "inevitable-annihilation-grav-assault-force-adeptus-custodes",
+          name: "Inevitable Annihilation",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Grav-assault"],
+          text: "When a friendly GRAV-ASSAULT unit is selected to shoot, until the end of the phase:\n  - That unit ignores any modifiers to its Ballistic Skill characteristics.\n  - That unit ignores any modifiers to its Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "victory-before-death-grav-assault-force-adeptus-custodes",
+          name: "Victory Before Death",
+          cp: 1,
+          type: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Grav-assault"],
+          text: "Each time a friendly GRAV-ASSAULT unit is destroyed, you can use this ability, while that unit is within range of an objective marker, until the end of the phase:\n  - This unit is eligible to be targeted with Stratagems even if it has just been destroyed.\n  - Select one objective marker that this unit was controlling when the rule was triggered, with no enemy units (excluding AIRCRAFT units) within range of it: that objective marker remains under your control until your opponent's Level of Control over it is greater than yours at the end of a phase.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "guardians-of-the-throne",
+      name: "Guardians of the Throne",
+      dp: 3,
+      forceDispositions: ["Priority Assets", "Purge the Foe"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "martial-mastery-adeptus-custodes",
+          name: "Martial Mastery",
+          phases: ["command", "fight"],
+          text: "When a friendly ADEPTUS CUSTODES unit is selected to fight, during the Fight phase, until the end of the phase:\n  Choose one of the following:\n    - Melee weapons equipped by that unit gain [SUSTAINED HITS 1].\n    - Melee weapons equipped by that unit gain [LETHAL HITS].",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "bane-of-abominations-guardians-of-the-throne-adeptus-custodes",
+          name: "Bane of Abominations",
+          cost: 20,
+          detachmentId: "guardians-of-the-throne",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Adeptus Custodes"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While the target is an enemy unit with the CHARACTER, MONSTER or VEHICLE keyword, add 1 to this model's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "emperors-light-guardians-of-the-throne-adeptus-custodes",
+          name: "Emperor\u2019s Light",
+          cost: 15,
+          detachmentId: "guardians-of-the-throne",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Adeptus Custodes"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This model gains 1 Emperors Light Guardians of the Throne weapon.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "castellans-mark-guardians-of-the-throne-adeptus-custodes",
+          name: "Castellan\u2019s Mark",
+          cost: 25,
+          detachmentId: "guardians-of-the-throne",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Adeptus Custodes"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "After deployment, you can use this ability:\n  - Select up to 3 friendly ADEPTUS CUSTODES units:\n    - For each selected unit:\n      Choose one of the following:\n        - That unit can be set up on the battlefield.\n        - That unit can be placed into Strategic Reserves, ignoring any limits on units in Strategic Reserves.\nApplies to: SHIELD-CAPTAIN units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "eagles-eye-guardians-of-the-throne-adeptus-custodes",
+          name: "Eagle\u2019s Eye",
+          cost: 30,
+          detachmentId: "guardians-of-the-throne",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Adeptus Custodes"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 1 to this model's Wounds characteristic.\nWhen damage is allocated to this model, you can use this ability, once per battle per army, this model has a 3+ invulnerable save.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "prime-target-guardians-of-the-throne-adeptus-custodes",
+          name: "Prime Target",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Custodes"],
+          text: "When a friendly ADEPTUS CUSTODES unit is selected to shoot, while making ranged attacks, until the end of the phase:\n  - You can re-roll one Hit roll.\n  - You can re-roll one Wound roll.\n  - You can re-roll one Damage roll.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "shield-of-honour-guardians-of-the-throne-adeptus-custodes",
+          name: "Shield of Honour",
+          cp: 1,
+          type: null,
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "At the start of the Fight phase, until the end of the phase:\n  - When an enemy model selects its targets, while the triggering model is within Engagement Range of this unit, unless the triggering model has selected this unit as the target of all of its attacks, subtract 1 from the triggering model's Hit rolls; subtract 1 from the triggering model's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "swift-as-the-eagle-guardians-of-the-throne-adeptus-custodes",
+          name: "Swift as the Eagle",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Trusted Sentinel"],
+          text: "Each time an enemy unit ends a move, while the triggering unit is within 8\" of a friendly TRUSTED SENTINEL unit that is unengaged, this unit can make a Normal move of up to D3+3\".\nApplies to: ADEPTUS CUSTODES units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "superhuman-focus-guardians-of-the-throne-adeptus-custodes",
+          name: "Superhuman Focus",
+          cp: 1,
+          type: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Custodes"],
+          text: "At the end of each phase, once per battle round per unit, this unit is readied.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "in-auramite-clad-guardians-of-the-throne-adeptus-custodes",
+          name: "In Auramite clad",
+          cp: 1,
+          type: null,
+          phases: ["shooting", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Custodes"],
+          text: "When an enemy unit targets a friendly ADEPTUS CUSTODES unit (excluding CUSTODIAN WARDENS units), until the attacking unit finishes resolving its attacks, worsen the Armour Penetration characteristic of the attacking unit's attacks by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "unlimited-endurance-guardians-of-the-throne-adeptus-custodes",
+          name: "Unlimited Endurance",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Custodes"],
+          text: "Each time a friendly ADEPTUS CUSTODES unit ends an Advance move, until the end of the turn:\n  - Ranged weapons equipped by models in that unit gain [ASSAULT].\n  - That unit is eligible to declare a charge even if it Advanced this turn.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "honoured-companions",
+      name: "Honoured Companions",
+      dp: 1,
+      forceDispositions: ["Take and Hold"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "companions-watch-adeptus-custodes",
+          name: "Companion\u2019s Watch",
+          phases: [],
+          text: "While the attacking unit is within range of an objective marker, you can re-roll Wound rolls of 1 for attacks made by friendly TRUSTED SENTINEL units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "arae-shrike-honoured-companions-adeptus-custodes",
+          name: "Arae-Shrike",
+          cost: 20,
+          detachmentId: "honoured-companions",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Adeptus Custodes", "Infantry"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When an enemy unit is selected to make an Ingress move, the triggering unit cannot be set up on the battlefield within 12\" of this unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "celeritous-sentries-upgrade-honoured-companions-adeptus-custodes",
+          name: "Celeritous Sentries (Upgrade)",
+          cost: 15,
+          detachmentId: "honoured-companions",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Trusted Sentinel"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Once per phase per unit, you can use this ability:\n  - This unit is eligible to be targeted with the Heroic Intervention Stratagem even if it has already been targeted with that Stratagem this phase.\n  - Reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.\n  - This unit's Heroic Intervention ability has no limit on its number of uses, and this use does not count toward that ability's limit for other units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "emperors-domain-honoured-companions-adeptus-custodes",
+          name: "Emperor\u2019s Domain",
+          cp: 1,
+          type: null,
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Trusted Sentinel"],
+          text: "When a friendly TRUSTED SENTINEL unit is selected to make a Consolidation move, you can use this ability, until the end of the phase, that unit can select the objective Consolidation mode for its Consolidation moves, ignoring that Consolidation move's Before Moving restrictions.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "avenge-the-fallen-honoured-companions-adeptus-custodes",
+          name: "Avenge the Fallen",
+          cp: 1,
+          type: null,
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Trusted Sentinel"],
+          text: "When a friendly TRUSTED SENTINEL unit is selected to fight, while the triggering unit is below its Starting Strength, until the end of the phase, improve the Attacks characteristic of melee weapons equipped by models (excluding CHARACTER models) in this unit by 2.\nApplies to: ADEPTUS CUSTODES units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "swift-as-the-eagle-honoured-companions-adeptus-custodes",
+          name: "Swift as the Eagle",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Trusted Sentinel"],
+          text: "Each time an enemy unit ends a move, while the triggering unit is within 8\" of a friendly TRUSTED SENTINEL unit that is unengaged, this unit can make a Normal move of up to D3+3\".",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "lions-of-the-emperor",
+      name: "Lions of the Emperor",
+      dp: 1,
+      forceDispositions: ["Disruption"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "on-gilded-wings-adeptus-custodes",
+          name: "On Gilded Wings",
+          phases: [],
+          text: "At the end of your opponent's Fight phase, you can use this ability:\n  For each friendly ADEPTUS CUSTODES TERMINATOR unit: While this unit is unengaged, that unit can be placed into Strategic Reserves.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "lightning-descent-lions-of-the-emperor-adeptus-custodes",
+          name: "Lightning Descent",
+          cost: 20,
+          detachmentId: "lions-of-the-emperor",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["shield-captain-in-allarus-terminator-armour", []]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "During the first battle round, during your Movement phase, this unit can make an Ingress move.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leonine-ferocity-lions-of-the-emperor-adeptus-custodes",
+          name: "Leonine Ferocity",
+          cost: 20,
+          detachmentId: "lions-of-the-emperor",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["shield-captain-in-allarus-terminator-armour", []]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Once per phase per army, you can use this ability:\n  - This unit is eligible to be targeted with the Rapid Ingress Stratagem even if it has already been targeted with that Stratagem this phase.\n  - Reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.\n  - This unit's Rapid Ingress ability has no limit on its number of uses, and this use does not count toward that ability's limit for other units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "vigil-unending-lions-of-the-emperor-adeptus-custodes",
+          name: "Vigil Unending",
+          cp: 2,
+          type: null,
+          phases: ["shooting", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Custodes", "Terminator"],
+          text: "When an enemy unit targets a friendly ADEPTUS CUSTODES TERMINATOR unit, during your opponent's Shooting phase or during the Fight phase, until the attacking unit finishes resolving its attacks, subtract 1 from the Damage characteristic of the attacking unit's attacks.\nApplies to: ADEPTUS CUSTODES CHARACTER units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "unleash-the-lions-lions-of-the-emperor-adeptus-custodes",
+          name: "UNLEASH THE LIONS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Custodes", "Terminator"],
+          text: "Split this unit into units of one model each, each with a Starting Strength of 1.\nApplies to: ADEPTUS CUSTODES units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "fury-of-the-emperor-lions-of-the-emperor-adeptus-custodes",
+          name: "Fury of the Emperor",
+          cp: 1,
+          type: null,
+          phases: ["charge"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Custodes", "Terminator"],
+          text: "When a friendly ADEPTUS CUSTODES TERMINATOR unit is selected to declare charge, if the triggering unit made an Ingress move this turn, until the end of the phase, add 2 to that unit's Charge rolls.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "might-of-the-moritoi",
+      name: "Might of the Moritoi",
+      dp: 1,
+      forceDispositions: ["Take and Hold"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "moritoi-ancients-adeptus-custodes",
+          name: "Moritoi Ancients",
+          phases: ["movement", "charge"],
+          text: "Unless a friendly ADEPTUS CUSTODES DREADNOUGHT unit is below its Starting Strength, add 2 to that unit's Objective Control characteristic.\nWhile a friendly ADEPTUS CUSTODES DREADNOUGHT unit is below its Starting Strength, you can re-roll Hit rolls of 1 for attacks made by that unit.\nWhile a friendly ADEPTUS CUSTODES DREADNOUGHT unit is Below Half-strength:\n  - You can re-roll Hit rolls of 1 for attacks made by that unit.\n  - You can re-roll Wound rolls of 1 for attacks made by that unit.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "memento-moritoi-one-per-army-upgrade-might-of-the-moritoi-adeptus-custodes",
+          name: "Memento Moritoi (one per army) (Upgrade)",
+          cost: 30,
+          detachmentId: "might-of-the-moritoi",
+          upgrade: true,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Adeptus Custodes", "Dreadnought"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 1 to the Attacks characteristic of melee weapons equipped by this model.\nAdd 1 to the Strength characteristic of melee weapons equipped by this model.\nAdd 1 to the Damage characteristic of melee weapons equipped by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "augury-uplink-one-per-army-upgrade-might-of-the-moritoi-adeptus-custodes",
+          name: "Augury Uplink (one per army) (Upgrade)",
+          cost: 30,
+          detachmentId: "might-of-the-moritoi",
+          upgrade: true,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Adeptus Custodes", "Dreadnought"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This model has Feel No Pain 5+.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "unceasing-onslaught-might-of-the-moritoi-adeptus-custodes",
+          name: "Unceasing Onslaught",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Custodes", "Dreadnought"],
+          text: "Each time a friendly ADEPTUS CUSTODES DREADNOUGHT unit ends an Advance move, until the end of the turn:\n  - Ranged weapons equipped by models in that unit gain [ASSAULT].\n  - That unit is eligible to declare a charge even if it Advanced this turn.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "honoured-interred-might-of-the-moritoi-adeptus-custodes",
+          name: "Honoured Interred",
+          cp: 1,
+          type: null,
+          phases: ["shooting", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Custodes", "Dreadnought"],
+          text: "While a friendly ADEPTUS CUSTODES unit is within 6\" of this unit, you can re-roll Hit rolls of 1 for attacks made by that unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "unstoppable-momentum-might-of-the-moritoi-adeptus-custodes",
+          name: "Unstoppable momentum",
+          cp: 1,
+          type: null,
+          phases: ["movement", "charge"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Custodes", "Dreadnought"],
+          text: "When a friendly ADEPTUS CUSTODES DREADNOUGHT unit is selected to move or after a friendly ADEPTUS CUSTODES DREADNOUGHT unit selects targets for its charge but before it makes a Charge move, during your Movement phase or during your Charge phase, until the end of the phase, that unit gains the MOBILE keyword.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "null-maiden-vigil",
+      name: "Null Maiden Vigil",
+      dp: 1,
+      forceDispositions: ["Disruption"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: ["knight-centura"],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "silent-sisterhood-adeptus-custodes",
+          name: "Silent Sisterhood",
+          phases: [],
+          text: "Friendly ANATHEMA PSYKANA CHARACTER models can be your Warlord.\nFriendly PROSECUTOR SQUAD units gain the BATTLELINE keyword.\nFriendly ANATHEMA PSYKANA units gain the Creeping Dread (Aura) ability:\n  - At the start of the Battle Shock step in your opponent's turn, while an enemy unit is within 12\" of this unit, if this unit has the PSYKER keyword or while this unit is below its Starting Strength, that unit must take a Battle-shock test, applying -1 to that test.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "oblivion-knight-null-maiden-vigil-adeptus-custodes",
+          name: "Oblivion Knight",
+          cost: 15,
+          detachmentId: "null-maiden-vigil",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Anathema Psykana"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While the target is not an enemy unit that is a PSYKER unit or a unit that is Battle-shocked, add 1 to this unit's Hit rolls.\nWhile the target is an enemy unit that is a PSYKER unit or a unit that is Battle-shocked, add 1 to this unit's Hit rolls.\nWhile the target is an enemy unit that is a PSYKER unit or a unit that is Battle-shocked, add 1 to this unit's Wound rolls.\nApplies to: ANATHEMA PSYKANA units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "huntress-eye-null-maiden-vigil-adeptus-custodes",
+          name: "Huntress\u2019 Eye",
+          cost: 10,
+          detachmentId: "null-maiden-vigil",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Anathema Psykana"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "During your Movement phase, you can use this ability:\n  - Select one enemy unit visible to this model that is within 12\" of this unit. That unit must take a Battle-shock test, applying -1 to that test.\nApplies to: ANATHEMA PSYKANA units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "anathema-blademastery-null-maiden-vigil-adeptus-custodes",
+          name: "ANATHEMA BLADEMASTERY",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When a friendly Vigilator Squad unit is selected to fight, until the end of the phase:\n  Choose one of the following:\n    - That unit's weapons gain [SUSTAINED HITS 1].\n    - That unit's weapons gain [LETHAL HITS].\nApplies to: VIGILATOR SQUAD units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "psy-chaff-volley-null-maiden-vigil-adeptus-custodes",
+          name: "PSY-CHAFF VOLLEY",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Prosecutor Squad"],
+          text: "After a friendly PROSECUTOR SQUAD unit shoots, until the end of the turn:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence:\n    - That unit is Prosecuted.\n    - While the target is Prosecuted, improve friendly units' Armour Penetration characteristic by 1.\nApplies to: PROSECUTOR SQUAD units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "purgation-sweep-null-maiden-vigil-adeptus-custodes",
+          name: "PURGATION SWEEP",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Witchseeker Squad"],
+          text: "When a friendly WITCHSEEKER SQUAD unit is selected to shoot, until the end of the phase:\n  - While the target is not an enemy unit that is a PSYKER unit or a unit that is Battle-shocked, improve the Attacks characteristic of ranged weapons with [TORRENT] equipped by models in that unit by 1.\n  - While the target is an enemy unit that is a PSYKER unit or a unit that is Battle-shocked, improve the Attacks characteristic of ranged weapons with [TORRENT] equipped by models in that unit by 2.\nApplies to: WITCHSEEKER SQUAD units.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "shadowkeepers",
+      name: "Shadowkeepers",
+      dp: 1,
+      forceDispositions: ["Purge the Foe"],
+      tags: ["shield-host"],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "wardens-of-the-dark-cells-adeptus-custodes",
+          name: "Wardens of the Dark Cells",
+          phases: [],
+          text: "While the target is within range of an objective marker, against melee attacks, while the target is a friendly ADEPTUS CUSTODES unit (excluding MONSTER or VEHICLE units), when the attack's S is more than the target's T, subtract 1 from the attacking unit's Wound rolls.\nWhile the Kaptaris option of Martial Katah is active:\n  - Select one enemy unit that is within Engagement Range of this unit (each unit can be selected for this ability at most once per phase across your army). That unit must take a Battle-shock test, applying -1 to that test.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "genalchemic-warding-shadowkeepers-adeptus-custodes",
+          name: "Genalchemic Warding",
+          cost: 30,
+          detachmentId: "shadowkeepers",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Adeptus Custodes"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This model has Feel No Pain 5+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "unstoppable-destroyer-shadowkeepers-adeptus-custodes",
+          name: "Unstoppable Destroyer",
+          cost: 25,
+          detachmentId: "shadowkeepers",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Adeptus Custodes", "Infantry"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When this unit is selected to make a Pile-in or Consolidation move, you can use this ability:\n  - This unit can move up to 4\", during its Pile-in and Consolidation moves.\n  - This unit can select any Consolidation mode for its Consolidation moves, ignoring that Consolidation move's Before Moving restrictions.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "grim-responsibility-shadowkeepers-adeptus-custodes",
+          name: "Grim Responsibility",
+          cp: 1,
+          type: null,
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Custodes"],
+          text: "When a friendly ADEPTUS CUSTODES INFANTRY unit is selected to fight, against CHARACTER or MONSTER targets, until the end of the phase, melee weapons equipped by models in that unit gain [LETHAL HITS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "no-escape-shadowkeepers-adeptus-custodes",
+          name: "No Escape",
+          cp: 2,
+          type: null,
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Custodes", "Infantry"],
+          text: "Until the end of the phase:\n  - Each time an enemy unit Falls Back, this unit is eligible to declare a charge.\n  - When a Charge is declared, this unit must target enemy units with a charge if the target unit fell back this phase.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "indomitable-guardians-shadowkeepers-adeptus-custodes",
+          name: "Indomitable Guardians",
+          cp: 1,
+          type: null,
+          phases: ["fight"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Custodes"],
+          text: "After an enemy unit fights, until the end of the phase:\n  - This unit gains the Fights First ability.\n  - This unit is eligible to fight, and must be the next unit selected to fight.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "solar-watch",
+      name: "Solar Watch",
+      dp: 1,
+      forceDispositions: ["Reconnaissance"],
+      tags: ["shield-host"],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "talon-sortie-adeptus-custodes",
+          name: "Talon Sortie",
+          phases: [],
+          text: "Each time a friendly ADEPTUS CUSTODES unit Falls Back, the triggering unit is eligible to declare a charge even if it Fell Back this turn.\nWhile the Calistus option of Martial Katah is active, add 2\" to this unit's Move characteristic.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "sally-forth-solar-watch-adeptus-custodes",
+          name: "Sally Forth",
+          cost: 30,
+          detachmentId: "solar-watch",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Adeptus Custodes", "Shield-Captain"]],
+          datasheetGroups: [["shield-captain", []]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the start of your Charge phase, until the end of the phase, select one friendly ADEPTUS CUSTODES INFANTRY unit within 6\" of this model. That unit is eligible to declare a charge even if it Advanced this turn.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "auric-eagle-upgrade-solar-watch-adeptus-custodes",
+          name: "Auric Eagle (Upgrade)",
+          cost: 15,
+          detachmentId: "solar-watch",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Adeptus Custodes", "Infantry"], ["Adeptus Custodes", "Mounted"]],
+          datasheetGroups: [],
+          excluded: ["Terminator"],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 1 to this unit's Advance rolls.\nAdd 1 to this unit's Charge rolls.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "inexorable-solar-watch-adeptus-custodes",
+          name: "Inexorable",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Custodes"],
+          text: "When a friendly ADEPTUS CUSTODES unit is selected to move, until the end of the turn:\n  - That unit ignores any modifiers to its Move characteristics.\n  - That unit ignores any modifiers to its Charge and Advance rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "gravimetric-grenade-solar-watch-adeptus-custodes",
+          name: "Gravimetric Grenade",
+          cp: 1,
+          type: null,
+          phases: ["charge"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Custodes"],
+          text: "At the start of your opponent's Charge phase, until the end of the phase:\n  - Select one enemy unit visible to this model that is within 12\" of this unit:\n    - When a Charge is declared, subtract 1 from the triggering unit's Charge rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "at-spears-length-solar-watch-adeptus-custodes",
+          name: "At Spear\u2019s Length",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Custodes"],
+          text: "When a friendly ADEPTUS CUSTODES unit is selected to make a Fall Back move, until the end of the phase, that unit is eligible to shoot even if it Fell Back this turn.",
+          generated: true,
+          quality: null
+        }
+      ]
+    }
+  ]
+});

@@ -1,0 +1,70 @@
+{
+  "hinweis": "Eigene englische Regeltexte für Regeln ohne Text im Datensatz. 'text' ausfüllen und im Ordner tools/ 'npm run build-data' ausführen. Ausgefüllte Einträge haben Vorrang vor generierten Beschreibungen; ein Eintrag mit 'text' kann auch eine ungenaue generierte Beschreibung ersetzen, dazu den Eintrag mit dem Schlüssel (z. B. \"stratagem:<id>\") von Hand hinzufügen. Leere Einträge werden bei jedem Lauf neu erzeugt.",
+  "entries": {
+    "ability:cult-icon-genestealer-cults": {
+      "name": "Cult Icon",
+      "where": [
+        "Acolyte Hybrids with Autopistols",
+        "Acolyte Hybrids with Hand Flamers",
+        "Hybrid Metamorphs"
+      ],
+      "text": ""
+    },
+    "enhancement:cartographic-data-leech-outlander-claw-genestealer-cults": {
+      "name": "Cartographic Data-leech",
+      "where": [
+        "Detachment Outlander Claw"
+      ],
+      "text": ""
+    },
+    "enhancement:synaptic-auger-final-day-genestealer-cults": {
+      "name": "Synaptic Auger",
+      "where": [
+        "Detachment Final Day"
+      ],
+      "text": ""
+    },
+    "stratagem:acceptable-losses-brood-brothers-auxilia-genestealer-cults": {
+      "name": "ACCEPTABLE LOSSES",
+      "where": [
+        "Detachment Brood Brothers Auxilia"
+      ],
+      "text": ""
+    },
+    "stratagem:coordinated-trap-host-of-ascension-genestealer-cults": {
+      "name": "COORDINATED TRAP",
+      "where": [
+        "Detachment Host of Ascension"
+      ],
+      "text": ""
+    },
+    "stratagem:divine-imperative-final-day-genestealer-cults": {
+      "name": "DIVINE IMPERATIVE",
+      "where": [
+        "Detachment Final Day"
+      ],
+      "text": ""
+    },
+    "stratagem:in-the-shadow-of-iron-brood-brothers-auxilia-genestealer-cults": {
+      "name": "IN THE SHADOW OF IRON",
+      "where": [
+        "Detachment Brood Brothers Auxilia"
+      ],
+      "text": ""
+    },
+    "stratagem:psi-surge-final-day-genestealer-cults": {
+      "name": "PSI SURGE",
+      "where": [
+        "Detachment Final Day"
+      ],
+      "text": ""
+    },
+    "stratagem:symbiotic-destruction-brood-brothers-auxilia-genestealer-cults": {
+      "name": "SYMBIOTIC DESTRUCTION",
+      "where": [
+        "Detachment Brood Brothers Auxilia"
+      ],
+      "text": ""
+    }
+  }
+}

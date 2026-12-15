@@ -1,1 +1,16395 @@
-FACTION_LIBRARY.register({"id":"aeldari","name":"Aeldari","parentId":null,"keywords":["Aeldari","Asuryani"],"alliance":"Xenos","armyRules":[{"id":"battle-focus-aeldari","name":"Battle Focus","text":"","sections":[],"phases":[]},{"id":"disparate-paths-aeldari","name":"Disparate Paths","text":"","sections":[],"phases":[]}],"keywordLimits":[{"keywords":["Death Jester"],"max":1,"mode":"units","exempt":[]},{"keywords":["Epic Hero","The Visarch"],"max":0,"mode":"units","exempt":["Ynnari"]},{"keywords":["Epic Hero","The Yncarne"],"max":0,"mode":"units","exempt":["Ynnari"]},{"keywords":["Epic Hero","Yvraine"],"max":0,"mode":"units","exempt":["Ynnari"]},{"keywords":["Shadowseer"],"max":1,"mode":"units","exempt":[]},{"keywords":["Troupe Master"],"max":1,"mode":"units","exempt":[]}],"choiceGroups":[],"units":[{"id":"asurmen","name":"Asurmen","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Aeldari","Grenades","Aspect Warrior","Phoenix Lord","Asurmen"],"factionKeywords":["Asuryani"],"owned":["Infantry","Character","Epic Hero","Aeldari","Grenades","Aspect Warrior","Phoenix Lord","Asurmen","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,135,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["hand-of-asuryan-aeldari","leader","tactical-acumen-aeldari","battle-focus-aeldari"],"profiles":[{"name":"Asurmen","stats":{"M":"7\"","T":"3","SV":"2+","W":"5","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"bloody-twins","name":"Bloody Twins","type":"ranged","profiles":[{"name":"Bloody Twins","range":"24\"","a":"6","skill":"2+","s":"5","ap":"-1","d":"2","abilities":["Assault","Pistol"]}]},{"id":"sword-of-asur","name":"Sword of Asur","type":"melee","profiles":[{"name":"Sword of Asur","range":"Melee","a":"6","skill":"2+","s":"6","ap":"-3","d":"3","abilities":["Devastating Wounds"]}]}],"abilities":[{"id":"hand-of-asuryan-aeldari","name":"Hand of Asuryan","label":"Hand of Asuryan","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"tactical-acumen-aeldari","name":"Tactical Acumen","label":"Tactical Acumen","kind":"unit","wargear":null,"phases":["movement","shooting","charge"],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Asurmen","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"bloody-twins":"Bloody Twins","sword-of-asur":"Sword of Asur"},"loadout":{"rows":[{"name":"Asurmen","label":"Asurmen","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bloody-twins",1],["sword-of-asur",1]]]}],"alternate":[],"template":[["bloody-twins",1],["sword-of-asur",1]],"bare":0,"caps":[["bloody-twins",1],["sword-of-asur",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["dire-avengers"],"groups":[]}},{"id":"autarch","name":"Autarch","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Aeldari","Grenades","Autarch"],"factionKeywords":["Asuryani"],"owned":["Infantry","Character","Aeldari","Grenades","Autarch","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,70,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["aspect-training-aeldari","leader","path-of-command-aeldari","superlative-strategist-aeldari","battle-focus-aeldari"],"profiles":[{"name":"Autarch","stats":{"M":"7\"","T":"3","SV":"3+","W":"4","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"32mm","weapons":[{"id":"banshee-blade","name":"Banshee blade","type":"melee","profiles":[{"name":"Banshee blade","range":"Melee","a":"5","skill":"2+","s":"4","ap":"-2","d":"2","abilities":["Anti-Infantry 3+"]}]},{"id":"death-spinner","name":"Death spinner","type":"ranged","profiles":[{"name":"Death spinner","range":"12\"","a":"D6","skill":"N/A","s":"4","ap":"-1","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"dragon-fusion-gun","name":"Dragon fusion gun","type":"ranged","profiles":[{"name":"Dragon fusion gun","range":"12\"","a":"1","skill":"2+","s":"9","ap":"-4","d":"D6","abilities":["Assault","Melta 3"]}]},{"id":"dragon-fusion-pistol","name":"Dragon fusion pistol","type":"ranged","profiles":[{"name":"Dragon fusion pistol","range":"6\"","a":"1","skill":"2+","s":"9","ap":"-4","d":"D6","abilities":["Assault","Melta 3","Pistol"]}]},{"id":"reaper-launcher","name":"Reaper launcher","type":"ranged","profiles":[{"name":"Starshot","range":"48\"","a":"1","skill":"3+","s":"10","ap":"-2","d":"3","abilities":["Heavy","Ignores Cover"]},{"name":"Starswarm","range":"48\"","a":"2","skill":"3+","s":"4","ap":"-2","d":"1","abilities":["Heavy","Ignores Cover"]}]},{"id":"scorpion-chainsword-autarch","name":"Scorpion chainsword","type":"melee","profiles":[{"name":"Scorpion chainsword","range":"Melee","a":"7","skill":"2+","s":"4","ap":"-1","d":"1","abilities":["Sustained Hits 1"]}]},{"id":"shuriken-pistol-autarch","name":"Shuriken pistol","type":"ranged","profiles":[{"name":"Shuriken pistol","range":"12\"","a":"1","skill":"2+","s":"4","ap":"-1","d":"1","abilities":["Assault","Pistol"]}]},{"id":"star-glaive","name":"Star glaive","type":"melee","profiles":[{"name":"Star glaive","range":"Melee","a":"4","skill":"2+","s":"6","ap":"-3","d":"3","abilities":[]}]}],"abilities":[{"id":"aspect-training-aeldari","name":"Aspect Training","label":"Aspect Training","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"path-of-command-aeldari","name":"Path of Command","label":"Path of Command","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"superlative-strategist-aeldari","name":"Superlative Strategist","label":"Superlative Strategist","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Autarch","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"banshee-blade":"Banshee blade","death-spinner":"Death spinner","dragon-fusion-gun":"Dragon fusion gun","dragon-fusion-pistol":"Dragon fusion pistol","reaper-launcher":"Reaper launcher","scorpion-chainsword-autarch":"Scorpion chainsword","shuriken-pistol-autarch":"Shuriken pistol","star-glaive":"Star glaive"},"loadout":{"rows":[{"name":"Autarch","label":"Autarch","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["banshee-blade",1]],[["scorpion-chainsword-autarch",1]],[["star-glaive",1]]]},{"picks":1,"repeats":false,"choices":[[["death-spinner",1]],[["dragon-fusion-gun",1]],[["dragon-fusion-pistol",1]],[["reaper-launcher",1]],[["shuriken-pistol-autarch",1]]]}],"alternate":[],"template":[["shuriken-pistol-autarch",1],["star-glaive",1]],"bare":0,"caps":[["banshee-blade",1],["death-spinner",1],["dragon-fusion-gun",1],["dragon-fusion-pistol",1],["reaper-launcher",1],["scorpion-chainsword-autarch",1],["shuriken-pistol-autarch",1],["star-glaive",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[2],[4]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["dark-reapers","dire-avengers","fire-dragons","guardian-defenders","howling-banshees","storm-guardians","striking-scorpions"],"groups":[]}},{"id":"autarch-wayleaper","name":"Autarch Wayleaper","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Aeldari","Jump Pack","Fly","Grenades","Autarch Wayleaper"],"factionKeywords":["Asuryani"],"owned":["Infantry","Character","Aeldari","Jump Pack","Fly","Grenades","Autarch Wayleaper","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,70,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["indomitable-strength-of-will-aeldari","leader","deep-strike","path-of-command-aeldari","battle-focus-aeldari"],"profiles":[{"name":"Autarch Wayleaper","stats":{"M":"14\"","T":"3","SV":"3+","W":"4","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"32mm","weapons":[{"id":"banshee-blade","name":"Banshee blade","type":"melee","profiles":[{"name":"Banshee blade","range":"Melee","a":"5","skill":"2+","s":"4","ap":"-2","d":"2","abilities":["Anti-Infantry 3+"]}]},{"id":"death-spinner","name":"Death spinner","type":"ranged","profiles":[{"name":"Death spinner","range":"12\"","a":"D6","skill":"N/A","s":"4","ap":"-1","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"dragon-fusion-gun","name":"Dragon fusion gun","type":"ranged","profiles":[{"name":"Dragon fusion gun","range":"12\"","a":"1","skill":"2+","s":"9","ap":"-4","d":"D6","abilities":["Assault","Melta 3"]}]},{"id":"dragon-fusion-pistol","name":"Dragon fusion pistol","type":"ranged","profiles":[{"name":"Dragon fusion pistol","range":"6\"","a":"1","skill":"2+","s":"9","ap":"-4","d":"D6","abilities":["Assault","Melta 3","Pistol"]}]},{"id":"reaper-launcher","name":"Reaper launcher","type":"ranged","profiles":[{"name":"Starshot","range":"48\"","a":"1","skill":"3+","s":"10","ap":"-2","d":"3","abilities":["Heavy","Ignores Cover"]},{"name":"Starswarm","range":"48\"","a":"2","skill":"3+","s":"4","ap":"-2","d":"1","abilities":["Heavy","Ignores Cover"]}]},{"id":"scorpion-chainsword-autarch-wayleaper","name":"Scorpion chainsword","type":"melee","profiles":[{"name":"Scorpion chainsword","range":"Melee","a":"7","skill":"2+","s":"4","ap":"-1","d":"1","abilities":["Sustained Hits 1"]}]},{"id":"shuriken-pistol-autarch-wayleaper","name":"Shuriken pistol","type":"ranged","profiles":[{"name":"Shuriken pistol","range":"12\"","a":"1","skill":"2+","s":"4","ap":"-1","d":"1","abilities":["Assault","Pistol"]}]},{"id":"star-glaive","name":"Star glaive","type":"melee","profiles":[{"name":"Star glaive","range":"Melee","a":"4","skill":"2+","s":"6","ap":"-3","d":"3","abilities":[]}]}],"abilities":[{"id":"indomitable-strength-of-will-aeldari","name":"Indomitable Strength of Will","label":"Indomitable Strength of Will","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"path-of-command-aeldari","name":"Path of Command","label":"Path of Command","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Autarch Wayleaper","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"banshee-blade":"Banshee blade","death-spinner":"Death spinner","dragon-fusion-gun":"Dragon fusion gun","dragon-fusion-pistol":"Dragon fusion pistol","reaper-launcher":"Reaper launcher","scorpion-chainsword-autarch-wayleaper":"Scorpion chainsword","shuriken-pistol-autarch-wayleaper":"Shuriken pistol","star-glaive":"Star glaive"},"loadout":{"rows":[{"name":"Autarch Wayleaper","label":"Autarch Wayleaper","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["banshee-blade",1]],[["scorpion-chainsword-autarch-wayleaper",1]],[["star-glaive",1]]]},{"picks":1,"repeats":false,"choices":[[["death-spinner",1]],[["dragon-fusion-gun",1]],[["dragon-fusion-pistol",1]],[["reaper-launcher",1]],[["shuriken-pistol-autarch-wayleaper",1]]]}],"alternate":[],"template":[["shuriken-pistol-autarch-wayleaper",1],["star-glaive",1]],"bare":0,"caps":[["banshee-blade",1],["death-spinner",1],["dragon-fusion-gun",1],["dragon-fusion-pistol",1],["reaper-launcher",1],["scorpion-chainsword-autarch-wayleaper",1],["shuriken-pistol-autarch-wayleaper",1],["star-glaive",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[2],[4]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["swooping-hawks","warp-spiders"],"groups":[]}},{"id":"avatar-of-khaine","name":"Avatar of Khaine","role":"epic-hero","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Character","Epic Hero","Aeldari","Daemon","Avatar of Khaine"],"factionKeywords":["Asuryani"],"owned":["Monster","Character","Epic Hero","Aeldari","Daemon","Avatar of Khaine","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,250,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["molten-form-aeldari","the-bloody-handed-aeldari","deadly-demise","damaged","battle-focus-aeldari"],"profiles":[{"name":"Avatar of Khaine","stats":{"M":"10\"","T":"11","SV":"2+","W":"14","LD":"6+","OC":"5","INV":"4+"},"notes":""}],"base":"80mm","weapons":[{"id":"the-wailing-doom","name":"The Wailing Doom","type":"ranged","profiles":[{"name":"Ranged","range":"12\"","a":"1","skill":"2+","s":"16","ap":"-4","d":"D6+2","abilities":["Sustained Hits D3"]},{"name":"Sweep","range":"Melee","a":"12","skill":"2+","s":"8","ap":"-2","d":"2","abilities":[]},{"name":"Strike","range":"Melee","a":"6","skill":"2+","s":"16","ap":"-4","d":"D6+2","abilities":[]}]}],"abilities":[{"id":"molten-form-aeldari","name":"Molten Form","label":"Molten Form","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"the-bloody-handed-aeldari","name":"The Bloody-Handed (Aura)","label":"The Bloody-Handed (Aura)","kind":"unit","wargear":null,"phases":["movement","charge"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-5 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Avatar of Khaine","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"the-wailing-doom":"The Wailing Doom"},"loadout":{"rows":[{"name":"Avatar of Khaine","label":"Avatar of Khaine","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["the-wailing-doom",1]]]}],"alternate":[],"template":[["the-wailing-doom",1]],"bare":0,"caps":[["the-wailing-doom",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"baharroth","name":"Baharroth","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Baharroth","Character","Epic Hero","Aeldari","Jump Pack","Fly","Grenades","Aspect Warrior","Phoenix Lord"],"factionKeywords":["Asuryani"],"owned":["Infantry","Baharroth","Character","Epic Hero","Aeldari","Jump Pack","Fly","Grenades","Aspect Warrior","Phoenix Lord","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,125,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["cloudstrider-aeldari","cry-of-the-wind-aeldari","leader","deep-strike","battle-focus-aeldari"],"profiles":[{"name":"Baharroth","stats":{"M":"14\"","T":"3","SV":"2+","W":"5","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"fury-of-the-tempest","name":"Fury of the Tempest","type":"ranged","profiles":[{"name":"Fury of the Tempest","range":"24\"","a":"4","skill":"2+","s":"6","ap":"-1","d":"2","abilities":["Assault","Lethal Hits"]}]},{"id":"shining-blade","name":"Shining Blade","type":"melee","profiles":[{"name":"Shining Blade","range":"Melee","a":"6","skill":"2+","s":"5","ap":"-2","d":"2","abilities":["Sustained Hits 1"]}]}],"abilities":[{"id":"cloudstrider-aeldari","name":"Cloudstrider","label":"Cloudstrider","kind":"unit","wargear":null,"phases":["movement","charge"],"text":""},{"id":"cry-of-the-wind-aeldari","name":"Cry of the Wind","label":"Cry of the Wind","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Baharroth","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"fury-of-the-tempest":"Fury of the Tempest","shining-blade":"Shining Blade"},"loadout":{"rows":[{"name":"Baharroth","label":"Baharroth","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["fury-of-the-tempest",1],["shining-blade",1]]]}],"alternate":[],"template":[["fury-of-the-tempest",1],["shining-blade",1]],"bare":0,"caps":[["fury-of-the-tempest",1],["shining-blade",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["swooping-hawks"],"groups":[]}},{"id":"clanblade","name":"Clanblade","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Aeldari","Character","Exodite","Mobile","Mounted","Clanblade"],"factionKeywords":["Asuryani"],"owned":["Aeldari","Character","Exodite","Mobile","Mounted","Clanblade","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,70,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["battle-focus-aeldari","leader","blade-of-the-clans-aeldari","cornered-prey-aeldari"],"profiles":[{"name":"Clanblade","stats":{"M":"10\"","T":"5","SV":"4+","W":"4","LD":"6+","OC":"2","INV":"-"},"notes":""}],"base":"","weapons":[{"id":"drakesteed-fangs-and-talons","name":"Drakesteed Fangs and Talons","type":"melee","profiles":[{"name":"Drakesteed Fangs and Talons","range":"Melee","a":"3","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Extra Attacks"]}]},{"id":"moonblades","name":"Moonblades","type":"melee","profiles":[{"name":"Moonblades","range":"Melee","a":"5","skill":"2+","s":"4","ap":"-2","d":"2","abilities":["Lethal Hits","Twin-linked"]}]},{"id":"solar-carbine","name":"Solar Carbine","type":"ranged","profiles":[{"name":"Solar Carbine","range":"18\"","a":"2","skill":"3+","s":"4","ap":"0","d":"1","abilities":["Rapid Fire 2"]}]}],"abilities":[{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"blade-of-the-clans-aeldari","name":"Blade of the Clans","label":"Blade of the Clans","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"cornered-prey-aeldari","name":"Cornered Prey","label":"Cornered Prey","kind":"unit","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Clanblade","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"drakesteed-fangs-and-talons":"Drakesteed Fangs and Talons","moonblades":"Moonblades","solar-carbine":"Solar Carbine"},"loadout":{"rows":[{"name":"Clanblade","label":"Clanblade","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["drakesteed-fangs-and-talons",1],["moonblades",1],["solar-carbine",1]]]}],"alternate":[],"template":[["drakesteed-fangs-and-talons",1],["moonblades",1],["solar-carbine",1]],"bare":0,"caps":[["drakesteed-fangs-and-talons",1],["moonblades",1],["solar-carbine",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["dragon-knights"],"groups":[]}},{"id":"corsair-skyreavers","name":"Corsair Skyreavers","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Aeldari","Anhrathe","Jump Pack","Fly","Grenades","Corsair Skyreavers"],"factionKeywords":["Asuryani"],"owned":["Infantry","Aeldari","Anhrathe","Jump Pack","Fly","Grenades","Corsair Skyreavers","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,75,null,null],[6,10,140,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["raid-and-run-aeldari","deep-strike","scouts","battle-focus-aeldari"],"profiles":[{"name":"Skyreaver","stats":{"M":"12\"","T":"3","SV":"5+","W":"1","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"28.5mm","weapons":[{"id":"blast-pistol","name":"Blast pistol","type":"ranged","profiles":[{"name":"Blast pistol","range":"6\"","a":"1","skill":"3+","s":"8","ap":"-3","d":"D3","abilities":["Assault","Pistol"]}]},{"id":"blaster","name":"Blaster","type":"ranged","profiles":[{"name":"Blaster","range":"18\"","a":"1","skill":"3+","s":"8","ap":"-4","d":"D6+1","abilities":["Assault"]}]},{"id":"close-combat-weapon-corsair-skyreavers","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"3","skill":"3+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"corsair-blade","name":"Corsair blade","type":"melee","profiles":[{"name":"Corsair blade","range":"Melee","a":"3","skill":"3+","s":"4","ap":"-2","d":"1","abilities":[]}]},{"id":"flamer","name":"Flamer","type":"ranged","profiles":[{"name":"Flamer","range":"12\"","a":"D6","skill":"N/A","s":"4","ap":"0","d":"1","abilities":["Assault","Ignores Cover","Torrent"]}]},{"id":"fusion-gun","name":"Fusion gun","type":"ranged","profiles":[{"name":"Fusion gun","range":"12\"","a":"1","skill":"3+","s":"8","ap":"-4","d":"D6","abilities":["Assault","Melta 2"]}]},{"id":"neuro-disruptor","name":"Neuro disruptor","type":"ranged","profiles":[{"name":"Neuro disruptor","range":"12\"","a":"1","skill":"3+","s":"4","ap":"-2","d":"1","abilities":["Anti-Infantry 2+","Assault","Pistol"]}]},{"id":"shredder","name":"Shredder","type":"ranged","profiles":[{"name":"Shredder","range":"18\"","a":"D6","skill":"N/A","s":"6","ap":"0","d":"1","abilities":["Assault","Torrent"]}]},{"id":"shuriken-pistol","name":"Shuriken pistol","type":"ranged","profiles":[{"name":"Shuriken pistol","range":"12\"","a":"1","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Assault","Pistol"]}]}],"abilities":[{"id":"raid-and-run-aeldari","name":"Raid and Run","label":"Raid and Run","kind":"unit","wargear":null,"phases":["movement","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 7\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Skyreaver Felarch","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Skyreaver","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"blast-pistol":"Blast pistol","blaster":"Blaster","close-combat-weapon-corsair-skyreavers":"Close combat weapon","corsair-blade":"Corsair blade","flamer":"Flamer","fusion-gun":"Fusion gun","neuro-disruptor":"Neuro disruptor","shredder":"Shredder","shuriken-pistol":"Shuriken pistol"},"loadout":{"rows":[{"name":"Skyreaver Felarch","label":"Skyreaver Felarch","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["blast-pistol",1],["corsair-blade",1]],[["corsair-blade",1],["neuro-disruptor",1]],[["corsair-blade",1],["shuriken-pistol",1]]]}],"alternate":[],"template":[["corsair-blade",1],["shuriken-pistol",1]],"bare":0,"caps":[["blast-pistol",1],["corsair-blade",1],["neuro-disruptor",1],["shuriken-pistol",1]],"individual":false},{"name":"Skyreaver","label":"Skyreaver","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["blaster",1],["close-combat-weapon-corsair-skyreavers",1]],[["close-combat-weapon-corsair-skyreavers",1],["flamer",1]],[["close-combat-weapon-corsair-skyreavers",1],["fusion-gun",1]],[["close-combat-weapon-corsair-skyreavers",1],["shredder",1]],[["corsair-blade",1],["shuriken-pistol",1]]]}],"alternate":[],"template":[["corsair-blade",1],["shuriken-pistol",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Skyreaver","points":[[5,2,1],[10,4,2]],"choices":[[["blaster",1]],[["flamer",1]],[["fusion-gun",1]],[["shredder",1]]]}],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[2]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[2]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[2]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[2]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[2]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[2]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"corsair-voidreavers","name":"Corsair Voidreavers","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Battleline","Aeldari","Grenades","Anhrathe","Corsair Voidreavers"],"factionKeywords":["Asuryani"],"owned":["Infantry","Battleline","Aeldari","Grenades","Anhrathe","Corsair Voidreavers","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,65,null,null],[6,10,110,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["reavers-of-the-void-aeldari","scouts","mistshield-aeldari","battle-focus-aeldari"],"profiles":[{"name":"Corsair Voidreaver","stats":{"M":"7\"","T":"3","SV":"4+","W":"1","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"28.5mm","weapons":[{"id":"blaster","name":"Blaster","type":"ranged","profiles":[{"name":"Blaster","range":"18\"","a":"1","skill":"3+","s":"8","ap":"-4","d":"D6+1","abilities":["Assault"]}]},{"id":"close-combat-weapon","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"3+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"neuro-disruptor","name":"Neuro disruptor","type":"ranged","profiles":[{"name":"Neuro disruptor","range":"12\"","a":"1","skill":"3+","s":"4","ap":"-2","d":"1","abilities":["Anti-Infantry 2+","Assault","Pistol"]}]},{"id":"power-sword-corsair-voidreavers","name":"Power sword","type":"melee","profiles":[{"name":"Power sword","range":"Melee","a":"2","skill":"3+","s":"4","ap":"-2","d":"1","abilities":[]}]},{"id":"shredder","name":"Shredder","type":"ranged","profiles":[{"name":"Shredder","range":"18\"","a":"D6","skill":"N/A","s":"6","ap":"0","d":"1","abilities":["Assault","Torrent"]}]},{"id":"shuriken-cannon-corsair-voidreavers","name":"Shuriken cannon","type":"ranged","profiles":[{"name":"Shuriken cannon","range":"24\"","a":"3","skill":"3+","s":"6","ap":"-1","d":"2","abilities":["Lethal Hits"]}]},{"id":"shuriken-pistol","name":"Shuriken pistol","type":"ranged","profiles":[{"name":"Shuriken pistol","range":"12\"","a":"1","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Assault","Pistol"]}]},{"id":"shuriken-rifle","name":"Shuriken rifle","type":"ranged","profiles":[{"name":"Shuriken rifle","range":"24\"","a":"1","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Assault","Rapid Fire 1"]}]},{"id":"wraithcannon","name":"Wraithcannon","type":"ranged","profiles":[{"name":"Wraithcannon","range":"18\"","a":"1","skill":"3+","s":"14","ap":"-4","d":"D6+1","abilities":[]}]}],"abilities":[{"id":"reavers-of-the-void-aeldari","name":"Reavers of the Void","label":"Reavers of the Void","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 7\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"mistshield-aeldari","name":"Mistshield","label":"Mistshield","kind":"unit","wargear":"mistshield","phases":[],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Voidreaver Felarch","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Corsair Voidreaver","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"blaster":"Blaster","close-combat-weapon":"Close combat weapon","neuro-disruptor":"Neuro disruptor","power-sword-corsair-voidreavers":"Power sword","shredder":"Shredder","shuriken-cannon-corsair-voidreavers":"Shuriken cannon","shuriken-pistol":"Shuriken pistol","shuriken-rifle":"Shuriken rifle","wraithcannon":"Wraithcannon","mistshield":"Mistshield"},"loadout":{"rows":[{"name":"Voidreaver Felarch","label":"Voidreaver Felarch","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["mistshield",1]]]},{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1],["neuro-disruptor",1],["power-sword-corsair-voidreavers",1]],[["close-combat-weapon",1],["power-sword-corsair-voidreavers",1],["shuriken-pistol",1]],[["close-combat-weapon",1],["power-sword-corsair-voidreavers",1],["shuriken-rifle",1]]]}],"alternate":[],"template":[["close-combat-weapon",1],["power-sword-corsair-voidreavers",1],["shuriken-pistol",1]],"bare":0,"caps":[["close-combat-weapon",1],["mistshield",1],["neuro-disruptor",1],["power-sword-corsair-voidreavers",1],["shuriken-pistol",1],["shuriken-rifle",1]],"individual":false},{"name":"Corsair Voidreaver","label":"Corsair Voidreaver","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["blaster",1],["close-combat-weapon",1],["shuriken-pistol",1]],[["blaster",1],["close-combat-weapon",1]],[["close-combat-weapon",1],["power-sword-corsair-voidreavers",1],["shuriken-pistol",1]],[["close-combat-weapon",1],["shredder",1],["shuriken-pistol",1]],[["close-combat-weapon",1],["shredder",1]],[["close-combat-weapon",1],["shuriken-cannon-corsair-voidreavers",1]],[["close-combat-weapon",1],["shuriken-rifle",1]],[["close-combat-weapon",1],["wraithcannon",1]]]}],"alternate":[],"template":[["close-combat-weapon",1],["power-sword-corsair-voidreavers",1],["shuriken-pistol",1]],"bare":0,"caps":[["shuriken-cannon-corsair-voidreavers",1],["wraithcannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Corsair Voidreaver","points":[[0,1,null],[10,2,null]],"choices":[[["blaster",1]],[["shredder",1]]]},{"row":"Corsair Voidreaver","points":[[10,1,null]],"choices":[[["shuriken-cannon-corsair-voidreavers",1]],[["wraithcannon",1]]]}],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"corsair-voidscarred","name":"Corsair Voidscarred","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Aeldari","Grenades","Anhrathe","Corsair Voidscarred","Psyker"],"factionKeywords":["Asuryani"],"owned":["Infantry","Aeldari","Grenades","Anhrathe","Corsair Voidscarred","Psyker","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,70,null,null],[6,13,140,null,null],[6,null,140,null,null],[7,null,140,null,null],[8,null,140,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["channeller-stones-aeldari","faolchu-aeldari","mistshield-aeldari","piratical-raiders-aeldari","scouts","battle-focus-aeldari"],"profiles":[{"name":"Way Seeker","stats":{"M":"7\"","T":"3","SV":"4+","W":"1","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"28.5mm","weapons":[{"id":"blaster","name":"Blaster","type":"ranged","profiles":[{"name":"Blaster","range":"18\"","a":"1","skill":"3+","s":"8","ap":"-4","d":"D6+1","abilities":["Assault"]}]},{"id":"close-combat-weapon-corsair-voidscarred","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"3","skill":"3+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"executioner","name":"Executioner","type":"ranged","profiles":[{"name":"Executioner","range":"18\"","a":"3","skill":"3+","s":"6","ap":"-2","d":"D3","abilities":["Anti-Infantry 2+","Psychic"]}]},{"id":"fusion-pistol","name":"Fusion pistol","type":"ranged","profiles":[{"name":"Fusion pistol","range":"6\"","a":"1","skill":"3+","s":"8","ap":"-4","d":"D6","abilities":["Assault","Melta 2","Pistol"]}]},{"id":"long-rifle","name":"Long rifle","type":"ranged","profiles":[{"name":"Long rifle","range":"36\"","a":"1","skill":"3+","s":"4","ap":"-1","d":"2","abilities":["Heavy","Precision"]}]},{"id":"neuro-disruptor","name":"Neuro disruptor","type":"ranged","profiles":[{"name":"Neuro disruptor","range":"12\"","a":"1","skill":"3+","s":"4","ap":"-2","d":"1","abilities":["Anti-Infantry 2+","Assault","Pistol"]}]},{"id":"paired-hekatarii-blades","name":"Paired Hekatarii blades","type":"melee","profiles":[{"name":"Paired Hekatarii blades","range":"Melee","a":"4","skill":"2+","s":"3","ap":"-2","d":"1","abilities":["Twin-linked"]}]},{"id":"power-sword","name":"Power sword","type":"melee","profiles":[{"name":"Power sword","range":"Melee","a":"3","skill":"3+","s":"4","ap":"-2","d":"1","abilities":[]}]},{"id":"shredder","name":"Shredder","type":"ranged","profiles":[{"name":"Shredder","range":"18\"","a":"D6","skill":"N/A","s":"6","ap":"0","d":"1","abilities":["Assault","Torrent"]}]},{"id":"shuriken-cannon-corsair-voidscarred","name":"Shuriken cannon","type":"ranged","profiles":[{"name":"Shuriken cannon","range":"24\"","a":"3","skill":"3+","s":"6","ap":"-1","d":"2","abilities":["Lethal Hits"]}]},{"id":"shuriken-pistol","name":"Shuriken pistol","type":"ranged","profiles":[{"name":"Shuriken pistol","range":"12\"","a":"1","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Assault","Pistol"]}]},{"id":"shuriken-rifle","name":"Shuriken rifle","type":"ranged","profiles":[{"name":"Shuriken rifle","range":"24\"","a":"1","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Assault","Rapid Fire 1"]}]},{"id":"witch-staff","name":"Witch staff","type":"melee","profiles":[{"name":"Witch staff","range":"Melee","a":"2","skill":"2+","s":"3","ap":"0","d":"D3","abilities":["Anti-Infantry 2+","Psychic"]}]},{"id":"wraithcannon","name":"Wraithcannon","type":"ranged","profiles":[{"name":"Wraithcannon","range":"18\"","a":"1","skill":"3+","s":"14","ap":"-4","d":"D6+1","abilities":[]}]}],"abilities":[{"id":"channeller-stones-aeldari","name":"Channeller Stones","label":"Channeller Stones","kind":"unit","wargear":"channeller-stones","phases":[],"text":""},{"id":"faolchu-aeldari","name":"Faolch\u00fa","label":"Faolch\u00fa","kind":"unit","wargear":"faolchu","phases":["shooting"],"text":""},{"id":"mistshield-aeldari","name":"Mistshield","label":"Mistshield","kind":"unit","wargear":"mistshield","phases":[],"text":""},{"id":"piratical-raiders-aeldari","name":"Piratical Raiders","label":"Piratical Raiders","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 7\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Voidscarred Felarch","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Corsair Voidscarred","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Shade Runner","min":0,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Soul Weaver","min":0,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Way Seeker","min":0,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"blaster":"Blaster","close-combat-weapon-corsair-voidscarred":"Close combat weapon","executioner":"Executioner","fusion-pistol":"Fusion pistol","long-rifle":"Long rifle","neuro-disruptor":"Neuro disruptor","paired-hekatarii-blades":"Paired Hekatarii blades","power-sword":"Power sword","shredder":"Shredder","shuriken-cannon-corsair-voidscarred":"Shuriken cannon","shuriken-pistol":"Shuriken pistol","shuriken-rifle":"Shuriken rifle","witch-staff":"Witch staff","wraithcannon":"Wraithcannon","channeller-stones":"Channeller Stones","faolchu":"Faolch\u00fa","mistshield":"Mistshield"},"loadout":{"rows":[{"name":"Voidscarred Felarch","label":"Voidscarred Felarch","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["mistshield",1]]]},{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-corsair-voidscarred",1],["neuro-disruptor",1],["power-sword",1]],[["close-combat-weapon-corsair-voidscarred",1],["power-sword",1],["shuriken-pistol",1]],[["close-combat-weapon-corsair-voidscarred",1],["power-sword",1],["shuriken-rifle",1]]]}],"alternate":[],"template":[["close-combat-weapon-corsair-voidscarred",1],["power-sword",1],["shuriken-pistol",1]],"bare":0,"caps":[["close-combat-weapon-corsair-voidscarred",1],["mistshield",1],["neuro-disruptor",1],["power-sword",1],["shuriken-pistol",1],["shuriken-rifle",1]],"individual":false},{"name":"Corsair Voidscarred","label":"Corsair Voidscarred","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["blaster",1],["close-combat-weapon-corsair-voidscarred",1]],[["close-combat-weapon-corsair-voidscarred",1],["faolchu",1],["power-sword",1],["shuriken-pistol",1]],[["close-combat-weapon-corsair-voidscarred",1],["fusion-pistol",1],["shuriken-pistol",1]],[["close-combat-weapon-corsair-voidscarred",1],["long-rifle",1]],[["close-combat-weapon-corsair-voidscarred",1],["power-sword",1],["shuriken-pistol",1]],[["close-combat-weapon-corsair-voidscarred",1],["shredder",1]],[["close-combat-weapon-corsair-voidscarred",1],["shuriken-cannon-corsair-voidscarred",1]],[["close-combat-weapon-corsair-voidscarred",1],["shuriken-rifle",1]],[["close-combat-weapon-corsair-voidscarred",1],["wraithcannon",1]]]}],"alternate":[],"template":[["close-combat-weapon-corsair-voidscarred",1],["power-sword",1],["shuriken-pistol",1]],"bare":0,"caps":[["faolchu",1],["fusion-pistol",1],["long-rifle",1],["shuriken-cannon-corsair-voidscarred",1],["wraithcannon",1]],"individual":false},{"name":"Shade Runner","label":"Shade Runner","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["paired-hekatarii-blades",1],["shuriken-pistol",1]]]}],"alternate":[],"template":[["paired-hekatarii-blades",1],["shuriken-pistol",1]],"bare":0,"caps":[["paired-hekatarii-blades",1],["shuriken-pistol",1]],"individual":false},{"name":"Soul Weaver","label":"Soul Weaver","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["channeller-stones",1],["power-sword",1],["shuriken-pistol",1]]]}],"alternate":[],"template":[["channeller-stones",1],["power-sword",1],["shuriken-pistol",1]],"bare":0,"caps":[["channeller-stones",1],["power-sword",1],["shuriken-pistol",1]],"individual":false},{"name":"Way Seeker","label":"Way Seeker","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["executioner",1],["shuriken-pistol",1],["witch-staff",1]]]}],"alternate":[],"template":[["executioner",1],["shuriken-pistol",1],["witch-staff",1]],"bare":0,"caps":[["executioner",1],["shuriken-pistol",1],["witch-staff",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Corsair Voidscarred","points":[[0,1,null]],"choices":[[["faolchu",1],["power-sword",1],["shuriken-pistol",1]]]},{"row":"Corsair Voidscarred","points":[[10,1,null]],"choices":[[["fusion-pistol",1],["shuriken-pistol",1]]]},{"row":"Corsair Voidscarred","points":[[10,1,null]],"choices":[[["long-rifle",1]]]},{"row":"Corsair Voidscarred","points":[[10,1,null]],"choices":[[["shuriken-cannon-corsair-voidscarred",1]],[["wraithcannon",1]]]},{"row":"Corsair Voidscarred","points":[[5,1,null],[10,2,null]],"choices":[[["blaster",1]],[["shredder",1]]]}],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4,0,0,0],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[],[],[]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5,0,0,0],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[],[],[]],"unit":[]}},{"rows":[1,4,1,0,0],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[{"mode":"regular","picks":[[0]]}],[],[]],"unit":[]}},{"rows":[1,4,0,1,0],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[],[{"mode":"regular","picks":[[0]]}],[]],"unit":[]}},{"rows":[1,4,0,0,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[],[],[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[1,6,0,0,0],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[],[],[]],"unit":[]}},{"rows":[1,5,0,0,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[],[],[{"mode":"regular","picks":[[0]]}]],"unit":[]}},{"rows":[1,5,0,1,0],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[],[{"mode":"regular","picks":[[0]]}],[]],"unit":[]}},{"rows":[1,5,1,0,0],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[{"mode":"regular","picks":[[0]]}],[],[]],"unit":[]}},{"rows":[1,4,1,1,0],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}],[]],"unit":[]}},{"rows":[1,4,0,1,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[],[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}]],"unit":[]}},{"rows":[1,4,1,0,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[{"mode":"regular","picks":[[0]]}],[],[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[1,7,0,0,0],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[],[],[]],"unit":[]}},{"rows":[1,5,0,1,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[],[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}]],"unit":[]}},{"rows":[1,5,1,0,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[{"mode":"regular","picks":[[0]]}],[],[{"mode":"regular","picks":[[0]]}]],"unit":[]}},{"rows":[1,5,1,1,0],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}],[]],"unit":[]}},{"rows":[1,6,0,0,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[],[],[{"mode":"regular","picks":[[0]]}]],"unit":[]}},{"rows":[1,6,0,1,0],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[],[{"mode":"regular","picks":[[0]]}],[]],"unit":[]}},{"rows":[1,6,1,0,0],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[{"mode":"regular","picks":[[0]]}],[],[]],"unit":[]}},{"rows":[1,4,1,1,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[1,8,0,0,0],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[],[],[]],"unit":[]}},{"rows":[1,5,1,1,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}]],"unit":[]}},{"rows":[1,6,0,1,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[],[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}]],"unit":[]}},{"rows":[1,6,1,0,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[{"mode":"regular","picks":[[0]]}],[],[{"mode":"regular","picks":[[0]]}]],"unit":[]}},{"rows":[1,6,1,1,0],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}],[]],"unit":[]}},{"rows":[1,7,0,0,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[],[],[{"mode":"regular","picks":[[0]]}]],"unit":[]}},{"rows":[1,7,0,1,0],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[],[{"mode":"regular","picks":[[0]]}],[]],"unit":[]}},{"rows":[1,7,1,0,0],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[{"mode":"regular","picks":[[0]]}],[],[]],"unit":[]}}]},{"models":10,"splits":[{"rows":[1,9,0,0,0],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[],[],[]],"unit":[]}},{"rows":[1,6,1,1,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}]],"unit":[]}},{"rows":[1,7,0,1,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[],[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}]],"unit":[]}},{"rows":[1,7,1,0,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[{"mode":"regular","picks":[[0]]}],[],[{"mode":"regular","picks":[[0]]}]],"unit":[]}},{"rows":[1,7,1,1,0],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}],[]],"unit":[]}},{"rows":[1,8,0,0,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[],[],[{"mode":"regular","picks":[[0]]}]],"unit":[]}},{"rows":[1,8,0,1,0],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[],[{"mode":"regular","picks":[[0]]}],[]],"unit":[]}},{"rows":[1,8,1,0,0],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}],[{"mode":"regular","picks":[[0]]}],[],[]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"crimson-hunter","name":"Crimson Hunter","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Aeldari","Fly","Aircraft","Aspect Warrior","Crimson Hunter"],"factionKeywords":["Asuryani"],"owned":["Vehicle","Aeldari","Fly","Aircraft","Aspect Warrior","Crimson Hunter","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,160,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["skyhunter-aeldari","damaged"],"profiles":[{"name":"Crimson Hunter","stats":{"M":"-","T":"8","SV":"3+","W":"12","LD":"6+","OC":"-","INV":"5+"},"notes":""}],"base":"120 x 92mm","weapons":[{"id":"bright-lance-crimson-hunter","name":"Bright lance","type":"ranged","profiles":[{"name":"Bright lance","range":"36\"","a":"1","skill":"3+","s":"12","ap":"-3","d":"D6+2","abilities":[]}]},{"id":"pulse-laser","name":"Pulse laser","type":"ranged","profiles":[{"name":"Pulse laser","range":"48\"","a":"3","skill":"3+","s":"9","ap":"-2","d":"D6","abilities":[]}]},{"id":"starcannon-crimson-hunter","name":"Starcannon","type":"ranged","profiles":[{"name":"Starcannon","range":"36\"","a":"2","skill":"3+","s":"8","ap":"-3","d":"2","abilities":[]}]},{"id":"wraithbone-hull","name":"Wraithbone hull","type":"melee","profiles":[{"name":"Wraithbone hull","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"skyhunter-aeldari","name":"Skyhunter","label":"Skyhunter","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Crimson Hunter","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"bright-lance-crimson-hunter":"Bright lance","pulse-laser":"Pulse laser","starcannon-crimson-hunter":"Starcannon","wraithbone-hull":"Wraithbone hull"},"loadout":{"rows":[{"name":"Crimson Hunter","label":"Crimson Hunter","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bright-lance-crimson-hunter",2]],[["starcannon-crimson-hunter",2]]]},{"picks":1,"repeats":false,"choices":[[["pulse-laser",1],["wraithbone-hull",1]]]}],"alternate":[],"template":[["pulse-laser",1],["starcannon-crimson-hunter",2],["wraithbone-hull",1]],"bare":0,"caps":[["pulse-laser",1],["wraithbone-hull",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"d-cannon-platform","name":"D-cannon Platform","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Aeldari","Support Weapon","D-cannon Platform","Frame"],"factionKeywords":["Asuryani"],"owned":["Infantry","Aeldari","Support Weapon","D-cannon Platform","Frame","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,110,1,2],[1,null,130,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["structural-collapse-aeldari","support-artillery-aeldari","support-weapon-aeldari"],"profiles":[{"name":"D-cannon Platform","stats":{"M":"7\"","T":"6","SV":"4+","W":"5","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"close-combat-weapon","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"3+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"d-cannon","name":"D-cannon","type":"ranged","profiles":[{"name":"D-cannon","range":"24\"","a":"D3","skill":"3+","s":"16","ap":"-4","d":"D6+2","abilities":["Blast","Devastating Wounds","Indirect Fire"]}]},{"id":"shuriken-catapult","name":"Shuriken catapult","type":"ranged","profiles":[{"name":"Shuriken catapult","range":"18\"","a":"2","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Assault"]}]}],"abilities":[{"id":"structural-collapse-aeldari","name":"Structural Collapse","label":"Structural Collapse","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"support-artillery-aeldari","name":"Support Artillery","label":"Support Artillery","kind":"unit","wargear":null,"phases":["command","movement"],"text":""},{"id":"support-weapon-aeldari","name":"Support Weapon","label":"Support Weapon","kind":"unit","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"D-cannon Platform","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon":"Close combat weapon","d-cannon":"D-cannon","shuriken-catapult":"Shuriken catapult"},"loadout":{"rows":[{"name":"D-cannon Platform","label":"D-cannon Platform","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1],["d-cannon",1],["shuriken-catapult",1]]]}],"alternate":[],"template":[["close-combat-weapon",1],["d-cannon",1],["shuriken-catapult",1]],"bare":0,"caps":[["close-combat-weapon",1],["d-cannon",1],["shuriken-catapult",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"dark-reapers","name":"Dark Reapers","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Aeldari","Aspect Warriors","Dark Reapers"],"factionKeywords":["Asuryani"],"owned":["Infantry","Aeldari","Aspect Warriors","Dark Reapers","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,95,null,null],[6,10,200,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["aspect-shrine-token-aeldari","inescapable-accuracy-aeldari","battle-focus-aeldari"],"profiles":[{"name":"Dark Reaper Exarch","stats":{"M":"6\"","T":"3","SV":"3+","W":"2","LD":"6+","OC":"1","INV":"5+"},"notes":""},{"name":"Dark Reaper","stats":{"M":"6\"","T":"3","SV":"3+","W":"1","LD":"6+","OC":"1","INV":"5+"},"notes":""}],"base":"28.5mm","weapons":[{"id":"close-combat-weapon","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"3+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"missile-launcher-dark-reapers","name":"Missile launcher","type":"ranged","profiles":[{"name":"Sunburst","range":"48\"","a":"D6","skill":"2+","s":"4","ap":"-1","d":"1","abilities":["Blast","Ignores Cover"]},{"name":"Starshot","range":"48\"","a":"1","skill":"2+","s":"10","ap":"-2","d":"D6","abilities":["Ignores Cover"]}]},{"id":"reaper-launcher-dark-reapers","name":"Reaper launcher","type":"ranged","profiles":[{"name":"Starshot","range":"48\"","a":"1","skill":"3+","s":"10","ap":"-2","d":"3","abilities":["Ignores Cover"]},{"name":"Starswarm","range":"48\"","a":"2","skill":"3+","s":"5","ap":"-2","d":"1","abilities":["Ignores Cover"]}]},{"id":"shuriken-cannon-dark-reapers","name":"Shuriken cannon","type":"ranged","profiles":[{"name":"Shuriken cannon","range":"24\"","a":"3","skill":"3+","s":"6","ap":"-1","d":"2","abilities":["Ignores Cover","Lethal Hits"]}]},{"id":"tempest-launcher","name":"Tempest launcher","type":"ranged","profiles":[{"name":"Tempest launcher","range":"36\"","a":"2D6","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Blast","Indirect Fire"]}]}],"abilities":[{"id":"aspect-shrine-token-aeldari","name":"Aspect Shrine Token","label":"Aspect Shrine Token","kind":"unit","wargear":"aspect-shrine-token","phases":[],"text":""},{"id":"inescapable-accuracy-aeldari","name":"Inescapable Accuracy","label":"Inescapable Accuracy","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Dark Reaper Exarch","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Dark Reaper","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon":"Close combat weapon","missile-launcher-dark-reapers":"Missile launcher","reaper-launcher-dark-reapers":"Reaper launcher","shuriken-cannon-dark-reapers":"Shuriken cannon","tempest-launcher":"Tempest launcher","aspect-shrine-token":"Aspect Shrine token"},"loadout":{"rows":[{"name":"Dark Reaper Exarch","label":"Dark Reaper Exarch","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1],["missile-launcher-dark-reapers",1]],[["close-combat-weapon",1],["reaper-launcher-dark-reapers",1]],[["close-combat-weapon",1],["shuriken-cannon-dark-reapers",1]],[["close-combat-weapon",1],["tempest-launcher",1]]]}],"alternate":[],"template":[["close-combat-weapon",1],["reaper-launcher-dark-reapers",1]],"bare":0,"caps":[["close-combat-weapon",1],["missile-launcher-dark-reapers",1],["reaper-launcher-dark-reapers",1],["shuriken-cannon-dark-reapers",1],["tempest-launcher",1]],"individual":false},{"name":"Dark Reaper","label":"Dark Reaper","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1],["reaper-launcher-dark-reapers",1]]]}],"alternate":[],"template":[["close-combat-weapon",1],["reaper-launcher-dark-reapers",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[{"picks":2,"repeats":true,"choices":[[],[["aspect-shrine-token",1]]]}],"unitCaps":[],"limits":[{"row":null,"points":[[5,1,null],[10,2,null]],"choices":[[["aspect-shrine-token",1]]]}],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]}],"attachChanges":[],"attach":null},{"id":"dire-avengers","name":"Dire Avengers","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Aeldari","Grenades","Aspect Warriors","Dire Avengers"],"factionKeywords":["Asuryani"],"owned":["Infantry","Aeldari","Grenades","Aspect Warriors","Dire Avengers","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,70,null,null],[6,10,140,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["aspect-shrine-token-aeldari","bladestorm-aeldari","shimmershield-aeldari","battle-focus-aeldari"],"profiles":[{"name":"Dire Avenger Exarch","stats":{"M":"7\"","T":"3","SV":"4+","W":"2","LD":"6+","OC":"1","INV":"5+"},"notes":""},{"name":"Dire Avenger","stats":{"M":"7\"","T":"3","SV":"4+","W":"1","LD":"6+","OC":"1","INV":"5+"},"notes":""}],"base":"28.5mm","weapons":[{"id":"avenger-shuriken-catapult","name":"Avenger shuriken catapult","type":"ranged","profiles":[{"name":"Avenger shuriken catapult","range":"18\"","a":"4","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Assault"]}]},{"id":"close-combat-weapon","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"3+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"diresword","name":"Diresword","type":"melee","profiles":[{"name":"Diresword","range":"Melee","a":"4","skill":"3+","s":"4","ap":"-2","d":"1","abilities":[]}]},{"id":"power-glaive","name":"Power glaive","type":"melee","profiles":[{"name":"Power glaive","range":"Melee","a":"3","skill":"3+","s":"5","ap":"-3","d":"1","abilities":[]}]},{"id":"shuriken-pistol","name":"Shuriken pistol","type":"ranged","profiles":[{"name":"Shuriken pistol","range":"12\"","a":"1","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Assault","Pistol"]}]}],"abilities":[{"id":"aspect-shrine-token-aeldari","name":"Aspect Shrine Token","label":"Aspect Shrine Token","kind":"unit","wargear":"aspect-shrine-token","phases":[],"text":""},{"id":"bladestorm-aeldari","name":"Bladestorm","label":"Bladestorm","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"shimmershield-aeldari","name":"Shimmershield","label":"Shimmershield","kind":"unit","wargear":"shimmershield","phases":[],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Dire Avenger Exarch","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Dire Avenger","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"avenger-shuriken-catapult":"Avenger shuriken catapult","close-combat-weapon":"Close combat weapon","diresword":"Diresword","power-glaive":"Power glaive","shuriken-pistol":"Shuriken pistol","shimmershield":"Shimmershield","aspect-shrine-token":"Aspect Shrine token"},"loadout":{"rows":[{"name":"Dire Avenger Exarch","label":"Dire Avenger Exarch","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["avenger-shuriken-catapult",1],["close-combat-weapon",1]],[["avenger-shuriken-catapult",2],["close-combat-weapon",1]],[["close-combat-weapon",1],["diresword",1],["power-glaive",1],["shimmershield",1],["shuriken-pistol",1]],[["close-combat-weapon",1],["diresword",1],["power-glaive",1],["shuriken-pistol",2]],[["close-combat-weapon",1],["diresword",1],["shimmershield",1]],[["close-combat-weapon",1],["diresword",1],["shuriken-pistol",1]],[["close-combat-weapon",1],["diresword",2],["shuriken-pistol",2]],[["close-combat-weapon",1],["power-glaive",1],["shimmershield",1]],[["close-combat-weapon",1],["power-glaive",1],["shuriken-pistol",1]],[["close-combat-weapon",1],["power-glaive",2],["shuriken-pistol",2]]]}],"alternate":[],"template":[["avenger-shuriken-catapult",1],["close-combat-weapon",1]],"bare":0,"caps":[["avenger-shuriken-catapult",2],["close-combat-weapon",1],["diresword",1],["power-glaive",1],["shimmershield",1],["shuriken-pistol",1]],"individual":false},{"name":"Dire Avenger","label":"Dire Avenger","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["avenger-shuriken-catapult",1],["close-combat-weapon",1]]]}],"alternate":[],"template":[["avenger-shuriken-catapult",1],["close-combat-weapon",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[{"picks":2,"repeats":true,"choices":[[],[["aspect-shrine-token",1]]]}],"unitCaps":[],"limits":[{"row":null,"points":[[5,1,null],[10,2,null]],"choices":[[["aspect-shrine-token",1]]]}],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]}],"attachChanges":[],"attach":null},{"id":"dragon-knights","name":"Dragon Knights","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Aeldari","Exodite","Mobile","Mounted","Dragon Knights"],"factionKeywords":["Asuryani"],"owned":["Aeldari","Exodite","Mobile","Mounted","Dragon Knights","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,85,1,2],[4,6,180,1,2],[3,null,95,3,null],[4,6,190,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["battle-focus-aeldari","agile-reach-aeldari","drakolithe-aeldari","on-the-hunt-aeldari"],"profiles":[{"name":"Dragon Knight","stats":{"M":"10\"","T":"5","SV":"4+","W":"4","LD":"7+","OC":"2","INV":"-"},"notes":""},{"name":"Dragon Knight Leader","stats":{"M":"10\"","T":"5","SV":"4+","W":"4","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"","weapons":[{"id":"drakesteed-fangs-and-talons","name":"Drakesteed Fangs and Talons","type":"melee","profiles":[{"name":"Drakesteed Fangs and Talons","range":"Melee","a":"3","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Extra Attacks"]}]},{"id":"laser-lance-dragon-knights","name":"Laser lance","type":"ranged","profiles":[{"name":"Laser Lance","range":"6\"","a":"1","skill":"3+","s":"6","ap":"-2","d":"3","abilities":["Assault"]},{"name":"Laser Lance","range":"Melee","a":"3","skill":"3+","s":"6","ap":"-2","d":"3","abilities":["Lance"]}]},{"id":"solar-carbine","name":"Solar Carbine","type":"ranged","profiles":[{"name":"Solar Carbine","range":"18\"","a":"2","skill":"3+","s":"4","ap":"0","d":"1","abilities":["Rapid Fire 2"]}]}],"abilities":[{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"agile-reach-aeldari","name":"Agile Reach","label":"Agile Reach","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"drakolithe-aeldari","name":"Drakolithe (Once per battle, per token)","label":"Drakolithe (Once per battle, per token)","kind":"unit","wargear":"drakolithe-once-per-battle-per-token","phases":[],"text":""},{"id":"on-the-hunt-aeldari","name":"On the Hunt","label":"On the Hunt","kind":"unit","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Dragon Knight Leader","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Dragon Knight","min":2,"max":5,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"drakesteed-fangs-and-talons":"Drakesteed Fangs and Talons","laser-lance-dragon-knights":"Laser lance","solar-carbine":"Solar Carbine","drakolithe-once-per-battle-per-token":"Drakolithe (Once per battle, per token)"},"loadout":{"rows":[{"name":"Dragon Knight Leader","label":"Dragon Knight Leader","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["drakesteed-fangs-and-talons",1],["laser-lance-dragon-knights",1],["solar-carbine",1]]]}],"alternate":[],"template":[["drakesteed-fangs-and-talons",1],["laser-lance-dragon-knights",1],["solar-carbine",1]],"bare":0,"caps":[["drakesteed-fangs-and-talons",1],["laser-lance-dragon-knights",1],["solar-carbine",1]],"individual":false},{"name":"Dragon Knight","label":"Dragon Knight","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["drakesteed-fangs-and-talons",1],["laser-lance-dragon-knights",1],["solar-carbine",1]]]}],"alternate":[],"template":[["drakesteed-fangs-and-talons",1],["laser-lance-dragon-knights",1],["solar-carbine",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[{"picks":4,"repeats":true,"choices":[[],[["drakolithe-once-per-battle-per-token",1]]]}],"unitCaps":[],"limits":[{"row":null,"points":[[3,2,null],[6,4,null]],"choices":[[["drakolithe-once-per-battle-per-token",1]]]}],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[1,2],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0,0,0]]}}]},{"models":4,"splits":[{"rows":[1,3],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0,0,0]]}}]},{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0,0,0]]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0,0,0]]}}]}],"attachChanges":[],"attach":null},{"id":"eldrad-ulthran","name":"Eldrad Ulthran","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Aeldari","Psyker","Farseer","Eldrad Ulthran"],"factionKeywords":["Asuryani"],"owned":["Infantry","Character","Epic Hero","Aeldari","Psyker","Farseer","Eldrad Ulthran","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,120,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["diviner-of-futures-aeldari","doom-aeldari","leader","battle-focus-aeldari"],"profiles":[{"name":"Eldrad Ulthran","stats":{"M":"7\"","T":"4","SV":"6+","W":"5","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"32mm","weapons":[{"id":"mind-war","name":"Mind War","type":"ranged","profiles":[{"name":"Mind War","range":"18\"","a":"1","skill":"2+","s":"5","ap":"-2","d":"D6","abilities":["Anti-Character 4+","Precision","Psychic"]}]},{"id":"shuriken-pistol-eldrad-ulthran","name":"Shuriken pistol","type":"ranged","profiles":[{"name":"Shuriken pistol","range":"12\"","a":"1","skill":"2+","s":"4","ap":"-1","d":"1","abilities":["Assault","Pistol"]}]},{"id":"the-staff-of-ulthamar-and-witchblade","name":"The Staff of Ulthamar and witchblade","type":"melee","profiles":[{"name":"The Staff of Ulthamar and witchblade","range":"Melee","a":"3","skill":"2+","s":"5","ap":"-1","d":"2","abilities":["Anti-Infantry 2+","Psychic"]}]}],"abilities":[{"id":"diviner-of-futures-aeldari","name":"Diviner of Futures","label":"Diviner of Futures","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"doom-aeldari","name":"Doom (Psychic)","label":"Doom (Psychic)","kind":"unit","wargear":null,"phases":["movement","shooting","fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Eldrad Ulthran","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"mind-war":"Mind War","shuriken-pistol-eldrad-ulthran":"Shuriken pistol","the-staff-of-ulthamar-and-witchblade":"The Staff of Ulthamar and witchblade"},"loadout":{"rows":[{"name":"Eldrad Ulthran","label":"Eldrad Ulthran","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["mind-war",1],["shuriken-pistol-eldrad-ulthran",1],["the-staff-of-ulthamar-and-witchblade",1]]]}],"alternate":[],"template":[["mind-war",1],["shuriken-pistol-eldrad-ulthran",1],["the-staff-of-ulthamar-and-witchblade",1]],"bare":0,"caps":[["mind-war",1],["shuriken-pistol-eldrad-ulthran",1],["the-staff-of-ulthamar-and-witchblade",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["guardian-defenders","storm-guardians"],"groups":[]}},{"id":"falcon","name":"Falcon","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Aeldari","Transport","Fly","Falcon","Frame"],"factionKeywords":["Asuryani"],"owned":["Vehicle","Aeldari","Transport","Fly","Falcon","Frame","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,130,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["fire-support-aeldari","deep-strike","deadly-demise","damaged","battle-focus-aeldari"],"profiles":[{"name":"Falcon","stats":{"M":"14\"","T":"9","SV":"3+","W":"12","LD":"7+","OC":"3","INV":"-"},"notes":""}],"base":"Flying base (large)","weapons":[{"id":"bright-lance-falcon","name":"Bright lance","type":"ranged","profiles":[{"name":"Bright lance","range":"36\"","a":"1","skill":"3+","s":"12","ap":"-3","d":"D6+2","abilities":[]}]},{"id":"missile-launcher-falcon","name":"Missile launcher","type":"ranged","profiles":[{"name":"Sunburst","range":"48\"","a":"D6","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Blast"]},{"name":"Starshot","range":"48\"","a":"1","skill":"3+","s":"10","ap":"-2","d":"D6","abilities":[]}]},{"id":"pulse-laser","name":"Pulse laser","type":"ranged","profiles":[{"name":"Pulse laser","range":"48\"","a":"3","skill":"3+","s":"9","ap":"-2","d":"D6","abilities":[]}]},{"id":"scatter-laser-falcon","name":"Scatter laser","type":"ranged","profiles":[{"name":"Scatter laser","range":"36\"","a":"6","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Sustained Hits 1"]}]},{"id":"shuriken-cannon-falcon","name":"Shuriken cannon","type":"ranged","profiles":[{"name":"Shuriken cannon","range":"24\"","a":"3","skill":"3+","s":"6","ap":"-1","d":"2","abilities":["Lethal Hits"]}]},{"id":"starcannon-falcon","name":"Starcannon","type":"ranged","profiles":[{"name":"Starcannon","range":"36\"","a":"2","skill":"3+","s":"8","ap":"-3","d":"2","abilities":[]}]},{"id":"twin-shuriken-catapult","name":"Twin shuriken catapult","type":"ranged","profiles":[{"name":"Twin shuriken catapult","range":"18\"","a":"2","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Assault","Twin-linked"]}]},{"id":"wraithbone-hull","name":"Wraithbone hull","type":"melee","profiles":[{"name":"Wraithbone hull","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"fire-support-aeldari","name":"Fire Support","label":"Fire Support","kind":"unit","wargear":null,"phases":["movement","shooting","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":{"capacity":6,"excluded":["Jump Pack"]},"rows":[{"name":"Falcon","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"bright-lance-falcon":"Bright lance","missile-launcher-falcon":"Missile launcher","pulse-laser":"Pulse laser","scatter-laser-falcon":"Scatter laser","shuriken-cannon-falcon":"Shuriken cannon","starcannon-falcon":"Starcannon","twin-shuriken-catapult":"Twin shuriken catapult","wraithbone-hull":"Wraithbone hull"},"loadout":{"rows":[{"name":"Falcon","label":"Falcon","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bright-lance-falcon",1],["shuriken-cannon-falcon",1]],[["bright-lance-falcon",1],["twin-shuriken-catapult",1]],[["missile-launcher-falcon",1],["shuriken-cannon-falcon",1]],[["missile-launcher-falcon",1],["twin-shuriken-catapult",1]],[["scatter-laser-falcon",1],["shuriken-cannon-falcon",1]],[["scatter-laser-falcon",1],["twin-shuriken-catapult",1]],[["shuriken-cannon-falcon",1],["starcannon-falcon",1]],[["shuriken-cannon-falcon",1],["twin-shuriken-catapult",1]],[["shuriken-cannon-falcon",2]],[["starcannon-falcon",1],["twin-shuriken-catapult",1]]]},{"picks":1,"repeats":false,"choices":[[["pulse-laser",1],["wraithbone-hull",1]]]}],"alternate":[],"template":[["pulse-laser",1],["scatter-laser-falcon",1],["twin-shuriken-catapult",1],["wraithbone-hull",1]],"bare":0,"caps":[["bright-lance-falcon",1],["missile-launcher-falcon",1],["pulse-laser",1],["scatter-laser-falcon",1],["shuriken-cannon-falcon",2],["starcannon-falcon",1],["twin-shuriken-catapult",1],["wraithbone-hull",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[5],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"farseer","name":"Farseer","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Aeldari","Psyker","Farseer"],"factionKeywords":["Asuryani"],"owned":["Infantry","Character","Aeldari","Psyker","Farseer","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,60,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["guide-aeldari","leader","branching-fates-aeldari","battle-focus-aeldari"],"profiles":[{"name":"Farseer","stats":{"M":"7\"","T":"3","SV":"6+","W":"4","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"25mm","weapons":[{"id":"eldritch-storm","name":"Eldritch Storm","type":"ranged","profiles":[{"name":"Eldritch Storm","range":"24\"","a":"D6","skill":"3+","s":"6","ap":"-2","d":"D3","abilities":["Blast","Psychic"]}]},{"id":"shuriken-pistol-farseer","name":"Shuriken pistol","type":"ranged","profiles":[{"name":"Shuriken pistol","range":"12\"","a":"1","skill":"2+","s":"4","ap":"-1","d":"1","abilities":["Assault","Pistol"]}]},{"id":"singing-spear-farseer","name":"Singing spear","type":"ranged","profiles":[{"name":"Ranged","range":"12\"","a":"1","skill":"2+","s":"9","ap":"0","d":"3","abilities":["Assault","Psychic"]},{"name":"Melee","range":"Melee","a":"2","skill":"2+","s":"3","ap":"0","d":"3","abilities":["Psychic"]}]},{"id":"witchblade-farseer","name":"Witchblade","type":"melee","profiles":[{"name":"Witchblade","range":"Melee","a":"2","skill":"2+","s":"3","ap":"0","d":"2","abilities":["Anti-Infantry 2+","Psychic"]}]}],"abilities":[{"id":"guide-aeldari","name":"Guide (Psychic)","label":"Guide (Psychic)","kind":"unit","wargear":null,"phases":["movement","shooting","fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"branching-fates-aeldari","name":"Branching Fates","label":"Branching Fates","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Farseer","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"eldritch-storm":"Eldritch Storm","shuriken-pistol-farseer":"Shuriken pistol","singing-spear-farseer":"Singing spear","witchblade-farseer":"Witchblade"},"loadout":{"rows":[{"name":"Farseer","label":"Farseer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["eldritch-storm",1],["shuriken-pistol-farseer",1]]]},{"picks":1,"repeats":false,"choices":[[["singing-spear-farseer",1]],[["witchblade-farseer",1]]]}],"alternate":[],"template":[["eldritch-storm",1],["shuriken-pistol-farseer",1],["witchblade-farseer",1]],"bare":0,"caps":[["eldritch-storm",1],["shuriken-pistol-farseer",1],["singing-spear-farseer",1],["witchblade-farseer",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["guardian-defenders","storm-guardians"],"groups":[]}},{"id":"farseer-skyrunner","name":"Farseer Skyrunner","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Character","Aeldari","Fly","Psyker","Farseer","Farseer Skyrunner"],"factionKeywords":["Asuryani"],"owned":["Mounted","Character","Aeldari","Fly","Psyker","Farseer","Farseer Skyrunner","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,60,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["branching-fates-farseer-skyrunner-aeldari","leader","misfortune-aeldari","battle-focus-aeldari"],"profiles":[{"name":"Farseer Skyrunner","stats":{"M":"14\"","T":"4","SV":"6+","W":"5","LD":"6+","OC":"2","INV":"4+"},"notes":""}],"base":"Flying base (small)","weapons":[{"id":"eldritch-storm","name":"Eldritch Storm","type":"ranged","profiles":[{"name":"Eldritch Storm","range":"24\"","a":"D6","skill":"3+","s":"6","ap":"-2","d":"D3","abilities":["Blast","Psychic"]}]},{"id":"shuriken-pistol","name":"Shuriken pistol","type":"ranged","profiles":[{"name":"Shuriken pistol","range":"12\"","a":"1","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Assault","Pistol"]}]},{"id":"singing-spear-farseer-skyrunner","name":"Singing spear","type":"ranged","profiles":[{"name":"Ranged","range":"12\"","a":"1","skill":"3+","s":"9","ap":"0","d":"3","abilities":["Assault","Psychic"]},{"name":"Melee","range":"Melee","a":"2","skill":"2+","s":"3","ap":"0","d":"3","abilities":["Psychic"]}]},{"id":"twin-shuriken-catapult","name":"Twin shuriken catapult","type":"ranged","profiles":[{"name":"Twin shuriken catapult","range":"18\"","a":"2","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Assault","Twin-linked"]}]},{"id":"witchblade-farseer-skyrunner","name":"Witchblade","type":"melee","profiles":[{"name":"Witchblade","range":"Melee","a":"2","skill":"2+","s":"3","ap":"0","d":"2","abilities":["Anti-Infantry 2+","Psychic"]}]}],"abilities":[{"id":"branching-fates-farseer-skyrunner-aeldari","name":"Branching Fates (Psychic)","label":"Branching Fates (Psychic)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"misfortune-aeldari","name":"Misfortune (Psychic)","label":"Misfortune (Psychic)","kind":"unit","wargear":null,"phases":["movement","shooting","fight"],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Farseer Skyrunner","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"eldritch-storm":"Eldritch Storm","shuriken-pistol":"Shuriken pistol","singing-spear-farseer-skyrunner":"Singing spear","twin-shuriken-catapult":"Twin shuriken catapult","witchblade-farseer-skyrunner":"Witchblade"},"loadout":{"rows":[{"name":"Farseer Skyrunner","label":"Farseer Skyrunner","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["eldritch-storm",1],["shuriken-pistol",1],["twin-shuriken-catapult",1]]]},{"picks":1,"repeats":false,"choices":[[["singing-spear-farseer-skyrunner",1]],[["witchblade-farseer-skyrunner",1]]]}],"alternate":[],"template":[["eldritch-storm",1],["shuriken-pistol",1],["twin-shuriken-catapult",1],["witchblade-farseer-skyrunner",1]],"bare":0,"caps":[["eldritch-storm",1],["shuriken-pistol",1],["singing-spear-farseer-skyrunner",1],["twin-shuriken-catapult",1],["witchblade-farseer-skyrunner",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["warlock-skyrunners","windriders"],"groups":[]}},{"id":"fire-dragons","name":"Fire Dragons","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Aeldari","Grenades","Aspect Warriors","Fire Dragons"],"factionKeywords":["Asuryani"],"owned":["Infantry","Aeldari","Grenades","Aspect Warriors","Fire Dragons","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,110,1,2],[6,10,240,1,2],[5,null,120,3,null],[6,10,250,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["aspect-shrine-token-aeldari","assured-destruction-aeldari","battle-focus-aeldari"],"profiles":[{"name":"Fire Dragon Exarch","stats":{"M":"7\"","T":"3","SV":"3+","W":"2","LD":"6+","OC":"1","INV":"5+"},"notes":""},{"name":"Fire Dragon","stats":{"M":"7\"","T":"3","SV":"3+","W":"1","LD":"6+","OC":"1","INV":"5+"},"notes":""}],"base":"28.5mm","weapons":[{"id":"close-combat-weapon","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"3+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"dragon-axe","name":"Dragon axe","type":"melee","profiles":[{"name":"Dragon axe","range":"Melee","a":"3","skill":"3+","s":"6","ap":"-4","d":"D6","abilities":[]}]},{"id":"dragon-fusion-gun-fire-dragons","name":"Dragon fusion gun","type":"ranged","profiles":[{"name":"Dragon fusion gun","range":"12\"","a":"1","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Assault","Melta 3"]}]},{"id":"dragon-fusion-pistol-fire-dragons","name":"Dragon fusion pistol","type":"ranged","profiles":[{"name":"Dragon fusion pistol","range":"6\"","a":"1","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Assault","Melta 3","Pistol"]}]},{"id":"dragons-breath-flamer","name":"Dragon\u2019s breath flamer","type":"ranged","profiles":[{"name":"Dragon\u2019s breath flamer","range":"12\"","a":"D6+2","skill":"N/A","s":"6","ap":"-2","d":"1","abilities":["Assault","Ignores Cover","Torrent"]}]},{"id":"exarchs-dragon-fusion-gun","name":"Exarch\u2019s Dragon fusion gun","type":"ranged","profiles":[{"name":"Exarch\u2019s Dragon fusion gun","range":"12\"","a":"1","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Assault","Melta 6"]}]},{"id":"firepike","name":"Firepike","type":"ranged","profiles":[{"name":"Firepike","range":"18\"","a":"1","skill":"3+","s":"12","ap":"-4","d":"D6","abilities":["Assault","Melta 3"]}]}],"abilities":[{"id":"aspect-shrine-token-aeldari","name":"Aspect Shrine Token","label":"Aspect Shrine Token","kind":"unit","wargear":"aspect-shrine-token","phases":[],"text":""},{"id":"assured-destruction-aeldari","name":"Assured Destruction","label":"Assured Destruction","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Fire Dragon Exarch","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Fire Dragon","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon":"Close combat weapon","dragon-axe":"Dragon axe","dragon-fusion-gun-fire-dragons":"Dragon fusion gun","dragon-fusion-pistol-fire-dragons":"Dragon fusion pistol","dragons-breath-flamer":"Dragon\u2019s breath flamer","exarchs-dragon-fusion-gun":"Exarch\u2019s Dragon fusion gun","firepike":"Firepike","aspect-shrine-token":"Aspect Shrine token"},"loadout":{"rows":[{"name":"Fire Dragon Exarch","label":"Fire Dragon Exarch","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1]]]},{"picks":1,"repeats":false,"choices":[[["dragon-axe",1],["dragon-fusion-pistol-fire-dragons",1]],[["dragons-breath-flamer",1]],[["exarchs-dragon-fusion-gun",1]],[["firepike",1]]]}],"alternate":[],"template":[["close-combat-weapon",1],["exarchs-dragon-fusion-gun",1]],"bare":0,"caps":[["close-combat-weapon",1],["dragon-axe",1],["dragon-fusion-pistol-fire-dragons",1],["dragons-breath-flamer",1],["exarchs-dragon-fusion-gun",1],["firepike",1]],"individual":false},{"name":"Fire Dragon","label":"Fire Dragon","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1],["dragon-fusion-gun-fire-dragons",1]]]}],"alternate":[],"template":[["close-combat-weapon",1],["dragon-fusion-gun-fire-dragons",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[{"picks":2,"repeats":true,"choices":[[],[["aspect-shrine-token",1]]]}],"unitCaps":[],"limits":[{"row":null,"points":[[5,1,null],[10,2,null]],"choices":[[["aspect-shrine-token",1]]]}],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[2]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[2]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[2]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[2]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[2]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[2]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]}],"attachChanges":[],"attach":null},{"id":"fire-prism","name":"Fire Prism","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Aeldari","Fly","Fire Prism","Frame"],"factionKeywords":["Asuryani"],"owned":["Vehicle","Aeldari","Fly","Fire Prism","Frame","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,150,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["crystal-matrix-aeldari","deadly-demise","damaged","battle-focus-aeldari"],"profiles":[{"name":"Fire Prism","stats":{"M":"14\"","T":"9","SV":"3+","W":"12","LD":"7+","OC":"3","INV":"-"},"notes":""}],"base":"Flying base (large)","weapons":[{"id":"prism-cannon","name":"Prism cannon","type":"ranged","profiles":[{"name":"Dispersed pulse","range":"60\"","a":"2D6","skill":"3+","s":"6","ap":"-2","d":"2","abilities":["Blast"]},{"name":"Focused lances","range":"60\"","a":"2","skill":"3+","s":"18","ap":"-4","d":"6","abilities":["Linked Fire"]}]},{"id":"shuriken-cannon-fire-prism","name":"Shuriken cannon","type":"ranged","profiles":[{"name":"Shuriken cannon","range":"24\"","a":"3","skill":"3+","s":"6","ap":"-1","d":"2","abilities":["Lethal Hits"]}]},{"id":"twin-shuriken-catapult","name":"Twin shuriken catapult","type":"ranged","profiles":[{"name":"Twin shuriken catapult","range":"18\"","a":"2","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Assault","Twin-linked"]}]},{"id":"wraithbone-hull","name":"Wraithbone hull","type":"melee","profiles":[{"name":"Wraithbone hull","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"crystal-matrix-aeldari","name":"Crystal Matrix","label":"Crystal Matrix","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Fire Prism","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"prism-cannon":"Prism cannon","shuriken-cannon-fire-prism":"Shuriken cannon","twin-shuriken-catapult":"Twin shuriken catapult","wraithbone-hull":"Wraithbone hull"},"loadout":{"rows":[{"name":"Fire Prism","label":"Fire Prism","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["prism-cannon",1],["wraithbone-hull",1]]]},{"picks":1,"repeats":false,"choices":[[["shuriken-cannon-fire-prism",1]],[["twin-shuriken-catapult",1]]]}],"alternate":[],"template":[["prism-cannon",1],["twin-shuriken-catapult",1],["wraithbone-hull",1]],"bare":0,"caps":[["prism-cannon",1],["shuriken-cannon-fire-prism",1],["twin-shuriken-catapult",1],["wraithbone-hull",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"fuegan","name":"Fuegan","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Aeldari","Grenades","Aspect Warrior","Phoenix Lord","Fuegan"],"factionKeywords":["Asuryani"],"owned":["Infantry","Character","Epic Hero","Aeldari","Grenades","Aspect Warrior","Phoenix Lord","Fuegan","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,130,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["burning-lance-aeldari","leader","unquenchable-resolve-aeldari","battle-focus-aeldari"],"profiles":[{"name":"Fuegan","stats":{"M":"7\"","T":"3","SV":"2+","W":"5","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"searsong","name":"Searsong","type":"ranged","profiles":[{"name":"Beam","range":"12\"","a":"3","skill":"2+","s":"8","ap":"-3","d":"2","abilities":["Assault","Melta 1","Sustained Hits 2"]},{"name":"Lance","range":"18\"","a":"1","skill":"2+","s":"14","ap":"-4","d":"D6","abilities":["Assault","Melta 6"]}]},{"id":"the-fire-axe","name":"The Fire Axe","type":"melee","profiles":[{"name":"The Fire Axe","range":"Melee","a":"6","skill":"2+","s":"5","ap":"-4","d":"3","abilities":[]}]}],"abilities":[{"id":"burning-lance-aeldari","name":"Burning Lance","label":"Burning Lance","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"unquenchable-resolve-aeldari","name":"Unquenchable Resolve","label":"Unquenchable Resolve","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Fuegan","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"searsong":"Searsong","the-fire-axe":"The Fire Axe"},"loadout":{"rows":[{"name":"Fuegan","label":"Fuegan","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["searsong",1],["the-fire-axe",1]]]}],"alternate":[],"template":[["searsong",1],["the-fire-axe",1]],"bare":0,"caps":[["searsong",1],["the-fire-axe",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["fire-dragons"],"groups":[]}},{"id":"guardian-defenders","name":"Guardian Defenders","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Battleline","Aeldari","Grenades","Guardians","Guardian Defenders"],"factionKeywords":["Asuryani"],"owned":["Infantry","Battleline","Aeldari","Grenades","Guardians","Guardian Defenders","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[11,null,90,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["fleet-of-foot-aeldari","crewed-platform-aeldari","battle-focus-aeldari"],"profiles":[{"name":"Guardian Defender","stats":{"M":"7\"","T":"3","SV":"4+","W":"1","LD":"7+","OC":"2","INV":"-"},"notes":""},{"name":"Heavy Weapon Platform","stats":{"M":"7\"","T":"3","SV":"4+","W":"2","LD":"7+","OC":"0","INV":"-"},"notes":""}],"base":"28.5mm","weapons":[{"id":"bright-lance-guardian-defenders","name":"Bright lance","type":"ranged","profiles":[{"name":"Bright lance","range":"36\"","a":"1","skill":"3+","s":"12","ap":"-3","d":"D6+2","abilities":[]}]},{"id":"close-combat-weapon-guardian-defenders","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"1","skill":"3+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"missile-launcher-guardian-defenders","name":"Missile launcher","type":"ranged","profiles":[{"name":"Sunburst","range":"48\"","a":"D6","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Blast"]},{"name":"Starshot","range":"48\"","a":"1","skill":"3+","s":"10","ap":"-2","d":"D6","abilities":[]}]},{"id":"scatter-laser-guardian-defenders","name":"Scatter laser","type":"ranged","profiles":[{"name":"Scatter laser","range":"36\"","a":"6","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Sustained Hits 1"]}]},{"id":"shuriken-cannon-guardian-defenders","name":"Shuriken cannon","type":"ranged","profiles":[{"name":"Shuriken cannon","range":"24\"","a":"3","skill":"3+","s":"6","ap":"-1","d":"2","abilities":["Lethal Hits"]}]},{"id":"shuriken-catapult","name":"Shuriken catapult","type":"ranged","profiles":[{"name":"Shuriken catapult","range":"18\"","a":"2","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Assault"]}]},{"id":"starcannon-guardian-defenders","name":"Starcannon","type":"ranged","profiles":[{"name":"Starcannon","range":"36\"","a":"2","skill":"3+","s":"8","ap":"-3","d":"2","abilities":[]}]}],"abilities":[{"id":"fleet-of-foot-aeldari","name":"Fleet of Foot","label":"Fleet of Foot","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"crewed-platform-aeldari","name":"Crewed Platform","label":"Crewed Platform","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Guardian Defender","min":10,"max":10,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Heavy Weapon Platform","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"bright-lance-guardian-defenders":"Bright lance","close-combat-weapon-guardian-defenders":"Close combat weapon","missile-launcher-guardian-defenders":"Missile launcher","scatter-laser-guardian-defenders":"Scatter laser","shuriken-cannon-guardian-defenders":"Shuriken cannon","shuriken-catapult":"Shuriken catapult","starcannon-guardian-defenders":"Starcannon"},"loadout":{"rows":[{"name":"Guardian Defender","label":"Guardian Defender","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-guardian-defenders",1],["shuriken-catapult",1]]]}],"alternate":[],"template":[["close-combat-weapon-guardian-defenders",1],["shuriken-catapult",1]],"bare":0,"caps":[],"individual":false},{"name":"Heavy Weapon Platform","label":"Heavy Weapon Platform","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bright-lance-guardian-defenders",1]],[["missile-launcher-guardian-defenders",1]],[["scatter-laser-guardian-defenders",1]],[["shuriken-cannon-guardian-defenders",1]],[["starcannon-guardian-defenders",1]]]},{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-guardian-defenders",1]]]}],"alternate":[],"template":[["close-combat-weapon-guardian-defenders",1],["shuriken-cannon-guardian-defenders",1]],"bare":0,"caps":[["bright-lance-guardian-defenders",1],["close-combat-weapon-guardian-defenders",1],["missile-launcher-guardian-defenders",1],["scatter-laser-guardian-defenders",1],["shuriken-cannon-guardian-defenders",1],["starcannon-guardian-defenders",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":11,"splits":[{"rows":[10,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[3],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"hemlock-wraithfighter","name":"Hemlock Wraithfighter","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Aeldari","Fly","Aircraft","Psyker","Wraith Construct","Hemlock Wraithfighter"],"factionKeywords":["Asuryani"],"owned":["Vehicle","Aeldari","Fly","Aircraft","Psyker","Wraith Construct","Hemlock Wraithfighter","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,155,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["mindshock-pod-aeldari","damaged"],"profiles":[{"name":"Hemlock Wraithfighter","stats":{"M":"-","T":"8","SV":"3+","W":"12","LD":"6+","OC":"-","INV":"-"},"notes":""}],"base":"120 x 92mm","weapons":[{"id":"heavy-d-scythe","name":"Heavy D-scythe","type":"ranged","profiles":[{"name":"Heavy D-scythe","range":"18\"","a":"D6","skill":"4+","s":"12","ap":"-4","d":"2","abilities":["Blast"]}]},{"id":"wraithbone-hull","name":"Wraithbone hull","type":"melee","profiles":[{"name":"Wraithbone hull","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"mindshock-pod-aeldari","name":"Mindshock Pod (Aura, Psychic)","label":"Mindshock Pod (Aura, Psychic)","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Hemlock Wraithfighter","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"heavy-d-scythe":"Heavy D-scythe","wraithbone-hull":"Wraithbone hull"},"loadout":{"rows":[{"name":"Hemlock Wraithfighter","label":"Hemlock Wraithfighter","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["heavy-d-scythe",2],["wraithbone-hull",1]]]}],"alternate":[],"template":[["heavy-d-scythe",2],["wraithbone-hull",1]],"bare":0,"caps":[["wraithbone-hull",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"howling-banshees","name":"Howling Banshees","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Aeldari","Aspect Warriors","Howling Banshees"],"factionKeywords":["Asuryani"],"owned":["Infantry","Aeldari","Aspect Warriors","Howling Banshees","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,85,null,null],[6,10,165,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["acrobatic-aeldari","aspect-shrine-token-aeldari","fights-first","battle-focus-aeldari"],"profiles":[{"name":"Howling Banshee Exarch","stats":{"M":"8\"","T":"3","SV":"4+","W":"2","LD":"6+","OC":"1","INV":"5+"},"notes":""},{"name":"Howling Banshee","stats":{"M":"8\"","T":"3","SV":"4+","W":"1","LD":"6+","OC":"1","INV":"5+"},"notes":""}],"base":"28.5mm","weapons":[{"id":"banshee-blade-howling-banshees","name":"Banshee blade","type":"melee","profiles":[{"name":"Banshee blade","range":"Melee","a":"2","skill":"2+","s":"4","ap":"-2","d":"2","abilities":["Anti-Infantry 3+"]}]},{"id":"executioner-howling-banshees","name":"Executioner","type":"melee","profiles":[{"name":"Executioner","range":"Melee","a":"3","skill":"2+","s":"6","ap":"-3","d":"3","abilities":["Anti-Infantry 3+"]}]},{"id":"mirrorswords","name":"Mirrorswords","type":"melee","profiles":[{"name":"Mirrorswords","range":"Melee","a":"4","skill":"2+","s":"4","ap":"-2","d":"2","abilities":["Anti-Infantry 3+"]}]},{"id":"shuriken-pistol","name":"Shuriken pistol","type":"ranged","profiles":[{"name":"Shuriken pistol","range":"12\"","a":"1","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Assault","Pistol"]}]},{"id":"triskele","name":"Triskele","type":"ranged","profiles":[{"name":"Ranged","range":"12\"","a":"3","skill":"3+","s":"3","ap":"-1","d":"1","abilities":["Anti-Infantry 3+","Assault"]},{"name":"Melee","range":"Melee","a":"6","skill":"2+","s":"3","ap":"-1","d":"1","abilities":["Anti-Infantry 3+"]}]}],"abilities":[{"id":"acrobatic-aeldari","name":"Acrobatic","label":"Acrobatic","kind":"unit","wargear":null,"phases":["movement","charge"],"text":""},{"id":"aspect-shrine-token-aeldari","name":"Aspect Shrine Token","label":"Aspect Shrine Token","kind":"unit","wargear":"aspect-shrine-token","phases":[],"text":""},{"id":"fights-first","name":"Fights First","label":"Fights First","kind":"core","wargear":null,"phases":["fight"],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Howling Banshee Exarch","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Howling Banshee","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"banshee-blade-howling-banshees":"Banshee blade","executioner-howling-banshees":"Executioner","mirrorswords":"Mirrorswords","shuriken-pistol":"Shuriken pistol","triskele":"Triskele","aspect-shrine-token":"Aspect Shrine token"},"loadout":{"rows":[{"name":"Howling Banshee Exarch","label":"Howling Banshee Exarch","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["banshee-blade-howling-banshees",1],["shuriken-pistol",1]],[["executioner-howling-banshees",1],["shuriken-pistol",1]],[["mirrorswords",1]],[["shuriken-pistol",1],["triskele",1]]]}],"alternate":[],"template":[["banshee-blade-howling-banshees",1],["shuriken-pistol",1]],"bare":0,"caps":[["banshee-blade-howling-banshees",1],["executioner-howling-banshees",1],["mirrorswords",1],["shuriken-pistol",1],["triskele",1]],"individual":false},{"name":"Howling Banshee","label":"Howling Banshee","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["banshee-blade-howling-banshees",1],["shuriken-pistol",1]]]}],"alternate":[],"template":[["banshee-blade-howling-banshees",1],["shuriken-pistol",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[{"picks":2,"repeats":true,"choices":[[],[["aspect-shrine-token",1]]]}],"unitCaps":[],"limits":[{"row":null,"points":[[5,1,null],[10,2,null]],"choices":[[["aspect-shrine-token",1]]]}],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]}],"attachChanges":[],"attach":null},{"id":"jain-zar","name":"Jain Zar","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Aeldari","Aspect Warrior","Phoenix Lord","Jain Zar"],"factionKeywords":["Asuryani"],"owned":["Infantry","Character","Epic Hero","Aeldari","Aspect Warrior","Phoenix Lord","Jain Zar","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,105,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["leader","storm-of-silence-aeldari","whirling-death-aeldari","fights-first","battle-focus-aeldari"],"profiles":[{"name":"Jain Zar","stats":{"M":"8\"","T":"3","SV":"2+","W":"5","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"silent-death","name":"Silent Death","type":"ranged","profiles":[{"name":"Silent Death","range":"12\"","a":"6","skill":"2+","s":"6","ap":"-2","d":"1","abilities":["Assault"]}]},{"id":"blade-of-destruction","name":"Blade of Destruction","type":"melee","profiles":[{"name":"Blade of Destruction","range":"Melee","a":"8","skill":"2+","s":"6","ap":"-3","d":"2","abilities":["Anti-Infantry 3+"]}]}],"abilities":[{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"storm-of-silence-aeldari","name":"Storm of Silence","label":"Storm of Silence","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"whirling-death-aeldari","name":"Whirling Death","label":"Whirling Death","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"fights-first","name":"Fights First","label":"Fights First","kind":"core","wargear":null,"phases":["fight"],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Jain Zar","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"silent-death":"Silent Death","blade-of-destruction":"Blade of Destruction"},"loadout":{"rows":[{"name":"Jain Zar","label":"Jain Zar","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["blade-of-destruction",1],["silent-death",1]]]}],"alternate":[],"template":[["blade-of-destruction",1],["silent-death",1]],"bare":0,"caps":[["blade-of-destruction",1],["silent-death",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["howling-banshees"],"groups":[]}},{"id":"kharseth","name":"Kharseth","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Aeldari","Character","Epic Hero","Psyker","Anhrathe","Kharseth"],"factionKeywords":["Asuryani"],"owned":["Infantry","Aeldari","Character","Epic Hero","Psyker","Anhrathe","Kharseth","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,80,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["aethersense-aeldari","fury-of-the-void-aeldari","leader","scouts","battle-focus-aeldari"],"profiles":[{"name":"Kharseth","stats":{"M":"7\"","T":"3","SV":"6+","W":"4","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"32mm","weapons":[{"id":"dread-of-the-deep-void","name":"Dread of the Deep Void","type":"ranged","profiles":[{"name":"Dread of the Deep Void","range":"24\"","a":"D6+2","skill":"3+","s":"3","ap":"-2","d":"1","abilities":["Anti-Infantry 2+","Blast","Hazardous","Ignores Cover","Psychic"]}]},{"id":"waystave","name":"Waystave","type":"melee","profiles":[{"name":"Waystave","range":"Melee","a":"3","skill":"2+","s":"3","ap":"0","d":"3","abilities":["Anti-Infantry 2+","Psychic"]}]}],"abilities":[{"id":"aethersense-aeldari","name":"Aethersense (Psychic)","label":"Aethersense (Psychic)","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"fury-of-the-void-aeldari","name":"Fury of the Void (Psychic)","label":"Fury of the Void (Psychic)","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 7\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Kharseth","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"dread-of-the-deep-void":"Dread of the Deep Void","waystave":"Waystave"},"loadout":{"rows":[{"name":"Kharseth","label":"Kharseth","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["dread-of-the-deep-void",1],["waystave",1]]]}],"alternate":[],"template":[["dread-of-the-deep-void",1],["waystave",1]],"bare":0,"caps":[["dread-of-the-deep-void",1],["waystave",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["corsair-voidreavers","corsair-voidscarred"],"groups":[]}},{"id":"leystalker","name":"Leystalker","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Aeldari","Character","Exodite","Mobile","Mounted","Leystalker"],"factionKeywords":["Asuryani"],"owned":["Aeldari","Character","Exodite","Mobile","Mounted","Leystalker","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,75,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["battle-focus-aeldari","lone-operative","scouts","stealth","drakolithe-aeldari","panicked-quarry-aeldari"],"profiles":[{"name":"Leystalker","stats":{"M":"10\"","T":"5","SV":"4+","W":"4","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"","weapons":[{"id":"drakesteed-fangs-and-talons","name":"Drakesteed Fangs and Talons","type":"melee","profiles":[{"name":"Drakesteed Fangs and Talons","range":"Melee","a":"3","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Extra Attacks"]}]},{"id":"hunting-blades","name":"Hunting Blades","type":"melee","profiles":[{"name":"Hunting Blades","range":"Melee","a":"2","skill":"3+","s":"3","ap":"-1","d":"1","abilities":[]}]},{"id":"long-rifle-leystalker","name":"Long rifle","type":"ranged","profiles":[{"name":"Long Rifle","range":"36\"","a":"2","skill":"2+","s":"6","ap":"-2","d":"3","abilities":["Devastating Wounds (not vs Monster / Vehicle)","Precision"]}]}],"abilities":[{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"lone-operative","name":"Lone Operative","label":"Lone Operative","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 9\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"drakolithe-aeldari","name":"Drakolithe (Once per battle, per token)","label":"Drakolithe (Once per battle, per token)","kind":"unit","wargear":"drakolithe-once-per-battle-per-token","phases":[],"text":""},{"id":"panicked-quarry-aeldari","name":"Panicked Quarry","label":"Panicked Quarry","kind":"unit","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Leystalker","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"drakesteed-fangs-and-talons":"Drakesteed Fangs and Talons","hunting-blades":"Hunting Blades","long-rifle-leystalker":"Long rifle","drakolithe-once-per-battle-per-token":"Drakolithe (Once per battle, per token)"},"loadout":{"rows":[{"name":"Leystalker","label":"Leystalker","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["drakesteed-fangs-and-talons",1],["drakolithe-once-per-battle-per-token",2],["hunting-blades",1],["long-rifle-leystalker",1]]]}],"alternate":[],"template":[["drakesteed-fangs-and-talons",1],["drakolithe-once-per-battle-per-token",2],["long-rifle-leystalker",1]],"bare":0,"caps":[["drakesteed-fangs-and-talons",1],["hunting-blades",1],["long-rifle-leystalker",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"lhykhis","name":"Lhykhis","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Aeldari","Jump Pack","Fly","Aspect Warrior","Phoenix Lord","Lhykhis"],"factionKeywords":["Asuryani"],"owned":["Infantry","Character","Epic Hero","Aeldari","Jump Pack","Fly","Aspect Warrior","Phoenix Lord","Lhykhis","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,135,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deep-strike","empyric-ambush-aeldari","leader","whispering-web-aeldari","battle-focus-aeldari"],"profiles":[{"name":"Lhykhis","stats":{"M":"12\"","T":"3","SV":"2+","W":"5","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"brood-twain","name":"Brood Twain","type":"ranged","profiles":[{"name":"Brood Twain","range":"12\"","a":"D6+3","skill":"N/A","s":"6","ap":"-2","d":"1","abilities":["Ignores Cover","Torrent","Twin-linked"]}]},{"id":"spiders-fangs","name":"Spider\u2019s Fangs","type":"melee","profiles":[{"name":"Spider\u2019s Fangs","range":"Melee","a":"5","skill":"2+","s":"4","ap":"-2","d":"1","abilities":["Extra Attacks","Lethal Hits"]}]},{"id":"weaverender","name":"Weaverender","type":"melee","profiles":[{"name":"Weaverender","range":"Melee","a":"5","skill":"2+","s":"6","ap":"-2","d":"2","abilities":["Lethal Hits"]}]}],"abilities":[{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"empyric-ambush-aeldari","name":"Empyric Ambush","label":"Empyric Ambush","kind":"unit","wargear":null,"phases":["charge"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"whispering-web-aeldari","name":"Whispering Web","label":"Whispering Web","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Lhykhis","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"brood-twain":"Brood Twain","spiders-fangs":"Spider\u2019s Fangs","weaverender":"Weaverender"},"loadout":{"rows":[{"name":"Lhykhis","label":"Lhykhis","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["brood-twain",1],["spiders-fangs",1],["weaverender",1]]]}],"alternate":[],"template":[["brood-twain",1],["spiders-fangs",1],["weaverender",1]],"bare":0,"caps":[["brood-twain",1],["spiders-fangs",1],["weaverender",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["warp-spiders"],"groups":[]}},{"id":"maugan-ra","name":"Maugan Ra","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Aeldari","Aspect Warrior","Phoenix Lord","Maugan Ra"],"factionKeywords":["Asuryani"],"owned":["Infantry","Character","Epic Hero","Aeldari","Aspect Warrior","Phoenix Lord","Maugan Ra","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,100,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["face-of-death-aeldari","harvester-of-souls-aeldari","leader","battle-focus-aeldari"],"profiles":[{"name":"Maugan Ra","stats":{"M":"7\"","T":"3","SV":"2+","W":"5","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"maugetar","name":"Maugetar","type":"ranged","profiles":[{"name":"Ranged","range":"36\"","a":"6","skill":"2+","s":"7","ap":"-2","d":"2","abilities":["Devastating Wounds","Ignores Cover"]},{"name":"Melee","range":"Melee","a":"5","skill":"2+","s":"6","ap":"-2","d":"2","abilities":[]}]}],"abilities":[{"id":"face-of-death-aeldari","name":"Face of Death","label":"Face of Death","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"harvester-of-souls-aeldari","name":"Harvester of Souls","label":"Harvester of Souls","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Maugan Ra","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"maugetar":"Maugetar"},"loadout":{"rows":[{"name":"Maugan Ra","label":"Maugan Ra","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["maugetar",1]]]}],"alternate":[],"template":[["maugetar",1]],"bare":0,"caps":[["maugetar",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["dark-reapers"],"groups":[]}},{"id":"night-spinner","name":"Night Spinner","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Aeldari","Fly","Night Spinner","Frame"],"factionKeywords":["Asuryani"],"owned":["Vehicle","Aeldari","Fly","Night Spinner","Frame","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,165,1,2],[1,null,195,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["monofilament-web-aeldari","deadly-demise","damaged","battle-focus-aeldari"],"profiles":[{"name":"Night Spinner","stats":{"M":"14\"","T":"9","SV":"3+","W":"12","LD":"7+","OC":"3","INV":"-"},"notes":""}],"base":"Flying base (large)","weapons":[{"id":"doomweaver","name":"Doomweaver","type":"ranged","profiles":[{"name":"Doomweaver","range":"48\"","a":"D6+3","skill":"3+","s":"7","ap":"-1","d":"2","abilities":["Blast","Indirect Fire","Twin-linked"]}]},{"id":"shuriken-cannon-night-spinner","name":"Shuriken cannon","type":"ranged","profiles":[{"name":"Shuriken cannon","range":"24\"","a":"3","skill":"3+","s":"6","ap":"-1","d":"2","abilities":["Lethal Hits"]}]},{"id":"twin-shuriken-catapult","name":"Twin shuriken catapult","type":"ranged","profiles":[{"name":"Twin shuriken catapult","range":"18\"","a":"2","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Assault","Twin-linked"]}]},{"id":"wraithbone-hull","name":"Wraithbone hull","type":"melee","profiles":[{"name":"Wraithbone hull","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"monofilament-web-aeldari","name":"Monofilament Web","label":"Monofilament Web","kind":"unit","wargear":null,"phases":["movement","shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Night Spinner","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"doomweaver":"Doomweaver","shuriken-cannon-night-spinner":"Shuriken cannon","twin-shuriken-catapult":"Twin shuriken catapult","wraithbone-hull":"Wraithbone hull"},"loadout":{"rows":[{"name":"Night Spinner","label":"Night Spinner","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["doomweaver",1],["wraithbone-hull",1]]]},{"picks":1,"repeats":false,"choices":[[["shuriken-cannon-night-spinner",1]],[["twin-shuriken-catapult",1]]]}],"alternate":[],"template":[["doomweaver",1],["twin-shuriken-catapult",1],["wraithbone-hull",1]],"bare":0,"caps":[["doomweaver",1],["shuriken-cannon-night-spinner",1],["twin-shuriken-catapult",1],["wraithbone-hull",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"phantom-titan","name":"Phantom Titan","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Titanic","Towering","Walker","Wraith Construct","Aeldari","Phantom Titan"],"factionKeywords":["Asuryani"],"owned":["Monster","Titanic","Towering","Walker","Wraith Construct","Aeldari","Phantom Titan","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,2100,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","flawless-poise-aeldari","damaged","titanic-advance-aeldari","towering-wraith-construct-aeldari","damaged-objective-control","battle-focus-aeldari"],"profiles":[{"name":"Phantom Titan","stats":{"M":"14\"","T":"14","SV":"2+","W":"55","LD":"6+","OC":"20","INV":"4+"},"notes":""}],"base":"Hull","weapons":[{"id":"d-bombard","name":"D-bombard","type":"ranged","profiles":[{"name":"D-bombard","range":"72\"","a":"D6","skill":"3+","s":"20","ap":"-4","d":"2D6","abilities":["Blast","Devastating Wounds"]}]},{"id":"phantom-feet","name":"Phantom feet","type":"melee","profiles":[{"name":"Phantom feet","range":"Melee","a":"4","skill":"3+","s":"12","ap":"-2","d":"4","abilities":[]}]},{"id":"phantom-pulsar","name":"Phantom pulsar","type":"ranged","profiles":[{"name":"Phantom pulsar","range":"120\"","a":"8","skill":"3+","s":"18","ap":"-4","d":"6","abilities":[]}]},{"id":"phantom-starcannon","name":"Phantom starcannon","type":"ranged","profiles":[{"name":"Phantom starcannon","range":"36\"","a":"4","skill":"3+","s":"8","ap":"-3","d":"2","abilities":[]}]},{"id":"pulse-laser","name":"Pulse laser","type":"ranged","profiles":[{"name":"Pulse laser","range":"48\"","a":"3","skill":"3+","s":"9","ap":"-2","d":"D6","abilities":[]}]},{"id":"voidstorm-missile-launcher","name":"Voidstorm missile launcher","type":"ranged","profiles":[{"name":"Voidstorm missile launcher","range":"48\"","a":"2D6","skill":"3+","s":"8","ap":"-3","d":"2","abilities":[]}]},{"id":"wraith-glaive","name":"Wraith glaive","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"12","skill":"3+","s":"8","ap":"-3","d":"4","abilities":[]},{"name":"Strike","range":"Melee","a":"6","skill":"3+","s":"18","ap":"-4","d":"12","abilities":[]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6+6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"flawless-poise-aeldari","name":"Flawless Poise","label":"Flawless Poise","kind":"unit","wargear":null,"phases":["shooting","charge"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-16 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"titanic-advance-aeldari","name":"Titanic Advance","label":"Titanic Advance","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"towering-wraith-construct-aeldari","name":"Towering Wraith Construct","label":"Towering Wraith Construct","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -10 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Phantom Titan","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"d-bombard":"D-bombard","phantom-feet":"Phantom feet","phantom-pulsar":"Phantom pulsar","phantom-starcannon":"Phantom starcannon","pulse-laser":"Pulse laser","voidstorm-missile-launcher":"Voidstorm missile launcher","wraith-glaive":"Wraith glaive"},"loadout":{"rows":[{"name":"Phantom Titan","label":"Phantom Titan","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["d-bombard",1],["phantom-pulsar",1],["phantom-starcannon",1]],[["d-bombard",1],["phantom-pulsar",1],["phantom-starcannon",1]],[["d-bombard",1],["phantom-pulsar",1],["pulse-laser",1]],[["d-bombard",1],["phantom-starcannon",1],["pulse-laser",1],["wraith-glaive",1]],[["d-bombard",1],["phantom-starcannon",1],["pulse-laser",2],["wraith-glaive",1]],[["d-bombard",1],["phantom-starcannon",2],["pulse-laser",1],["wraith-glaive",1]],[["d-bombard",1],["phantom-starcannon",3],["wraith-glaive",1]],[["d-bombard",1],["phantom-starcannon",3],["wraith-glaive",1]],[["d-bombard",1],["pulse-laser",2],["wraith-glaive",1]],[["d-bombard",2],["phantom-starcannon",1]],[["phantom-pulsar",1],["phantom-starcannon",1],["pulse-laser",2],["wraith-glaive",1]],[["phantom-pulsar",1],["phantom-starcannon",1],["pulse-laser",2],["wraith-glaive",1]],[["phantom-pulsar",1],["phantom-starcannon",2],["pulse-laser",1],["wraith-glaive",1]],[["phantom-pulsar",1],["phantom-starcannon",3],["wraith-glaive",1]],[["phantom-pulsar",1],["phantom-starcannon",3],["wraith-glaive",1]],[["phantom-pulsar",1],["pulse-laser",3],["wraith-glaive",1]],[["phantom-pulsar",2],["phantom-starcannon",1]],[["phantom-starcannon",1],["pulse-laser",4],["wraith-glaive",2]],[["phantom-starcannon",1],["pulse-laser",4],["wraith-glaive",2]],[["phantom-starcannon",2],["pulse-laser",3],["wraith-glaive",2]],[["phantom-starcannon",2],["pulse-laser",3],["wraith-glaive",2]],[["phantom-starcannon",2],["pulse-laser",3],["wraith-glaive",2]],[["phantom-starcannon",3],["pulse-laser",2],["wraith-glaive",2]],[["phantom-starcannon",3],["pulse-laser",2],["wraith-glaive",2]],[["phantom-starcannon",3],["pulse-laser",2],["wraith-glaive",2]],[["phantom-starcannon",4],["pulse-laser",1],["wraith-glaive",2]],[["phantom-starcannon",4],["pulse-laser",1],["wraith-glaive",2]],[["phantom-starcannon",5],["wraith-glaive",2]],[["pulse-laser",5],["wraith-glaive",2]]]},{"picks":1,"repeats":false,"choices":[[["phantom-feet",1],["voidstorm-missile-launcher",1]]]}],"alternate":[],"template":[["d-bombard",1],["phantom-feet",1],["phantom-pulsar",1],["phantom-starcannon",1],["voidstorm-missile-launcher",1]],"bare":0,"caps":[["d-bombard",2],["phantom-feet",1],["phantom-pulsar",2],["voidstorm-missile-launcher",1],["wraith-glaive",2]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"prince-yriel","name":"Prince Yriel","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Aeldari","Character","Epic Hero","Anhrathe","Prince Yriel"],"factionKeywords":["Asuryani"],"owned":["Infantry","Aeldari","Character","Epic Hero","Anhrathe","Prince Yriel","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,95,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["leader","piratical-hero-aeldari","prince-of-corsairs-aeldari","scouts","battle-focus-aeldari"],"profiles":[{"name":"Prince Yriel","stats":{"M":"7\"","T":"3","SV":"3+","W":"5","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"eye-of-wrath","name":"Eye of Wrath","type":"ranged","profiles":[{"name":"Eye of Wrath","range":"6\"","a":"3","skill":"2+","s":"6","ap":"-2","d":"2","abilities":["Assault","Pistol"]}]},{"id":"shuriken-pistol-prince-yriel","name":"Shuriken pistol","type":"ranged","profiles":[{"name":"Shuriken pistol","range":"12\"","a":"1","skill":"2+","s":"4","ap":"-1","d":"1","abilities":["Assault","Pistol"]}]},{"id":"spear-of-twilight","name":"Spear of Twilight","type":"melee","profiles":[{"name":"Spear of Twilight","range":"Melee","a":"5","skill":"2+","s":"7","ap":"-3","d":"3","abilities":["Lance"]}]}],"abilities":[{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"piratical-hero-aeldari","name":"Piratical Hero","label":"Piratical Hero","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"prince-of-corsairs-aeldari","name":"Prince of Corsairs","label":"Prince of Corsairs","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 7\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Prince Yriel","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"eye-of-wrath":"Eye of Wrath","shuriken-pistol-prince-yriel":"Shuriken pistol","spear-of-twilight":"Spear of Twilight"},"loadout":{"rows":[{"name":"Prince Yriel","label":"Prince Yriel","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["eye-of-wrath",1],["shuriken-pistol-prince-yriel",1],["spear-of-twilight",1]]]}],"alternate":[],"template":[["eye-of-wrath",1],["shuriken-pistol-prince-yriel",1],["spear-of-twilight",1]],"bare":0,"caps":[["eye-of-wrath",1],["shuriken-pistol-prince-yriel",1],["spear-of-twilight",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["corsair-voidreavers","corsair-voidscarred"],"groups":[]}},{"id":"rangers","name":"Rangers","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Aeldari","Rangers"],"factionKeywords":["Asuryani"],"owned":["Infantry","Aeldari","Rangers","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,60,null,null],[6,10,110,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["path-of-the-outcast-aeldari","stealth","infiltrators","battle-focus-aeldari"],"profiles":[{"name":"Rangers","stats":{"M":"7\"","T":"3","SV":"5+","W":"1","LD":"7+","OC":"1","INV":"-"},"notes":"Invulnerable save 5+ against ranged attacks"}],"base":"28.5mm","weapons":[{"id":"close-combat-weapon-rangers","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"1","skill":"3+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"long-rifle","name":"Long rifle","type":"ranged","profiles":[{"name":"Long rifle","range":"36\"","a":"1","skill":"3+","s":"4","ap":"-1","d":"2","abilities":["Heavy","Precision"]}]},{"id":"shuriken-pistol-rangers","name":"Shuriken pistol","type":"ranged","profiles":[{"name":"Shuriken pistol","range":"12\"","a":"1","skill":"2+","s":"4","ap":"-1","d":"1","abilities":["Assault","Pistol"]}]}],"abilities":[{"id":"path-of-the-outcast-aeldari","name":"Path of the Outcast","label":"Path of the Outcast","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"infiltrators","name":"Infiltrators","label":"Infiltrators","kind":"core","wargear":null,"phases":[],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Ranger","min":5,"max":10,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon-rangers":"Close combat weapon","long-rifle":"Long rifle","shuriken-pistol-rangers":"Shuriken pistol"},"loadout":{"rows":[{"name":"Ranger","label":"Ranger","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-rangers",1],["long-rifle",1],["shuriken-pistol-rangers",1]]]}],"alternate":[],"template":[["close-combat-weapon-rangers",1],["long-rifle",1],["shuriken-pistol-rangers",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[7],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[8],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[9],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[10],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"revenant-titan","name":"Revenant Titan","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Titanic","Towering","Walker","Fly","Wraith Construct","Aeldari","Revenant Titan"],"factionKeywords":["Asuryani"],"owned":["Monster","Titanic","Towering","Walker","Fly","Wraith Construct","Aeldari","Revenant Titan","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,1100,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","revenant-jet-pack-aeldari","titanic-advance-aeldari","towering-wraith-construct-revenant-titan-aeldari","damaged","damaged-objective-control","battle-focus-aeldari"],"profiles":[{"name":"Revenant Titan","stats":{"M":"16\"","T":"13","SV":"2+","W":"30","LD":"6+","OC":"16","INV":"4+"},"notes":""}],"base":"Hull","weapons":[{"id":"cloudburst-missile-launcher","name":"Cloudburst missile launcher","type":"ranged","profiles":[{"name":"Cloudburst missile launcher","range":"36\"","a":"2D6","skill":"3+","s":"8","ap":"-2","d":"2","abilities":["Blast"]}]},{"id":"revenant-feet","name":"Revenant feet","type":"melee","profiles":[{"name":"Revenant feet","range":"Melee","a":"8","skill":"3+","s":"10","ap":"-1","d":"3","abilities":[]}]},{"id":"revenant-pulsar","name":"Revenant pulsar","type":"ranged","profiles":[{"name":"Revenant pulsar","range":"60\"","a":"6","skill":"3+","s":"14","ap":"-3","d":"4","abilities":["Assault"]}]},{"id":"sonic-lance","name":"Sonic lance","type":"ranged","profiles":[{"name":"Sonic lance","range":"18\"","a":"D6+6","skill":"N/A","s":"8","ap":"-3","d":"2","abilities":["Anti-Monster 4+","Anti-Vehicle 4+","Assault","Torrent"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 2D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"revenant-jet-pack-aeldari","name":"Revenant Jet Pack","label":"Revenant Jet Pack","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"titanic-advance-aeldari","name":"Titanic Advance","label":"Titanic Advance","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"towering-wraith-construct-revenant-titan-aeldari","name":"Towering Wraith Construct","label":"Towering Wraith Construct","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-10 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -8 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Revenant Titan","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"cloudburst-missile-launcher":"Cloudburst missile launcher","revenant-feet":"Revenant feet","revenant-pulsar":"Revenant pulsar","sonic-lance":"Sonic lance"},"loadout":{"rows":[{"name":"Revenant Titan","label":"Revenant Titan","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["cloudburst-missile-launcher",1],["revenant-feet",1]]]},{"picks":1,"repeats":false,"choices":[[["revenant-pulsar",1],["sonic-lance",1]],[["revenant-pulsar",2]],[["sonic-lance",2]]]}],"alternate":[],"template":[["cloudburst-missile-launcher",1],["revenant-feet",1],["revenant-pulsar",1],["sonic-lance",1]],"bare":0,"caps":[["cloudburst-missile-launcher",1],["revenant-feet",1],["revenant-pulsar",2],["sonic-lance",2]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"shadow-weaver-platform","name":"Shadow Weaver Platform","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Aeldari","Support Weapon","Shadow Weaver Platform","Frame"],"factionKeywords":["Asuryani"],"owned":["Infantry","Aeldari","Support Weapon","Shadow Weaver Platform","Frame","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,60,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["monofilament-snare-aeldari","support-artillery-aeldari","support-weapon-aeldari"],"profiles":[{"name":"Shadow Weaver Platform","stats":{"M":"7\"","T":"6","SV":"4+","W":"5","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"close-combat-weapon","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"3+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"shadow-weaver","name":"Shadow weaver","type":"ranged","profiles":[{"name":"Shadow weaver","range":"48\"","a":"D6+2","skill":"3+","s":"6","ap":"-1","d":"1","abilities":["Blast","Indirect Fire"]}]},{"id":"shuriken-catapult","name":"Shuriken catapult","type":"ranged","profiles":[{"name":"Shuriken catapult","range":"18\"","a":"2","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Assault"]}]}],"abilities":[{"id":"monofilament-snare-aeldari","name":"Monofilament Snare","label":"Monofilament Snare","kind":"unit","wargear":null,"phases":["movement","shooting"],"text":""},{"id":"support-artillery-aeldari","name":"Support Artillery","label":"Support Artillery","kind":"unit","wargear":null,"phases":["command","movement"],"text":""},{"id":"support-weapon-aeldari","name":"Support Weapon","label":"Support Weapon","kind":"unit","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Shadow Weaver Platform","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon":"Close combat weapon","shadow-weaver":"Shadow weaver","shuriken-catapult":"Shuriken catapult"},"loadout":{"rows":[{"name":"Shadow Weaver Platform","label":"Shadow Weaver Platform","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1],["shadow-weaver",1],["shuriken-catapult",1]]]}],"alternate":[],"template":[["close-combat-weapon",1],["shadow-weaver",1],["shuriken-catapult",1]],"bare":0,"caps":[["close-combat-weapon",1],["shadow-weaver",1],["shuriken-catapult",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"shining-spears","name":"Shining Spears","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Aeldari","Fly","Aspect Warriors","Shining Spears"],"factionKeywords":["Asuryani"],"owned":["Mounted","Aeldari","Fly","Aspect Warriors","Shining Spears","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,100,null,null],[4,6,200,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["extreme-mobility-aeldari","shimmershield-aeldari","battle-focus-aeldari"],"profiles":[{"name":"Shining Spear Exarch","stats":{"M":"14\"","T":"4","SV":"3+","W":"3","LD":"6+","OC":"2","INV":"5+"},"notes":""},{"name":"Shining Spear","stats":{"M":"14\"","T":"4","SV":"3+","W":"2","LD":"6+","OC":"2","INV":"5+"},"notes":""}],"base":"Flying base (large)","weapons":[{"id":"laser-lance","name":"Laser lance","type":"ranged","profiles":[{"name":"Ranged","range":"6\"","a":"1","skill":"3+","s":"6","ap":"-2","d":"3","abilities":["Assault"]},{"name":"Melee","range":"Melee","a":"3","skill":"3+","s":"5","ap":"-2","d":"3","abilities":["Anti-Monster 3+","Anti-Vehicle 3+","Lance"]}]},{"id":"paragon-sabre","name":"Paragon sabre","type":"melee","profiles":[{"name":"Paragon sabre","range":"Melee","a":"6","skill":"3+","s":"5","ap":"-2","d":"2","abilities":[]}]},{"id":"shuriken-cannon-shining-spears","name":"Shuriken cannon","type":"ranged","profiles":[{"name":"Shuriken cannon","range":"24\"","a":"3","skill":"3+","s":"6","ap":"-1","d":"2","abilities":["Lethal Hits"]}]},{"id":"star-lance","name":"Star lance","type":"ranged","profiles":[{"name":"Ranged","range":"6\"","a":"1","skill":"3+","s":"9","ap":"-3","d":"3","abilities":["Assault"]},{"name":"Melee","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-3","d":"3","abilities":["Anti-Monster 3+","Anti-Vehicle 3+","Lance"]}]},{"id":"twin-shuriken-catapult","name":"Twin shuriken catapult","type":"ranged","profiles":[{"name":"Twin shuriken catapult","range":"18\"","a":"2","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Assault","Twin-linked"]}]}],"abilities":[{"id":"extreme-mobility-aeldari","name":"Extreme Mobility","label":"Extreme Mobility","kind":"unit","wargear":null,"phases":["charge"],"text":""},{"id":"shimmershield-aeldari","name":"Shimmershield","label":"Shimmershield","kind":"unit","wargear":"shimmershield","phases":[],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Shining Spear Exarch","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Shining Spear","min":2,"max":5,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"laser-lance":"Laser lance","paragon-sabre":"Paragon sabre","shuriken-cannon-shining-spears":"Shuriken cannon","star-lance":"Star lance","twin-shuriken-catapult":"Twin shuriken catapult","shimmershield":"Shimmershield"},"loadout":{"rows":[{"name":"Shining Spear Exarch","label":"Shining Spear Exarch","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["shimmershield",1]]]},{"picks":1,"repeats":false,"choices":[[["laser-lance",1]],[["paragon-sabre",1]],[["star-lance",1]]]},{"picks":1,"repeats":false,"choices":[[["shuriken-cannon-shining-spears",1]],[["twin-shuriken-catapult",1]]]}],"alternate":[],"template":[["laser-lance",1],["twin-shuriken-catapult",1]],"bare":0,"caps":[["laser-lance",1],["paragon-sabre",1],["shimmershield",1],["shuriken-cannon-shining-spears",1],["star-lance",1],["twin-shuriken-catapult",1]],"individual":false},{"name":"Shining Spear","label":"Shining Spear","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["laser-lance",1],["twin-shuriken-catapult",1]]]}],"alternate":[],"template":[["laser-lance",1],["twin-shuriken-catapult",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[1,2],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[1,3],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"shroud-runners","name":"Shroud Runners","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Aeldari","Fly","Shroud Runners"],"factionKeywords":["Asuryani"],"owned":["Mounted","Aeldari","Fly","Shroud Runners","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,90,null,null],[4,6,165,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["target-acquisition-aeldari","stealth","scouts","battle-focus-aeldari"],"profiles":[{"name":"Shroud Runners","stats":{"M":"14\"","T":"4","SV":"5+","W":"3","LD":"7+","OC":"2","INV":"-"},"notes":"Invulnerable save 5+ against ranged attacks"}],"base":"Flying base (large)","weapons":[{"id":"close-combat-weapon-shroud-runners","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"1","skill":"3+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"long-rifle-shroud-runners","name":"Long rifle","type":"ranged","profiles":[{"name":"Long rifle","range":"36\"","a":"1","skill":"2+","s":"4","ap":"-1","d":"2","abilities":["Precision"]}]},{"id":"scatter-laser-shroud-runners","name":"Scatter laser","type":"ranged","profiles":[{"name":"Scatter laser","range":"36\"","a":"6","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Sustained Hits 1"]}]},{"id":"shuriken-pistol-shroud-runners","name":"Shuriken pistol","type":"ranged","profiles":[{"name":"Shuriken pistol","range":"12\"","a":"1","skill":"2+","s":"4","ap":"-1","d":"1","abilities":["Assault","Pistol"]}]}],"abilities":[{"id":"target-acquisition-aeldari","name":"Target Acquisition","label":"Target Acquisition","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 9\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Shroud Runner","min":3,"max":6,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon-shroud-runners":"Close combat weapon","long-rifle-shroud-runners":"Long rifle","scatter-laser-shroud-runners":"Scatter laser","shuriken-pistol-shroud-runners":"Shuriken pistol"},"loadout":{"rows":[{"name":"Shroud Runner","label":"Shroud Runner","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-shroud-runners",1],["long-rifle-shroud-runners",1],["scatter-laser-shroud-runners",1],["shuriken-pistol-shroud-runners",1]]]}],"alternate":[],"template":[["close-combat-weapon-shroud-runners",1],["long-rifle-shroud-runners",1],["scatter-laser-shroud-runners",1],["shuriken-pistol-shroud-runners",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":5,"splits":[{"rows":[5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"spiritseer","name":"Spiritseer","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Aeldari","Psyker","Spiritseer"],"factionKeywords":["Asuryani"],"owned":["Infantry","Character","Aeldari","Psyker","Spiritseer","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,50,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["spirit-mark-aeldari","spiritseer-aeldari","tears-of-isha-aeldari","stealth","battle-focus-aeldari"],"profiles":[{"name":"Spiritseer","stats":{"M":"7\"","T":"3","SV":"6+","W":"3","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"25mm","weapons":[{"id":"shuriken-pistol-spiritseer","name":"Shuriken pistol","type":"ranged","profiles":[{"name":"Shuriken pistol","range":"12\"","a":"1","skill":"2+","s":"4","ap":"-1","d":"1","abilities":["Assault","Pistol"]}]},{"id":"witch-staff","name":"Witch staff","type":"melee","profiles":[{"name":"Witch staff","range":"Melee","a":"2","skill":"2+","s":"3","ap":"0","d":"D3","abilities":["Anti-Infantry 2+","Psychic"]}]}],"abilities":[{"id":"spirit-mark-aeldari","name":"Spirit Mark","label":"Spirit Mark","kind":"unit","wargear":null,"phases":["movement","shooting","fight"],"text":""},{"id":"spiritseer-aeldari","name":"Spiritseer","label":"Spiritseer","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"tears-of-isha-aeldari","name":"Tears of Isha (Psychic)","label":"Tears of Isha (Psychic)","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Spiritseer","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"shuriken-pistol-spiritseer":"Shuriken pistol","witch-staff":"Witch staff"},"loadout":{"rows":[{"name":"Spiritseer","label":"Spiritseer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["shuriken-pistol-spiritseer",1],["witch-staff",1]]]}],"alternate":[],"template":[["shuriken-pistol-spiritseer",1],["witch-staff",1]],"bare":0,"caps":[["shuriken-pistol-spiritseer",1],["witch-staff",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"starfangs","name":"Starfangs","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Aeldari","Anhrathe","Fly","Smoke","Grenades","Starfang","Starfangs"],"factionKeywords":["Asuryani"],"owned":["Vehicle","Aeldari","Anhrathe","Fly","Smoke","Grenades","Starfang","Starfangs","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,70,null,null],[2,null,140,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["hallucinogen-grenades-aeldari","deadly-demise","scouts","battle-focus-aeldari"],"profiles":[{"name":"Starfangs","stats":{"M":"14\"","T":"6","SV":"3+","W":"6","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"105 x 70mm","weapons":[{"id":"disintegrator-cannon-starfangs","name":"Disintegrator cannon","type":"ranged","profiles":[{"name":"Disintegrator cannon","range":"36\"","a":"3","skill":"3+","s":"6","ap":"-3","d":"2","abilities":["Assault"]}]},{"id":"starfang-grenade-launcher","name":"Starfang grenade launcher","type":"ranged","profiles":[{"name":"Starfang grenade launcher","range":"36\"","a":"D3","skill":"3+","s":"6","ap":"-3","d":"2","abilities":["Assault","Blast"]}]},{"id":"wraithbone-hull","name":"Wraithbone hull","type":"melee","profiles":[{"name":"Wraithbone hull","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"hallucinogen-grenades-aeldari","name":"Hallucinogen Grenades","label":"Hallucinogen Grenades","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 1","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 7\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Starfangs","min":1,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"disintegrator-cannon-starfangs":"Disintegrator cannon","starfang-grenade-launcher":"Starfang grenade launcher","wraithbone-hull":"Wraithbone hull"},"loadout":{"rows":[{"name":"Starfangs","label":"Starfangs","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["disintegrator-cannon-starfangs",1],["starfang-grenade-launcher",1],["wraithbone-hull",1]]]}],"alternate":[],"template":[["disintegrator-cannon-starfangs",1],["starfang-grenade-launcher",1],["wraithbone-hull",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"stonesinger","name":"Stonesinger","role":"character","attachmentRole":"support","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Aeldari","Character","Exodite","Mobile","Mounted","Psyker","Stonesinger"],"factionKeywords":["Asuryani"],"owned":["Aeldari","Character","Exodite","Mobile","Mounted","Psyker","Stonesinger","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,55,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["battle-focus-aeldari","elemental-ensnarement-aeldari","support"],"profiles":[{"name":"Stonesinger","stats":{"M":"10\"","T":"5","SV":"4+","W":"4","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"","weapons":[{"id":"drakesteed-fangs-and-talons","name":"Drakesteed Fangs and Talons","type":"melee","profiles":[{"name":"Drakesteed Fangs and Talons","range":"Melee","a":"3","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Extra Attacks"]}]},{"id":"song-of-waning","name":"Song of Waning","type":"ranged","profiles":[{"name":"Song of Waning","range":"24\"","a":"3","skill":"3+","s":"4","ap":"-2","d":"3","abilities":["Anti-Monster 3+","Anti-Vehicle 3+","Psychic"]}]},{"id":"solar-carbine","name":"Solar Carbine","type":"ranged","profiles":[{"name":"Solar Carbine","range":"18\"","a":"2","skill":"3+","s":"4","ap":"0","d":"1","abilities":["Rapid Fire 2"]}]},{"id":"stone-stave","name":"Stone Stave","type":"melee","profiles":[{"name":"Stone Stave","range":"Melee","a":"3","skill":"3+","s":"3","ap":"-1","d":"2","abilities":["Psychic","Anti 2+ (not vs Monster / Vehicle)"]}]},{"id":"venomcrest-spit","name":"Venomcrest Spit","type":"ranged","profiles":[{"name":"Venomcrest Spit","range":"12\"","a":"3","skill":"N/A","s":"3","ap":"-2","d":"2","abilities":["Torrent","Anti 3+ (not vs Monster / Vehicle)","Blast 1"]}]}],"abilities":[{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"elemental-ensnarement-aeldari","name":"Elemental Ensnarement","label":"Elemental Ensnarement","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"support","name":"Support","label":"Support","kind":"core","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Stonesinger","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"drakesteed-fangs-and-talons":"Drakesteed Fangs and Talons","song-of-waning":"Song of Waning","solar-carbine":"Solar Carbine","stone-stave":"Stone Stave","venomcrest-spit":"Venomcrest Spit"},"loadout":{"rows":[{"name":"Stonesinger","label":"Stonesinger","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["drakesteed-fangs-and-talons",1],["solar-carbine",1],["song-of-waning",1],["stone-stave",1],["venomcrest-spit",1]]]}],"alternate":[],"template":[],"bare":0,"caps":[["drakesteed-fangs-and-talons",1],["solar-carbine",1],["song-of-waning",1],["stone-stave",1],["venomcrest-spit",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["dragon-knights"],"groups":[]}},{"id":"storm-guardians","name":"Storm Guardians","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Battleline","Aeldari","Grenades","Guardians","Storm Guardians"],"factionKeywords":["Asuryani"],"owned":["Infantry","Battleline","Aeldari","Grenades","Guardians","Storm Guardians","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[11,null,100,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["crewed-platform-storm-guardians-aeldari","serpent-shield-aeldari","stormblades-aeldari","battle-focus-aeldari"],"profiles":[{"name":"Storm Guardian","stats":{"M":"7\"","T":"3","SV":"4+","W":"1","LD":"7+","OC":"2","INV":"-"},"notes":""},{"name":"Serpent\u2019s Scale Platform","stats":{"M":"7\"","T":"3","SV":"4+","W":"2","LD":"7+","OC":"0","INV":"-"},"notes":""}],"base":"28.5mm","weapons":[{"id":"close-combat-weapon","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"3+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"flamer","name":"Flamer","type":"ranged","profiles":[{"name":"Flamer","range":"12\"","a":"D6","skill":"N/A","s":"4","ap":"0","d":"1","abilities":["Assault","Ignores Cover","Torrent"]}]},{"id":"fusion-gun","name":"Fusion gun","type":"ranged","profiles":[{"name":"Fusion gun","range":"12\"","a":"1","skill":"3+","s":"8","ap":"-4","d":"D6","abilities":["Assault","Melta 2"]}]},{"id":"power-sword-storm-guardians","name":"Power sword","type":"melee","profiles":[{"name":"Power sword","range":"Melee","a":"2","skill":"3+","s":"4","ap":"-2","d":"1","abilities":[]}]},{"id":"shuriken-pistol","name":"Shuriken pistol","type":"ranged","profiles":[{"name":"Shuriken pistol","range":"12\"","a":"1","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Assault","Pistol"]}]}],"abilities":[{"id":"crewed-platform-storm-guardians-aeldari","name":"Crewed Platform","label":"Crewed Platform","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"serpent-shield-aeldari","name":"Serpent shield","label":"Serpent shield","kind":"unit","wargear":"serpent-shield","phases":[],"text":""},{"id":"stormblades-aeldari","name":"Stormblades","label":"Stormblades","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Storm Guardian","min":10,"max":10,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Serpent\u2019s Scale Platform","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon":"Close combat weapon","flamer":"Flamer","fusion-gun":"Fusion gun","power-sword-storm-guardians":"Power sword","shuriken-pistol":"Shuriken pistol","serpent-shield":"Serpent shield"},"loadout":{"rows":[{"name":"Storm Guardian","label":"Storm Guardian","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1],["flamer",1]],[["close-combat-weapon",1],["fusion-gun",1]],[["close-combat-weapon",1],["shuriken-pistol",1]],[["power-sword-storm-guardians",1],["shuriken-pistol",1]]]}],"alternate":[],"template":[["close-combat-weapon",1],["shuriken-pistol",1]],"bare":0,"caps":[],"individual":false},{"name":"Serpent\u2019s Scale Platform","label":"Serpent\u2019s Scale Platform","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1],["serpent-shield",1]]]}],"alternate":[],"template":[["close-combat-weapon",1],["serpent-shield",1]],"bare":0,"caps":[["close-combat-weapon",1],["serpent-shield",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Storm Guardian","points":[[0,2,null]],"choices":[[["flamer",1]]]},{"row":"Storm Guardian","points":[[0,2,null]],"choices":[[["fusion-gun",1]]]},{"row":"Storm Guardian","points":[[0,2,null]],"choices":[[["power-sword-storm-guardians",1],["shuriken-pistol",1]]]}],"uniform":[]},"sizes":[{"models":11,"splits":[{"rows":[10,1],"loadout":{"rows":[[{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]},{"mode":"regular","picks":[[2]]}],[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"striking-scorpions","name":"Striking Scorpions","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Aeldari","Aspect Warriors","Striking Scorpions"],"factionKeywords":["Asuryani"],"owned":["Infantry","Aeldari","Aspect Warriors","Striking Scorpions","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,75,null,null],[6,10,145,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["aspect-shrine-token-aeldari","infiltrators","mandiblasters-aeldari","scouts","stealth","battle-focus-aeldari"],"profiles":[{"name":"Striking Scorpion Exarch","stats":{"M":"7\"","T":"3","SV":"3+","W":"2","LD":"6+","OC":"1","INV":"5+"},"notes":""},{"name":"Striking Scorpion","stats":{"M":"7\"","T":"3","SV":"3+","W":"1","LD":"6+","OC":"1","INV":"5+"},"notes":""}],"base":"28.5mm","weapons":[{"id":"biting-blade","name":"Biting blade","type":"melee","profiles":[{"name":"Biting blade","range":"Melee","a":"4","skill":"3+","s":"6","ap":"-3","d":"1","abilities":["Sustained Hits 1"]}]},{"id":"chainsabres","name":"Chainsabres","type":"ranged","profiles":[{"name":"Ranged","range":"12\"","a":"1","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Assault","Pistol","Twin-linked"]},{"name":"Melee","range":"Melee","a":"5","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Sustained Hits 1","Twin-linked"]}]},{"id":"scorpion-chainsword","name":"Scorpion chainsword","type":"melee","profiles":[{"name":"Scorpion chainsword","range":"Melee","a":"4","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Sustained Hits 1"]}]},{"id":"scorpions-claw","name":"Scorpion's claw","type":"melee","profiles":[{"name":"Scorpion's claw","range":"Melee","a":"3","skill":"3+","s":"8","ap":"-2","d":"2","abilities":[]}]},{"id":"shuriken-pistol","name":"Shuriken pistol","type":"ranged","profiles":[{"name":"Shuriken pistol","range":"12\"","a":"1","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Assault","Pistol"]}]}],"abilities":[{"id":"aspect-shrine-token-aeldari","name":"Aspect Shrine Token","label":"Aspect Shrine Token","kind":"unit","wargear":"aspect-shrine-token","phases":[],"text":""},{"id":"infiltrators","name":"Infiltrators","label":"Infiltrators","kind":"core","wargear":null,"phases":[],"text":""},{"id":"mandiblasters-aeldari","name":"Mandiblasters","label":"Mandiblasters","kind":"unit","wargear":null,"phases":["charge","fight"],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 7\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Striking Scorpion Exarch","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Striking Scorpion","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"biting-blade":"Biting blade","chainsabres":"Chainsabres","scorpion-chainsword":"Scorpion chainsword","scorpions-claw":"Scorpion's claw","shuriken-pistol":"Shuriken pistol","aspect-shrine-token":"Aspect Shrine token"},"loadout":{"rows":[{"name":"Striking Scorpion Exarch","label":"Striking Scorpion Exarch","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["biting-blade",1],["shuriken-pistol",1]],[["chainsabres",1]],[["scorpion-chainsword",1],["scorpions-claw",1],["shuriken-pistol",1]]]}],"alternate":[],"template":[["scorpion-chainsword",1],["scorpions-claw",1],["shuriken-pistol",1]],"bare":0,"caps":[["biting-blade",1],["chainsabres",1],["scorpion-chainsword",1],["scorpions-claw",1],["shuriken-pistol",2]],"individual":false},{"name":"Striking Scorpion","label":"Striking Scorpion","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["scorpion-chainsword",1],["shuriken-pistol",1]]]}],"alternate":[],"template":[["scorpion-chainsword",1],["shuriken-pistol",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[{"picks":2,"repeats":true,"choices":[[],[["aspect-shrine-token",1]]]}],"unitCaps":[],"limits":[{"row":null,"points":[[5,1,null],[10,2,null]],"choices":[[["aspect-shrine-token",1]]]}],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[2]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[2]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[2]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[2]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[2]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[2]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]}],"attachChanges":[],"attach":null},{"id":"swooping-hawks","name":"Swooping Hawks","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Aeldari","Jump Pack","Fly","Grenades","Aspect Warriors","Swooping Hawks"],"factionKeywords":["Asuryani"],"owned":["Infantry","Aeldari","Jump Pack","Fly","Grenades","Aspect Warriors","Swooping Hawks","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,95,1,2],[6,10,190,1,2],[5,null,110,3,null],[6,10,205,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["aspect-shrine-token-aeldari","grenade-pack-flyover-aeldari","deep-strike","battle-focus-aeldari"],"profiles":[{"name":"Swooping Hawk Exarch","stats":{"M":"14\"","T":"3","SV":"4+","W":"2","LD":"6+","OC":"1","INV":"5+"},"notes":""},{"name":"Swooping Hawk","stats":{"M":"14\"","T":"3","SV":"4+","W":"1","LD":"6+","OC":"1","INV":"5+"},"notes":""}],"base":"32mm","weapons":[{"id":"close-combat-weapon","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"3+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"exarchs-lasblaster","name":"Exarch\u2019s lasblaster","type":"ranged","profiles":[{"name":"Exarch\u2019s lasblaster","range":"24\"","a":"4","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Assault","Lethal Hits"]}]},{"id":"hawks-talon","name":"Hawk\u2019s talon","type":"ranged","profiles":[{"name":"Hawk\u2019s talon","range":"24\"","a":"2","skill":"3+","s":"6","ap":"-2","d":"2","abilities":["Lethal Hits"]}]},{"id":"lasblaster","name":"Lasblaster","type":"ranged","profiles":[{"name":"Lasblaster","range":"24\"","a":"4","skill":"3+","s":"4","ap":"0","d":"1","abilities":["Assault","Lethal Hits"]}]},{"id":"power-sword-swooping-hawks","name":"Power sword","type":"melee","profiles":[{"name":"Power sword","range":"Melee","a":"5","skill":"3+","s":"4","ap":"-2","d":"1","abilities":[]}]},{"id":"scatter-laser-swooping-hawks","name":"Scatter laser","type":"ranged","profiles":[{"name":"Scatter laser","range":"36\"","a":"6","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Sustained Hits 1"]}]},{"id":"sunpistol","name":"Sunpistol","type":"ranged","profiles":[{"name":"Sunpistol","range":"12\"","a":"2","skill":"3+","s":"4","ap":"0","d":"1","abilities":["Assault","Lethal Hits","Pistol"]}]}],"abilities":[{"id":"aspect-shrine-token-aeldari","name":"Aspect Shrine Token","label":"Aspect Shrine Token","kind":"unit","wargear":"aspect-shrine-token","phases":[],"text":""},{"id":"grenade-pack-flyover-aeldari","name":"Grenade Pack Flyover","label":"Grenade Pack Flyover","kind":"unit","wargear":null,"phases":["command","movement"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Swooping Hawk Exarch","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Swooping Hawk","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon":"Close combat weapon","exarchs-lasblaster":"Exarch\u2019s lasblaster","hawks-talon":"Hawk\u2019s talon","lasblaster":"Lasblaster","power-sword-swooping-hawks":"Power sword","scatter-laser-swooping-hawks":"Scatter laser","sunpistol":"Sunpistol","aspect-shrine-token":"Aspect Shrine token"},"loadout":{"rows":[{"name":"Swooping Hawk Exarch","label":"Swooping Hawk Exarch","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1]]]},{"picks":1,"repeats":false,"choices":[[["exarchs-lasblaster",1]],[["hawks-talon",1]],[["power-sword-swooping-hawks",1],["sunpistol",1]],[["scatter-laser-swooping-hawks",1]]]}],"alternate":[],"template":[["close-combat-weapon",1],["hawks-talon",1]],"bare":0,"caps":[["close-combat-weapon",1],["exarchs-lasblaster",1],["hawks-talon",1],["power-sword-swooping-hawks",1],["scatter-laser-swooping-hawks",1],["sunpistol",1]],"individual":false},{"name":"Swooping Hawk","label":"Swooping Hawk","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1],["lasblaster",1]]]}],"alternate":[],"template":[["close-combat-weapon",1],["lasblaster",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[{"picks":2,"repeats":true,"choices":[[],[["aspect-shrine-token",1]]]}],"unitCaps":[],"limits":[{"row":null,"points":[[5,1,null],[10,2,null]],"choices":[[["aspect-shrine-token",1]]]}],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]}],"attachChanges":[],"attach":null},{"id":"vibro-cannon-platform","name":"Vibro Cannon Platform","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Aeldari","Support Weapon","Vibro Cannon Platform","Frame"],"factionKeywords":["Asuryani"],"owned":["Infantry","Aeldari","Support Weapon","Vibro Cannon Platform","Frame","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,60,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["sonic-destruction-aeldari","support-artillery-aeldari","support-weapon-aeldari"],"profiles":[{"name":"Vibro Cannon Platform","stats":{"M":"7\"","T":"6","SV":"4+","W":"5","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"close-combat-weapon","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"3+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"shuriken-catapult","name":"Shuriken catapult","type":"ranged","profiles":[{"name":"Shuriken catapult","range":"18\"","a":"2","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Assault"]}]},{"id":"vibro-cannon","name":"Vibro cannon","type":"ranged","profiles":[{"name":"Vibro cannon","range":"48\"","a":"D6","skill":"3+","s":"9","ap":"-1","d":"2","abilities":[]}]}],"abilities":[{"id":"sonic-destruction-aeldari","name":"Sonic Destruction","label":"Sonic Destruction","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"support-artillery-aeldari","name":"Support Artillery","label":"Support Artillery","kind":"unit","wargear":null,"phases":["command","movement"],"text":""},{"id":"support-weapon-aeldari","name":"Support Weapon","label":"Support Weapon","kind":"unit","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Vibro Cannon Platform","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon":"Close combat weapon","shuriken-catapult":"Shuriken catapult","vibro-cannon":"Vibro cannon"},"loadout":{"rows":[{"name":"Vibro Cannon Platform","label":"Vibro Cannon Platform","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1],["shuriken-catapult",1],["vibro-cannon",1]]]}],"alternate":[],"template":[["close-combat-weapon",1],["shuriken-catapult",1],["vibro-cannon",1]],"bare":0,"caps":[["close-combat-weapon",1],["shuriken-catapult",1],["vibro-cannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"vyper","name":"Vyper","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Aeldari","Fly","Vypers","Vyper"],"factionKeywords":["Asuryani"],"owned":["Vehicle","Aeldari","Fly","Vypers","Vyper","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,75,null,null],[2,null,140,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["harassment-fire-aeldari","deadly-demise","battle-focus-aeldari"],"profiles":[{"name":"Vyper","stats":{"M":"14\"","T":"6","SV":"3+","W":"6","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"105 x 70mm","weapons":[{"id":"bright-lance-vyper","name":"Bright lance","type":"ranged","profiles":[{"name":"Bright lance","range":"36\"","a":"1","skill":"3+","s":"12","ap":"-3","d":"D6+2","abilities":[]}]},{"id":"missile-launcher-vyper","name":"Missile launcher","type":"ranged","profiles":[{"name":"Sunburst","range":"48\"","a":"D6","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Blast"]},{"name":"Starshot","range":"48\"","a":"1","skill":"3+","s":"10","ap":"-2","d":"D6","abilities":[]}]},{"id":"scatter-laser-vyper","name":"Scatter laser","type":"ranged","profiles":[{"name":"Scatter laser","range":"36\"","a":"6","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Sustained Hits 2"]}]},{"id":"shuriken-cannon-vyper","name":"Shuriken cannon","type":"ranged","profiles":[{"name":"Shuriken cannon","range":"24\"","a":"3","skill":"3+","s":"6","ap":"-1","d":"2","abilities":["Lethal Hits"]}]},{"id":"starcannon-vyper","name":"Starcannon","type":"ranged","profiles":[{"name":"Starcannon","range":"36\"","a":"2","skill":"2+","s":"8","ap":"-3","d":"2","abilities":[]}]},{"id":"wraithbone-hull","name":"Wraithbone hull","type":"melee","profiles":[{"name":"Wraithbone hull","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"harassment-fire-aeldari","name":"Harassment Fire","label":"Harassment Fire","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 1","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Vypers","min":1,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"bright-lance-vyper":"Bright lance","missile-launcher-vyper":"Missile launcher","scatter-laser-vyper":"Scatter laser","shuriken-cannon-vyper":"Shuriken cannon","starcannon-vyper":"Starcannon","wraithbone-hull":"Wraithbone hull"},"loadout":{"rows":[{"name":"Vypers","label":"Vypers","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bright-lance-vyper",1]],[["scatter-laser-vyper",1]],[["starcannon-vyper",1]]]},{"picks":1,"repeats":false,"choices":[[["missile-launcher-vyper",1]],[["shuriken-cannon-vyper",1]]]},{"picks":1,"repeats":false,"choices":[[["wraithbone-hull",1]]]}],"alternate":[],"template":[["bright-lance-vyper",1],["shuriken-cannon-vyper",1],["wraithbone-hull",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1],[0]]}]],"unit":[]}}]},{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1],[0]]},{"mode":"regular","picks":[[0],[1],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"war-walkers","name":"War Walkers","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Aeldari","Walker","War Walkers"],"factionKeywords":["Asuryani"],"owned":["Vehicle","Aeldari","Walker","War Walkers","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,80,null,null],[2,null,160,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["crystalline-targeting-aeldari","scouts","battle-focus-aeldari"],"profiles":[{"name":"War Walkers","stats":{"M":"10\"","T":"7","SV":"3+","W":"6","LD":"7+","OC":"2","INV":"5+"},"notes":""}],"base":"60mm","weapons":[{"id":"bright-lance-war-walkers","name":"Bright lance","type":"ranged","profiles":[{"name":"Bright lance","range":"36\"","a":"1","skill":"3+","s":"12","ap":"-3","d":"D6+2","abilities":[]}]},{"id":"missile-launcher-war-walkers","name":"Missile launcher","type":"ranged","profiles":[{"name":"Sunburst","range":"48\"","a":"D6","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Blast"]},{"name":"Starshot","range":"48\"","a":"1","skill":"3+","s":"10","ap":"-2","d":"D6","abilities":[]}]},{"id":"scatter-laser-war-walkers","name":"Scatter laser","type":"ranged","profiles":[{"name":"Scatter laser","range":"36\"","a":"6","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Sustained Hits 1"]}]},{"id":"shuriken-cannon-war-walkers","name":"Shuriken cannon","type":"ranged","profiles":[{"name":"Shuriken cannon","range":"24\"","a":"3","skill":"3+","s":"6","ap":"-1","d":"2","abilities":["Lethal Hits"]}]},{"id":"starcannon-war-walkers","name":"Starcannon","type":"ranged","profiles":[{"name":"Starcannon","range":"36\"","a":"2","skill":"3+","s":"8","ap":"-3","d":"2","abilities":[]}]},{"id":"war-walker-feet","name":"War Walker feet","type":"melee","profiles":[{"name":"War Walker feet","range":"Melee","a":"3","skill":"3+","s":"5","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"crystalline-targeting-aeldari","name":"Crystalline Targeting","label":"Crystalline Targeting","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 9\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"War Walker","min":1,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"bright-lance-war-walkers":"Bright lance","missile-launcher-war-walkers":"Missile launcher","scatter-laser-war-walkers":"Scatter laser","shuriken-cannon-war-walkers":"Shuriken cannon","starcannon-war-walkers":"Starcannon","war-walker-feet":"War Walker feet"},"loadout":{"rows":[{"name":"War Walker","label":"War Walker","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["war-walker-feet",1]]]},{"picks":2,"repeats":true,"choices":[[["bright-lance-war-walkers",1]],[["missile-launcher-war-walkers",1]],[["scatter-laser-war-walkers",1]],[["shuriken-cannon-war-walkers",1]],[["starcannon-war-walkers",1]]]}],"alternate":[],"template":[["shuriken-cannon-war-walkers",2],["war-walker-feet",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[3,3]]}]],"unit":[]}}]},{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[3,3]]},{"mode":"regular","picks":[[0],[3,3]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"warlock","name":"Warlock","role":"character","attachmentRole":"support","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Aeldari","Psyker","Warlock"],"factionKeywords":["Asuryani"],"owned":["Infantry","Character","Aeldari","Psyker","Warlock","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,40,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["runes-of-fortune-aeldari","psychic-communion-warlock-aeldari","support","battle-focus-aeldari"],"profiles":[{"name":"Warlock","stats":{"M":"7\"","T":"3","SV":"6+","W":"2","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"32mm","weapons":[{"id":"destructor","name":"Destructor","type":"ranged","profiles":[{"name":"Destructor","range":"12\"","a":"D6","skill":"N/A","s":"5","ap":"-1","d":"1","abilities":["Psychic","Torrent"]}]},{"id":"shuriken-pistol","name":"Shuriken pistol","type":"ranged","profiles":[{"name":"Shuriken pistol","range":"12\"","a":"1","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Assault","Pistol"]}]},{"id":"singing-spear","name":"Singing Spear","type":"ranged","profiles":[{"name":"Ranged","range":"12\"","a":"1","skill":"3+","s":"9","ap":"0","d":"3","abilities":["Assault","Psychic"]},{"name":"Melee","range":"Melee","a":"2","skill":"3+","s":"3","ap":"0","d":"3","abilities":["Psychic"]}]},{"id":"witchblade","name":"Witchblade","type":"melee","profiles":[{"name":"Witchblade","range":"Melee","a":"2","skill":"3+","s":"3","ap":"0","d":"2","abilities":["Anti-Infantry 2+","Psychic"]}]}],"abilities":[{"id":"runes-of-fortune-aeldari","name":"Runes of Fortune (Psychic)","label":"Runes of Fortune (Psychic)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"psychic-communion-warlock-aeldari","name":"Psychic Communion","label":"Psychic Communion","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"support","name":"Support","label":"Support","kind":"core","wargear":null,"phases":[],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Warlock","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"destructor":"Destructor","shuriken-pistol":"Shuriken pistol","singing-spear":"Singing Spear","witchblade":"Witchblade"},"loadout":{"rows":[{"name":"Warlock","label":"Warlock","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["destructor",1],["shuriken-pistol",1]]]},{"picks":1,"repeats":false,"choices":[[["singing-spear",1]],[["witchblade",1]]]}],"alternate":[],"template":[["destructor",1],["shuriken-pistol",1],["witchblade",1]],"bare":0,"caps":[["destructor",1],["shuriken-pistol",1],["singing-spear",1],["witchblade",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["guardian-defenders","storm-guardians"],"groups":[]}},{"id":"warlock-conclave","name":"Warlock Conclave","role":"character","attachmentRole":"support","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Aeldari","Psyker","Warlocks","Warlock Conclave"],"factionKeywords":["Asuryani"],"owned":["Infantry","Aeldari","Psyker","Warlocks","Warlock Conclave","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[2,null,55,null,null],[3,4,110,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["protect-aeldari","psychic-communion-aeldari","support","battle-focus-aeldari"],"profiles":[{"name":"Warlock Conclave","stats":{"M":"7\"","T":"3","SV":"6+","W":"2","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"32mm","weapons":[{"id":"destructor","name":"Destructor","type":"ranged","profiles":[{"name":"Destructor","range":"12\"","a":"D6","skill":"N/A","s":"5","ap":"-1","d":"1","abilities":["Psychic","Torrent"]}]},{"id":"shuriken-pistol","name":"Shuriken pistol","type":"ranged","profiles":[{"name":"Shuriken pistol","range":"12\"","a":"1","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Assault","Pistol"]}]},{"id":"singing-spear","name":"Singing Spear","type":"ranged","profiles":[{"name":"Ranged","range":"12\"","a":"1","skill":"3+","s":"9","ap":"0","d":"3","abilities":["Assault","Psychic"]},{"name":"Melee","range":"Melee","a":"2","skill":"3+","s":"3","ap":"0","d":"3","abilities":["Psychic"]}]},{"id":"witchblade","name":"Witchblade","type":"melee","profiles":[{"name":"Witchblade","range":"Melee","a":"2","skill":"3+","s":"3","ap":"0","d":"2","abilities":["Anti-Infantry 2+","Psychic"]}]}],"abilities":[{"id":"protect-aeldari","name":"Protect (Psychic)","label":"Protect (Psychic)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"psychic-communion-aeldari","name":"Psychic Communion (Psychic)","label":"Psychic Communion (Psychic)","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"support","name":"Support","label":"Support","kind":"core","wargear":null,"phases":[],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Warlock","min":2,"max":4,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"destructor":"Destructor","shuriken-pistol":"Shuriken pistol","singing-spear":"Singing Spear","witchblade":"Witchblade"},"loadout":{"rows":[{"name":"Warlock","label":"Warlock","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["destructor",1],["shuriken-pistol",1]]]},{"picks":1,"repeats":false,"choices":[[["singing-spear",1]],[["witchblade",1]]]}],"alternate":[],"template":[["destructor",1],["shuriken-pistol",1],["witchblade",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]}]],"unit":[]}}]},{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[4],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["guardian-defenders","storm-guardians"],"groups":[]}},{"id":"warlock-skyrunners","name":"Warlock Skyrunners","role":"character","attachmentRole":"support","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Aeldari","Fly","Psyker","Warlocks","Warlock Skyrunner Conclave","Warlock Skyrunners"],"factionKeywords":["Asuryani"],"owned":["Mounted","Aeldari","Fly","Psyker","Warlocks","Warlock Skyrunner Conclave","Warlock Skyrunners","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,45,null,null],[2,null,90,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["psychic-communion-aeldari","runes-of-battle-aeldari","support","battle-focus-aeldari"],"profiles":[{"name":"Warlock Skyrunners","stats":{"M":"14\"","T":"4","SV":"6+","W":"3","LD":"6+","OC":"2","INV":"4+"},"notes":""}],"base":"Flying base (small)","weapons":[{"id":"destructor","name":"Destructor","type":"ranged","profiles":[{"name":"Destructor","range":"12\"","a":"D6","skill":"N/A","s":"5","ap":"-1","d":"1","abilities":["Psychic","Torrent"]}]},{"id":"shuriken-pistol","name":"Shuriken pistol","type":"ranged","profiles":[{"name":"Shuriken pistol","range":"12\"","a":"1","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Assault","Pistol"]}]},{"id":"singing-spear","name":"Singing Spear","type":"ranged","profiles":[{"name":"Ranged","range":"12\"","a":"1","skill":"3+","s":"9","ap":"0","d":"3","abilities":["Assault","Psychic"]},{"name":"Melee","range":"Melee","a":"2","skill":"3+","s":"3","ap":"0","d":"3","abilities":["Psychic"]}]},{"id":"twin-shuriken-catapult","name":"Twin shuriken catapult","type":"ranged","profiles":[{"name":"Twin shuriken catapult","range":"18\"","a":"2","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Assault","Twin-linked"]}]},{"id":"witchblade","name":"Witchblade","type":"melee","profiles":[{"name":"Witchblade","range":"Melee","a":"2","skill":"3+","s":"3","ap":"0","d":"2","abilities":["Anti-Infantry 2+","Psychic"]}]}],"abilities":[{"id":"psychic-communion-aeldari","name":"Psychic Communion (Psychic)","label":"Psychic Communion (Psychic)","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"runes-of-battle-aeldari","name":"Runes of Battle (Psychic)","label":"Runes of Battle (Psychic)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"support","name":"Support","label":"Support","kind":"core","wargear":null,"phases":[],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Warlock Skyrunner","min":1,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"destructor":"Destructor","shuriken-pistol":"Shuriken pistol","singing-spear":"Singing Spear","twin-shuriken-catapult":"Twin shuriken catapult","witchblade":"Witchblade"},"loadout":{"rows":[{"name":"Warlock Skyrunner","label":"Warlock Skyrunner","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["destructor",1],["shuriken-pistol",1],["twin-shuriken-catapult",1]]]},{"picks":1,"repeats":false,"choices":[[["singing-spear",1]],[["witchblade",1]]]}],"alternate":[],"template":[["destructor",1],["shuriken-pistol",1],["twin-shuriken-catapult",1],["witchblade",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}]],"unit":[]}}]},{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["windriders"],"groups":[]}},{"id":"warp-spiders","name":"Warp Spiders","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Aeldari","Jump Pack","Fly","Aspect Warriors","Warp Spiders"],"factionKeywords":["Asuryani"],"owned":["Infantry","Aeldari","Jump Pack","Fly","Aspect Warriors","Warp Spiders","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,105,1,2],[6,10,200,1,2],[5,null,125,3,null],[6,10,220,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["aspect-shrine-token-aeldari","flickerjump-aeldari","deep-strike","battle-focus-aeldari"],"profiles":[{"name":"Warp Spider Exarch","stats":{"M":"12\"","T":"3","SV":"3+","W":"2","LD":"6+","OC":"1","INV":"5+"},"notes":""},{"name":"Warp Spider","stats":{"M":"12\"","T":"3","SV":"3+","W":"1","LD":"6+","OC":"1","INV":"5+"},"notes":""}],"base":"28.5mm","weapons":[{"id":"close-combat-weapon","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"3+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"death-spinner","name":"Death spinner","type":"ranged","profiles":[{"name":"Death spinner","range":"12\"","a":"D6","skill":"N/A","s":"4","ap":"-1","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"death-weavers","name":"Death weavers","type":"ranged","profiles":[{"name":"Death weavers","range":"6\"","a":"D6","skill":"N/A","s":"4","ap":"-1","d":"1","abilities":["Ignores Cover","Torrent","Twin-linked"]}]},{"id":"exarchs-death-spinner","name":"Exarch\u2019s death spinner","type":"ranged","profiles":[{"name":"Exarch\u2019s death spinner","range":"12\"","a":"D6","skill":"N/A","s":"6","ap":"-2","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"powerblade-array","name":"Powerblade array","type":"melee","profiles":[{"name":"Powerblade array","range":"Melee","a":"10","skill":"3+","s":"4","ap":"-2","d":"1","abilities":["Lethal Hits","Twin-linked"]}]},{"id":"powerblades","name":"Powerblades","type":"melee","profiles":[{"name":"Powerblades","range":"Melee","a":"5","skill":"3+","s":"4","ap":"-2","d":"1","abilities":["Lethal Hits","Twin-linked"]}]},{"id":"spinneret-rifle","name":"Spinneret rifle","type":"ranged","profiles":[{"name":"Spinneret rifle","range":"18\"","a":"D6","skill":"N/A","s":"5","ap":"-1","d":"1","abilities":["Ignores Cover","Torrent"]}]}],"abilities":[{"id":"aspect-shrine-token-aeldari","name":"Aspect Shrine Token","label":"Aspect Shrine Token","kind":"unit","wargear":"aspect-shrine-token","phases":[],"text":""},{"id":"flickerjump-aeldari","name":"Flickerjump","label":"Flickerjump","kind":"unit","wargear":null,"phases":["movement","charge"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Warp Spider Exarch","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Warp Spider","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon":"Close combat weapon","death-spinner":"Death spinner","death-weavers":"Death weavers","exarchs-death-spinner":"Exarch\u2019s death spinner","powerblade-array":"Powerblade array","powerblades":"Powerblades","spinneret-rifle":"Spinneret rifle","aspect-shrine-token":"Aspect Shrine token"},"loadout":{"rows":[{"name":"Warp Spider Exarch","label":"Warp Spider Exarch","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1],["death-weavers",1],["powerblades",1]],[["close-combat-weapon",1],["death-weavers",1],["spinneret-rifle",1]],[["close-combat-weapon",1],["exarchs-death-spinner",1]],[["close-combat-weapon",1],["powerblade-array",1]]]}],"alternate":[],"template":[["close-combat-weapon",1],["exarchs-death-spinner",1]],"bare":0,"caps":[["close-combat-weapon",1],["death-weavers",1],["exarchs-death-spinner",1],["powerblade-array",1],["powerblades",1],["spinneret-rifle",1]],"individual":false},{"name":"Warp Spider","label":"Warp Spider","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1],["death-spinner",1]]]}],"alternate":[],"template":[["close-combat-weapon",1],["death-spinner",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[{"picks":2,"repeats":true,"choices":[[],[["aspect-shrine-token",1]]]}],"unitCaps":[],"limits":[{"row":null,"points":[[5,1,null],[10,2,null]],"choices":[[["aspect-shrine-token",1]]]}],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[2]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[2]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[2]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[2]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[2]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[2]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0,0]]}}]}],"attachChanges":[],"attach":null},{"id":"wave-serpent","name":"Wave Serpent","role":"dedicated-transport","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Aeldari","Transport","Dedicated Transport","Fly","Wave Serpent","Frame"],"factionKeywords":["Asuryani"],"owned":["Vehicle","Aeldari","Transport","Dedicated Transport","Fly","Wave Serpent","Frame","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,115,1,3],[1,null,125,4,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","wave-serpent-shield-aeldari","damaged","battle-focus-aeldari"],"profiles":[{"name":"Wave Serpent","stats":{"M":"14\"","T":"9","SV":"3+","W":"13","LD":"7+","OC":"2","INV":"5+"},"notes":""}],"base":"Flying base (large)","weapons":[{"id":"shuriken-cannon-wave-serpent","name":"Shuriken cannon","type":"ranged","profiles":[{"name":"Shuriken cannon","range":"24\"","a":"3","skill":"3+","s":"6","ap":"-1","d":"2","abilities":["Lethal Hits"]}]},{"id":"twin-bright-lance","name":"Twin bright lance","type":"ranged","profiles":[{"name":"Twin bright lance","range":"36\"","a":"1","skill":"3+","s":"12","ap":"-3","d":"D6+2","abilities":["Twin-linked"]}]},{"id":"twin-missile-launcher","name":"Twin missile launcher","type":"ranged","profiles":[{"name":"Sunburst","range":"48\"","a":"D6","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Blast","Twin-linked"]},{"name":"Starshot","range":"48\"","a":"1","skill":"3+","s":"10","ap":"-2","d":"D6","abilities":["Twin-linked"]}]},{"id":"twin-scatter-laser","name":"Twin scatter laser","type":"ranged","profiles":[{"name":"Twin scatter laser","range":"36\"","a":"6","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Sustained Hits 1","Twin-linked"]}]},{"id":"twin-shuriken-cannon","name":"Twin shuriken cannon","type":"ranged","profiles":[{"name":"Twin shuriken cannon","range":"24\"","a":"3","skill":"3+","s":"6","ap":"-1","d":"2","abilities":["Lethal Hits","Twin-linked"]}]},{"id":"twin-shuriken-catapult","name":"Twin shuriken catapult","type":"ranged","profiles":[{"name":"Twin shuriken catapult","range":"18\"","a":"2","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Assault","Twin-linked"]}]},{"id":"twin-starcannon","name":"Twin starcannon","type":"ranged","profiles":[{"name":"Twin starcannon","range":"36\"","a":"2","skill":"3+","s":"8","ap":"-3","d":"2","abilities":["Twin-linked"]}]},{"id":"wraithbone-hull","name":"Wraithbone hull","type":"melee","profiles":[{"name":"Wraithbone hull","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"wave-serpent-shield-aeldari","name":"Wave Serpent Shield","label":"Wave Serpent Shield","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":{"capacity":12,"excluded":["Jump Pack"]},"rows":[{"name":"Wave Serpent","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"shuriken-cannon-wave-serpent":"Shuriken cannon","twin-bright-lance":"Twin bright lance","twin-missile-launcher":"Twin missile launcher","twin-scatter-laser":"Twin scatter laser","twin-shuriken-cannon":"Twin shuriken cannon","twin-shuriken-catapult":"Twin shuriken catapult","twin-starcannon":"Twin starcannon","wraithbone-hull":"Wraithbone hull"},"loadout":{"rows":[{"name":"Wave Serpent","label":"Wave Serpent","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["shuriken-cannon-wave-serpent",1]],[["twin-shuriken-catapult",1]]]},{"picks":1,"repeats":false,"choices":[[["twin-bright-lance",1]],[["twin-missile-launcher",1]],[["twin-scatter-laser",1]],[["twin-shuriken-cannon",1]],[["twin-starcannon",1]]]},{"picks":1,"repeats":false,"choices":[[["wraithbone-hull",1]]]}],"alternate":[],"template":[["twin-shuriken-cannon",1],["twin-shuriken-catapult",1],["wraithbone-hull",1]],"bare":0,"caps":[["shuriken-cannon-wave-serpent",1],["twin-bright-lance",1],["twin-missile-launcher",1],["twin-scatter-laser",1],["twin-shuriken-cannon",1],["twin-shuriken-catapult",1],["twin-starcannon",1],["wraithbone-hull",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[3],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"windriders","name":"Windriders","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Aeldari","Fly","Windriders"],"factionKeywords":["Asuryani"],"owned":["Mounted","Aeldari","Fly","Windriders","Asuryani"],"detachmentKeywords":[["Battleline","windrider-host"]],"choiceKeywords":[],"characterBase":false,"points":[[3,null,80,null,null],[4,6,170,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["swift-demise-aeldari","battle-focus-aeldari"],"profiles":[{"name":"Windriders","stats":{"M":"14\"","T":"4","SV":"4+","W":"2","LD":"7+","OC":"2","INV":"6+"},"notes":""}],"base":"Flying base (small)","weapons":[{"id":"close-combat-weapon-windriders","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"3","skill":"3+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"scatter-laser-windriders","name":"Scatter laser","type":"ranged","profiles":[{"name":"Scatter laser","range":"36\"","a":"6","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Sustained Hits 1"]}]},{"id":"shuriken-cannon-windriders","name":"Shuriken cannon","type":"ranged","profiles":[{"name":"Shuriken cannon","range":"24\"","a":"3","skill":"3+","s":"6","ap":"-1","d":"2","abilities":["Lethal Hits"]}]},{"id":"twin-shuriken-catapult","name":"Twin shuriken catapult","type":"ranged","profiles":[{"name":"Twin shuriken catapult","range":"18\"","a":"2","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Assault","Twin-linked"]}]}],"abilities":[{"id":"swift-demise-aeldari","name":"Swift Demise","label":"Swift Demise","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Windrider","min":3,"max":6,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon-windriders":"Close combat weapon","scatter-laser-windriders":"Scatter laser","shuriken-cannon-windriders":"Shuriken cannon","twin-shuriken-catapult":"Twin shuriken catapult"},"loadout":{"rows":[{"name":"Windrider","label":"Windrider","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-windriders",1]]]},{"picks":1,"repeats":false,"choices":[[["scatter-laser-windriders",1]],[["shuriken-cannon-windriders",1]],[["twin-shuriken-catapult",1]]]}],"alternate":[],"template":[["close-combat-weapon-windriders",1],["twin-shuriken-catapult",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[2]]},{"mode":"regular","picks":[[0],[2]]},{"mode":"regular","picks":[[0],[2]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[4],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[2]]},{"mode":"regular","picks":[[0],[2]]},{"mode":"regular","picks":[[0],[2]]},{"mode":"regular","picks":[[0],[2]]}]],"unit":[]}}]},{"models":5,"splits":[{"rows":[5],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[2]]},{"mode":"regular","picks":[[0],[2]]},{"mode":"regular","picks":[[0],[2]]},{"mode":"regular","picks":[[0],[2]]},{"mode":"regular","picks":[[0],[2]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[6],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[2]]},{"mode":"regular","picks":[[0],[2]]},{"mode":"regular","picks":[[0],[2]]},{"mode":"regular","picks":[[0],[2]]},{"mode":"regular","picks":[[0],[2]]},{"mode":"regular","picks":[[0],[2]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"wraithblades","name":"Wraithblades","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Aeldari","Wraith Construct","Wraithblades"],"factionKeywords":["Asuryani"],"owned":["Infantry","Aeldari","Wraith Construct","Wraithblades","Asuryani"],"detachmentKeywords":[["Battleline","spirit-conclave"]],"choiceKeywords":[],"characterBase":false,"points":[[5,null,140,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["forceshield-aeldari","malevolent-souls-aeldari","psychic-guidance-aeldari"],"profiles":[{"name":"Wraithblades","stats":{"M":"6\"","T":"6","SV":"2+","W":"3","LD":"8+","OC":"1","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"ghostaxe","name":"Ghostaxe","type":"melee","profiles":[{"name":"Ghostaxe","range":"Melee","a":"3","skill":"4+","s":"7","ap":"-2","d":"2","abilities":[]}]},{"id":"ghostswords","name":"Ghostswords","type":"melee","profiles":[{"name":"Ghostswords","range":"Melee","a":"5","skill":"4+","s":"5","ap":"-2","d":"2","abilities":[]}]}],"abilities":[{"id":"forceshield-aeldari","name":"Forceshield","label":"Forceshield","kind":"unit","wargear":"forceshield","phases":[],"text":""},{"id":"malevolent-souls-aeldari","name":"Malevolent Souls","label":"Malevolent Souls","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"psychic-guidance-aeldari","name":"Psychic Guidance","label":"Psychic Guidance","kind":"unit","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Wraithblade","min":5,"max":5,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"ghostaxe":"Ghostaxe","ghostswords":"Ghostswords","forceshield":"Forceshield"},"loadout":{"rows":[{"name":"Wraithblade","label":"Wraithblade","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["forceshield",1],["ghostaxe",1]],[["ghostswords",1]]]}],"alternate":[],"template":[["ghostswords",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[{"row":"Wraithblade","choices":[{"items":[["ghostaxe",1]],"substitute":false}]},{"row":"Wraithblade","choices":[{"items":[["ghostswords",1]],"substitute":false}]}]},"sizes":[{"models":5,"splits":[{"rows":[5],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"wraithguard","name":"Wraithguard","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Aeldari","Wraith Construct","Wraithguard"],"factionKeywords":["Asuryani"],"owned":["Infantry","Aeldari","Wraith Construct","Wraithguard","Asuryani"],"detachmentKeywords":[["Battleline","spirit-conclave"]],"choiceKeywords":[],"characterBase":false,"points":[[5,null,145,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["war-construct-aeldari","psychic-guidance-aeldari"],"profiles":[{"name":"Wraithguard","stats":{"M":"6\"","T":"6","SV":"2+","W":"3","LD":"8+","OC":"1","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"close-combat-weapon-wraithguard","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"3","skill":"4+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"d-scythe","name":"D-scythe","type":"ranged","profiles":[{"name":"D-scythe","range":"12\"","a":"D6","skill":"N/A","s":"7","ap":"-3","d":"1","abilities":["Torrent"]}]},{"id":"wraithcannon-wraithguard","name":"Wraithcannon","type":"ranged","profiles":[{"name":"Wraithcannon","range":"18\"","a":"1","skill":"4+","s":"14","ap":"-4","d":"D6+1","abilities":[]}]}],"abilities":[{"id":"war-construct-aeldari","name":"War Construct","label":"War Construct","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"psychic-guidance-aeldari","name":"Psychic Guidance","label":"Psychic Guidance","kind":"unit","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Wraithguard","min":5,"max":5,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon-wraithguard":"Close combat weapon","d-scythe":"D-scythe","wraithcannon-wraithguard":"Wraithcannon"},"loadout":{"rows":[{"name":"Wraithguard","label":"Wraithguard","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-wraithguard",1]]]},{"picks":1,"repeats":false,"choices":[[["d-scythe",1]],[["wraithcannon-wraithguard",1]]]}],"alternate":[],"template":[["close-combat-weapon-wraithguard",1],["wraithcannon-wraithguard",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[{"row":"Wraithguard","choices":[{"items":[["d-scythe",1]],"substitute":false}]},{"row":"Wraithguard","choices":[{"items":[["wraithcannon-wraithguard",1]],"substitute":false}]}]},"sizes":[{"models":5,"splits":[{"rows":[5],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"wraithknight","name":"Wraithknight","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Titanic","Towering","Aeldari","Walker","Wraith Construct","Wraithknight"],"factionKeywords":["Asuryani"],"owned":["Monster","Titanic","Towering","Aeldari","Walker","Wraith Construct","Wraithknight","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,385,1,1],[1,null,405,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[["heavy-wraithcannon",10]],"abilityIds":["deadly-demise","point-blank-devastation-aeldari","scattershield-aeldari","titanic-strides-aeldari","damaged","damaged-objective-control","battle-focus-aeldari"],"profiles":[{"name":"Wraithknight","stats":{"M":"12\"","T":"12","SV":"2+","W":"18","LD":"6+","OC":"10","INV":"-"},"notes":""}],"base":"120 x 92mm","weapons":[{"id":"heavy-wraithcannon","name":"Heavy wraithcannon","type":"ranged","profiles":[{"name":"Heavy wraithcannon","range":"36\"","a":"D3","skill":"3+","s":"20","ap":"-4","d":"2D6","abilities":["Devastating Wounds"]}]},{"id":"scatter-laser-wraithknight","name":"Scatter laser","type":"ranged","profiles":[{"name":"Scatter laser","range":"36\"","a":"6","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Sustained Hits 1"]}]},{"id":"shuriken-cannon-wraithknight","name":"Shuriken cannon","type":"ranged","profiles":[{"name":"Shuriken cannon","range":"24\"","a":"3","skill":"3+","s":"6","ap":"-1","d":"2","abilities":["Lethal Hits"]}]},{"id":"starcannon-wraithknight","name":"Starcannon","type":"ranged","profiles":[{"name":"Starcannon","range":"36\"","a":"2","skill":"3+","s":"8","ap":"-3","d":"2","abilities":[]}]},{"id":"suncannon","name":"Suncannon","type":"ranged","profiles":[{"name":"Suncannon","range":"48\"","a":"D6+4","skill":"3+","s":"10","ap":"-3","d":"3","abilities":["Blast"]}]},{"id":"titanic-feet","name":"Titanic feet","type":"melee","profiles":[{"name":"Titanic feet","range":"Melee","a":"5","skill":"3+","s":"8","ap":"-1","d":"2","abilities":[]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"point-blank-devastation-aeldari","name":"Point\u2010blank Devastation","label":"Point\u2010blank Devastation","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"scattershield-aeldari","name":"Scattershield","label":"Scattershield","kind":"unit","wargear":"scattershield","phases":[],"text":""},{"id":"titanic-strides-aeldari","name":"Titanic Strides","label":"Titanic Strides","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-6 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Wraithknight","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"heavy-wraithcannon":"Heavy wraithcannon","scatter-laser-wraithknight":"Scatter laser","shuriken-cannon-wraithknight":"Shuriken cannon","starcannon-wraithknight":"Starcannon","suncannon":"Suncannon","titanic-feet":"Titanic feet","scattershield":"Scattershield"},"loadout":{"rows":[{"name":"Wraithknight","label":"Wraithknight","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["heavy-wraithcannon",1],["scattershield",1]],[["heavy-wraithcannon",1],["suncannon",1]],[["heavy-wraithcannon",2]],[["scattershield",1],["suncannon",1]]]},{"picks":1,"repeats":false,"choices":[[["titanic-feet",1]]]},{"picks":2,"repeats":true,"choices":[[],[["scatter-laser-wraithknight",1]],[["shuriken-cannon-wraithknight",1]],[["starcannon-wraithknight",1]]]}],"alternate":[],"template":[["scattershield",1],["suncannon",1],["titanic-feet",1]],"bare":0,"caps":[["heavy-wraithcannon",2],["scattershield",1],["suncannon",1],["titanic-feet",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[3],[0],[0,0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"wraithknight-with-ghostglaive","name":"Wraithknight with Ghostglaive","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Titanic","Towering","Aeldari","Walker","Wraith Construct","Wraithknight with Ghostglaive"],"factionKeywords":["Asuryani"],"owned":["Monster","Titanic","Towering","Aeldari","Walker","Wraith Construct","Wraithknight with Ghostglaive","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,380,1,1],[1,null,400,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["titanic-agility-aeldari","deadly-demise","damaged","scattershield-aeldari","damaged-objective-control","battle-focus-aeldari"],"profiles":[{"name":"Wraithknight with Ghostglaive","stats":{"M":"12\"","T":"12","SV":"2+","W":"18","LD":"6+","OC":"10","INV":"-"},"notes":""}],"base":"120 x 92mm","weapons":[{"id":"heavy-wraithcannon","name":"Heavy wraithcannon","type":"ranged","profiles":[{"name":"Heavy wraithcannon","range":"36\"","a":"D3","skill":"3+","s":"20","ap":"-4","d":"2D6","abilities":["Devastating Wounds"]}]},{"id":"scatter-laser-wraithknight-with-ghostglaive","name":"Scatter laser","type":"ranged","profiles":[{"name":"Scatter laser","range":"36\"","a":"6","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Sustained Hits 1"]}]},{"id":"shuriken-cannon-wraithknight-with-ghostglaive","name":"Shuriken cannon","type":"ranged","profiles":[{"name":"Shuriken cannon","range":"24\"","a":"3","skill":"3+","s":"6","ap":"-1","d":"2","abilities":["Lethal Hits"]}]},{"id":"starcannon-wraithknight-with-ghostglaive","name":"Starcannon","type":"ranged","profiles":[{"name":"Starcannon","range":"36\"","a":"2","skill":"3+","s":"8","ap":"-3","d":"2","abilities":[]}]},{"id":"titanic-ghostglaive","name":"Titanic ghostglaive","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"15","skill":"3+","s":"8","ap":"-2","d":"2","abilities":[]},{"name":"Strike","range":"Melee","a":"5","skill":"3+","s":"16","ap":"-3","d":"6","abilities":[]}]}],"abilities":[{"id":"titanic-agility-aeldari","name":"Titanic Agility","label":"Titanic Agility","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-6 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"scattershield-aeldari","name":"Scattershield","label":"Scattershield","kind":"unit","wargear":"scattershield","phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"battle-focus-aeldari","name":"Battle Focus","label":"Battle Focus","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Wraithknight with Ghostglaive","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"heavy-wraithcannon":"Heavy wraithcannon","scatter-laser-wraithknight-with-ghostglaive":"Scatter laser","shuriken-cannon-wraithknight-with-ghostglaive":"Shuriken cannon","starcannon-wraithknight-with-ghostglaive":"Starcannon","titanic-ghostglaive":"Titanic ghostglaive","scattershield":"Scattershield"},"loadout":{"rows":[{"name":"Wraithknight with Ghostglaive","label":"Wraithknight with Ghostglaive","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["heavy-wraithcannon",1]],[["scattershield",1]]]},{"picks":1,"repeats":false,"choices":[[["titanic-ghostglaive",1]]]},{"picks":2,"repeats":true,"choices":[[],[["scatter-laser-wraithknight-with-ghostglaive",1]],[["shuriken-cannon-wraithknight-with-ghostglaive",1]],[["starcannon-wraithknight-with-ghostglaive",1]]]}],"alternate":[],"template":[["scattershield",1],["titanic-ghostglaive",1]],"bare":0,"caps":[["heavy-wraithcannon",1],["scattershield",1],["titanic-ghostglaive",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0],[0,0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"wraithlord","name":"Wraithlord","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Aeldari","Walker","Wraith Construct","Wraithlord"],"factionKeywords":["Asuryani"],"owned":["Monster","Aeldari","Walker","Wraith Construct","Wraithlord","Asuryani"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,125,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","fated-hero-aeldari","psychic-guidance-wraithlord-aeldari"],"profiles":[{"name":"Wraithlord","stats":{"M":"8\"","T":"10","SV":"2+","W":"10","LD":"8+","OC":"3","INV":"-"},"notes":""}],"base":"60mm","weapons":[{"id":"bright-lance","name":"Bright lance","type":"ranged","profiles":[{"name":"Bright lance","range":"36\"","a":"1","skill":"4+","s":"12","ap":"-3","d":"D6+2","abilities":[]}]},{"id":"flamer","name":"Flamer","type":"ranged","profiles":[{"name":"Flamer","range":"12\"","a":"D6","skill":"N/A","s":"4","ap":"0","d":"1","abilities":["Assault","Ignores Cover","Torrent"]}]},{"id":"ghostglaive","name":"Ghostglaive","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"8","skill":"4+","s":"7","ap":"-2","d":"2","abilities":[]},{"name":"Strike","range":"Melee","a":"4","skill":"4+","s":"10","ap":"-3","d":"D6+1","abilities":[]}]},{"id":"missile-launcher","name":"Missile launcher","type":"ranged","profiles":[{"name":"Sunburst","range":"48\"","a":"D6","skill":"4+","s":"4","ap":"-1","d":"1","abilities":["Blast"]},{"name":"Starshot","range":"48\"","a":"1","skill":"4+","s":"10","ap":"-2","d":"D6","abilities":[]}]},{"id":"scatter-laser","name":"Scatter laser","type":"ranged","profiles":[{"name":"Scatter laser","range":"36\"","a":"6","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Sustained Hits 1"]}]},{"id":"shuriken-cannon","name":"Shuriken cannon","type":"ranged","profiles":[{"name":"Shuriken cannon","range":"24\"","a":"3","skill":"4+","s":"6","ap":"-1","d":"2","abilities":["Lethal Hits"]}]},{"id":"shuriken-catapult-wraithlord","name":"Shuriken catapult","type":"ranged","profiles":[{"name":"Shuriken catapult","range":"18\"","a":"2","skill":"4+","s":"4","ap":"-1","d":"1","abilities":["Assault"]}]},{"id":"starcannon","name":"Starcannon","type":"ranged","profiles":[{"name":"Starcannon","range":"36\"","a":"2","skill":"4+","s":"8","ap":"-3","d":"2","abilities":[]}]},{"id":"wraithbone-fists","name":"Wraithbone fists","type":"melee","profiles":[{"name":"Wraithbone fists","range":"Melee","a":"4","skill":"4+","s":"7","ap":"-2","d":"2","abilities":[]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 1","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"fated-hero-aeldari","name":"Fated Hero","label":"Fated Hero","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"psychic-guidance-wraithlord-aeldari","name":"Psychic Guidance","label":"Psychic Guidance","kind":"unit","wargear":null,"phases":["command","shooting","fight"],"text":""}],"transport":null,"rows":[{"name":"Wraithlord","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"bright-lance":"Bright lance","flamer":"Flamer","ghostglaive":"Ghostglaive","missile-launcher":"Missile launcher","scatter-laser":"Scatter laser","shuriken-cannon":"Shuriken cannon","shuriken-catapult-wraithlord":"Shuriken catapult","starcannon":"Starcannon","wraithbone-fists":"Wraithbone fists"},"loadout":{"rows":[{"name":"Wraithlord","label":"Wraithlord","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["ghostglaive",1]]]},{"picks":1,"repeats":false,"choices":[[["wraithbone-fists",1]]]},{"picks":2,"repeats":true,"choices":[[],[["bright-lance",1]],[["missile-launcher",1]],[["scatter-laser",1]],[["shuriken-cannon",1]],[["starcannon",1]]]},{"picks":2,"repeats":true,"choices":[[["flamer",1]],[["shuriken-catapult-wraithlord",1]]]}],"alternate":[],"template":[["shuriken-catapult-wraithlord",2],["wraithbone-fists",1]],"bare":0,"caps":[["ghostglaive",1],["wraithbone-fists",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0,0],[1,1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null}],"detachments":[{"id":"armoured-warhost","name":"Armoured Warhost","dp":1,"forceDispositions":["Reconnaissance"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"skilled-crews-aeldari","name":"Skilled Crews","text":"","phases":["shooting"]}],"enhancements":[{"id":"spirit-stone-of-raelyth-armoured-warhost-aeldari","name":"Spirit Stone of Raelyth","cost":20,"detachmentId":"armoured-warhost","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Aeldari","Psyker"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"guiding-presence-armoured-warhost-aeldari","name":"Guiding Presence","cost":25,"detachmentId":"armoured-warhost","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Aeldari","Psyker"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"layered-wards-armoured-warhost-aeldari","name":"LAYERED WARDS","cp":1,"type":"strategic-ploy","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Aeldari","Vehicle"],"text":""},{"id":"soulsight-armoured-warhost-aeldari","name":"SOULSIGHT","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Aeldari","Vehicle"],"text":""},{"id":"vectored-engines-armoured-warhost-aeldari","name":"VECTORED ENGINES","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Aeldari","Vehicle"],"text":""}]},{"id":"aspect-host","name":"Aspect Host","dp":3,"forceDispositions":["Priority Assets","Reconnaissance"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"path-of-the-warrior-aeldari","name":"Path of the Warrior","text":"","phases":["shooting","fight"]}],"enhancements":[{"id":"aspect-of-murder-aspect-host-aeldari","name":"Aspect of Murder","cost":15,"detachmentId":"aspect-host","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Autarch"],["Autarch Wayleaper"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"mantle-of-wisdom-aspect-host-aeldari","name":"Mantle of Wisdom","cost":20,"detachmentId":"aspect-host","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Autarch Wayleaper"],["Autarch"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"shimmerstone-aspect-host-aeldari","name":"Shimmerstone","cost":10,"detachmentId":"aspect-host","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Autarch Wayleaper"],["Autarch"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"strategic-savant-aspect-host-aeldari","name":"Strategic Savant","cost":10,"detachmentId":"aspect-host","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Autarch Wayleaper"],["Autarch"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"warrior-focus-aspect-host-aeldari","name":"WARRIOR FOCUS","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"to-their-final-breath-aspect-host-aeldari","name":"TO THEIR FINAL BREATH","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"skyborne-sanctuary-aspect-host-aeldari","name":"SKYBORNE SANCTUARY","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"doom-inescapable-aspect-host-aeldari","name":"DOOM INESCAPABLE","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Avatar of Khaine"],"text":""},{"id":"preternatural-precision-aspect-host-aeldari","name":"PRETERNATURAL PRECISION","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"khaines-vengeance-aspect-host-aeldari","name":"KHAINE\u2019S VENGEANCE","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"corsair-coterie","name":"Corsair Coterie","dp":2,"forceDispositions":["Priority Assets"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"relentless-raiders-aeldari","name":"Relentless Raiders","text":"","phases":["charge"]},{"id":"veterans-of-the-void-aeldari","name":"Veterans of the Void","text":"","phases":[]}],"enhancements":[{"id":"infamy-aura-corsair-coterie-aeldari","name":"Infamy (Aura)","cost":25,"detachmentId":"corsair-coterie","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":true,"epicHero":true,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Anhrathe"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"webway-pathstone-corsair-coterie-aeldari","name":"Webway Pathstone","cost":25,"detachmentId":"corsair-coterie","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":true,"epicHero":true,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Anhrathe"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"archraider-corsair-coterie-aeldari","name":"Archraider","cost":35,"detachmentId":"corsair-coterie","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":true,"epicHero":true,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Anhrathe","Character"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"voidstone-corsair-coterie-aeldari","name":"Voidstone","cost":15,"detachmentId":"corsair-coterie","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":true,"epicHero":true,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Anhrathe","Infantry"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"pirates-due-corsair-coterie-aeldari","name":"PIRATES\u2019 DUE","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Aeldari"],"text":""},{"id":"lethal-ruse-corsair-coterie-aeldari","name":"LETHAL RUSE","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Aeldari"],"text":""},{"id":"outcast-ambush-corsair-coterie-aeldari","name":"OUTCAST AMBUSH","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"into-the-breach-corsair-coterie-aeldari","name":"INTO THE BREACH","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Anhrathe"],"text":""},{"id":"cloak-and-shadow-corsair-coterie-aeldari","name":"CLOAK AND SHADOW","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Aeldari","Infantry"],"text":""},{"id":"vengeful-sorrow-corsair-coterie-aeldari","name":"VENGEFUL SORROW","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Aeldari","Infantry"],"text":""}]},{"id":"devoted-of-ynnead","name":"Devoted of Ynnead","dp":2,"forceDispositions":["Priority Assets"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":["the-yncarne","yvraine"],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"strength-from-death-aeldari","name":"Strength from Death","text":"","phases":["movement","shooting","fight"]}],"enhancements":[{"id":"gaze-of-ynnead-devoted-of-ynnead-aeldari","name":"Gaze of Ynnead","cost":15,"detachmentId":"devoted-of-ynnead","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Farseer"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"storm-of-whispers-devoted-of-ynnead-aeldari","name":"Storm of Whispers","cost":10,"detachmentId":"devoted-of-ynnead","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Warlock"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"borrowed-vigour-devoted-of-ynnead-aeldari","name":"Borrowed Vigour","cost":10,"detachmentId":"devoted-of-ynnead","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Archon"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"morbid-might-devoted-of-ynnead-aeldari","name":"Morbid Might","cost":15,"detachmentId":"devoted-of-ynnead","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Succubus"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"pall-of-dread-devoted-of-ynnead-aeldari","name":"PALL OF DREAD","cp":1,"type":"strategic-ploy","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"macabre-resilience-devoted-of-ynnead-aeldari","name":"MACABRE RESILIENCE","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Ynnari"],"text":""},{"id":"emissaries-of-ynnead-devoted-of-ynnead-aeldari","name":"EMISSARIES OF YNNEAD","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"parting-the-veil-devoted-of-ynnead-aeldari","name":"PARTING THE VEIL","cp":2,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Ynnari"],"text":""},{"id":"soulsight-devoted-of-ynnead-aeldari","name":"SOULSIGHT","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Ynnari"],"text":""},{"id":"death-answers-death-devoted-of-ynnead-aeldari","name":"DEATH ANSWERS DEATH","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Ynnari"],"text":""}]},{"id":"eldritch-raiders","name":"Eldritch Raiders","dp":2,"forceDispositions":["Purge the Foe"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"yriels-own-aeldari","name":"Yriel\u2019s Own","text":"","phases":["charge"]},{"id":"veterans-of-the-void-eldritch-raiders-aeldari","name":"Veterans of the Void","text":"","phases":[]}],"enhancements":[{"id":"pirate-prince-eldritch-raiders-aeldari","name":"Pirate Prince","cost":15,"detachmentId":"eldritch-raiders","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":true,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Prince Yriel"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"alacritous-assault-eldritch-raiders-aeldari","name":"Alacritous Assault","cost":20,"detachmentId":"eldritch-raiders","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":true,"epicHero":true,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Anhrathe"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"exotic-munitions-eldritch-raiders-aeldari","name":"Exotic Munitions","cost":15,"detachmentId":"eldritch-raiders","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":true,"epicHero":true,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Anhrathe"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"adrenal-infusions-eldritch-raiders-aeldari","name":"Adrenal Infusions","cost":20,"detachmentId":"eldritch-raiders","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":true,"epicHero":true,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Anhrathe","Infantry"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"raiders-spoils-eldritch-raiders-aeldari","name":"RAIDER\u2019S SPOILS","cp":1,"type":"strategic-ploy","phases":["command"],"turn":"either","timing":"once-per-phase","targetKeywords":["Anhrathe"],"text":""},{"id":"ruthless-killers-eldritch-raiders-aeldari","name":"RUTHLESS KILLERS","cp":1,"type":"strategic-ploy","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Corsair Voidscarred"],"text":""},{"id":"yriels-example-eldritch-raiders-aeldari","name":"YRIEL\u2019S EXAMPLE","cp":1,"type":"epic-deed","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Aeldari","Infantry"],"text":""},{"id":"no-prey-too-big-eldritch-raiders-aeldari","name":"NO PREY TOO BIG","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"impeding-fire-eldritch-raiders-aeldari","name":"IMPEDING FIRE","cp":1,"type":"wargear","phases":["charge"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"withdraw-and-reinforce-eldritch-raiders-aeldari","name":"WITHDRAW AND REINFORCE","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Anhrathe"],"text":""}]},{"id":"fateful-performance","name":"Fateful Performance","dp":1,"forceDispositions":["Disruption"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"acrobatic-onslaught-aeldari","name":"Acrobatic Onslaught","text":"","phases":["charge"]}],"enhancements":[{"id":"a-foot-in-the-future-fateful-performance-aeldari","name":"A Foot in the Future","cost":15,"detachmentId":"fateful-performance","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["troupe-master",["Harlequins"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"mistweave-fateful-performance-aeldari","name":"Mistweave","cost":20,"detachmentId":"fateful-performance","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["shadowseer",["Harlequins"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"exit-the-stage-fateful-performance-aeldari","name":"Exit the Stage","cp":1,"type":null,"phases":["fight"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Harlequins"],"text":""},{"id":"deceptive-feint-fateful-performance-aeldari","name":"Deceptive Feint","cp":1,"type":null,"phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Harlequins","Infantry"],"text":""},{"id":"heroes-fall-fateful-performance-aeldari","name":"Heroes\u2019 Fall","cp":1,"type":null,"phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Harlequins"],"text":""}]},{"id":"ghosts-of-the-webway","name":"Ghosts of the Webway","dp":2,"forceDispositions":["Disruption"],"tags":[],"restrictions":null,"grantedWarlords":["death-jester","shadowseer","troupe-master"],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[{"keywords":["Death Jester"],"max":3},{"keywords":["Shadowseer"],"max":3},{"keywords":["Troupe Master"],"max":3}],"rules":[{"id":"acrobatic-onslaught-ghosts-of-the-webway-aeldari","name":"Acrobatic Onslaught","text":"","phases":[]}],"enhancements":[{"id":"cegorachs-coil-ghosts-of-the-webway-aeldari","name":"Cegorach\u2019s Coil","cost":25,"detachmentId":"ghosts-of-the-webway","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Troupe Master"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"mask-of-secrets-ghosts-of-the-webway-aeldari","name":"Mask of Secrets","cost":15,"detachmentId":"ghosts-of-the-webway","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Harlequins"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"murders-jest-ghosts-of-the-webway-aeldari","name":"Murder\u2019s Jest","cost":20,"detachmentId":"ghosts-of-the-webway","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Death Jester"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"mistweave-ghosts-of-the-webway-aeldari","name":"Mistweave","cost":15,"detachmentId":"ghosts-of-the-webway","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Shadowseer"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"staged-death-ghosts-of-the-webway-aeldari","name":"STAGED DEATH","cp":1,"type":"strategic-ploy","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Character","Harlequins"],"text":""},{"id":"heroes-fall-ghosts-of-the-webway-aeldari","name":"HEROES\u2019 FALL","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Harlequins"],"text":""},{"id":"mocking-flight-ghosts-of-the-webway-aeldari","name":"MOCKING FLIGHT","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Harlequins"],"text":""},{"id":"tricksters-retort-ghosts-of-the-webway-aeldari","name":"TRICKSTERS\u2019 RETORT","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Troupe"],"text":""},{"id":"bloody-dance-ghosts-of-the-webway-aeldari","name":"BLOODY DANCE","cp":1,"type":"strategic-ploy","phases":["charge"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Harlequins"],"text":""},{"id":"exit-the-stage-ghosts-of-the-webway-aeldari","name":"EXIT THE STAGE","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Harlequins"],"text":""}]},{"id":"guardian-battlehost","name":"Guardian Battlehost","dp":2,"forceDispositions":["Take and Hold"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"defend-at-all-costs-aeldari","name":"Defend At All Costs","text":"","phases":["shooting","fight"]}],"enhancements":[{"id":"craftworlds-champion-guardian-battlehost-aeldari","name":"Craftworld\u2019s Champion","cost":25,"detachmentId":"guardian-battlehost","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Asuryani"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"ethereal-pathway-guardian-battlehost-aeldari","name":"Ethereal Pathway","cost":30,"detachmentId":"guardian-battlehost","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Asuryani"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"protector-of-the-paths-guardian-battlehost-aeldari","name":"Protector of the Paths","cost":20,"detachmentId":"guardian-battlehost","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Asuryani"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"breath-of-vaul-guardian-battlehost-aeldari","name":"Breath of Vaul","cost":10,"detachmentId":"guardian-battlehost","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Asuryani"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"warding-salvoes-guardian-battlehost-aeldari","name":"WARDING SALVOES","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"shield-nodes-guardian-battlehost-aeldari","name":"SHIELD NODES","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"vauls-vengeance-guardian-battlehost-aeldari","name":"VAUL\u2019S VENGEANCE","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["War Walkers"],"text":""},{"id":"time-to-strike-guardian-battlehost-aeldari","name":"TIME TO STRIKE","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Storm Guardians"],"text":""},{"id":"blades-of-asuryan-guardian-battlehost-aeldari","name":"BLADES OF ASURYAN","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"cost-of-victory-guardian-battlehost-aeldari","name":"COST OF VICTORY","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Guardians"],"text":""}]},{"id":"path-of-the-outcast","name":"Path of the Outcast","dp":1,"forceDispositions":["Reconnaissance"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"far-reaching-doom-aeldari","name":"Far-reaching Doom","text":"","phases":[]}],"enhancements":[{"id":"camouflaged-snipers-upgrade-path-of-the-outcast-aeldari","name":"Camouflaged Snipers (Upgrade)","cost":10,"detachmentId":"path-of-the-outcast","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["rangers",["Asuryani"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"assassins-eye-upgrade-path-of-the-outcast-aeldari","name":"Assassins' Eye (Upgrade)","cost":15,"detachmentId":"path-of-the-outcast","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["rangers",["Asuryani"]],["shroud-runners",["Asuryani"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"eldritch-suppression-path-of-the-outcast-aeldari","name":"Eldritch Suppression","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"casting-back-the-veil-path-of-the-outcast-aeldari","name":"Casting Back the Veil","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"nomads-of-the-hidden-way-path-of-the-outcast-aeldari","name":"Nomads of the Hidden Way","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"seer-council","name":"Seer Council","dp":2,"forceDispositions":["Priority Assets"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"strands-of-fate-aeldari","name":"Strands of Fate","text":"","phases":["command"]}],"enhancements":[{"id":"lucid-eye-seer-council-aeldari","name":"Lucid Eye","cost":30,"detachmentId":"seer-council","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Asuryani","Psyker"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"runes-of-warding-seer-council-aeldari","name":"Runes of Warding","cost":25,"detachmentId":"seer-council","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Asuryani","Psyker"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"stone-of-eldritch-fury-seer-council-aeldari","name":"Stone of Eldritch Fury","cost":15,"detachmentId":"seer-council","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Asuryani","Psyker"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"torc-of-morai-heg-seer-council-aeldari","name":"Torc of Morai-Heg","cost":20,"detachmentId":"seer-council","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Asuryani","Psyker"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"presentiment-of-dread-seer-council-aeldari","name":"PRESENTIMENT OF DREAD","cp":1,"type":"strategic-ploy","phases":["command"],"turn":"either","timing":"once-per-phase","targetKeywords":["Asuryani","Psyker"],"text":""},{"id":"forewarned-seer-council-aeldari","name":"FOREWARNED","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Asuryani","Infantry"],"text":""},{"id":"unshrouded-truth-seer-council-aeldari","name":"UNSHROUDED TRUTH","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Asuryani","Infantry"],"text":""},{"id":"fate-inescapable-seer-council-aeldari","name":"FATE INESCAPABLE","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Asuryani","Infantry"],"text":""},{"id":"ishas-fury-seer-council-aeldari","name":"ISHA\u2019S FURY","cp":1,"type":"epic-deed","phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Asuryani","Psyker"],"text":""},{"id":"psychic-shield-seer-council-aeldari","name":"PSYCHIC SHIELD","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Asuryani","Infantry"],"text":""}]},{"id":"serpents-brood","name":"Serpent\u2019s Brood","dp":2,"forceDispositions":["Purge the Foe"],"tags":[],"restrictions":null,"grantedWarlords":["death-jester","shadowseer","troupe-master"],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[{"keywords":["Death Jester"],"max":3},{"keywords":["Shadowseer"],"max":3},{"keywords":["Troupe Master"],"max":3}],"rules":[{"id":"boons-of-the-brood-aeldari","name":"Boons of the Brood","text":"","phases":["movement","shooting","fight"]}],"enhancements":[{"id":"key-of-ghosts-serpents-brood-aeldari","name":"Key of Ghosts","cost":20,"detachmentId":"serpents-brood","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Harlequins"]],"datasheetGroups":[],"excluded":["Solitaire"],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"weavers-wail-serpents-brood-aeldari","name":"Weavers' Wail","cost":20,"detachmentId":"serpents-brood","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Troupe Master"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"fanged-leer-serpents-brood-aeldari","name":"Fanged Leer","cost":10,"detachmentId":"serpents-brood","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Death Jester"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"shedskin-raiment-serpents-brood-aeldari","name":"Shedskin Raiment","cost":25,"detachmentId":"serpents-brood","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Shadowseer"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"fangs-of-the-brood-serpents-brood-aeldari","name":"FANGS OF THE BROOD","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Troupe"],"text":""},{"id":"venomous-wrath-serpents-brood-aeldari","name":"VENOMOUS WRATH","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Harlequins","Vehicle"],"text":""},{"id":"striking-stride-serpents-brood-aeldari","name":"STRIKING STRIDE","cp":1,"type":"strategic-ploy","phases":["charge"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Harlequins"],"text":""},{"id":"weavers-coils-serpents-brood-aeldari","name":"WEAVER\u2019S COILS","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Harlequins","Mounted"],"text":""},{"id":"weaving-stride-serpents-brood-aeldari","name":"WEAVING STRIDE","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Harlequins","Infantry"],"text":""},{"id":"skyward-lunge-serpents-brood-aeldari","name":"SKYWARD LUNGE","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Harlequins"],"text":""}]},{"id":"spirit-conclave","name":"Spirit Conclave","dp":2,"forceDispositions":["Take and Hold"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"shepherds-of-the-dead-aeldari","name":"Shepherds of the Dead","text":"","phases":["shooting","fight"]}],"enhancements":[{"id":"light-of-clarity-spirit-conclave-aeldari","name":"Light of Clarity","cost":30,"detachmentId":"spirit-conclave","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Spiritseer"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"stave-of-kurnous-spirit-conclave-aeldari","name":"Stave of Kurnous","cost":15,"detachmentId":"spirit-conclave","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Spiritseer"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"rune-of-mists-spirit-conclave-aeldari","name":"Rune of Mists","cost":10,"detachmentId":"spirit-conclave","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Spiritseer"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"higher-duty-spirit-conclave-aeldari","name":"Higher Duty","cost":25,"detachmentId":"spirit-conclave","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Spiritseer"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"seers-eye-spirit-conclave-aeldari","name":"SEER\u2019S EYE","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"wraithbone-armour-spirit-conclave-aeldari","name":"WRAITHBONE ARMOUR","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Wraith Construct"],"text":""},{"id":"blades-from-beyond-spirit-conclave-aeldari","name":"BLADES FROM BEYOND","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"soul-bridge-spirit-conclave-aeldari","name":"SOUL BRIDGE","cp":1,"type":"strategic-ploy","phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"spirit-token-spirit-conclave-aeldari","name":"SPIRIT TOKEN","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"crushing-strides-spirit-conclave-aeldari","name":"CRUSHING STRIDES","cp":1,"type":"battle-tactic","phases":["charge"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"twilight-flickers","name":"Twilight Flickers","dp":1,"forceDispositions":["Take and Hold"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"dance-of-distortion-aeldari","name":"Dance of Distortion","text":"","phases":[]}],"enhancements":[{"id":"shadowfall-masks-upgrade-twilight-flickers-aeldari","name":"Shadowfall Masks (Upgrade)","cost":15,"detachmentId":"twilight-flickers","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["troupe",["Harlequins"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"prelude-performer-twilight-flickers-aeldari","name":"Prelude Performer","cost":20,"detachmentId":"twilight-flickers","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Harlequins"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"phantasmal-mirage-twilight-flickers-aeldari","name":"Phantasmal Mirage","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Harlequins","Vehicle"],"text":""},{"id":"presaged-rehearsal-twilight-flickers-aeldari","name":"Presaged Rehearsal","cp":1,"type":null,"phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Troupe"],"text":""},{"id":"captivating-performance-twilight-flickers-aeldari","name":"Captivating Performance","cp":1,"type":null,"phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Troupe"],"text":""}]},{"id":"warhost","name":"Warhost","dp":2,"forceDispositions":["Reconnaissance"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"martial-grace-aeldari","name":"Martial Grace","text":"","phases":["command","movement"]}],"enhancements":[{"id":"phoenix-gem-warhost-aeldari","name":"Phoenix Gem","cost":35,"detachmentId":"warhost","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Asuryani"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"timeless-strategist-warhost-aeldari","name":"Timeless Strategist","cost":15,"detachmentId":"warhost","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Asuryani"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"gift-of-foresight-warhost-aeldari","name":"Gift of Foresight","cost":15,"detachmentId":"warhost","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Asuryani"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"psychic-destroyer-warhost-aeldari","name":"Psychic Destroyer","cost":30,"detachmentId":"warhost","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Asuryani","Psyker"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"lightning-fast-reactions-warhost-aeldari","name":"LIGHTNING-FAST REACTIONS","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Asuryani"],"text":""},{"id":"skyborne-sanctuary-warhost-aeldari","name":"SKYBORNE SANCTUARY","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"feigned-retreat-warhost-aeldari","name":"FEIGNED RETREAT","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Asuryani"],"text":""},{"id":"blitzing-firepower-warhost-aeldari","name":"BLITZING FIREPOWER","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Asuryani"],"text":""},{"id":"fire-and-fade-warhost-aeldari","name":"FIRE AND FADE","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Asuryani"],"text":""},{"id":"webway-tunnel-warhost-aeldari","name":"WEBWAY TUNNEL","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Asuryani","Infantry"],"text":""}]},{"id":"windrider-host","name":"Windrider Host","dp":2,"forceDispositions":["Disruption"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"ride-the-wind-aeldari","name":"Ride the Wind","text":"","phases":["command","movement"]}],"enhancements":[{"id":"firstdrawn-blade-windrider-host-aeldari","name":"Firstdrawn Blade","cost":10,"detachmentId":"windrider-host","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Asuryani","Mounted"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"mirage-field-windrider-host-aeldari","name":"Mirage Field","cost":25,"detachmentId":"windrider-host","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Asuryani","Mounted"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"seersight-strike-windrider-host-aeldari","name":"Seersight Strike","cost":15,"detachmentId":"windrider-host","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Asuryani","Mounted","Psyker"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"echoes-of-ulthanesh-windrider-host-aeldari","name":"Echoes of Ulthanesh","cost":20,"detachmentId":"windrider-host","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Asuryani","Mounted"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"death-from-on-high-windrider-host-aeldari","name":"DEATH FROM ON HIGH","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"overflight-windrider-host-aeldari","name":"OVERFLIGHT","cp":1,"type":"strategic-ploy","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Asuryani","Mounted"],"text":""},{"id":"wind-of-blades-windrider-host-aeldari","name":"WIND OF BLADES","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"daring-riders-windrider-host-aeldari","name":"DARING RIDERS","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"focused-firepower-windrider-host-aeldari","name":"FOCUSED FIREPOWER","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"spiralling-evasion-windrider-host-aeldari","name":"SPIRALLING EVASION","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]}]});
+// Generated by tools/build-data.mjs from @alpaca-software/40kdc-data@1.5.5. Do not edit by hand.
+// Compact tuples:
+//   points:           [models, modelsMax|null, cost, firstCopy|null, lastCopy|null]
+//   detachmentPoints: [detachmentId, models, modelsMax|null, cost, firstCopy|null, lastCopy|null]
+//   wargearCosts:     [itemId, cost per copy]
+//   loadout items:    [itemId, count]; limit points: [fromModels, maxChoices, maxPerChoice|null]; caps: [itemId, max]
+//   sizes[].splits[]: rows = models per loadout row; loadout.rows[r][m] = { mode, picks: [slot][pick] = choice index }
+
+FACTION_LIBRARY.register({
+  id: "aeldari",
+  name: "Aeldari",
+  parentId: null,
+  keywords: ["Aeldari", "Asuryani"],
+  alliance: "Xenos",
+  armyRules: [
+    {
+      id: "battle-focus-aeldari",
+      name: "Battle Focus",
+      sections: [],
+      phases: [],
+      text: "At the start of the battle round, if your Army Faction is AELDARI, you gain 2/4/6 Battle Focus tokens (Incursion/Strike Force/Onslaught).\nIf your Army Faction is AELDARI:\n  - You can perform these actions when their triggers are met. A unit may perform at most one action per phase; unless stated otherwise, a given action may be triggered once per phase:\n    - Swift as the Wind: when a friendly unit is selected to make a Normal, Advance or Fall Back move, spend 1 Battle Focus token, add 2\" to this unit's Move characteristic, until the end of the phase (may be triggered more than once per phase if a different unit performs it each time).\n    - Flitting Shadows: when a friendly unit is selected to make a Normal, Advance or Fall Back move or when a friendly unit is set up or after a friendly unit selects targets for its charge but before it makes a Charge move, spend 1 Battle Focus token, your opponent cannot target this unit with Overwatch, until the end of the turn.\n    - Star Engines: when a friendly unit is selected to make an Advance move (only usable by one VEHICLE unit), spend 1 Battle Focus token, ranged weapons equipped by models in this unit gain [ASSAULT], until the end of the turn.\n    - Sudden Strike: each time a friendly unit ends a Charge move, spend 1 Battle Focus token, add 3\" to this unit's Pile-in and Consolidation moves, until the end of the turn.\n    - Opportunity Seized: each time an enemy unit Falls Back (only usable by one unit (excluding TITANIC units), the selected unit was engaged with that unit at the start of the phase), spend 1 Battle Focus token, this unit can make a Normal move of up to D6+1\".\n    - Fade Back: after an enemy unit shoots (only usable by one unit (excluding TITANIC units), during the Shooting phase and in your opponent's turn and the selected unit was hit by an attack from the triggering unit during that shooting sequence), spend 1 Battle Focus token, this unit can make a Normal move of up to D6+1\".\n  - At the end of the battle round, spend all your Battle Focus tokens.",
+      generated: true,
+      quality: null
+    },
+    {
+      id: "disparate-paths-aeldari",
+      name: "Disparate Paths",
+      sections: [],
+      phases: [],
+      text: "Unless this unit has the ASURYANI keyword, your army can include HARLEQUINS units.\nYou cannot select Harlequins as your Army Faction.\nYou cannot select Ynnari as your Army Faction.",
+      generated: true,
+      quality: null
+    }
+  ],
+  keywordLimits: [
+    { keywords: ["Death Jester"], max: 1, mode: "units", exempt: [] },
+    { keywords: ["Epic Hero", "The Visarch"], max: 0, mode: "units", exempt: ["Ynnari"] },
+    { keywords: ["Epic Hero", "The Yncarne"], max: 0, mode: "units", exempt: ["Ynnari"] },
+    { keywords: ["Epic Hero", "Yvraine"], max: 0, mode: "units", exempt: ["Ynnari"] },
+    { keywords: ["Shadowseer"], max: 1, mode: "units", exempt: [] },
+    { keywords: ["Troupe Master"], max: 1, mode: "units", exempt: [] }
+  ],
+  choiceGroups: [],
+  units: [
+    {
+      id: "asurmen",
+      name: "Asurmen",
+      aliases: [],
+      bsdata: ["828d-840a-9a67-9074"],
+      itemRefs: {},
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Aeldari", "Grenades", "Aspect Warrior", "Phoenix Lord", "Asurmen"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Infantry", "Character", "Epic Hero", "Aeldari", "Grenades", "Aspect Warrior", "Phoenix Lord", "Asurmen", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 135, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["hand-of-asuryan-aeldari", "leader", "tactical-acumen-aeldari", "battle-focus-aeldari"],
+      profiles: [{ name: "Asurmen", stats: { M: "7\"", T: "3", SV: "2+", W: "5", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "bloody-twins",
+          name: "Bloody Twins",
+          type: "ranged",
+          profiles: [
+            { name: "Bloody Twins", range: "24\"", a: "6", skill: "2+", s: "5", ap: "-1", d: "2", abilities: ["Assault", "Pistol"] }
+          ]
+        },
+        {
+          id: "sword-of-asur",
+          name: "Sword of Asur",
+          type: "melee",
+          profiles: [
+            { name: "Sword of Asur", range: "Melee", a: "6", skill: "2+", s: "6", ap: "-3", d: "3", abilities: ["Devastating Wounds"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "hand-of-asuryan-aeldari",
+          name: "Hand of Asuryan",
+          label: "Hand of Asuryan",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "When this unit is selected to shoot, you can use this ability, once per battle per unit, until the end of the phase:\n  - Set the Damage characteristic of ranged bloody twins weapons equipped by this model to 3.\n  - Bloody Twins weapons equipped by this model gain [ANTI-INFANTRY 5+] and [DEVASTATING WOUNDS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "tactical-acumen-aeldari",
+          name: "Tactical Acumen",
+          label: "Tactical Acumen",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "shooting", "charge"],
+          text: "After this unit resolves its attacks, you can use this ability, while this model is leading a unit, during your Shooting phase, until the end of the turn:\n  - This unit can make a Normal move of up to 6\".\n  - The triggering unit cannot declare a charge.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Asurmen",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "bloody-twins": "Bloody Twins", "sword-of-asur": "Sword of Asur" },
+      loadout: {
+        rows: [
+          {
+            name: "Asurmen",
+            label: "Asurmen",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["bloody-twins", 1], ["sword-of-asur", 1]]] }],
+            alternate: [],
+            template: [["bloody-twins", 1], ["sword-of-asur", 1]],
+            bare: 0,
+            caps: [["bloody-twins", 1], ["sword-of-asur", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["dire-avengers"], groups: [] }
+    },
+    {
+      id: "autarch",
+      name: "Autarch",
+      aliases: [],
+      bsdata: ["df57-7a59-75eb-ce63"],
+      itemRefs: {
+        "c7e4-a053-858-d09d": "banshee-blade",
+        "eb07-6a39-316f-5d2b": "banshee-blade",
+        "60e9-311d-901d-d5c9": "death-spinner",
+        "d98a-89b4-448f-7008": "death-spinner",
+        "fd0e-9e5b-16de-b990": "death-spinner",
+        "5436-59f0-b6be-d105": "dragon-fusion-gun",
+        "938c-c100-9371-dced": "dragon-fusion-gun",
+        "137b-741-a9f7-89b4": "dragon-fusion-pistol",
+        "37e4-bf88-7f76-2710": "dragon-fusion-pistol",
+        "5f2-fb85-4d47-c0df": "reaper-launcher",
+        "8137-6ea8-acec-70cf": "reaper-launcher",
+        "b534-3dde-6974-87a5": "scorpion-chainsword-autarch",
+        "d375-c25d-432e-f5de": "shuriken-pistol-autarch",
+        "6326-e0ab-5426-6e5a": "star-glaive",
+        "9a6f-24c0-34ee-abd": "star-glaive"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Aeldari", "Grenades", "Autarch"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Infantry", "Character", "Aeldari", "Grenades", "Autarch", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 70, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["aspect-training-aeldari", "leader", "path-of-command-aeldari", "superlative-strategist-aeldari", "battle-focus-aeldari"],
+      profiles: [{ name: "Autarch", stats: { M: "7\"", T: "3", SV: "3+", W: "4", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "banshee-blade",
+          name: "Banshee blade",
+          type: "melee",
+          profiles: [
+            { name: "Banshee blade", range: "Melee", a: "5", skill: "2+", s: "4", ap: "-2", d: "2", abilities: ["Anti-Infantry 3+"] }
+          ]
+        },
+        {
+          id: "death-spinner",
+          name: "Death spinner",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Death spinner",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "4",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "dragon-fusion-gun",
+          name: "Dragon fusion gun",
+          type: "ranged",
+          profiles: [
+            { name: "Dragon fusion gun", range: "12\"", a: "1", skill: "2+", s: "9", ap: "-4", d: "D6", abilities: ["Assault", "Melta 3"] }
+          ]
+        },
+        {
+          id: "dragon-fusion-pistol",
+          name: "Dragon fusion pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Dragon fusion pistol",
+              range: "6\"",
+              a: "1",
+              skill: "2+",
+              s: "9",
+              ap: "-4",
+              d: "D6",
+              abilities: ["Assault", "Melta 3", "Pistol"]
+            }
+          ]
+        },
+        {
+          id: "reaper-launcher",
+          name: "Reaper launcher",
+          type: "ranged",
+          profiles: [
+            { name: "Starshot", range: "48\"", a: "1", skill: "3+", s: "10", ap: "-2", d: "3", abilities: ["Heavy", "Ignores Cover"] },
+            { name: "Starswarm", range: "48\"", a: "2", skill: "3+", s: "4", ap: "-2", d: "1", abilities: ["Heavy", "Ignores Cover"] }
+          ]
+        },
+        {
+          id: "scorpion-chainsword-autarch",
+          name: "Scorpion chainsword",
+          type: "melee",
+          profiles: [
+            { name: "Scorpion chainsword", range: "Melee", a: "7", skill: "2+", s: "4", ap: "-1", d: "1", abilities: ["Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "shuriken-pistol-autarch",
+          name: "Shuriken pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Shuriken pistol", range: "12\"", a: "1", skill: "2+", s: "4", ap: "-1", d: "1", abilities: ["Assault", "Pistol"] }
+          ]
+        },
+        {
+          id: "star-glaive",
+          name: "Star glaive",
+          type: "melee",
+          profiles: [{ name: "Star glaive", range: "Melee", a: "4", skill: "2+", s: "6", ap: "-3", d: "3", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "aspect-training-aeldari",
+          name: "Aspect Training",
+          label: "Aspect Training",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "While this model is leading a HOWLING BANSHEES unit:\n  - This unit gains the Fights First ability.\n  - While this model is leading a STRIKING SCORPIONS unit, this unit gains the Infiltrators ability.\n  - While this model is leading a STRIKING SCORPIONS unit, this unit gains the Scouts 7\" ability.\n  - While this model is leading a STRIKING SCORPIONS unit, this unit gains the Stealth ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "path-of-command-aeldari",
+          name: "Path of Command",
+          label: "Path of Command",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "Each time you target this unit with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "superlative-strategist-aeldari",
+          name: "Superlative Strategist",
+          label: "Superlative Strategist",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is leading a unit:\n  - You can re-roll the Advance roll.\n  - While this unit is performing an Agile Manoeuvre, you can re-roll the Agile Manoeuvre roll.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Autarch",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "banshee-blade": "Banshee blade",
+        "death-spinner": "Death spinner",
+        "dragon-fusion-gun": "Dragon fusion gun",
+        "dragon-fusion-pistol": "Dragon fusion pistol",
+        "reaper-launcher": "Reaper launcher",
+        "scorpion-chainsword-autarch": "Scorpion chainsword",
+        "shuriken-pistol-autarch": "Shuriken pistol",
+        "star-glaive": "Star glaive"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Autarch",
+            label: "Autarch",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["banshee-blade", 1]], [["scorpion-chainsword-autarch", 1]], [["star-glaive", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["death-spinner", 1]],
+                  [["dragon-fusion-gun", 1]],
+                  [["dragon-fusion-pistol", 1]],
+                  [["reaper-launcher", 1]],
+                  [["shuriken-pistol-autarch", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["shuriken-pistol-autarch", 1], ["star-glaive", 1]],
+            bare: 0,
+            caps: [
+              ["banshee-blade", 1],
+              ["death-spinner", 1],
+              ["dragon-fusion-gun", 1],
+              ["dragon-fusion-pistol", 1],
+              ["reaper-launcher", 1],
+              ["scorpion-chainsword-autarch", 1],
+              ["shuriken-pistol-autarch", 1],
+              ["star-glaive", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[2], [4]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: [
+          "dark-reapers",
+          "dire-avengers",
+          "fire-dragons",
+          "guardian-defenders",
+          "howling-banshees",
+          "storm-guardians",
+          "striking-scorpions"
+        ],
+        groups: []
+      }
+    },
+    {
+      id: "autarch-wayleaper",
+      name: "Autarch Wayleaper",
+      aliases: [],
+      bsdata: ["497a-263e-966a-5a15"],
+      itemRefs: {
+        "c7e4-a053-858-d09d": "banshee-blade",
+        "eb07-6a39-316f-5d2b": "banshee-blade",
+        "60e9-311d-901d-d5c9": "death-spinner",
+        "d98a-89b4-448f-7008": "death-spinner",
+        "fd0e-9e5b-16de-b990": "death-spinner",
+        "5436-59f0-b6be-d105": "dragon-fusion-gun",
+        "938c-c100-9371-dced": "dragon-fusion-gun",
+        "137b-741-a9f7-89b4": "dragon-fusion-pistol",
+        "37e4-bf88-7f76-2710": "dragon-fusion-pistol",
+        "5f2-fb85-4d47-c0df": "reaper-launcher",
+        "8137-6ea8-acec-70cf": "reaper-launcher",
+        "3430-30eb-6ee6-2cf1": "scorpion-chainsword-autarch-wayleaper",
+        "5656-926a-5282-4036": "shuriken-pistol-autarch-wayleaper",
+        "6326-e0ab-5426-6e5a": "star-glaive",
+        "9a6f-24c0-34ee-abd": "star-glaive"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Aeldari", "Jump Pack", "Fly", "Grenades", "Autarch Wayleaper"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Infantry", "Character", "Aeldari", "Jump Pack", "Fly", "Grenades", "Autarch Wayleaper", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 70, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["indomitable-strength-of-will-aeldari", "leader", "deep-strike", "path-of-command-aeldari", "battle-focus-aeldari"],
+      profiles: [{ name: "Autarch Wayleaper", stats: { M: "14\"", T: "3", SV: "3+", W: "4", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "banshee-blade",
+          name: "Banshee blade",
+          type: "melee",
+          profiles: [
+            { name: "Banshee blade", range: "Melee", a: "5", skill: "2+", s: "4", ap: "-2", d: "2", abilities: ["Anti-Infantry 3+"] }
+          ]
+        },
+        {
+          id: "death-spinner",
+          name: "Death spinner",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Death spinner",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "4",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "dragon-fusion-gun",
+          name: "Dragon fusion gun",
+          type: "ranged",
+          profiles: [
+            { name: "Dragon fusion gun", range: "12\"", a: "1", skill: "2+", s: "9", ap: "-4", d: "D6", abilities: ["Assault", "Melta 3"] }
+          ]
+        },
+        {
+          id: "dragon-fusion-pistol",
+          name: "Dragon fusion pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Dragon fusion pistol",
+              range: "6\"",
+              a: "1",
+              skill: "2+",
+              s: "9",
+              ap: "-4",
+              d: "D6",
+              abilities: ["Assault", "Melta 3", "Pistol"]
+            }
+          ]
+        },
+        {
+          id: "reaper-launcher",
+          name: "Reaper launcher",
+          type: "ranged",
+          profiles: [
+            { name: "Starshot", range: "48\"", a: "1", skill: "3+", s: "10", ap: "-2", d: "3", abilities: ["Heavy", "Ignores Cover"] },
+            { name: "Starswarm", range: "48\"", a: "2", skill: "3+", s: "4", ap: "-2", d: "1", abilities: ["Heavy", "Ignores Cover"] }
+          ]
+        },
+        {
+          id: "scorpion-chainsword-autarch-wayleaper",
+          name: "Scorpion chainsword",
+          type: "melee",
+          profiles: [
+            { name: "Scorpion chainsword", range: "Melee", a: "7", skill: "2+", s: "4", ap: "-1", d: "1", abilities: ["Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "shuriken-pistol-autarch-wayleaper",
+          name: "Shuriken pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Shuriken pistol", range: "12\"", a: "1", skill: "2+", s: "4", ap: "-1", d: "1", abilities: ["Assault", "Pistol"] }
+          ]
+        },
+        {
+          id: "star-glaive",
+          name: "Star glaive",
+          type: "melee",
+          profiles: [{ name: "Star glaive", range: "Melee", a: "4", skill: "2+", s: "6", ap: "-3", d: "3", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "indomitable-strength-of-will-aeldari",
+          name: "Indomitable Strength of Will",
+          label: "Indomitable Strength of Will",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Each time battle focus pool is spent, while this model is leading a unit:\n  - Roll one D6: on a 3+, you gain 1 Battle Focus token.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "path-of-command-aeldari",
+          name: "Path of Command",
+          label: "Path of Command",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "Each time you target this unit with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Autarch Wayleaper",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "banshee-blade": "Banshee blade",
+        "death-spinner": "Death spinner",
+        "dragon-fusion-gun": "Dragon fusion gun",
+        "dragon-fusion-pistol": "Dragon fusion pistol",
+        "reaper-launcher": "Reaper launcher",
+        "scorpion-chainsword-autarch-wayleaper": "Scorpion chainsword",
+        "shuriken-pistol-autarch-wayleaper": "Shuriken pistol",
+        "star-glaive": "Star glaive"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Autarch Wayleaper",
+            label: "Autarch Wayleaper",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["banshee-blade", 1]], [["scorpion-chainsword-autarch-wayleaper", 1]], [["star-glaive", 1]]]
+              },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["death-spinner", 1]],
+                  [["dragon-fusion-gun", 1]],
+                  [["dragon-fusion-pistol", 1]],
+                  [["reaper-launcher", 1]],
+                  [["shuriken-pistol-autarch-wayleaper", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["shuriken-pistol-autarch-wayleaper", 1], ["star-glaive", 1]],
+            bare: 0,
+            caps: [
+              ["banshee-blade", 1],
+              ["death-spinner", 1],
+              ["dragon-fusion-gun", 1],
+              ["dragon-fusion-pistol", 1],
+              ["reaper-launcher", 1],
+              ["scorpion-chainsword-autarch-wayleaper", 1],
+              ["shuriken-pistol-autarch-wayleaper", 1],
+              ["star-glaive", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[2], [4]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["swooping-hawks", "warp-spiders"], groups: [] }
+    },
+    {
+      id: "avatar-of-khaine",
+      name: "Avatar of Khaine",
+      aliases: [],
+      bsdata: ["554c-8b4f-1059-28a7"],
+      itemRefs: { "89c5-a13b-ed5c-db5": "the-wailing-doom" },
+      role: "epic-hero",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Character", "Epic Hero", "Aeldari", "Daemon", "Avatar of Khaine"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Monster", "Character", "Epic Hero", "Aeldari", "Daemon", "Avatar of Khaine", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 250, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["molten-form-aeldari", "the-bloody-handed-aeldari", "deadly-demise", "damaged", "battle-focus-aeldari"],
+      profiles: [{ name: "Avatar of Khaine", stats: { M: "10\"", T: "11", SV: "2+", W: "14", LD: "6+", OC: "5", INV: "4+" }, notes: "" }],
+      base: "80mm",
+      weapons: [
+        {
+          id: "the-wailing-doom",
+          name: "The Wailing Doom",
+          type: "ranged",
+          profiles: [
+            { name: "Ranged", range: "12\"", a: "1", skill: "2+", s: "16", ap: "-4", d: "D6+2", abilities: ["Sustained Hits D3"] },
+            { name: "Sweep", range: "Melee", a: "12", skill: "2+", s: "8", ap: "-2", d: "2", abilities: [] },
+            { name: "Strike", range: "Melee", a: "6", skill: "2+", s: "16", ap: "-4", d: "D6+2", abilities: [] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "molten-form-aeldari",
+          name: "Molten Form",
+          label: "Molten Form",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Each time an attack is allocated to this model, halve the Damage of that attack.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "the-bloody-handed-aeldari",
+          name: "The Bloody-Handed (Aura)",
+          label: "The Bloody-Handed (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "charge"],
+          text: "While a friendly AELDARI unit is within 6\" of this model, add 1 to that unit's Advance rolls; add 1 to that unit's Charge rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-5 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Avatar of Khaine",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "the-wailing-doom": "The Wailing Doom" },
+      loadout: {
+        rows: [
+          {
+            name: "Avatar of Khaine",
+            label: "Avatar of Khaine",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["the-wailing-doom", 1]]] }],
+            alternate: [],
+            template: [["the-wailing-doom", 1]],
+            bare: 0,
+            caps: [["the-wailing-doom", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "baharroth",
+      name: "Baharroth",
+      aliases: [],
+      bsdata: ["8732-df2f-a542-805f"],
+      itemRefs: { "ca08-dc9b-7c17-5117": "fury-of-the-tempest" },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: [
+        "Infantry",
+        "Baharroth",
+        "Character",
+        "Epic Hero",
+        "Aeldari",
+        "Jump Pack",
+        "Fly",
+        "Grenades",
+        "Aspect Warrior",
+        "Phoenix Lord"
+      ],
+      factionKeywords: ["Asuryani"],
+      owned: [
+        "Infantry",
+        "Baharroth",
+        "Character",
+        "Epic Hero",
+        "Aeldari",
+        "Jump Pack",
+        "Fly",
+        "Grenades",
+        "Aspect Warrior",
+        "Phoenix Lord",
+        "Asuryani"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 125, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["cloudstrider-aeldari", "cry-of-the-wind-aeldari", "leader", "deep-strike", "battle-focus-aeldari"],
+      profiles: [{ name: "Baharroth", stats: { M: "14\"", T: "3", SV: "2+", W: "5", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "fury-of-the-tempest",
+          name: "Fury of the Tempest",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Fury of the Tempest",
+              range: "24\"",
+              a: "4",
+              skill: "2+",
+              s: "6",
+              ap: "-1",
+              d: "2",
+              abilities: ["Assault", "Lethal Hits"]
+            }
+          ]
+        },
+        {
+          id: "shining-blade",
+          name: "Shining Blade",
+          type: "melee",
+          profiles: [
+            { name: "Shining Blade", range: "Melee", a: "6", skill: "2+", s: "5", ap: "-2", d: "2", abilities: ["Sustained Hits 1"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "cloudstrider-aeldari",
+          name: "Cloudstrider",
+          label: "Cloudstrider",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "charge"],
+          text: "At the end of your opponent's turn, you can use this ability: while this model is leading a unit and this model is unengaged, this model can be placed into Strategic Reserves.\nWhen this model is set up, if this model is using Deep Strike, you can use this ability, until the end of the turn, while this model is leading a unit, during your Movement phase, the triggering unit can be set up on the battlefield more than 6\" away from all enemy models; the triggering unit cannot declare a charge.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "cry-of-the-wind-aeldari",
+          name: "Cry of the Wind",
+          label: "Cry of the Wind",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "When this unit is set up, while making ranged attacks, until the end of the turn, each successful Hit roll made by this model with ranged weapons is a Critical Hit.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Baharroth",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "fury-of-the-tempest": "Fury of the Tempest", "shining-blade": "Shining Blade" },
+      loadout: {
+        rows: [
+          {
+            name: "Baharroth",
+            label: "Baharroth",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["fury-of-the-tempest", 1], ["shining-blade", 1]]] }],
+            alternate: [],
+            template: [["fury-of-the-tempest", 1], ["shining-blade", 1]],
+            bare: 0,
+            caps: [["fury-of-the-tempest", 1], ["shining-blade", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["swooping-hawks"], groups: [] }
+    },
+    {
+      id: "clanblade",
+      name: "Clanblade",
+      aliases: [],
+      bsdata: ["cd29-5c1d-1a53-0537"],
+      itemRefs: {
+        "c992-e1f1-8c44-0c10": "drakesteed-fangs-and-talons",
+        "f365-2601-f517-0842": "moonblades",
+        "166b-4fb5-36c5-cd7a": "solar-carbine"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Aeldari", "Character", "Exodite", "Mobile", "Mounted", "Clanblade"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Aeldari", "Character", "Exodite", "Mobile", "Mounted", "Clanblade", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 70, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["battle-focus-aeldari", "leader", "blade-of-the-clans-aeldari", "cornered-prey-aeldari"],
+      profiles: [{ name: "Clanblade", stats: { M: "10\"", T: "5", SV: "4+", W: "4", LD: "6+", OC: "2", INV: "-" }, notes: "" }],
+      base: "",
+      weapons: [
+        {
+          id: "drakesteed-fangs-and-talons",
+          name: "Drakesteed Fangs and Talons",
+          type: "melee",
+          profiles: [
+            {
+              name: "Drakesteed Fangs and Talons",
+              range: "Melee",
+              a: "3",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Extra Attacks"]
+            }
+          ]
+        },
+        {
+          id: "moonblades",
+          name: "Moonblades",
+          type: "melee",
+          profiles: [
+            { name: "Moonblades", range: "Melee", a: "5", skill: "2+", s: "4", ap: "-2", d: "2", abilities: ["Lethal Hits", "Twin-linked"] }
+          ]
+        },
+        {
+          id: "solar-carbine",
+          name: "Solar Carbine",
+          type: "ranged",
+          profiles: [{ name: "Solar Carbine", range: "18\"", a: "2", skill: "3+", s: "4", ap: "0", d: "1", abilities: ["Rapid Fire 2"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "blade-of-the-clans-aeldari",
+          name: "Blade of the Clans",
+          label: "Blade of the Clans",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Melee weapons equipped by models in this unit gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "cornered-prey-aeldari",
+          name: "Cornered Prey",
+          label: "Cornered Prey",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When an enemy unit is selected to make a Fall Back move, while the triggering unit is within Engagement Range of this unit:\n  - While the triggering unit is Battle-shocked, the triggering unit must take a Desperate Escape test, applying -1 to that test.\n  - While the triggering unit is not Battle-shocked, the triggering unit must take a Desperate Escape test.",
+          generated: true,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Clanblade",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "drakesteed-fangs-and-talons": "Drakesteed Fangs and Talons", moonblades: "Moonblades", "solar-carbine": "Solar Carbine" },
+      loadout: {
+        rows: [
+          {
+            name: "Clanblade",
+            label: "Clanblade",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["drakesteed-fangs-and-talons", 1], ["moonblades", 1], ["solar-carbine", 1]]] }
+            ],
+            alternate: [],
+            template: [["drakesteed-fangs-and-talons", 1], ["moonblades", 1], ["solar-carbine", 1]],
+            bare: 0,
+            caps: [["drakesteed-fangs-and-talons", 1], ["moonblades", 1], ["solar-carbine", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["dragon-knights"], groups: [] }
+    },
+    {
+      id: "corsair-skyreavers",
+      name: "Corsair Skyreavers",
+      aliases: [],
+      bsdata: ["662e-14c3-c894-e830"],
+      itemRefs: {
+        "c12a-add7-3584-6c52": "blast-pistol",
+        "50ca-6ee0-7446-3019": "blaster",
+        "abb9-ea1a-aeb7-6798": "blaster",
+        "bb8b-5794-339e-95c4": "blaster",
+        "dec1-2aa4-aa44-1fab": "blaster",
+        "d945-f22d-d010-5525": "close-combat-weapon-corsair-skyreavers",
+        "0655-24ec-26b8-b786": "corsair-blade",
+        "ef1b-c2ee-d838-53db": "corsair-blade",
+        "09e3-405a-d3b6-20ee": "flamer",
+        "8269-a594-848c-36a9": "flamer",
+        "da17-5e9c-be19-60d9": "flamer",
+        "05aa-a5ee-9c87-d323": "fusion-gun",
+        "dacb-c050-ea75-29b7": "fusion-gun",
+        "1682-4131-ad85-9adc": "neuro-disruptor",
+        "2113-4e7f-f5b8-c09": "neuro-disruptor",
+        "7157-b709-92d8-03df": "neuro-disruptor",
+        "a290-45ae-dc73-9c30": "neuro-disruptor",
+        "b6d4-2512-8595-d60a": "shredder",
+        "c33c-5df0-17ca-c051": "shredder",
+        "c374-dad9-9d35-8b8d": "shredder",
+        "1f44-f19-2abd-f1ac": "shuriken-pistol",
+        "2119-f4d4-2ece-31d9": "shuriken-pistol",
+        "3878-3965-4758-16b7": "shuriken-pistol",
+        "3992-6c24-5331-9100": "shuriken-pistol",
+        "3e10-daa7-73da-1ad2": "shuriken-pistol",
+        "62af-d73d-053c-dad9": "shuriken-pistol",
+        "6783-a483-98bc-4f87": "shuriken-pistol",
+        "6b13-b1b2-b1b2-a72e": "shuriken-pistol",
+        "6da9-98ba-21fd-4bf2": "shuriken-pistol",
+        "7115-869-942a-766c": "shuriken-pistol",
+        "8c4f-4f5e-a69d-e335": "shuriken-pistol",
+        "8f8f-983d-3283-262d": "shuriken-pistol",
+        "9c41-e9c2-5f62-7a76": "shuriken-pistol",
+        "adf0-d7bf-2033-6303": "shuriken-pistol",
+        "b022-c256-b6a3-e636": "shuriken-pistol",
+        "c7bb-1a7a-0b53-289c": "shuriken-pistol",
+        "ea69-fd60-7ad7-5a33": "shuriken-pistol",
+        "eb85-9e4d-2252-1641": "shuriken-pistol"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Aeldari", "Anhrathe", "Jump Pack", "Fly", "Grenades", "Corsair Skyreavers"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Infantry", "Aeldari", "Anhrathe", "Jump Pack", "Fly", "Grenades", "Corsair Skyreavers", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 75, null, null], [6, 10, 140, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["raid-and-run-aeldari", "deep-strike", "scouts", "battle-focus-aeldari"],
+      profiles: [{ name: "Skyreaver", stats: { M: "12\"", T: "3", SV: "5+", W: "1", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "28.5mm",
+      weapons: [
+        {
+          id: "blast-pistol",
+          name: "Blast pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Blast pistol", range: "6\"", a: "1", skill: "3+", s: "8", ap: "-3", d: "D3", abilities: ["Assault", "Pistol"] }
+          ]
+        },
+        {
+          id: "blaster",
+          name: "Blaster",
+          type: "ranged",
+          profiles: [{ name: "Blaster", range: "18\"", a: "1", skill: "3+", s: "8", ap: "-4", d: "D6+1", abilities: ["Assault"] }]
+        },
+        {
+          id: "close-combat-weapon-corsair-skyreavers",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "3", skill: "3+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "corsair-blade",
+          name: "Corsair blade",
+          type: "melee",
+          profiles: [{ name: "Corsair blade", range: "Melee", a: "3", skill: "3+", s: "4", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "flamer",
+          name: "Flamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Flamer",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Assault", "Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "fusion-gun",
+          name: "Fusion gun",
+          type: "ranged",
+          profiles: [
+            { name: "Fusion gun", range: "12\"", a: "1", skill: "3+", s: "8", ap: "-4", d: "D6", abilities: ["Assault", "Melta 2"] }
+          ]
+        },
+        {
+          id: "neuro-disruptor",
+          name: "Neuro disruptor",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Neuro disruptor",
+              range: "12\"",
+              a: "1",
+              skill: "3+",
+              s: "4",
+              ap: "-2",
+              d: "1",
+              abilities: ["Anti-Infantry 2+", "Assault", "Pistol"]
+            }
+          ]
+        },
+        {
+          id: "shredder",
+          name: "Shredder",
+          type: "ranged",
+          profiles: [{ name: "Shredder", range: "18\"", a: "D6", skill: "N/A", s: "6", ap: "0", d: "1", abilities: ["Assault", "Torrent"] }]
+        },
+        {
+          id: "shuriken-pistol",
+          name: "Shuriken pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Shuriken pistol", range: "12\"", a: "1", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Assault", "Pistol"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "raid-and-run-aeldari",
+          name: "Raid and Run",
+          label: "Raid and Run",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "fight"],
+          text: "At the end of the Fight phase:\n  - If this unit is eligible to fight, while this unit is unengaged, this unit can make a Normal move of up to D3+3\".\n  - Unless this unit is eligible to fight and this unit is unengaged, if this unit is eligible to fight, this unit can Fall Back up to D3+3\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 7\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Skyreaver Felarch",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Skyreaver",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "blast-pistol": "Blast pistol",
+        blaster: "Blaster",
+        "close-combat-weapon-corsair-skyreavers": "Close combat weapon",
+        "corsair-blade": "Corsair blade",
+        flamer: "Flamer",
+        "fusion-gun": "Fusion gun",
+        "neuro-disruptor": "Neuro disruptor",
+        shredder: "Shredder",
+        "shuriken-pistol": "Shuriken pistol"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Skyreaver Felarch",
+            label: "Skyreaver Felarch",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["blast-pistol", 1], ["corsair-blade", 1]],
+                  [["corsair-blade", 1], ["neuro-disruptor", 1]],
+                  [["corsair-blade", 1], ["shuriken-pistol", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["corsair-blade", 1], ["shuriken-pistol", 1]],
+            bare: 0,
+            caps: [["blast-pistol", 1], ["corsair-blade", 1], ["neuro-disruptor", 1], ["shuriken-pistol", 1]],
+            individual: false
+          },
+          {
+            name: "Skyreaver",
+            label: "Skyreaver",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["blaster", 1], ["close-combat-weapon-corsair-skyreavers", 1]],
+                  [["close-combat-weapon-corsair-skyreavers", 1], ["flamer", 1]],
+                  [["close-combat-weapon-corsair-skyreavers", 1], ["fusion-gun", 1]],
+                  [["close-combat-weapon-corsair-skyreavers", 1], ["shredder", 1]],
+                  [["corsair-blade", 1], ["shuriken-pistol", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["corsair-blade", 1], ["shuriken-pistol", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          {
+            row: "Skyreaver",
+            points: [[5, 2, 1], [10, 4, 2]],
+            choices: [[["blaster", 1]], [["flamer", 1]], [["fusion-gun", 1]], [["shredder", 1]]]
+          }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[2]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[2]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[2]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[2]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[2]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[2]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "corsair-voidreavers",
+      name: "Corsair Voidreavers",
+      aliases: [],
+      bsdata: ["cc68-ad19-7285-7a11"],
+      itemRefs: {
+        "50ca-6ee0-7446-3019": "blaster",
+        "abb9-ea1a-aeb7-6798": "blaster",
+        "bb8b-5794-339e-95c4": "blaster",
+        "dec1-2aa4-aa44-1fab": "blaster",
+        "1fd4-6cc8-cb6f-d8a2": "close-combat-weapon",
+        "4ca-fb94-8d40-d81": "close-combat-weapon",
+        "4cce-b917-2cb3-1836": "close-combat-weapon",
+        "4d1-6a3a-85e3-4327": "close-combat-weapon",
+        "5ad0-d99d-b6d1-7d2e": "close-combat-weapon",
+        "6f5b-87a7-49f0-9721": "close-combat-weapon",
+        "aa4c-e3d2-94d9-13da": "close-combat-weapon",
+        "b142-3f0d-a05f-6777": "close-combat-weapon",
+        "f681-31b4-d48d-247f": "close-combat-weapon",
+        "f85a-be7d-dec-f701": "close-combat-weapon",
+        "1682-4131-ad85-9adc": "neuro-disruptor",
+        "2113-4e7f-f5b8-c09": "neuro-disruptor",
+        "7157-b709-92d8-03df": "neuro-disruptor",
+        "a290-45ae-dc73-9c30": "neuro-disruptor",
+        "0e77-2630-6f58-75ce": "power-sword-corsair-voidreavers",
+        "143-cfc-2d9e-820d": "power-sword-corsair-voidreavers",
+        "b6d4-2512-8595-d60a": "shredder",
+        "c33c-5df0-17ca-c051": "shredder",
+        "c374-dad9-9d35-8b8d": "shredder",
+        "3554-3b1d-63cc-7c6b": "shuriken-cannon-corsair-voidreavers",
+        "1f44-f19-2abd-f1ac": "shuriken-pistol",
+        "2119-f4d4-2ece-31d9": "shuriken-pistol",
+        "3878-3965-4758-16b7": "shuriken-pistol",
+        "3992-6c24-5331-9100": "shuriken-pistol",
+        "3e10-daa7-73da-1ad2": "shuriken-pistol",
+        "62af-d73d-053c-dad9": "shuriken-pistol",
+        "6783-a483-98bc-4f87": "shuriken-pistol",
+        "6b13-b1b2-b1b2-a72e": "shuriken-pistol",
+        "6da9-98ba-21fd-4bf2": "shuriken-pistol",
+        "7115-869-942a-766c": "shuriken-pistol",
+        "8c4f-4f5e-a69d-e335": "shuriken-pistol",
+        "8f8f-983d-3283-262d": "shuriken-pistol",
+        "9c41-e9c2-5f62-7a76": "shuriken-pistol",
+        "adf0-d7bf-2033-6303": "shuriken-pistol",
+        "b022-c256-b6a3-e636": "shuriken-pistol",
+        "c7bb-1a7a-0b53-289c": "shuriken-pistol",
+        "ea69-fd60-7ad7-5a33": "shuriken-pistol",
+        "eb85-9e4d-2252-1641": "shuriken-pistol",
+        "2f22-60f6-da51-b25c": "shuriken-rifle",
+        "509f-4de-b9e-d793": "shuriken-rifle",
+        "9270-01ab-edbd-d24d": "shuriken-rifle",
+        "b89e-3e79-8a04-731": "shuriken-rifle",
+        "7c58-50ca-bfa0-d5ce": "wraithcannon",
+        "a8e2-816f-2f03-f8a9": "wraithcannon"
+      },
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Battleline", "Aeldari", "Grenades", "Anhrathe", "Corsair Voidreavers"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Infantry", "Battleline", "Aeldari", "Grenades", "Anhrathe", "Corsair Voidreavers", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 65, null, null], [6, 10, 110, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["reavers-of-the-void-aeldari", "scouts", "mistshield-aeldari", "battle-focus-aeldari"],
+      profiles: [{ name: "Corsair Voidreaver", stats: { M: "7\"", T: "3", SV: "4+", W: "1", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "28.5mm",
+      weapons: [
+        {
+          id: "blaster",
+          name: "Blaster",
+          type: "ranged",
+          profiles: [{ name: "Blaster", range: "18\"", a: "1", skill: "3+", s: "8", ap: "-4", d: "D6+1", abilities: ["Assault"] }]
+        },
+        {
+          id: "close-combat-weapon",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "3+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "neuro-disruptor",
+          name: "Neuro disruptor",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Neuro disruptor",
+              range: "12\"",
+              a: "1",
+              skill: "3+",
+              s: "4",
+              ap: "-2",
+              d: "1",
+              abilities: ["Anti-Infantry 2+", "Assault", "Pistol"]
+            }
+          ]
+        },
+        {
+          id: "power-sword-corsair-voidreavers",
+          name: "Power sword",
+          type: "melee",
+          profiles: [{ name: "Power sword", range: "Melee", a: "2", skill: "3+", s: "4", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "shredder",
+          name: "Shredder",
+          type: "ranged",
+          profiles: [{ name: "Shredder", range: "18\"", a: "D6", skill: "N/A", s: "6", ap: "0", d: "1", abilities: ["Assault", "Torrent"] }]
+        },
+        {
+          id: "shuriken-cannon-corsair-voidreavers",
+          name: "Shuriken cannon",
+          type: "ranged",
+          profiles: [{ name: "Shuriken cannon", range: "24\"", a: "3", skill: "3+", s: "6", ap: "-1", d: "2", abilities: ["Lethal Hits"] }]
+        },
+        {
+          id: "shuriken-pistol",
+          name: "Shuriken pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Shuriken pistol", range: "12\"", a: "1", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Assault", "Pistol"] }
+          ]
+        },
+        {
+          id: "shuriken-rifle",
+          name: "Shuriken rifle",
+          type: "ranged",
+          profiles: [
+            { name: "Shuriken rifle", range: "24\"", a: "1", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Assault", "Rapid Fire 1"] }
+          ]
+        },
+        {
+          id: "wraithcannon",
+          name: "Wraithcannon",
+          type: "ranged",
+          profiles: [{ name: "Wraithcannon", range: "18\"", a: "1", skill: "3+", s: "14", ap: "-4", d: "D6+1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "reavers-of-the-void-aeldari",
+          name: "Reavers of the Void",
+          label: "Reavers of the Void",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While the target is not within range of an objective marker, you can re-roll Hit rolls of 1.\nWhile the target is within range of an objective marker, you can re-roll Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 7\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "mistshield-aeldari",
+          name: "Mistshield",
+          label: "Mistshield",
+          kind: "unit",
+          wargear: "mistshield",
+          phases: [],
+          text: "This model has a 4+ invulnerable save.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Voidreaver Felarch",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Corsair Voidreaver",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        blaster: "Blaster",
+        "close-combat-weapon": "Close combat weapon",
+        "neuro-disruptor": "Neuro disruptor",
+        "power-sword-corsair-voidreavers": "Power sword",
+        shredder: "Shredder",
+        "shuriken-cannon-corsair-voidreavers": "Shuriken cannon",
+        "shuriken-pistol": "Shuriken pistol",
+        "shuriken-rifle": "Shuriken rifle",
+        wraithcannon: "Wraithcannon",
+        mistshield: "Mistshield"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Voidreaver Felarch",
+            label: "Voidreaver Felarch",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["mistshield", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["close-combat-weapon", 1], ["neuro-disruptor", 1], ["power-sword-corsair-voidreavers", 1]],
+                  [["close-combat-weapon", 1], ["power-sword-corsair-voidreavers", 1], ["shuriken-pistol", 1]],
+                  [["close-combat-weapon", 1], ["power-sword-corsair-voidreavers", 1], ["shuriken-rifle", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon", 1], ["power-sword-corsair-voidreavers", 1], ["shuriken-pistol", 1]],
+            bare: 0,
+            caps: [
+              ["close-combat-weapon", 1],
+              ["mistshield", 1],
+              ["neuro-disruptor", 1],
+              ["power-sword-corsair-voidreavers", 1],
+              ["shuriken-pistol", 1],
+              ["shuriken-rifle", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Corsair Voidreaver",
+            label: "Corsair Voidreaver",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["blaster", 1], ["close-combat-weapon", 1], ["shuriken-pistol", 1]],
+                  [["blaster", 1], ["close-combat-weapon", 1]],
+                  [["close-combat-weapon", 1], ["power-sword-corsair-voidreavers", 1], ["shuriken-pistol", 1]],
+                  [["close-combat-weapon", 1], ["shredder", 1], ["shuriken-pistol", 1]],
+                  [["close-combat-weapon", 1], ["shredder", 1]],
+                  [["close-combat-weapon", 1], ["shuriken-cannon-corsair-voidreavers", 1]],
+                  [["close-combat-weapon", 1], ["shuriken-rifle", 1]],
+                  [["close-combat-weapon", 1], ["wraithcannon", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon", 1], ["power-sword-corsair-voidreavers", 1], ["shuriken-pistol", 1]],
+            bare: 0,
+            caps: [["shuriken-cannon-corsair-voidreavers", 1], ["wraithcannon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: "Corsair Voidreaver", points: [[0, 1, null], [10, 2, null]], choices: [[["blaster", 1]], [["shredder", 1]]] },
+          {
+            row: "Corsair Voidreaver",
+            points: [[10, 1, null]],
+            choices: [[["shuriken-cannon-corsair-voidreavers", 1]], [["wraithcannon", 1]]]
+          }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "corsair-voidscarred",
+      name: "Corsair Voidscarred",
+      aliases: [],
+      bsdata: ["cbb7-6669-a014-36fe"],
+      itemRefs: {
+        "50ca-6ee0-7446-3019": "blaster",
+        "abb9-ea1a-aeb7-6798": "blaster",
+        "bb8b-5794-339e-95c4": "blaster",
+        "dec1-2aa4-aa44-1fab": "blaster",
+        "d945-f22d-d010-5525": "close-combat-weapon-corsair-voidscarred",
+        "3598-46da-63c5-93e3": "executioner",
+        "3849-3ae7-3ab9-a2e4": "fusion-pistol",
+        "5ccb-480d-172b-c7ca": "fusion-pistol",
+        "7854-58e5-3b6a-f90a": "long-rifle",
+        "a042-2834-4886-3e66": "long-rifle",
+        "ceb5-06b9-b0a1-20b7": "long-rifle",
+        "1682-4131-ad85-9adc": "neuro-disruptor",
+        "2113-4e7f-f5b8-c09": "neuro-disruptor",
+        "7157-b709-92d8-03df": "neuro-disruptor",
+        "a290-45ae-dc73-9c30": "neuro-disruptor",
+        "299d-d37a-3295-b7c2": "paired-hekatarii-blades",
+        "2d87-72a4-8ad9-e471": "power-sword",
+        "5260-4bc9-2e16-433d": "power-sword",
+        "56a9-f220-8717-ef5b": "power-sword",
+        "570a-2adb-e1f8-78dc": "power-sword",
+        "b6d4-2512-8595-d60a": "shredder",
+        "c33c-5df0-17ca-c051": "shredder",
+        "c374-dad9-9d35-8b8d": "shredder",
+        "e4e7-a36f-2ac9-32b6": "shuriken-cannon-corsair-voidscarred",
+        "1f44-f19-2abd-f1ac": "shuriken-pistol",
+        "2119-f4d4-2ece-31d9": "shuriken-pistol",
+        "3878-3965-4758-16b7": "shuriken-pistol",
+        "3992-6c24-5331-9100": "shuriken-pistol",
+        "3e10-daa7-73da-1ad2": "shuriken-pistol",
+        "62af-d73d-053c-dad9": "shuriken-pistol",
+        "6783-a483-98bc-4f87": "shuriken-pistol",
+        "6b13-b1b2-b1b2-a72e": "shuriken-pistol",
+        "6da9-98ba-21fd-4bf2": "shuriken-pistol",
+        "7115-869-942a-766c": "shuriken-pistol",
+        "8c4f-4f5e-a69d-e335": "shuriken-pistol",
+        "8f8f-983d-3283-262d": "shuriken-pistol",
+        "9c41-e9c2-5f62-7a76": "shuriken-pistol",
+        "adf0-d7bf-2033-6303": "shuriken-pistol",
+        "b022-c256-b6a3-e636": "shuriken-pistol",
+        "c7bb-1a7a-0b53-289c": "shuriken-pistol",
+        "ea69-fd60-7ad7-5a33": "shuriken-pistol",
+        "eb85-9e4d-2252-1641": "shuriken-pistol",
+        "2f22-60f6-da51-b25c": "shuriken-rifle",
+        "509f-4de-b9e-d793": "shuriken-rifle",
+        "9270-01ab-edbd-d24d": "shuriken-rifle",
+        "b89e-3e79-8a04-731": "shuriken-rifle",
+        "d5e9-8281-3a15-a8de": "witch-staff",
+        "f5e3-9ba5-5d5b-cc29": "witch-staff",
+        "7c58-50ca-bfa0-d5ce": "wraithcannon",
+        "a8e2-816f-2f03-f8a9": "wraithcannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Aeldari", "Grenades", "Anhrathe", "Corsair Voidscarred", "Psyker"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Infantry", "Aeldari", "Grenades", "Anhrathe", "Corsair Voidscarred", "Psyker", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [
+        [5, null, 70, null, null],
+        [6, 13, 140, null, null],
+        [6, null, 140, null, null],
+        [7, null, 140, null, null],
+        [8, null, 140, null, null]
+      ],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "channeller-stones-aeldari",
+        "faolchu-aeldari",
+        "mistshield-aeldari",
+        "piratical-raiders-aeldari",
+        "scouts",
+        "battle-focus-aeldari"
+      ],
+      profiles: [{ name: "Way Seeker", stats: { M: "7\"", T: "3", SV: "4+", W: "1", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "28.5mm",
+      weapons: [
+        {
+          id: "blaster",
+          name: "Blaster",
+          type: "ranged",
+          profiles: [{ name: "Blaster", range: "18\"", a: "1", skill: "3+", s: "8", ap: "-4", d: "D6+1", abilities: ["Assault"] }]
+        },
+        {
+          id: "close-combat-weapon-corsair-voidscarred",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "3", skill: "3+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "executioner",
+          name: "Executioner",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Executioner",
+              range: "18\"",
+              a: "3",
+              skill: "3+",
+              s: "6",
+              ap: "-2",
+              d: "D3",
+              abilities: ["Anti-Infantry 2+", "Psychic"]
+            }
+          ]
+        },
+        {
+          id: "fusion-pistol",
+          name: "Fusion pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Fusion pistol",
+              range: "6\"",
+              a: "1",
+              skill: "3+",
+              s: "8",
+              ap: "-4",
+              d: "D6",
+              abilities: ["Assault", "Melta 2", "Pistol"]
+            }
+          ]
+        },
+        {
+          id: "long-rifle",
+          name: "Long rifle",
+          type: "ranged",
+          profiles: [
+            { name: "Long rifle", range: "36\"", a: "1", skill: "3+", s: "4", ap: "-1", d: "2", abilities: ["Heavy", "Precision"] }
+          ]
+        },
+        {
+          id: "neuro-disruptor",
+          name: "Neuro disruptor",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Neuro disruptor",
+              range: "12\"",
+              a: "1",
+              skill: "3+",
+              s: "4",
+              ap: "-2",
+              d: "1",
+              abilities: ["Anti-Infantry 2+", "Assault", "Pistol"]
+            }
+          ]
+        },
+        {
+          id: "paired-hekatarii-blades",
+          name: "Paired Hekatarii blades",
+          type: "melee",
+          profiles: [
+            { name: "Paired Hekatarii blades", range: "Melee", a: "4", skill: "2+", s: "3", ap: "-2", d: "1", abilities: ["Twin-linked"] }
+          ]
+        },
+        {
+          id: "power-sword",
+          name: "Power sword",
+          type: "melee",
+          profiles: [{ name: "Power sword", range: "Melee", a: "3", skill: "3+", s: "4", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "shredder",
+          name: "Shredder",
+          type: "ranged",
+          profiles: [{ name: "Shredder", range: "18\"", a: "D6", skill: "N/A", s: "6", ap: "0", d: "1", abilities: ["Assault", "Torrent"] }]
+        },
+        {
+          id: "shuriken-cannon-corsair-voidscarred",
+          name: "Shuriken cannon",
+          type: "ranged",
+          profiles: [{ name: "Shuriken cannon", range: "24\"", a: "3", skill: "3+", s: "6", ap: "-1", d: "2", abilities: ["Lethal Hits"] }]
+        },
+        {
+          id: "shuriken-pistol",
+          name: "Shuriken pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Shuriken pistol", range: "12\"", a: "1", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Assault", "Pistol"] }
+          ]
+        },
+        {
+          id: "shuriken-rifle",
+          name: "Shuriken rifle",
+          type: "ranged",
+          profiles: [
+            { name: "Shuriken rifle", range: "24\"", a: "1", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Assault", "Rapid Fire 1"] }
+          ]
+        },
+        {
+          id: "witch-staff",
+          name: "Witch staff",
+          type: "melee",
+          profiles: [
+            {
+              name: "Witch staff",
+              range: "Melee",
+              a: "2",
+              skill: "2+",
+              s: "3",
+              ap: "0",
+              d: "D3",
+              abilities: ["Anti-Infantry 2+", "Psychic"]
+            }
+          ]
+        },
+        {
+          id: "wraithcannon",
+          name: "Wraithcannon",
+          type: "ranged",
+          profiles: [{ name: "Wraithcannon", range: "18\"", a: "1", skill: "3+", s: "14", ap: "-4", d: "D6+1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "channeller-stones-aeldari",
+          name: "Channeller Stones",
+          label: "Channeller Stones",
+          kind: "unit",
+          wargear: "channeller-stones",
+          phases: [],
+          text: "After a saving throw is failed, once per turn per unit, each time an attack is allocated to this unit, change the Damage of that attack to 0.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "faolchu-aeldari",
+          name: "Faolch\u00fa",
+          label: "Faolch\u00fa",
+          kind: "unit",
+          wargear: "faolchu",
+          phases: ["shooting"],
+          text: "Ranged weapons equipped by models in this unit gain [IGNORES COVER].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "mistshield-aeldari",
+          name: "Mistshield",
+          label: "Mistshield",
+          kind: "unit",
+          wargear: "mistshield",
+          phases: [],
+          text: "This model has a 4+ invulnerable save.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "piratical-raiders-aeldari",
+          name: "Piratical Raiders",
+          label: "Piratical Raiders",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "At the start of the battle:\n  - Select one enemy unit (your Piratical Raiders Target). Each time a friendly unit makes an attack against it, this unit's weapons gain [LETHAL HITS] and [PRECISION].",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 7\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Voidscarred Felarch",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Corsair Voidscarred",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Shade Runner",
+          min: 0,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Soul Weaver",
+          min: 0,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Way Seeker",
+          min: 0,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        blaster: "Blaster",
+        "close-combat-weapon-corsair-voidscarred": "Close combat weapon",
+        executioner: "Executioner",
+        "fusion-pistol": "Fusion pistol",
+        "long-rifle": "Long rifle",
+        "neuro-disruptor": "Neuro disruptor",
+        "paired-hekatarii-blades": "Paired Hekatarii blades",
+        "power-sword": "Power sword",
+        shredder: "Shredder",
+        "shuriken-cannon-corsair-voidscarred": "Shuriken cannon",
+        "shuriken-pistol": "Shuriken pistol",
+        "shuriken-rifle": "Shuriken rifle",
+        "witch-staff": "Witch staff",
+        wraithcannon: "Wraithcannon",
+        "channeller-stones": "Channeller Stones",
+        faolchu: "Faolch\u00fa",
+        mistshield: "Mistshield"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Voidscarred Felarch",
+            label: "Voidscarred Felarch",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["mistshield", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["close-combat-weapon-corsair-voidscarred", 1], ["neuro-disruptor", 1], ["power-sword", 1]],
+                  [["close-combat-weapon-corsair-voidscarred", 1], ["power-sword", 1], ["shuriken-pistol", 1]],
+                  [["close-combat-weapon-corsair-voidscarred", 1], ["power-sword", 1], ["shuriken-rifle", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon-corsair-voidscarred", 1], ["power-sword", 1], ["shuriken-pistol", 1]],
+            bare: 0,
+            caps: [
+              ["close-combat-weapon-corsair-voidscarred", 1],
+              ["mistshield", 1],
+              ["neuro-disruptor", 1],
+              ["power-sword", 1],
+              ["shuriken-pistol", 1],
+              ["shuriken-rifle", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Corsair Voidscarred",
+            label: "Corsair Voidscarred",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["blaster", 1], ["close-combat-weapon-corsair-voidscarred", 1]],
+                  [["close-combat-weapon-corsair-voidscarred", 1], ["faolchu", 1], ["power-sword", 1], ["shuriken-pistol", 1]],
+                  [["close-combat-weapon-corsair-voidscarred", 1], ["fusion-pistol", 1], ["shuriken-pistol", 1]],
+                  [["close-combat-weapon-corsair-voidscarred", 1], ["long-rifle", 1]],
+                  [["close-combat-weapon-corsair-voidscarred", 1], ["power-sword", 1], ["shuriken-pistol", 1]],
+                  [["close-combat-weapon-corsair-voidscarred", 1], ["shredder", 1]],
+                  [["close-combat-weapon-corsair-voidscarred", 1], ["shuriken-cannon-corsair-voidscarred", 1]],
+                  [["close-combat-weapon-corsair-voidscarred", 1], ["shuriken-rifle", 1]],
+                  [["close-combat-weapon-corsair-voidscarred", 1], ["wraithcannon", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon-corsair-voidscarred", 1], ["power-sword", 1], ["shuriken-pistol", 1]],
+            bare: 0,
+            caps: [["faolchu", 1], ["fusion-pistol", 1], ["long-rifle", 1], ["shuriken-cannon-corsair-voidscarred", 1], ["wraithcannon", 1]],
+            individual: false
+          },
+          {
+            name: "Shade Runner",
+            label: "Shade Runner",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["paired-hekatarii-blades", 1], ["shuriken-pistol", 1]]] }],
+            alternate: [],
+            template: [["paired-hekatarii-blades", 1], ["shuriken-pistol", 1]],
+            bare: 0,
+            caps: [["paired-hekatarii-blades", 1], ["shuriken-pistol", 1]],
+            individual: false
+          },
+          {
+            name: "Soul Weaver",
+            label: "Soul Weaver",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["channeller-stones", 1], ["power-sword", 1], ["shuriken-pistol", 1]]] }],
+            alternate: [],
+            template: [["channeller-stones", 1], ["power-sword", 1], ["shuriken-pistol", 1]],
+            bare: 0,
+            caps: [["channeller-stones", 1], ["power-sword", 1], ["shuriken-pistol", 1]],
+            individual: false
+          },
+          {
+            name: "Way Seeker",
+            label: "Way Seeker",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["executioner", 1], ["shuriken-pistol", 1], ["witch-staff", 1]]] }],
+            alternate: [],
+            template: [["executioner", 1], ["shuriken-pistol", 1], ["witch-staff", 1]],
+            bare: 0,
+            caps: [["executioner", 1], ["shuriken-pistol", 1], ["witch-staff", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: "Corsair Voidscarred", points: [[0, 1, null]], choices: [[["faolchu", 1], ["power-sword", 1], ["shuriken-pistol", 1]]] },
+          { row: "Corsair Voidscarred", points: [[10, 1, null]], choices: [[["fusion-pistol", 1], ["shuriken-pistol", 1]]] },
+          { row: "Corsair Voidscarred", points: [[10, 1, null]], choices: [[["long-rifle", 1]]] },
+          {
+            row: "Corsair Voidscarred",
+            points: [[10, 1, null]],
+            choices: [[["shuriken-cannon-corsair-voidscarred", 1]], [["wraithcannon", 1]]]
+          },
+          { row: "Corsair Voidscarred", points: [[5, 1, null], [10, 2, null]], choices: [[["blaster", 1]], [["shredder", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4, 0, 0, 0],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [],
+                  [],
+                  []
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5, 0, 0, 0],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [],
+                  [],
+                  []
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [1, 4, 1, 0, 0],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [],
+                  []
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [1, 4, 0, 1, 0],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [],
+                  [{ mode: "regular", picks: [[0]] }],
+                  []
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [1, 4, 0, 0, 1],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [],
+                  [],
+                  [{ mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6, 0, 0, 0],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [],
+                  [],
+                  []
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [1, 5, 0, 0, 1],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [],
+                  [],
+                  [{ mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [1, 5, 0, 1, 0],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [],
+                  [{ mode: "regular", picks: [[0]] }],
+                  []
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [1, 5, 1, 0, 0],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [],
+                  []
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [1, 4, 1, 1, 0],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }],
+                  []
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [1, 4, 0, 1, 1],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [1, 4, 1, 0, 1],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [],
+                  [{ mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7, 0, 0, 0],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [],
+                  [],
+                  []
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [1, 5, 0, 1, 1],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [1, 5, 1, 0, 1],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [],
+                  [{ mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [1, 5, 1, 1, 0],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }],
+                  []
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [1, 6, 0, 0, 1],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [],
+                  [],
+                  [{ mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [1, 6, 0, 1, 0],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [],
+                  [{ mode: "regular", picks: [[0]] }],
+                  []
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [1, 6, 1, 0, 0],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [],
+                  []
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [1, 4, 1, 1, 1],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8, 0, 0, 0],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [],
+                  [],
+                  []
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [1, 5, 1, 1, 1],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [1, 6, 0, 1, 1],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [1, 6, 1, 0, 1],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [],
+                  [{ mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [1, 6, 1, 1, 0],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }],
+                  []
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [1, 7, 0, 0, 1],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [],
+                  [],
+                  [{ mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [1, 7, 0, 1, 0],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [],
+                  [{ mode: "regular", picks: [[0]] }],
+                  []
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [1, 7, 1, 0, 0],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [],
+                  []
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9, 0, 0, 0],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [],
+                  [],
+                  []
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [1, 6, 1, 1, 1],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [1, 7, 0, 1, 1],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [1, 7, 1, 0, 1],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [],
+                  [{ mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [1, 7, 1, 1, 0],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }],
+                  []
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [1, 8, 0, 0, 1],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [],
+                  [],
+                  [{ mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [1, 8, 0, 1, 0],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [],
+                  [{ mode: "regular", picks: [[0]] }],
+                  []
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [1, 8, 1, 0, 0],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [],
+                  []
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "crimson-hunter",
+      name: "Crimson Hunter",
+      aliases: [],
+      bsdata: ["90c9-aaac-5ef8-f043"],
+      itemRefs: {
+        "8f2e-65ee-4cc5-318f": "bright-lance-crimson-hunter",
+        "dc24-cfc3-17f7-c4fb": "pulse-laser",
+        "e8b5-20aa-b1db-d67": "pulse-laser",
+        "ee5e-7281-3cc1-1f1e": "pulse-laser",
+        "9b9c-6662-0e42-9ccd": "starcannon-crimson-hunter",
+        "1d81-e20d-4b11-5d77": "wraithbone-hull",
+        "318b-bd88-7162-2ce2": "wraithbone-hull",
+        "3942-83ab-8d26-66fa": "wraithbone-hull",
+        "69d8-4688-5098-a4ba": "wraithbone-hull",
+        "8e1c-783b-f90a-c521": "wraithbone-hull",
+        "93aa-b39f-e09b-4bd0": "wraithbone-hull",
+        "9ed4-ce2-2800-4116": "wraithbone-hull"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Aeldari", "Fly", "Aircraft", "Aspect Warrior", "Crimson Hunter"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Vehicle", "Aeldari", "Fly", "Aircraft", "Aspect Warrior", "Crimson Hunter", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 160, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["skyhunter-aeldari", "damaged"],
+      profiles: [{ name: "Crimson Hunter", stats: { M: "-", T: "8", SV: "3+", W: "12", LD: "6+", OC: "-", INV: "5+" }, notes: "" }],
+      base: "120 x 92mm",
+      weapons: [
+        {
+          id: "bright-lance-crimson-hunter",
+          name: "Bright lance",
+          type: "ranged",
+          profiles: [{ name: "Bright lance", range: "36\"", a: "1", skill: "3+", s: "12", ap: "-3", d: "D6+2", abilities: [] }]
+        },
+        {
+          id: "pulse-laser",
+          name: "Pulse laser",
+          type: "ranged",
+          profiles: [{ name: "Pulse laser", range: "48\"", a: "3", skill: "3+", s: "9", ap: "-2", d: "D6", abilities: [] }]
+        },
+        {
+          id: "starcannon-crimson-hunter",
+          name: "Starcannon",
+          type: "ranged",
+          profiles: [{ name: "Starcannon", range: "36\"", a: "2", skill: "3+", s: "8", ap: "-3", d: "2", abilities: [] }]
+        },
+        {
+          id: "wraithbone-hull",
+          name: "Wraithbone hull",
+          type: "melee",
+          profiles: [{ name: "Wraithbone hull", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "skyhunter-aeldari",
+          name: "Skyhunter",
+          label: "Skyhunter",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While making ranged attacks against FLY targets:\n  - Add 1 to this model's Hit rolls.\n  - Add 1 to this model's Wound rolls.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Crimson Hunter",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "bright-lance-crimson-hunter": "Bright lance",
+        "pulse-laser": "Pulse laser",
+        "starcannon-crimson-hunter": "Starcannon",
+        "wraithbone-hull": "Wraithbone hull"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Crimson Hunter",
+            label: "Crimson Hunter",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["bright-lance-crimson-hunter", 2]], [["starcannon-crimson-hunter", 2]]] },
+              { picks: 1, repeats: false, choices: [[["pulse-laser", 1], ["wraithbone-hull", 1]]] }
+            ],
+            alternate: [],
+            template: [["pulse-laser", 1], ["starcannon-crimson-hunter", 2], ["wraithbone-hull", 1]],
+            bare: 0,
+            caps: [["pulse-laser", 1], ["wraithbone-hull", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "d-cannon-platform",
+      name: "D-cannon Platform",
+      aliases: [],
+      bsdata: ["82ac-7d93-df55-5504"],
+      itemRefs: {
+        "1fd4-6cc8-cb6f-d8a2": "close-combat-weapon",
+        "4ca-fb94-8d40-d81": "close-combat-weapon",
+        "4cce-b917-2cb3-1836": "close-combat-weapon",
+        "4d1-6a3a-85e3-4327": "close-combat-weapon",
+        "5ad0-d99d-b6d1-7d2e": "close-combat-weapon",
+        "6f5b-87a7-49f0-9721": "close-combat-weapon",
+        "aa4c-e3d2-94d9-13da": "close-combat-weapon",
+        "b142-3f0d-a05f-6777": "close-combat-weapon",
+        "f681-31b4-d48d-247f": "close-combat-weapon",
+        "f85a-be7d-dec-f701": "close-combat-weapon",
+        "5ee1-30b4-a231-3793": "d-cannon",
+        "2860-d055-342e-9ad5": "shuriken-catapult"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Aeldari", "Support Weapon", "D-cannon Platform", "Frame"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Infantry", "Aeldari", "Support Weapon", "D-cannon Platform", "Frame", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 110, 1, 2], [1, null, 130, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["structural-collapse-aeldari", "support-artillery-aeldari", "support-weapon-aeldari"],
+      profiles: [{ name: "D-cannon Platform", stats: { M: "7\"", T: "6", SV: "4+", W: "5", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "close-combat-weapon",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "3+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "d-cannon",
+          name: "D-cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "D-cannon",
+              range: "24\"",
+              a: "D3",
+              skill: "3+",
+              s: "16",
+              ap: "-4",
+              d: "D6+2",
+              abilities: ["Blast", "Devastating Wounds", "Indirect Fire"]
+            }
+          ]
+        },
+        {
+          id: "shuriken-catapult",
+          name: "Shuriken catapult",
+          type: "ranged",
+          profiles: [{ name: "Shuriken catapult", range: "18\"", a: "2", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Assault"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "structural-collapse-aeldari",
+          name: "Structural Collapse",
+          label: "Structural Collapse",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While making attacks made with D-cannon:\n  - Against a unit that is not a TITANIC, you can re-roll Damage rolls of 1 for attacks made by this model with ranged weapons.\n  - Against TITANIC targets, you can re-roll Damage rolls for attacks made by this model with ranged weapons.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "support-artillery-aeldari",
+          name: "Support Artillery",
+          label: "Support Artillery",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement"],
+          text: "At the start of the Declare Battle Formations step, this unit can join one friendly unit, becoming part of that Bodyguard unit.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "support-weapon-aeldari",
+          name: "Support Weapon",
+          label: "Support Weapon",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "If this unit contains 2 or more models, until the attacking unit finishes resolving its attacks, set this model's Toughness characteristic to 3.",
+          generated: true,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "D-cannon Platform",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "close-combat-weapon": "Close combat weapon", "d-cannon": "D-cannon", "shuriken-catapult": "Shuriken catapult" },
+      loadout: {
+        rows: [
+          {
+            name: "D-cannon Platform",
+            label: "D-cannon Platform",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["close-combat-weapon", 1], ["d-cannon", 1], ["shuriken-catapult", 1]]] }],
+            alternate: [],
+            template: [["close-combat-weapon", 1], ["d-cannon", 1], ["shuriken-catapult", 1]],
+            bare: 0,
+            caps: [["close-combat-weapon", 1], ["d-cannon", 1], ["shuriken-catapult", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "dark-reapers",
+      name: "Dark Reapers",
+      aliases: [],
+      bsdata: ["6863-bf42-238a-fd0b"],
+      itemRefs: {
+        "1fd4-6cc8-cb6f-d8a2": "close-combat-weapon",
+        "4ca-fb94-8d40-d81": "close-combat-weapon",
+        "4cce-b917-2cb3-1836": "close-combat-weapon",
+        "4d1-6a3a-85e3-4327": "close-combat-weapon",
+        "5ad0-d99d-b6d1-7d2e": "close-combat-weapon",
+        "6f5b-87a7-49f0-9721": "close-combat-weapon",
+        "aa4c-e3d2-94d9-13da": "close-combat-weapon",
+        "b142-3f0d-a05f-6777": "close-combat-weapon",
+        "f681-31b4-d48d-247f": "close-combat-weapon",
+        "f85a-be7d-dec-f701": "close-combat-weapon",
+        "e30a-ac37-8d52-95bc": "missile-launcher-dark-reapers",
+        "55ad-7eb9-7793-8d65": "reaper-launcher-dark-reapers",
+        "c353-79a6-2a88-df25": "reaper-launcher-dark-reapers",
+        "bc5-b069-599-c1c0": "shuriken-cannon-dark-reapers",
+        "524a-91d-2ed9-feaa": "tempest-launcher"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Aeldari", "Aspect Warriors", "Dark Reapers"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Infantry", "Aeldari", "Aspect Warriors", "Dark Reapers", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 95, null, null], [6, 10, 200, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["aspect-shrine-token-aeldari", "inescapable-accuracy-aeldari", "battle-focus-aeldari"],
+      profiles: [
+        { name: "Dark Reaper Exarch", stats: { M: "6\"", T: "3", SV: "3+", W: "2", LD: "6+", OC: "1", INV: "5+" }, notes: "" },
+        { name: "Dark Reaper", stats: { M: "6\"", T: "3", SV: "3+", W: "1", LD: "6+", OC: "1", INV: "5+" }, notes: "" }
+      ],
+      base: "28.5mm",
+      weapons: [
+        {
+          id: "close-combat-weapon",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "3+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "missile-launcher-dark-reapers",
+          name: "Missile launcher",
+          type: "ranged",
+          profiles: [
+            { name: "Sunburst", range: "48\"", a: "D6", skill: "2+", s: "4", ap: "-1", d: "1", abilities: ["Blast", "Ignores Cover"] },
+            { name: "Starshot", range: "48\"", a: "1", skill: "2+", s: "10", ap: "-2", d: "D6", abilities: ["Ignores Cover"] }
+          ]
+        },
+        {
+          id: "reaper-launcher-dark-reapers",
+          name: "Reaper launcher",
+          type: "ranged",
+          profiles: [
+            { name: "Starshot", range: "48\"", a: "1", skill: "3+", s: "10", ap: "-2", d: "3", abilities: ["Ignores Cover"] },
+            { name: "Starswarm", range: "48\"", a: "2", skill: "3+", s: "5", ap: "-2", d: "1", abilities: ["Ignores Cover"] }
+          ]
+        },
+        {
+          id: "shuriken-cannon-dark-reapers",
+          name: "Shuriken cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Shuriken cannon",
+              range: "24\"",
+              a: "3",
+              skill: "3+",
+              s: "6",
+              ap: "-1",
+              d: "2",
+              abilities: ["Ignores Cover", "Lethal Hits"]
+            }
+          ]
+        },
+        {
+          id: "tempest-launcher",
+          name: "Tempest launcher",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Tempest launcher",
+              range: "36\"",
+              a: "2D6",
+              skill: "3+",
+              s: "4",
+              ap: "-1",
+              d: "1",
+              abilities: ["Blast", "Indirect Fire"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "aspect-shrine-token-aeldari",
+          name: "Aspect Shrine Token",
+          label: "Aspect Shrine Token",
+          kind: "unit",
+          wargear: "aspect-shrine-token",
+          phases: [],
+          text: "Choose one of the following:\n  - This unit's Hit rolls count as 6.\n  - This unit's Wound rolls count as 6.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "inescapable-accuracy-aeldari",
+          name: "Inescapable Accuracy",
+          label: "Inescapable Accuracy",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While making ranged attacks, you can use this ability:\n  - This unit ignores any modifiers to its Ballistic Skill characteristics.\n  - This unit ignores any modifiers to its Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Dark Reaper Exarch",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Dark Reaper",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "close-combat-weapon": "Close combat weapon",
+        "missile-launcher-dark-reapers": "Missile launcher",
+        "reaper-launcher-dark-reapers": "Reaper launcher",
+        "shuriken-cannon-dark-reapers": "Shuriken cannon",
+        "tempest-launcher": "Tempest launcher",
+        "aspect-shrine-token": "Aspect Shrine token"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Dark Reaper Exarch",
+            label: "Dark Reaper Exarch",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["close-combat-weapon", 1], ["missile-launcher-dark-reapers", 1]],
+                  [["close-combat-weapon", 1], ["reaper-launcher-dark-reapers", 1]],
+                  [["close-combat-weapon", 1], ["shuriken-cannon-dark-reapers", 1]],
+                  [["close-combat-weapon", 1], ["tempest-launcher", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon", 1], ["reaper-launcher-dark-reapers", 1]],
+            bare: 0,
+            caps: [
+              ["close-combat-weapon", 1],
+              ["missile-launcher-dark-reapers", 1],
+              ["reaper-launcher-dark-reapers", 1],
+              ["shuriken-cannon-dark-reapers", 1],
+              ["tempest-launcher", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Dark Reaper",
+            label: "Dark Reaper",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["close-combat-weapon", 1], ["reaper-launcher-dark-reapers", 1]]] }],
+            alternate: [],
+            template: [["close-combat-weapon", 1], ["reaper-launcher-dark-reapers", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [{ picks: 2, repeats: true, choices: [[], [["aspect-shrine-token", 1]]] }],
+        unitCaps: [],
+        limits: [{ row: null, points: [[5, 1, null], [10, 2, null]], choices: [[["aspect-shrine-token", 1]]] }],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "dire-avengers",
+      name: "Dire Avengers",
+      aliases: [],
+      bsdata: ["e6c2-f3b2-6d3e-c3d3"],
+      itemRefs: {
+        "e007-ad30-b419-57b4": "avenger-shuriken-catapult",
+        "1fd4-6cc8-cb6f-d8a2": "close-combat-weapon",
+        "4ca-fb94-8d40-d81": "close-combat-weapon",
+        "4cce-b917-2cb3-1836": "close-combat-weapon",
+        "4d1-6a3a-85e3-4327": "close-combat-weapon",
+        "5ad0-d99d-b6d1-7d2e": "close-combat-weapon",
+        "6f5b-87a7-49f0-9721": "close-combat-weapon",
+        "aa4c-e3d2-94d9-13da": "close-combat-weapon",
+        "b142-3f0d-a05f-6777": "close-combat-weapon",
+        "f681-31b4-d48d-247f": "close-combat-weapon",
+        "f85a-be7d-dec-f701": "close-combat-weapon",
+        "80bd-b4d0-aba4-5ec3": "diresword",
+        "090c-5411-6c6d-eaf9": "power-glaive",
+        "1f44-f19-2abd-f1ac": "shuriken-pistol",
+        "2119-f4d4-2ece-31d9": "shuriken-pistol",
+        "3878-3965-4758-16b7": "shuriken-pistol",
+        "3992-6c24-5331-9100": "shuriken-pistol",
+        "3e10-daa7-73da-1ad2": "shuriken-pistol",
+        "62af-d73d-053c-dad9": "shuriken-pistol",
+        "6783-a483-98bc-4f87": "shuriken-pistol",
+        "6b13-b1b2-b1b2-a72e": "shuriken-pistol",
+        "6da9-98ba-21fd-4bf2": "shuriken-pistol",
+        "7115-869-942a-766c": "shuriken-pistol",
+        "8c4f-4f5e-a69d-e335": "shuriken-pistol",
+        "8f8f-983d-3283-262d": "shuriken-pistol",
+        "9c41-e9c2-5f62-7a76": "shuriken-pistol",
+        "adf0-d7bf-2033-6303": "shuriken-pistol",
+        "b022-c256-b6a3-e636": "shuriken-pistol",
+        "c7bb-1a7a-0b53-289c": "shuriken-pistol",
+        "ea69-fd60-7ad7-5a33": "shuriken-pistol",
+        "eb85-9e4d-2252-1641": "shuriken-pistol"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Aeldari", "Grenades", "Aspect Warriors", "Dire Avengers"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Infantry", "Aeldari", "Grenades", "Aspect Warriors", "Dire Avengers", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 70, null, null], [6, 10, 140, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["aspect-shrine-token-aeldari", "bladestorm-aeldari", "shimmershield-aeldari", "battle-focus-aeldari"],
+      profiles: [
+        { name: "Dire Avenger Exarch", stats: { M: "7\"", T: "3", SV: "4+", W: "2", LD: "6+", OC: "1", INV: "5+" }, notes: "" },
+        { name: "Dire Avenger", stats: { M: "7\"", T: "3", SV: "4+", W: "1", LD: "6+", OC: "1", INV: "5+" }, notes: "" }
+      ],
+      base: "28.5mm",
+      weapons: [
+        {
+          id: "avenger-shuriken-catapult",
+          name: "Avenger shuriken catapult",
+          type: "ranged",
+          profiles: [
+            { name: "Avenger shuriken catapult", range: "18\"", a: "4", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Assault"] }
+          ]
+        },
+        {
+          id: "close-combat-weapon",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "3+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "diresword",
+          name: "Diresword",
+          type: "melee",
+          profiles: [{ name: "Diresword", range: "Melee", a: "4", skill: "3+", s: "4", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "power-glaive",
+          name: "Power glaive",
+          type: "melee",
+          profiles: [{ name: "Power glaive", range: "Melee", a: "3", skill: "3+", s: "5", ap: "-3", d: "1", abilities: [] }]
+        },
+        {
+          id: "shuriken-pistol",
+          name: "Shuriken pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Shuriken pistol", range: "12\"", a: "1", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Assault", "Pistol"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "aspect-shrine-token-aeldari",
+          name: "Aspect Shrine Token",
+          label: "Aspect Shrine Token",
+          kind: "unit",
+          wargear: "aspect-shrine-token",
+          phases: [],
+          text: "Choose one of the following:\n  - This unit's Hit rolls count as 6.\n  - This unit's Wound rolls count as 6.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "bladestorm-aeldari",
+          name: "Bladestorm",
+          label: "Bladestorm",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While the target unit is an enemy unit and the target is within half the attacking weapon's range, ranged weapons equipped by models in this unit gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "shimmershield-aeldari",
+          name: "Shimmershield",
+          label: "Shimmershield",
+          kind: "unit",
+          wargear: "shimmershield",
+          phases: [],
+          text: "This model has a 4+ invulnerable save.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Dire Avenger Exarch",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Dire Avenger",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "avenger-shuriken-catapult": "Avenger shuriken catapult",
+        "close-combat-weapon": "Close combat weapon",
+        diresword: "Diresword",
+        "power-glaive": "Power glaive",
+        "shuriken-pistol": "Shuriken pistol",
+        shimmershield: "Shimmershield",
+        "aspect-shrine-token": "Aspect Shrine token"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Dire Avenger Exarch",
+            label: "Dire Avenger Exarch",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["avenger-shuriken-catapult", 1], ["close-combat-weapon", 1]],
+                  [["avenger-shuriken-catapult", 2], ["close-combat-weapon", 1]],
+                  [["close-combat-weapon", 1], ["diresword", 1], ["power-glaive", 1], ["shimmershield", 1], ["shuriken-pistol", 1]],
+                  [["close-combat-weapon", 1], ["diresword", 1], ["power-glaive", 1], ["shuriken-pistol", 2]],
+                  [["close-combat-weapon", 1], ["diresword", 1], ["shimmershield", 1]],
+                  [["close-combat-weapon", 1], ["diresword", 1], ["shuriken-pistol", 1]],
+                  [["close-combat-weapon", 1], ["diresword", 2], ["shuriken-pistol", 2]],
+                  [["close-combat-weapon", 1], ["power-glaive", 1], ["shimmershield", 1]],
+                  [["close-combat-weapon", 1], ["power-glaive", 1], ["shuriken-pistol", 1]],
+                  [["close-combat-weapon", 1], ["power-glaive", 2], ["shuriken-pistol", 2]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["avenger-shuriken-catapult", 1], ["close-combat-weapon", 1]],
+            bare: 0,
+            caps: [
+              ["avenger-shuriken-catapult", 2],
+              ["close-combat-weapon", 1],
+              ["diresword", 1],
+              ["power-glaive", 1],
+              ["shimmershield", 1],
+              ["shuriken-pistol", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Dire Avenger",
+            label: "Dire Avenger",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["avenger-shuriken-catapult", 1], ["close-combat-weapon", 1]]] }],
+            alternate: [],
+            template: [["avenger-shuriken-catapult", 1], ["close-combat-weapon", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [{ picks: 2, repeats: true, choices: [[], [["aspect-shrine-token", 1]]] }],
+        unitCaps: [],
+        limits: [{ row: null, points: [[5, 1, null], [10, 2, null]], choices: [[["aspect-shrine-token", 1]]] }],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "dragon-knights",
+      name: "Dragon Knights",
+      aliases: [],
+      bsdata: ["4d0c-e3fd-ee80-ddbf"],
+      itemRefs: {
+        "c992-e1f1-8c44-0c10": "drakesteed-fangs-and-talons",
+        "40d8-da41-5ac1-1121": "laser-lance-dragon-knights",
+        "62f2-562f-ed0c-4cb5": "laser-lance-dragon-knights",
+        "ed99-c797-e408-1bfa": "laser-lance-dragon-knights",
+        "166b-4fb5-36c5-cd7a": "solar-carbine"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Aeldari", "Exodite", "Mobile", "Mounted", "Dragon Knights"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Aeldari", "Exodite", "Mobile", "Mounted", "Dragon Knights", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 85, 1, 2], [4, 6, 180, 1, 2], [3, null, 95, 3, null], [4, 6, 190, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["battle-focus-aeldari", "agile-reach-aeldari", "drakolithe-aeldari", "on-the-hunt-aeldari"],
+      profiles: [
+        { name: "Dragon Knight", stats: { M: "10\"", T: "5", SV: "4+", W: "4", LD: "7+", OC: "2", INV: "-" }, notes: "" },
+        { name: "Dragon Knight Leader", stats: { M: "10\"", T: "5", SV: "4+", W: "4", LD: "7+", OC: "2", INV: "-" }, notes: "" }
+      ],
+      base: "",
+      weapons: [
+        {
+          id: "drakesteed-fangs-and-talons",
+          name: "Drakesteed Fangs and Talons",
+          type: "melee",
+          profiles: [
+            {
+              name: "Drakesteed Fangs and Talons",
+              range: "Melee",
+              a: "3",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Extra Attacks"]
+            }
+          ]
+        },
+        {
+          id: "laser-lance-dragon-knights",
+          name: "Laser lance",
+          type: "ranged",
+          profiles: [
+            { name: "Laser Lance", range: "6\"", a: "1", skill: "3+", s: "6", ap: "-2", d: "3", abilities: ["Assault"] },
+            { name: "Laser Lance", range: "Melee", a: "3", skill: "3+", s: "6", ap: "-2", d: "3", abilities: ["Lance"] }
+          ]
+        },
+        {
+          id: "solar-carbine",
+          name: "Solar Carbine",
+          type: "ranged",
+          profiles: [{ name: "Solar Carbine", range: "18\"", a: "2", skill: "3+", s: "4", ap: "0", d: "1", abilities: ["Rapid Fire 2"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "agile-reach-aeldari",
+          name: "Agile Reach",
+          label: "Agile Reach",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "drakolithe-aeldari",
+          name: "Drakolithe (Once per battle, per token)",
+          label: "Drakolithe (Once per battle, per token)",
+          kind: "unit",
+          wargear: "drakolithe-once-per-battle-per-token",
+          phases: [],
+          text: "Each time an enemy unit ends a move, you can use this ability, once per battle for each copy of this wargear its unit is equipped with, while the triggering unit is within 8\" of this unit and this unit is unengaged or while the triggering unit is within Engagement Range of this unit:\n  - Roll one D6: on a 3+, the triggering unit suffers 1 mortal wound.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "on-the-hunt-aeldari",
+          name: "On the Hunt",
+          label: "On the Hunt",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this unit is selected to make a Fall Back move:\n  - This unit is eligible to shoot even if it Fell Back this turn.\n  - This unit is eligible to declare a charge even if it Fell Back this turn.",
+          generated: true,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Dragon Knight Leader",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Dragon Knight",
+          min: 2,
+          max: 5,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "drakesteed-fangs-and-talons": "Drakesteed Fangs and Talons",
+        "laser-lance-dragon-knights": "Laser lance",
+        "solar-carbine": "Solar Carbine",
+        "drakolithe-once-per-battle-per-token": "Drakolithe (Once per battle, per token)"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Dragon Knight Leader",
+            label: "Dragon Knight Leader",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["drakesteed-fangs-and-talons", 1], ["laser-lance-dragon-knights", 1], ["solar-carbine", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["drakesteed-fangs-and-talons", 1], ["laser-lance-dragon-knights", 1], ["solar-carbine", 1]],
+            bare: 0,
+            caps: [["drakesteed-fangs-and-talons", 1], ["laser-lance-dragon-knights", 1], ["solar-carbine", 1]],
+            individual: false
+          },
+          {
+            name: "Dragon Knight",
+            label: "Dragon Knight",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["drakesteed-fangs-and-talons", 1], ["laser-lance-dragon-knights", 1], ["solar-carbine", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["drakesteed-fangs-and-talons", 1], ["laser-lance-dragon-knights", 1], ["solar-carbine", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [{ picks: 4, repeats: true, choices: [[], [["drakolithe-once-per-battle-per-token", 1]]] }],
+        unitCaps: [],
+        limits: [{ row: null, points: [[3, 2, null], [6, 4, null]], choices: [[["drakolithe-once-per-battle-per-token", 1]]] }],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [1, 2],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[0]] }], [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]],
+                unit: [[0, 0, 0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [1, 3],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]
+                ],
+                unit: [[0, 0, 0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0, 0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0, 0, 0]]
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "eldrad-ulthran",
+      name: "Eldrad Ulthran",
+      aliases: [],
+      bsdata: ["f48e-276e-a997-c90e"],
+      itemRefs: { "2508-731f-33dc-aa18": "mind-war", "fd44-199-d6cd-b11b": "shuriken-pistol-eldrad-ulthran" },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Aeldari", "Psyker", "Farseer", "Eldrad Ulthran"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Infantry", "Character", "Epic Hero", "Aeldari", "Psyker", "Farseer", "Eldrad Ulthran", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 120, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["diviner-of-futures-aeldari", "doom-aeldari", "leader", "battle-focus-aeldari"],
+      profiles: [{ name: "Eldrad Ulthran", stats: { M: "7\"", T: "4", SV: "6+", W: "5", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "mind-war",
+          name: "Mind War",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Mind War",
+              range: "18\"",
+              a: "1",
+              skill: "2+",
+              s: "5",
+              ap: "-2",
+              d: "D6",
+              abilities: ["Anti-Character 4+", "Precision", "Psychic"]
+            }
+          ]
+        },
+        {
+          id: "shuriken-pistol-eldrad-ulthran",
+          name: "Shuriken pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Shuriken pistol", range: "12\"", a: "1", skill: "2+", s: "4", ap: "-1", d: "1", abilities: ["Assault", "Pistol"] }
+          ]
+        },
+        {
+          id: "the-staff-of-ulthamar-and-witchblade",
+          name: "The Staff of Ulthamar and witchblade",
+          type: "melee",
+          profiles: [
+            {
+              name: "The Staff of Ulthamar and witchblade",
+              range: "Melee",
+              a: "3",
+              skill: "2+",
+              s: "5",
+              ap: "-1",
+              d: "2",
+              abilities: ["Anti-Infantry 2+", "Psychic"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "diviner-of-futures-aeldari",
+          name: "Diviner of Futures",
+          label: "Diviner of Futures",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "At the start of your Command phase, while this model is on the battlefield, you gain 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "doom-aeldari",
+          name: "Doom (Psychic)",
+          label: "Doom (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "shooting", "fight"],
+          text: "At the end of your Movement phase:\n  - Select one enemy unit that is within 18\" of this model and visible to this model (your Doom Target). Until the start of your next Command phase, each time a friendly unit makes an attack against it, add 1 to friendly AELDARI models' Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Eldrad Ulthran",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "mind-war": "Mind War",
+        "shuriken-pistol-eldrad-ulthran": "Shuriken pistol",
+        "the-staff-of-ulthamar-and-witchblade": "The Staff of Ulthamar and witchblade"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Eldrad Ulthran",
+            label: "Eldrad Ulthran",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["mind-war", 1], ["shuriken-pistol-eldrad-ulthran", 1], ["the-staff-of-ulthamar-and-witchblade", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["mind-war", 1], ["shuriken-pistol-eldrad-ulthran", 1], ["the-staff-of-ulthamar-and-witchblade", 1]],
+            bare: 0,
+            caps: [["mind-war", 1], ["shuriken-pistol-eldrad-ulthran", 1], ["the-staff-of-ulthamar-and-witchblade", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["guardian-defenders", "storm-guardians"], groups: [] }
+    },
+    {
+      id: "falcon",
+      name: "Falcon",
+      aliases: [],
+      bsdata: ["1d83-167-486c-bac4"],
+      itemRefs: {
+        "71e2-5897-d6fe-1201": "bright-lance-falcon",
+        "6823-46fe-4f90-fad7": "missile-launcher-falcon",
+        "dc24-cfc3-17f7-c4fb": "pulse-laser",
+        "e8b5-20aa-b1db-d67": "pulse-laser",
+        "ee5e-7281-3cc1-1f1e": "pulse-laser",
+        "b059-adc7-9243-df68": "scatter-laser-falcon",
+        "5ecd-e81f-265f-7a9c": "shuriken-cannon-falcon",
+        "453b-e939-8b7d-68a2": "starcannon-falcon",
+        "0dde-81d8-39ed-cf25": "twin-shuriken-catapult",
+        "3b3c-86d-bc64-9e09": "twin-shuriken-catapult",
+        "511-add5-c4b5-4302": "twin-shuriken-catapult",
+        "60a9-f52b-f86c-723": "twin-shuriken-catapult",
+        "68be-f35c-9028-6ca6": "twin-shuriken-catapult",
+        "95b4-82a0-3a41-37df": "twin-shuriken-catapult",
+        "98de-a312-5629-ce5b": "twin-shuriken-catapult",
+        "b9d3-701e-a87f-a83d": "twin-shuriken-catapult",
+        "e8fe-8098-2150-7d5d": "twin-shuriken-catapult",
+        "ee01-8949-aeb9-378": "twin-shuriken-catapult",
+        "1d81-e20d-4b11-5d77": "wraithbone-hull",
+        "318b-bd88-7162-2ce2": "wraithbone-hull",
+        "3942-83ab-8d26-66fa": "wraithbone-hull",
+        "69d8-4688-5098-a4ba": "wraithbone-hull",
+        "8e1c-783b-f90a-c521": "wraithbone-hull",
+        "93aa-b39f-e09b-4bd0": "wraithbone-hull",
+        "9ed4-ce2-2800-4116": "wraithbone-hull"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Aeldari", "Transport", "Fly", "Falcon", "Frame"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Vehicle", "Aeldari", "Transport", "Fly", "Falcon", "Frame", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 130, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["fire-support-aeldari", "deep-strike", "deadly-demise", "damaged", "battle-focus-aeldari"],
+      profiles: [{ name: "Falcon", stats: { M: "14\"", T: "9", SV: "3+", W: "12", LD: "7+", OC: "3", INV: "-" }, notes: "" }],
+      base: "Flying base (large)",
+      weapons: [
+        {
+          id: "bright-lance-falcon",
+          name: "Bright lance",
+          type: "ranged",
+          profiles: [{ name: "Bright lance", range: "36\"", a: "1", skill: "3+", s: "12", ap: "-3", d: "D6+2", abilities: [] }]
+        },
+        {
+          id: "missile-launcher-falcon",
+          name: "Missile launcher",
+          type: "ranged",
+          profiles: [
+            { name: "Sunburst", range: "48\"", a: "D6", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Blast"] },
+            { name: "Starshot", range: "48\"", a: "1", skill: "3+", s: "10", ap: "-2", d: "D6", abilities: [] }
+          ]
+        },
+        {
+          id: "pulse-laser",
+          name: "Pulse laser",
+          type: "ranged",
+          profiles: [{ name: "Pulse laser", range: "48\"", a: "3", skill: "3+", s: "9", ap: "-2", d: "D6", abilities: [] }]
+        },
+        {
+          id: "scatter-laser-falcon",
+          name: "Scatter laser",
+          type: "ranged",
+          profiles: [
+            { name: "Scatter laser", range: "36\"", a: "6", skill: "3+", s: "5", ap: "0", d: "1", abilities: ["Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "shuriken-cannon-falcon",
+          name: "Shuriken cannon",
+          type: "ranged",
+          profiles: [{ name: "Shuriken cannon", range: "24\"", a: "3", skill: "3+", s: "6", ap: "-1", d: "2", abilities: ["Lethal Hits"] }]
+        },
+        {
+          id: "starcannon-falcon",
+          name: "Starcannon",
+          type: "ranged",
+          profiles: [{ name: "Starcannon", range: "36\"", a: "2", skill: "3+", s: "8", ap: "-3", d: "2", abilities: [] }]
+        },
+        {
+          id: "twin-shuriken-catapult",
+          name: "Twin shuriken catapult",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin shuriken catapult",
+              range: "18\"",
+              a: "2",
+              skill: "3+",
+              s: "4",
+              ap: "-1",
+              d: "1",
+              abilities: ["Assault", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "wraithbone-hull",
+          name: "Wraithbone hull",
+          type: "melee",
+          profiles: [{ name: "Wraithbone hull", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "fire-support-aeldari",
+          name: "Fire Support",
+          label: "Fire Support",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "shooting", "fight"],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the end of the turn:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence (your Fire Support Target). Until the end of the turn, each time a friendly unit makes an attack against it, if the attacking unit disembarked from this Transport this turn, you can re-roll Wound rolls for attacks made by friendly models.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 6, excluded: ["Jump Pack"] },
+      rows: [
+        {
+          name: "Falcon",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "bright-lance-falcon": "Bright lance",
+        "missile-launcher-falcon": "Missile launcher",
+        "pulse-laser": "Pulse laser",
+        "scatter-laser-falcon": "Scatter laser",
+        "shuriken-cannon-falcon": "Shuriken cannon",
+        "starcannon-falcon": "Starcannon",
+        "twin-shuriken-catapult": "Twin shuriken catapult",
+        "wraithbone-hull": "Wraithbone hull"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Falcon",
+            label: "Falcon",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["bright-lance-falcon", 1], ["shuriken-cannon-falcon", 1]],
+                  [["bright-lance-falcon", 1], ["twin-shuriken-catapult", 1]],
+                  [["missile-launcher-falcon", 1], ["shuriken-cannon-falcon", 1]],
+                  [["missile-launcher-falcon", 1], ["twin-shuriken-catapult", 1]],
+                  [["scatter-laser-falcon", 1], ["shuriken-cannon-falcon", 1]],
+                  [["scatter-laser-falcon", 1], ["twin-shuriken-catapult", 1]],
+                  [["shuriken-cannon-falcon", 1], ["starcannon-falcon", 1]],
+                  [["shuriken-cannon-falcon", 1], ["twin-shuriken-catapult", 1]],
+                  [["shuriken-cannon-falcon", 2]],
+                  [["starcannon-falcon", 1], ["twin-shuriken-catapult", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["pulse-laser", 1], ["wraithbone-hull", 1]]] }
+            ],
+            alternate: [],
+            template: [["pulse-laser", 1], ["scatter-laser-falcon", 1], ["twin-shuriken-catapult", 1], ["wraithbone-hull", 1]],
+            bare: 0,
+            caps: [
+              ["bright-lance-falcon", 1],
+              ["missile-launcher-falcon", 1],
+              ["pulse-laser", 1],
+              ["scatter-laser-falcon", 1],
+              ["shuriken-cannon-falcon", 2],
+              ["starcannon-falcon", 1],
+              ["twin-shuriken-catapult", 1],
+              ["wraithbone-hull", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[5], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "farseer",
+      name: "Farseer",
+      aliases: [],
+      bsdata: ["b2f5-8219-f875-917e"],
+      itemRefs: {
+        "5caa-585-9873-9ae9": "eldritch-storm",
+        "f47a-b7c0-8257-4fc7": "eldritch-storm",
+        "8f86-fdd5-94e2-9f11": "shuriken-pistol-farseer",
+        "8e89-ff15-231c-1305": "singing-spear-farseer",
+        "8afd-f357-bb3-788f": "witchblade-farseer"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Aeldari", "Psyker", "Farseer"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Infantry", "Character", "Aeldari", "Psyker", "Farseer", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 60, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["guide-aeldari", "leader", "branching-fates-aeldari", "battle-focus-aeldari"],
+      profiles: [{ name: "Farseer", stats: { M: "7\"", T: "3", SV: "6+", W: "4", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "25mm",
+      weapons: [
+        {
+          id: "eldritch-storm",
+          name: "Eldritch Storm",
+          type: "ranged",
+          profiles: [
+            { name: "Eldritch Storm", range: "24\"", a: "D6", skill: "3+", s: "6", ap: "-2", d: "D3", abilities: ["Blast", "Psychic"] }
+          ]
+        },
+        {
+          id: "shuriken-pistol-farseer",
+          name: "Shuriken pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Shuriken pistol", range: "12\"", a: "1", skill: "2+", s: "4", ap: "-1", d: "1", abilities: ["Assault", "Pistol"] }
+          ]
+        },
+        {
+          id: "singing-spear-farseer",
+          name: "Singing spear",
+          type: "ranged",
+          profiles: [
+            { name: "Ranged", range: "12\"", a: "1", skill: "2+", s: "9", ap: "0", d: "3", abilities: ["Assault", "Psychic"] },
+            { name: "Melee", range: "Melee", a: "2", skill: "2+", s: "3", ap: "0", d: "3", abilities: ["Psychic"] }
+          ]
+        },
+        {
+          id: "witchblade-farseer",
+          name: "Witchblade",
+          type: "melee",
+          profiles: [
+            { name: "Witchblade", range: "Melee", a: "2", skill: "2+", s: "3", ap: "0", d: "2", abilities: ["Anti-Infantry 2+", "Psychic"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "guide-aeldari",
+          name: "Guide (Psychic)",
+          label: "Guide (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "shooting", "fight"],
+          text: "At the end of your Movement phase, once per turn per unit:\n  - Select one enemy unit that is within 18\" of this model and visible to this model (your Guide Target). Until the start of your next Command phase, each time a friendly unit makes an attack against it, add 1 to friendly AELDARI models' Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "branching-fates-aeldari",
+          name: "Branching Fates",
+          label: "Branching Fates",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Farseer",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "eldritch-storm": "Eldritch Storm",
+        "shuriken-pistol-farseer": "Shuriken pistol",
+        "singing-spear-farseer": "Singing spear",
+        "witchblade-farseer": "Witchblade"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Farseer",
+            label: "Farseer",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["eldritch-storm", 1], ["shuriken-pistol-farseer", 1]]] },
+              { picks: 1, repeats: false, choices: [[["singing-spear-farseer", 1]], [["witchblade-farseer", 1]]] }
+            ],
+            alternate: [],
+            template: [["eldritch-storm", 1], ["shuriken-pistol-farseer", 1], ["witchblade-farseer", 1]],
+            bare: 0,
+            caps: [["eldritch-storm", 1], ["shuriken-pistol-farseer", 1], ["singing-spear-farseer", 1], ["witchblade-farseer", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["guardian-defenders", "storm-guardians"], groups: [] }
+    },
+    {
+      id: "farseer-skyrunner",
+      name: "Farseer Skyrunner",
+      aliases: [],
+      bsdata: ["833b-55bc-73be-8862"],
+      itemRefs: {
+        "5caa-585-9873-9ae9": "eldritch-storm",
+        "f47a-b7c0-8257-4fc7": "eldritch-storm",
+        "1f44-f19-2abd-f1ac": "shuriken-pistol",
+        "2119-f4d4-2ece-31d9": "shuriken-pistol",
+        "3878-3965-4758-16b7": "shuriken-pistol",
+        "3992-6c24-5331-9100": "shuriken-pistol",
+        "3e10-daa7-73da-1ad2": "shuriken-pistol",
+        "62af-d73d-053c-dad9": "shuriken-pistol",
+        "6783-a483-98bc-4f87": "shuriken-pistol",
+        "6b13-b1b2-b1b2-a72e": "shuriken-pistol",
+        "6da9-98ba-21fd-4bf2": "shuriken-pistol",
+        "7115-869-942a-766c": "shuriken-pistol",
+        "8c4f-4f5e-a69d-e335": "shuriken-pistol",
+        "8f8f-983d-3283-262d": "shuriken-pistol",
+        "9c41-e9c2-5f62-7a76": "shuriken-pistol",
+        "adf0-d7bf-2033-6303": "shuriken-pistol",
+        "b022-c256-b6a3-e636": "shuriken-pistol",
+        "c7bb-1a7a-0b53-289c": "shuriken-pistol",
+        "ea69-fd60-7ad7-5a33": "shuriken-pistol",
+        "eb85-9e4d-2252-1641": "shuriken-pistol",
+        "e1b4-2787-f402-c30d": "singing-spear-farseer-skyrunner",
+        "0dde-81d8-39ed-cf25": "twin-shuriken-catapult",
+        "3b3c-86d-bc64-9e09": "twin-shuriken-catapult",
+        "511-add5-c4b5-4302": "twin-shuriken-catapult",
+        "60a9-f52b-f86c-723": "twin-shuriken-catapult",
+        "68be-f35c-9028-6ca6": "twin-shuriken-catapult",
+        "95b4-82a0-3a41-37df": "twin-shuriken-catapult",
+        "98de-a312-5629-ce5b": "twin-shuriken-catapult",
+        "b9d3-701e-a87f-a83d": "twin-shuriken-catapult",
+        "e8fe-8098-2150-7d5d": "twin-shuriken-catapult",
+        "ee01-8949-aeb9-378": "twin-shuriken-catapult",
+        "b911-1e91-721f-9628": "witchblade-farseer-skyrunner"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Character", "Aeldari", "Fly", "Psyker", "Farseer", "Farseer Skyrunner"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Mounted", "Character", "Aeldari", "Fly", "Psyker", "Farseer", "Farseer Skyrunner", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 60, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["branching-fates-farseer-skyrunner-aeldari", "leader", "misfortune-aeldari", "battle-focus-aeldari"],
+      profiles: [{ name: "Farseer Skyrunner", stats: { M: "14\"", T: "4", SV: "6+", W: "5", LD: "6+", OC: "2", INV: "4+" }, notes: "" }],
+      base: "Flying base (small)",
+      weapons: [
+        {
+          id: "eldritch-storm",
+          name: "Eldritch Storm",
+          type: "ranged",
+          profiles: [
+            { name: "Eldritch Storm", range: "24\"", a: "D6", skill: "3+", s: "6", ap: "-2", d: "D3", abilities: ["Blast", "Psychic"] }
+          ]
+        },
+        {
+          id: "shuriken-pistol",
+          name: "Shuriken pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Shuriken pistol", range: "12\"", a: "1", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Assault", "Pistol"] }
+          ]
+        },
+        {
+          id: "singing-spear-farseer-skyrunner",
+          name: "Singing spear",
+          type: "ranged",
+          profiles: [
+            { name: "Ranged", range: "12\"", a: "1", skill: "3+", s: "9", ap: "0", d: "3", abilities: ["Assault", "Psychic"] },
+            { name: "Melee", range: "Melee", a: "2", skill: "2+", s: "3", ap: "0", d: "3", abilities: ["Psychic"] }
+          ]
+        },
+        {
+          id: "twin-shuriken-catapult",
+          name: "Twin shuriken catapult",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin shuriken catapult",
+              range: "18\"",
+              a: "2",
+              skill: "3+",
+              s: "4",
+              ap: "-1",
+              d: "1",
+              abilities: ["Assault", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "witchblade-farseer-skyrunner",
+          name: "Witchblade",
+          type: "melee",
+          profiles: [
+            { name: "Witchblade", range: "Melee", a: "2", skill: "2+", s: "3", ap: "0", d: "2", abilities: ["Anti-Infantry 2+", "Psychic"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "branching-fates-farseer-skyrunner-aeldari",
+          name: "Branching Fates (Psychic)",
+          label: "Branching Fates (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Once per phase per unit, while this model is leading a unit, you can use this ability:\n  Choose one of the following:\n    - One of this unit's Hit rolls counts as 6.\n    - One of this unit's Wound rolls counts as 6.\n    - One of this unit's Damage rolls counts as 6.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "misfortune-aeldari",
+          name: "Misfortune (Psychic)",
+          label: "Misfortune (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "shooting", "fight"],
+          text: "At the end of your Movement phase, once per turn per unit, until the start of your next Command phase, select one enemy unit that is within 18\" of this model and visible to this model. Subtract 1 from that unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Farseer Skyrunner",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "eldritch-storm": "Eldritch Storm",
+        "shuriken-pistol": "Shuriken pistol",
+        "singing-spear-farseer-skyrunner": "Singing spear",
+        "twin-shuriken-catapult": "Twin shuriken catapult",
+        "witchblade-farseer-skyrunner": "Witchblade"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Farseer Skyrunner",
+            label: "Farseer Skyrunner",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["eldritch-storm", 1], ["shuriken-pistol", 1], ["twin-shuriken-catapult", 1]]] },
+              { picks: 1, repeats: false, choices: [[["singing-spear-farseer-skyrunner", 1]], [["witchblade-farseer-skyrunner", 1]]] }
+            ],
+            alternate: [],
+            template: [["eldritch-storm", 1], ["shuriken-pistol", 1], ["twin-shuriken-catapult", 1], ["witchblade-farseer-skyrunner", 1]],
+            bare: 0,
+            caps: [
+              ["eldritch-storm", 1],
+              ["shuriken-pistol", 1],
+              ["singing-spear-farseer-skyrunner", 1],
+              ["twin-shuriken-catapult", 1],
+              ["witchblade-farseer-skyrunner", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["warlock-skyrunners", "windriders"], groups: [] }
+    },
+    {
+      id: "fire-dragons",
+      name: "Fire Dragons",
+      aliases: [],
+      bsdata: ["5374-9e93-8af2-819e"],
+      itemRefs: {
+        "1fd4-6cc8-cb6f-d8a2": "close-combat-weapon",
+        "4ca-fb94-8d40-d81": "close-combat-weapon",
+        "4cce-b917-2cb3-1836": "close-combat-weapon",
+        "4d1-6a3a-85e3-4327": "close-combat-weapon",
+        "5ad0-d99d-b6d1-7d2e": "close-combat-weapon",
+        "6f5b-87a7-49f0-9721": "close-combat-weapon",
+        "aa4c-e3d2-94d9-13da": "close-combat-weapon",
+        "b142-3f0d-a05f-6777": "close-combat-weapon",
+        "f681-31b4-d48d-247f": "close-combat-weapon",
+        "f85a-be7d-dec-f701": "close-combat-weapon",
+        "2527-806a-d6ca-608c": "dragon-axe",
+        "86ce-10e-bf1c-4167": "dragon-fusion-gun-fire-dragons",
+        "5c4f-23ec-64f3-b02e": "dragon-fusion-pistol-fire-dragons",
+        "6d25-ea62-795d-dea0": "dragons-breath-flamer",
+        "63d-c93d-a693-4e9e": "exarchs-dragon-fusion-gun",
+        "f030-db93-d624-5d93": "firepike"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Aeldari", "Grenades", "Aspect Warriors", "Fire Dragons"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Infantry", "Aeldari", "Grenades", "Aspect Warriors", "Fire Dragons", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 110, 1, 2], [6, 10, 240, 1, 2], [5, null, 120, 3, null], [6, 10, 250, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["aspect-shrine-token-aeldari", "assured-destruction-aeldari", "battle-focus-aeldari"],
+      profiles: [
+        { name: "Fire Dragon Exarch", stats: { M: "7\"", T: "3", SV: "3+", W: "2", LD: "6+", OC: "1", INV: "5+" }, notes: "" },
+        { name: "Fire Dragon", stats: { M: "7\"", T: "3", SV: "3+", W: "1", LD: "6+", OC: "1", INV: "5+" }, notes: "" }
+      ],
+      base: "28.5mm",
+      weapons: [
+        {
+          id: "close-combat-weapon",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "3+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "dragon-axe",
+          name: "Dragon axe",
+          type: "melee",
+          profiles: [{ name: "Dragon axe", range: "Melee", a: "3", skill: "3+", s: "6", ap: "-4", d: "D6", abilities: [] }]
+        },
+        {
+          id: "dragon-fusion-gun-fire-dragons",
+          name: "Dragon fusion gun",
+          type: "ranged",
+          profiles: [
+            { name: "Dragon fusion gun", range: "12\"", a: "1", skill: "3+", s: "9", ap: "-4", d: "D6", abilities: ["Assault", "Melta 3"] }
+          ]
+        },
+        {
+          id: "dragon-fusion-pistol-fire-dragons",
+          name: "Dragon fusion pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Dragon fusion pistol",
+              range: "6\"",
+              a: "1",
+              skill: "3+",
+              s: "9",
+              ap: "-4",
+              d: "D6",
+              abilities: ["Assault", "Melta 3", "Pistol"]
+            }
+          ]
+        },
+        {
+          id: "dragons-breath-flamer",
+          name: "Dragon\u2019s breath flamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Dragon\u2019s breath flamer",
+              range: "12\"",
+              a: "D6+2",
+              skill: "N/A",
+              s: "6",
+              ap: "-2",
+              d: "1",
+              abilities: ["Assault", "Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "exarchs-dragon-fusion-gun",
+          name: "Exarch\u2019s Dragon fusion gun",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Exarch\u2019s Dragon fusion gun",
+              range: "12\"",
+              a: "1",
+              skill: "3+",
+              s: "9",
+              ap: "-4",
+              d: "D6",
+              abilities: ["Assault", "Melta 6"]
+            }
+          ]
+        },
+        {
+          id: "firepike",
+          name: "Firepike",
+          type: "ranged",
+          profiles: [
+            { name: "Firepike", range: "18\"", a: "1", skill: "3+", s: "12", ap: "-4", d: "D6", abilities: ["Assault", "Melta 3"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "aspect-shrine-token-aeldari",
+          name: "Aspect Shrine Token",
+          label: "Aspect Shrine Token",
+          kind: "unit",
+          wargear: "aspect-shrine-token",
+          phases: [],
+          text: "Choose one of the following:\n  - This unit's Hit rolls count as 6.\n  - This unit's Wound rolls count as 6.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "assured-destruction-aeldari",
+          name: "Assured Destruction",
+          label: "Assured Destruction",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "During your Shooting phase, while making ranged attacks against MONSTER or VEHICLE targets, until the end of the phase, you can use this ability:\n  - You can re-roll Hit rolls.\n  - You can re-roll Wound rolls.\n  - You can re-roll Damage rolls.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Fire Dragon Exarch",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Fire Dragon",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "close-combat-weapon": "Close combat weapon",
+        "dragon-axe": "Dragon axe",
+        "dragon-fusion-gun-fire-dragons": "Dragon fusion gun",
+        "dragon-fusion-pistol-fire-dragons": "Dragon fusion pistol",
+        "dragons-breath-flamer": "Dragon\u2019s breath flamer",
+        "exarchs-dragon-fusion-gun": "Exarch\u2019s Dragon fusion gun",
+        firepike: "Firepike",
+        "aspect-shrine-token": "Aspect Shrine token"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Fire Dragon Exarch",
+            label: "Fire Dragon Exarch",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["dragon-axe", 1], ["dragon-fusion-pistol-fire-dragons", 1]],
+                  [["dragons-breath-flamer", 1]],
+                  [["exarchs-dragon-fusion-gun", 1]],
+                  [["firepike", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon", 1], ["exarchs-dragon-fusion-gun", 1]],
+            bare: 0,
+            caps: [
+              ["close-combat-weapon", 1],
+              ["dragon-axe", 1],
+              ["dragon-fusion-pistol-fire-dragons", 1],
+              ["dragons-breath-flamer", 1],
+              ["exarchs-dragon-fusion-gun", 1],
+              ["firepike", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Fire Dragon",
+            label: "Fire Dragon",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["close-combat-weapon", 1], ["dragon-fusion-gun-fire-dragons", 1]]] }],
+            alternate: [],
+            template: [["close-combat-weapon", 1], ["dragon-fusion-gun-fire-dragons", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [{ picks: 2, repeats: true, choices: [[], [["aspect-shrine-token", 1]]] }],
+        unitCaps: [],
+        limits: [{ row: null, points: [[5, 1, null], [10, 2, null]], choices: [[["aspect-shrine-token", 1]]] }],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [2]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [2]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [2]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [2]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [2]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [2]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "fire-prism",
+      name: "Fire Prism",
+      aliases: [],
+      bsdata: ["9940-a69b-682e-ccf4"],
+      itemRefs: {
+        "4704-9a49-8dee-2852": "prism-cannon",
+        "5ba-f7a8-4424-da82": "shuriken-cannon-fire-prism",
+        "0dde-81d8-39ed-cf25": "twin-shuriken-catapult",
+        "3b3c-86d-bc64-9e09": "twin-shuriken-catapult",
+        "511-add5-c4b5-4302": "twin-shuriken-catapult",
+        "60a9-f52b-f86c-723": "twin-shuriken-catapult",
+        "68be-f35c-9028-6ca6": "twin-shuriken-catapult",
+        "95b4-82a0-3a41-37df": "twin-shuriken-catapult",
+        "98de-a312-5629-ce5b": "twin-shuriken-catapult",
+        "b9d3-701e-a87f-a83d": "twin-shuriken-catapult",
+        "e8fe-8098-2150-7d5d": "twin-shuriken-catapult",
+        "ee01-8949-aeb9-378": "twin-shuriken-catapult",
+        "1d81-e20d-4b11-5d77": "wraithbone-hull",
+        "318b-bd88-7162-2ce2": "wraithbone-hull",
+        "3942-83ab-8d26-66fa": "wraithbone-hull",
+        "69d8-4688-5098-a4ba": "wraithbone-hull",
+        "8e1c-783b-f90a-c521": "wraithbone-hull",
+        "93aa-b39f-e09b-4bd0": "wraithbone-hull",
+        "9ed4-ce2-2800-4116": "wraithbone-hull"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Aeldari", "Fly", "Fire Prism", "Frame"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Vehicle", "Aeldari", "Fly", "Fire Prism", "Frame", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 150, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["crystal-matrix-aeldari", "deadly-demise", "damaged", "battle-focus-aeldari"],
+      profiles: [{ name: "Fire Prism", stats: { M: "14\"", T: "9", SV: "3+", W: "12", LD: "7+", OC: "3", INV: "-" }, notes: "" }],
+      base: "Flying base (large)",
+      weapons: [
+        {
+          id: "prism-cannon",
+          name: "Prism cannon",
+          type: "ranged",
+          profiles: [
+            { name: "Dispersed pulse", range: "60\"", a: "2D6", skill: "3+", s: "6", ap: "-2", d: "2", abilities: ["Blast"] },
+            { name: "Focused lances", range: "60\"", a: "2", skill: "3+", s: "18", ap: "-4", d: "6", abilities: ["Linked Fire"] }
+          ]
+        },
+        {
+          id: "shuriken-cannon-fire-prism",
+          name: "Shuriken cannon",
+          type: "ranged",
+          profiles: [{ name: "Shuriken cannon", range: "24\"", a: "3", skill: "3+", s: "6", ap: "-1", d: "2", abilities: ["Lethal Hits"] }]
+        },
+        {
+          id: "twin-shuriken-catapult",
+          name: "Twin shuriken catapult",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin shuriken catapult",
+              range: "18\"",
+              a: "2",
+              skill: "3+",
+              s: "4",
+              ap: "-1",
+              d: "1",
+              abilities: ["Assault", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "wraithbone-hull",
+          name: "Wraithbone hull",
+          type: "melee",
+          profiles: [{ name: "Wraithbone hull", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "crystal-matrix-aeldari",
+          name: "Crystal Matrix",
+          label: "Crystal Matrix",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "When this model is selected to shoot, you can use this ability, until the end of the phase:\n  - You can re-roll one Hit roll.\n  - You can re-roll one Wound roll.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Fire Prism",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "prism-cannon": "Prism cannon",
+        "shuriken-cannon-fire-prism": "Shuriken cannon",
+        "twin-shuriken-catapult": "Twin shuriken catapult",
+        "wraithbone-hull": "Wraithbone hull"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Fire Prism",
+            label: "Fire Prism",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["prism-cannon", 1], ["wraithbone-hull", 1]]] },
+              { picks: 1, repeats: false, choices: [[["shuriken-cannon-fire-prism", 1]], [["twin-shuriken-catapult", 1]]] }
+            ],
+            alternate: [],
+            template: [["prism-cannon", 1], ["twin-shuriken-catapult", 1], ["wraithbone-hull", 1]],
+            bare: 0,
+            caps: [["prism-cannon", 1], ["shuriken-cannon-fire-prism", 1], ["twin-shuriken-catapult", 1], ["wraithbone-hull", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "fuegan",
+      name: "Fuegan",
+      aliases: [],
+      bsdata: ["9262-3993-1368-be5a"],
+      itemRefs: { "5cc3-9b34-8587-7247": "searsong", "9bf-c8ba-a4aa-d12b": "the-fire-axe" },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Aeldari", "Grenades", "Aspect Warrior", "Phoenix Lord", "Fuegan"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Infantry", "Character", "Epic Hero", "Aeldari", "Grenades", "Aspect Warrior", "Phoenix Lord", "Fuegan", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 130, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["burning-lance-aeldari", "leader", "unquenchable-resolve-aeldari", "battle-focus-aeldari"],
+      profiles: [{ name: "Fuegan", stats: { M: "7\"", T: "3", SV: "2+", W: "5", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "searsong",
+          name: "Searsong",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Beam",
+              range: "12\"",
+              a: "3",
+              skill: "2+",
+              s: "8",
+              ap: "-3",
+              d: "2",
+              abilities: ["Assault", "Melta 1", "Sustained Hits 2"]
+            },
+            { name: "Lance", range: "18\"", a: "1", skill: "2+", s: "14", ap: "-4", d: "D6", abilities: ["Assault", "Melta 6"] }
+          ]
+        },
+        {
+          id: "the-fire-axe",
+          name: "The Fire Axe",
+          type: "melee",
+          profiles: [{ name: "The Fire Axe", range: "Melee", a: "6", skill: "2+", s: "5", ap: "-4", d: "3", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "burning-lance-aeldari",
+          name: "Burning Lance",
+          label: "Burning Lance",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While this model is leading a unit, add 6\" to the Range characteristic of ranged weapons with [MELTA] equipped by models in this unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "unquenchable-resolve-aeldari",
+          name: "Unquenchable Resolve",
+          label: "Unquenchable Resolve",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "At the end of each phase, if this model was destroyed this phase (one or more times), the first time this battle per model, roll one D6: on a 2+, this model can be set up on the battlefield more than 1\" away from all enemy models, with its full wounds remaining.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Fuegan",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { searsong: "Searsong", "the-fire-axe": "The Fire Axe" },
+      loadout: {
+        rows: [
+          {
+            name: "Fuegan",
+            label: "Fuegan",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["searsong", 1], ["the-fire-axe", 1]]] }],
+            alternate: [],
+            template: [["searsong", 1], ["the-fire-axe", 1]],
+            bare: 0,
+            caps: [["searsong", 1], ["the-fire-axe", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["fire-dragons"], groups: [] }
+    },
+    {
+      id: "guardian-defenders",
+      name: "Guardian Defenders",
+      aliases: [],
+      bsdata: ["e78a-4442-4ed2-66bf"],
+      itemRefs: {
+        "71e2-5897-d6fe-1201": "bright-lance-guardian-defenders",
+        "64b1-a3d5-740d-f277": "close-combat-weapon-guardian-defenders",
+        "6823-46fe-4f90-fad7": "missile-launcher-guardian-defenders",
+        "b059-adc7-9243-df68": "scatter-laser-guardian-defenders",
+        "2860-d055-342e-9ad5": "shuriken-catapult",
+        "453b-e939-8b7d-68a2": "starcannon-guardian-defenders"
+      },
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Battleline", "Aeldari", "Grenades", "Guardians", "Guardian Defenders"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Infantry", "Battleline", "Aeldari", "Grenades", "Guardians", "Guardian Defenders", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[11, null, 90, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["fleet-of-foot-aeldari", "crewed-platform-aeldari", "battle-focus-aeldari"],
+      profiles: [
+        { name: "Guardian Defender", stats: { M: "7\"", T: "3", SV: "4+", W: "1", LD: "7+", OC: "2", INV: "-" }, notes: "" },
+        { name: "Heavy Weapon Platform", stats: { M: "7\"", T: "3", SV: "4+", W: "2", LD: "7+", OC: "0", INV: "-" }, notes: "" }
+      ],
+      base: "28.5mm",
+      weapons: [
+        {
+          id: "bright-lance-guardian-defenders",
+          name: "Bright lance",
+          type: "ranged",
+          profiles: [{ name: "Bright lance", range: "36\"", a: "1", skill: "3+", s: "12", ap: "-3", d: "D6+2", abilities: [] }]
+        },
+        {
+          id: "close-combat-weapon-guardian-defenders",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "1", skill: "3+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "missile-launcher-guardian-defenders",
+          name: "Missile launcher",
+          type: "ranged",
+          profiles: [
+            { name: "Sunburst", range: "48\"", a: "D6", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Blast"] },
+            { name: "Starshot", range: "48\"", a: "1", skill: "3+", s: "10", ap: "-2", d: "D6", abilities: [] }
+          ]
+        },
+        {
+          id: "scatter-laser-guardian-defenders",
+          name: "Scatter laser",
+          type: "ranged",
+          profiles: [
+            { name: "Scatter laser", range: "36\"", a: "6", skill: "3+", s: "5", ap: "0", d: "1", abilities: ["Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "shuriken-cannon-guardian-defenders",
+          name: "Shuriken cannon",
+          type: "ranged",
+          profiles: [{ name: "Shuriken cannon", range: "24\"", a: "3", skill: "3+", s: "6", ap: "-1", d: "2", abilities: ["Lethal Hits"] }]
+        },
+        {
+          id: "shuriken-catapult",
+          name: "Shuriken catapult",
+          type: "ranged",
+          profiles: [{ name: "Shuriken catapult", range: "18\"", a: "2", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Assault"] }]
+        },
+        {
+          id: "starcannon-guardian-defenders",
+          name: "Starcannon",
+          type: "ranged",
+          profiles: [{ name: "Starcannon", range: "36\"", a: "2", skill: "3+", s: "8", ap: "-3", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "fleet-of-foot-aeldari",
+          name: "Fleet of Foot",
+          label: "Fleet of Foot",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Until the end of the battle round:\n  - The Fade Back manoeuvre used by this unit can be used without spending CP.\n  - This unit's Battle Focus ability has no limit on its number of uses.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "crewed-platform-aeldari",
+          name: "Crewed Platform",
+          label: "Crewed Platform",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When the last GUARDIAN DEFENDER model in this unit is destroyed, destroy HEAVY WEAPON PLATFORM models in this unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Guardian Defender",
+          min: 10,
+          max: 10,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Heavy Weapon Platform",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "bright-lance-guardian-defenders": "Bright lance",
+        "close-combat-weapon-guardian-defenders": "Close combat weapon",
+        "missile-launcher-guardian-defenders": "Missile launcher",
+        "scatter-laser-guardian-defenders": "Scatter laser",
+        "shuriken-cannon-guardian-defenders": "Shuriken cannon",
+        "shuriken-catapult": "Shuriken catapult",
+        "starcannon-guardian-defenders": "Starcannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Guardian Defender",
+            label: "Guardian Defender",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["close-combat-weapon-guardian-defenders", 1], ["shuriken-catapult", 1]]] }],
+            alternate: [],
+            template: [["close-combat-weapon-guardian-defenders", 1], ["shuriken-catapult", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          },
+          {
+            name: "Heavy Weapon Platform",
+            label: "Heavy Weapon Platform",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["bright-lance-guardian-defenders", 1]],
+                  [["missile-launcher-guardian-defenders", 1]],
+                  [["scatter-laser-guardian-defenders", 1]],
+                  [["shuriken-cannon-guardian-defenders", 1]],
+                  [["starcannon-guardian-defenders", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon-guardian-defenders", 1]]] }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon-guardian-defenders", 1], ["shuriken-cannon-guardian-defenders", 1]],
+            bare: 0,
+            caps: [
+              ["bright-lance-guardian-defenders", 1],
+              ["close-combat-weapon-guardian-defenders", 1],
+              ["missile-launcher-guardian-defenders", 1],
+              ["scatter-laser-guardian-defenders", 1],
+              ["shuriken-cannon-guardian-defenders", 1],
+              ["starcannon-guardian-defenders", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 11,
+          splits: [
+            {
+              rows: [10, 1],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ],
+                  [{ mode: "regular", picks: [[3], [0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "hemlock-wraithfighter",
+      name: "Hemlock Wraithfighter",
+      aliases: [],
+      bsdata: ["551b-900c-3681-8f11"],
+      itemRefs: {
+        "a9bd-cba0-4b8-1c66": "heavy-d-scythe",
+        "1d81-e20d-4b11-5d77": "wraithbone-hull",
+        "318b-bd88-7162-2ce2": "wraithbone-hull",
+        "3942-83ab-8d26-66fa": "wraithbone-hull",
+        "69d8-4688-5098-a4ba": "wraithbone-hull",
+        "8e1c-783b-f90a-c521": "wraithbone-hull",
+        "93aa-b39f-e09b-4bd0": "wraithbone-hull",
+        "9ed4-ce2-2800-4116": "wraithbone-hull"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Aeldari", "Fly", "Aircraft", "Psyker", "Wraith Construct", "Hemlock Wraithfighter"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Vehicle", "Aeldari", "Fly", "Aircraft", "Psyker", "Wraith Construct", "Hemlock Wraithfighter", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 155, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["mindshock-pod-aeldari", "damaged"],
+      profiles: [{ name: "Hemlock Wraithfighter", stats: { M: "-", T: "8", SV: "3+", W: "12", LD: "6+", OC: "-", INV: "-" }, notes: "" }],
+      base: "120 x 92mm",
+      weapons: [
+        {
+          id: "heavy-d-scythe",
+          name: "Heavy D-scythe",
+          type: "ranged",
+          profiles: [{ name: "Heavy D-scythe", range: "18\"", a: "D6", skill: "4+", s: "12", ap: "-4", d: "2", abilities: ["Blast"] }]
+        },
+        {
+          id: "wraithbone-hull",
+          name: "Wraithbone hull",
+          type: "melee",
+          profiles: [{ name: "Wraithbone hull", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "mindshock-pod-aeldari",
+          name: "Mindshock Pod (Aura, Psychic)",
+          label: "Mindshock Pod (Aura, Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "While an enemy unit is within 9\" of this model, subtract 1 from that unit's Battle-shock rolls; subtract 1 from that unit's Leadership rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Hemlock Wraithfighter",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "heavy-d-scythe": "Heavy D-scythe", "wraithbone-hull": "Wraithbone hull" },
+      loadout: {
+        rows: [
+          {
+            name: "Hemlock Wraithfighter",
+            label: "Hemlock Wraithfighter",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["heavy-d-scythe", 2], ["wraithbone-hull", 1]]] }],
+            alternate: [],
+            template: [["heavy-d-scythe", 2], ["wraithbone-hull", 1]],
+            bare: 0,
+            caps: [["wraithbone-hull", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "howling-banshees",
+      name: "Howling Banshees",
+      aliases: [],
+      bsdata: ["7fcb-9262-474a-7cec"],
+      itemRefs: {
+        "5d9f-a044-9c9f-380f": "banshee-blade-howling-banshees",
+        "e6c4-99b-ec6b-aa24": "banshee-blade-howling-banshees",
+        "9194-37ed-97d9-611b": "executioner-howling-banshees",
+        "3fb9-2bb4-f129-8358": "mirrorswords",
+        "1f44-f19-2abd-f1ac": "shuriken-pistol",
+        "2119-f4d4-2ece-31d9": "shuriken-pistol",
+        "3878-3965-4758-16b7": "shuriken-pistol",
+        "3992-6c24-5331-9100": "shuriken-pistol",
+        "3e10-daa7-73da-1ad2": "shuriken-pistol",
+        "62af-d73d-053c-dad9": "shuriken-pistol",
+        "6783-a483-98bc-4f87": "shuriken-pistol",
+        "6b13-b1b2-b1b2-a72e": "shuriken-pistol",
+        "6da9-98ba-21fd-4bf2": "shuriken-pistol",
+        "7115-869-942a-766c": "shuriken-pistol",
+        "8c4f-4f5e-a69d-e335": "shuriken-pistol",
+        "8f8f-983d-3283-262d": "shuriken-pistol",
+        "9c41-e9c2-5f62-7a76": "shuriken-pistol",
+        "adf0-d7bf-2033-6303": "shuriken-pistol",
+        "b022-c256-b6a3-e636": "shuriken-pistol",
+        "c7bb-1a7a-0b53-289c": "shuriken-pistol",
+        "ea69-fd60-7ad7-5a33": "shuriken-pistol",
+        "eb85-9e4d-2252-1641": "shuriken-pistol",
+        "2fcb-47c5-96e4-0ad7": "triskele"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Aeldari", "Aspect Warriors", "Howling Banshees"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Infantry", "Aeldari", "Aspect Warriors", "Howling Banshees", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 85, null, null], [6, 10, 165, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["acrobatic-aeldari", "aspect-shrine-token-aeldari", "fights-first", "battle-focus-aeldari"],
+      profiles: [
+        { name: "Howling Banshee Exarch", stats: { M: "8\"", T: "3", SV: "4+", W: "2", LD: "6+", OC: "1", INV: "5+" }, notes: "" },
+        { name: "Howling Banshee", stats: { M: "8\"", T: "3", SV: "4+", W: "1", LD: "6+", OC: "1", INV: "5+" }, notes: "" }
+      ],
+      base: "28.5mm",
+      weapons: [
+        {
+          id: "banshee-blade-howling-banshees",
+          name: "Banshee blade",
+          type: "melee",
+          profiles: [
+            { name: "Banshee blade", range: "Melee", a: "2", skill: "2+", s: "4", ap: "-2", d: "2", abilities: ["Anti-Infantry 3+"] }
+          ]
+        },
+        {
+          id: "executioner-howling-banshees",
+          name: "Executioner",
+          type: "melee",
+          profiles: [
+            { name: "Executioner", range: "Melee", a: "3", skill: "2+", s: "6", ap: "-3", d: "3", abilities: ["Anti-Infantry 3+"] }
+          ]
+        },
+        {
+          id: "mirrorswords",
+          name: "Mirrorswords",
+          type: "melee",
+          profiles: [
+            { name: "Mirrorswords", range: "Melee", a: "4", skill: "2+", s: "4", ap: "-2", d: "2", abilities: ["Anti-Infantry 3+"] }
+          ]
+        },
+        {
+          id: "shuriken-pistol",
+          name: "Shuriken pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Shuriken pistol", range: "12\"", a: "1", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Assault", "Pistol"] }
+          ]
+        },
+        {
+          id: "triskele",
+          name: "Triskele",
+          type: "ranged",
+          profiles: [
+            { name: "Ranged", range: "12\"", a: "3", skill: "3+", s: "3", ap: "-1", d: "1", abilities: ["Anti-Infantry 3+", "Assault"] },
+            { name: "Melee", range: "Melee", a: "6", skill: "2+", s: "3", ap: "-1", d: "1", abilities: ["Anti-Infantry 3+"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "acrobatic-aeldari",
+          name: "Acrobatic",
+          label: "Acrobatic",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "charge"],
+          text: "This unit is eligible to declare a charge in a turn in which it Advanced.\nThis unit is eligible to declare a charge in a turn in which it Fell Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "aspect-shrine-token-aeldari",
+          name: "Aspect Shrine Token",
+          label: "Aspect Shrine Token",
+          kind: "unit",
+          wargear: "aspect-shrine-token",
+          phases: [],
+          text: "Choose one of the following:\n  - This unit's Hit rolls count as 6.\n  - This unit's Wound rolls count as 6.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "fights-first",
+          name: "Fights First",
+          label: "Fights First",
+          kind: "core",
+          wargear: null,
+          phases: ["fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Howling Banshee Exarch",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Howling Banshee",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "banshee-blade-howling-banshees": "Banshee blade",
+        "executioner-howling-banshees": "Executioner",
+        mirrorswords: "Mirrorswords",
+        "shuriken-pistol": "Shuriken pistol",
+        triskele: "Triskele",
+        "aspect-shrine-token": "Aspect Shrine token"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Howling Banshee Exarch",
+            label: "Howling Banshee Exarch",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["banshee-blade-howling-banshees", 1], ["shuriken-pistol", 1]],
+                  [["executioner-howling-banshees", 1], ["shuriken-pistol", 1]],
+                  [["mirrorswords", 1]],
+                  [["shuriken-pistol", 1], ["triskele", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["banshee-blade-howling-banshees", 1], ["shuriken-pistol", 1]],
+            bare: 0,
+            caps: [
+              ["banshee-blade-howling-banshees", 1],
+              ["executioner-howling-banshees", 1],
+              ["mirrorswords", 1],
+              ["shuriken-pistol", 1],
+              ["triskele", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Howling Banshee",
+            label: "Howling Banshee",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["banshee-blade-howling-banshees", 1], ["shuriken-pistol", 1]]] }],
+            alternate: [],
+            template: [["banshee-blade-howling-banshees", 1], ["shuriken-pistol", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [{ picks: 2, repeats: true, choices: [[], [["aspect-shrine-token", 1]]] }],
+        unitCaps: [],
+        limits: [{ row: null, points: [[5, 1, null], [10, 2, null]], choices: [[["aspect-shrine-token", 1]]] }],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "jain-zar",
+      name: "Jain Zar",
+      aliases: [],
+      bsdata: ["77f9-e8de-225f-9e68"],
+      itemRefs: { "125c-210b-d9c5-30f": "silent-death" },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Aeldari", "Aspect Warrior", "Phoenix Lord", "Jain Zar"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Infantry", "Character", "Epic Hero", "Aeldari", "Aspect Warrior", "Phoenix Lord", "Jain Zar", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 105, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["leader", "storm-of-silence-aeldari", "whirling-death-aeldari", "fights-first", "battle-focus-aeldari"],
+      profiles: [{ name: "Jain Zar", stats: { M: "8\"", T: "3", SV: "2+", W: "5", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "silent-death",
+          name: "Silent Death",
+          type: "ranged",
+          profiles: [{ name: "Silent Death", range: "12\"", a: "6", skill: "2+", s: "6", ap: "-2", d: "1", abilities: ["Assault"] }]
+        },
+        {
+          id: "blade-of-destruction",
+          name: "Blade of Destruction",
+          type: "melee",
+          profiles: [
+            { name: "Blade of Destruction", range: "Melee", a: "8", skill: "2+", s: "6", ap: "-3", d: "2", abilities: ["Anti-Infantry 3+"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "storm-of-silence-aeldari",
+          name: "Storm of Silence",
+          label: "Storm of Silence",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "Against CHARACTER targets, you can re-roll Wound rolls for attacks made by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "whirling-death-aeldari",
+          name: "Whirling Death",
+          label: "Whirling Death",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "While this model is leading a unit, until the end of the phase, this unit ignores vertical distances when it moves.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "fights-first",
+          name: "Fights First",
+          label: "Fights First",
+          kind: "core",
+          wargear: null,
+          phases: ["fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Jain Zar",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "silent-death": "Silent Death", "blade-of-destruction": "Blade of Destruction" },
+      loadout: {
+        rows: [
+          {
+            name: "Jain Zar",
+            label: "Jain Zar",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["blade-of-destruction", 1], ["silent-death", 1]]] }],
+            alternate: [],
+            template: [["blade-of-destruction", 1], ["silent-death", 1]],
+            bare: 0,
+            caps: [["blade-of-destruction", 1], ["silent-death", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["howling-banshees"], groups: [] }
+    },
+    {
+      id: "kharseth",
+      name: "Kharseth",
+      aliases: [],
+      bsdata: ["4273-173c-e850-4071"],
+      itemRefs: { "e12c-1d45-c124-96bd": "dread-of-the-deep-void", "c122-3f15-1358-eea6": "waystave" },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Aeldari", "Character", "Epic Hero", "Psyker", "Anhrathe", "Kharseth"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Infantry", "Aeldari", "Character", "Epic Hero", "Psyker", "Anhrathe", "Kharseth", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 80, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["aethersense-aeldari", "fury-of-the-void-aeldari", "leader", "scouts", "battle-focus-aeldari"],
+      profiles: [{ name: "Kharseth", stats: { M: "7\"", T: "3", SV: "6+", W: "4", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "dread-of-the-deep-void",
+          name: "Dread of the Deep Void",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Dread of the Deep Void",
+              range: "24\"",
+              a: "D6+2",
+              skill: "3+",
+              s: "3",
+              ap: "-2",
+              d: "1",
+              abilities: ["Anti-Infantry 2+", "Blast", "Hazardous", "Ignores Cover", "Psychic"]
+            }
+          ]
+        },
+        {
+          id: "waystave",
+          name: "Waystave",
+          type: "melee",
+          profiles: [
+            { name: "Waystave", range: "Melee", a: "3", skill: "2+", s: "3", ap: "0", d: "3", abilities: ["Anti-Infantry 2+", "Psychic"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "aethersense-aeldari",
+          name: "Aethersense (Psychic)",
+          label: "Aethersense (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "Enemy units cannot be set up on the battlefield from Strategic Reserves within 12\" of this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "fury-of-the-void-aeldari",
+          name: "Fury of the Void (Psychic)",
+          label: "Fury of the Void (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the end of the turn:\n  - Select one enemy unit that was hit by an attack made by the triggering unit by Dread of the Deep Void during that shooting sequence:\n    - That unit is riven.\n    - While the target is riven, add 1 to friendly AELDARI models' Strength characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 7\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Kharseth",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "dread-of-the-deep-void": "Dread of the Deep Void", waystave: "Waystave" },
+      loadout: {
+        rows: [
+          {
+            name: "Kharseth",
+            label: "Kharseth",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["dread-of-the-deep-void", 1], ["waystave", 1]]] }],
+            alternate: [],
+            template: [["dread-of-the-deep-void", 1], ["waystave", 1]],
+            bare: 0,
+            caps: [["dread-of-the-deep-void", 1], ["waystave", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["corsair-voidreavers", "corsair-voidscarred"], groups: [] }
+    },
+    {
+      id: "leystalker",
+      name: "Leystalker",
+      aliases: [],
+      bsdata: ["f66d-451d-f4ae-c2e9"],
+      itemRefs: {
+        "c992-e1f1-8c44-0c10": "drakesteed-fangs-and-talons",
+        "353e-82b7-73d5-ae4a": "hunting-blades",
+        "7854-58e5-3b6a-f90a": "long-rifle-leystalker",
+        "a042-2834-4886-3e66": "long-rifle-leystalker",
+        "ceb5-06b9-b0a1-20b7": "long-rifle-leystalker"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Aeldari", "Character", "Exodite", "Mobile", "Mounted", "Leystalker"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Aeldari", "Character", "Exodite", "Mobile", "Mounted", "Leystalker", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 75, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["battle-focus-aeldari", "lone-operative", "scouts", "stealth", "drakolithe-aeldari", "panicked-quarry-aeldari"],
+      profiles: [{ name: "Leystalker", stats: { M: "10\"", T: "5", SV: "4+", W: "4", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "",
+      weapons: [
+        {
+          id: "drakesteed-fangs-and-talons",
+          name: "Drakesteed Fangs and Talons",
+          type: "melee",
+          profiles: [
+            {
+              name: "Drakesteed Fangs and Talons",
+              range: "Melee",
+              a: "3",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Extra Attacks"]
+            }
+          ]
+        },
+        {
+          id: "hunting-blades",
+          name: "Hunting Blades",
+          type: "melee",
+          profiles: [{ name: "Hunting Blades", range: "Melee", a: "2", skill: "3+", s: "3", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "long-rifle-leystalker",
+          name: "Long rifle",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Long Rifle",
+              range: "36\"",
+              a: "2",
+              skill: "2+",
+              s: "6",
+              ap: "-2",
+              d: "3",
+              abilities: ["Devastating Wounds (not vs Monster / Vehicle)", "Precision"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "lone-operative",
+          name: "Lone Operative",
+          label: "Lone Operative",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 9\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "drakolithe-aeldari",
+          name: "Drakolithe (Once per battle, per token)",
+          label: "Drakolithe (Once per battle, per token)",
+          kind: "unit",
+          wargear: "drakolithe-once-per-battle-per-token",
+          phases: [],
+          text: "Each time an enemy unit ends a move, you can use this ability, once per battle for each copy of this wargear its unit is equipped with, while the triggering unit is within 8\" of this unit and this unit is unengaged or while the triggering unit is within Engagement Range of this unit:\n  - Roll one D6: on a 3+, the triggering unit suffers 1 mortal wound.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "panicked-quarry-aeldari",
+          name: "Panicked Quarry",
+          label: "Panicked Quarry",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "After this unit resolves its attacks, during your Shooting phase:\n  - Select one enemy unit (excluding MONSTER or VEHICLE units) that was hit by an attack made by the triggering unit during that shooting sequence. That unit must take a Battle-shock test, applying -1 to that test.",
+          generated: true,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Leystalker",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "drakesteed-fangs-and-talons": "Drakesteed Fangs and Talons",
+        "hunting-blades": "Hunting Blades",
+        "long-rifle-leystalker": "Long rifle",
+        "drakolithe-once-per-battle-per-token": "Drakolithe (Once per battle, per token)"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Leystalker",
+            label: "Leystalker",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [
+                    ["drakesteed-fangs-and-talons", 1],
+                    ["drakolithe-once-per-battle-per-token", 2],
+                    ["hunting-blades", 1],
+                    ["long-rifle-leystalker", 1]
+                  ]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["drakesteed-fangs-and-talons", 1], ["drakolithe-once-per-battle-per-token", 2], ["long-rifle-leystalker", 1]],
+            bare: 0,
+            caps: [["drakesteed-fangs-and-talons", 1], ["hunting-blades", 1], ["long-rifle-leystalker", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "lhykhis",
+      name: "Lhykhis",
+      aliases: [],
+      bsdata: ["8bbc-7ae0-5d5c-a105"],
+      itemRefs: { "d683-8299-92ce-9f84": "brood-twain", "0210-87f3-ee4f-f897": "spiders-fangs", "060b-34a9-78af-2daf": "weaverender" },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Aeldari", "Jump Pack", "Fly", "Aspect Warrior", "Phoenix Lord", "Lhykhis"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Infantry", "Character", "Epic Hero", "Aeldari", "Jump Pack", "Fly", "Aspect Warrior", "Phoenix Lord", "Lhykhis", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 135, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["deep-strike", "empyric-ambush-aeldari", "leader", "whispering-web-aeldari", "battle-focus-aeldari"],
+      profiles: [{ name: "Lhykhis", stats: { M: "12\"", T: "3", SV: "2+", W: "5", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "brood-twain",
+          name: "Brood Twain",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Brood Twain",
+              range: "12\"",
+              a: "D6+3",
+              skill: "N/A",
+              s: "6",
+              ap: "-2",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "spiders-fangs",
+          name: "Spider\u2019s Fangs",
+          type: "melee",
+          profiles: [
+            {
+              name: "Spider\u2019s Fangs",
+              range: "Melee",
+              a: "5",
+              skill: "2+",
+              s: "4",
+              ap: "-2",
+              d: "1",
+              abilities: ["Extra Attacks", "Lethal Hits"]
+            }
+          ]
+        },
+        {
+          id: "weaverender",
+          name: "Weaverender",
+          type: "melee",
+          profiles: [{ name: "Weaverender", range: "Melee", a: "5", skill: "2+", s: "6", ap: "-2", d: "2", abilities: ["Lethal Hits"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "empyric-ambush-aeldari",
+          name: "Empyric Ambush",
+          label: "Empyric Ambush",
+          kind: "unit",
+          wargear: null,
+          phases: ["charge"],
+          text: "While this model is leading a unit, if this unit used the Flickerjump ability this turn, until the end of the turn, this unit is eligible to declare a charge.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "whispering-web-aeldari",
+          name: "Whispering Web",
+          label: "Whispering Web",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the end of the turn:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence (your Whispering Web target). Until the end of the turn, each time a friendly unit makes an attack against it, friendly AELDARI models score Critical Hits on Hit rolls of 5+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Lhykhis",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "brood-twain": "Brood Twain", "spiders-fangs": "Spider\u2019s Fangs", weaverender: "Weaverender" },
+      loadout: {
+        rows: [
+          {
+            name: "Lhykhis",
+            label: "Lhykhis",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["brood-twain", 1], ["spiders-fangs", 1], ["weaverender", 1]]] }],
+            alternate: [],
+            template: [["brood-twain", 1], ["spiders-fangs", 1], ["weaverender", 1]],
+            bare: 0,
+            caps: [["brood-twain", 1], ["spiders-fangs", 1], ["weaverender", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["warp-spiders"], groups: [] }
+    },
+    {
+      id: "maugan-ra",
+      name: "Maugan Ra",
+      aliases: [],
+      bsdata: ["6f18-95b7-2662-8925"],
+      itemRefs: { "9d75-226b-d22f-1135": "maugetar" },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Aeldari", "Aspect Warrior", "Phoenix Lord", "Maugan Ra"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Infantry", "Character", "Epic Hero", "Aeldari", "Aspect Warrior", "Phoenix Lord", "Maugan Ra", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 100, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["face-of-death-aeldari", "harvester-of-souls-aeldari", "leader", "battle-focus-aeldari"],
+      profiles: [{ name: "Maugan Ra", stats: { M: "7\"", T: "3", SV: "2+", W: "5", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "maugetar",
+          name: "Maugetar",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Ranged",
+              range: "36\"",
+              a: "6",
+              skill: "2+",
+              s: "7",
+              ap: "-2",
+              d: "2",
+              abilities: ["Devastating Wounds", "Ignores Cover"]
+            },
+            { name: "Melee", range: "Melee", a: "5", skill: "2+", s: "6", ap: "-2", d: "2", abilities: [] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "face-of-death-aeldari",
+          name: "Face of Death",
+          label: "Face of Death",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "After this unit resolves its attacks, during your Shooting phase:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence. That unit must take a Battle-shock test, applying -1 to that test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "harvester-of-souls-aeldari",
+          name: "Harvester of Souls",
+          label: "Harvester of Souls",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While this model is leading a unit, during your Shooting phase, when all of the unit's attacks target the same enemy unit:\n  - When this unit selects its targets:\n    For each enemy unit that is the same unit as the target unit or an enemy unit within 3\" of the target unit:\n      - Roll one D6: on a 5+, that unit is struck by explosive debris until the end of the phase.\n  - After this unit resolves its attacks:\n    For each unit that is struck by explosive debris: That unit suffers D3 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Maugan Ra",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { maugetar: "Maugetar" },
+      loadout: {
+        rows: [
+          {
+            name: "Maugan Ra",
+            label: "Maugan Ra",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["maugetar", 1]]] }],
+            alternate: [],
+            template: [["maugetar", 1]],
+            bare: 0,
+            caps: [["maugetar", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["dark-reapers"], groups: [] }
+    },
+    {
+      id: "night-spinner",
+      name: "Night Spinner",
+      aliases: [],
+      bsdata: ["908a-fc2b-5a53-599f"],
+      itemRefs: {
+        "71df-1be9-d2b1-1317": "doomweaver",
+        "8b36-e7f2-d344-ac61": "shuriken-cannon-night-spinner",
+        "0dde-81d8-39ed-cf25": "twin-shuriken-catapult",
+        "3b3c-86d-bc64-9e09": "twin-shuriken-catapult",
+        "511-add5-c4b5-4302": "twin-shuriken-catapult",
+        "60a9-f52b-f86c-723": "twin-shuriken-catapult",
+        "68be-f35c-9028-6ca6": "twin-shuriken-catapult",
+        "95b4-82a0-3a41-37df": "twin-shuriken-catapult",
+        "98de-a312-5629-ce5b": "twin-shuriken-catapult",
+        "b9d3-701e-a87f-a83d": "twin-shuriken-catapult",
+        "e8fe-8098-2150-7d5d": "twin-shuriken-catapult",
+        "ee01-8949-aeb9-378": "twin-shuriken-catapult",
+        "1d81-e20d-4b11-5d77": "wraithbone-hull",
+        "318b-bd88-7162-2ce2": "wraithbone-hull",
+        "3942-83ab-8d26-66fa": "wraithbone-hull",
+        "69d8-4688-5098-a4ba": "wraithbone-hull",
+        "8e1c-783b-f90a-c521": "wraithbone-hull",
+        "93aa-b39f-e09b-4bd0": "wraithbone-hull",
+        "9ed4-ce2-2800-4116": "wraithbone-hull"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Aeldari", "Fly", "Night Spinner", "Frame"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Vehicle", "Aeldari", "Fly", "Night Spinner", "Frame", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 165, 1, 2], [1, null, 195, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["monofilament-web-aeldari", "deadly-demise", "damaged", "battle-focus-aeldari"],
+      profiles: [{ name: "Night Spinner", stats: { M: "14\"", T: "9", SV: "3+", W: "12", LD: "7+", OC: "3", INV: "-" }, notes: "" }],
+      base: "Flying base (large)",
+      weapons: [
+        {
+          id: "doomweaver",
+          name: "Doomweaver",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Doomweaver",
+              range: "48\"",
+              a: "D6+3",
+              skill: "3+",
+              s: "7",
+              ap: "-1",
+              d: "2",
+              abilities: ["Blast", "Indirect Fire", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "shuriken-cannon-night-spinner",
+          name: "Shuriken cannon",
+          type: "ranged",
+          profiles: [{ name: "Shuriken cannon", range: "24\"", a: "3", skill: "3+", s: "6", ap: "-1", d: "2", abilities: ["Lethal Hits"] }]
+        },
+        {
+          id: "twin-shuriken-catapult",
+          name: "Twin shuriken catapult",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin shuriken catapult",
+              range: "18\"",
+              a: "2",
+              skill: "3+",
+              s: "4",
+              ap: "-1",
+              d: "1",
+              abilities: ["Assault", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "wraithbone-hull",
+          name: "Wraithbone hull",
+          type: "melee",
+          profiles: [{ name: "Wraithbone hull", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "monofilament-web-aeldari",
+          name: "Monofilament Web",
+          label: "Monofilament Web",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "shooting"],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the start of your next turn:\n  For each enemy unit that was hit by an attack made by the triggering unit by Doomweaver during that shooting sequence:\n    - That unit is Pinned.\n    - While this unit is Pinned, subtract 2\" from that unit's Move characteristic.\n    - While this unit is Pinned, subtract 2 from that unit's Charge rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Night Spinner",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        doomweaver: "Doomweaver",
+        "shuriken-cannon-night-spinner": "Shuriken cannon",
+        "twin-shuriken-catapult": "Twin shuriken catapult",
+        "wraithbone-hull": "Wraithbone hull"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Night Spinner",
+            label: "Night Spinner",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["doomweaver", 1], ["wraithbone-hull", 1]]] },
+              { picks: 1, repeats: false, choices: [[["shuriken-cannon-night-spinner", 1]], [["twin-shuriken-catapult", 1]]] }
+            ],
+            alternate: [],
+            template: [["doomweaver", 1], ["twin-shuriken-catapult", 1], ["wraithbone-hull", 1]],
+            bare: 0,
+            caps: [["doomweaver", 1], ["shuriken-cannon-night-spinner", 1], ["twin-shuriken-catapult", 1], ["wraithbone-hull", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "phantom-titan",
+      name: "Phantom Titan",
+      aliases: [],
+      bsdata: ["79b3-2cd1-d7b4-d7b1"],
+      itemRefs: {
+        "2d9f-75c5-eb71-2fb6": "d-bombard",
+        "9095-c748-c249-ad5c": "d-bombard",
+        "4a86-4ef2-b715-1aa5": "phantom-feet",
+        "cc05-055f-0029-ab1d": "phantom-pulsar",
+        "119-ff8d-e115-3e1": "phantom-starcannon",
+        "dc24-cfc3-17f7-c4fb": "pulse-laser",
+        "e8b5-20aa-b1db-d67": "pulse-laser",
+        "ee5e-7281-3cc1-1f1e": "pulse-laser",
+        "b114-c837-6af0-4625": "voidstorm-missile-launcher",
+        "7e4b-a6c7-4009-5e4a": "wraith-glaive"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Titanic", "Towering", "Walker", "Wraith Construct", "Aeldari", "Phantom Titan"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Monster", "Titanic", "Towering", "Walker", "Wraith Construct", "Aeldari", "Phantom Titan", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 2100, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deadly-demise",
+        "flawless-poise-aeldari",
+        "damaged",
+        "titanic-advance-aeldari",
+        "towering-wraith-construct-aeldari",
+        "damaged-objective-control",
+        "battle-focus-aeldari"
+      ],
+      profiles: [{ name: "Phantom Titan", stats: { M: "14\"", T: "14", SV: "2+", W: "55", LD: "6+", OC: "20", INV: "4+" }, notes: "" }],
+      base: "Hull",
+      weapons: [
+        {
+          id: "d-bombard",
+          name: "D-bombard",
+          type: "ranged",
+          profiles: [
+            {
+              name: "D-bombard",
+              range: "72\"",
+              a: "D6",
+              skill: "3+",
+              s: "20",
+              ap: "-4",
+              d: "2D6",
+              abilities: ["Blast", "Devastating Wounds"]
+            }
+          ]
+        },
+        {
+          id: "phantom-feet",
+          name: "Phantom feet",
+          type: "melee",
+          profiles: [{ name: "Phantom feet", range: "Melee", a: "4", skill: "3+", s: "12", ap: "-2", d: "4", abilities: [] }]
+        },
+        {
+          id: "phantom-pulsar",
+          name: "Phantom pulsar",
+          type: "ranged",
+          profiles: [{ name: "Phantom pulsar", range: "120\"", a: "8", skill: "3+", s: "18", ap: "-4", d: "6", abilities: [] }]
+        },
+        {
+          id: "phantom-starcannon",
+          name: "Phantom starcannon",
+          type: "ranged",
+          profiles: [{ name: "Phantom starcannon", range: "36\"", a: "4", skill: "3+", s: "8", ap: "-3", d: "2", abilities: [] }]
+        },
+        {
+          id: "pulse-laser",
+          name: "Pulse laser",
+          type: "ranged",
+          profiles: [{ name: "Pulse laser", range: "48\"", a: "3", skill: "3+", s: "9", ap: "-2", d: "D6", abilities: [] }]
+        },
+        {
+          id: "voidstorm-missile-launcher",
+          name: "Voidstorm missile launcher",
+          type: "ranged",
+          profiles: [{ name: "Voidstorm missile launcher", range: "48\"", a: "2D6", skill: "3+", s: "8", ap: "-3", d: "2", abilities: [] }]
+        },
+        {
+          id: "wraith-glaive",
+          name: "Wraith glaive",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "12", skill: "3+", s: "8", ap: "-3", d: "4", abilities: [] },
+            { name: "Strike", range: "Melee", a: "6", skill: "3+", s: "18", ap: "-4", d: "12", abilities: [] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6+6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "flawless-poise-aeldari",
+          name: "Flawless Poise",
+          label: "Flawless Poise",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "charge"],
+          text: "This model is eligible to shoot in a turn in which it Fell Back.\nThis model is eligible to declare a charge in a turn in which it Fell Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-16 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "titanic-advance-aeldari",
+          name: "Titanic Advance",
+          label: "Titanic Advance",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "When this unit ends a Normal, Advance or Fall Back move:\n  - This model can move over non-Titanic models as though they were not there, during its Normal, Advance and Fall Back moves.\n  - This model can move over terrain features 4\" or lower as though they were not there, during its Normal, Advance and Fall Back moves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "towering-wraith-construct-aeldari",
+          name: "Towering Wraith Construct",
+          label: "Towering Wraith Construct",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Each time you target this unit with a Stratagem, Stratagems that target this unit cost three times their stated CP cost.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -10 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Phantom Titan",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "d-bombard": "D-bombard",
+        "phantom-feet": "Phantom feet",
+        "phantom-pulsar": "Phantom pulsar",
+        "phantom-starcannon": "Phantom starcannon",
+        "pulse-laser": "Pulse laser",
+        "voidstorm-missile-launcher": "Voidstorm missile launcher",
+        "wraith-glaive": "Wraith glaive"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Phantom Titan",
+            label: "Phantom Titan",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["d-bombard", 1], ["phantom-pulsar", 1], ["phantom-starcannon", 1]],
+                  [["d-bombard", 1], ["phantom-pulsar", 1], ["phantom-starcannon", 1]],
+                  [["d-bombard", 1], ["phantom-pulsar", 1], ["pulse-laser", 1]],
+                  [["d-bombard", 1], ["phantom-starcannon", 1], ["pulse-laser", 1], ["wraith-glaive", 1]],
+                  [["d-bombard", 1], ["phantom-starcannon", 1], ["pulse-laser", 2], ["wraith-glaive", 1]],
+                  [["d-bombard", 1], ["phantom-starcannon", 2], ["pulse-laser", 1], ["wraith-glaive", 1]],
+                  [["d-bombard", 1], ["phantom-starcannon", 3], ["wraith-glaive", 1]],
+                  [["d-bombard", 1], ["phantom-starcannon", 3], ["wraith-glaive", 1]],
+                  [["d-bombard", 1], ["pulse-laser", 2], ["wraith-glaive", 1]],
+                  [["d-bombard", 2], ["phantom-starcannon", 1]],
+                  [["phantom-pulsar", 1], ["phantom-starcannon", 1], ["pulse-laser", 2], ["wraith-glaive", 1]],
+                  [["phantom-pulsar", 1], ["phantom-starcannon", 1], ["pulse-laser", 2], ["wraith-glaive", 1]],
+                  [["phantom-pulsar", 1], ["phantom-starcannon", 2], ["pulse-laser", 1], ["wraith-glaive", 1]],
+                  [["phantom-pulsar", 1], ["phantom-starcannon", 3], ["wraith-glaive", 1]],
+                  [["phantom-pulsar", 1], ["phantom-starcannon", 3], ["wraith-glaive", 1]],
+                  [["phantom-pulsar", 1], ["pulse-laser", 3], ["wraith-glaive", 1]],
+                  [["phantom-pulsar", 2], ["phantom-starcannon", 1]],
+                  [["phantom-starcannon", 1], ["pulse-laser", 4], ["wraith-glaive", 2]],
+                  [["phantom-starcannon", 1], ["pulse-laser", 4], ["wraith-glaive", 2]],
+                  [["phantom-starcannon", 2], ["pulse-laser", 3], ["wraith-glaive", 2]],
+                  [["phantom-starcannon", 2], ["pulse-laser", 3], ["wraith-glaive", 2]],
+                  [["phantom-starcannon", 2], ["pulse-laser", 3], ["wraith-glaive", 2]],
+                  [["phantom-starcannon", 3], ["pulse-laser", 2], ["wraith-glaive", 2]],
+                  [["phantom-starcannon", 3], ["pulse-laser", 2], ["wraith-glaive", 2]],
+                  [["phantom-starcannon", 3], ["pulse-laser", 2], ["wraith-glaive", 2]],
+                  [["phantom-starcannon", 4], ["pulse-laser", 1], ["wraith-glaive", 2]],
+                  [["phantom-starcannon", 4], ["pulse-laser", 1], ["wraith-glaive", 2]],
+                  [["phantom-starcannon", 5], ["wraith-glaive", 2]],
+                  [["pulse-laser", 5], ["wraith-glaive", 2]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["phantom-feet", 1], ["voidstorm-missile-launcher", 1]]] }
+            ],
+            alternate: [],
+            template: [
+              ["d-bombard", 1],
+              ["phantom-feet", 1],
+              ["phantom-pulsar", 1],
+              ["phantom-starcannon", 1],
+              ["voidstorm-missile-launcher", 1]
+            ],
+            bare: 0,
+            caps: [["d-bombard", 2], ["phantom-feet", 1], ["phantom-pulsar", 2], ["voidstorm-missile-launcher", 1], ["wraith-glaive", 2]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "prince-yriel",
+      name: "Prince Yriel",
+      aliases: [],
+      bsdata: ["54dc-aa1f-817a-a5c5"],
+      itemRefs: { "8e42-5d2e-4f3d-acd4": "shuriken-pistol-prince-yriel" },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Aeldari", "Character", "Epic Hero", "Anhrathe", "Prince Yriel"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Infantry", "Aeldari", "Character", "Epic Hero", "Anhrathe", "Prince Yriel", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 95, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["leader", "piratical-hero-aeldari", "prince-of-corsairs-aeldari", "scouts", "battle-focus-aeldari"],
+      profiles: [{ name: "Prince Yriel", stats: { M: "7\"", T: "3", SV: "3+", W: "5", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "eye-of-wrath",
+          name: "Eye of Wrath",
+          type: "ranged",
+          profiles: [
+            { name: "Eye of Wrath", range: "6\"", a: "3", skill: "2+", s: "6", ap: "-2", d: "2", abilities: ["Assault", "Pistol"] }
+          ]
+        },
+        {
+          id: "shuriken-pistol-prince-yriel",
+          name: "Shuriken pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Shuriken pistol", range: "12\"", a: "1", skill: "2+", s: "4", ap: "-1", d: "1", abilities: ["Assault", "Pistol"] }
+          ]
+        },
+        {
+          id: "spear-of-twilight",
+          name: "Spear of Twilight",
+          type: "melee",
+          profiles: [{ name: "Spear of Twilight", range: "Melee", a: "5", skill: "2+", s: "7", ap: "-3", d: "3", abilities: ["Lance"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "piratical-hero-aeldari",
+          name: "Piratical Hero",
+          label: "Piratical Hero",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While this model is leading a unit:\n  - This unit's weapons gain [SUSTAINED HITS 1].\n  - Add 1 to this unit's Hit rolls.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "prince-of-corsairs-aeldari",
+          name: "Prince of Corsairs",
+          label: "Prince of Corsairs",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "After deployment, you can use this ability, while this unit is on the battlefield or while the Transport this unit is embarked within is on the battlefield:\n  - Select up to 3 friendly AELDARI units:\n    - For each selected unit:\n      Choose one of the following:\n        - That unit can be set up on the battlefield.\n        - That unit can be placed into Strategic Reserves, ignoring any limits on units in Strategic Reserves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 7\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Prince Yriel",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "eye-of-wrath": "Eye of Wrath", "shuriken-pistol-prince-yriel": "Shuriken pistol", "spear-of-twilight": "Spear of Twilight" },
+      loadout: {
+        rows: [
+          {
+            name: "Prince Yriel",
+            label: "Prince Yriel",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["eye-of-wrath", 1], ["shuriken-pistol-prince-yriel", 1], ["spear-of-twilight", 1]]] }
+            ],
+            alternate: [],
+            template: [["eye-of-wrath", 1], ["shuriken-pistol-prince-yriel", 1], ["spear-of-twilight", 1]],
+            bare: 0,
+            caps: [["eye-of-wrath", 1], ["shuriken-pistol-prince-yriel", 1], ["spear-of-twilight", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["corsair-voidreavers", "corsair-voidscarred"], groups: [] }
+    },
+    {
+      id: "rangers",
+      name: "Rangers",
+      aliases: [],
+      bsdata: ["b98b-701f-9c0c-5437"],
+      itemRefs: {
+        "64b1-a3d5-740d-f277": "close-combat-weapon-rangers",
+        "7854-58e5-3b6a-f90a": "long-rifle",
+        "a042-2834-4886-3e66": "long-rifle",
+        "ceb5-06b9-b0a1-20b7": "long-rifle",
+        "f550-9922-c96a-805f": "shuriken-pistol-rangers"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Aeldari", "Rangers"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Infantry", "Aeldari", "Rangers", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 60, null, null], [6, 10, 110, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["path-of-the-outcast-aeldari", "stealth", "infiltrators", "battle-focus-aeldari"],
+      profiles: [
+        {
+          name: "Rangers",
+          stats: { M: "7\"", T: "3", SV: "5+", W: "1", LD: "7+", OC: "1", INV: "-" },
+          notes: "Invulnerable save 5+ against ranged attacks"
+        }
+      ],
+      base: "28.5mm",
+      weapons: [
+        {
+          id: "close-combat-weapon-rangers",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "1", skill: "3+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "long-rifle",
+          name: "Long rifle",
+          type: "ranged",
+          profiles: [
+            { name: "Long rifle", range: "36\"", a: "1", skill: "3+", s: "4", ap: "-1", d: "2", abilities: ["Heavy", "Precision"] }
+          ]
+        },
+        {
+          id: "shuriken-pistol-rangers",
+          name: "Shuriken pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Shuriken pistol", range: "12\"", a: "1", skill: "2+", s: "4", ap: "-1", d: "1", abilities: ["Assault", "Pistol"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "path-of-the-outcast-aeldari",
+          name: "Path of the Outcast",
+          label: "Path of the Outcast",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "Each time an enemy unit ends a move, during your opponent's Movement phase, while the triggering unit is within 8\" of this unit and this unit is unengaged, this unit can make a Normal move of up to D6\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "infiltrators",
+          name: "Infiltrators",
+          label: "Infiltrators",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Ranger",
+          min: 5,
+          max: 10,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "close-combat-weapon-rangers": "Close combat weapon",
+        "long-rifle": "Long rifle",
+        "shuriken-pistol-rangers": "Shuriken pistol"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Ranger",
+            label: "Ranger",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["close-combat-weapon-rangers", 1], ["long-rifle", 1], ["shuriken-pistol-rangers", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon-rangers", 1], ["long-rifle", 1], ["shuriken-pistol-rangers", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [6],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [7],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [8],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [9],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [10],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "revenant-titan",
+      name: "Revenant Titan",
+      aliases: [],
+      bsdata: ["ca40-4a0d-567-852"],
+      itemRefs: {
+        "377c-4960-da64-5ee9": "cloudburst-missile-launcher",
+        "3033-d025-4a83-d8bf": "revenant-feet",
+        "82ea-fef5-5005-f06d": "revenant-pulsar",
+        "dc71-8b0d-ed05-bd4a": "revenant-pulsar",
+        "17c6-9d9d-9454-5228": "sonic-lance",
+        "ceea-26f5-93c5-c967": "sonic-lance"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Titanic", "Towering", "Walker", "Fly", "Wraith Construct", "Aeldari", "Revenant Titan"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Monster", "Titanic", "Towering", "Walker", "Fly", "Wraith Construct", "Aeldari", "Revenant Titan", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 1100, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deadly-demise",
+        "revenant-jet-pack-aeldari",
+        "titanic-advance-aeldari",
+        "towering-wraith-construct-revenant-titan-aeldari",
+        "damaged",
+        "damaged-objective-control",
+        "battle-focus-aeldari"
+      ],
+      profiles: [{ name: "Revenant Titan", stats: { M: "16\"", T: "13", SV: "2+", W: "30", LD: "6+", OC: "16", INV: "4+" }, notes: "" }],
+      base: "Hull",
+      weapons: [
+        {
+          id: "cloudburst-missile-launcher",
+          name: "Cloudburst missile launcher",
+          type: "ranged",
+          profiles: [
+            { name: "Cloudburst missile launcher", range: "36\"", a: "2D6", skill: "3+", s: "8", ap: "-2", d: "2", abilities: ["Blast"] }
+          ]
+        },
+        {
+          id: "revenant-feet",
+          name: "Revenant feet",
+          type: "melee",
+          profiles: [{ name: "Revenant feet", range: "Melee", a: "8", skill: "3+", s: "10", ap: "-1", d: "3", abilities: [] }]
+        },
+        {
+          id: "revenant-pulsar",
+          name: "Revenant pulsar",
+          type: "ranged",
+          profiles: [{ name: "Revenant pulsar", range: "60\"", a: "6", skill: "3+", s: "14", ap: "-3", d: "4", abilities: ["Assault"] }]
+        },
+        {
+          id: "sonic-lance",
+          name: "Sonic lance",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Sonic lance",
+              range: "18\"",
+              a: "D6+6",
+              skill: "N/A",
+              s: "8",
+              ap: "-3",
+              d: "2",
+              abilities: ["Anti-Monster 4+", "Anti-Vehicle 4+", "Assault", "Torrent"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 2D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "revenant-jet-pack-aeldari",
+          name: "Revenant Jet Pack",
+          label: "Revenant Jet Pack",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "When this unit ends an Advance move, until the end of the phase, this unit does not make an Advance roll; add 8\" to its Move characteristic instead.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "titanic-advance-aeldari",
+          name: "Titanic Advance",
+          label: "Titanic Advance",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "When this unit ends a Normal, Advance or Fall Back move:\n  - This model can move over non-Titanic models as though they were not there, during its Normal, Advance and Fall Back moves.\n  - This model can move over terrain features 4\" or lower as though they were not there, during its Normal, Advance and Fall Back moves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "towering-wraith-construct-revenant-titan-aeldari",
+          name: "Towering Wraith Construct",
+          label: "Towering Wraith Construct",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "Each time you target this unit with a Stratagem, Stratagems that target this unit cost twice their stated CP cost.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-10 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -8 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Revenant Titan",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "cloudburst-missile-launcher": "Cloudburst missile launcher",
+        "revenant-feet": "Revenant feet",
+        "revenant-pulsar": "Revenant pulsar",
+        "sonic-lance": "Sonic lance"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Revenant Titan",
+            label: "Revenant Titan",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["cloudburst-missile-launcher", 1], ["revenant-feet", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["revenant-pulsar", 1], ["sonic-lance", 1]], [["revenant-pulsar", 2]], [["sonic-lance", 2]]]
+              }
+            ],
+            alternate: [],
+            template: [["cloudburst-missile-launcher", 1], ["revenant-feet", 1], ["revenant-pulsar", 1], ["sonic-lance", 1]],
+            bare: 0,
+            caps: [["cloudburst-missile-launcher", 1], ["revenant-feet", 1], ["revenant-pulsar", 2], ["sonic-lance", 2]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "shadow-weaver-platform",
+      name: "Shadow Weaver Platform",
+      aliases: [],
+      bsdata: ["2c93-f32d-64ea-b829"],
+      itemRefs: {
+        "1fd4-6cc8-cb6f-d8a2": "close-combat-weapon",
+        "4ca-fb94-8d40-d81": "close-combat-weapon",
+        "4cce-b917-2cb3-1836": "close-combat-weapon",
+        "4d1-6a3a-85e3-4327": "close-combat-weapon",
+        "5ad0-d99d-b6d1-7d2e": "close-combat-weapon",
+        "6f5b-87a7-49f0-9721": "close-combat-weapon",
+        "aa4c-e3d2-94d9-13da": "close-combat-weapon",
+        "b142-3f0d-a05f-6777": "close-combat-weapon",
+        "f681-31b4-d48d-247f": "close-combat-weapon",
+        "f85a-be7d-dec-f701": "close-combat-weapon",
+        "c5da-9187-0922-fd97": "shadow-weaver",
+        "2860-d055-342e-9ad5": "shuriken-catapult"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Aeldari", "Support Weapon", "Shadow Weaver Platform", "Frame"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Infantry", "Aeldari", "Support Weapon", "Shadow Weaver Platform", "Frame", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 60, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["monofilament-snare-aeldari", "support-artillery-aeldari", "support-weapon-aeldari"],
+      profiles: [{ name: "Shadow Weaver Platform", stats: { M: "7\"", T: "6", SV: "4+", W: "5", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "close-combat-weapon",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "3+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "shadow-weaver",
+          name: "Shadow weaver",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Shadow weaver",
+              range: "48\"",
+              a: "D6+2",
+              skill: "3+",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Blast", "Indirect Fire"]
+            }
+          ]
+        },
+        {
+          id: "shuriken-catapult",
+          name: "Shuriken catapult",
+          type: "ranged",
+          profiles: [{ name: "Shuriken catapult", range: "18\"", a: "2", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Assault"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "monofilament-snare-aeldari",
+          name: "Monofilament Snare",
+          label: "Monofilament Snare",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "shooting"],
+          text: "During your Shooting phase, until the start of your next turn:\n  - After this unit resolves its attacks:\n    - Select one enemy unit that was hit by an attack made by the triggering unit by shadow weaver during that shooting sequence:\n      - That unit is snared.\n      - When the selected unit ends a Normal, Advance or Fall Back move, while this unit is snared, roll one D6 for each model in the selected unit: for each 1, that unit suffers 1 mortal wound.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "support-artillery-aeldari",
+          name: "Support Artillery",
+          label: "Support Artillery",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement"],
+          text: "At the start of the Declare Battle Formations step, this unit can join one friendly unit, becoming part of that Bodyguard unit.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "support-weapon-aeldari",
+          name: "Support Weapon",
+          label: "Support Weapon",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "If this unit contains 2 or more models, until the attacking unit finishes resolving its attacks, set this model's Toughness characteristic to 3.",
+          generated: true,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Shadow Weaver Platform",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "close-combat-weapon": "Close combat weapon", "shadow-weaver": "Shadow weaver", "shuriken-catapult": "Shuriken catapult" },
+      loadout: {
+        rows: [
+          {
+            name: "Shadow Weaver Platform",
+            label: "Shadow Weaver Platform",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["close-combat-weapon", 1], ["shadow-weaver", 1], ["shuriken-catapult", 1]]] }],
+            alternate: [],
+            template: [["close-combat-weapon", 1], ["shadow-weaver", 1], ["shuriken-catapult", 1]],
+            bare: 0,
+            caps: [["close-combat-weapon", 1], ["shadow-weaver", 1], ["shuriken-catapult", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "shining-spears",
+      name: "Shining Spears",
+      aliases: [],
+      bsdata: ["433-faed-ea62-c531"],
+      itemRefs: {
+        "40d8-da41-5ac1-1121": "laser-lance",
+        "62f2-562f-ed0c-4cb5": "laser-lance",
+        "ed99-c797-e408-1bfa": "laser-lance",
+        "f078-c62-2a33-af9": "paragon-sabre",
+        "4ccf-c833-b713-2f0f": "shuriken-cannon-shining-spears",
+        "e281-2b27-3eb8-432d": "star-lance",
+        "0dde-81d8-39ed-cf25": "twin-shuriken-catapult",
+        "3b3c-86d-bc64-9e09": "twin-shuriken-catapult",
+        "511-add5-c4b5-4302": "twin-shuriken-catapult",
+        "60a9-f52b-f86c-723": "twin-shuriken-catapult",
+        "68be-f35c-9028-6ca6": "twin-shuriken-catapult",
+        "95b4-82a0-3a41-37df": "twin-shuriken-catapult",
+        "98de-a312-5629-ce5b": "twin-shuriken-catapult",
+        "b9d3-701e-a87f-a83d": "twin-shuriken-catapult",
+        "e8fe-8098-2150-7d5d": "twin-shuriken-catapult",
+        "ee01-8949-aeb9-378": "twin-shuriken-catapult"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Aeldari", "Fly", "Aspect Warriors", "Shining Spears"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Mounted", "Aeldari", "Fly", "Aspect Warriors", "Shining Spears", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 100, null, null], [4, 6, 200, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["extreme-mobility-aeldari", "shimmershield-aeldari", "battle-focus-aeldari"],
+      profiles: [
+        { name: "Shining Spear Exarch", stats: { M: "14\"", T: "4", SV: "3+", W: "3", LD: "6+", OC: "2", INV: "5+" }, notes: "" },
+        { name: "Shining Spear", stats: { M: "14\"", T: "4", SV: "3+", W: "2", LD: "6+", OC: "2", INV: "5+" }, notes: "" }
+      ],
+      base: "Flying base (large)",
+      weapons: [
+        {
+          id: "laser-lance",
+          name: "Laser lance",
+          type: "ranged",
+          profiles: [
+            { name: "Ranged", range: "6\"", a: "1", skill: "3+", s: "6", ap: "-2", d: "3", abilities: ["Assault"] },
+            {
+              name: "Melee",
+              range: "Melee",
+              a: "3",
+              skill: "3+",
+              s: "5",
+              ap: "-2",
+              d: "3",
+              abilities: ["Anti-Monster 3+", "Anti-Vehicle 3+", "Lance"]
+            }
+          ]
+        },
+        {
+          id: "paragon-sabre",
+          name: "Paragon sabre",
+          type: "melee",
+          profiles: [{ name: "Paragon sabre", range: "Melee", a: "6", skill: "3+", s: "5", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "shuriken-cannon-shining-spears",
+          name: "Shuriken cannon",
+          type: "ranged",
+          profiles: [{ name: "Shuriken cannon", range: "24\"", a: "3", skill: "3+", s: "6", ap: "-1", d: "2", abilities: ["Lethal Hits"] }]
+        },
+        {
+          id: "star-lance",
+          name: "Star lance",
+          type: "ranged",
+          profiles: [
+            { name: "Ranged", range: "6\"", a: "1", skill: "3+", s: "9", ap: "-3", d: "3", abilities: ["Assault"] },
+            {
+              name: "Melee",
+              range: "Melee",
+              a: "4",
+              skill: "3+",
+              s: "5",
+              ap: "-3",
+              d: "3",
+              abilities: ["Anti-Monster 3+", "Anti-Vehicle 3+", "Lance"]
+            }
+          ]
+        },
+        {
+          id: "twin-shuriken-catapult",
+          name: "Twin shuriken catapult",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin shuriken catapult",
+              range: "18\"",
+              a: "2",
+              skill: "3+",
+              s: "4",
+              ap: "-1",
+              d: "1",
+              abilities: ["Assault", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "extreme-mobility-aeldari",
+          name: "Extreme Mobility",
+          label: "Extreme Mobility",
+          kind: "unit",
+          wargear: null,
+          phases: ["charge"],
+          text: "This unit ignores vertical distances when it moves.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "shimmershield-aeldari",
+          name: "Shimmershield",
+          label: "Shimmershield",
+          kind: "unit",
+          wargear: "shimmershield",
+          phases: [],
+          text: "This model has a 4+ invulnerable save.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Shining Spear Exarch",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Shining Spear",
+          min: 2,
+          max: 5,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "laser-lance": "Laser lance",
+        "paragon-sabre": "Paragon sabre",
+        "shuriken-cannon-shining-spears": "Shuriken cannon",
+        "star-lance": "Star lance",
+        "twin-shuriken-catapult": "Twin shuriken catapult",
+        shimmershield: "Shimmershield"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Shining Spear Exarch",
+            label: "Shining Spear Exarch",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["shimmershield", 1]]] },
+              { picks: 1, repeats: false, choices: [[["laser-lance", 1]], [["paragon-sabre", 1]], [["star-lance", 1]]] },
+              { picks: 1, repeats: false, choices: [[["shuriken-cannon-shining-spears", 1]], [["twin-shuriken-catapult", 1]]] }
+            ],
+            alternate: [],
+            template: [["laser-lance", 1], ["twin-shuriken-catapult", 1]],
+            bare: 0,
+            caps: [
+              ["laser-lance", 1],
+              ["paragon-sabre", 1],
+              ["shimmershield", 1],
+              ["shuriken-cannon-shining-spears", 1],
+              ["star-lance", 1],
+              ["twin-shuriken-catapult", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Shining Spear",
+            label: "Shining Spear",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["laser-lance", 1], ["twin-shuriken-catapult", 1]]] }],
+            alternate: [],
+            template: [["laser-lance", 1], ["twin-shuriken-catapult", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [1, 2],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0], [1]] }],
+                  [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [1, 3],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0], [1]] }],
+                  [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "shroud-runners",
+      name: "Shroud Runners",
+      aliases: [],
+      bsdata: ["c1ff-dc11-9853-e3e3"],
+      itemRefs: {
+        "64b1-a3d5-740d-f277": "close-combat-weapon-shroud-runners",
+        "87c0-e6ec-3bad-b6ea": "long-rifle-shroud-runners",
+        "3d16-5677-6c10-5685": "scatter-laser-shroud-runners",
+        "f550-9922-c96a-805f": "shuriken-pistol-shroud-runners"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Aeldari", "Fly", "Shroud Runners"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Mounted", "Aeldari", "Fly", "Shroud Runners", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 90, null, null], [4, 6, 165, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["target-acquisition-aeldari", "stealth", "scouts", "battle-focus-aeldari"],
+      profiles: [
+        {
+          name: "Shroud Runners",
+          stats: { M: "14\"", T: "4", SV: "5+", W: "3", LD: "7+", OC: "2", INV: "-" },
+          notes: "Invulnerable save 5+ against ranged attacks"
+        }
+      ],
+      base: "Flying base (large)",
+      weapons: [
+        {
+          id: "close-combat-weapon-shroud-runners",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "1", skill: "3+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "long-rifle-shroud-runners",
+          name: "Long rifle",
+          type: "ranged",
+          profiles: [{ name: "Long rifle", range: "36\"", a: "1", skill: "2+", s: "4", ap: "-1", d: "2", abilities: ["Precision"] }]
+        },
+        {
+          id: "scatter-laser-shroud-runners",
+          name: "Scatter laser",
+          type: "ranged",
+          profiles: [
+            { name: "Scatter laser", range: "36\"", a: "6", skill: "3+", s: "5", ap: "0", d: "1", abilities: ["Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "shuriken-pistol-shroud-runners",
+          name: "Shuriken pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Shuriken pistol", range: "12\"", a: "1", skill: "2+", s: "4", ap: "-1", d: "1", abilities: ["Assault", "Pistol"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "target-acquisition-aeldari",
+          name: "Target Acquisition",
+          label: "Target Acquisition",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the end of the phase:\n  - Select one enemy unit that was hit by an attack made by the triggering unit by long rifle during that shooting sequence. That unit cannot benefit from Cover.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 9\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Shroud Runner",
+          min: 3,
+          max: 6,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "close-combat-weapon-shroud-runners": "Close combat weapon",
+        "long-rifle-shroud-runners": "Long rifle",
+        "scatter-laser-shroud-runners": "Scatter laser",
+        "shuriken-pistol-shroud-runners": "Shuriken pistol"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Shroud Runner",
+            label: "Shroud Runner",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [
+                    ["close-combat-weapon-shroud-runners", 1],
+                    ["long-rifle-shroud-runners", 1],
+                    ["scatter-laser-shroud-runners", 1],
+                    ["shuriken-pistol-shroud-runners", 1]
+                  ]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [
+              ["close-combat-weapon-shroud-runners", 1],
+              ["long-rifle-shroud-runners", 1],
+              ["scatter-laser-shroud-runners", 1],
+              ["shuriken-pistol-shroud-runners", 1]
+            ],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [4],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [6],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "spiritseer",
+      name: "Spiritseer",
+      aliases: [],
+      bsdata: ["e53b-7d09-eb7c-c6c7"],
+      itemRefs: {
+        "f550-9922-c96a-805f": "shuriken-pistol-spiritseer",
+        "d5e9-8281-3a15-a8de": "witch-staff",
+        "f5e3-9ba5-5d5b-cc29": "witch-staff"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Aeldari", "Psyker", "Spiritseer"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Infantry", "Character", "Aeldari", "Psyker", "Spiritseer", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 50, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["spirit-mark-aeldari", "spiritseer-aeldari", "tears-of-isha-aeldari", "stealth", "battle-focus-aeldari"],
+      profiles: [{ name: "Spiritseer", stats: { M: "7\"", T: "3", SV: "6+", W: "3", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "25mm",
+      weapons: [
+        {
+          id: "shuriken-pistol-spiritseer",
+          name: "Shuriken pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Shuriken pistol", range: "12\"", a: "1", skill: "2+", s: "4", ap: "-1", d: "1", abilities: ["Assault", "Pistol"] }
+          ]
+        },
+        {
+          id: "witch-staff",
+          name: "Witch staff",
+          type: "melee",
+          profiles: [
+            {
+              name: "Witch staff",
+              range: "Melee",
+              a: "2",
+              skill: "2+",
+              s: "3",
+              ap: "0",
+              d: "D3",
+              abilities: ["Anti-Infantry 2+", "Psychic"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "spirit-mark-aeldari",
+          name: "Spirit Mark",
+          label: "Spirit Mark",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "shooting", "fight"],
+          text: "When this model starts a move or when this model ends a move, once per turn per model, during your Movement phase, until the start of your next Movement phase:\n  - Select one friendly WRAITH CONSTRUCT unit (excluding TITANIC units) within 6\" of this model (referred to below as the wraith unit):\n    - Select one enemy unit that is visible to this model (referred to below as the enemy target) (your Spirit Mark target). Until the start of your next Movement phase, each time the chosen wraith unit makes an attack against the chosen enemy target, the chosen wraith-unit's weapons gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "spiritseer-aeldari",
+          name: "Spiritseer",
+          label: "Spiritseer",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is within 3\" of a friendly WRAITH CONSTRUCT unit, this model gains the Lone Operative ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "tears-of-isha-aeldari",
+          name: "Tears of Isha (Psychic)",
+          label: "Tears of Isha (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "Once per turn per unit, during your Command phase, you can use this ability:\n  - Select one friendly WRAITH CONSTRUCT unit within 6\" of this model:\n    - While the selected unit is below its Starting Strength, return 1 destroyed model to that unit, each with its full wounds remaining.\n    - Unless the selected unit is below its Starting Strength, one model in that unit regains up to D3 lost wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Spiritseer",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "shuriken-pistol-spiritseer": "Shuriken pistol", "witch-staff": "Witch staff" },
+      loadout: {
+        rows: [
+          {
+            name: "Spiritseer",
+            label: "Spiritseer",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["shuriken-pistol-spiritseer", 1], ["witch-staff", 1]]] }],
+            alternate: [],
+            template: [["shuriken-pistol-spiritseer", 1], ["witch-staff", 1]],
+            bare: 0,
+            caps: [["shuriken-pistol-spiritseer", 1], ["witch-staff", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "starfangs",
+      name: "Starfangs",
+      aliases: [],
+      bsdata: ["a074-87f8-810d-492a"],
+      itemRefs: {
+        "9a11-c5c4-9917-2f35": "disintegrator-cannon-starfangs",
+        "3328-3450-57a6-5a21": "starfang-grenade-launcher",
+        "1d81-e20d-4b11-5d77": "wraithbone-hull",
+        "318b-bd88-7162-2ce2": "wraithbone-hull",
+        "3942-83ab-8d26-66fa": "wraithbone-hull",
+        "69d8-4688-5098-a4ba": "wraithbone-hull",
+        "8e1c-783b-f90a-c521": "wraithbone-hull",
+        "93aa-b39f-e09b-4bd0": "wraithbone-hull",
+        "9ed4-ce2-2800-4116": "wraithbone-hull"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Aeldari", "Anhrathe", "Fly", "Smoke", "Grenades", "Starfang", "Starfangs"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Vehicle", "Aeldari", "Anhrathe", "Fly", "Smoke", "Grenades", "Starfang", "Starfangs", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 70, null, null], [2, null, 140, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["hallucinogen-grenades-aeldari", "deadly-demise", "scouts", "battle-focus-aeldari"],
+      profiles: [{ name: "Starfangs", stats: { M: "14\"", T: "6", SV: "3+", W: "6", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "105 x 70mm",
+      weapons: [
+        {
+          id: "disintegrator-cannon-starfangs",
+          name: "Disintegrator cannon",
+          type: "ranged",
+          profiles: [{ name: "Disintegrator cannon", range: "36\"", a: "3", skill: "3+", s: "6", ap: "-3", d: "2", abilities: ["Assault"] }]
+        },
+        {
+          id: "starfang-grenade-launcher",
+          name: "Starfang grenade launcher",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Starfang grenade launcher",
+              range: "36\"",
+              a: "D3",
+              skill: "3+",
+              s: "6",
+              ap: "-3",
+              d: "2",
+              abilities: ["Assault", "Blast"]
+            }
+          ]
+        },
+        {
+          id: "wraithbone-hull",
+          name: "Wraithbone hull",
+          type: "melee",
+          profiles: [{ name: "Wraithbone hull", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "hallucinogen-grenades-aeldari",
+          name: "Hallucinogen Grenades",
+          label: "Hallucinogen Grenades",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "At the start of your opponent's Shooting phase, you can use this ability, until the end of the phase, select one friendly AELDARI INFANTRY unit that is visible to this unit and within 36\" of this unit. That unit gains the Stealth ability.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 1",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 7\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Starfangs",
+          min: 1,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "disintegrator-cannon-starfangs": "Disintegrator cannon",
+        "starfang-grenade-launcher": "Starfang grenade launcher",
+        "wraithbone-hull": "Wraithbone hull"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Starfangs",
+            label: "Starfangs",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["disintegrator-cannon-starfangs", 1], ["starfang-grenade-launcher", 1], ["wraithbone-hull", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["disintegrator-cannon-starfangs", 1], ["starfang-grenade-launcher", 1], ["wraithbone-hull", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        { models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] },
+        {
+          models: 2,
+          splits: [{ rows: [2], loadout: { rows: [[{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]], unit: [] } }]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "stonesinger",
+      name: "Stonesinger",
+      aliases: [],
+      bsdata: ["09eb-a43e-0524-28f5"],
+      itemRefs: {
+        "c992-e1f1-8c44-0c10": "drakesteed-fangs-and-talons",
+        "5b5f-bb46-1571-0edf": "song-of-waning",
+        "166b-4fb5-36c5-cd7a": "solar-carbine",
+        "be6f-9cbc-c5a2-2e7f": "stone-stave",
+        "b2cb-3d28-54b2-68ad": "venomcrest-spit"
+      },
+      role: "character",
+      attachmentRole: "support",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Aeldari", "Character", "Exodite", "Mobile", "Mounted", "Psyker", "Stonesinger"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Aeldari", "Character", "Exodite", "Mobile", "Mounted", "Psyker", "Stonesinger", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 55, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["battle-focus-aeldari", "elemental-ensnarement-aeldari", "support"],
+      profiles: [{ name: "Stonesinger", stats: { M: "10\"", T: "5", SV: "4+", W: "4", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "",
+      weapons: [
+        {
+          id: "drakesteed-fangs-and-talons",
+          name: "Drakesteed Fangs and Talons",
+          type: "melee",
+          profiles: [
+            {
+              name: "Drakesteed Fangs and Talons",
+              range: "Melee",
+              a: "3",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Extra Attacks"]
+            }
+          ]
+        },
+        {
+          id: "song-of-waning",
+          name: "Song of Waning",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Song of Waning",
+              range: "24\"",
+              a: "3",
+              skill: "3+",
+              s: "4",
+              ap: "-2",
+              d: "3",
+              abilities: ["Anti-Monster 3+", "Anti-Vehicle 3+", "Psychic"]
+            }
+          ]
+        },
+        {
+          id: "solar-carbine",
+          name: "Solar Carbine",
+          type: "ranged",
+          profiles: [{ name: "Solar Carbine", range: "18\"", a: "2", skill: "3+", s: "4", ap: "0", d: "1", abilities: ["Rapid Fire 2"] }]
+        },
+        {
+          id: "stone-stave",
+          name: "Stone Stave",
+          type: "melee",
+          profiles: [
+            {
+              name: "Stone Stave",
+              range: "Melee",
+              a: "3",
+              skill: "3+",
+              s: "3",
+              ap: "-1",
+              d: "2",
+              abilities: ["Psychic", "Anti 2+ (not vs Monster / Vehicle)"]
+            }
+          ]
+        },
+        {
+          id: "venomcrest-spit",
+          name: "Venomcrest Spit",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Venomcrest Spit",
+              range: "12\"",
+              a: "3",
+              skill: "N/A",
+              s: "3",
+              ap: "-2",
+              d: "2",
+              abilities: ["Torrent", "Anti 3+ (not vs Monster / Vehicle)", "Blast 1"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "elemental-ensnarement-aeldari",
+          name: "Elemental Ensnarement",
+          label: "Elemental Ensnarement",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "support",
+          name: "Support",
+          label: "Support",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Stonesinger",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "drakesteed-fangs-and-talons": "Drakesteed Fangs and Talons",
+        "song-of-waning": "Song of Waning",
+        "solar-carbine": "Solar Carbine",
+        "stone-stave": "Stone Stave",
+        "venomcrest-spit": "Venomcrest Spit"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Stonesinger",
+            label: "Stonesinger",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [
+                    ["drakesteed-fangs-and-talons", 1],
+                    ["solar-carbine", 1],
+                    ["song-of-waning", 1],
+                    ["stone-stave", 1],
+                    ["venomcrest-spit", 1]
+                  ]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [],
+            bare: 0,
+            caps: [
+              ["drakesteed-fangs-and-talons", 1],
+              ["solar-carbine", 1],
+              ["song-of-waning", 1],
+              ["stone-stave", 1],
+              ["venomcrest-spit", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["dragon-knights"], groups: [] }
+    },
+    {
+      id: "storm-guardians",
+      name: "Storm Guardians",
+      aliases: [],
+      bsdata: ["5452-c4a7-59fb-f05c"],
+      itemRefs: {
+        "1fd4-6cc8-cb6f-d8a2": "close-combat-weapon",
+        "4ca-fb94-8d40-d81": "close-combat-weapon",
+        "4cce-b917-2cb3-1836": "close-combat-weapon",
+        "4d1-6a3a-85e3-4327": "close-combat-weapon",
+        "5ad0-d99d-b6d1-7d2e": "close-combat-weapon",
+        "6f5b-87a7-49f0-9721": "close-combat-weapon",
+        "aa4c-e3d2-94d9-13da": "close-combat-weapon",
+        "b142-3f0d-a05f-6777": "close-combat-weapon",
+        "f681-31b4-d48d-247f": "close-combat-weapon",
+        "f85a-be7d-dec-f701": "close-combat-weapon",
+        "09e3-405a-d3b6-20ee": "flamer",
+        "8269-a594-848c-36a9": "flamer",
+        "da17-5e9c-be19-60d9": "flamer",
+        "05aa-a5ee-9c87-d323": "fusion-gun",
+        "dacb-c050-ea75-29b7": "fusion-gun",
+        "0e77-2630-6f58-75ce": "power-sword-storm-guardians",
+        "1f44-f19-2abd-f1ac": "shuriken-pistol",
+        "2119-f4d4-2ece-31d9": "shuriken-pistol",
+        "3878-3965-4758-16b7": "shuriken-pistol",
+        "3992-6c24-5331-9100": "shuriken-pistol",
+        "3e10-daa7-73da-1ad2": "shuriken-pistol",
+        "62af-d73d-053c-dad9": "shuriken-pistol",
+        "6783-a483-98bc-4f87": "shuriken-pistol",
+        "6b13-b1b2-b1b2-a72e": "shuriken-pistol",
+        "6da9-98ba-21fd-4bf2": "shuriken-pistol",
+        "7115-869-942a-766c": "shuriken-pistol",
+        "8c4f-4f5e-a69d-e335": "shuriken-pistol",
+        "8f8f-983d-3283-262d": "shuriken-pistol",
+        "9c41-e9c2-5f62-7a76": "shuriken-pistol",
+        "adf0-d7bf-2033-6303": "shuriken-pistol",
+        "b022-c256-b6a3-e636": "shuriken-pistol",
+        "c7bb-1a7a-0b53-289c": "shuriken-pistol",
+        "ea69-fd60-7ad7-5a33": "shuriken-pistol",
+        "eb85-9e4d-2252-1641": "shuriken-pistol"
+      },
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Battleline", "Aeldari", "Grenades", "Guardians", "Storm Guardians"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Infantry", "Battleline", "Aeldari", "Grenades", "Guardians", "Storm Guardians", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[11, null, 100, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["crewed-platform-storm-guardians-aeldari", "serpent-shield-aeldari", "stormblades-aeldari", "battle-focus-aeldari"],
+      profiles: [
+        { name: "Storm Guardian", stats: { M: "7\"", T: "3", SV: "4+", W: "1", LD: "7+", OC: "2", INV: "-" }, notes: "" },
+        { name: "Serpent\u2019s Scale Platform", stats: { M: "7\"", T: "3", SV: "4+", W: "2", LD: "7+", OC: "0", INV: "-" }, notes: "" }
+      ],
+      base: "28.5mm",
+      weapons: [
+        {
+          id: "close-combat-weapon",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "3+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "flamer",
+          name: "Flamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Flamer",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Assault", "Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "fusion-gun",
+          name: "Fusion gun",
+          type: "ranged",
+          profiles: [
+            { name: "Fusion gun", range: "12\"", a: "1", skill: "3+", s: "8", ap: "-4", d: "D6", abilities: ["Assault", "Melta 2"] }
+          ]
+        },
+        {
+          id: "power-sword-storm-guardians",
+          name: "Power sword",
+          type: "melee",
+          profiles: [{ name: "Power sword", range: "Melee", a: "2", skill: "3+", s: "4", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "shuriken-pistol",
+          name: "Shuriken pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Shuriken pistol", range: "12\"", a: "1", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Assault", "Pistol"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "crewed-platform-storm-guardians-aeldari",
+          name: "Crewed Platform",
+          label: "Crewed Platform",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "When a model in this unit is destroyed, destroy SERPENTS SCALE PLATFORM models in this unit.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "serpent-shield-aeldari",
+          name: "Serpent shield",
+          label: "Serpent shield",
+          kind: "unit",
+          wargear: "serpent-shield",
+          phases: [],
+          text: "This unit has a 5+ invulnerable save.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "stormblades-aeldari",
+          name: "Stormblades",
+          label: "Stormblades",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "At the end of your Command phase, while this unit is within range of an objective marker you control, objective markers this unit controls remain under your control until your opponent's Level of Control over them is greater than yours at the end of a phase.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Storm Guardian",
+          min: 10,
+          max: 10,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Serpent\u2019s Scale Platform",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "close-combat-weapon": "Close combat weapon",
+        flamer: "Flamer",
+        "fusion-gun": "Fusion gun",
+        "power-sword-storm-guardians": "Power sword",
+        "shuriken-pistol": "Shuriken pistol",
+        "serpent-shield": "Serpent shield"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Storm Guardian",
+            label: "Storm Guardian",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["close-combat-weapon", 1], ["flamer", 1]],
+                  [["close-combat-weapon", 1], ["fusion-gun", 1]],
+                  [["close-combat-weapon", 1], ["shuriken-pistol", 1]],
+                  [["power-sword-storm-guardians", 1], ["shuriken-pistol", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon", 1], ["shuriken-pistol", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          },
+          {
+            name: "Serpent\u2019s Scale Platform",
+            label: "Serpent\u2019s Scale Platform",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["close-combat-weapon", 1], ["serpent-shield", 1]]] }],
+            alternate: [],
+            template: [["close-combat-weapon", 1], ["serpent-shield", 1]],
+            bare: 0,
+            caps: [["close-combat-weapon", 1], ["serpent-shield", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: "Storm Guardian", points: [[0, 2, null]], choices: [[["flamer", 1]]] },
+          { row: "Storm Guardian", points: [[0, 2, null]], choices: [[["fusion-gun", 1]]] },
+          { row: "Storm Guardian", points: [[0, 2, null]], choices: [[["power-sword-storm-guardians", 1], ["shuriken-pistol", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 11,
+          splits: [
+            {
+              rows: [10, 1],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] },
+                    { mode: "regular", picks: [[2]] }
+                  ],
+                  [{ mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "striking-scorpions",
+      name: "Striking Scorpions",
+      aliases: [],
+      bsdata: ["c90f-a8e5-6afa-eb91"],
+      itemRefs: {
+        "c442-5099-372f-0695": "biting-blade",
+        "49d3-b905-4420-ceed": "chainsabres",
+        "8d48-94ba-3da9-b265": "scorpion-chainsword",
+        "c840-4ba6-ec77-c7ba": "scorpion-chainsword",
+        "553a-c40f-6dfb-9360": "scorpions-claw",
+        "1f44-f19-2abd-f1ac": "shuriken-pistol",
+        "2119-f4d4-2ece-31d9": "shuriken-pistol",
+        "3878-3965-4758-16b7": "shuriken-pistol",
+        "3992-6c24-5331-9100": "shuriken-pistol",
+        "3e10-daa7-73da-1ad2": "shuriken-pistol",
+        "62af-d73d-053c-dad9": "shuriken-pistol",
+        "6783-a483-98bc-4f87": "shuriken-pistol",
+        "6b13-b1b2-b1b2-a72e": "shuriken-pistol",
+        "6da9-98ba-21fd-4bf2": "shuriken-pistol",
+        "7115-869-942a-766c": "shuriken-pistol",
+        "8c4f-4f5e-a69d-e335": "shuriken-pistol",
+        "8f8f-983d-3283-262d": "shuriken-pistol",
+        "9c41-e9c2-5f62-7a76": "shuriken-pistol",
+        "adf0-d7bf-2033-6303": "shuriken-pistol",
+        "b022-c256-b6a3-e636": "shuriken-pistol",
+        "c7bb-1a7a-0b53-289c": "shuriken-pistol",
+        "ea69-fd60-7ad7-5a33": "shuriken-pistol",
+        "eb85-9e4d-2252-1641": "shuriken-pistol"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Aeldari", "Aspect Warriors", "Striking Scorpions"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Infantry", "Aeldari", "Aspect Warriors", "Striking Scorpions", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 75, null, null], [6, 10, 145, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["aspect-shrine-token-aeldari", "infiltrators", "mandiblasters-aeldari", "scouts", "stealth", "battle-focus-aeldari"],
+      profiles: [
+        { name: "Striking Scorpion Exarch", stats: { M: "7\"", T: "3", SV: "3+", W: "2", LD: "6+", OC: "1", INV: "5+" }, notes: "" },
+        { name: "Striking Scorpion", stats: { M: "7\"", T: "3", SV: "3+", W: "1", LD: "6+", OC: "1", INV: "5+" }, notes: "" }
+      ],
+      base: "28.5mm",
+      weapons: [
+        {
+          id: "biting-blade",
+          name: "Biting blade",
+          type: "melee",
+          profiles: [
+            { name: "Biting blade", range: "Melee", a: "4", skill: "3+", s: "6", ap: "-3", d: "1", abilities: ["Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "chainsabres",
+          name: "Chainsabres",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Ranged",
+              range: "12\"",
+              a: "1",
+              skill: "3+",
+              s: "4",
+              ap: "-1",
+              d: "1",
+              abilities: ["Assault", "Pistol", "Twin-linked"]
+            },
+            { name: "Melee", range: "Melee", a: "5", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Sustained Hits 1", "Twin-linked"] }
+          ]
+        },
+        {
+          id: "scorpion-chainsword",
+          name: "Scorpion chainsword",
+          type: "melee",
+          profiles: [
+            { name: "Scorpion chainsword", range: "Melee", a: "4", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "scorpions-claw",
+          name: "Scorpion's claw",
+          type: "melee",
+          profiles: [{ name: "Scorpion's claw", range: "Melee", a: "3", skill: "3+", s: "8", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "shuriken-pistol",
+          name: "Shuriken pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Shuriken pistol", range: "12\"", a: "1", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Assault", "Pistol"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "aspect-shrine-token-aeldari",
+          name: "Aspect Shrine Token",
+          label: "Aspect Shrine Token",
+          kind: "unit",
+          wargear: "aspect-shrine-token",
+          phases: [],
+          text: "Choose one of the following:\n  - This unit's Hit rolls count as 6.\n  - This unit's Wound rolls count as 6.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "infiltrators",
+          name: "Infiltrators",
+          label: "Infiltrators",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "mandiblasters-aeldari",
+          name: "Mandiblasters",
+          label: "Mandiblasters",
+          kind: "unit",
+          wargear: null,
+          phases: ["charge", "fight"],
+          text: "While making melee attacks, if this unit charged this turn, this unit scores Critical Hits on Hit rolls of 5+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 7\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Striking Scorpion Exarch",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Striking Scorpion",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "biting-blade": "Biting blade",
+        chainsabres: "Chainsabres",
+        "scorpion-chainsword": "Scorpion chainsword",
+        "scorpions-claw": "Scorpion's claw",
+        "shuriken-pistol": "Shuriken pistol",
+        "aspect-shrine-token": "Aspect Shrine token"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Striking Scorpion Exarch",
+            label: "Striking Scorpion Exarch",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["biting-blade", 1], ["shuriken-pistol", 1]],
+                  [["chainsabres", 1]],
+                  [["scorpion-chainsword", 1], ["scorpions-claw", 1], ["shuriken-pistol", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["scorpion-chainsword", 1], ["scorpions-claw", 1], ["shuriken-pistol", 1]],
+            bare: 0,
+            caps: [["biting-blade", 1], ["chainsabres", 1], ["scorpion-chainsword", 1], ["scorpions-claw", 1], ["shuriken-pistol", 2]],
+            individual: false
+          },
+          {
+            name: "Striking Scorpion",
+            label: "Striking Scorpion",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["scorpion-chainsword", 1], ["shuriken-pistol", 1]]] }],
+            alternate: [],
+            template: [["scorpion-chainsword", 1], ["shuriken-pistol", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [{ picks: 2, repeats: true, choices: [[], [["aspect-shrine-token", 1]]] }],
+        unitCaps: [],
+        limits: [{ row: null, points: [[5, 1, null], [10, 2, null]], choices: [[["aspect-shrine-token", 1]]] }],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[2]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[2]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[2]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[2]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[2]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[2]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "swooping-hawks",
+      name: "Swooping Hawks",
+      aliases: [],
+      bsdata: ["240f-70a4-7ba7-a538"],
+      itemRefs: {
+        "1fd4-6cc8-cb6f-d8a2": "close-combat-weapon",
+        "4ca-fb94-8d40-d81": "close-combat-weapon",
+        "4cce-b917-2cb3-1836": "close-combat-weapon",
+        "4d1-6a3a-85e3-4327": "close-combat-weapon",
+        "5ad0-d99d-b6d1-7d2e": "close-combat-weapon",
+        "6f5b-87a7-49f0-9721": "close-combat-weapon",
+        "aa4c-e3d2-94d9-13da": "close-combat-weapon",
+        "b142-3f0d-a05f-6777": "close-combat-weapon",
+        "f681-31b4-d48d-247f": "close-combat-weapon",
+        "f85a-be7d-dec-f701": "close-combat-weapon",
+        "a6ea-1838-d5b2-865": "exarchs-lasblaster",
+        "dbaa-c6f4-9390-f360": "hawks-talon",
+        "51c0-8546-35a-f00b": "lasblaster",
+        "0d11-0598-bb80-a262": "power-sword-swooping-hawks",
+        "679b-224a-fa3a-94ab": "scatter-laser-swooping-hawks",
+        "3e1b-6219-325b-976e": "sunpistol"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Aeldari", "Jump Pack", "Fly", "Grenades", "Aspect Warriors", "Swooping Hawks"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Infantry", "Aeldari", "Jump Pack", "Fly", "Grenades", "Aspect Warriors", "Swooping Hawks", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 95, 1, 2], [6, 10, 190, 1, 2], [5, null, 110, 3, null], [6, 10, 205, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["aspect-shrine-token-aeldari", "grenade-pack-flyover-aeldari", "deep-strike", "battle-focus-aeldari"],
+      profiles: [
+        { name: "Swooping Hawk Exarch", stats: { M: "14\"", T: "3", SV: "4+", W: "2", LD: "6+", OC: "1", INV: "5+" }, notes: "" },
+        { name: "Swooping Hawk", stats: { M: "14\"", T: "3", SV: "4+", W: "1", LD: "6+", OC: "1", INV: "5+" }, notes: "" }
+      ],
+      base: "32mm",
+      weapons: [
+        {
+          id: "close-combat-weapon",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "3+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "exarchs-lasblaster",
+          name: "Exarch\u2019s lasblaster",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Exarch\u2019s lasblaster",
+              range: "24\"",
+              a: "4",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Assault", "Lethal Hits"]
+            }
+          ]
+        },
+        {
+          id: "hawks-talon",
+          name: "Hawk\u2019s talon",
+          type: "ranged",
+          profiles: [
+            { name: "Hawk\u2019s talon", range: "24\"", a: "2", skill: "3+", s: "6", ap: "-2", d: "2", abilities: ["Lethal Hits"] }
+          ]
+        },
+        {
+          id: "lasblaster",
+          name: "Lasblaster",
+          type: "ranged",
+          profiles: [
+            { name: "Lasblaster", range: "24\"", a: "4", skill: "3+", s: "4", ap: "0", d: "1", abilities: ["Assault", "Lethal Hits"] }
+          ]
+        },
+        {
+          id: "power-sword-swooping-hawks",
+          name: "Power sword",
+          type: "melee",
+          profiles: [{ name: "Power sword", range: "Melee", a: "5", skill: "3+", s: "4", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "scatter-laser-swooping-hawks",
+          name: "Scatter laser",
+          type: "ranged",
+          profiles: [
+            { name: "Scatter laser", range: "36\"", a: "6", skill: "3+", s: "5", ap: "0", d: "1", abilities: ["Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "sunpistol",
+          name: "Sunpistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Sunpistol",
+              range: "12\"",
+              a: "2",
+              skill: "3+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Assault", "Lethal Hits", "Pistol"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "aspect-shrine-token-aeldari",
+          name: "Aspect Shrine Token",
+          label: "Aspect Shrine Token",
+          kind: "unit",
+          wargear: "aspect-shrine-token",
+          phases: [],
+          text: "Choose one of the following:\n  - This unit's Hit rolls count as 6.\n  - This unit's Wound rolls count as 6.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "grenade-pack-flyover-aeldari",
+          name: "Grenade Pack Flyover",
+          label: "Grenade Pack Flyover",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement"],
+          text: "Once per turn per unit, during your Movement phase:\n  - When this unit is set up, you can use this ability or when this unit ends a Normal, Advance or Fall Back move, you can use this ability:\n    - Select one enemy unit that is within 8\" of this unit and visible to this unit. Roll one D6 for each friendly SWOOPING HAWKS model in this unit: for each 4+, that unit suffers 1 mortal wound, to a maximum of 6 mortal wounds.\n  - When you use Grenade Pack Flyover, until the end of the turn, this unit cannot be targeted with the Explosives Stratagem.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Swooping Hawk Exarch",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Swooping Hawk",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "close-combat-weapon": "Close combat weapon",
+        "exarchs-lasblaster": "Exarch\u2019s lasblaster",
+        "hawks-talon": "Hawk\u2019s talon",
+        lasblaster: "Lasblaster",
+        "power-sword-swooping-hawks": "Power sword",
+        "scatter-laser-swooping-hawks": "Scatter laser",
+        sunpistol: "Sunpistol",
+        "aspect-shrine-token": "Aspect Shrine token"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Swooping Hawk Exarch",
+            label: "Swooping Hawk Exarch",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["exarchs-lasblaster", 1]],
+                  [["hawks-talon", 1]],
+                  [["power-sword-swooping-hawks", 1], ["sunpistol", 1]],
+                  [["scatter-laser-swooping-hawks", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon", 1], ["hawks-talon", 1]],
+            bare: 0,
+            caps: [
+              ["close-combat-weapon", 1],
+              ["exarchs-lasblaster", 1],
+              ["hawks-talon", 1],
+              ["power-sword-swooping-hawks", 1],
+              ["scatter-laser-swooping-hawks", 1],
+              ["sunpistol", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Swooping Hawk",
+            label: "Swooping Hawk",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["close-combat-weapon", 1], ["lasblaster", 1]]] }],
+            alternate: [],
+            template: [["close-combat-weapon", 1], ["lasblaster", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [{ picks: 2, repeats: true, choices: [[], [["aspect-shrine-token", 1]]] }],
+        unitCaps: [],
+        limits: [{ row: null, points: [[5, 1, null], [10, 2, null]], choices: [[["aspect-shrine-token", 1]]] }],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "vibro-cannon-platform",
+      name: "Vibro Cannon Platform",
+      aliases: [],
+      bsdata: ["5df4-e13a-f6f4-b672"],
+      itemRefs: {
+        "1fd4-6cc8-cb6f-d8a2": "close-combat-weapon",
+        "4ca-fb94-8d40-d81": "close-combat-weapon",
+        "4cce-b917-2cb3-1836": "close-combat-weapon",
+        "4d1-6a3a-85e3-4327": "close-combat-weapon",
+        "5ad0-d99d-b6d1-7d2e": "close-combat-weapon",
+        "6f5b-87a7-49f0-9721": "close-combat-weapon",
+        "aa4c-e3d2-94d9-13da": "close-combat-weapon",
+        "b142-3f0d-a05f-6777": "close-combat-weapon",
+        "f681-31b4-d48d-247f": "close-combat-weapon",
+        "f85a-be7d-dec-f701": "close-combat-weapon",
+        "2860-d055-342e-9ad5": "shuriken-catapult",
+        "f167-5e06-f1d7-2e0b": "vibro-cannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Aeldari", "Support Weapon", "Vibro Cannon Platform", "Frame"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Infantry", "Aeldari", "Support Weapon", "Vibro Cannon Platform", "Frame", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 60, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["sonic-destruction-aeldari", "support-artillery-aeldari", "support-weapon-aeldari"],
+      profiles: [{ name: "Vibro Cannon Platform", stats: { M: "7\"", T: "6", SV: "4+", W: "5", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "close-combat-weapon",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "3+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "shuriken-catapult",
+          name: "Shuriken catapult",
+          type: "ranged",
+          profiles: [{ name: "Shuriken catapult", range: "18\"", a: "2", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Assault"] }]
+        },
+        {
+          id: "vibro-cannon",
+          name: "Vibro cannon",
+          type: "ranged",
+          profiles: [{ name: "Vibro cannon", range: "48\"", a: "D6", skill: "3+", s: "9", ap: "-1", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "sonic-destruction-aeldari",
+          name: "Sonic Destruction",
+          label: "Sonic Destruction",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "During the Shooting phase, improve this unit's Armour Penetration characteristic by 1.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "support-artillery-aeldari",
+          name: "Support Artillery",
+          label: "Support Artillery",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement"],
+          text: "At the start of the Declare Battle Formations step, this unit can join one friendly unit, becoming part of that Bodyguard unit.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "support-weapon-aeldari",
+          name: "Support Weapon",
+          label: "Support Weapon",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "If this unit contains 2 or more models, until the attacking unit finishes resolving its attacks, set this model's Toughness characteristic to 3.",
+          generated: true,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Vibro Cannon Platform",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "close-combat-weapon": "Close combat weapon", "shuriken-catapult": "Shuriken catapult", "vibro-cannon": "Vibro cannon" },
+      loadout: {
+        rows: [
+          {
+            name: "Vibro Cannon Platform",
+            label: "Vibro Cannon Platform",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["close-combat-weapon", 1], ["shuriken-catapult", 1], ["vibro-cannon", 1]]] }],
+            alternate: [],
+            template: [["close-combat-weapon", 1], ["shuriken-catapult", 1], ["vibro-cannon", 1]],
+            bare: 0,
+            caps: [["close-combat-weapon", 1], ["shuriken-catapult", 1], ["vibro-cannon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "vyper",
+      name: "Vyper",
+      aliases: [],
+      bsdata: ["d5e3-30bd-71e8-314b"],
+      itemRefs: {
+        "8d6e-e5e4-877f-c1ed": "bright-lance-vyper",
+        "62a3-1366-f23f-fb73": "missile-launcher-vyper",
+        "263c-da89-893a-5d0b": "scatter-laser-vyper",
+        "1a36-66c6-b8dc-0b9a": "shuriken-cannon-vyper",
+        "33a2-d75c-39ba-ccce": "starcannon-vyper",
+        "1d81-e20d-4b11-5d77": "wraithbone-hull",
+        "318b-bd88-7162-2ce2": "wraithbone-hull",
+        "3942-83ab-8d26-66fa": "wraithbone-hull",
+        "69d8-4688-5098-a4ba": "wraithbone-hull",
+        "8e1c-783b-f90a-c521": "wraithbone-hull",
+        "93aa-b39f-e09b-4bd0": "wraithbone-hull",
+        "9ed4-ce2-2800-4116": "wraithbone-hull"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Aeldari", "Fly", "Vypers", "Vyper"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Vehicle", "Aeldari", "Fly", "Vypers", "Vyper", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 75, null, null], [2, null, 140, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["harassment-fire-aeldari", "deadly-demise", "battle-focus-aeldari"],
+      profiles: [{ name: "Vyper", stats: { M: "14\"", T: "6", SV: "3+", W: "6", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "105 x 70mm",
+      weapons: [
+        {
+          id: "bright-lance-vyper",
+          name: "Bright lance",
+          type: "ranged",
+          profiles: [{ name: "Bright lance", range: "36\"", a: "1", skill: "3+", s: "12", ap: "-3", d: "D6+2", abilities: [] }]
+        },
+        {
+          id: "missile-launcher-vyper",
+          name: "Missile launcher",
+          type: "ranged",
+          profiles: [
+            { name: "Sunburst", range: "48\"", a: "D6", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Blast"] },
+            { name: "Starshot", range: "48\"", a: "1", skill: "3+", s: "10", ap: "-2", d: "D6", abilities: [] }
+          ]
+        },
+        {
+          id: "scatter-laser-vyper",
+          name: "Scatter laser",
+          type: "ranged",
+          profiles: [
+            { name: "Scatter laser", range: "36\"", a: "6", skill: "3+", s: "5", ap: "0", d: "1", abilities: ["Sustained Hits 2"] }
+          ]
+        },
+        {
+          id: "shuriken-cannon-vyper",
+          name: "Shuriken cannon",
+          type: "ranged",
+          profiles: [{ name: "Shuriken cannon", range: "24\"", a: "3", skill: "3+", s: "6", ap: "-1", d: "2", abilities: ["Lethal Hits"] }]
+        },
+        {
+          id: "starcannon-vyper",
+          name: "Starcannon",
+          type: "ranged",
+          profiles: [{ name: "Starcannon", range: "36\"", a: "2", skill: "2+", s: "8", ap: "-3", d: "2", abilities: [] }]
+        },
+        {
+          id: "wraithbone-hull",
+          name: "Wraithbone hull",
+          type: "melee",
+          profiles: [{ name: "Wraithbone hull", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "harassment-fire-aeldari",
+          name: "Harassment Fire",
+          label: "Harassment Fire",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the start of your next turn:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence:\n    - That unit is Suppressed.\n    - While this unit is Suppressed, subtract 1 from that unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 1",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Vypers",
+          min: 1,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "bright-lance-vyper": "Bright lance",
+        "missile-launcher-vyper": "Missile launcher",
+        "scatter-laser-vyper": "Scatter laser",
+        "shuriken-cannon-vyper": "Shuriken cannon",
+        "starcannon-vyper": "Starcannon",
+        "wraithbone-hull": "Wraithbone hull"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Vypers",
+            label: "Vypers",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["bright-lance-vyper", 1]], [["scatter-laser-vyper", 1]], [["starcannon-vyper", 1]]] },
+              { picks: 1, repeats: false, choices: [[["missile-launcher-vyper", 1]], [["shuriken-cannon-vyper", 1]]] },
+              { picks: 1, repeats: false, choices: [[["wraithbone-hull", 1]]] }
+            ],
+            alternate: [],
+            template: [["bright-lance-vyper", 1], ["shuriken-cannon-vyper", 1], ["wraithbone-hull", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        { models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [1], [0]] }]], unit: [] } }] },
+        {
+          models: 2,
+          splits: [
+            {
+              rows: [2],
+              loadout: { rows: [[{ mode: "regular", picks: [[0], [1], [0]] }, { mode: "regular", picks: [[0], [1], [0]] }]], unit: [] }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "war-walkers",
+      name: "War Walkers",
+      aliases: [],
+      bsdata: ["bcec-dc54-9242-4e13"],
+      itemRefs: {
+        "71e2-5897-d6fe-1201": "bright-lance-war-walkers",
+        "6823-46fe-4f90-fad7": "missile-launcher-war-walkers",
+        "b059-adc7-9243-df68": "scatter-laser-war-walkers",
+        "3924-7fd-61b4-f4ec": "shuriken-cannon-war-walkers",
+        "453b-e939-8b7d-68a2": "starcannon-war-walkers",
+        "64ca-68b1-a888-819d": "war-walker-feet"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Aeldari", "Walker", "War Walkers"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Vehicle", "Aeldari", "Walker", "War Walkers", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 80, null, null], [2, null, 160, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["crystalline-targeting-aeldari", "scouts", "battle-focus-aeldari"],
+      profiles: [{ name: "War Walkers", stats: { M: "10\"", T: "7", SV: "3+", W: "6", LD: "7+", OC: "2", INV: "5+" }, notes: "" }],
+      base: "60mm",
+      weapons: [
+        {
+          id: "bright-lance-war-walkers",
+          name: "Bright lance",
+          type: "ranged",
+          profiles: [{ name: "Bright lance", range: "36\"", a: "1", skill: "3+", s: "12", ap: "-3", d: "D6+2", abilities: [] }]
+        },
+        {
+          id: "missile-launcher-war-walkers",
+          name: "Missile launcher",
+          type: "ranged",
+          profiles: [
+            { name: "Sunburst", range: "48\"", a: "D6", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Blast"] },
+            { name: "Starshot", range: "48\"", a: "1", skill: "3+", s: "10", ap: "-2", d: "D6", abilities: [] }
+          ]
+        },
+        {
+          id: "scatter-laser-war-walkers",
+          name: "Scatter laser",
+          type: "ranged",
+          profiles: [
+            { name: "Scatter laser", range: "36\"", a: "6", skill: "3+", s: "5", ap: "0", d: "1", abilities: ["Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "shuriken-cannon-war-walkers",
+          name: "Shuriken cannon",
+          type: "ranged",
+          profiles: [{ name: "Shuriken cannon", range: "24\"", a: "3", skill: "3+", s: "6", ap: "-1", d: "2", abilities: ["Lethal Hits"] }]
+        },
+        {
+          id: "starcannon-war-walkers",
+          name: "Starcannon",
+          type: "ranged",
+          profiles: [{ name: "Starcannon", range: "36\"", a: "2", skill: "3+", s: "8", ap: "-3", d: "2", abilities: [] }]
+        },
+        {
+          id: "war-walker-feet",
+          name: "War Walker feet",
+          type: "melee",
+          profiles: [{ name: "War Walker feet", range: "Melee", a: "3", skill: "3+", s: "5", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "crystalline-targeting-aeldari",
+          name: "Crystalline Targeting",
+          label: "Crystalline Targeting",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "After this unit resolves its attacks, once per turn per unit, during your Shooting phase, until the end of the phase:\n  - Select one enemy unit (your Crystalline Targeting Target). Until the end of the phase, each time a friendly unit makes an attack against it, if the attacking unit has the AELDARI keyword, improve the Armour Penetration characteristic of that attack by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 9\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "War Walker",
+          min: 1,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "bright-lance-war-walkers": "Bright lance",
+        "missile-launcher-war-walkers": "Missile launcher",
+        "scatter-laser-war-walkers": "Scatter laser",
+        "shuriken-cannon-war-walkers": "Shuriken cannon",
+        "starcannon-war-walkers": "Starcannon",
+        "war-walker-feet": "War Walker feet"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "War Walker",
+            label: "War Walker",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["war-walker-feet", 1]]] },
+              {
+                picks: 2,
+                repeats: true,
+                choices: [
+                  [["bright-lance-war-walkers", 1]],
+                  [["missile-launcher-war-walkers", 1]],
+                  [["scatter-laser-war-walkers", 1]],
+                  [["shuriken-cannon-war-walkers", 1]],
+                  [["starcannon-war-walkers", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["shuriken-cannon-war-walkers", 2], ["war-walker-feet", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        { models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [3, 3]] }]], unit: [] } }] },
+        {
+          models: 2,
+          splits: [
+            {
+              rows: [2],
+              loadout: { rows: [[{ mode: "regular", picks: [[0], [3, 3]] }, { mode: "regular", picks: [[0], [3, 3]] }]], unit: [] }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "warlock",
+      name: "Warlock",
+      aliases: [],
+      bsdata: ["291f-2885-4512-f0cd"],
+      itemRefs: {
+        "a3a8-24e8-dd07-5974": "destructor",
+        "f193-b2a3-44f8-5ee0": "destructor",
+        "1f44-f19-2abd-f1ac": "shuriken-pistol",
+        "2119-f4d4-2ece-31d9": "shuriken-pistol",
+        "3878-3965-4758-16b7": "shuriken-pistol",
+        "3992-6c24-5331-9100": "shuriken-pistol",
+        "3e10-daa7-73da-1ad2": "shuriken-pistol",
+        "62af-d73d-053c-dad9": "shuriken-pistol",
+        "6783-a483-98bc-4f87": "shuriken-pistol",
+        "6b13-b1b2-b1b2-a72e": "shuriken-pistol",
+        "6da9-98ba-21fd-4bf2": "shuriken-pistol",
+        "7115-869-942a-766c": "shuriken-pistol",
+        "8c4f-4f5e-a69d-e335": "shuriken-pistol",
+        "8f8f-983d-3283-262d": "shuriken-pistol",
+        "9c41-e9c2-5f62-7a76": "shuriken-pistol",
+        "adf0-d7bf-2033-6303": "shuriken-pistol",
+        "b022-c256-b6a3-e636": "shuriken-pistol",
+        "c7bb-1a7a-0b53-289c": "shuriken-pistol",
+        "ea69-fd60-7ad7-5a33": "shuriken-pistol",
+        "eb85-9e4d-2252-1641": "shuriken-pistol",
+        "1e10-cf9e-987f-81bd": "singing-spear",
+        "9d20-a7ab-9d7c-a403": "singing-spear",
+        "cae6-5128-aef2-e8e6": "singing-spear",
+        "1bd1-981f-8b8c-ac1b": "witchblade",
+        "2f30-b2f1-11a7-eaf1": "witchblade",
+        "ade3-77a8-1bfc-688a": "witchblade"
+      },
+      role: "character",
+      attachmentRole: "support",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Aeldari", "Psyker", "Warlock"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Infantry", "Character", "Aeldari", "Psyker", "Warlock", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 40, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["runes-of-fortune-aeldari", "psychic-communion-warlock-aeldari", "support", "battle-focus-aeldari"],
+      profiles: [{ name: "Warlock", stats: { M: "7\"", T: "3", SV: "6+", W: "2", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "destructor",
+          name: "Destructor",
+          type: "ranged",
+          profiles: [
+            { name: "Destructor", range: "12\"", a: "D6", skill: "N/A", s: "5", ap: "-1", d: "1", abilities: ["Psychic", "Torrent"] }
+          ]
+        },
+        {
+          id: "shuriken-pistol",
+          name: "Shuriken pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Shuriken pistol", range: "12\"", a: "1", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Assault", "Pistol"] }
+          ]
+        },
+        {
+          id: "singing-spear",
+          name: "Singing Spear",
+          type: "ranged",
+          profiles: [
+            { name: "Ranged", range: "12\"", a: "1", skill: "3+", s: "9", ap: "0", d: "3", abilities: ["Assault", "Psychic"] },
+            { name: "Melee", range: "Melee", a: "2", skill: "3+", s: "3", ap: "0", d: "3", abilities: ["Psychic"] }
+          ]
+        },
+        {
+          id: "witchblade",
+          name: "Witchblade",
+          type: "melee",
+          profiles: [
+            { name: "Witchblade", range: "Melee", a: "2", skill: "3+", s: "3", ap: "0", d: "2", abilities: ["Anti-Infantry 2+", "Psychic"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "runes-of-fortune-aeldari",
+          name: "Runes of Fortune (Psychic)",
+          label: "Runes of Fortune (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "After an enemy unit selects targets for its charge but before it makes a Charge move, if the triggering unit has selected this unit as a target, subtract 2 from the triggering unit's Charge rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "psychic-communion-warlock-aeldari",
+          name: "Psychic Communion",
+          label: "Psychic Communion",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "support",
+          name: "Support",
+          label: "Support",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Warlock",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { destructor: "Destructor", "shuriken-pistol": "Shuriken pistol", "singing-spear": "Singing Spear", witchblade: "Witchblade" },
+      loadout: {
+        rows: [
+          {
+            name: "Warlock",
+            label: "Warlock",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["destructor", 1], ["shuriken-pistol", 1]]] },
+              { picks: 1, repeats: false, choices: [[["singing-spear", 1]], [["witchblade", 1]]] }
+            ],
+            alternate: [],
+            template: [["destructor", 1], ["shuriken-pistol", 1], ["witchblade", 1]],
+            bare: 0,
+            caps: [["destructor", 1], ["shuriken-pistol", 1], ["singing-spear", 1], ["witchblade", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["guardian-defenders", "storm-guardians"], groups: [] }
+    },
+    {
+      id: "warlock-conclave",
+      name: "Warlock Conclave",
+      aliases: [],
+      bsdata: ["d61-c058-6bd1-112f"],
+      itemRefs: {
+        "a3a8-24e8-dd07-5974": "destructor",
+        "f193-b2a3-44f8-5ee0": "destructor",
+        "1f44-f19-2abd-f1ac": "shuriken-pistol",
+        "2119-f4d4-2ece-31d9": "shuriken-pistol",
+        "3878-3965-4758-16b7": "shuriken-pistol",
+        "3992-6c24-5331-9100": "shuriken-pistol",
+        "3e10-daa7-73da-1ad2": "shuriken-pistol",
+        "62af-d73d-053c-dad9": "shuriken-pistol",
+        "6783-a483-98bc-4f87": "shuriken-pistol",
+        "6b13-b1b2-b1b2-a72e": "shuriken-pistol",
+        "6da9-98ba-21fd-4bf2": "shuriken-pistol",
+        "7115-869-942a-766c": "shuriken-pistol",
+        "8c4f-4f5e-a69d-e335": "shuriken-pistol",
+        "8f8f-983d-3283-262d": "shuriken-pistol",
+        "9c41-e9c2-5f62-7a76": "shuriken-pistol",
+        "adf0-d7bf-2033-6303": "shuriken-pistol",
+        "b022-c256-b6a3-e636": "shuriken-pistol",
+        "c7bb-1a7a-0b53-289c": "shuriken-pistol",
+        "ea69-fd60-7ad7-5a33": "shuriken-pistol",
+        "eb85-9e4d-2252-1641": "shuriken-pistol",
+        "1e10-cf9e-987f-81bd": "singing-spear",
+        "9d20-a7ab-9d7c-a403": "singing-spear",
+        "cae6-5128-aef2-e8e6": "singing-spear",
+        "1bd1-981f-8b8c-ac1b": "witchblade",
+        "2f30-b2f1-11a7-eaf1": "witchblade",
+        "ade3-77a8-1bfc-688a": "witchblade"
+      },
+      role: "character",
+      attachmentRole: "support",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Aeldari", "Psyker", "Warlocks", "Warlock Conclave"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Infantry", "Aeldari", "Psyker", "Warlocks", "Warlock Conclave", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[2, null, 55, null, null], [3, 4, 110, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["protect-aeldari", "psychic-communion-aeldari", "support", "battle-focus-aeldari"],
+      profiles: [{ name: "Warlock Conclave", stats: { M: "7\"", T: "3", SV: "6+", W: "2", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "destructor",
+          name: "Destructor",
+          type: "ranged",
+          profiles: [
+            { name: "Destructor", range: "12\"", a: "D6", skill: "N/A", s: "5", ap: "-1", d: "1", abilities: ["Psychic", "Torrent"] }
+          ]
+        },
+        {
+          id: "shuriken-pistol",
+          name: "Shuriken pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Shuriken pistol", range: "12\"", a: "1", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Assault", "Pistol"] }
+          ]
+        },
+        {
+          id: "singing-spear",
+          name: "Singing Spear",
+          type: "ranged",
+          profiles: [
+            { name: "Ranged", range: "12\"", a: "1", skill: "3+", s: "9", ap: "0", d: "3", abilities: ["Assault", "Psychic"] },
+            { name: "Melee", range: "Melee", a: "2", skill: "3+", s: "3", ap: "0", d: "3", abilities: ["Psychic"] }
+          ]
+        },
+        {
+          id: "witchblade",
+          name: "Witchblade",
+          type: "melee",
+          profiles: [
+            { name: "Witchblade", range: "Melee", a: "2", skill: "3+", s: "3", ap: "0", d: "2", abilities: ["Anti-Infantry 2+", "Psychic"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "protect-aeldari",
+          name: "Protect (Psychic)",
+          label: "Protect (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this unit is being led by a FARSEER model, subtract 1 from the attacking unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "psychic-communion-aeldari",
+          name: "Psychic Communion (Psychic)",
+          label: "Psychic Communion (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "Until the end of the phase, add 1 to this unit's Strength characteristic.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "support",
+          name: "Support",
+          label: "Support",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Warlock",
+          min: 2,
+          max: 4,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { destructor: "Destructor", "shuriken-pistol": "Shuriken pistol", "singing-spear": "Singing Spear", witchblade: "Witchblade" },
+      loadout: {
+        rows: [
+          {
+            name: "Warlock",
+            label: "Warlock",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["destructor", 1], ["shuriken-pistol", 1]]] },
+              { picks: 1, repeats: false, choices: [[["singing-spear", 1]], [["witchblade", 1]]] }
+            ],
+            alternate: [],
+            template: [["destructor", 1], ["shuriken-pistol", 1], ["witchblade", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 2,
+          splits: [
+            { rows: [2], loadout: { rows: [[{ mode: "regular", picks: [[0], [1]] }, { mode: "regular", picks: [[0], [1]] }]], unit: [] } }
+          ]
+        },
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }, { mode: "regular", picks: [[0], [1]] }, { mode: "regular", picks: [[0], [1]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [4],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [1]] },
+                    { mode: "regular", picks: [[0], [1]] },
+                    { mode: "regular", picks: [[0], [1]] },
+                    { mode: "regular", picks: [[0], [1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: { ids: ["guardian-defenders", "storm-guardians"], groups: [] }
+    },
+    {
+      id: "warlock-skyrunners",
+      name: "Warlock Skyrunners",
+      aliases: [],
+      bsdata: ["f52d-1814-7d66-1f7b"],
+      itemRefs: {
+        "a3a8-24e8-dd07-5974": "destructor",
+        "f193-b2a3-44f8-5ee0": "destructor",
+        "1f44-f19-2abd-f1ac": "shuriken-pistol",
+        "2119-f4d4-2ece-31d9": "shuriken-pistol",
+        "3878-3965-4758-16b7": "shuriken-pistol",
+        "3992-6c24-5331-9100": "shuriken-pistol",
+        "3e10-daa7-73da-1ad2": "shuriken-pistol",
+        "62af-d73d-053c-dad9": "shuriken-pistol",
+        "6783-a483-98bc-4f87": "shuriken-pistol",
+        "6b13-b1b2-b1b2-a72e": "shuriken-pistol",
+        "6da9-98ba-21fd-4bf2": "shuriken-pistol",
+        "7115-869-942a-766c": "shuriken-pistol",
+        "8c4f-4f5e-a69d-e335": "shuriken-pistol",
+        "8f8f-983d-3283-262d": "shuriken-pistol",
+        "9c41-e9c2-5f62-7a76": "shuriken-pistol",
+        "adf0-d7bf-2033-6303": "shuriken-pistol",
+        "b022-c256-b6a3-e636": "shuriken-pistol",
+        "c7bb-1a7a-0b53-289c": "shuriken-pistol",
+        "ea69-fd60-7ad7-5a33": "shuriken-pistol",
+        "eb85-9e4d-2252-1641": "shuriken-pistol",
+        "1e10-cf9e-987f-81bd": "singing-spear",
+        "9d20-a7ab-9d7c-a403": "singing-spear",
+        "cae6-5128-aef2-e8e6": "singing-spear",
+        "0dde-81d8-39ed-cf25": "twin-shuriken-catapult",
+        "3b3c-86d-bc64-9e09": "twin-shuriken-catapult",
+        "511-add5-c4b5-4302": "twin-shuriken-catapult",
+        "60a9-f52b-f86c-723": "twin-shuriken-catapult",
+        "68be-f35c-9028-6ca6": "twin-shuriken-catapult",
+        "95b4-82a0-3a41-37df": "twin-shuriken-catapult",
+        "98de-a312-5629-ce5b": "twin-shuriken-catapult",
+        "b9d3-701e-a87f-a83d": "twin-shuriken-catapult",
+        "e8fe-8098-2150-7d5d": "twin-shuriken-catapult",
+        "ee01-8949-aeb9-378": "twin-shuriken-catapult",
+        "1bd1-981f-8b8c-ac1b": "witchblade",
+        "2f30-b2f1-11a7-eaf1": "witchblade",
+        "ade3-77a8-1bfc-688a": "witchblade"
+      },
+      role: "character",
+      attachmentRole: "support",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Aeldari", "Fly", "Psyker", "Warlocks", "Warlock Skyrunner Conclave", "Warlock Skyrunners"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Mounted", "Aeldari", "Fly", "Psyker", "Warlocks", "Warlock Skyrunner Conclave", "Warlock Skyrunners", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 45, null, null], [2, null, 90, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["psychic-communion-aeldari", "runes-of-battle-aeldari", "support", "battle-focus-aeldari"],
+      profiles: [{ name: "Warlock Skyrunners", stats: { M: "14\"", T: "4", SV: "6+", W: "3", LD: "6+", OC: "2", INV: "4+" }, notes: "" }],
+      base: "Flying base (small)",
+      weapons: [
+        {
+          id: "destructor",
+          name: "Destructor",
+          type: "ranged",
+          profiles: [
+            { name: "Destructor", range: "12\"", a: "D6", skill: "N/A", s: "5", ap: "-1", d: "1", abilities: ["Psychic", "Torrent"] }
+          ]
+        },
+        {
+          id: "shuriken-pistol",
+          name: "Shuriken pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Shuriken pistol", range: "12\"", a: "1", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Assault", "Pistol"] }
+          ]
+        },
+        {
+          id: "singing-spear",
+          name: "Singing Spear",
+          type: "ranged",
+          profiles: [
+            { name: "Ranged", range: "12\"", a: "1", skill: "3+", s: "9", ap: "0", d: "3", abilities: ["Assault", "Psychic"] },
+            { name: "Melee", range: "Melee", a: "2", skill: "3+", s: "3", ap: "0", d: "3", abilities: ["Psychic"] }
+          ]
+        },
+        {
+          id: "twin-shuriken-catapult",
+          name: "Twin shuriken catapult",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin shuriken catapult",
+              range: "18\"",
+              a: "2",
+              skill: "3+",
+              s: "4",
+              ap: "-1",
+              d: "1",
+              abilities: ["Assault", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "witchblade",
+          name: "Witchblade",
+          type: "melee",
+          profiles: [
+            { name: "Witchblade", range: "Melee", a: "2", skill: "3+", s: "3", ap: "0", d: "2", abilities: ["Anti-Infantry 2+", "Psychic"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "psychic-communion-aeldari",
+          name: "Psychic Communion (Psychic)",
+          label: "Psychic Communion (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "Until the end of the phase, add 1 to this unit's Strength characteristic.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "runes-of-battle-aeldari",
+          name: "Runes of Battle (Psychic)",
+          label: "Runes of Battle (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "This unit's weapons gain [IGNORES COVER].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "support",
+          name: "Support",
+          label: "Support",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Warlock Skyrunner",
+          min: 1,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        destructor: "Destructor",
+        "shuriken-pistol": "Shuriken pistol",
+        "singing-spear": "Singing Spear",
+        "twin-shuriken-catapult": "Twin shuriken catapult",
+        witchblade: "Witchblade"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Warlock Skyrunner",
+            label: "Warlock Skyrunner",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["destructor", 1], ["shuriken-pistol", 1], ["twin-shuriken-catapult", 1]]] },
+              { picks: 1, repeats: false, choices: [[["singing-spear", 1]], [["witchblade", 1]]] }
+            ],
+            alternate: [],
+            template: [["destructor", 1], ["shuriken-pistol", 1], ["twin-shuriken-catapult", 1], ["witchblade", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        { models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [1]] }]], unit: [] } }] },
+        {
+          models: 2,
+          splits: [
+            { rows: [2], loadout: { rows: [[{ mode: "regular", picks: [[0], [1]] }, { mode: "regular", picks: [[0], [1]] }]], unit: [] } }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: { ids: ["windriders"], groups: [] }
+    },
+    {
+      id: "warp-spiders",
+      name: "Warp Spiders",
+      aliases: [],
+      bsdata: ["57ec-47a8-a59a-6a46"],
+      itemRefs: {
+        "1fd4-6cc8-cb6f-d8a2": "close-combat-weapon",
+        "4ca-fb94-8d40-d81": "close-combat-weapon",
+        "4cce-b917-2cb3-1836": "close-combat-weapon",
+        "4d1-6a3a-85e3-4327": "close-combat-weapon",
+        "5ad0-d99d-b6d1-7d2e": "close-combat-weapon",
+        "6f5b-87a7-49f0-9721": "close-combat-weapon",
+        "aa4c-e3d2-94d9-13da": "close-combat-weapon",
+        "b142-3f0d-a05f-6777": "close-combat-weapon",
+        "f681-31b4-d48d-247f": "close-combat-weapon",
+        "f85a-be7d-dec-f701": "close-combat-weapon",
+        "60e9-311d-901d-d5c9": "death-spinner",
+        "d98a-89b4-448f-7008": "death-spinner",
+        "fd0e-9e5b-16de-b990": "death-spinner",
+        "3e24-ea6d-ab5b-1c20": "death-weavers",
+        "b755-654b-42e9-5bd3": "death-weavers",
+        "f493-66ac-24a7-dad2": "exarchs-death-spinner",
+        "cdd6-a71e-45a3-acb4": "powerblades",
+        "dedc-6392-509d-ab2e": "spinneret-rifle"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Aeldari", "Jump Pack", "Fly", "Aspect Warriors", "Warp Spiders"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Infantry", "Aeldari", "Jump Pack", "Fly", "Aspect Warriors", "Warp Spiders", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 105, 1, 2], [6, 10, 200, 1, 2], [5, null, 125, 3, null], [6, 10, 220, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["aspect-shrine-token-aeldari", "flickerjump-aeldari", "deep-strike", "battle-focus-aeldari"],
+      profiles: [
+        { name: "Warp Spider Exarch", stats: { M: "12\"", T: "3", SV: "3+", W: "2", LD: "6+", OC: "1", INV: "5+" }, notes: "" },
+        { name: "Warp Spider", stats: { M: "12\"", T: "3", SV: "3+", W: "1", LD: "6+", OC: "1", INV: "5+" }, notes: "" }
+      ],
+      base: "28.5mm",
+      weapons: [
+        {
+          id: "close-combat-weapon",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "3+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "death-spinner",
+          name: "Death spinner",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Death spinner",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "4",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "death-weavers",
+          name: "Death weavers",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Death weavers",
+              range: "6\"",
+              a: "D6",
+              skill: "N/A",
+              s: "4",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "exarchs-death-spinner",
+          name: "Exarch\u2019s death spinner",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Exarch\u2019s death spinner",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "6",
+              ap: "-2",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "powerblade-array",
+          name: "Powerblade array",
+          type: "melee",
+          profiles: [
+            {
+              name: "Powerblade array",
+              range: "Melee",
+              a: "10",
+              skill: "3+",
+              s: "4",
+              ap: "-2",
+              d: "1",
+              abilities: ["Lethal Hits", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "powerblades",
+          name: "Powerblades",
+          type: "melee",
+          profiles: [
+            {
+              name: "Powerblades",
+              range: "Melee",
+              a: "5",
+              skill: "3+",
+              s: "4",
+              ap: "-2",
+              d: "1",
+              abilities: ["Lethal Hits", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "spinneret-rifle",
+          name: "Spinneret rifle",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Spinneret rifle",
+              range: "18\"",
+              a: "D6",
+              skill: "N/A",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "aspect-shrine-token-aeldari",
+          name: "Aspect Shrine Token",
+          label: "Aspect Shrine Token",
+          kind: "unit",
+          wargear: "aspect-shrine-token",
+          phases: [],
+          text: "Choose one of the following:\n  - This unit's Hit rolls count as 6.\n  - This unit's Wound rolls count as 6.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "flickerjump-aeldari",
+          name: "Flickerjump",
+          label: "Flickerjump",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "charge"],
+          text: "During your Movement phase, until the end of the turn:\n  - When this unit is selected to make a Normal move, you can use this ability:\n    - This unit cannot declare a charge.\n    - Set this unit's Move characteristic to 24\".\n    - At the end of the phase, roll one D6 for each model in this unit: for each 1, this unit suffers 1 mortal wound.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Warp Spider Exarch",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Warp Spider",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "close-combat-weapon": "Close combat weapon",
+        "death-spinner": "Death spinner",
+        "death-weavers": "Death weavers",
+        "exarchs-death-spinner": "Exarch\u2019s death spinner",
+        "powerblade-array": "Powerblade array",
+        powerblades: "Powerblades",
+        "spinneret-rifle": "Spinneret rifle",
+        "aspect-shrine-token": "Aspect Shrine token"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Warp Spider Exarch",
+            label: "Warp Spider Exarch",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["close-combat-weapon", 1], ["death-weavers", 1], ["powerblades", 1]],
+                  [["close-combat-weapon", 1], ["death-weavers", 1], ["spinneret-rifle", 1]],
+                  [["close-combat-weapon", 1], ["exarchs-death-spinner", 1]],
+                  [["close-combat-weapon", 1], ["powerblade-array", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon", 1], ["exarchs-death-spinner", 1]],
+            bare: 0,
+            caps: [
+              ["close-combat-weapon", 1],
+              ["death-weavers", 1],
+              ["exarchs-death-spinner", 1],
+              ["powerblade-array", 1],
+              ["powerblades", 1],
+              ["spinneret-rifle", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Warp Spider",
+            label: "Warp Spider",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["close-combat-weapon", 1], ["death-spinner", 1]]] }],
+            alternate: [],
+            template: [["close-combat-weapon", 1], ["death-spinner", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [{ picks: 2, repeats: true, choices: [[], [["aspect-shrine-token", 1]]] }],
+        unitCaps: [],
+        limits: [{ row: null, points: [[5, 1, null], [10, 2, null]], choices: [[["aspect-shrine-token", 1]]] }],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[2]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[2]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[2]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[2]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[2]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[2]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0, 0]]
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "wave-serpent",
+      name: "Wave Serpent",
+      aliases: [],
+      bsdata: ["ad88-f706-318c-e70e"],
+      itemRefs: {
+        "aa94-649-5315-ead4": "shuriken-cannon-wave-serpent",
+        "e599-503c-5d55-e377": "twin-bright-lance",
+        "a891-16c0-2605-f5ab": "twin-scatter-laser",
+        "1cd8-271b-6f20-6624": "twin-shuriken-cannon",
+        "0dde-81d8-39ed-cf25": "twin-shuriken-catapult",
+        "3b3c-86d-bc64-9e09": "twin-shuriken-catapult",
+        "511-add5-c4b5-4302": "twin-shuriken-catapult",
+        "60a9-f52b-f86c-723": "twin-shuriken-catapult",
+        "68be-f35c-9028-6ca6": "twin-shuriken-catapult",
+        "95b4-82a0-3a41-37df": "twin-shuriken-catapult",
+        "98de-a312-5629-ce5b": "twin-shuriken-catapult",
+        "b9d3-701e-a87f-a83d": "twin-shuriken-catapult",
+        "e8fe-8098-2150-7d5d": "twin-shuriken-catapult",
+        "ee01-8949-aeb9-378": "twin-shuriken-catapult",
+        "c6a3-5d1e-eb78-5e83": "twin-starcannon",
+        "1d81-e20d-4b11-5d77": "wraithbone-hull",
+        "318b-bd88-7162-2ce2": "wraithbone-hull",
+        "3942-83ab-8d26-66fa": "wraithbone-hull",
+        "69d8-4688-5098-a4ba": "wraithbone-hull",
+        "8e1c-783b-f90a-c521": "wraithbone-hull",
+        "93aa-b39f-e09b-4bd0": "wraithbone-hull",
+        "9ed4-ce2-2800-4116": "wraithbone-hull"
+      },
+      role: "dedicated-transport",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Aeldari", "Transport", "Dedicated Transport", "Fly", "Wave Serpent", "Frame"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Vehicle", "Aeldari", "Transport", "Dedicated Transport", "Fly", "Wave Serpent", "Frame", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 115, 1, 3], [1, null, 125, 4, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["deadly-demise", "wave-serpent-shield-aeldari", "damaged", "battle-focus-aeldari"],
+      profiles: [{ name: "Wave Serpent", stats: { M: "14\"", T: "9", SV: "3+", W: "13", LD: "7+", OC: "2", INV: "5+" }, notes: "" }],
+      base: "Flying base (large)",
+      weapons: [
+        {
+          id: "shuriken-cannon-wave-serpent",
+          name: "Shuriken cannon",
+          type: "ranged",
+          profiles: [{ name: "Shuriken cannon", range: "24\"", a: "3", skill: "3+", s: "6", ap: "-1", d: "2", abilities: ["Lethal Hits"] }]
+        },
+        {
+          id: "twin-bright-lance",
+          name: "Twin bright lance",
+          type: "ranged",
+          profiles: [
+            { name: "Twin bright lance", range: "36\"", a: "1", skill: "3+", s: "12", ap: "-3", d: "D6+2", abilities: ["Twin-linked"] }
+          ]
+        },
+        {
+          id: "twin-missile-launcher",
+          name: "Twin missile launcher",
+          type: "ranged",
+          profiles: [
+            { name: "Sunburst", range: "48\"", a: "D6", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Blast", "Twin-linked"] },
+            { name: "Starshot", range: "48\"", a: "1", skill: "3+", s: "10", ap: "-2", d: "D6", abilities: ["Twin-linked"] }
+          ]
+        },
+        {
+          id: "twin-scatter-laser",
+          name: "Twin scatter laser",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin scatter laser",
+              range: "36\"",
+              a: "6",
+              skill: "3+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Sustained Hits 1", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "twin-shuriken-cannon",
+          name: "Twin shuriken cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin shuriken cannon",
+              range: "24\"",
+              a: "3",
+              skill: "3+",
+              s: "6",
+              ap: "-1",
+              d: "2",
+              abilities: ["Lethal Hits", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "twin-shuriken-catapult",
+          name: "Twin shuriken catapult",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin shuriken catapult",
+              range: "18\"",
+              a: "2",
+              skill: "3+",
+              s: "4",
+              ap: "-1",
+              d: "1",
+              abilities: ["Assault", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "twin-starcannon",
+          name: "Twin starcannon",
+          type: "ranged",
+          profiles: [{ name: "Twin starcannon", range: "36\"", a: "2", skill: "3+", s: "8", ap: "-3", d: "2", abilities: ["Twin-linked"] }]
+        },
+        {
+          id: "wraithbone-hull",
+          name: "Wraithbone hull",
+          type: "melee",
+          profiles: [{ name: "Wraithbone hull", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "wave-serpent-shield-aeldari",
+          name: "Wave Serpent Shield",
+          label: "Wave Serpent Shield",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "Against ranged attacks, when the attack's S is more than the target's T, subtract 1 from the attacking unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 12, excluded: ["Jump Pack"] },
+      rows: [
+        {
+          name: "Wave Serpent",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "shuriken-cannon-wave-serpent": "Shuriken cannon",
+        "twin-bright-lance": "Twin bright lance",
+        "twin-missile-launcher": "Twin missile launcher",
+        "twin-scatter-laser": "Twin scatter laser",
+        "twin-shuriken-cannon": "Twin shuriken cannon",
+        "twin-shuriken-catapult": "Twin shuriken catapult",
+        "twin-starcannon": "Twin starcannon",
+        "wraithbone-hull": "Wraithbone hull"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Wave Serpent",
+            label: "Wave Serpent",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["shuriken-cannon-wave-serpent", 1]], [["twin-shuriken-catapult", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["twin-bright-lance", 1]],
+                  [["twin-missile-launcher", 1]],
+                  [["twin-scatter-laser", 1]],
+                  [["twin-shuriken-cannon", 1]],
+                  [["twin-starcannon", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["wraithbone-hull", 1]]] }
+            ],
+            alternate: [],
+            template: [["twin-shuriken-cannon", 1], ["twin-shuriken-catapult", 1], ["wraithbone-hull", 1]],
+            bare: 0,
+            caps: [
+              ["shuriken-cannon-wave-serpent", 1],
+              ["twin-bright-lance", 1],
+              ["twin-missile-launcher", 1],
+              ["twin-scatter-laser", 1],
+              ["twin-shuriken-cannon", 1],
+              ["twin-shuriken-catapult", 1],
+              ["twin-starcannon", 1],
+              ["wraithbone-hull", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1], [3], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "windriders",
+      name: "Windriders",
+      aliases: [],
+      bsdata: ["592a-b255-6c58-19ec"],
+      itemRefs: {
+        "d945-f22d-d010-5525": "close-combat-weapon-windriders",
+        "cbd9-e042-53a6-15d5": "scatter-laser-windriders",
+        "f49c-bac2-0453-5bbf": "shuriken-cannon-windriders",
+        "0dde-81d8-39ed-cf25": "twin-shuriken-catapult",
+        "3b3c-86d-bc64-9e09": "twin-shuriken-catapult",
+        "511-add5-c4b5-4302": "twin-shuriken-catapult",
+        "60a9-f52b-f86c-723": "twin-shuriken-catapult",
+        "68be-f35c-9028-6ca6": "twin-shuriken-catapult",
+        "95b4-82a0-3a41-37df": "twin-shuriken-catapult",
+        "98de-a312-5629-ce5b": "twin-shuriken-catapult",
+        "b9d3-701e-a87f-a83d": "twin-shuriken-catapult",
+        "e8fe-8098-2150-7d5d": "twin-shuriken-catapult",
+        "ee01-8949-aeb9-378": "twin-shuriken-catapult"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Aeldari", "Fly", "Windriders"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Mounted", "Aeldari", "Fly", "Windriders", "Asuryani"],
+      detachmentKeywords: [["Battleline", "windrider-host"]],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 80, null, null], [4, 6, 170, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["swift-demise-aeldari", "battle-focus-aeldari"],
+      profiles: [{ name: "Windriders", stats: { M: "14\"", T: "4", SV: "4+", W: "2", LD: "7+", OC: "2", INV: "6+" }, notes: "" }],
+      base: "Flying base (small)",
+      weapons: [
+        {
+          id: "close-combat-weapon-windriders",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "3", skill: "3+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "scatter-laser-windriders",
+          name: "Scatter laser",
+          type: "ranged",
+          profiles: [
+            { name: "Scatter laser", range: "36\"", a: "6", skill: "3+", s: "5", ap: "0", d: "1", abilities: ["Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "shuriken-cannon-windriders",
+          name: "Shuriken cannon",
+          type: "ranged",
+          profiles: [{ name: "Shuriken cannon", range: "24\"", a: "3", skill: "3+", s: "6", ap: "-1", d: "2", abilities: ["Lethal Hits"] }]
+        },
+        {
+          id: "twin-shuriken-catapult",
+          name: "Twin shuriken catapult",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin shuriken catapult",
+              range: "18\"",
+              a: "2",
+              skill: "3+",
+              s: "4",
+              ap: "-1",
+              d: "1",
+              abilities: ["Assault", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "swift-demise-aeldari",
+          name: "Swift Demise",
+          label: "Swift Demise",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While making ranged attacks:\n  - Unless the target is the closest eligible target, you can re-roll Hit rolls of 1.\n  - If the target is the closest eligible target, you can re-roll Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Windrider",
+          min: 3,
+          max: 6,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "close-combat-weapon-windriders": "Close combat weapon",
+        "scatter-laser-windriders": "Scatter laser",
+        "shuriken-cannon-windriders": "Shuriken cannon",
+        "twin-shuriken-catapult": "Twin shuriken catapult"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Windrider",
+            label: "Windrider",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon-windriders", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["scatter-laser-windriders", 1]], [["shuriken-cannon-windriders", 1]], [["twin-shuriken-catapult", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon-windriders", 1], ["twin-shuriken-catapult", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [2]] }, { mode: "regular", picks: [[0], [2]] }, { mode: "regular", picks: [[0], [2]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [4],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [2]] },
+                    { mode: "regular", picks: [[0], [2]] },
+                    { mode: "regular", picks: [[0], [2]] },
+                    { mode: "regular", picks: [[0], [2]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [2]] },
+                    { mode: "regular", picks: [[0], [2]] },
+                    { mode: "regular", picks: [[0], [2]] },
+                    { mode: "regular", picks: [[0], [2]] },
+                    { mode: "regular", picks: [[0], [2]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [6],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [2]] },
+                    { mode: "regular", picks: [[0], [2]] },
+                    { mode: "regular", picks: [[0], [2]] },
+                    { mode: "regular", picks: [[0], [2]] },
+                    { mode: "regular", picks: [[0], [2]] },
+                    { mode: "regular", picks: [[0], [2]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "wraithblades",
+      name: "Wraithblades",
+      aliases: [],
+      bsdata: ["bb4f-4359-cc16-e6d5"],
+      itemRefs: { "426b-b231-8a8b-56ab": "ghostaxe", "4c4c-3535-df71-cd27": "ghostswords" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Aeldari", "Wraith Construct", "Wraithblades"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Infantry", "Aeldari", "Wraith Construct", "Wraithblades", "Asuryani"],
+      detachmentKeywords: [["Battleline", "spirit-conclave"]],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 140, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["forceshield-aeldari", "malevolent-souls-aeldari", "psychic-guidance-aeldari"],
+      profiles: [{ name: "Wraithblades", stats: { M: "6\"", T: "6", SV: "2+", W: "3", LD: "8+", OC: "1", INV: "-" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "ghostaxe",
+          name: "Ghostaxe",
+          type: "melee",
+          profiles: [{ name: "Ghostaxe", range: "Melee", a: "3", skill: "4+", s: "7", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "ghostswords",
+          name: "Ghostswords",
+          type: "melee",
+          profiles: [{ name: "Ghostswords", range: "Melee", a: "5", skill: "4+", s: "5", ap: "-2", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "forceshield-aeldari",
+          name: "Forceshield",
+          label: "Forceshield",
+          kind: "unit",
+          wargear: "forceshield",
+          phases: [],
+          text: "This model has a 4+ invulnerable save.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "malevolent-souls-aeldari",
+          name: "Malevolent Souls",
+          label: "Malevolent Souls",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "When a model in this unit is destroyed, unless the triggering unit has fought this phase, roll one D6. On a 3+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "psychic-guidance-aeldari",
+          name: "Psychic Guidance",
+          label: "Psychic Guidance",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this unit is within 12\" of a friendly AELDARI PSYKER unit:\n  - Set this unit's Leadership characteristic to 6+.\n  - Add 1 to this unit's Hit rolls.",
+          generated: true,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Wraithblade",
+          min: 5,
+          max: 5,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { ghostaxe: "Ghostaxe", ghostswords: "Ghostswords", forceshield: "Forceshield" },
+      loadout: {
+        rows: [
+          {
+            name: "Wraithblade",
+            label: "Wraithblade",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["forceshield", 1], ["ghostaxe", 1]], [["ghostswords", 1]]] }],
+            alternate: [],
+            template: [["ghostswords", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: [
+          { row: "Wraithblade", choices: [{ items: [["ghostaxe", 1]], substitute: false }] },
+          { row: "Wraithblade", choices: [{ items: [["ghostswords", 1]], substitute: false }] }
+        ]
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "wraithguard",
+      name: "Wraithguard",
+      aliases: [],
+      bsdata: ["5049-c34-3679-6ab9", "5aa4-107-d7ee-f0f3"],
+      itemRefs: {
+        "b8a2-ebd2-04d1-72ab": "close-combat-weapon-wraithguard",
+        "24e3-c4ab-cf59-5c4c": "d-scythe",
+        "e676-de3-8c2f-2769": "wraithcannon-wraithguard"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Aeldari", "Wraith Construct", "Wraithguard"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Infantry", "Aeldari", "Wraith Construct", "Wraithguard", "Asuryani"],
+      detachmentKeywords: [["Battleline", "spirit-conclave"]],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 145, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["war-construct-aeldari", "psychic-guidance-aeldari"],
+      profiles: [{ name: "Wraithguard", stats: { M: "6\"", T: "6", SV: "2+", W: "3", LD: "8+", OC: "1", INV: "-" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "close-combat-weapon-wraithguard",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "3", skill: "4+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "d-scythe",
+          name: "D-scythe",
+          type: "ranged",
+          profiles: [{ name: "D-scythe", range: "12\"", a: "D6", skill: "N/A", s: "7", ap: "-3", d: "1", abilities: ["Torrent"] }]
+        },
+        {
+          id: "wraithcannon-wraithguard",
+          name: "Wraithcannon",
+          type: "ranged",
+          profiles: [{ name: "Wraithcannon", range: "18\"", a: "1", skill: "4+", s: "14", ap: "-4", d: "D6+1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "war-construct-aeldari",
+          name: "War Construct",
+          label: "War Construct",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "This unit is eligible to shoot in a turn in which it Fell Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "psychic-guidance-aeldari",
+          name: "Psychic Guidance",
+          label: "Psychic Guidance",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this unit is within 12\" of a friendly AELDARI PSYKER unit:\n  - Set this unit's Leadership characteristic to 6+.\n  - Add 1 to this unit's Hit rolls.",
+          generated: true,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Wraithguard",
+          min: 5,
+          max: 5,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "close-combat-weapon-wraithguard": "Close combat weapon",
+        "d-scythe": "D-scythe",
+        "wraithcannon-wraithguard": "Wraithcannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Wraithguard",
+            label: "Wraithguard",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon-wraithguard", 1]]] },
+              { picks: 1, repeats: false, choices: [[["d-scythe", 1]], [["wraithcannon-wraithguard", 1]]] }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon-wraithguard", 1], ["wraithcannon-wraithguard", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: [
+          { row: "Wraithguard", choices: [{ items: [["d-scythe", 1]], substitute: false }] },
+          { row: "Wraithguard", choices: [{ items: [["wraithcannon-wraithguard", 1]], substitute: false }] }
+        ]
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [1]] },
+                    { mode: "regular", picks: [[0], [1]] },
+                    { mode: "regular", picks: [[0], [1]] },
+                    { mode: "regular", picks: [[0], [1]] },
+                    { mode: "regular", picks: [[0], [1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "wraithknight",
+      name: "Wraithknight",
+      aliases: [],
+      bsdata: ["bfd-df5a-b358-4cf9"],
+      itemRefs: {
+        "7a9-ed40-b9db-b2a0": "heavy-wraithcannon",
+        "eb0d-7b5a-e9cd-1763": "heavy-wraithcannon",
+        "800e-c911-429b-5c0a": "scatter-laser-wraithknight",
+        "9d81-8f1f-ff2e-f578": "shuriken-cannon-wraithknight",
+        "5b41-e3a6-815d-60ca": "starcannon-wraithknight",
+        "a286-ba4e-bcc0-3911": "suncannon",
+        "e86d-b767-a9bd-a683": "titanic-feet"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Titanic", "Towering", "Aeldari", "Walker", "Wraith Construct", "Wraithknight"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Monster", "Titanic", "Towering", "Aeldari", "Walker", "Wraith Construct", "Wraithknight", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 385, 1, 1], [1, null, 405, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [["heavy-wraithcannon", 10]],
+      abilityIds: [
+        "deadly-demise",
+        "point-blank-devastation-aeldari",
+        "scattershield-aeldari",
+        "titanic-strides-aeldari",
+        "damaged",
+        "damaged-objective-control",
+        "battle-focus-aeldari"
+      ],
+      profiles: [{ name: "Wraithknight", stats: { M: "12\"", T: "12", SV: "2+", W: "18", LD: "6+", OC: "10", INV: "-" }, notes: "" }],
+      base: "120 x 92mm",
+      weapons: [
+        {
+          id: "heavy-wraithcannon",
+          name: "Heavy wraithcannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Heavy wraithcannon",
+              range: "36\"",
+              a: "D3",
+              skill: "3+",
+              s: "20",
+              ap: "-4",
+              d: "2D6",
+              abilities: ["Devastating Wounds"]
+            }
+          ]
+        },
+        {
+          id: "scatter-laser-wraithknight",
+          name: "Scatter laser",
+          type: "ranged",
+          profiles: [
+            { name: "Scatter laser", range: "36\"", a: "6", skill: "3+", s: "5", ap: "0", d: "1", abilities: ["Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "shuriken-cannon-wraithknight",
+          name: "Shuriken cannon",
+          type: "ranged",
+          profiles: [{ name: "Shuriken cannon", range: "24\"", a: "3", skill: "3+", s: "6", ap: "-1", d: "2", abilities: ["Lethal Hits"] }]
+        },
+        {
+          id: "starcannon-wraithknight",
+          name: "Starcannon",
+          type: "ranged",
+          profiles: [{ name: "Starcannon", range: "36\"", a: "2", skill: "3+", s: "8", ap: "-3", d: "2", abilities: [] }]
+        },
+        {
+          id: "suncannon",
+          name: "Suncannon",
+          type: "ranged",
+          profiles: [{ name: "Suncannon", range: "48\"", a: "D6+4", skill: "3+", s: "10", ap: "-3", d: "3", abilities: ["Blast"] }]
+        },
+        {
+          id: "titanic-feet",
+          name: "Titanic feet",
+          type: "melee",
+          profiles: [{ name: "Titanic feet", range: "Melee", a: "5", skill: "3+", s: "8", ap: "-1", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "point-blank-devastation-aeldari",
+          name: "Point\u2010blank Devastation",
+          label: "Point\u2010blank Devastation",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "During the Shooting phase, while making attacks made with Heavy wraithcannon, while the target is within half the attacking weapon's range or while making attacks made with Suncannon, while the target is within half the attacking weapon's range:\n  - You can re-roll a failed Attacks roll for this model with heavy wraithcannon weapons.\n  - You can re-roll a failed Attacks roll for this model with suncannon weapons.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "scattershield-aeldari",
+          name: "Scattershield",
+          label: "Scattershield",
+          kind: "unit",
+          wargear: "scattershield",
+          phases: [],
+          text: "This model has a 4+ invulnerable save.\nSubtract 1 from the Damage characteristic of the attacking unit's attacks.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "titanic-strides-aeldari",
+          name: "Titanic Strides",
+          label: "Titanic Strides",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "When this unit ends a Normal, Advance or Fall Back move:\n  - This model can move over non-Titanic models and terrain features 4\" or lower as though they were not there, during its Normal, Advance and Fall Back moves.\n  - This model is eligible to move even if it is within Engagement Range of enemy units.\n  - This model cannot end a move within Engagement Range of any enemy unit, during its Normal, Advance and Fall Back moves.\n  - The triggering unit can move over terrain features over 4\" as though they were not there.\nWhen this unit moves through terrain over 4\" tall:\n  - Roll one D6:\n    - On 1: This unit is Battle-shocked.\n    - On 2-6: Nothing happens.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-6 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Wraithknight",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "heavy-wraithcannon": "Heavy wraithcannon",
+        "scatter-laser-wraithknight": "Scatter laser",
+        "shuriken-cannon-wraithknight": "Shuriken cannon",
+        "starcannon-wraithknight": "Starcannon",
+        suncannon: "Suncannon",
+        "titanic-feet": "Titanic feet",
+        scattershield: "Scattershield"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Wraithknight",
+            label: "Wraithknight",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["heavy-wraithcannon", 1], ["scattershield", 1]],
+                  [["heavy-wraithcannon", 1], ["suncannon", 1]],
+                  [["heavy-wraithcannon", 2]],
+                  [["scattershield", 1], ["suncannon", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["titanic-feet", 1]]] },
+              {
+                picks: 2,
+                repeats: true,
+                choices: [[], [["scatter-laser-wraithknight", 1]], [["shuriken-cannon-wraithknight", 1]], [["starcannon-wraithknight", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["scattershield", 1], ["suncannon", 1], ["titanic-feet", 1]],
+            bare: 0,
+            caps: [["heavy-wraithcannon", 2], ["scattershield", 1], ["suncannon", 1], ["titanic-feet", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[3], [0], [0, 0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "wraithknight-with-ghostglaive",
+      name: "Wraithknight with Ghostglaive",
+      aliases: [],
+      bsdata: ["d756-653a-872b-5c1b"],
+      itemRefs: {
+        "7a9-ed40-b9db-b2a0": "heavy-wraithcannon",
+        "eb0d-7b5a-e9cd-1763": "heavy-wraithcannon",
+        "4305-3d8d-7fa6-7777": "scatter-laser-wraithknight-with-ghostglaive",
+        "33f6-082e-0af5-965e": "shuriken-cannon-wraithknight-with-ghostglaive",
+        "93b7-b620-6352-1764": "starcannon-wraithknight-with-ghostglaive",
+        "2d05-efec-bda2-f059": "titanic-ghostglaive"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Titanic", "Towering", "Aeldari", "Walker", "Wraith Construct", "Wraithknight with Ghostglaive"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Monster", "Titanic", "Towering", "Aeldari", "Walker", "Wraith Construct", "Wraithknight with Ghostglaive", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 380, 1, 1], [1, null, 400, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "titanic-agility-aeldari",
+        "deadly-demise",
+        "damaged",
+        "scattershield-aeldari",
+        "damaged-objective-control",
+        "battle-focus-aeldari"
+      ],
+      profiles: [
+        { name: "Wraithknight with Ghostglaive", stats: { M: "12\"", T: "12", SV: "2+", W: "18", LD: "6+", OC: "10", INV: "-" }, notes: "" }
+      ],
+      base: "120 x 92mm",
+      weapons: [
+        {
+          id: "heavy-wraithcannon",
+          name: "Heavy wraithcannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Heavy wraithcannon",
+              range: "36\"",
+              a: "D3",
+              skill: "3+",
+              s: "20",
+              ap: "-4",
+              d: "2D6",
+              abilities: ["Devastating Wounds"]
+            }
+          ]
+        },
+        {
+          id: "scatter-laser-wraithknight-with-ghostglaive",
+          name: "Scatter laser",
+          type: "ranged",
+          profiles: [
+            { name: "Scatter laser", range: "36\"", a: "6", skill: "3+", s: "5", ap: "0", d: "1", abilities: ["Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "shuriken-cannon-wraithknight-with-ghostglaive",
+          name: "Shuriken cannon",
+          type: "ranged",
+          profiles: [{ name: "Shuriken cannon", range: "24\"", a: "3", skill: "3+", s: "6", ap: "-1", d: "2", abilities: ["Lethal Hits"] }]
+        },
+        {
+          id: "starcannon-wraithknight-with-ghostglaive",
+          name: "Starcannon",
+          type: "ranged",
+          profiles: [{ name: "Starcannon", range: "36\"", a: "2", skill: "3+", s: "8", ap: "-3", d: "2", abilities: [] }]
+        },
+        {
+          id: "titanic-ghostglaive",
+          name: "Titanic ghostglaive",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "15", skill: "3+", s: "8", ap: "-2", d: "2", abilities: [] },
+            { name: "Strike", range: "Melee", a: "5", skill: "3+", s: "16", ap: "-3", d: "6", abilities: [] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "titanic-agility-aeldari",
+          name: "Titanic Agility",
+          label: "Titanic Agility",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "When this unit ends a Normal, Advance or Fall Back move:\n  - This model can move over models as though they were not there.\n  - This model can move over terrain features as though they were not there.\n  - This model is eligible to move even if it is within Engagement Range of enemy units.\n  - This model cannot end a move within Engagement Range of any enemy unit, during its Normal, Advance and Fall Back moves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-6 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "scattershield-aeldari",
+          name: "Scattershield",
+          label: "Scattershield",
+          kind: "unit",
+          wargear: "scattershield",
+          phases: [],
+          text: "This model has a 4+ invulnerable save.\nSubtract 1 from the Damage characteristic of the attacking unit's attacks.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "battle-focus-aeldari",
+          name: "Battle Focus",
+          label: "Battle Focus",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Wraithknight with Ghostglaive",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "heavy-wraithcannon": "Heavy wraithcannon",
+        "scatter-laser-wraithknight-with-ghostglaive": "Scatter laser",
+        "shuriken-cannon-wraithknight-with-ghostglaive": "Shuriken cannon",
+        "starcannon-wraithknight-with-ghostglaive": "Starcannon",
+        "titanic-ghostglaive": "Titanic ghostglaive",
+        scattershield: "Scattershield"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Wraithknight with Ghostglaive",
+            label: "Wraithknight with Ghostglaive",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["heavy-wraithcannon", 1]], [["scattershield", 1]]] },
+              { picks: 1, repeats: false, choices: [[["titanic-ghostglaive", 1]]] },
+              {
+                picks: 2,
+                repeats: true,
+                choices: [
+                  [],
+                  [["scatter-laser-wraithknight-with-ghostglaive", 1]],
+                  [["shuriken-cannon-wraithknight-with-ghostglaive", 1]],
+                  [["starcannon-wraithknight-with-ghostglaive", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["scattershield", 1], ["titanic-ghostglaive", 1]],
+            bare: 0,
+            caps: [["heavy-wraithcannon", 1], ["scattershield", 1], ["titanic-ghostglaive", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1], [0], [0, 0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "wraithlord",
+      name: "Wraithlord",
+      aliases: [],
+      bsdata: ["b9e9-397e-d83a-f77a"],
+      itemRefs: {
+        "1104-3ed7-eaea-f106": "bright-lance",
+        "09e3-405a-d3b6-20ee": "flamer",
+        "8269-a594-848c-36a9": "flamer",
+        "da17-5e9c-be19-60d9": "flamer",
+        "e9b7-c334-8d6d-9422": "ghostglaive",
+        "5a53-d5a2-3090-b650": "scatter-laser",
+        "efe2-3555-6289-f204": "shuriken-cannon",
+        "fa35-8240-73b7-e8e2": "shuriken-catapult-wraithlord",
+        "6e76-51cc-90b-e3bf": "starcannon",
+        "d06a-5348-e773-89b3": "wraithbone-fists"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Aeldari", "Walker", "Wraith Construct", "Wraithlord"],
+      factionKeywords: ["Asuryani"],
+      owned: ["Monster", "Aeldari", "Walker", "Wraith Construct", "Wraithlord", "Asuryani"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 125, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["deadly-demise", "fated-hero-aeldari", "psychic-guidance-wraithlord-aeldari"],
+      profiles: [{ name: "Wraithlord", stats: { M: "8\"", T: "10", SV: "2+", W: "10", LD: "8+", OC: "3", INV: "-" }, notes: "" }],
+      base: "60mm",
+      weapons: [
+        {
+          id: "bright-lance",
+          name: "Bright lance",
+          type: "ranged",
+          profiles: [{ name: "Bright lance", range: "36\"", a: "1", skill: "4+", s: "12", ap: "-3", d: "D6+2", abilities: [] }]
+        },
+        {
+          id: "flamer",
+          name: "Flamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Flamer",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Assault", "Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "ghostglaive",
+          name: "Ghostglaive",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "8", skill: "4+", s: "7", ap: "-2", d: "2", abilities: [] },
+            { name: "Strike", range: "Melee", a: "4", skill: "4+", s: "10", ap: "-3", d: "D6+1", abilities: [] }
+          ]
+        },
+        {
+          id: "missile-launcher",
+          name: "Missile launcher",
+          type: "ranged",
+          profiles: [
+            { name: "Sunburst", range: "48\"", a: "D6", skill: "4+", s: "4", ap: "-1", d: "1", abilities: ["Blast"] },
+            { name: "Starshot", range: "48\"", a: "1", skill: "4+", s: "10", ap: "-2", d: "D6", abilities: [] }
+          ]
+        },
+        {
+          id: "scatter-laser",
+          name: "Scatter laser",
+          type: "ranged",
+          profiles: [
+            { name: "Scatter laser", range: "36\"", a: "6", skill: "4+", s: "5", ap: "0", d: "1", abilities: ["Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "shuriken-cannon",
+          name: "Shuriken cannon",
+          type: "ranged",
+          profiles: [{ name: "Shuriken cannon", range: "24\"", a: "3", skill: "4+", s: "6", ap: "-1", d: "2", abilities: ["Lethal Hits"] }]
+        },
+        {
+          id: "shuriken-catapult-wraithlord",
+          name: "Shuriken catapult",
+          type: "ranged",
+          profiles: [{ name: "Shuriken catapult", range: "18\"", a: "2", skill: "4+", s: "4", ap: "-1", d: "1", abilities: ["Assault"] }]
+        },
+        {
+          id: "starcannon",
+          name: "Starcannon",
+          type: "ranged",
+          profiles: [{ name: "Starcannon", range: "36\"", a: "2", skill: "4+", s: "8", ap: "-3", d: "2", abilities: [] }]
+        },
+        {
+          id: "wraithbone-fists",
+          name: "Wraithbone fists",
+          type: "melee",
+          profiles: [{ name: "Wraithbone fists", range: "Melee", a: "4", skill: "4+", s: "7", ap: "-2", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 1",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "fated-hero-aeldari",
+          name: "Fated Hero",
+          label: "Fated Hero",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "At the start of the battle, if the target has the keyword selected for Fated Hero:\n  - You can re-roll Hit rolls of 1.\n  - You can re-roll Wound rolls of 1.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "psychic-guidance-wraithlord-aeldari",
+          name: "Psychic Guidance",
+          label: "Psychic Guidance",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "shooting", "fight"],
+          text: "While this model is within 12\" of a friendly AELDARI PSYKER unit:\n  - Improve this model's Weapon Skill characteristic by 1.\n  - Improve this model's Ballistic Skill characteristic by 1.\n  - Set this model's Leadership characteristic to 6+.",
+          generated: true,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Wraithlord",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "bright-lance": "Bright lance",
+        flamer: "Flamer",
+        ghostglaive: "Ghostglaive",
+        "missile-launcher": "Missile launcher",
+        "scatter-laser": "Scatter laser",
+        "shuriken-cannon": "Shuriken cannon",
+        "shuriken-catapult-wraithlord": "Shuriken catapult",
+        starcannon: "Starcannon",
+        "wraithbone-fists": "Wraithbone fists"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Wraithlord",
+            label: "Wraithlord",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["ghostglaive", 1]]] },
+              { picks: 1, repeats: false, choices: [[["wraithbone-fists", 1]]] },
+              {
+                picks: 2,
+                repeats: true,
+                choices: [
+                  [],
+                  [["bright-lance", 1]],
+                  [["missile-launcher", 1]],
+                  [["scatter-laser", 1]],
+                  [["shuriken-cannon", 1]],
+                  [["starcannon", 1]]
+                ]
+              },
+              { picks: 2, repeats: true, choices: [[["flamer", 1]], [["shuriken-catapult-wraithlord", 1]]] }
+            ],
+            alternate: [],
+            template: [["shuriken-catapult-wraithlord", 2], ["wraithbone-fists", 1]],
+            bare: 0,
+            caps: [["ghostglaive", 1], ["wraithbone-fists", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        { models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [0, 0], [1, 1]] }]], unit: [] } }] }
+      ],
+      attachChanges: [],
+      attach: null
+    }
+  ],
+  detachments: [
+    {
+      id: "armoured-warhost",
+      name: "Armoured Warhost",
+      dp: 1,
+      forceDispositions: ["Reconnaissance"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "skilled-crews-aeldari",
+          name: "Skilled Crews",
+          phases: ["shooting"],
+          text: "Ranged weapons equipped by friendly AELDARI VEHICLE units gain [ASSAULT].",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "spirit-stone-of-raelyth-armoured-warhost-aeldari",
+          name: "Spirit Stone of Raelyth",
+          cost: 20,
+          detachmentId: "armoured-warhost",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Aeldari", "Psyker"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this model is within 3\" of a friendly AELDARI VEHICLE unit:\n  - This model gains the Lone Operative ability.\n  - When this unit starts a move, you can use this ability or when this unit ends a move, you can use this ability:\n    - Select one friendly AELDARI VEHICLE model that is within 3\" of this model. During your Movement phase, that model regains up to D3 lost wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "guiding-presence-armoured-warhost-aeldari",
+          name: "Guiding Presence",
+          cost: 25,
+          detachmentId: "armoured-warhost",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Aeldari", "Psyker"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the start of your Shooting phase, until the end of the phase, select one friendly AELDARI VEHICLE unit within 6\" of this model visible to this model with the VEHICLE keyword. While making ranged attacks, add 1 to this unit's Hit rolls.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "layered-wards-armoured-warhost-aeldari",
+          name: "LAYERED WARDS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Aeldari", "Vehicle"],
+          text: "When damage is allocated to a friendly AELDARI VEHICLE unit, until the end of the phase, this unit has Feel No Pain 5+ against mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "soulsight-armoured-warhost-aeldari",
+          name: "SOULSIGHT",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Aeldari", "Vehicle"],
+          text: "When a friendly AELDARI VEHICLE unit is selected to shoot, until the end of the phase:\n  - You can re-roll one Hit roll.\n  - You can re-roll one Wound roll.\n  - You can re-roll one Damage roll.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "vectored-engines-armoured-warhost-aeldari",
+          name: "VECTORED ENGINES",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Aeldari", "Vehicle"],
+          text: "Each time a friendly AELDARI VEHICLE unit Falls Back, until the end of the phase, that unit is eligible to shoot.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "aspect-host",
+      name: "Aspect Host",
+      dp: 3,
+      forceDispositions: ["Priority Assets", "Reconnaissance"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "path-of-the-warrior-aeldari",
+          name: "Path of the Warrior",
+          phases: ["shooting", "fight"],
+          text: "When a friendly ASPECT WARRIORS or AVATAR OF KHAINE unit is selected to shoot or when a friendly ASPECT WARRIORS or AVATAR OF KHAINE unit is selected to fight, during the Shooting phase or during the Fight phase, if this unit has the ASPECT WARRIORS or AVATAR OF KHAINE keywords, until the end of the phase:\n  Choose one of the following (Path of the Warrior):\n    - You can re-roll Hit rolls of 1.\n    - You can re-roll Wound rolls of 1.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      enhancements: [
+        {
+          id: "aspect-of-murder-aspect-host-aeldari",
+          name: "Aspect of Murder",
+          cost: 15,
+          detachmentId: "aspect-host",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Autarch"], ["Autarch Wayleaper"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 1 to the Damage characteristic of melee weapons equipped by this model.\nMelee weapons equipped by this model gain [PRECISION].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "mantle-of-wisdom-aspect-host-aeldari",
+          name: "Mantle of Wisdom",
+          cost: 20,
+          detachmentId: "aspect-host",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Autarch Wayleaper"], ["Autarch"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When this model is selected to shoot or when this unit is selected to fight, while this model is leading an ASPECT WARRIORS unit, until the end of the phase, every option of Path of the Warrior is active for the triggering unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "shimmerstone-aspect-host-aeldari",
+          name: "Shimmerstone",
+          cost: 10,
+          detachmentId: "aspect-host",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Autarch Wayleaper"], ["Autarch"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this model is leading an ASPECT WARRIORS unit, against ranged attacks, subtract 1 from the attacking unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "strategic-savant-aspect-host-aeldari",
+          name: "Strategic Savant",
+          cost: 10,
+          detachmentId: "aspect-host",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Autarch Wayleaper"], ["Autarch"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this model is leading an ASPECT WARRIORS unit, add 1 to this unit's Objective Control characteristic.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "warrior-focus-aspect-host-aeldari",
+          name: "WARRIOR FOCUS",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase:\n  - This unit ignores any modifiers to its Weapon Skill, Ballistic Skill, Strength, Armour Penetration and Damage characteristics.\n  - This unit ignores any modifiers to its Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "to-their-final-breath-aspect-host-aeldari",
+          name: "TO THEIR FINAL BREATH",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "skyborne-sanctuary-aspect-host-aeldari",
+          name: "SKYBORNE SANCTUARY",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "At the end of the Fight phase, while the first target is wholly within 6\" of the second target, until the end of the phase, the first target is eligible to embark into the second target.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "doom-inescapable-aspect-host-aeldari",
+          name: "DOOM INESCAPABLE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Avatar of Khaine"],
+          text: "Until the end of the phase:\n  - Set the Range characteristic of ranged wailing doom weapons equipped by this model to 18\"\".\n  - Set the Damage characteristic of ranged wailing doom weapons equipped by this model to 8.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "preternatural-precision-aspect-host-aeldari",
+          name: "PRETERNATURAL PRECISION",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "khaines-vengeance-aspect-host-aeldari",
+          name: "KHAINE\u2019S VENGEANCE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When an enemy unit (excluding MONSTER or VEHICLE units) is selected to make a Fall Back move:\n  - The triggering unit must take a Desperate Escape test.\n  - While the triggering unit is Battle-shocked, the triggering unit must take a Desperate Escape test, applying -1 to that test.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "corsair-coterie",
+      name: "Corsair Coterie",
+      dp: 2,
+      forceDispositions: ["Priority Assets"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "relentless-raiders-aeldari",
+          name: "Relentless Raiders",
+          phases: ["charge"],
+          text: "Each time an enemy unit ends a Normal, Advance, Fall Back or Charge move, if you control one or more objectives, while the triggering unit is within range of an objective marker you control, roll one D6: on a 2+, the triggering unit suffers D3 mortal wounds.\nFriendly ANHRATHE units gain the Void Thieves ability:\n  - At the end of each phase, while this unit is within range of an objective marker you control, objective markers this unit controls remain under your control until your opponent's Level of Control over them is greater than yours at the end of a phase.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "veterans-of-the-void-aeldari",
+          name: "Veterans of the Void",
+          phases: [],
+          text: "Each ANHRATHE unit can be given up to 1 Corsair Enhancement.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      enhancements: [
+        {
+          id: "infamy-aura-corsair-coterie-aeldari",
+          name: "Infamy (Aura)",
+          cost: 25,
+          detachmentId: "corsair-coterie",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: true,
+          epicHero: true,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Anhrathe"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While an enemy unit is within 3\" of this unit, subtract 1 from that unit's Objective Control characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "webway-pathstone-corsair-coterie-aeldari",
+          name: "Webway Pathstone",
+          cost: 25,
+          detachmentId: "corsair-coterie",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: true,
+          epicHero: true,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Anhrathe"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit gains the Deep Strike ability.\nAt the end of your opponent's turn, you can use this ability, once per battle per model, while this unit is unengaged, this unit can be placed into Strategic Reserves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "archraider-corsair-coterie-aeldari",
+          name: "Archraider",
+          cost: 35,
+          detachmentId: "corsair-coterie",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: true,
+          epicHero: true,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Anhrathe", "Character"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the start of the battle or when an enemy unit within 12\" of this model is targeted with a Stratagem, you can use this ability, once per turn per unit, select one friendly CHARACTER model in this unit. Increase the CP cost of that use of the Stratagem by 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "voidstone-corsair-coterie-aeldari",
+          name: "Voidstone",
+          cost: 15,
+          detachmentId: "corsair-coterie",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: true,
+          epicHero: true,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Anhrathe", "Infantry"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit has a 5+ invulnerable save.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "pirates-due-corsair-coterie-aeldari",
+          name: "PIRATES\u2019 DUE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Aeldari"],
+          text: "Until the end of the phase:\n  - Unless this unit has the ANHRATHE keyword and the target is within range of an objective marker, you can re-roll Wound rolls of 1.\n  - If this unit has the ANHRATHE keyword, while the target is within range of an objective marker, you can re-roll Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "lethal-ruse-corsair-coterie-aeldari",
+          name: "LETHAL RUSE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Aeldari"],
+          text: "Each time a friendly AELDARI unit Falls Back, until the end of the turn:\n  - That unit is eligible to declare a charge in a turn in which it Fell Back.\n  - Select one enemy unit that was engaged with this unit at the start of the phase. If this unit has the ANHRATHE keyword, roll 6 D6: for each 4+, that unit suffers 1 mortal wound.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "outcast-ambush-corsair-coterie-aeldari",
+          name: "OUTCAST AMBUSH",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase:\n  - Ranged weapons equipped by models in this unit gain [IGNORES COVER] and [RAPID FIRE 1].\n  - Improve the Armour Penetration characteristic of ranged weapons equipped by models in this unit by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "into-the-breach-corsair-coterie-aeldari",
+          name: "INTO THE BREACH",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Anhrathe"],
+          text: "Each time a friendly ANHRATHE unit destroys an enemy unit:\n  - After this unit resolves its attacks, that unit can make a Normal move of up to D6+1\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "cloak-and-shadow-corsair-coterie-aeldari",
+          name: "CLOAK AND SHADOW",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Aeldari", "Infantry"],
+          text: "When an enemy unit targets this unit, until the end of the phase:\n  - This unit gains the Stealth ability.\n  - While the attacking unit is within 18\" of this unit, enemy units can target this unit with ranged weapons.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "vengeful-sorrow-corsair-coterie-aeldari",
+          name: "VENGEFUL SORROW",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Aeldari", "Infantry"],
+          text: "After an enemy unit shoots, this unit can make a Surge move of up to D6+1\".",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "devoted-of-ynnead",
+      name: "Devoted of Ynnead",
+      dp: 2,
+      forceDispositions: ["Priority Assets"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: ["the-yncarne", "yvraine"],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "strength-from-death-aeldari",
+          name: "Strength from Death",
+          phases: ["movement", "shooting", "fight"],
+          text: "For the rest of the battle:\n  - At the end of each phase, if during the Shooting phase and in your opponent's turn and this unit is a friendly YNNARI unit with the INFANTRY or MOUNTED keyword and one or more friendly YNNARI units destroyed this phase within 6\" of this unit, you can use this ability: during your opponent's Shooting phase, if one or more friendly YNNARI units destroyed this phase, this unit can make a Normal move of up to D6+1\".\n  - Each time this unit performs the Fade Back Agile Manoeuvre, you can use this ability: if this unit has the YNNARI keyword, this unit can make a Normal move of up to D6+1\".\n  - At the start of the Fight phase, if this unit is a friendly unit (excluding TITANIC units), you can use this ability: during the Fight phase, while this unit is below its Starting Strength, this unit gains the Fights First ability.",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "gaze-of-ynnead-devoted-of-ynnead-aeldari",
+          name: "Gaze of Ynnead",
+          cost: 15,
+          detachmentId: "devoted-of-ynnead",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Farseer"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Ranged Eldritch Storm weapons equipped by this model gain [DEVASTATING WOUNDS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "storm-of-whispers-devoted-of-ynnead-aeldari",
+          name: "Storm of Whispers",
+          cost: 10,
+          detachmentId: "devoted-of-ynnead",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Warlock"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "After this unit resolves its attacks, during your Shooting phase:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence. That unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "borrowed-vigour-devoted-of-ynnead-aeldari",
+          name: "Borrowed Vigour",
+          cost: 10,
+          detachmentId: "devoted-of-ynnead",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Archon"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 2 to the Attacks characteristic of melee weapons equipped by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "morbid-might-devoted-of-ynnead-aeldari",
+          name: "Morbid Might",
+          cost: 15,
+          detachmentId: "devoted-of-ynnead",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Succubus"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While making melee attacks, you can re-roll Wound rolls for attacks made by this model.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "pall-of-dread-devoted-of-ynnead-aeldari",
+          name: "PALL OF DREAD",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "macabre-resilience-devoted-of-ynnead-aeldari",
+          name: "MACABRE RESILIENCE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Ynnari"],
+          text: "When an enemy unit targets this unit, until the end of the phase, subtract 1 from the attacking unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "emissaries-of-ynnead-devoted-of-ynnead-aeldari",
+          name: "EMISSARIES OF YNNEAD",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When a friendly INFANTRY YNNARI unit selects its targets, until the end of the phase:\n  - Unless this unit is below its Starting Strength, you can re-roll Hit rolls of 1.\n  - While this unit is below its Starting Strength, you can re-roll Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "parting-the-veil-devoted-of-ynnead-aeldari",
+          name: "PARTING THE VEIL",
+          cp: 2,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Ynnari"],
+          text: "When an enemy unit targets this unit, until the end of the phase:\n  - When a model in this unit is destroyed, unless the triggering unit has fought this phase, do not remove that model yet; after the attacking unit has finished making its attacks, it can fight; then remove it.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "soulsight-devoted-of-ynnead-aeldari",
+          name: "SOULSIGHT",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Ynnari"],
+          text: "Until the end of the phase, ranged weapons equipped by models in this unit gain [LETHAL HITS] and [IGNORES COVER].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "death-answers-death-devoted-of-ynnead-aeldari",
+          name: "DEATH ANSWERS DEATH",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Ynnari"],
+          text: "At the end of your opponent's Shooting phase, until the end of the phase, this unit is eligible to shoot as if it were your Shooting phase.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "eldritch-raiders",
+      name: "Eldritch Raiders",
+      dp: 2,
+      forceDispositions: ["Purge the Foe"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "yriels-own-aeldari",
+          name: "Yriel\u2019s Own",
+          phases: ["charge"],
+          text: "Friendly AELDARI units are eligible to declare a charge even if they Advanced this turn.\nWhen a friendly ANHRATHE, RANGERS or SHROUD RUNNERS unit is selected to make an Advance move, you can use this ability: you can re-roll the Advance roll for the triggering unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "veterans-of-the-void-eldritch-raiders-aeldari",
+          name: "Veterans of the Void",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "pirate-prince-eldritch-raiders-aeldari",
+          name: "Pirate Prince",
+          cost: 15,
+          detachmentId: "eldritch-raiders",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: true,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Prince Yriel"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Each time battle focus pool is spent, roll one D6: on a 3+, you gain 1 Battle Focus token.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "alacritous-assault-eldritch-raiders-aeldari",
+          name: "Alacritous Assault",
+          cost: 20,
+          detachmentId: "eldritch-raiders",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: true,
+          epicHero: true,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Anhrathe"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Melee weapons equipped by models in this unit gain [LANCE].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "exotic-munitions-eldritch-raiders-aeldari",
+          name: "Exotic Munitions",
+          cost: 15,
+          detachmentId: "eldritch-raiders",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: true,
+          epicHero: true,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Anhrathe"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Ranged weapons equipped by models in this unit gain [ANTI-MONSTER 5+] and [ANTI-VEHICLE 5+].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "adrenal-infusions-eldritch-raiders-aeldari",
+          name: "Adrenal Infusions",
+          cost: 20,
+          detachmentId: "eldritch-raiders",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: true,
+          epicHero: true,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Anhrathe", "Infantry"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "You can use this ability: The Fade Back manoeuvre used by this unit can be used without spending CP.\nThis unit's Battle Focus ability has no limit on its number of uses, and this use does not count toward that ability's limit for other units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "raiders-spoils-eldritch-raiders-aeldari",
+          name: "RAIDER\u2019S SPOILS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Anhrathe"],
+          text: "Until the start of your next Command phase, add 1 to this unit's Objective Control characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "ruthless-killers-eldritch-raiders-aeldari",
+          name: "RUTHLESS KILLERS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Corsair Voidscarred"],
+          text: "Until the end of the phase, add 1 to this unit's Damage characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "yriels-example-eldritch-raiders-aeldari",
+          name: "YRIEL\u2019S EXAMPLE",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Aeldari", "Infantry"],
+          text: "When an enemy unit targets this unit, until the end of the phase, this unit has Feel No Pain 5+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "no-prey-too-big-eldritch-raiders-aeldari",
+          name: "NO PREY TOO BIG",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When the attack's S is less than the target's highest T, until the end of the phase, add 1 to this unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "impeding-fire-eldritch-raiders-aeldari",
+          name: "IMPEDING FIRE",
+          cp: 1,
+          type: "wargear",
+          phases: ["charge"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "At the start of your opponent's Charge phase, until the end of the phase:\n  - Select one enemy unit (excluding TITANIC units) that is visible to this unit and within 36\" of this unit:\n    - When a Charge is declared, subtract 2 from the triggering unit's Charge rolls (this is not cumulative with any other negative modifiers to that roll).",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "withdraw-and-reinforce-eldritch-raiders-aeldari",
+          name: "WITHDRAW AND REINFORCE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Anhrathe"],
+          text: "At the end of your opponent's Fight phase:\n  - This unit can be placed into Strategic Reserves.\n  - While this unit is below its Starting Strength, return all destroyed models (excluding CHARACTER models) to this unit, each with its full wounds remaining.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "fateful-performance",
+      name: "Fateful Performance",
+      dp: 1,
+      forceDispositions: ["Disruption"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "acrobatic-onslaught-aeldari",
+          name: "Acrobatic Onslaught",
+          phases: ["charge"],
+          text: "Friendly HARLEQUINS units can move over models as though they were not there, during their Charge moves.\nYou cannot select this Detachment together with another ACROBATIC Detachment.",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "a-foot-in-the-future-fateful-performance-aeldari",
+          name: "A Foot in the Future",
+          cost: 15,
+          detachmentId: "fateful-performance",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["troupe-master", ["Harlequins"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "You can re-roll the Charge roll.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "mistweave-fateful-performance-aeldari",
+          name: "Mistweave",
+          cost: 20,
+          detachmentId: "fateful-performance",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["shadowseer", ["Harlequins"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit gains the Infiltrators ability.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "exit-the-stage-fateful-performance-aeldari",
+          name: "Exit the Stage",
+          cp: 1,
+          type: null,
+          phases: ["fight"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Harlequins"],
+          text: "At the end of your opponent's Fight phase, this unit can be placed into Strategic Reserves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deceptive-feint-fateful-performance-aeldari",
+          name: "Deceptive Feint",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Harlequins", "Infantry"],
+          text: "Each time an enemy unit ends a move, while the triggering unit is within 8\" of a friendly HARLEQUINS INFANTRY unit that is unengaged, this unit can make a Normal move of up to D3+3\".\nApplies to: HARLEQUINS INFANTRY units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "heroes-fall-fateful-performance-aeldari",
+          name: "Heroes\u2019 Fall",
+          cp: 1,
+          type: null,
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Harlequins"],
+          text: "When an enemy unit targets a friendly HARLEQUINS unit, until the end of the phase:\n  - When a model in this unit is destroyed, unless this unit has fought this phase, roll one D6. On a 4+, leave that model on the battlefield; when its unit is selected to fight, it can fight. Remove it after this unit has fought or at the end of the phase, whichever comes first.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "ghosts-of-the-webway",
+      name: "Ghosts of the Webway",
+      dp: 2,
+      forceDispositions: ["Disruption"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: ["death-jester", "shadowseer", "troupe-master"],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [
+        { keywords: ["Death Jester"], max: 3 },
+        { keywords: ["Shadowseer"], max: 3 },
+        { keywords: ["Troupe Master"], max: 3 }
+      ],
+      rules: [
+        {
+          id: "acrobatic-onslaught-ghosts-of-the-webway-aeldari",
+          name: "Acrobatic Onslaught",
+          phases: [],
+          text: "Friendly HARLEQUINS models can move over models as though they were not there, during their Charge moves.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "cegorachs-coil-ghosts-of-the-webway-aeldari",
+          name: "Cegorach\u2019s Coil",
+          cost: 25,
+          detachmentId: "ghosts-of-the-webway",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Troupe Master"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When this unit ends a Charge move, select one enemy unit that is within Engagement Range of this unit. Roll one D6 for each friendly model in this unit that is within Engagement Range of the selected unit: for each 4+, that unit suffers 1 mortal wound, to a maximum of 6 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "mask-of-secrets-ghosts-of-the-webway-aeldari",
+          name: "Mask of Secrets",
+          cost: 15,
+          detachmentId: "ghosts-of-the-webway",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Harlequins"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Each time an enemy unit (excluding MONSTER or VEHICLE units) starts a Fall Back move, while the triggering unit is within Engagement Range of this unit:\n  - While the triggering unit is Battle-shocked, the triggering unit must take a Desperate Escape test, applying -1 to that test.\n  - While the triggering unit is not Battle-shocked, the triggering unit must take a Desperate Escape test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "murders-jest-ghosts-of-the-webway-aeldari",
+          name: "Murder\u2019s Jest",
+          cost: 20,
+          detachmentId: "ghosts-of-the-webway",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Death Jester"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While the target unit is Below Half-strength, each successful Hit roll made by this model is a Critical Hit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "mistweave-ghosts-of-the-webway-aeldari",
+          name: "Mistweave",
+          cost: 15,
+          detachmentId: "ghosts-of-the-webway",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Shadowseer"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this model is leading a unit, this unit gains the Infiltrators ability.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "staged-death-ghosts-of-the-webway-aeldari",
+          name: "STAGED DEATH",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Character", "Harlequins"],
+          text: "At the end of each phase, if this model was destroyed this phase (one or more times), once per battle per model, until the end of the phase:\n  - This model is eligible to be targeted with Stratagems even if it has just been destroyed.\n  - This model can be set up on the battlefield as close as possible to where it was destroyed more than 1\" away from all enemy models, with half of its starting number of wounds remaining.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "heroes-fall-ghosts-of-the-webway-aeldari",
+          name: "HEROES\u2019 FALL",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Harlequins"],
+          text: "When an enemy unit targets this unit, until the end of the phase:\n  - When a model in this unit is destroyed, unless the triggering unit has fought this phase, roll one D6. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "mocking-flight-ghosts-of-the-webway-aeldari",
+          name: "MOCKING FLIGHT",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Harlequins"],
+          text: "Each time a friendly HARLEQUINS unit Falls Back, until the end of the turn:\n  - That unit is eligible to shoot in a turn in which it Fell Back.\n  - That unit is eligible to declare a charge in a turn in which it Fell Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "tricksters-retort-ghosts-of-the-webway-aeldari",
+          name: "TRICKSTERS\u2019 RETORT",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Troupe"],
+          text: "Each time an enemy unit ends a Normal, Advance or Fall Back move, this unit can make a Normal move of up to 6\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "bloody-dance-ghosts-of-the-webway-aeldari",
+          name: "BLOODY DANCE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["charge"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Harlequins"],
+          text: "At the end of your opponent's Charge phase, until the end of the phase:\n  - This unit is eligible to declare a charge.\n  - This unit must target enemy units within 6\" of this unit with a charge.\n  - This unit can declare a charge.\n  - This unit does not receive the Charge bonus.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "exit-the-stage-ghosts-of-the-webway-aeldari",
+          name: "EXIT THE STAGE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Harlequins"],
+          text: "At the end of your opponent's Fight phase, this unit can be placed into Strategic Reserves.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "guardian-battlehost",
+      name: "Guardian Battlehost",
+      dp: 2,
+      forceDispositions: ["Take and Hold"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "defend-at-all-costs-aeldari",
+          name: "Defend At All Costs",
+          phases: ["shooting", "fight"],
+          text: "While the attacking unit is within range of an objective marker or while the target is within range of an objective marker, add 1 to the Hit rolls of friendly models with the DIRE AVENGERS, GUARDIANS, SUPPORT WEAPON or WAR WALKERS keyword.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "craftworlds-champion-guardian-battlehost-aeldari",
+          name: "Craftworld\u2019s Champion",
+          cost: 25,
+          detachmentId: "guardian-battlehost",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Asuryani"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Set this model's Objective Control characteristic to 5.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "ethereal-pathway-guardian-battlehost-aeldari",
+          name: "Ethereal Pathway",
+          cost: 30,
+          detachmentId: "guardian-battlehost",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Asuryani"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "If during deployment:\n  - Select up to 2 friendly GUARDIANS units. Those units gain the Infiltrators ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "protector-of-the-paths-guardian-battlehost-aeldari",
+          name: "Protector of the Paths",
+          cost: 20,
+          detachmentId: "guardian-battlehost",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Asuryani"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Once per battle round per model, while this model is leading a friendly unit with the DIRE AVENGERS or GUARDIANS keyword, for this activation, you can use this ability:\n  - The Fire Overwatch Stratagem that targets this unit costs 0 CP.\n  - While this unit is not within range of an objective marker you control, this unit's Hit rolls succeed only on an unmodified 5+.\n  - While this unit is within range of an objective marker you control, this unit's Hit rolls succeed only on an unmodified 4+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "breath-of-vaul-guardian-battlehost-aeldari",
+          name: "Breath of Vaul",
+          cost: 10,
+          detachmentId: "guardian-battlehost",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Asuryani"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this model is leading a friendly STORM GUARDIANS unit:\n  - Before a roll to determine the number of attacks is made with flamer weapons, you can use this ability: you can re-roll the Attacks roll.\n  - Before a Damage roll is made for an attack made by a model in this unit, you can use this ability: while making attacks made with fusion gun, you can re-roll Damage rolls.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "warding-salvoes-guardian-battlehost-aeldari",
+          name: "WARDING SALVOES",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "While the target is within range of an objective marker, until the end of the phase, you can re-roll Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "shield-nodes-guardian-battlehost-aeldari",
+          name: "SHIELD NODES",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When an enemy unit targets this unit, while this unit is within range of an objective marker, until the end of the phase, subtract 1 from the attacking unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "vauls-vengeance-guardian-battlehost-aeldari",
+          name: "VAUL\u2019S VENGEANCE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["War Walkers"],
+          text: "Each time an enemy unit destroys a friendly unit with the DIRE AVENGERS or GUARDIANS keyword, once per battle round per army, until the end of the phase:\n  - After that unit has finished making its attacks:\n    - This unit is eligible to shoot as if it were your Shooting phase.\n    - This unit must target the triggering unit with attacks.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "time-to-strike-guardian-battlehost-aeldari",
+          name: "TIME TO STRIKE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Storm Guardians"],
+          text: "When this unit starts an Advance move, until the end of the phase, this unit does not make an Advance roll; add 6\" to its Move characteristic instead.\nUntil the end of the turn:\n  - Ranged weapons equipped by models in this unit gain [ASSAULT].\n  - This unit is eligible to declare a charge in a turn in which it Advanced.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "blades-of-asuryan-guardian-battlehost-aeldari",
+          name: "BLADES OF ASURYAN",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase, ranged weapons equipped by models in this unit gain [PISTOL].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "cost-of-victory-guardian-battlehost-aeldari",
+          name: "COST OF VICTORY",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Guardians"],
+          text: "At the end of your opponent's Fight phase, while this unit is unengaged:\n  - This unit can be placed into Strategic Reserves.\n  - Return all destroyed GUARDIANS models to this unit, each with its full wounds remaining.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "path-of-the-outcast",
+      name: "Path of the Outcast",
+      dp: 1,
+      forceDispositions: ["Reconnaissance"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "far-reaching-doom-aeldari",
+          name: "Far-reaching Doom",
+          phases: [],
+          text: "While the attacking unit is friendly, if the attacking unit has the RANGERS or SHROUD RUNNERS keyword, add 6\" to the target's detection range.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      enhancements: [
+        {
+          id: "camouflaged-snipers-upgrade-path-of-the-outcast-aeldari",
+          name: "Camouflaged Snipers (Upgrade)",
+          cost: 10,
+          detachmentId: "path-of-the-outcast",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["rangers", ["Asuryani"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While making ranged attacks, this unit does not stop being hidden when it attacks.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "assassins-eye-upgrade-path-of-the-outcast-aeldari",
+          name: "Assassins' Eye (Upgrade)",
+          cost: 15,
+          detachmentId: "path-of-the-outcast",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["rangers", ["Asuryani"]], ["shroud-runners", ["Asuryani"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While making ranged attacks against CHARACTER targets, improve this unit's Armour Penetration characteristic by 1.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "eldritch-suppression-path-of-the-outcast-aeldari",
+          name: "Eldritch Suppression",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "After a friendly RANGERS or SHROUD RUNNERS unit shoots, until the end of the phase:\n  - Select one enemy unit that was hit by a ranged attack made by the triggering unit during that shooting sequence:\n    - If this unit lost one or more models to those attacks, that unit must take a Battle-shock test, applying -1 to that test.\n    - Unless this unit lost one or more models to those attacks, that unit must take a Battle-shock test.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "casting-back-the-veil-path-of-the-outcast-aeldari",
+          name: "Casting Back the Veil",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "After a friendly RANGERS or SHROUD RUNNERS unit shoots, until the end of the phase, select one enemy unit that was hit by a ranged attack made by the triggering unit during that shooting sequence. Add 6\" to that unit's detection range.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "nomads-of-the-hidden-way-path-of-the-outcast-aeldari",
+          name: "Nomads of the Hidden Way",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "After a friendly RANGERS or SHROUD RUNNERS unit shoots, until the end of the turn:\n  - That unit can make a Normal move of up to D6\".\n  - That unit cannot declare a charge.\n  - That unit cannot embark.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "seer-council",
+      name: "Seer Council",
+      dp: 2,
+      forceDispositions: ["Priority Assets"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "strands-of-fate-aeldari",
+          name: "Strands of Fate",
+          phases: ["command"],
+          text: "For the rest of the battle:\n  - At the start of the first battle round, add a rolled D6 to your Fate dice.\n  - Each time you use a Stratagem, you can:\n    - Spend 1 Fate die.\n    - You gain 1 CP.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      enhancements: [
+        {
+          id: "lucid-eye-seer-council-aeldari",
+          name: "Lucid Eye",
+          cost: 30,
+          detachmentId: "seer-council",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Asuryani", "Psyker"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "runes-of-warding-seer-council-aeldari",
+          name: "Runes of Warding",
+          cost: 25,
+          detachmentId: "seer-council",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Asuryani", "Psyker"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit has Feel No Pain 4+ against mortal wounds, Psychic Attacks and Critical Wounds caused by attacks with [DEVASTATING WOUNDS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "stone-of-eldritch-fury-seer-council-aeldari",
+          name: "Stone of Eldritch Fury",
+          cost: 15,
+          detachmentId: "seer-council",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Asuryani", "Psyker"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 12\" to the Range characteristic of ranged weapons with [PSYCHIC] equipped by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "torc-of-morai-heg-seer-council-aeldari",
+          name: "Torc of Morai-Heg",
+          cost: 20,
+          detachmentId: "seer-council",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Asuryani", "Psyker"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When an enemy unit within 12\" of this model is targeted with a Stratagem, you can use this ability, once per turn per model, increase the CP cost of that use of the Stratagem by 1 CP.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "presentiment-of-dread-seer-council-aeldari",
+          name: "PRESENTIMENT OF DREAD",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Asuryani", "Psyker"],
+          text: "Select one enemy unit that is within 18\" of this model and visible to this model. That unit must take a Battle-shock test, applying -1 to that test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "forewarned-seer-council-aeldari",
+          name: "FOREWARNED",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Asuryani", "Infantry"],
+          text: "When an enemy unit targets this unit, until the end of the phase:\n  - Subtract 1 from the attacking unit's Hit rolls.\n  - Subtract 1 from the attacking unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "unshrouded-truth-seer-council-aeldari",
+          name: "UNSHROUDED TRUTH",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Asuryani", "Infantry"],
+          text: "Until the end of the phase:\n  - This unit must be placed into Strategic Reserves; it arrives in the Reinforcements step of your next Movement phase, even in the first battle round.\n  - This unit gains the Deep Strike ability.\n  - This unit must make an Ingress move.\n  - This unit cannot move.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "fate-inescapable-seer-council-aeldari",
+          name: "FATE INESCAPABLE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Asuryani", "Infantry"],
+          text: "Until the end of the phase:\n  - Ranged weapons equipped by models in this unit gain [IGNORES COVER].\n  - If the triggering wound roll was a critical, improve this unit's Armour Penetration characteristic by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "ishas-fury-seer-council-aeldari",
+          name: "ISHA\u2019S FURY",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Asuryani", "Psyker"],
+          text: "Each time an enemy unit ends a Normal, Advance or Fall Back move, roll 6 D6: for each 3+, the triggering unit suffers 1 mortal wound.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "psychic-shield-seer-council-aeldari",
+          name: "PSYCHIC SHIELD",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Asuryani", "Infantry"],
+          text: "When an enemy unit targets this unit, while the attacking unit is within 18\" of this unit, until the end of the phase, enemy units can target this unit with ranged weapons.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "serpents-brood",
+      name: "Serpent\u2019s Brood",
+      dp: 2,
+      forceDispositions: ["Purge the Foe"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: ["death-jester", "shadowseer", "troupe-master"],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [
+        { keywords: ["Death Jester"], max: 3 },
+        { keywords: ["Shadowseer"], max: 3 },
+        { keywords: ["Troupe Master"], max: 3 }
+      ],
+      rules: [
+        {
+          id: "boons-of-the-brood-aeldari",
+          name: "Boons of the Brood",
+          phases: ["movement", "shooting", "fight"],
+          text: "The weapons of friendly models with the HARLEQUINS MOUNTED or HARLEQUINS VEHICLE keyword gain [SUSTAINED HITS 1].\nWhen a friendly HARLEQUINS unit disembarks from a Transport, until the end of the turn, the triggering unit's weapons gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "key-of-ghosts-serpents-brood-aeldari",
+          name: "Key of Ghosts",
+          cost: 20,
+          detachmentId: "serpents-brood",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Harlequins"]],
+          datasheetGroups: [],
+          excluded: ["Solitaire"],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit gains the Scouts 6\" ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "weavers-wail-serpents-brood-aeldari",
+          name: "Weavers' Wail",
+          cost: 20,
+          detachmentId: "serpents-brood",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Troupe Master"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 3 to the Strength characteristic of melee weapons equipped by this model.\nAdd 1 to the Attacks characteristic of melee weapons equipped by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "fanged-leer-serpents-brood-aeldari",
+          name: "Fanged Leer",
+          cost: 10,
+          detachmentId: "serpents-brood",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Death Jester"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Each time this unit uses ability, you can use this ability, the number of selections of this model's Cruel Amusement ability is 2.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "shedskin-raiment-serpents-brood-aeldari",
+          name: "Shedskin Raiment",
+          cost: 25,
+          detachmentId: "serpents-brood",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Shadowseer"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "After deployment, you can use this ability:\n  - Select up to 3 friendly HARLEQUINS units:\n    - For each selected unit:\n      - That unit can be set up on the battlefield.\n      - That unit can be placed into Strategic Reserves, ignoring any limits on units in Strategic Reserves.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "fangs-of-the-brood-serpents-brood-aeldari",
+          name: "FANGS OF THE BROOD",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Troupe"],
+          text: "At the start of the Fight phase, you can use this ability, while this unit is using Dance of Death, until the end of the phase, the number of selections of this unit's Dance of Death ability is 3.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "venomous-wrath-serpents-brood-aeldari",
+          name: "VENOMOUS WRATH",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Harlequins", "Vehicle"],
+          text: "After this unit resolves its attacks, while this unit is unengaged, until the end of the turn:\n  - This unit can make a Normal move of up to 6\".\n  - This unit cannot declare a charge.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "striking-stride-serpents-brood-aeldari",
+          name: "STRIKING STRIDE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["charge"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Harlequins"],
+          text: "Until the end of the phase, this unit is eligible to declare a charge in a turn in which it Advanced.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "weavers-coils-serpents-brood-aeldari",
+          name: "WEAVER\u2019S COILS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Harlequins", "Mounted"],
+          text: "At the end of your Fight phase:\n  - While this unit is unengaged, this unit can make a Normal move.\n  - While this unit is engaged, this unit can Fall Back up to 6\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "weaving-stride-serpents-brood-aeldari",
+          name: "WEAVING STRIDE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Harlequins", "Infantry"],
+          text: "Each time an enemy unit ends a Normal, Advance or Fall Back move, this unit can make a Normal move of up to 6\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "skyward-lunge-serpents-brood-aeldari",
+          name: "SKYWARD LUNGE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Harlequins"],
+          text: "At the end of your opponent's Fight phase, you can use this ability, while this unit is unengaged, this unit can be placed into Strategic Reserves.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "spirit-conclave",
+      name: "Spirit Conclave",
+      dp: 2,
+      forceDispositions: ["Take and Hold"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "shepherds-of-the-dead-aeldari",
+          name: "Shepherds of the Dead",
+          phases: ["shooting", "fight"],
+          text: "Each time an enemy unit destroys a friendly ASURYANI PSYKER model, the triggering unit is designated as Vengeful Dead.\nWhile this unit is designated as Vengeful Dead:\n  - Add 1 to friendly WRAITH CONSTRUCT models' Hit rolls.\n  - Add 1 to friendly WRAITH CONSTRUCT models' Wound rolls.\nFriendly ASURYANI PSYKER models gain the Spirit Guides ability:\n  - While a friendly unit with the WRAITHBLADES, WRAITHGUARD or WRAITHLORD keyword is within 12\" of this model, that unit gains the Battle Focus ability.",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "light-of-clarity-spirit-conclave-aeldari",
+          name: "Light of Clarity",
+          cost: 30,
+          detachmentId: "spirit-conclave",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Spiritseer"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "During your Command phase, until the start of your next Command phase:\n  - Select one friendly WRAITH CONSTRUCT unit that is within 12\" of this model:\n    - Add 1 to the Objective Control characteristic of INFANTRY models in that unit.\n    - Add 3 to the Objective Control characteristic of MONSTER models in that unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "stave-of-kurnous-spirit-conclave-aeldari",
+          name: "Stave of Kurnous",
+          cost: 15,
+          detachmentId: "spirit-conclave",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Spiritseer"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "During your Command phase, until the start of your next Command phase:\n  - Select one friendly WRAITH CONSTRUCT unit (excluding TITANIC units) that is within 12\" of this model. If the triggering wound roll was a critical, that unit's weapons gain [PRECISION].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "rune-of-mists-spirit-conclave-aeldari",
+          name: "Rune of Mists",
+          cost: 10,
+          detachmentId: "spirit-conclave",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Spiritseer"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "During your Command phase, until the start of your next Command phase:\n  - Select one friendly WRAITH CONSTRUCT unit that is within 12\" of this model. While making ranged attacks, while the attacking unit is not within 18\" of this unit, if the target unit is the same unit as the selected unit, that unit has the Benefit of Cover.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "higher-duty-spirit-conclave-aeldari",
+          name: "Higher Duty",
+          cost: 25,
+          detachmentId: "spirit-conclave",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Spiritseer"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Each time an enemy unit ends a move, you can use this ability, during your opponent's Movement phase, while the triggering unit is within 8\" of this unit and this unit is unengaged, this unit can make a Normal move of up to 6\".",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "seers-eye-spirit-conclave-aeldari",
+          name: "SEER\u2019S EYE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Select one enemy unit that is visible to the psyker target (your Seers Eye Target). Until the end of the phase, each time a model in the wraith target makes an attack against it, you can ignore any or all modifiers to the wraith target's Armour Penetration and Damage characteristics.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "wraithbone-armour-spirit-conclave-aeldari",
+          name: "WRAITHBONE ARMOUR",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Wraith Construct"],
+          text: "When an enemy unit targets this unit, until the end of the phase:\n  - When damage is allocated, subtract 1 from the Damage characteristic of that attack.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "blades-from-beyond-spirit-conclave-aeldari",
+          name: "BLADES FROM BEYOND",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase, melee weapons equipped by models in this unit gain [DEVASTATING WOUNDS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "soul-bridge-spirit-conclave-aeldari",
+          name: "SOUL BRIDGE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the start of your next Command phase, the wraith target counts as being within 12\" of the psyker target for the purposes of the Psychic Guidance and Spirit Guides abilities.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "spirit-token-spirit-conclave-aeldari",
+          name: "SPIRIT TOKEN",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "At the start of your Movement phase:\n  - Select one objective marker your unit controls (referred to below as the objective marker): objective markers this unit controls remain under your control until your opponent's Level of Control over them is greater than yours at the end of a phase.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "crushing-strides-spirit-conclave-aeldari",
+          name: "CRUSHING STRIDES",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["charge"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Each time a friendly WRAITHBLADES, WRAITHKNIGHT or WRAITHLORD unit ends a Charge move:\n  - Select one enemy unit that is within Engagement Range of this unit:\n    - Unless this unit has the WRAITHLORD keyword or this unit has the WRAITHKNIGHT keyword, roll one D6 for each friendly WRAITHBLADES model in this unit: for each 3+, that unit suffers 1 mortal wound.\n    - If this unit has the WRAITHLORD keyword, roll 4 D6: for each 3+, that unit suffers 1 mortal wound.\n    - If this unit has the WRAITHKNIGHT keyword, roll 6 D6: for each 3+, that unit suffers 1 mortal wound.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "twilight-flickers",
+      name: "Twilight Flickers",
+      dp: 1,
+      forceDispositions: ["Take and Hold"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "dance-of-distortion-aeldari",
+          name: "Dance of Distortion",
+          phases: [],
+          text: "Friendly HARLEQUINS units gain the Stealth ability.\nYou cannot select this Detachment together with another ACROBATIC Detachment.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "shadowfall-masks-upgrade-twilight-flickers-aeldari",
+          name: "Shadowfall Masks (Upgrade)",
+          cost: 15,
+          detachmentId: "twilight-flickers",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["troupe", ["Harlequins"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit gains the Fights First ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "prelude-performer-twilight-flickers-aeldari",
+          name: "Prelude Performer",
+          cost: 20,
+          detachmentId: "twilight-flickers",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Harlequins"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit gains the Scouts 6\" ability.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "phantasmal-mirage-twilight-flickers-aeldari",
+          name: "Phantasmal Mirage",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Harlequins", "Vehicle"],
+          text: "After a friendly HARLEQUINS VEHICLE unit shoots, until the end of the turn:\n  - That unit can make a Normal move of up to D6\".\n  - That unit cannot declare a charge.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "presaged-rehearsal-twilight-flickers-aeldari",
+          name: "Presaged Rehearsal",
+          cp: 1,
+          type: null,
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Troupe"],
+          text: "When a friendly TROUPE unit is selected to fight, until the end of the phase, melee weapons equipped by models in that unit gain [LANCE].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "captivating-performance-twilight-flickers-aeldari",
+          name: "Captivating Performance",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Troupe"],
+          text: "At the end of your Movement phase:\n  - Select one objective marker your unit controls: objective markers this unit controls remain under your control until your opponent's Level of Control over them is greater than yours at the end of a phase.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "warhost",
+      name: "Warhost",
+      dp: 2,
+      forceDispositions: ["Reconnaissance"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "martial-grace-aeldari",
+          name: "Martial Grace",
+          phases: ["command", "movement"],
+          text: "At the start of the battle round, you gain 1 Battle Focus token.\nEach time a friendly unit performs the Swift As the Wind Agile Manoeuvre, until the end of the phase, add 1\" to the triggering unit's Move characteristic.\nEach time a friendly unit performs an Agile Manoeuvre, if the triggering unit is performing the Fade Back Agile Manoeuvre or the triggering unit is performing the Opportunity Seized Agile Manoeuvre, add 1 to the triggering unit's Agile Manoeuvre rolls.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "phoenix-gem-warhost-aeldari",
+          name: "Phoenix Gem",
+          cost: 35,
+          detachmentId: "warhost",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Asuryani"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the end of each phase, if this model was destroyed this phase (one or more times), the first time this battle per model, roll one D6: on a 2+, this model can be set up on the battlefield as close as possible to where it was destroyed, with its full wounds remaining.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "timeless-strategist-warhost-aeldari",
+          name: "Timeless Strategist",
+          cost: 15,
+          detachmentId: "warhost",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Asuryani"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the start of the battle round, while this model is on the battlefield or while the Transport this unit is embarked within is on the battlefield, you gain 1 Battle Focus token.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "gift-of-foresight-warhost-aeldari",
+          name: "Gift of Foresight",
+          cost: 15,
+          detachmentId: "warhost",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Asuryani"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "You can use this ability: Once per battle round per model, the Command Re Roll Stratagem that targets this unit costs 0 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "psychic-destroyer-warhost-aeldari",
+          name: "Psychic Destroyer",
+          cost: 30,
+          detachmentId: "warhost",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Asuryani", "Psyker"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 1 to the Damage characteristic of ranged weapons equipped by this model.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "lightning-fast-reactions-warhost-aeldari",
+          name: "LIGHTNING-FAST REACTIONS",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Asuryani"],
+          text: "When an enemy unit targets this unit, until the end of the phase, subtract 1 from the attacking unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "skyborne-sanctuary-warhost-aeldari",
+          name: "SKYBORNE SANCTUARY",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "At the end of the Fight phase, while the first target is wholly within 6\" of the second target, until the end of the phase, the first target is eligible to embark into the second target.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "feigned-retreat-warhost-aeldari",
+          name: "FEIGNED RETREAT",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Asuryani"],
+          text: "Each time a friendly ASURYANI unit Falls Back, until the end of the turn:\n  - That unit is eligible to shoot in a turn in which it Fell Back.\n  - That unit is eligible to declare a charge in a turn in which it Fell Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "blitzing-firepower-warhost-aeldari",
+          name: "BLITZING FIREPOWER",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Asuryani"],
+          text: "Until the end of the phase:\n  - While the target unit is an enemy unit and the target is within 12\" of the attacking unit, ranged weapons equipped by models in this unit gain [SUSTAINED HITS 1].\n  - The attacking unit scores Critical Hits on Hit rolls of 5+ with ranged weapons with [SUSTAINED HITS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "fire-and-fade-warhost-aeldari",
+          name: "FIRE AND FADE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Asuryani"],
+          text: "After a friendly ASURYANI INFANTRY unit (excluding AIRCRAFT, ASURMEN or WRAITH CONSTRUCT units) shoots, until the end of the turn:\n  - That unit can make a Normal move of up to D6+1\".\n  - That unit cannot declare a charge.\n  - That unit cannot embark.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "webway-tunnel-warhost-aeldari",
+          name: "WEBWAY TUNNEL",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Asuryani", "Infantry"],
+          text: "At the end of your opponent's Fight phase, while this unit is unengaged, this unit can be placed into Strategic Reserves.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "windrider-host",
+      name: "Windrider Host",
+      dp: 2,
+      forceDispositions: ["Disruption"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "ride-the-wind-aeldari",
+          name: "Ride the Wind",
+          phases: ["command", "movement"],
+          text: "If this unit is an ASURYANI MOUNTED unit or if this unit has the VYPER keyword, for the rest of the battle:\n  - This unit can be placed into Strategic Reserves.\n  - This unit can be set up on the battlefield from Strategic Reserves.\n  - This unit can be set up on the battlefield from Strategic Reserves, treating the battle round as 1 higher than it is.\n  - At the end of your opponent's turn, this unit can be placed into Strategic Reserves.",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "firstdrawn-blade-windrider-host-aeldari",
+          name: "Firstdrawn Blade",
+          cost: 10,
+          detachmentId: "windrider-host",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Asuryani", "Mounted"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit gains the Scouts 9\" ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "mirage-field-windrider-host-aeldari",
+          name: "Mirage Field",
+          cost: 25,
+          detachmentId: "windrider-host",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Asuryani", "Mounted"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Subtract 1 from the attacking unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "seersight-strike-windrider-host-aeldari",
+          name: "Seersight Strike",
+          cost: 15,
+          detachmentId: "windrider-host",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Asuryani", "Mounted", "Psyker"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Weapons with [PSYCHIC] equipped by this model gain [ANTI-MONSTER 2+] and [ANTI-VEHICLE 2+].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "echoes-of-ulthanesh-windrider-host-aeldari",
+          name: "Echoes of Ulthanesh",
+          cost: 20,
+          detachmentId: "windrider-host",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Asuryani", "Mounted"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "death-from-on-high-windrider-host-aeldari",
+          name: "DEATH FROM ON HIGH",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase, you can re-roll Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "overflight-windrider-host-aeldari",
+          name: "OVERFLIGHT",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Asuryani", "Mounted"],
+          text: "At the end of your Shooting phase or at the end of the Fight phase, this unit can make a Normal move of up to 7\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "wind-of-blades-windrider-host-aeldari",
+          name: "WIND OF BLADES",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the turn:\n  - Ranged weapons equipped by models in this unit gain [ASSAULT].\n  - This unit is eligible to declare a charge in a turn in which it Advanced.\n  - This unit is eligible to shoot in a turn in which it Fell Back.\n  - This unit is eligible to declare a charge in a turn in which it Fell Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "daring-riders-windrider-host-aeldari",
+          name: "DARING RIDERS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "At the start of the Reinforcements step:\n  - Until the end of the phase, this unit can be set up on the battlefield from Strategic Reserves more than 6\" away from all enemy models.\nWhen this unit arrives from Strategic Reserves, while this unit is within 8\" of an enemy unit, until the end of the turn, this unit cannot declare a charge.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "focused-firepower-windrider-host-aeldari",
+          name: "FOCUSED FIREPOWER",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase, improve this unit's Armour Penetration characteristic by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "spiralling-evasion-windrider-host-aeldari",
+          name: "SPIRALLING EVASION",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When an enemy unit targets this unit, until the end of the phase, this unit has a 4+ invulnerable save.",
+          generated: true,
+          quality: null
+        }
+      ]
+    }
+  ]
+});

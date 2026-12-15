@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<roster name="Geisterheer von Iyanden" xmlns="http://www.battlescribe.net/schema/rosterSchema" generatedBy="https://newrecruit.eu">
+  <costs>
+    <cost name="pts" typeId="pts-type" value="1995"/>
+  </costs>
+  <forces>
+    <force id="force-1" name="Army Roster" catalogueName="Xenos - Aeldari">
+      <selections>
+        <selection id="cfg-battle-size" name="Battle Size" type="upgrade" number="1">
+          <categories>
+            <category name="Configuration" primary="true"/>
+          </categories>
+          <selections>
+            <selection id="cfg-battle-size-val" name="Strike Force (2000 Point limit)" type="upgrade" number="1"/>
+          </selections>
+        </selection>
+        <selection id="cfg-detachment" name="Detachment" type="upgrade" number="1">
+          <categories>
+            <category name="Configuration" primary="true"/>
+          </categories>
+          <selections>
+            <selection id="cfg-detachment-val" name="Spirit Conclave" type="upgrade" number="1"/>
+          </selections>
+        </selection>
+        <selection id="cfg-detachment" name="Detachment" type="upgrade" number="1">
+          <categories>
+            <category name="Configuration" primary="true"/>
+          </categories>
+          <selections>
+            <selection id="cfg-detachment-val" name="Path of the Outcast" type="upgrade" number="1"/>
+          </selections>
+        </selection>
+        <selection id="u-0" name="Spiritseer" type="model" number="1">
+          <categories>
+            <category name="Faction: Aeldari" primary="false"/>
+          </categories>
+          <costs>
+            <cost name="pts" typeId="pts-type" value="50"/>
+          </costs>
+          <selections>
+            <selection id="u0-warlord" name="Warlord" type="upgrade" number="1"/>
+            <selection id="u0-enh" name="Light of Clarity" type="upgrade" number="1" group="Enhancements">
+              <costs>
+                <cost name="pts" typeId="pts-type" value="30"/>
+              </costs>
+            </selection>
+            <selection id="w-0" name="Shuriken pistol" type="upgrade" number="1">
+              <categories>
+                <category name="Ranged Weapon" primary="false"/>
+              </categories>
+            </selection>
+            <selection id="w-1" name="Witch staff" type="upgrade" number="1">
+              <categories>
+                <category name="Ranged Weapon" primary="false"/>
+              </categories>
+            </selection>
+          </selections>
+        </selection>
+        <selection id="u-1" name="Spiritseer" type="model" number="1">
+          <categories>
+            <category name="Faction: Aeldari" primary="false"/>
+          </categories>
+          <costs>
+            <cost name="pts" typeId="pts-type" value="50"/>
+          </costs>
+          <selections>
+            <selection id="u1-enh" name="Stave of Kurnous" type="upgrade" number="1" group="Enhancements">
+              <costs>
+                <cost name="pts" typeId="pts-type" value="15"/>
+              </costs>
+            </selection>
+            <selection id="w-0" name="Shuriken pistol" type="upgrade" number="1">
+              <categories>
+                <category name="Ranged Weapon" primary="false"/>
+              </categories>
+            </selection>
+            <selection id="w-1" name="Witch staff" type="upgrade" number="1">
+              <categories>
+                <category name="Ranged Weapon" primary="false"/>
+              </categories>
+            </selection>
+          </selections>
+        </selection>
+        <selection id="u-2" name="Spiritseer" type="model" number="1">
+          <categories>
+            <category name="Faction: Aeldari" primary="false"/>
+          </categories>
+          <costs>
+            <cost name="pts" typeId="pts-type" value="50"/>
+          </costs>
+          <selections>
+            <selection id="u2-enh" name="Higher Duty" type="upgrade" number="1" group="Enhancements">
+              <costs>
+                <cost name="pts" typeId="pts-type" value="25"/>
+              </costs>
+            </selection>
+            <selection id="w-0" name="Shuriken pistol" type="upgrade" number="1">
+              <categories>
+                <category name="Ranged Weapon" primary="false"/>
+              </categories>
+            </selection>
+            <selection id="w-1" name="Witch staff" type="upgrade" number="1">
+              <categories>
+                <category name="Ranged Weapon" primary="false"/>
+              </categories>
+            </selection>
+          </selections>
+        </selection>
+        <selection id="u-3" name="Wraithknight" type="model" number="1">
+          <categories>
+            <category name="Faction: Aeldari" primary="false"/>
+          </categories>
+          <costs>
+            <cost name="pts" typeId="pts-type" value="395"/>
+          </costs>
+          <selections>
+            <selection id="w-0" name="Heavy wraithcannon" type="upgrade" number="1">
+              <categories>
+                <category name="Ranged Weapon" primary="false"/>
+              </categories>
+            </selection>
+            <selection id="w-1" name="Scattershield" type="upgrade" number="1">
+              <categories>
+                <category name="Ranged Weapon" primary="false"/>
+              </categories>
+            </selection>
+            <selection id="w-2" name="Titanic feet" type="upgrade" number="1">
+              <categories>
+                <category name="Ranged Weapon" primary="false"/>
+              </categories>
+            </selection>
+            <selection id="w-3" name="Starcannon" type="upgrade" number="1">
+              <categories>
+                <category name="Ranged Weapon" primary="false"/>
+              </categories>
+            </selection>
+          </selections>
+        </selection>
+        <selection id="u-4" name="Wraithguard" type="unit" number="1">
+          <categories>
+            <category name="Faction: Aeldari" primary="false"/>
+          </categories>
+          <costs>
+            <cost name="pts" typeId="pts-type" value="145"/>
+          </costs>
+          <selections>
+            <selection id="u4-model-0" name="Wraithguard" type="model" number="5">
+              <selections>
+                <selection id="w-0" name="Close combat weapon" type="upgrade" number="5">
+                  <categories>
+                    <category name="Ranged Weapon" primary="false"/>
+                  </categories>
+                </selection>
+                <selection id="w-1" name="Wraithcannon" type="upgrade" number="5">
+                  <categories>
+                    <category name="Ranged Weapon" primary="false"/>
+                  </categories>
+                </selection>
+              </selections>
+            </selection>
+          </selections>
+        </selection>
+        <selection id="u-5" name="Wraithguard" type="unit" number="1">
+          <categories>
+            <category name="Faction: Aeldari" primary="false"/>
+          </categories>
+          <costs>
+            <cost name="pts" typeId="pts-type" value="145"/>
+          </costs>
+          <selections>
+            <selection id="u5-model-0" name="Wraithguard" type="model" number="5">
+              <selections>
+                <selection id="w-0" name="Close combat weapon" type="upgrade" number="5">
+                  <categories>
+                    <category name="Ranged Weapon" primary="false"/>
+                  </categories>
+                </selection>
+                <selection id="w-1" name="Wraithcannon" type="upgrade" number="5">
+                  <categories>
+                    <category name="Ranged Weapon" primary="false"/>
+                  </categories>
+                </selection>
+              </selections>
+            </selection>
+          </selections>
+        </selection>
+        <selection id="u-6" name="Wraithguard" type="unit" number="1">
+          <categories>
+            <category name="Faction: Aeldari" primary="false"/>
+          </categories>
+          <costs>
+            <cost name="pts" typeId="pts-type" value="145"/>
+          </costs>
+          <selections>
+            <selection id="u6-model-0" name="Wraithguard" type="model" number="5">
+              <selections>
+                <selection id="w-0" name="Close combat weapon" type="upgrade" number="5">
+                  <categories>
+                    <category name="Ranged Weapon" primary="false"/>
+                  </categories>
+                </selection>
+                <selection id="w-1" name="D-scythe" type="upgrade" number="5">
+                  <categories>
+                    <category name="Ranged Weapon" primary="false"/>
+                  </categories>
+                </selection>
+              </selections>
+            </selection>
+          </selections>
+        </selection>
+        <selection id="u-7" name="Wraithblades" type="unit" number="1">
+          <categories>
+            <category name="Faction: Aeldari" primary="false"/>
+          </categories>
+          <costs>
+            <cost name="pts" typeId="pts-type" value="140"/>
+          </costs>
+          <selections>
+            <selection id="u7-model-0" name="Wraithblade" type="model" number="5">
+              <selections>
+                <selection id="w-0" name="Forceshield" type="upgrade" number="5">
+                  <categories>
+                    <category name="Ranged Weapon" primary="false"/>
+                  </categories>
+                </selection>
+                <selection id="w-1" name="Ghostaxe" type="upgrade" number="5">
+                  <categories>
+                    <category name="Ranged Weapon" primary="false"/>
+                  </categories>
+                </selection>
+              </selections>
+            </selection>
+          </selections>
+        </selection>
+        <selection id="u-8" name="Wraithblades" type="unit" number="1">
+          <categories>
+            <category name="Faction: Aeldari" primary="false"/>
+          </categories>
+          <costs>
+            <cost name="pts" typeId="pts-type" value="140"/>
+          </costs>
+          <selections>
+            <selection id="u8-model-0" name="Wraithblade" type="model" number="5">
+              <selections>
+                <selection id="w-0" name="Ghostswords" type="upgrade" number="5">
+                  <categories>
+                    <category name="Ranged Weapon" primary="false"/>
+                  </categories>
+                </selection>
+              </selections>
+            </selection>
+          </selections>
+        </selection>
+        <selection id="u-9" name="Wraithlord" type="model" number="1">
+          <categories>
+            <category name="Faction: Aeldari" primary="false"/>
+          </categories>
+          <costs>
+            <cost name="pts" typeId="pts-type" value="125"/>
+          </costs>
+          <selections>
+            <selection id="w-0" name="Ghostglaive" type="upgrade" number="1">
+              <categories>
+                <category name="Ranged Weapon" primary="false"/>
+              </categories>
+            </selection>
+            <selection id="w-1" name="Wraithbone fists" type="upgrade" number="1">
+              <categories>
+                <category name="Ranged Weapon" primary="false"/>
+              </categories>
+            </selection>
+            <selection id="w-2" name="Bright lance" type="upgrade" number="2">
+              <categories>
+                <category name="Ranged Weapon" primary="false"/>
+              </categories>
+            </selection>
+            <selection id="w-3" name="Flamer" type="upgrade" number="2">
+              <categories>
+                <category name="Ranged Weapon" primary="false"/>
+              </categories>
+            </selection>
+          </selections>
+        </selection>
+        <selection id="u-10" name="Wraithlord" type="model" number="1">
+          <categories>
+            <category name="Faction: Aeldari" primary="false"/>
+          </categories>
+          <costs>
+            <cost name="pts" typeId="pts-type" value="125"/>
+          </costs>
+          <selections>
+            <selection id="w-0" name="Ghostglaive" type="upgrade" number="1">
+              <categories>
+                <category name="Ranged Weapon" primary="false"/>
+              </categories>
+            </selection>
+            <selection id="w-1" name="Wraithbone fists" type="upgrade" number="1">
+              <categories>
+                <category name="Ranged Weapon" primary="false"/>
+              </categories>
+            </selection>
+            <selection id="w-2" name="Bright lance" type="upgrade" number="2">
+              <categories>
+                <category name="Ranged Weapon" primary="false"/>
+              </categories>
+            </selection>
+            <selection id="w-3" name="Flamer" type="upgrade" number="2">
+              <categories>
+                <category name="Ranged Weapon" primary="false"/>
+              </categories>
+            </selection>
+          </selections>
+        </selection>
+        <selection id="u-11" name="Hemlock Wraithfighter" type="model" number="1">
+          <categories>
+            <category name="Faction: Aeldari" primary="false"/>
+          </categories>
+          <costs>
+            <cost name="pts" typeId="pts-type" value="155"/>
+          </costs>
+          <selections>
+            <selection id="w-0" name="Heavy D-scythe" type="upgrade" number="2">
+              <categories>
+                <category name="Ranged Weapon" primary="false"/>
+              </categories>
+            </selection>
+            <selection id="w-1" name="Wraithbone hull" type="upgrade" number="1">
+              <categories>
+                <category name="Ranged Weapon" primary="false"/>
+              </categories>
+            </selection>
+          </selections>
+        </selection>
+        <selection id="u-12" name="Shroud Runners" type="unit" number="1">
+          <categories>
+            <category name="Faction: Aeldari" primary="false"/>
+          </categories>
+          <costs>
+            <cost name="pts" typeId="pts-type" value="90"/>
+          </costs>
+          <selections>
+            <selection id="u12-model-0" name="Shroud Runner" type="model" number="3">
+              <selections>
+                <selection id="w-0" name="Close combat weapon" type="upgrade" number="3">
+                  <categories>
+                    <category name="Ranged Weapon" primary="false"/>
+                  </categories>
+                </selection>
+                <selection id="w-1" name="Long rifle" type="upgrade" number="3">
+                  <categories>
+                    <category name="Ranged Weapon" primary="false"/>
+                  </categories>
+                </selection>
+                <selection id="w-2" name="Scatter laser" type="upgrade" number="3">
+                  <categories>
+                    <category name="Ranged Weapon" primary="false"/>
+                  </categories>
+                </selection>
+                <selection id="w-3" name="Shuriken pistol" type="upgrade" number="3">
+                  <categories>
+                    <category name="Ranged Weapon" primary="false"/>
+                  </categories>
+                </selection>
+              </selections>
+            </selection>
+          </selections>
+        </selection>
+        <selection id="u-13" name="Windriders" type="unit" number="1">
+          <categories>
+            <category name="Faction: Aeldari" primary="false"/>
+          </categories>
+          <costs>
+            <cost name="pts" typeId="pts-type" value="170"/>
+          </costs>
+          <selections>
+            <selection id="u13-model-0" name="Windrider" type="model" number="6">
+              <selections>
+                <selection id="w-0" name="Close combat weapon" type="upgrade" number="6">
+                  <categories>
+                    <category name="Ranged Weapon" primary="false"/>
+                  </categories>
+                </selection>
+                <selection id="w-1" name="Shuriken cannon" type="upgrade" number="6">
+                  <categories>
+                    <category name="Ranged Weapon" primary="false"/>
+                  </categories>
+                </selection>
+              </selections>
+            </selection>
+          </selections>
+        </selection>
+      </selections>
+    </force>
+  </forces>
+</roster>

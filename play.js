@@ -266,6 +266,22 @@ var PlaySheet = (function () {
     return parts.join(' ');
   }
 
+  var QUALITY_LABELS = { provisional: 'vorl\u00e4ufig (10. Edition)', approx: 'ungef\u00e4hr' };
+
+  function textLabel(item) {
+    if (!item || !item.generated || !item.text) return '';
+    return 'generierte Beschreibung' + (item.quality && has(QUALITY_LABELS, item.quality) ? ', ' + QUALITY_LABELS[item.quality] : '');
+  }
+
+  function textMark(item) {
+    var label = textLabel(item);
+    return label ? ' [' + label + ']' : '';
+  }
+
+  function indented(text, prefix) {
+    return String(text).replace(/\n/g, '\n' + prefix);
+  }
+
   function baseTerm(term) {
     return String(term)
       .replace(/\s*\([^)]*\)\s*$/, '')
@@ -321,7 +337,7 @@ var PlaySheet = (function () {
       for (j = 0; j < rule.sections.length; j += 1) {
         items.push({ title: rule.sections[j].title, text: rule.sections[j].intro, change: false, section: rule.name, anchor: 'faction-rule', list: rule.sections[j].items.slice(0), after: rule.sections[j].after || '', correction: '' });
       }
-      return { term: rule.name, note: '', source: faction ? faction.name : '', items: items };
+      return { term: rule.name, note: textLabel(rule) ? 'Automatisch aus 40kdc-data generierte Beschreibung, kein offizieller Wortlaut' + (rule.quality && has(QUALITY_LABELS, rule.quality) ? ' (' + QUALITY_LABELS[rule.quality] + ')' : '') + '.' : '', source: faction ? faction.name : '', items: items };
     }
     return null;
   }
@@ -431,6 +447,7 @@ var PlaySheet = (function () {
     var attached = [];
     var targetIndex = findEntryIndex(entries, entry.attachedTo);
     var keywords = [];
+    var chosen = [];
     var id;
     var i;
     summary = summary || ListRules.rosterSummary(state);
@@ -447,8 +464,9 @@ var PlaySheet = (function () {
         if (has(counts, id) && counts[id] > 0 && !has(weaponIds, id)) equipment.push({ name: ListRules.itemName(unit, id), count: counts[id] });
       }
       keywords = unit.keywords.concat(unit.factionKeywords);
-      for (i = 0; i < (entry.keywords || []).length; i += 1) {
-        if (!contains(keywords, entry.keywords[i])) keywords.push(entry.keywords[i]);
+      chosen = ListRules.activeKeywords(unit, entry, state.detachments);
+      for (i = 0; i < chosen.length; i += 1) {
+        if (!contains(keywords, chosen[i])) keywords.push(chosen[i]);
       }
     }
     for (i = 0; i < entries.length; i += 1) {
@@ -470,6 +488,7 @@ var PlaySheet = (function () {
       abilities: unit ? equippedAbilities(unit, counts) : [],
       specialRules: unit ? specialRules(unit, counts) : [],
       keywords: keywords,
+      chosenKeywords: chosen,
       summary: unit ? unit.summary || '' : '',
       enhancement: entry.enhancementId ? ListRules.enhancement(entry.enhancementId) : null,
       role: summary.roles ? summary.roles[index] : null,
@@ -571,7 +590,7 @@ var PlaySheet = (function () {
     if (sheet.attachedTo) flags.push(roleLabel(sheet.role) + ' von ' + entryLabel(sheet.attachedTo));
     for (i = 0; i < sheet.attached.length; i += 1) labels.push(entryLabel(sheet.attached[i]));
     if (labels.length) flags.push('Angeschlossen: ' + labels.join(', '));
-    if (sheet.entry.keywords && sheet.entry.keywords.length) flags.push('Gew\u00e4hlte Keywords: ' + sheet.entry.keywords.join(', '));
+    if (sheet.chosenKeywords && sheet.chosenKeywords.length) flags.push('Gew\u00e4hlte Keywords: ' + sheet.chosenKeywords.join(', '));
     return flags;
   }
 
@@ -634,6 +653,240 @@ var PlaySheet = (function () {
     return result.length ? result : null;
   }
 
+  // ---------- Regeln je Einheit ----------
+
+  function targetLabel(entry) {
+    return '#' + entryNumber(entry) + ' ' + unitName(entry.unitId);
+  }
+
+  function entryKeywords(state, index) {
+    var entry = state.entries[index];
+    var unit = ListRules.findUnit(entry.unitId);
+    var set = unit ? ListRules.keywordSet(unit, entry, state.detachments || []) : {};
+    var result = [];
+    var key;
+    for (key in set) {
+      if (has(set, key)) result.push(key);
+    }
+    if (unit && !contains(result, unit.name)) result.push(unit.name);
+    return result;
+  }
+
+  function hasAllKeywords(keywords, required) {
+    var found;
+    var i;
+    var j;
+    for (i = 0; i < required.length; i += 1) {
+      found = false;
+      for (j = 0; j < keywords.length && !found; j += 1) if (lower(keywords[j]) === lower(required[i])) found = true;
+      if (!found) return false;
+    }
+    return true;
+  }
+
+  function escapeRegExp(text) {
+    return String(text).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  }
+
+  function mentioned(text, term, suffix) {
+    return new RegExp('(^|[^A-Za-z])' + escapeRegExp(term) + (suffix || '') + '($|[^A-Za-z])', 'i').test(text);
+  }
+
+  function mentionsKeyword(text, keyword) {
+    var words = String(keyword).split(' ');
+    var n;
+    var prefix;
+    if (mentioned(text, keyword, 's?')) return true;
+    if (/s$/i.test(keyword) && keyword.length > 4 && mentioned(text, keyword.slice(0, -1), 's?')) return true;
+    for (n = words.length - 1; n >= 1; n -= 1) {
+      prefix = words.slice(0, n).join(' ');
+      if (n >= 2 && mentioned(text, prefix, 's?')) return true;
+      if (mentioned(text, prefix, '\\s+(unit|model)s?')) return true;
+    }
+    return false;
+  }
+
+  function factionKeywordOf(entry) {
+    var unit = ListRules.findUnit(entry.unitId);
+    return unit ? unit.factionKeywords : [];
+  }
+
+  function withoutTerms(text, terms) {
+    var result = String(text);
+    var i;
+    for (i = 0; i < terms.length; i += 1) result = result.replace(new RegExp(escapeRegExp(terms[i]), 'gi'), ' ');
+    return result;
+  }
+
+  function textTargets(state, text) {
+    var entries = state.entries || [];
+    var specific = [];
+    var broad = [];
+    var broadWords = [];
+    var keywords;
+    var factionWords;
+    var narrowed;
+    var hit;
+    var i;
+    var j;
+    if (!text) return null;
+    for (i = 0; i < entries.length; i += 1) {
+      if (!ListRules.findUnit(entries[i].unitId)) continue;
+      keywords = entryKeywords(state, i);
+      factionWords = factionKeywordOf(entries[i]);
+      narrowed = withoutTerms(text, factionWords);
+      hit = false;
+      for (j = 0; j < keywords.length && !hit; j += 1) {
+        if (!contains(factionWords, keywords[j]) && mentionsKeyword(narrowed, keywords[j])) hit = true;
+      }
+      if (hit) specific.push(i);
+      for (j = 0; j < factionWords.length; j += 1) {
+        if (mentionsKeyword(text, factionWords[j])) {
+          if (!contains(broad, i)) broad.push(i);
+          if (!contains(broadWords, factionWords[j])) broadWords.push(factionWords[j]);
+        }
+      }
+    }
+    if (specific.length) return { basis: 'text', indices: specific, broad: broadWords, broadIndices: broad };
+    if (broad.length) return { basis: 'text', indices: broad, broad: broadWords, broadIndices: [] };
+    return null;
+  }
+
+  function keywordTargets(state, required) {
+    var entries = state.entries || [];
+    var indices = [];
+    var i;
+    for (i = 0; i < entries.length; i += 1) {
+      if (ListRules.findUnit(entries[i].unitId) && hasAllKeywords(entryKeywords(state, i), required)) indices.push(i);
+    }
+    return { basis: 'keywords', indices: indices, keywords: required };
+  }
+
+  function abilityTargets(state, abilityId) {
+    var entries = state.entries || [];
+    var indices = [];
+    var unit;
+    var i;
+    var j;
+    for (i = 0; i < entries.length; i += 1) {
+      unit = ListRules.findUnit(entries[i].unitId);
+      if (!unit) continue;
+      for (j = 0; j < unit.abilities.length; j += 1) {
+        if (unit.abilities[j].id === abilityId) {
+          indices.push(i);
+          break;
+        }
+      }
+    }
+    return { basis: 'ability', indices: indices };
+  }
+
+  function knownCount(state) {
+    var entries = state.entries || [];
+    var known = 0;
+    var i;
+    for (i = 0; i < entries.length; i += 1) if (ListRules.findUnit(entries[i].unitId)) known += 1;
+    return known;
+  }
+
+  function namesText(state, indices) {
+    var entries = state.entries || [];
+    var known = knownCount(state);
+    var names = [];
+    var i;
+    if (known > 1 && indices.length === known) return 'alle Einheiten';
+    for (i = 0; i < indices.length; i += 1) names.push(targetLabel(entries[indices[i]]));
+    return names.join(', ');
+  }
+
+  function targetsText(state, targets) {
+    var text;
+    if (!targets) return '';
+    if (targets.basis === 'keywords') {
+      if (!targets.indices.length) return 'Ziel (' + targets.keywords.join(' + ') + '): keine passende Einheit in der Liste';
+      return 'Ziel (' + targets.keywords.join(' + ') + '): ' + namesText(state, targets.indices);
+    }
+    if (targets.basis === 'ability') return targets.indices.length ? 'Einheiten mit dieser Regel: ' + namesText(state, targets.indices) : '';
+    if (!targets.indices.length) return '';
+    text = 'Im Regeltext genannt: ' + namesText(state, targets.indices);
+    if (targets.broadIndices && targets.broadIndices.length) text += '; allgemein (' + targets.broad.join(', ') + '): ' + namesText(state, targets.broadIndices);
+    return text + ' (automatisch erkannt, Regeltext pr\u00fcfen)';
+  }
+
+  function stratagemTargets(state, item) {
+    if (item.targetKeywords && item.targetKeywords.length) return keywordTargets(state, item.targetKeywords);
+    return textTargets(state, item.text);
+  }
+
+  function rulesByEntry(state) {
+    var entries = state.entries || [];
+    var detachments = selectedDetachments(state);
+    var rules = armyRules();
+    var known = knownCount(state);
+    var result = { units: [], general: [] };
+    var targets;
+    var item;
+    var unit;
+    var i;
+    var j;
+    var k;
+    function add(found, line) {
+      var field;
+      var indices;
+      var n;
+      if (!found || !found.indices.length) return;
+      if (found.basis === 'text') {
+        indices = found.indices;
+        if (known > 1 && (indices.length === known || (found.broadIndices || []).length === known)) {
+          if (!contains(result.general, line + ' (laut Regeltext)')) result.general.push(line + ' (laut Regeltext)');
+          if (indices.length === known) return;
+        } else {
+          indices = indices.concat(found.broadIndices || []);
+        }
+        for (n = 0; n < indices.length; n += 1) {
+          if (!contains(result.units[indices[n]].mentioned, line)) result.units[indices[n]].mentioned.push(line);
+        }
+        return;
+      }
+      if (known > 1 && found.indices.length === known) {
+        if (!contains(result.general, line)) result.general.push(line);
+        return;
+      }
+      field = 'applies';
+      indices = found.indices;
+      for (n = 0; n < indices.length; n += 1) {
+        if (!contains(result.units[indices[n]][field], line)) result.units[indices[n]][field].push(line);
+      }
+    }
+    for (i = 0; i < entries.length; i += 1) result.units.push({ applies: [], mentioned: [] });
+    for (i = 0; i < rules.length; i += 1) add(abilityTargets(state, rules[i].id), 'Fraktionsregel ' + rules[i].name);
+    for (i = 0; i < detachments.length; i += 1) {
+      for (j = 0; j < detachments[i].rules.length; j += 1) {
+        add(textTargets(state, detachments[i].rules[j].text), 'Detachment-Regel ' + detachments[i].rules[j].name);
+      }
+      for (j = 0; j < detachments[i].stratagems.length; j += 1) {
+        item = detachments[i].stratagems[j];
+        add(stratagemTargets(state, item), 'Stratagem ' + item.name + ' (' + item.cp + ' CP)');
+      }
+    }
+    for (i = 0; i < (CORE_DATA.coreStratagems || []).length; i += 1) {
+      item = CORE_DATA.coreStratagems[i];
+      if (!item.requires) continue;
+      targets = { basis: 'keywords', indices: [] };
+      for (j = 0; j < entries.length; j += 1) {
+        unit = ListRules.findUnit(entries[j].unitId);
+        for (k = 0; unit && k < item.requires.length; k += 1) {
+          if (hasKeyword(unit, item.requires[k])) {
+            targets.indices.push(j);
+            break;
+          }
+        }
+      }
+      add(targets, 'Core-Stratagem ' + item.name + ' (' + item.cp + ' CP)');
+    }
+    return result;
+  }
+
   function armyText(rule) {
     var parts = rule.text ? [rule.text] : [];
     var i;
@@ -662,30 +915,33 @@ var PlaySheet = (function () {
     var j;
     var k;
     for (i = 0; i < rules.length; i += 1) {
-      addCandidate(list, keys, 'army|' + rules[i].id, { kind: 'army', name: rules[i].name, source: '', text: armyText(rules[i]), timing: dataTiming(rules[i].phases, 'both', '', 'any') }, null);
+      addCandidate(list, keys, 'army|' + rules[i].id, { kind: 'army', name: rules[i].name, source: '', text: armyText(rules[i]), label: textLabel(rules[i]), timing: dataTiming(rules[i].phases, 'both', '', 'any'),
+        targets: targetsText(state, abilityTargets(state, rules[i].id)) }, null);
     }
     for (i = 0; i < detachments.length; i += 1) {
       for (j = 0; j < detachments[i].rules.length; j += 1) {
         rule = detachments[i].rules[j];
-        addCandidate(list, keys, null, { kind: 'detachment', name: rule.name, source: detachments[i].name, text: rule.text, timing: dataTiming(rule.phases, 'both', rule.text, 'passive') }, null);
+        addCandidate(list, keys, null, { kind: 'detachment', name: rule.name, source: detachments[i].name, text: rule.text, label: textLabel(rule), timing: dataTiming(rule.phases, 'both', rule.text, 'passive'),
+          targets: targetsText(state, textTargets(state, rule.text)) }, null);
       }
     }
     for (i = 0; i < detachments.length; i += 1) {
       for (j = 0; j < detachments[i].stratagems.length; j += 1) {
         item = detachments[i].stratagems[j];
-        addCandidate(list, keys, null, { kind: 'stratagem', name: item.name, cp: item.cp, source: detachments[i].name, text: item.text, timing: dataTiming(item.phases, turnOf(item.turn), item.text, 'any') }, null);
+        addCandidate(list, keys, null, { kind: 'stratagem', name: item.name, cp: item.cp, source: detachments[i].name, text: item.text, label: textLabel(item), timing: dataTiming(item.phases, turnOf(item.turn), item.text, 'any'),
+          targets: targetsText(state, stratagemTargets(state, item)) }, null);
       }
     }
     for (i = 0; i < (CORE_DATA.coreStratagems || []).length; i += 1) {
       item = CORE_DATA.coreStratagems[i];
       eligible = coreStratagemUnits(entries, item);
       if (eligible === null) continue;
-      addCandidate(list, keys, null, { kind: 'stratagem', name: item.name, cp: item.cp, source: 'Core-Stratagem' + (eligible.length ? ' (' + eligible.join(', ') + ')' : ''), text: item.effect, timing: timing(item.effect, item.timing) }, null);
+      addCandidate(list, keys, null, { kind: 'stratagem', name: item.name, cp: item.cp, source: 'Core-Stratagem' + (eligible.length ? ' (' + eligible.join(', ') + ')' : ''), text: item.effect, label: '', timing: timing(item.effect, item.timing) }, null);
     }
     for (i = 0; i < entries.length; i += 1) {
       item = entries[i].enhancementId ? ListRules.enhancement(entries[i].enhancementId) : null;
       if (!item) continue;
-      addCandidate(list, keys, 'enhancement|' + item.id, { kind: 'enhancement', name: item.name, source: unitName(entries[i].unitId), text: enhancementText(item), timing: dataTiming(item.phases, 'both', item.text, 'passive') }, entryNumber(entries[i]));
+      addCandidate(list, keys, 'enhancement|' + item.id, { kind: 'enhancement', name: item.name, source: unitName(entries[i].unitId), text: enhancementText(item), label: textLabel(item), timing: dataTiming(item.phases, 'both', item.text, 'passive') }, entryNumber(entries[i]));
     }
     for (i = 0; i < entries.length; i += 1) {
       unit = ListRules.findUnit(entries[i].unitId);
@@ -694,13 +950,13 @@ var PlaySheet = (function () {
       sheet = entrySheet(state, i, summary);
       for (j = 0; j < sheet.abilities.length; j += 1) {
         ability = sheet.abilities[j];
-        addCandidate(list, keys, 'ability|' + unit.id + '|' + ability.id, { kind: 'ability', name: ability.name, source: unit.name, text: ability.text, timing: dataTiming(ability.phases, 'both', ability.text, 'passive') }, number);
+        addCandidate(list, keys, 'ability|' + unit.id + '|' + ability.id, { kind: 'ability', name: ability.name, source: unit.name, text: ability.text, label: textLabel(ability), timing: dataTiming(ability.phases, 'both', ability.text, 'passive') }, number);
       }
       for (j = 0; j < sheet.specialRules.length; j += 1) {
         rule = sheet.specialRules[j];
         for (k = 0; k < CORE_RULES.length; k += 1) {
           if (CORE_RULES[k].pattern.test(rule)) {
-            addCandidate(list, keys, 'core|' + rule, { kind: 'core', name: rule, source: '', text: coreText(rule), timing: coreTiming(CORE_RULES[k].phases) }, number + ' ' + unit.name);
+            addCandidate(list, keys, 'core|' + rule, { kind: 'core', name: rule, source: '', text: coreText(rule), label: '', timing: coreTiming(CORE_RULES[k].phases) }, number + ' ' + unit.name);
           }
         }
       }
@@ -716,6 +972,8 @@ var PlaySheet = (function () {
             cp: typeof list[i].cp === 'number' ? list[i].cp : null,
             source: list[i].kind === 'core' ? coreSource(list[i].numbers) : sourceLabel(list[i].source, list[i].numbers),
             text: list[i].text,
+            textLabel: list[i].label,
+            targets: list[i].targets || '',
             turn: list[i].timing[j].turn
           });
         }
@@ -784,7 +1042,7 @@ var PlaySheet = (function () {
     return entryLabel(state.entries[index]);
   }
 
-  function exportUnit(lines, sheet, position) {
+  function exportUnit(lines, sheet, position, applicable) {
     var flags = sheetFlags(sheet);
     var rows;
     var list;
@@ -815,11 +1073,13 @@ var PlaySheet = (function () {
     }
     if (sheet.abilities.length || sheet.enhancement) {
       lines.push('  F\u00e4higkeiten:');
-      for (i = 0; i < sheet.abilities.length; i += 1) lines.push('    - ' + sheet.abilities[i].name + (sheet.abilities[i].text ? ': ' + sheet.abilities[i].text : ''));
-      if (sheet.enhancement) lines.push('    - Verbesserung ' + sheet.enhancement.name + (enhancementText(sheet.enhancement) ? ': ' + enhancementText(sheet.enhancement) : ''));
+      for (i = 0; i < sheet.abilities.length; i += 1) lines.push('    - ' + sheet.abilities[i].name + textMark(sheet.abilities[i]) + (sheet.abilities[i].text ? ': ' + indented(sheet.abilities[i].text, '      ') : ''));
+      if (sheet.enhancement) lines.push('    - Verbesserung ' + sheet.enhancement.name + textMark(sheet.enhancement) + (enhancementText(sheet.enhancement) ? ': ' + indented(enhancementText(sheet.enhancement), '      ') : ''));
     }
     if (sheet.specialRules.length) lines.push('  Sonderregeln: ' + sheet.specialRules.join(', '));
     if (sheet.keywords.length) lines.push('  Keywords: ' + sheet.keywords.join(', '));
+    if (applicable && applicable.applies.length) lines.push('  Passende Regeln: ' + applicable.applies.join(', '));
+    if (applicable && applicable.mentioned.length) lines.push('  Im Regeltext genannt (automatisch erkannt): ' + applicable.mentioned.join(', '));
   }
 
   function itemLine(item) {
@@ -829,8 +1089,262 @@ var PlaySheet = (function () {
 
   function sourceLine() {
     var lib = typeof FACTION_LIBRARY !== 'undefined' ? FACTION_LIBRARY.dataset : null;
+    var faction = ListRules.faction();
+    var info = faction ? ListRules.factionInfo(faction.id) : null;
+    var texts = info && info.textSource ? ' Regeltexte: ' + info.textSource.title + ' (' + info.textSource.url + '); ' + info.textSource.note : '';
     return 'Quellen: ' + (lib ? lib.name + ' v' + lib.version + ' (Stand ' + lib.effectiveDate + ')' : 'unbekannt') +
-      '. Powered by 40kdc-data (https://40kdc.alpacasoft.dev). Regeltexte auf Englisch, nur soweit hinterlegt.';
+      '. Powered by 40kdc-data (https://40kdc.alpacasoft.dev).' + texts +
+      ' Regeltexte auf Englisch; als \u201egenerierte Beschreibung\u201c markierte Texte sind automatisch erzeugt und kein offizieller Wortlaut.';
+  }
+
+  // ---------- BattleScribe-Export (.ros) ----------
+
+  var ROS_BATTLE_SIZES = { incursion: 'Incursion (1000 Point limit)', 'strike-force': 'Strike Force (2000 Point limit)' };
+  var ROS_GAME_SYSTEM_ID = 'sys-352e-adc2-7639-d6a9';
+  var ROS_PRIMARY = ['Epic Hero', 'Character', 'Battleline', 'Dedicated Transport', 'Vehicle', 'Monster', 'Infantry'];
+
+  function xmlEscape(value) {
+    return String(value).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
+      .replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, '');
+  }
+
+  function xmlTag(name, attributes, children, text) {
+    var parts = ['<' + name];
+    var key;
+    for (key in attributes) {
+      if (has(attributes, key) && attributes[key] !== null && typeof attributes[key] !== 'undefined') parts.push(' ' + key + '="' + xmlEscape(attributes[key]) + '"');
+    }
+    if (typeof text === 'string') return parts.join('') + '>' + xmlEscape(text) + '</' + name + '>';
+    if (!children || !children.length) return parts.join('') + '/>';
+    return parts.join('') + '>' + children.join('') + '</' + name + '>';
+  }
+
+  function rosCost(points) {
+    return xmlTag('costs', {}, [xmlTag('cost', { name: 'pts', typeId: 'pts-type', value: String(points || 0) })]);
+  }
+
+  function rosProfile(ids, name, typeName, characteristics) {
+    var list = [];
+    var i;
+    for (i = 0; i < characteristics.length; i += 1) list.push(xmlTag('characteristic', { name: characteristics[i][0] }, null, String(characteristics[i][1])));
+    return xmlTag('profile', { id: ids.next(), name: name, hidden: 'false', typeName: typeName }, [xmlTag('characteristics', {}, list)]);
+  }
+
+  function labelled(item, text) {
+    var label = item ? textLabel(item) : '';
+    return (label ? '[' + label + '] ' : '') + (text || '');
+  }
+
+  function rosWeaponProfiles(ids, weapon) {
+    var result = [];
+    var profile;
+    var melee = weapon.type === 'melee';
+    var i;
+    for (i = 0; i < weapon.profiles.length; i += 1) {
+      profile = weapon.profiles[i];
+      result.push(rosProfile(ids, profile.name || weapon.name, melee ? 'Melee Weapons' : 'Ranged Weapons', [
+        ['Range', melee ? 'Melee' : profileValue(profile.range)], ['A', profileValue(profile.a)], [melee ? 'WS' : 'BS', profileValue(profile.skill)],
+        ['S', profileValue(profile.s)], ['AP', profileValue(profile.ap)], ['D', profileValue(profile.d)],
+        ['Keywords', (profile.abilities || []).length ? profile.abilities.join(', ') : '-']
+      ]));
+    }
+    return result;
+  }
+
+  function itemEntryId(unit, itemId) {
+    var key;
+    for (key in unit.itemRefs || {}) {
+      if (has(unit.itemRefs, key) && unit.itemRefs[key] === itemId) return key;
+    }
+    return null;
+  }
+
+  function rosItems(ids, unit, counts, weaponsById) {
+    var result = [];
+    var weapon;
+    var id;
+    for (id in counts) {
+      if (!has(counts, id) || !counts[id]) continue;
+      weapon = has(weaponsById, id) ? weaponsById[id] : null;
+      result.push(xmlTag('selection', { id: ids.next(), name: ListRules.itemName(unit, id), entryId: itemEntryId(unit, id), number: String(counts[id]), type: 'upgrade' },
+        weapon ? [xmlTag('profiles', {}, rosWeaponProfiles(ids, weapon)), xmlTag('categories', {}, [xmlTag('category', { id: ids.next(), name: weapon.type === 'melee' ? 'Melee Weapon' : 'Ranged Weapon', primary: 'false' })])] : null));
+    }
+    return result;
+  }
+
+  function scaled(bundle, factor) {
+    var result = {};
+    var id;
+    for (id in bundle) if (has(bundle, id)) result[id] = bundle[id] * factor;
+    return result;
+  }
+
+  function bundleKey(bundle) {
+    var keys = [];
+    var id;
+    for (id in bundle) if (has(bundle, id) && bundle[id]) keys.push(id + ':' + bundle[id]);
+    return keys.sort().join('|');
+  }
+
+  function rosModels(unit, checked) {
+    var groups = [];
+    var keys = [];
+    var key;
+    var found;
+    var r;
+    var m;
+    var i;
+    if (!checked || !checked.structural) return groups;
+    for (r = 0; r < checked.rows.length; r += 1) {
+      for (m = 0; m < checked.rows[r].bundles.length; m += 1) {
+        key = r + '#' + bundleKey(checked.rows[r].bundles[m]);
+        found = -1;
+        for (i = 0; i < keys.length; i += 1) if (keys[i] === key) found = i;
+        if (found >= 0) groups[found].count += 1;
+        else {
+          keys.push(key);
+          groups.push({ name: unit.loadout.rows[r].label, count: 1, bundle: checked.rows[r].bundles[m] });
+        }
+      }
+    }
+    return groups;
+  }
+
+  function rosRules(ids, unit, sheet) {
+    var rules = [];
+    var army = armyRules();
+    var entry;
+    var text;
+    var i;
+    var j;
+    for (i = 0; i < sheet.specialRules.length; i += 1) {
+      text = '';
+      for (j = 0; j < army.length; j += 1) if (army[j].name === sheet.specialRules[i]) text = labelled(army[j], armyText(army[j]));
+      if (!text) {
+        entry = glossaryEntry(sheet.specialRules[i]);
+        text = entry && entry.items.length ? entry.items[0].text : '';
+      }
+      rules.push(xmlTag('rule', { id: ids.next(), name: sheet.specialRules[i], hidden: 'false' }, [xmlTag('description', {}, null, text)]));
+    }
+    return rules;
+  }
+
+  function rosUnitProfiles(ids, unit, sheet) {
+    var profiles = [];
+    var inv = null;
+    var stats;
+    var i;
+    for (i = 0; i < sheet.profiles.length; i += 1) {
+      stats = sheet.profiles[i].stats || {};
+      profiles.push(rosProfile(ids, sheet.profiles[i].name, 'Unit', [['M', profileValue(stats.M)], ['T', profileValue(stats.T)], ['SV', profileValue(stats.SV)],
+        ['W', profileValue(stats.W)], ['LD', profileValue(stats.LD)], ['OC', profileValue(stats.OC)]]));
+      if (!inv && stats.INV && stats.INV !== '-') inv = stats.INV;
+    }
+    for (i = 0; i < sheet.abilities.length; i += 1) {
+      profiles.push(rosProfile(ids, sheet.abilities[i].name, 'Abilities', [['Description', labelled(sheet.abilities[i], sheet.abilities[i].text || 'No rules text in the dataset.')]]));
+    }
+    if (inv) profiles.push(rosProfile(ids, 'Invulnerable Save', 'Abilities', [['Description', inv + ' invulnerable save']]));
+    return profiles;
+  }
+
+  function rosCategories(ids, unit, chosen) {
+    var result = [];
+    var words = unit.keywords.concat(chosen);
+    var primary = null;
+    var seen = {};
+    var i;
+    for (i = 0; i < ROS_PRIMARY.length && primary === null; i += 1) if (contains(words, ROS_PRIMARY[i])) primary = ROS_PRIMARY[i];
+    for (i = 0; i < unit.factionKeywords.length; i += 1) result.push(xmlTag('category', { id: ids.next(), name: 'Faction: ' + unit.factionKeywords[i], primary: 'false' }));
+    for (i = 0; i < unit.keywords.length; i += 1) {
+      if (has(seen, unit.keywords[i])) continue;
+      seen[unit.keywords[i]] = true;
+      result.push(xmlTag('category', { id: ids.next(), name: unit.keywords[i], primary: unit.keywords[i] === primary ? 'true' : 'false' }));
+    }
+    for (i = 0; i < chosen.length; i += 1) {
+      if (has(seen, chosen[i])) continue;
+      seen[chosen[i]] = true;
+      result.push(xmlTag('category', { id: '40kdc-keyword-' + lower(chosen[i]).replace(/[^a-z0-9]+/g, '-'), name: chosen[i], primary: chosen[i] === primary ? 'true' : 'false' }));
+    }
+    return result;
+  }
+
+  function rosUnit(ids, state, summary, index) {
+    var entry = state.entries[index];
+    var unit = ListRules.findUnit(entry.unitId);
+    var sheet = entrySheet(state, index, summary);
+    var price = summary.prices[index];
+    var checked = summary.loadouts[index];
+    var weaponsById = {};
+    var models = rosModels(unit, checked);
+    var target = findEntryIndex(state.entries, entry.attachedTo);
+    var targetUnit = target >= 0 ? ListRules.findUnit(state.entries[target].unitId) : null;
+    var extras = [];
+    var children = [];
+    var item;
+    var rules;
+    var i;
+    for (i = 0; i < unit.weapons.length; i += 1) weaponsById[unit.weapons[i].id] = unit.weapons[i];
+    if (state.warlordId === entry.id) extras.push(xmlTag('selection', { id: ids.next(), name: 'Warlord', number: '1', type: 'upgrade' }));
+    if (sheet.enhancement) {
+      item = sheet.enhancement;
+      extras.push(xmlTag('selection', { id: ids.next(), name: item.name, number: '1', type: 'upgrade', group: 'Enhancements' },
+        [xmlTag('profiles', {}, [rosProfile(ids, item.name, 'Abilities', [['Description', labelled(item, enhancementText(item) || 'No rules text in the dataset.')]])]), rosCost(price ? price.enhancement : 0)]));
+    }
+    if (targetUnit && summary.roles[index]) {
+      extras.push(xmlTag('selection', { id: ids.next(), name: targetUnit.name, number: '1', type: 'upgrade', group: '40kdc Attachment:' + summary.roles[index] + ':confirmed' }));
+    }
+    rules = rosRules(ids, unit, sheet);
+    children = extras;
+    for (i = 0; i < models.length; i += 1) {
+      children.push(xmlTag('selection', { id: ids.next(), name: models[i].name, number: String(models[i].count), type: 'model' },
+        [xmlTag('selections', {}, rosItems(ids, unit, scaled(models[i].bundle, models[i].count), weaponsById))]));
+    }
+    if (checked && checked.structural) children = children.concat(rosItems(ids, unit, checked.unitItems, weaponsById));
+    return xmlTag('selection', { id: ids.next(), name: unit.name, entryId: (unit.bsdata || [])[0], number: '1', type: 'unit' }, [
+      rules.length ? xmlTag('rules', {}, rules) : '',
+      xmlTag('profiles', {}, rosUnitProfiles(ids, unit, sheet)),
+      xmlTag('selections', {}, children),
+      xmlTag('categories', {}, rosCategories(ids, unit, sheet.chosenKeywords || [])),
+      rosCost(price ? (price.base || 0) + (price.wargear || 0) : 0)
+    ]);
+  }
+
+  function rosConfig(ids, name, value) {
+    return xmlTag('selection', { id: ids.next(), name: name, number: '1', type: 'upgrade' }, [
+      xmlTag('selections', {}, [xmlTag('selection', { id: ids.next(), name: value, number: '1', type: 'upgrade' })]),
+      xmlTag('categories', {}, [xmlTag('category', { id: ids.next(), name: 'Configuration', primary: 'true' })])
+    ]);
+  }
+
+  function catalogueName(factionId) {
+    var info = ListRules.factionInfo(factionId);
+    var parent = info && info.parentId ? ListRules.factionInfo(info.parentId) : null;
+    if (!info) return String(factionId);
+    return (info.alliance ? info.alliance + ' - ' : '') + (parent ? parent.name + ' - ' : '') + info.name;
+  }
+
+  function battleScribeXml(state) {
+    var summary = ListRules.rosterSummary(state);
+    var entries = state.entries || [];
+    var detachments = selectedDetachments(state);
+    var counter = 0;
+    var ids = { next: function () { counter += 1; return 'aw-' + counter; } };
+    var selections = [];
+    var i;
+    selections.push(rosConfig(ids, 'Battle Size', has(ROS_BATTLE_SIZES, state.battleSize) ? ROS_BATTLE_SIZES[state.battleSize] : 'Custom (' + state.budget + ' Point limit)'));
+    for (i = 0; i < detachments.length; i += 1) selections.push(rosConfig(ids, 'Detachment', detachments[i].name));
+    if (state.forceDisposition) selections.push(rosConfig(ids, 'Force Disposition', state.forceDisposition));
+    for (i = 0; i < entries.length; i += 1) {
+      if (ListRules.findUnit(entries[i].unitId)) selections.push(rosUnit(ids, state, summary, i));
+    }
+    return '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n' + xmlTag('roster', {
+      id: 'armeewerkstatt-roster', name: listName(state), battleScribeVersion: '2.03', generatedBy: 'Armeewerkstatt (40kdc-data)',
+      gameSystemId: ROS_GAME_SYSTEM_ID, gameSystemName: 'Warhammer 40,000',
+      xmlns: 'http://www.battlescribe.net/schema/rosterSchema'
+    }, [
+      rosCost(summary.total.known),
+      xmlTag('forces', {}, [xmlTag('force', { id: ids.next(), name: 'Army Roster', catalogueName: catalogueName(state.factionId) }, [xmlTag('selections', {}, selections)])])
+    ]) + '\n';
   }
 
   function exportText(state) {
@@ -841,6 +1355,7 @@ var PlaySheet = (function () {
     var rules = armyRules();
     var phases;
     var terms;
+    var applicable;
     var names = [];
     var lines = [];
     var i;
@@ -851,6 +1366,7 @@ var PlaySheet = (function () {
     lines.push((faction ? faction.name : String(state.factionId)) + ' \u00b7 ' + battleLabel(state) + ' \u00b7 ' + summary.total.known + ' / ' + state.budget + ' Pkt.' +
       (summary.total.unknown ? ' (Teilsumme: ' + summary.total.unknown + ' Eintr\u00e4ge mit unbekannten Kosten)' : ''));
     lines.push('Detachments: ' + (names.length ? names.join(', ') : 'keine'));
+    lines.push('Force Disposition: ' + (state.forceDisposition || 'nicht gew\u00e4hlt'));
     lines.push('Detachment-Punkte: ' + summary.dp + (summary.dpLimit !== null ? ' / ' + summary.dpLimit : '') + ' \u00b7 Verbesserungen: ' + summary.enhancementCount +
       (ListRules.battleSizes[state.battleSize] ? ' / ' + ListRules.battleSizes[state.battleSize].enhancements : ''));
     lines.push('Kriegsherr: ' + warlordText(state));
@@ -861,22 +1377,24 @@ var PlaySheet = (function () {
 
     heading(lines, 'EINHEITEN');
     if (!entries.length) lines.push('', 'Keine Einheiten ausgew\u00e4hlt.');
-    for (i = 0; i < entries.length; i += 1) exportUnit(lines, entrySheet(state, i, summary), i + 1);
+    applicable = rulesByEntry(state);
+    if (entries.length > 1 && applicable.general.length) lines.push('', 'F\u00fcr alle Einheiten: ' + applicable.general.join(', '));
+    for (i = 0; i < entries.length; i += 1) exportUnit(lines, entrySheet(state, i, summary), i + 1, applicable.units[i]);
 
     heading(lines, 'DETACHMENTS');
     if (!detachments.length) lines.push('', 'Kein Detachment ausgew\u00e4hlt.');
     for (i = 0; i < detachments.length; i += 1) {
       lines.push('', detachments[i].name + ' \u00b7 ' + detachments[i].dp + ' DP' + (detachments[i].forceDispositions.length ? ' \u00b7 ' + detachments[i].forceDispositions.join(' / ') : ''));
-      for (j = 0; j < detachments[i].rules.length; j += 1) lines.push('  Regel: ' + detachments[i].rules[j].name + (detachments[i].rules[j].text ? ': ' + detachments[i].rules[j].text : ''));
+      for (j = 0; j < detachments[i].rules.length; j += 1) lines.push('  Regel: ' + detachments[i].rules[j].name + textMark(detachments[i].rules[j]) + (detachments[i].rules[j].text ? ': ' + indented(detachments[i].rules[j].text, '    ') : ''));
       if (detachments[i].stratagems.length) lines.push('  Stratagems:');
       for (j = 0; j < detachments[i].stratagems.length; j += 1) {
-        lines.push('    - ' + detachments[i].stratagems[j].name + ' (' + detachments[i].stratagems[j].cp + ' CP)' + (detachments[i].stratagems[j].text ? ': ' + detachments[i].stratagems[j].text : ''));
+        lines.push('    - ' + detachments[i].stratagems[j].name + ' (' + detachments[i].stratagems[j].cp + ' CP)' + textMark(detachments[i].stratagems[j]) + (detachments[i].stratagems[j].text ? ': ' + indented(detachments[i].stratagems[j].text, '      ') : ''));
       }
     }
 
     for (i = 0; i < rules.length; i += 1) {
       heading(lines, 'FRAKTIONSREGEL: ' + rules[i].name);
-      lines.push('', rules[i].text || 'Kein Regeltext hinterlegt.');
+      lines.push('', (textLabel(rules[i]) ? '[' + textLabel(rules[i]) + '] ' : '') + (rules[i].text || 'Kein Regeltext hinterlegt.'));
       for (j = 0; j < rules[i].sections.length; j += 1) {
         lines.push('', rules[i].sections[j].title, rules[i].sections[j].intro);
         for (k = 0; k < rules[i].sections[j].items.length; k += 1) lines.push('  - ' + rules[i].sections[j].items[k]);
@@ -891,7 +1409,8 @@ var PlaySheet = (function () {
       lines.push('', '--- ' + phases[i].label + ' ---');
       for (j = 0; j < phases[i].items.length; j += 1) {
         lines.push(itemLine(phases[i].items[j]));
-        if (phases[i].items[j].text) lines.push('      ' + phases[i].items[j].text);
+        if (phases[i].items[j].targets) lines.push('      ' + phases[i].items[j].targets);
+        if (phases[i].items[j].text) lines.push('      ' + (phases[i].items[j].textLabel ? '[' + phases[i].items[j].textLabel + '] ' : '') + indented(phases[i].items[j].text, '      '));
       }
     }
 
@@ -912,6 +1431,205 @@ var PlaySheet = (function () {
     return lines.join('\r\n');
   }
 
+  // ---------- Turnierliste ----------
+
+  var TOURNAMENT_SIZES = { incursion: 'Incursion', 'strike-force': 'Strike Force' };
+
+  function thousands(value) {
+    var text = String(Math.round(value));
+    var result = '';
+    var i;
+    for (i = 0; i < text.length; i += 1) {
+      if (i > 0 && (text.length - i) % 3 === 0) result += ',';
+      result += text.charAt(i);
+    }
+    return result;
+  }
+
+  function sortedItems(unit, counts) {
+    var result = [];
+    var id;
+    var swap;
+    var i;
+    var j;
+    for (id in counts) {
+      if (has(counts, id) && counts[id] > 0) result.push({ name: ListRules.itemName(unit, id), count: counts[id] });
+    }
+    for (i = 1; i < result.length; i += 1) {
+      for (j = i; j > 0 && lower(result[j].name) < lower(result[j - 1].name); j -= 1) {
+        swap = result[j];
+        result[j] = result[j - 1];
+        result[j - 1] = swap;
+      }
+    }
+    return result;
+  }
+
+  function addCounts(target, source) {
+    var id;
+    for (id in source) {
+      if (has(source, id)) target[id] = (target[id] || 0) + source[id];
+    }
+  }
+
+  function tournamentGear(lines, unit, entry, checked) {
+    var groups = [];
+    var byName = {};
+    var items;
+    var name;
+    var r;
+    var m;
+    var i;
+    var j;
+    if (!checked || !checked.structural) return;
+    if (entry.models === 1) {
+      items = sortedItems(unit, checked.counts);
+      for (i = 0; i < items.length; i += 1) lines.push('\u2022 ' + items[i].count + 'x ' + items[i].name);
+      return;
+    }
+    for (r = 0; r < checked.rows.length; r += 1) {
+      if (!checked.rows[r].models) continue;
+      name = unit.loadout.rows[r].name.replace(/#[1-9][0-9]*$/, '');
+      if (!has(byName, name)) {
+        byName[name] = { name: name, models: 0, counts: {} };
+        groups.push(byName[name]);
+      }
+      byName[name].models += checked.rows[r].models;
+      for (m = 0; m < checked.rows[r].bundles.length; m += 1) addCounts(byName[name].counts, checked.rows[r].bundles[m]);
+    }
+    for (i = 0; i < groups.length; i += 1) {
+      lines.push('\u2022 ' + groups[i].models + 'x ' + groups[i].name);
+      items = sortedItems(unit, groups[i].counts);
+      for (j = 0; j < items.length; j += 1) lines.push('\u25e6 ' + items[j].count + 'x ' + items[j].name);
+    }
+    items = sortedItems(unit, checked.unitItems);
+    for (i = 0; i < items.length; i += 1) lines.push('\u2022 ' + items[i].count + 'x ' + items[i].name);
+  }
+
+  function isBattleline(unit, entry, state) {
+    return unit.role === 'battleline' || contains(unit.keywords, 'Battleline') || contains(ListRules.activeKeywords(unit, entry, state.detachments), 'Battleline');
+  }
+
+  function isCharacter(unit, entry, state) {
+    return unit.characterBase || contains(ListRules.activeKeywords(unit, entry, state.detachments), 'Character');
+  }
+
+  function tournamentUnit(lines, state, summary, index, attachedAs) {
+    var entry = state.entries[index];
+    var unit = ListRules.findUnit(entry.unitId);
+    var price = summary.prices[index];
+    var enhancement = entry.enhancementId ? ListRules.enhancement(entry.enhancementId) : null;
+    var chosen;
+    if (!unit) return;
+    chosen = ListRules.activeKeywords(unit, entry, state.detachments);
+    lines.push(unit.name + ' (' + (price && price.points !== null ? thousands(price.points) + ' Points' : 'Points unknown') + ')');
+    if (attachedAs) lines.push('\u2022 Attached as: ' + attachedAs);
+    if (state.warlordId === entry.id) lines.push('\u2022 Warlord');
+    if (chosen.length) lines.push('\u2022 ' + chosen.join(', '));
+    tournamentGear(lines, unit, entry, summary.loadouts[index]);
+    if (enhancement) lines.push('\u2022 Enhancements: ' + enhancement.name);
+  }
+
+  function attachedLabel(state, summary, index, bodyguard) {
+    var entry = state.entries[index];
+    var unit = ListRules.findUnit(entry.unitId);
+    if (bodyguard) return 'Bodyguard' + (unit && isBattleline(unit, entry, state) ? ' (Battleline)' : '');
+    if (summary.roles[index] === 'support') return 'Support';
+    return 'Leader' + (unit && isCharacter(unit, entry, state) ? ' (Character)' : '');
+  }
+
+  function dispositionText(detachments) {
+    var common = null;
+    var i;
+    var j;
+    var next;
+    for (i = 0; i < detachments.length; i += 1) {
+      if (!detachments[i].forceDispositions.length) continue;
+      if (common === null) {
+        common = detachments[i].forceDispositions.slice(0);
+        continue;
+      }
+      next = [];
+      for (j = 0; j < common.length; j += 1) if (contains(detachments[i].forceDispositions, common[j])) next.push(common[j]);
+      common = next;
+    }
+    return common && common.length === 1 ? common[0] : '';
+  }
+
+  function tournamentText(state) {
+    var summary = ListRules.rosterSummary(state);
+    var faction = ListRules.faction();
+    var entries = state.entries || [];
+    var detachments = selectedDetachments(state);
+    var lines = [];
+    var names = [];
+    var used = {};
+    var groups = [];
+    var sections = [
+      { title: 'CHARACTERS', items: [] },
+      { title: 'BATTLELINE', items: [] },
+      { title: 'DEDICATED TRANSPORTS', items: [] },
+      { title: 'OTHER DATASHEETS', items: [] }
+    ];
+    var disposition = state.forceDisposition || dispositionText(detachments);
+    var members;
+    var unit;
+    var size;
+    var i;
+    var j;
+    var k;
+    for (i = 0; i < detachments.length; i += 1) names.push(detachments[i].name);
+    lines.push(listName(state) + ' (' + thousands(summary.total.known) + ' Points)');
+    lines.push(faction ? faction.name : String(state.factionId));
+    if (names.length) {
+      lines.push((names.length > 1 ? names.slice(0, -1).join(', ') + ' and ' + names[names.length - 1] : names[0]) +
+        ' (' + summary.dp + ' Detachment Point' + (summary.dp === 1 ? '' : 's') + ')');
+    }
+    if (disposition) lines.push(disposition);
+    size = has(TOURNAMENT_SIZES, state.battleSize) ? TOURNAMENT_SIZES[state.battleSize] : 'Custom';
+    lines.push(size + ' (' + thousands(state.budget) + ' Points)');
+    for (i = 0; i < entries.length; i += 1) {
+      members = [];
+      for (k = 0; k < 2; k += 1) {
+        for (j = 0; j < entries.length; j += 1) {
+          if (j === i || entries[j].attachedTo !== entries[i].id || has(used, String(j))) continue;
+          if ((summary.roles[j] === 'support') !== (k === 1)) continue;
+          members.push(j);
+        }
+      }
+      if (!members.length || entries[i].attachedTo) continue;
+      for (j = 0; j < members.length; j += 1) used[String(members[j])] = true;
+      used[String(i)] = true;
+      groups.push({ members: members, bodyguard: i });
+    }
+    if (groups.length) {
+      lines.push('', 'ATTACHED UNITS');
+      for (i = 0; i < groups.length; i += 1) {
+        lines.push('', 'Attached unit ' + (i + 1));
+        for (j = 0; j < groups[i].members.length; j += 1) tournamentUnit(lines, state, summary, groups[i].members[j], attachedLabel(state, summary, groups[i].members[j], false));
+        tournamentUnit(lines, state, summary, groups[i].bodyguard, attachedLabel(state, summary, groups[i].bodyguard, true));
+      }
+    }
+    for (i = 0; i < entries.length; i += 1) {
+      if (has(used, String(i))) continue;
+      unit = ListRules.findUnit(entries[i].unitId);
+      if (!unit) continue;
+      if (isCharacter(unit, entries[i], state)) sections[0].items.push(i);
+      else if (isBattleline(unit, entries[i], state)) sections[1].items.push(i);
+      else if (unit.role === 'dedicated-transport') sections[2].items.push(i);
+      else sections[3].items.push(i);
+    }
+    for (i = 0; i < sections.length; i += 1) {
+      if (!sections[i].items.length) continue;
+      lines.push('', sections[i].title);
+      for (j = 0; j < sections[i].items.length; j += 1) {
+        lines.push('');
+        tournamentUnit(lines, state, summary, sections[i].items[j], '');
+      }
+    }
+    return lines.join('\r\n') + '\r\n';
+  }
+
   return {
     PHASES: PHASES,
     TURN_LABELS: TURN_LABELS,
@@ -923,15 +1641,20 @@ var PlaySheet = (function () {
     roleLabel: roleLabel,
     gearText: gearText,
     bundleGear: bundleGear,
+    loadoutGroups: loadoutGroups,
     enhancementText: enhancementText,
+    textLabel: textLabel,
     entrySheet: entrySheet,
     profileRows: profileRows,
     weaponRows: weaponRows,
     sheetFlags: sheetFlags,
     cheatsheet: cheatsheet,
+    rulesByEntry: rulesByEntry,
     glossaryEntry: glossaryEntry,
     termEntry: termEntry,
     usedTerms: usedTerms,
-    exportText: exportText
+    exportText: exportText,
+    battleScribeXml: battleScribeXml,
+    tournamentText: tournamentText
   };
 }());

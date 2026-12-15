@@ -12,6 +12,8 @@
   <script defer src="core-official.js"></script>
   <script defer src="rules.js"></script>
   <script defer src="play.js"></script>
+  <script defer src="damage.js"></script>
+  <script defer src="listimport.js"></script>
   <script defer src="app.js"></script>
 </head>
 <body>
@@ -37,7 +39,7 @@
       <button type="button" role="tab" id="tab-detachments-step" aria-controls="detachments-step" aria-selected="false" tabindex="-1"><span>2</span> Detachments <small id="tab-status-detachments" class="tab-status"></small></button>
       <button type="button" role="tab" id="tab-units-step" aria-controls="units-step" aria-selected="false" tabindex="-1"><span>3</span> Einheiten <small id="tab-status-units" class="tab-status"></small></button>
       <button type="button" role="tab" id="tab-review-step" aria-controls="review-step" aria-selected="false" tabindex="-1"><span>4</span> Prüfung & Export <small id="tab-status-review" class="tab-status"></small></button>
-      <button type="button" role="tab" id="tab-game-step" aria-controls="game-step" aria-selected="false" tabindex="-1"><span>⚔</span> Im Spiel</button>
+      <button type="button" role="tab" id="tab-game-step" aria-controls="game-step" aria-selected="false" tabindex="-1"><span>5</span> Im Spiel</button>
       <button type="button" role="tab" id="tab-references" aria-controls="references" aria-selected="false" tabindex="-1">Regeln & Quellen</button>
     </div>
 
@@ -51,7 +53,8 @@
         <label>Listenname<input id="list-name" maxlength="100" value="" placeholder="z. B. Silberne Tränen"></label>
         <label>Spielgröße<select id="battle-size" aria-describedby="battle-help"><option value="incursion">Aufklärungsmission · 1000 Punkte</option><option value="strike-force" selected>Einsatzverband · 2000 Punkte</option><option value="custom">Benutzerdefiniert</option></select></label>
         <label>Punktebudget<input id="budget" type="number" min="1" max="100000" step="1" value="2000" readonly aria-describedby="battle-help"></label>
-        <div class="save-info"><span id="save-status" role="status">Lokalen Entwurf laden …</span><button id="new-list" class="quiet" type="button">Neue Liste</button></div>
+        <div class="save-info"><span id="save-status" role="status">Lokalen Entwurf laden …</span><span class="save-actions"><button id="import" class="quiet" type="button">Liste importieren</button><button id="new-list" class="quiet" type="button">Neue Liste</button></span></div>
+        <input id="import-file" type="file" accept=".txt,.json,.ros,.rosz,text/plain,application/json,application/xml" hidden>
       </div>
       <p id="faction-help" class="muted setup-help">Ein Fraktionswechsel leert die Liste. Space-Marine-Orden enthalten die allgemeinen Adeptus-Astartes-Datenblätter.</p>
       <ul id="storage-notices" class="storage-notices" aria-live="polite" hidden></ul>
@@ -67,6 +70,10 @@
       <div class="step-heading">
         <span class="step-number" aria-hidden="true">2</span>
         <div><h2 id="detachments-title">Detachments</h2><p>DP zählen getrennt von Armeepunkten. Verbesserungen werden erst mit gewähltem Detachment verfügbar.</p></div>
+      </div>
+      <div class="disposition-control">
+        <label>Force Disposition<select id="force-disposition" aria-describedby="disposition-help"></select></label>
+        <p id="disposition-help" class="muted">Zur Auswahl stehen die Force Dispositions der gewählten Detachments. Sie erscheint in der Turnierliste und im Export.</p>
       </div>
       <div id="detachments" class="detachment-grid"></div>
       <div class="tab-actions"><button type="button" class="next-tab" data-tab="units-step">Weiter: Einheiten →</button></div>
@@ -121,14 +128,39 @@
         </section>
         <section class="checks" aria-labelledby="checks-title"><h3 id="checks-title">Listenprüfung</h3><ul id="validation" aria-live="polite"></ul></section>
       </div>
-      <div class="review-actions"><button id="export" class="primary" type="button">Liste exportieren</button><button id="print" type="button">Drucken / PDF</button></div>
+      <div class="export-panel" role="group" aria-label="Export und Druck">
+        <section class="export-group">
+          <h3>Turnier</h3>
+          <p class="muted">Kompakte englische Liste im Listhammer-/GW-App-Format zum Einreichen bei Turnieren.</p>
+          <div class="export-buttons"><button id="tournament-copy" class="primary tournament-copy" type="button">Turnierliste kopieren</button><button id="tournament-export" class="tournament-export" type="button">Als Datei</button></div>
+          <p class="muted export-status tournament-status" role="status"></p>
+        </section>
+        <section class="export-group">
+          <h3>Sichern &amp; Teilen</h3>
+          <p class="muted">Vollständige Liste mit Regeln und Spickzettel. Die Datei lässt sich wieder importieren, auch in einem anderen Browser.</p>
+          <div class="export-buttons"><button id="export" class="list-export" type="button">Liste exportieren</button><button id="review-import" class="list-import" type="button">Liste importieren</button></div>
+          <p class="muted export-status import-status" role="status">Import: Armeewerkstatt-Datei, BattleScribe (.ros, .rosz) oder NewRecruit-JSON.</p>
+        </section>
+        <section class="export-group">
+          <h3>Tabletop Simulator</h3>
+          <p class="muted">BattleScribe-Datei (.rosz) mit Profilen, Waffen und Fähigkeiten. Bei Yellowscribe hochladen; das erzeugt daraus den Code für den Import in Tabletop Simulator.</p>
+          <div class="export-buttons"><button id="rosz-export" class="rosz-export" type="button">Als .rosz exportieren</button></div>
+          <p class="muted export-status rosz-status" role="status"></p>
+        </section>
+        <section class="export-group">
+          <h3>Drucken</h3>
+          <p class="muted">Datacards und Spickzettel auf Papier oder als PDF.</p>
+          <div class="export-buttons"><button id="print" class="list-print" type="button">Drucken / PDF</button></div>
+          <p class="muted export-status" aria-hidden="true"></p>
+        </section>
+      </div>
       <div class="tab-actions"><button type="button" class="next-tab" data-tab="game-step">Weiter: Im Spiel →</button></div>
     </section>
 
     <section class="workflow-step panel" id="game-step" role="tabpanel" aria-labelledby="tab-game-step" hidden>
       <div class="step-heading">
-        <span class="step-number" aria-hidden="true">⚔</span>
-        <div><h2 id="game-title">Im Spiel</h2><p>Spickzettel je Phase und Datenblätter deiner Einheiten. Regeltexte auf Englisch, soweit hinterlegt.</p></div>
+        <span class="step-number" aria-hidden="true">5</span>
+        <div><h2 id="game-title">Im Spiel</h2><p>Spickzettel je Phase und Datacards deiner Einheiten mit der gewählten Ausrüstung. Regeltexte auf Englisch.</p></div>
       </div>
       <div id="game-summary" class="game-summary"></div>
       <section class="game-cheatsheet" aria-labelledby="cheatsheet-title">
@@ -139,15 +171,75 @@
         <div id="phase-nav" class="phase-nav" aria-label="Phasen"></div>
         <div id="cheatsheet"></div>
       </section>
+      <section class="damage-calc" aria-labelledby="damage-title">
+        <div class="game-toolbar">
+          <h3 id="damage-title">Schadensrechner</h3>
+        </div>
+        <p class="muted">Lege fest, welche Waffen einer Einheit mit welchem Profil auf welches Ziel feuern (<span id="damage-iterations"></span> simulierte Durchläufe). Berücksichtigt die Waffenfähigkeiten aus dem Profil; Stratagems, Charakter-Zuordnung und Sonderregeln des Ziels bitte über die Modifikatoren abbilden.</p>
+        <div class="damage-grid">
+          <fieldset class="damage-group damage-attacker">
+            <legend>Angreifer & Waffen</legend>
+            <label>Einheit<select id="damage-unit"></select></label>
+            <div class="damage-quick" role="group" aria-label="Schnellauswahl Waffen">
+              <button id="damage-all-ranged" type="button" class="quiet">Alle Fernkampfwaffen</button>
+              <button id="damage-all-melee" type="button" class="quiet">Alle Nahkampfwaffen</button>
+              <button id="damage-none" type="button" class="quiet">Keine</button>
+            </div>
+            <div id="damage-weapons" class="damage-weapons"></div>
+          </fieldset>
+          <fieldset class="damage-group">
+            <legend>Situation & Modifikatoren</legend>
+            <label class="toggle"><input id="damage-half" type="checkbox"> Halbe Reichweite (Melta, Rapid Fire)</label>
+            <label class="toggle"><input id="damage-stationary" type="checkbox"> Stationär geblieben (Heavy, Indirect Fire)</label>
+            <label class="toggle"><input id="damage-charged" type="checkbox"> Angriffsbewegung gemacht (Lance)</label>
+            <label class="toggle"><input id="damage-lethal" type="checkbox" checked> Lethal Hits automatisch verwunden</label>
+            <div class="damage-stats">
+              <label>Treffer-Mod<select id="damage-hit-mod"><option value="-1">−1</option><option value="0" selected>0</option><option value="1">+1</option></select></label>
+              <label>Wund-Mod<select id="damage-wound-mod"><option value="-1">−1</option><option value="0" selected>0</option><option value="1">+1</option></select></label>
+              <label>Treffer wiederholen<select id="damage-hit-reroll"><option value="none">nein</option><option value="ones">1er</option><option value="failed">alle Fehlwürfe</option></select></label>
+              <label>Wunden wiederholen<select id="damage-wound-reroll"><option value="none">nein</option><option value="ones">1er</option><option value="failed">alle Fehlwürfe</option></select></label>
+              <label>Kritischer Treffer ab<select id="damage-crit"><option value="6" selected>6</option><option value="5">5+</option></select></label>
+            </div>
+          </fieldset>
+        </div>
+        <div id="damage-targets" class="damage-targets"></div>
+        <button id="damage-add-target" type="button" class="quiet">+ Weiteres Ziel</button>
+        <div id="damage-result" class="damage-result" aria-live="polite"></div>
+      </section>
       <section class="game-units-section" aria-labelledby="game-units-title">
         <div class="game-toolbar">
           <h3 id="game-units-title">Einheiten</h3>
-          <div class="game-buttons"><button id="game-expand" type="button" class="quiet">Alle aufklappen</button><button id="game-collapse" type="button" class="quiet">Alle zuklappen</button></div>
+          <div class="game-buttons"><label class="turn-filter">Darstellung<select id="game-view"><option value="cards" selected>Datacards</option><option value="compact">Kompakt</option></select></label><button id="game-expand" type="button" class="quiet" hidden>Alle aufklappen</button><button id="game-collapse" type="button" class="quiet" hidden>Alle zuklappen</button></div>
         </div>
         <div id="game-units"></div>
         <div id="game-terms"></div>
       </section>
-      <div class="review-actions"><button id="game-export" class="primary" type="button">Liste exportieren</button><button id="game-print" type="button">Drucken / PDF</button></div>
+      <div class="export-panel" role="group" aria-label="Export und Druck">
+        <section class="export-group">
+          <h3>Turnier</h3>
+          <p class="muted">Kompakte englische Liste im Listhammer-/GW-App-Format zum Einreichen bei Turnieren.</p>
+          <div class="export-buttons"><button class="primary tournament-copy" type="button">Turnierliste kopieren</button><button class="tournament-export" type="button">Als Datei</button></div>
+          <p class="muted export-status tournament-status" role="status"></p>
+        </section>
+        <section class="export-group">
+          <h3>Sichern &amp; Teilen</h3>
+          <p class="muted">Vollständige Liste mit Regeln und Spickzettel. Die Datei lässt sich wieder importieren, auch in einem anderen Browser.</p>
+          <div class="export-buttons"><button id="game-export" class="list-export" type="button">Liste exportieren</button><button class="list-import" type="button">Liste importieren</button></div>
+          <p class="muted export-status import-status" role="status">Import: Armeewerkstatt-Datei, BattleScribe (.ros, .rosz) oder NewRecruit-JSON.</p>
+        </section>
+        <section class="export-group">
+          <h3>Tabletop Simulator</h3>
+          <p class="muted">BattleScribe-Datei (.rosz) mit Profilen, Waffen und Fähigkeiten. Bei Yellowscribe hochladen; das erzeugt daraus den Code für den Import in Tabletop Simulator.</p>
+          <div class="export-buttons"><button class="rosz-export" type="button">Als .rosz exportieren</button></div>
+          <p class="muted export-status rosz-status" role="status"></p>
+        </section>
+        <section class="export-group">
+          <h3>Drucken</h3>
+          <p class="muted">Datacards und Spickzettel auf Papier oder als PDF.</p>
+          <div class="export-buttons"><button id="game-print" class="list-print" type="button">Drucken / PDF</button></div>
+          <p class="muted export-status" aria-hidden="true"></p>
+        </section>
+      </div>
     </section>
 
     <section class="workflow-step panel reference" id="references" role="tabpanel" aria-labelledby="tab-references" hidden>
@@ -195,7 +287,8 @@
           <ul>
             <li><strong>Datensatz:</strong> <span id="dataset-label"></span>. <span id="faction-count"></span> spielbare Fraktionen und Orden. Datenblätter, Punkte, Ausrüstungsoptionen, Zuordnungen, Detachments, Verbesserungen und Stratagems stammen daraus.</li>
             <li><strong>Diese Fraktion:</strong> <span id="faction-coverage"></span> <span id="text-coverage"></span></li>
-            <li><strong>Regeltexte:</strong> Der Datensatz enthält keine offiziellen Regeltexte. Für Adepta Sororitas werden die englischen Texte der bisherigen Abschrift (Fraktionspaket v1.4) angezeigt, für alle anderen Fraktionen nur die Namen.</li>
+            <li><strong>Regeltexte:</strong> Der Datensatz enthält keine offiziellen Regeltexte. Für alle Fraktionen erscheinen automatisch aus den strukturierten Regeldaten von 40kdc-data erzeugte englische Beschreibungen. Sie sind als „generierte Beschreibung“ markiert, kein offizieller Wortlaut und können ungenau sein; „vorläufig“ heißt, dass die Daten noch aus der 10. Edition übernommen sind. Im Zweifel gilt der Codex.</li>
+            <li><strong>Bilder:</strong> Hintergrundbilder sind nicht Teil des Projekts. Eigene Bilder als <code>bilder/aeldari.jpg</code>, <code>bilder/chaos.jpg</code> und <code>bilder/hive-city.jpg</code> ablegen; fehlt ein Bild, bleibt der Hintergrund einfarbig.</li>
             <li><strong>Nicht enthalten:</strong> Legends-Datenblätter, Verbündete (Allies) und Einheiten, die nur über Verbündeten-Regeln wählbar sind. Adeptus Titanicus und Titanicus Traitoris sind nur als Verbündete vorgesehen und fehlen deshalb.</li>
             <li><strong>Ausrüstung:</strong> Jedes Modell wird einzeln ausgerüstet und gegen die Ausrüstungsregeln des Datensatzes geprüft.</li>
             <li>Die Listenprüfung bestätigt keine Turnierlegalität.</li>
@@ -207,6 +300,7 @@
     </section>
     <footer>Inoffizieller Fan-Prototyp. Läuft lokal ohne Konto und Netzwerk; die Liste bleibt in diesem Browser. Exportiere sie zur Sicherung. Powered by <a href="https://40kdc.alpacasoft.dev" rel="noopener">40kdc-data</a>.</footer>
   </main>
+  <div class="page-art" aria-hidden="true"><img id="page-art" alt="" hidden></div>
   <dialog id="rule-dialog" class="rule-dialog" aria-labelledby="rule-dialog-title">
     <div class="rule-dialog-head">
       <h3 id="rule-dialog-title" lang="en"></h3>

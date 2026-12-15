@@ -1,0 +1,75 @@
+{
+  "hinweis": "Eigene englische Regeltexte für Regeln ohne Text im Datensatz. 'text' ausfüllen und im Ordner tools/ 'npm run build-data' ausführen. Ausgefüllte Einträge haben Vorrang vor generierten Beschreibungen; ein Eintrag mit 'text' kann auch eine ungenaue generierte Beschreibung ersetzen, dazu den Eintrag mit dem Schlüssel (z. B. \"stratagem:<id>\") von Hand hinzufügen. Leere Einträge werden bei jedem Lauf neu erzeugt.",
+  "entries": {
+    "ability:agile-reach-aeldari": {
+      "name": "Agile Reach",
+      "where": [
+        "Dragon Knights"
+      ],
+      "text": ""
+    },
+    "ability:branching-fates-aeldari": {
+      "name": "Branching Fates",
+      "where": [
+        "Farseer"
+      ],
+      "text": ""
+    },
+    "ability:elemental-ensnarement-aeldari": {
+      "name": "Elemental Ensnarement",
+      "where": [
+        "Stonesinger"
+      ],
+      "text": ""
+    },
+    "ability:psychic-communion-warlock-aeldari": {
+      "name": "Psychic Communion",
+      "where": [
+        "Warlock"
+      ],
+      "text": ""
+    },
+    "enhancement:echoes-of-ulthanesh-windrider-host-aeldari": {
+      "name": "Echoes of Ulthanesh",
+      "where": [
+        "Detachment Windrider Host"
+      ],
+      "text": ""
+    },
+    "enhancement:lucid-eye-seer-council-aeldari": {
+      "name": "Lucid Eye",
+      "where": [
+        "Detachment Seer Council"
+      ],
+      "text": ""
+    },
+    "rule:veterans-of-the-void-eldritch-raiders-aeldari": {
+      "name": "Veterans of the Void",
+      "where": [
+        "Detachment Eldritch Raiders"
+      ],
+      "text": ""
+    },
+    "stratagem:pall-of-dread-devoted-of-ynnead-aeldari": {
+      "name": "PALL OF DREAD",
+      "where": [
+        "Detachment Devoted of Ynnead"
+      ],
+      "text": ""
+    },
+    "stratagem:preternatural-precision-aspect-host-aeldari": {
+      "name": "PRETERNATURAL PRECISION",
+      "where": [
+        "Detachment Aspect Host"
+      ],
+      "text": ""
+    },
+    "stratagem:to-their-final-breath-aspect-host-aeldari": {
+      "name": "TO THEIR FINAL BREATH",
+      "where": [
+        "Detachment Aspect Host"
+      ],
+      "text": ""
+    }
+  }
+}

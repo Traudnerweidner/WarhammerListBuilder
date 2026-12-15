@@ -19,6 +19,7 @@ export function loadOverlays(factionId) {
   const findAbility = (unit, name) => (unit?.abilities ?? []).find((ability) => normalizeName(ability.name) === normalizeName(name)) ?? null;
   return {
     source: data.source,
+    texts: data.useTexts !== false,
     armyRule: data.armyRule ?? null,
     hints,
     unit(id) {

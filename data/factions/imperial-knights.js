@@ -1,1 +1,7003 @@
-FACTION_LIBRARY.register({"id":"imperial-knights","name":"Imperial Knights","parentId":null,"keywords":["Imperium","Imperial Knights"],"alliance":"Imperium","armyRules":[{"id":"code-chivalric-imperial-knights","name":"Code Chivalric","text":"","sections":[],"phases":[]},{"id":"bondsman-imperial-knights","name":"Bondsman","text":"","sections":[],"phases":[]},{"id":"super-heavy-walker-imperial-knights","name":"Super-heavy Walker","text":"","sections":[],"phases":[]},{"id":"freeblades-imperial-knights","name":"Freeblades","text":"","sections":[],"phases":[]}],"keywordLimits":[],"choiceGroups":[],"units":[{"id":"acastus-knight-asterius","name":"Acastus Knight Asterius","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Titanic","Towering","Acastus","Imperium","Knight Asterius","Frame","Acastus Knight Asterius"],"factionKeywords":["Imperial Knights"],"owned":["Vehicle","Walker","Titanic","Towering","Acastus","Imperium","Knight Asterius","Frame","Acastus Knight Asterius","Imperial Knights"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,785,1,1],[1,null,860,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","sunderer-of-fortresses-imperial-knights","damaged","damaged-objective-control","code-chivalric-imperial-knights","super-heavy-walker-imperial-knights"],"profiles":[{"name":"Acastus Knight Asterius","stats":{"M":"8\"","T":"13","SV":"2+","W":"30","LD":"6+","OC":"10","INV":"-"},"notes":"Invulnerable save 5+ against ranged attacks"}],"base":"Hull","weapons":[{"id":"asterius-volkite-culverin","name":"Asterius volkite culverin","type":"ranged","profiles":[{"name":"Asterius volkite culverin","range":"24\"","a":"6","skill":"3+","s":"6","ap":"0","d":"2","abilities":["Devastating Wounds"]}]},{"id":"karacnos-mortar-battery","name":"Karacnos mortar battery","type":"ranged","profiles":[{"name":"Karacnos mortar battery","range":"48\"","a":"D6+3","skill":"3+","s":"6","ap":"-1","d":"1","abilities":["Anti-Infantry 2+","Blast","Ignores Cover","Indirect Fire"]}]},{"id":"titanic-feet","name":"Titanic feet","type":"melee","profiles":[{"name":"Titanic feet","range":"Melee","a":"6","skill":"4+","s":"10","ap":"-1","d":"2","abilities":[]}]},{"id":"twin-conversion-beam-cannon","name":"Twin conversion beam cannon","type":"ranged","profiles":[{"name":"Twin conversion beam cannon","range":"48\"","a":"3","skill":"3+","s":"16","ap":"-2","d":"6","abilities":["Conversion","Sustained Hits D3","Twin-linked"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 2D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"sunderer-of-fortresses-imperial-knights","name":"Sunderer of Fortresses","label":"Sunderer of Fortresses","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-10 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"code-chivalric-imperial-knights","name":"Code Chivalric","label":"Code Chivalric","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker-imperial-knights","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Acastus Knight Asterius","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"asterius-volkite-culverin":"Asterius volkite culverin","karacnos-mortar-battery":"Karacnos mortar battery","titanic-feet":"Titanic feet","twin-conversion-beam-cannon":"Twin conversion beam cannon"},"loadout":{"rows":[{"name":"Acastus Knight Asterius","label":"Acastus Knight Asterius","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["asterius-volkite-culverin",2],["karacnos-mortar-battery",1],["titanic-feet",1],["twin-conversion-beam-cannon",2]]]}],"alternate":[],"template":[["asterius-volkite-culverin",2],["karacnos-mortar-battery",1],["titanic-feet",1],["twin-conversion-beam-cannon",2]],"bare":0,"caps":[["karacnos-mortar-battery",1],["titanic-feet",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"acastus-knight-porphyrion","name":"Acastus Knight Porphyrion","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Titanic","Towering","Imperium","Acastus","Knight Porphyrion","Frame","Acastus Knight Porphyrion"],"factionKeywords":["Imperial Knights"],"owned":["Vehicle","Walker","Titanic","Towering","Imperium","Acastus","Knight Porphyrion","Frame","Acastus Knight Porphyrion","Imperial Knights"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,725,1,1],[1,null,800,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["bastion-of-firepower-imperial-knights","deadly-demise","damaged","damaged-objective-control","code-chivalric-imperial-knights","super-heavy-walker-imperial-knights"],"profiles":[{"name":"Acastus Knight Porphyrion","stats":{"M":"8\"","T":"13","SV":"2+","W":"30","LD":"6+","OC":"10","INV":"-"},"notes":"Invulnerable save 5+ against ranged attacks"}],"base":"Hull","weapons":[{"id":"acastus-autocannon","name":"Acastus autocannon","type":"ranged","profiles":[{"name":"Acastus autocannon","range":"48\"","a":"2","skill":"3+","s":"9","ap":"-1","d":"3","abilities":[]}]},{"id":"acastus-ironstorm-missile-pod","name":"Acastus ironstorm missile pod","type":"ranged","profiles":[{"name":"Acastus ironstorm missile pod","range":"48\"","a":"D6+6","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Blast","Heavy","Indirect Fire"]}]},{"id":"helios-defence-missiles","name":"Helios defence missiles","type":"ranged","profiles":[{"name":"Helios defence missiles","range":"48\"","a":"3","skill":"3+","s":"10","ap":"-2","d":"D6","abilities":["Anti-Fly 2+","Heavy"]}]},{"id":"lascannon","name":"Lascannon","type":"ranged","profiles":[{"name":"Lascannon","range":"48\"","a":"1","skill":"3+","s":"12","ap":"-3","d":"D6+1","abilities":[]}]},{"id":"titanic-feet","name":"Titanic feet","type":"melee","profiles":[{"name":"Titanic feet","range":"Melee","a":"6","skill":"4+","s":"10","ap":"-1","d":"2","abilities":[]}]},{"id":"twin-magna-lascannon","name":"Twin magna lascannon","type":"ranged","profiles":[{"name":"Twin magna lascannon","range":"72\"","a":"D6","skill":"3+","s":"18","ap":"-4","d":"D6+6","abilities":["Blast","Twin-linked"]}]}],"abilities":[{"id":"bastion-of-firepower-imperial-knights","name":"Bastion of Firepower","label":"Bastion of Firepower","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 2D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-10 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"code-chivalric-imperial-knights","name":"Code Chivalric","label":"Code Chivalric","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker-imperial-knights","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Acastus Knight Porphyrion","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"acastus-autocannon":"Acastus autocannon","acastus-ironstorm-missile-pod":"Acastus ironstorm missile pod","helios-defence-missiles":"Helios defence missiles","lascannon":"Lascannon","titanic-feet":"Titanic feet","twin-magna-lascannon":"Twin magna lascannon"},"loadout":{"rows":[{"name":"Acastus Knight Porphyrion","label":"Acastus Knight Porphyrion","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["acastus-autocannon",1],["lascannon",1]],[["acastus-autocannon",2]],[["lascannon",2]]]},{"picks":1,"repeats":false,"choices":[[["acastus-ironstorm-missile-pod",1]],[["helios-defence-missiles",1]]]},{"picks":1,"repeats":false,"choices":[[["titanic-feet",1],["twin-magna-lascannon",2]]]}],"alternate":[],"template":[["acastus-autocannon",2],["acastus-ironstorm-missile-pod",1],["titanic-feet",1],["twin-magna-lascannon",2]],"bare":0,"caps":[["acastus-ironstorm-missile-pod",1],["helios-defence-missiles",1],["titanic-feet",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"armiger-helverin","name":"Armiger Helverin","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Imperium","Armiger","Helverin","Armiger Helverin"],"factionKeywords":["Imperial Knights"],"owned":["Vehicle","Walker","Imperium","Armiger","Helverin","Armiger Helverin","Imperial Knights"],"detachmentKeywords":[["Battleline","spearhead-at-arms"]],"choiceKeywords":[],"characterBase":false,"points":[[1,null,140,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["suppression-protocols-imperial-knights","deadly-demise","damaged","damaged-objective-control","code-chivalric-imperial-knights"],"profiles":[{"name":"Armiger Helverin","stats":{"M":"12\"","T":"9","SV":"3+","W":"14","LD":"7+","OC":"6","INV":"-"},"notes":"Invulnerable save 5+ against ranged attacks"}],"base":"100mm","weapons":[{"id":"armiger-autocannon","name":"Armiger autocannon","type":"ranged","profiles":[{"name":"Armiger autocannon","range":"48\"","a":"4","skill":"3+","s":"9","ap":"-1","d":"3","abilities":[]}]},{"id":"armoured-feet","name":"Armoured feet","type":"melee","profiles":[{"name":"Armoured feet","range":"Melee","a":"4","skill":"3+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"meltagun","name":"Meltagun","type":"ranged","profiles":[{"name":"Meltagun","range":"12\"","a":"1","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2"]}]},{"id":"questoris-heavy-stubber","name":"Questoris heavy stubber","type":"ranged","profiles":[{"name":"Questoris heavy stubber","range":"36\"","a":"3","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Rapid Fire 3"]}]}],"abilities":[{"id":"suppression-protocols-imperial-knights","name":"Suppression Protocols","label":"Suppression Protocols","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-5 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -3 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"code-chivalric-imperial-knights","name":"Code Chivalric","label":"Code Chivalric","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Armiger Helverin","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armiger-autocannon":"Armiger autocannon","armoured-feet":"Armoured feet","meltagun":"Meltagun","questoris-heavy-stubber":"Questoris heavy stubber"},"loadout":{"rows":[{"name":"Armiger Helverin","label":"Armiger Helverin","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armiger-autocannon",2],["armoured-feet",1],["meltagun",1]],[["armiger-autocannon",2],["armoured-feet",1],["questoris-heavy-stubber",1]]]}],"alternate":[],"template":[["armiger-autocannon",2],["armoured-feet",1],["questoris-heavy-stubber",1]],"bare":0,"caps":[["armoured-feet",1],["meltagun",1],["questoris-heavy-stubber",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"armiger-moirax","name":"Armiger Moirax","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Imperium","Armiger","Moirax","Armiger Moirax"],"factionKeywords":["Imperial Knights"],"owned":["Vehicle","Walker","Imperium","Armiger","Moirax","Armiger Moirax","Imperial Knights"],"detachmentKeywords":[["Battleline","spearhead-at-arms"]],"choiceKeywords":[],"characterBase":false,"points":[[1,null,150,1,2],[1,null,160,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","protection-protocols-imperial-knights","damaged","damaged-objective-control","code-chivalric-imperial-knights"],"profiles":[{"name":"Armiger Moirax","stats":{"M":"12\"","T":"9","SV":"3+","W":"14","LD":"7+","OC":"6","INV":"-"},"notes":"Invulnerable save 5+ against ranged attacks"}],"base":"100mm","weapons":[{"id":"armoured-feet","name":"Armoured feet","type":"melee","profiles":[{"name":"Armoured feet","range":"Melee","a":"4","skill":"3+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"conversion-beam-cannon","name":"Conversion beam cannon","type":"ranged","profiles":[{"name":"Conversion beam cannon","range":"24\"","a":"1","skill":"3+","s":"10","ap":"-2","d":"3","abilities":["Conversion","Sustained Hits D3"]}]},{"id":"graviton-pulsar","name":"Graviton pulsar","type":"ranged","profiles":[{"name":"Graviton pulsar","range":"24\"","a":"D6","skill":"3+","s":"7","ap":"-1","d":"2","abilities":["Anti-Vehicle 2+","Blast"]}]},{"id":"lightning-lock","name":"Lightning lock","type":"ranged","profiles":[{"name":"Lightning lock","range":"36\"","a":"6","skill":"3+","s":"8","ap":"0","d":"1","abilities":["Sustained Hits 2"]}]},{"id":"rad-cleanser","name":"Rad cleanser","type":"ranged","profiles":[{"name":"Rad cleanser","range":"12\"","a":"D6","skill":"N/A","s":"2","ap":"0","d":"1","abilities":["Anti-Infantry 2+","Ignores Cover","Torrent"]}]},{"id":"siege-claw","name":"Siege claw","type":"melee","profiles":[{"name":"Siege claw","range":"Melee","a":"4","skill":"3+","s":"12","ap":"-3","d":"D6+2","abilities":[]}]},{"id":"volkite-veuglaire","name":"Volkite veuglaire","type":"ranged","profiles":[{"name":"Volkite veuglaire","range":"36\"","a":"4","skill":"3+","s":"8","ap":"0","d":"2","abilities":["Devastating Wounds"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"protection-protocols-imperial-knights","name":"Protection Protocols","label":"Protection Protocols","kind":"unit","wargear":null,"phases":["command","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-5 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -3 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"code-chivalric-imperial-knights","name":"Code Chivalric","label":"Code Chivalric","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Armiger Moirax","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-feet":"Armoured feet","conversion-beam-cannon":"Conversion beam cannon","graviton-pulsar":"Graviton pulsar","lightning-lock":"Lightning lock","rad-cleanser":"Rad cleanser","siege-claw":"Siege claw","volkite-veuglaire":"Volkite veuglaire"},"loadout":{"rows":[{"name":"Armiger Moirax","label":"Armiger Moirax","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-feet",1]]]},{"picks":2,"repeats":true,"choices":[[["conversion-beam-cannon",1]],[["graviton-pulsar",1]],[["lightning-lock",1]],[["rad-cleanser",1],["siege-claw",1]],[["volkite-veuglaire",1]]]}],"alternate":[],"template":[["armoured-feet",1],["graviton-pulsar",1],["volkite-veuglaire",1]],"bare":0,"caps":[["armoured-feet",1],["conversion-beam-cannon",2],["graviton-pulsar",2],["lightning-lock",2],["rad-cleanser",2],["siege-claw",2],["volkite-veuglaire",2]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1,4]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"armiger-warglaive","name":"Armiger Warglaive","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Imperium","Armiger","Warglaive","Armiger Warglaive"],"factionKeywords":["Imperial Knights"],"owned":["Vehicle","Walker","Imperium","Armiger","Warglaive","Armiger Warglaive","Imperial Knights"],"detachmentKeywords":[["Battleline","spearhead-at-arms"]],"choiceKeywords":[],"characterBase":false,"points":[[1,null,140,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["impetuous-glory-imperial-knights","deadly-demise","damaged","damaged-objective-control","code-chivalric-imperial-knights"],"profiles":[{"name":"Armiger Warglaive","stats":{"M":"12\"","T":"9","SV":"3+","W":"14","LD":"7+","OC":"6","INV":"5+"},"notes":""}],"base":"100mm","weapons":[{"id":"meltagun","name":"Meltagun","type":"ranged","profiles":[{"name":"Meltagun","range":"12\"","a":"1","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2"]}]},{"id":"questoris-heavy-stubber","name":"Questoris heavy stubber","type":"ranged","profiles":[{"name":"Questoris heavy stubber","range":"36\"","a":"3","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Rapid Fire 3"]}]},{"id":"reaper-chain-cleaver","name":"Reaper chain-cleaver","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"8","skill":"3+","s":"8","ap":"-2","d":"1","abilities":[]},{"name":"Strike","range":"Melee","a":"4","skill":"3+","s":"10","ap":"-3","d":"3","abilities":[]}]},{"id":"thermal-spear","name":"Thermal spear","type":"ranged","profiles":[{"name":"Thermal spear","range":"18\"","a":"2","skill":"3+","s":"12","ap":"-4","d":"D6","abilities":["Melta 4"]}]}],"abilities":[{"id":"impetuous-glory-imperial-knights","name":"Impetuous Glory","label":"Impetuous Glory","kind":"unit","wargear":null,"phases":["charge"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-5 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -3 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"code-chivalric-imperial-knights","name":"Code Chivalric","label":"Code Chivalric","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Armiger Warglaive","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"meltagun":"Meltagun","questoris-heavy-stubber":"Questoris heavy stubber","reaper-chain-cleaver":"Reaper chain-cleaver","thermal-spear":"Thermal spear"},"loadout":{"rows":[{"name":"Armiger Warglaive","label":"Armiger Warglaive","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["meltagun",1],["reaper-chain-cleaver",1],["thermal-spear",1]],[["questoris-heavy-stubber",1],["reaper-chain-cleaver",1],["thermal-spear",1]]]}],"alternate":[],"template":[["questoris-heavy-stubber",1],["reaper-chain-cleaver",1],["thermal-spear",1]],"bare":0,"caps":[["meltagun",1],["questoris-heavy-stubber",1],["reaper-chain-cleaver",1],["thermal-spear",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"canis-rex","name":"Canis Rex","role":"epic-hero","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Titanic","Towering","Questoris","Character","Epic Hero","Imperium","Canis Rex"],"factionKeywords":["Imperial Knights"],"owned":["Vehicle","Walker","Titanic","Towering","Questoris","Character","Epic Hero","Imperium","Canis Rex","Imperial Knights"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,415,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["chainbreaker-imperial-knights","legendary-freeblade-imperial-knights","deadly-demise","damaged","using-sir-hekhtur-imperial-knights","damaged-objective-control","code-chivalric-imperial-knights","super-heavy-walker-imperial-knights"],"profiles":[{"name":"Canis Rex","stats":{"M":"10\"","T":"11","SV":"3+","W":"26","LD":"6+","OC":"10","INV":"-"},"notes":"Invulnerable save 5+ against ranged attacks"}],"base":"170 x 109mm","weapons":[{"id":"chainbreaker-multi-laser","name":"Questoris multi-laser","type":"ranged","profiles":[{"name":"Questoris multi-laser","range":"36\"","a":"4","skill":"2+","s":"6","ap":"0","d":"1","abilities":["Sustained Hits 1"]}]},{"id":"freedoms-hand","name":"Freedom\u2019s Hand","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"10","skill":"2+","s":"10","ap":"-2","d":"3","abilities":["Sustained Hits 1"]},{"name":"Strike","range":"Melee","a":"5","skill":"2+","s":"20","ap":"-3","d":"9","abilities":["Sustained Hits 1"]}]},{"id":"las-impulsor-canis-rex","name":"Las-impulsor","type":"ranged","profiles":[{"name":"Low intensity","range":"36\"","a":"2D6","skill":"2+","s":"7","ap":"-1","d":"2","abilities":["Blast","Sustained Hits 1"]},{"name":"High intensity","range":"24\"","a":"D6","skill":"2+","s":"14","ap":"-3","d":"4","abilities":["Blast","Sustained Hits 1"]}]}],"abilities":[{"id":"chainbreaker-imperial-knights","name":"Chainbreaker","label":"Chainbreaker","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"legendary-freeblade-imperial-knights","name":"Legendary Freeblade","label":"Legendary Freeblade","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-9 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"using-sir-hekhtur-imperial-knights","name":"Using Sir Hekhtur","label":"Using Sir Hekhtur","kind":"unit","wargear":null,"phases":["command","movement","shooting","fight"],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"code-chivalric-imperial-knights","name":"Code Chivalric","label":"Code Chivalric","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker-imperial-knights","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Canis Rex","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"chainbreaker-multi-laser":"Questoris multi-laser","freedoms-hand":"Freedom\u2019s Hand","las-impulsor-canis-rex":"Las-impulsor"},"loadout":{"rows":[{"name":"Canis Rex","label":"Canis Rex","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["chainbreaker-multi-laser",1],["freedoms-hand",1],["las-impulsor-canis-rex",1]]]}],"alternate":[],"template":[["chainbreaker-multi-laser",1],["freedoms-hand",1],["las-impulsor-canis-rex",1]],"bare":0,"caps":[["chainbreaker-multi-laser",1],["freedoms-hand",1],["las-impulsor-canis-rex",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"cerastus-knight-acheron","name":"Cerastus Knight Acheron","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Character","Titanic","Towering","Imperium","Cerastus","Knight Acheron","Cerastus Knight Acheron"],"factionKeywords":["Imperial Knights"],"owned":["Vehicle","Walker","Character","Titanic","Towering","Imperium","Cerastus","Knight Acheron","Cerastus Knight Acheron","Imperial Knights"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,380,1,1],[1,null,395,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","searing-flames-imperial-knights","acherons-duty-imperial-knights","damaged","damaged-objective-control","code-chivalric-imperial-knights","super-heavy-walker-imperial-knights"],"profiles":[{"name":"Cerastus Knight Acheron","stats":{"M":"12\"","T":"11","SV":"3+","W":"28","LD":"6+","OC":"10","INV":"-"},"notes":"Invulnerable save 5+ against ranged attacks"}],"base":"170 x 109mm","weapons":[{"id":"acheron-flame-cannon","name":"Acheron flame cannon","type":"ranged","profiles":[{"name":"Acheron flame cannon","range":"18\"","a":"2D6","skill":"N/A","s":"8","ap":"-1","d":"2","abilities":["Ignores Cover","Torrent"]}]},{"id":"reaper-chainfist","name":"Reaper chainfist","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"12","skill":"3+","s":"9","ap":"-3","d":"2","abilities":[]},{"name":"Strike","range":"Melee","a":"4","skill":"3+","s":"14","ap":"-4","d":"6","abilities":[]}]},{"id":"twin-heavy-bolter","name":"Twin heavy bolter","type":"ranged","profiles":[{"name":"Twin heavy bolter","range":"36\"","a":"3","skill":"3+","s":"5","ap":"-1","d":"2","abilities":["Sustained Hits 1","Twin-linked"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6+2","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"searing-flames-imperial-knights","name":"Searing Flames","label":"Searing Flames","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"acherons-duty-imperial-knights","name":"Acheron\u2019s Duty","label":"Acheron\u2019s Duty","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-10 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"code-chivalric-imperial-knights","name":"Code Chivalric","label":"Code Chivalric","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker-imperial-knights","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Cerastus Knight Acheron","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"acheron-flame-cannon":"Acheron flame cannon","reaper-chainfist":"Reaper chainfist","twin-heavy-bolter":"Twin heavy bolter"},"loadout":{"rows":[{"name":"Cerastus Knight Acheron","label":"Cerastus Knight Acheron","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["acheron-flame-cannon",1],["reaper-chainfist",1],["twin-heavy-bolter",1]]]}],"alternate":[],"template":[["acheron-flame-cannon",1],["reaper-chainfist",1],["twin-heavy-bolter",1]],"bare":0,"caps":[["acheron-flame-cannon",1],["reaper-chainfist",1],["twin-heavy-bolter",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"cerastus-knight-atrapos","name":"Cerastus Knight Atrapos","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Character","Titanic","Towering","Imperium","Cerastus","Knight Atrapos","Cerastus Knight Atrapos"],"factionKeywords":["Imperial Knights"],"owned":["Vehicle","Walker","Character","Titanic","Towering","Imperium","Cerastus","Knight Atrapos","Cerastus Knight Atrapos","Imperial Knights"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,420,1,1],[1,null,440,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["atrapos-duty-imperial-knights","macro-extinction-protocols-imperial-knights","deadly-demise","damaged","damaged-objective-control","code-chivalric-imperial-knights","super-heavy-walker-imperial-knights"],"profiles":[{"name":"Cerastus Knight Atrapos","stats":{"M":"12\"","T":"11","SV":"3+","W":"28","LD":"6+","OC":"10","INV":"5+"},"notes":""}],"base":"170 x 109mm","weapons":[{"id":"atrapos-lascutter","name":"Atrapos lascutter","type":"ranged","profiles":[{"name":"Low intensity","range":"36\"","a":"2D6","skill":"3+","s":"7","ap":"-1","d":"2","abilities":["Sustained Hits 1"]},{"name":"High intensity","range":"24\"","a":"D6","skill":"3+","s":"14","ap":"-3","d":"4","abilities":["Sustained Hits 1"]},{"name":"Low intensity","range":"Melee","a":"12","skill":"3+","s":"7","ap":"-1","d":"2","abilities":["Sustained Hits 1"]},{"name":"High intensity","range":"Melee","a":"6","skill":"3+","s":"14","ap":"-3","d":"4","abilities":["Sustained Hits 1"]}]},{"id":"graviton-singularity-cannon","name":"Graviton singularity cannon","type":"ranged","profiles":[{"name":"Contained","range":"24\"","a":"D3","skill":"3+","s":"16","ap":"-4","d":"D6+1","abilities":["Blast"]},{"name":"Singularity","range":"24\"","a":"D3","skill":"3+","s":"16","ap":"-4","d":"D6+1","abilities":["Blast","Devastating Wounds","Hazardous"]}]}],"abilities":[{"id":"atrapos-duty-imperial-knights","name":"Atrapos\u2019 Duty (Bondsman)","label":"Atrapos\u2019 Duty (Bondsman)","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"macro-extinction-protocols-imperial-knights","name":"Macro-extinction Protocols","label":"Macro-extinction Protocols","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6+2","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-10 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"code-chivalric-imperial-knights","name":"Code Chivalric","label":"Code Chivalric","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker-imperial-knights","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Cerastus Knight Atrapos","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"atrapos-lascutter":"Atrapos lascutter","graviton-singularity-cannon":"Graviton singularity cannon"},"loadout":{"rows":[{"name":"Cerastus Knight Atrapos","label":"Cerastus Knight Atrapos","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["atrapos-lascutter",1],["graviton-singularity-cannon",1]]]}],"alternate":[],"template":[["atrapos-lascutter",1],["graviton-singularity-cannon",1]],"bare":0,"caps":[["atrapos-lascutter",1],["graviton-singularity-cannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"cerastus-knight-castigator","name":"Cerastus Knight Castigator","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Character","Titanic","Towering","Imperium","Cerastus","Knight Castigator","Cerastus Knight Castigator"],"factionKeywords":["Imperial Knights"],"owned":["Vehicle","Walker","Character","Titanic","Towering","Imperium","Cerastus","Knight Castigator","Cerastus Knight Castigator","Imperial Knights"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,380,1,1],[1,null,395,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["storm-of-bolts-imperial-knights","deadly-demise","castigators-duty-imperial-knights","damaged","damaged-objective-control","code-chivalric-imperial-knights","super-heavy-walker-imperial-knights"],"profiles":[{"name":"Cerastus Knight Castigator","stats":{"M":"12\"","T":"11","SV":"3+","W":"28","LD":"6+","OC":"10","INV":"-"},"notes":"Invulnerable save 5+ against ranged attacks"}],"base":"170 x 109mm","weapons":[{"id":"castigator-bolt-cannon","name":"Castigator bolt cannon","type":"ranged","profiles":[{"name":"Castigator bolt cannon","range":"36\"","a":"18","skill":"3+","s":"6","ap":"-2","d":"2","abilities":["Twin-linked"]}]},{"id":"tempest-warblade","name":"Tempest warblade","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"12","skill":"3+","s":"9","ap":"-3","d":"2","abilities":[]},{"name":"Strike","range":"Melee","a":"4","skill":"3+","s":"14","ap":"-4","d":"6","abilities":[]}]}],"abilities":[{"id":"storm-of-bolts-imperial-knights","name":"Storm of Bolts","label":"Storm of Bolts","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6+2","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"castigators-duty-imperial-knights","name":"Castigator\u2019s Duty","label":"Castigator\u2019s Duty","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-10 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"code-chivalric-imperial-knights","name":"Code Chivalric","label":"Code Chivalric","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker-imperial-knights","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Cerastus Knight Castigator","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"castigator-bolt-cannon":"Castigator bolt cannon","tempest-warblade":"Tempest warblade"},"loadout":{"rows":[{"name":"Cerastus Knight Castigator","label":"Cerastus Knight Castigator","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["castigator-bolt-cannon",1],["tempest-warblade",1]]]}],"alternate":[],"template":[["castigator-bolt-cannon",1],["tempest-warblade",1]],"bare":0,"caps":[["castigator-bolt-cannon",1],["tempest-warblade",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"cerastus-knight-lancer","name":"Cerastus Knight Lancer","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Character","Titanic","Towering","Imperium","Cerastus","Knight Lancer","Cerastus Knight Lancer"],"factionKeywords":["Imperial Knights"],"owned":["Vehicle","Walker","Character","Titanic","Towering","Imperium","Cerastus","Knight Lancer","Cerastus Knight Lancer","Imperial Knights"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,415,1,1],[1,null,435,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["shock-charge-imperial-knights","deadly-demise","damaged","lancers-duty-imperial-knights","damaged-objective-control","code-chivalric-imperial-knights","super-heavy-walker-imperial-knights"],"profiles":[{"name":"Cerastus Knight Lancer","stats":{"M":"14\"","T":"11","SV":"3+","W":"28","LD":"6+","OC":"10","INV":"4+"},"notes":""}],"base":"170 x 109mm","weapons":[{"id":"cerastus-shock-lance","name":"Cerastus shock lance","type":"ranged","profiles":[{"name":"Cerastus shock lance","range":"12\"","a":"6","skill":"3+","s":"6","ap":"0","d":"2","abilities":["Assault","Sustained Hits 2"]},{"name":"Sweep","range":"Melee","a":"10","skill":"2+","s":"10","ap":"-2","d":"3","abilities":[]},{"name":"Strike","range":"Melee","a":"5","skill":"2+","s":"20","ap":"-3","d":"8","abilities":["Lance"]}]}],"abilities":[{"id":"shock-charge-imperial-knights","name":"Shock Charge","label":"Shock Charge","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6+2","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-10 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"lancers-duty-imperial-knights","name":"Lancer\u2019s Duty","label":"Lancer\u2019s Duty","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"code-chivalric-imperial-knights","name":"Code Chivalric","label":"Code Chivalric","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker-imperial-knights","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Cerastus Knight Lancer","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"cerastus-shock-lance":"Cerastus shock lance"},"loadout":{"rows":[{"name":"Cerastus Knight Lancer","label":"Cerastus Knight Lancer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["cerastus-shock-lance",1]]]}],"alternate":[],"template":[["cerastus-shock-lance",1]],"bare":0,"caps":[["cerastus-shock-lance",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"knight-castellan","name":"Knight Castellan","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Titanic","Towering","Dominus","Character","Imperium","Knight Castellan"],"factionKeywords":["Imperial Knights"],"owned":["Vehicle","Walker","Titanic","Towering","Dominus","Character","Imperium","Knight Castellan","Imperial Knights"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,425,1,1],[1,null,450,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["titan-hunter-imperial-knights","deadly-demise","damaged","ion-aegis-imperial-knights","damaged-objective-control","code-chivalric-imperial-knights","super-heavy-walker-imperial-knights"],"profiles":[{"name":"Knight Castellan","stats":{"M":"8\"","T":"12","SV":"3+","W":"28","LD":"6+","OC":"10","INV":"-"},"notes":"Invulnerable save 5+ against ranged attacks"}],"base":"170 x 109mm","weapons":[{"id":"plasma-decimator","name":"Plasma decimator","type":"ranged","profiles":[{"name":"Standard","range":"48\"","a":"D6+3","skill":"3+","s":"8","ap":"-3","d":"2","abilities":["Blast"]},{"name":"Supercharge","range":"48\"","a":"D6+3","skill":"3+","s":"9","ap":"-4","d":"3","abilities":["Blast","Hazardous"]}]},{"id":"shieldbreaker-missile-launcher","name":"Shieldbreaker missile launcher","type":"ranged","profiles":[{"name":"Shieldbreaker missile launcher","range":"72\"","a":"1","skill":"3+","s":"12","ap":"-6","d":"D6+1","abilities":["Anti-Titanic 4+","Devastating Wounds"]}]},{"id":"titanic-feet-knight-castellan","name":"Titanic feet","type":"melee","profiles":[{"name":"Titanic feet","range":"Melee","a":"4","skill":"4+","s":"8","ap":"-1","d":"2","abilities":[]}]},{"id":"twin-meltagun","name":"Twin meltagun","type":"ranged","profiles":[{"name":"Twin meltagun","range":"12\"","a":"1","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2","Twin-linked"]}]},{"id":"twin-siegebreaker-cannon","name":"Twin siegebreaker cannon","type":"ranged","profiles":[{"name":"Twin siegebreaker cannon","range":"36\"","a":"D6","skill":"3+","s":"6","ap":"0","d":"1","abilities":["Blast","Twin-linked"]}]},{"id":"volcano-lance","name":"Volcano lance","type":"ranged","profiles":[{"name":"Volcano lance","range":"72\"","a":"D3","skill":"3+","s":"18","ap":"-5","d":"D6+8","abilities":["Blast"]}]}],"abilities":[{"id":"titan-hunter-imperial-knights","name":"Titan Hunter","label":"Titan Hunter","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6+2","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-10 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"ion-aegis-imperial-knights","name":"Ion Aegis (Aura)","label":"Ion Aegis (Aura)","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"code-chivalric-imperial-knights","name":"Code Chivalric","label":"Code Chivalric","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker-imperial-knights","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Knight Castellan","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"plasma-decimator":"Plasma decimator","shieldbreaker-missile-launcher":"Shieldbreaker missile launcher","titanic-feet-knight-castellan":"Titanic feet","twin-meltagun":"Twin meltagun","twin-siegebreaker-cannon":"Twin siegebreaker cannon","volcano-lance":"Volcano lance"},"loadout":{"rows":[{"name":"Knight Castellan","label":"Knight Castellan","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["plasma-decimator",1],["shieldbreaker-missile-launcher",1],["titanic-feet-knight-castellan",1],["twin-meltagun",2],["twin-siegebreaker-cannon",2],["volcano-lance",1]],[["plasma-decimator",1],["shieldbreaker-missile-launcher",2],["titanic-feet-knight-castellan",1],["twin-meltagun",2],["twin-siegebreaker-cannon",1],["volcano-lance",1]]]}],"alternate":[],"template":[["plasma-decimator",1],["shieldbreaker-missile-launcher",2],["titanic-feet-knight-castellan",1],["twin-meltagun",2],["twin-siegebreaker-cannon",1],["volcano-lance",1]],"bare":0,"caps":[["plasma-decimator",1],["titanic-feet-knight-castellan",1],["volcano-lance",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"knight-crusader","name":"Knight Crusader","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Titanic","Towering","Questoris","Character","Imperium","Knight Crusader"],"factionKeywords":["Imperial Knights"],"owned":["Vehicle","Walker","Titanic","Towering","Questoris","Character","Imperium","Knight Crusader","Imperial Knights"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,395,1,1],[1,null,415,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[["rapid-fire-battle-cannon",15]],"abilityIds":["punishing-salvoes-imperial-knights","deadly-demise","crusaders-duty-imperial-knights","damaged","damaged-objective-control","code-chivalric-imperial-knights","super-heavy-walker-imperial-knights"],"profiles":[{"name":"Knight Crusader","stats":{"M":"10\"","T":"11","SV":"3+","W":"26","LD":"6+","OC":"10","INV":"-"},"notes":"Invulnerable save 5+ against ranged attacks"}],"base":"170 x 109mm","weapons":[{"id":"avenger-gatling-cannon","name":"Avenger gatling cannon","type":"ranged","profiles":[{"name":"Avenger gatling cannon","range":"36\"","a":"18","skill":"3+","s":"6","ap":"-2","d":"2","abilities":[]}]},{"id":"heavy-flamer","name":"Heavy flamer","type":"ranged","profiles":[{"name":"Heavy flamer","range":"12\"","a":"D6","skill":"N/A","s":"5","ap":"-1","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"ironstorm-missile-pod","name":"Ironstorm missile pod","type":"ranged","profiles":[{"name":"Ironstorm missile pod","range":"48\"","a":"D6+1","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Blast","Indirect Fire"]}]},{"id":"meltagun","name":"Meltagun","type":"ranged","profiles":[{"name":"Meltagun","range":"12\"","a":"1","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2"]}]},{"id":"questoris-heavy-stubber","name":"Questoris heavy stubber","type":"ranged","profiles":[{"name":"Questoris heavy stubber","range":"36\"","a":"3","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Rapid Fire 3"]}]},{"id":"rapid-fire-battle-cannon","name":"Rapid-fire battle cannon","type":"ranged","profiles":[{"name":"Rapid-fire battle cannon","range":"72\"","a":"D6+3","skill":"3+","s":"10","ap":"-1","d":"3","abilities":["Blast","Rapid Fire D6+3"]}]},{"id":"stormspear-rocket-pod","name":"Stormspear rocket pod","type":"ranged","profiles":[{"name":"Stormspear rocket pod","range":"48\"","a":"3","skill":"3+","s":"8","ap":"-2","d":"D6","abilities":[]}]},{"id":"thermal-cannon","name":"Thermal cannon","type":"ranged","profiles":[{"name":"Thermal cannon","range":"24\"","a":"2D3","skill":"3+","s":"12","ap":"-4","d":"D6","abilities":["Blast","Melta 6"]}]},{"id":"titanic-feet-knight-crusader","name":"Titanic feet","type":"melee","profiles":[{"name":"Titanic feet","range":"Melee","a":"4","skill":"4+","s":"8","ap":"-1","d":"2","abilities":[]}]},{"id":"twin-icarus-autocannon","name":"Twin Icarus autocannon","type":"ranged","profiles":[{"name":"Twin Icarus autocannon","range":"48\"","a":"3","skill":"3+","s":"7","ap":"-1","d":"2","abilities":["Anti-Fly 2+","Twin-linked"]}]}],"abilities":[{"id":"punishing-salvoes-imperial-knights","name":"Punishing Salvoes","label":"Punishing Salvoes","kind":"unit","wargear":null,"phases":["movement","shooting","fight"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"crusaders-duty-imperial-knights","name":"Crusader\u2019s Duty","label":"Crusader\u2019s Duty","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-9 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"code-chivalric-imperial-knights","name":"Code Chivalric","label":"Code Chivalric","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker-imperial-knights","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Knight Crusader","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"avenger-gatling-cannon":"Avenger gatling cannon","heavy-flamer":"Heavy flamer","ironstorm-missile-pod":"Ironstorm missile pod","meltagun":"Meltagun","questoris-heavy-stubber":"Questoris heavy stubber","rapid-fire-battle-cannon":"Rapid-fire battle cannon","stormspear-rocket-pod":"Stormspear rocket pod","thermal-cannon":"Thermal cannon","titanic-feet-knight-crusader":"Titanic feet","twin-icarus-autocannon":"Twin Icarus autocannon"},"loadout":{"rows":[{"name":"Knight Crusader","label":"Knight Crusader","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["ironstorm-missile-pod",1]],[["stormspear-rocket-pod",1]],[["twin-icarus-autocannon",1]]]},{"picks":1,"repeats":false,"choices":[[["avenger-gatling-cannon",1],["heavy-flamer",1],["titanic-feet-knight-crusader",1]]]},{"picks":1,"repeats":false,"choices":[[["meltagun",1],["questoris-heavy-stubber",1],["rapid-fire-battle-cannon",1]],[["meltagun",1],["thermal-cannon",1]],[["questoris-heavy-stubber",1],["thermal-cannon",1]],[["questoris-heavy-stubber",2],["rapid-fire-battle-cannon",1]]]}],"alternate":[],"template":[["avenger-gatling-cannon",1],["heavy-flamer",1],["meltagun",1],["thermal-cannon",1],["titanic-feet-knight-crusader",1]],"bare":0,"caps":[["avenger-gatling-cannon",1],["heavy-flamer",1],["ironstorm-missile-pod",1],["meltagun",1],["questoris-heavy-stubber",2],["rapid-fire-battle-cannon",1],["stormspear-rocket-pod",1],["thermal-cannon",1],["titanic-feet-knight-crusader",1],["twin-icarus-autocannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"knight-defender","name":"Knight Defender","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Titanic","Towering","Questoris","Character","Imperium","Knight Defender"],"factionKeywords":["Imperial Knights"],"owned":["Vehicle","Walker","Titanic","Towering","Questoris","Character","Imperium","Knight Defender","Imperial Knights"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,385,1,1],[1,null,405,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","selfless-protector-imperial-knights","damaged","defenders-duty-imperial-knights","damaged-objective-control","code-chivalric-imperial-knights","super-heavy-walker-imperial-knights"],"profiles":[{"name":"Knight Defender","stats":{"M":"10\"","T":"11","SV":"3+","W":"26","LD":"6+","OC":"10","INV":"-"},"notes":"Invulnerable save 4+ against ranged attacks"}],"base":"170 x 109mm","weapons":[{"id":"conversion-beam-obliterator","name":"Conversion beam obliterator","type":"ranged","profiles":[{"name":"Conversion beam obliterator","range":"36\"","a":"3","skill":"3+","s":"12","ap":"-2","d":"4","abilities":["Conversion","Sustained Hits D3"]}]},{"id":"phosphor-blaster","name":"Phosphor blaster","type":"ranged","profiles":[{"name":"Phosphor blaster","range":"24\"","a":"1","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Ignores Cover","Rapid Fire 1"]}]},{"id":"plasma-executor","name":"Plasma executor","type":"ranged","profiles":[{"name":"Standard","range":"36\"","a":"D6+3","skill":"3+","s":"8","ap":"-2","d":"2","abilities":["Blast"]},{"name":"Supercharge","range":"36\"","a":"D6+3","skill":"3+","s":"9","ap":"-3","d":"3","abilities":["Blast","Hazardous"]}]},{"id":"titanic-feet-knight-defender","name":"Titanic feet","type":"melee","profiles":[{"name":"Titanic feet","range":"Melee","a":"4","skill":"4+","s":"8","ap":"-1","d":"2","abilities":[]}]},{"id":"twin-incendine-combustor","name":"Twin incendine combustor","type":"ranged","profiles":[{"name":"Twin incendine combustor","range":"12\"","a":"D6","skill":"N/A","s":"6","ap":"-1","d":"1","abilities":["Ignores Cover","Torrent","Twin-linked"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"selfless-protector-imperial-knights","name":"Selfless Protector","label":"Selfless Protector","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-9 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"defenders-duty-imperial-knights","name":"Defender\u2019s Duty","label":"Defender\u2019s Duty","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"code-chivalric-imperial-knights","name":"Code Chivalric","label":"Code Chivalric","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker-imperial-knights","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Knight Defender","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"conversion-beam-obliterator":"Conversion beam obliterator","phosphor-blaster":"Phosphor blaster","plasma-executor":"Plasma executor","titanic-feet-knight-defender":"Titanic feet","twin-incendine-combustor":"Twin incendine combustor"},"loadout":{"rows":[{"name":"Knight Defender","label":"Knight Defender","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["conversion-beam-obliterator",1],["phosphor-blaster",1],["plasma-executor",1],["titanic-feet-knight-defender",1],["twin-incendine-combustor",1]]]}],"alternate":[],"template":[],"bare":0,"caps":[["conversion-beam-obliterator",1],["phosphor-blaster",1],["plasma-executor",1],["titanic-feet-knight-defender",1],["twin-incendine-combustor",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"knight-destrier","name":"Knight Destrier","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Titanic","Towering","Bellatus","Character","Imperium","Knight Destrier"],"factionKeywords":["Imperial Knights"],"owned":["Vehicle","Walker","Titanic","Towering","Bellatus","Character","Imperium","Knight Destrier","Imperial Knights"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,265,1,2],[1,null,280,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["ram-jets-imperial-knights","thundercharge-imperial-knights","saturation-fire-imperial-knights","deadly-demise","damaged","damaged-objective-control","code-chivalric-imperial-knights","super-heavy-walker-imperial-knights"],"profiles":[{"name":"Knight Destrier","stats":{"M":"12\"","T":"10","SV":"3+","W":"18","LD":"6+","OC":"8","INV":"-"},"notes":"Invulnerable save 5+ against ranged attacks"}],"base":"150 x 95mm","weapons":[{"id":"chastiser-gatling-cannon","name":"Chastiser gatling cannon","type":"ranged","profiles":[{"name":"Chastiser gatling cannon","range":"24\"","a":"12","skill":"3+","s":"6","ap":"-1","d":"2","abilities":["Assault"]}]},{"id":"frag-bombard","name":"Frag bombard","type":"ranged","profiles":[{"name":"Frag bombard","range":"24\"","a":"D6+3","skill":"3+","s":"7","ap":"-1","d":"2","abilities":["Rapid Fire D6+3","Blast","Assault"]}]},{"id":"questoris-heavy-stubber-knight-destrier","name":"Questoris heavy stubber","type":"ranged","profiles":[{"name":"Questoris heavy stubber","range":"36\"","a":"6","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Assault","Rapid Fire 3"]}]},{"id":"titanic-feet-knight-destrier","name":"Titanic feet","type":"melee","profiles":[{"name":"Titanic feet","range":"Melee","a":"4","skill":"4+","s":"8","ap":"-1","d":"2","abilities":[]}]},{"id":"bellatus-reaper-chainsword","name":"Bellatus reaper chainsword","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"10","skill":"3+","s":"8","ap":"-2","d":"2","abilities":[]},{"name":"Strike","range":"Melee","a":"5","skill":"3+","s":"12","ap":"-3","d":"D3+3","abilities":[]}]},{"id":"thundershock-spear","name":"Thundershock spear","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"8","skill":"3+","s":"6","ap":"-3","d":"2","abilities":["Lance"]},{"name":"Strike","range":"Melee","a":"4","skill":"3+","s":"12","ap":"-3","d":"D3+3","abilities":["Lance"]}]}],"abilities":[{"id":"ram-jets-imperial-knights","name":"Ram Jets","label":"Ram Jets","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"thundercharge-imperial-knights","name":"Thundercharge","label":"Thundercharge","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"saturation-fire-imperial-knights","name":"Saturation Fire","label":"Saturation Fire","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-6 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -4 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"code-chivalric-imperial-knights","name":"Code Chivalric","label":"Code Chivalric","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker-imperial-knights","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Knight Destrier","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"chastiser-gatling-cannon":"Chastiser gatling cannon","frag-bombard":"Frag bombard","questoris-heavy-stubber-knight-destrier":"Questoris heavy stubber","titanic-feet-knight-destrier":"Titanic feet","bellatus-reaper-chainsword":"Bellatus reaper chainsword","thundershock-spear":"Thundershock spear"},"loadout":{"rows":[{"name":"Knight Destrier","label":"Knight Destrier","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bellatus-reaper-chainsword",1],["chastiser-gatling-cannon",1]],[["bellatus-reaper-chainsword",1],["frag-bombard",1]],[["bellatus-reaper-chainsword",1],["thundershock-spear",1]],[["chastiser-gatling-cannon",1],["frag-bombard",1]],[["chastiser-gatling-cannon",1],["thundershock-spear",1]],[["frag-bombard",1],["thundershock-spear",1]]]},{"picks":1,"repeats":false,"choices":[[["questoris-heavy-stubber-knight-destrier",1],["titanic-feet-knight-destrier",1]]]}],"alternate":[],"template":[["chastiser-gatling-cannon",1],["frag-bombard",1],["questoris-heavy-stubber-knight-destrier",1],["titanic-feet-knight-destrier",1]],"bare":0,"caps":[["bellatus-reaper-chainsword",2],["chastiser-gatling-cannon",1],["frag-bombard",1],["questoris-heavy-stubber-knight-destrier",1],["thundershock-spear",2],["titanic-feet-knight-destrier",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[3],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"knight-errant","name":"Knight Errant","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Titanic","Towering","Questoris","Character","Imperium","Knight Errant"],"factionKeywords":["Imperial Knights"],"owned":["Vehicle","Walker","Titanic","Towering","Questoris","Character","Imperium","Knight Errant","Imperial Knights"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,355,1,2],[1,null,370,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["aggressive-assault-imperial-knights","deadly-demise","damaged","errants-duty-imperial-knights","damaged-objective-control","code-chivalric-imperial-knights","super-heavy-walker-imperial-knights"],"profiles":[{"name":"Knight Errant","stats":{"M":"10\"","T":"11","SV":"3+","W":"26","LD":"6+","OC":"10","INV":"-"},"notes":"Invulnerable save 5+ against ranged attacks"}],"base":"170 x 109mm","weapons":[{"id":"ironstorm-missile-pod","name":"Ironstorm missile pod","type":"ranged","profiles":[{"name":"Ironstorm missile pod","range":"48\"","a":"D6+1","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Blast","Indirect Fire"]}]},{"id":"meltagun","name":"Meltagun","type":"ranged","profiles":[{"name":"Meltagun","range":"12\"","a":"1","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2"]}]},{"id":"questoris-heavy-stubber","name":"Questoris heavy stubber","type":"ranged","profiles":[{"name":"Questoris heavy stubber","range":"36\"","a":"3","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Rapid Fire 3"]}]},{"id":"reaper-chainsword","name":"Reaper chainsword","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"12","skill":"3+","s":"9","ap":"-3","d":"2","abilities":[]},{"name":"Strike","range":"Melee","a":"4","skill":"3+","s":"14","ap":"-4","d":"6","abilities":[]}]},{"id":"stormspear-rocket-pod","name":"Stormspear rocket pod","type":"ranged","profiles":[{"name":"Stormspear rocket pod","range":"48\"","a":"3","skill":"3+","s":"8","ap":"-2","d":"D6","abilities":[]}]},{"id":"thermal-cannon","name":"Thermal cannon","type":"ranged","profiles":[{"name":"Thermal cannon","range":"24\"","a":"2D3","skill":"3+","s":"12","ap":"-4","d":"D6","abilities":["Blast","Melta 6"]}]},{"id":"thunderstrike-gauntlet","name":"Thunderstrike gauntlet","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"8","skill":"3+","s":"10","ap":"-2","d":"3","abilities":[]},{"name":"Strike","range":"Melee","a":"4","skill":"3+","s":"20","ap":"-3","d":"8","abilities":[]}]},{"id":"twin-icarus-autocannon","name":"Twin Icarus autocannon","type":"ranged","profiles":[{"name":"Twin Icarus autocannon","range":"48\"","a":"3","skill":"3+","s":"7","ap":"-1","d":"2","abilities":["Anti-Fly 2+","Twin-linked"]}]}],"abilities":[{"id":"aggressive-assault-imperial-knights","name":"Aggressive Assault","label":"Aggressive Assault","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-9 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"errants-duty-imperial-knights","name":"Errant\u2019s Duty","label":"Errant\u2019s Duty","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"code-chivalric-imperial-knights","name":"Code Chivalric","label":"Code Chivalric","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker-imperial-knights","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Knight Errant","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"ironstorm-missile-pod":"Ironstorm missile pod","meltagun":"Meltagun","questoris-heavy-stubber":"Questoris heavy stubber","reaper-chainsword":"Reaper chainsword","stormspear-rocket-pod":"Stormspear rocket pod","thermal-cannon":"Thermal cannon","thunderstrike-gauntlet":"Thunderstrike gauntlet","twin-icarus-autocannon":"Twin Icarus autocannon"},"loadout":{"rows":[{"name":"Knight Errant","label":"Knight Errant","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["ironstorm-missile-pod",1]],[["stormspear-rocket-pod",1]],[["twin-icarus-autocannon",1]]]},{"picks":1,"repeats":false,"choices":[[["meltagun",1]],[["questoris-heavy-stubber",1]]]},{"picks":1,"repeats":false,"choices":[[["reaper-chainsword",1]],[["thunderstrike-gauntlet",1]]]},{"picks":1,"repeats":false,"choices":[[["thermal-cannon",1]]]}],"alternate":[],"template":[["meltagun",1],["reaper-chainsword",1],["thermal-cannon",1]],"bare":0,"caps":[["ironstorm-missile-pod",1],["meltagun",1],["questoris-heavy-stubber",1],["reaper-chainsword",1],["stormspear-rocket-pod",1],["thermal-cannon",1],["thunderstrike-gauntlet",1],["twin-icarus-autocannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"knight-gallant","name":"Knight Gallant","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Titanic","Towering","Questoris","Character","Imperium","Knight Gallant"],"factionKeywords":["Imperial Knights"],"owned":["Vehicle","Walker","Titanic","Towering","Questoris","Character","Imperium","Knight Gallant","Imperial Knights"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,355,1,2],[1,null,370,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["martial-pride-imperial-knights","deadly-demise","damaged","gallants-duty-imperial-knights","damaged-objective-control","code-chivalric-imperial-knights","super-heavy-walker-imperial-knights"],"profiles":[{"name":"Knight Gallant","stats":{"M":"12\"","T":"11","SV":"3+","W":"26","LD":"6+","OC":"10","INV":"-"},"notes":"Invulnerable save 5+ against ranged attacks"}],"base":"170 x 109mm","weapons":[{"id":"ironstorm-missile-pod","name":"Ironstorm missile pod","type":"ranged","profiles":[{"name":"Ironstorm missile pod","range":"48\"","a":"D6+1","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Blast","Indirect Fire"]}]},{"id":"meltagun","name":"Meltagun","type":"ranged","profiles":[{"name":"Meltagun","range":"12\"","a":"1","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2"]}]},{"id":"questoris-heavy-stubber","name":"Questoris heavy stubber","type":"ranged","profiles":[{"name":"Questoris heavy stubber","range":"36\"","a":"3","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Rapid Fire 3"]}]},{"id":"reaper-chainsword-knight-gallant","name":"Reaper chainsword","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"18","skill":"2+","s":"9","ap":"-3","d":"2","abilities":["Lethal Hits"]},{"name":"Strike","range":"Melee","a":"6","skill":"2+","s":"14","ap":"-4","d":"6","abilities":["Devastating Wounds"]}]},{"id":"stormspear-rocket-pod","name":"Stormspear rocket pod","type":"ranged","profiles":[{"name":"Stormspear rocket pod","range":"48\"","a":"3","skill":"3+","s":"8","ap":"-2","d":"D6","abilities":[]}]},{"id":"thunderstrike-gauntlet-knight-gallant","name":"Thunderstrike gauntlet","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"12","skill":"2+","s":"10","ap":"-2","d":"3","abilities":["Lethal Hits"]},{"name":"Strike","range":"Melee","a":"6","skill":"2+","s":"20","ap":"-3","d":"8","abilities":["Devastating Wounds"]}]},{"id":"twin-icarus-autocannon","name":"Twin Icarus autocannon","type":"ranged","profiles":[{"name":"Twin Icarus autocannon","range":"48\"","a":"3","skill":"3+","s":"7","ap":"-1","d":"2","abilities":["Anti-Fly 2+","Twin-linked"]}]}],"abilities":[{"id":"martial-pride-imperial-knights","name":"Martial Pride","label":"Martial Pride","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-9 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"gallants-duty-imperial-knights","name":"Gallant\u2019s Duty","label":"Gallant\u2019s Duty","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"code-chivalric-imperial-knights","name":"Code Chivalric","label":"Code Chivalric","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker-imperial-knights","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Knight Gallant","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"ironstorm-missile-pod":"Ironstorm missile pod","meltagun":"Meltagun","questoris-heavy-stubber":"Questoris heavy stubber","reaper-chainsword-knight-gallant":"Reaper chainsword","stormspear-rocket-pod":"Stormspear rocket pod","thunderstrike-gauntlet-knight-gallant":"Thunderstrike gauntlet","twin-icarus-autocannon":"Twin Icarus autocannon"},"loadout":{"rows":[{"name":"Knight Gallant","label":"Knight Gallant","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["ironstorm-missile-pod",1]],[["stormspear-rocket-pod",1]],[["twin-icarus-autocannon",1]]]},{"picks":1,"repeats":false,"choices":[[["meltagun",1]],[["questoris-heavy-stubber",1]]]},{"picks":1,"repeats":false,"choices":[[["reaper-chainsword-knight-gallant",1],["thunderstrike-gauntlet-knight-gallant",1]]]}],"alternate":[],"template":[["meltagun",1],["reaper-chainsword-knight-gallant",1],["thunderstrike-gauntlet-knight-gallant",1]],"bare":0,"caps":[["ironstorm-missile-pod",1],["meltagun",1],["questoris-heavy-stubber",1],["reaper-chainsword-knight-gallant",1],["stormspear-rocket-pod",1],["thunderstrike-gauntlet-knight-gallant",1],["twin-icarus-autocannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"knight-paladin","name":"Knight Paladin","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Titanic","Towering","Questoris","Character","Imperium","Knight Paladin"],"factionKeywords":["Imperial Knights"],"owned":["Vehicle","Walker","Titanic","Towering","Questoris","Character","Imperium","Knight Paladin","Imperial Knights"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,375,1,2],[1,null,390,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["seasoned-noble-imperial-knights","deadly-demise","damaged","paladins-duty-imperial-knights","damaged-objective-control","code-chivalric-imperial-knights","super-heavy-walker-imperial-knights"],"profiles":[{"name":"Knight Paladin","stats":{"M":"10\"","T":"11","SV":"3+","W":"26","LD":"6+","OC":"10","INV":"-"},"notes":"Invulnerable save 5+ against ranged attacks"}],"base":"170 x 109mm","weapons":[{"id":"ironstorm-missile-pod","name":"Ironstorm missile pod","type":"ranged","profiles":[{"name":"Ironstorm missile pod","range":"48\"","a":"D6+1","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Blast","Indirect Fire"]}]},{"id":"meltagun","name":"Meltagun","type":"ranged","profiles":[{"name":"Meltagun","range":"12\"","a":"1","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2"]}]},{"id":"questoris-heavy-stubber","name":"Questoris heavy stubber","type":"ranged","profiles":[{"name":"Questoris heavy stubber","range":"36\"","a":"3","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Rapid Fire 3"]}]},{"id":"rapid-fire-battle-cannon","name":"Rapid-fire battle cannon","type":"ranged","profiles":[{"name":"Rapid-fire battle cannon","range":"72\"","a":"D6+3","skill":"3+","s":"10","ap":"-1","d":"3","abilities":["Blast","Rapid Fire D6+3"]}]},{"id":"reaper-chainsword","name":"Reaper chainsword","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"12","skill":"3+","s":"9","ap":"-3","d":"2","abilities":[]},{"name":"Strike","range":"Melee","a":"4","skill":"3+","s":"14","ap":"-4","d":"6","abilities":[]}]},{"id":"stormspear-rocket-pod","name":"Stormspear rocket pod","type":"ranged","profiles":[{"name":"Stormspear rocket pod","range":"48\"","a":"3","skill":"3+","s":"8","ap":"-2","d":"D6","abilities":[]}]},{"id":"thunderstrike-gauntlet","name":"Thunderstrike gauntlet","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"8","skill":"3+","s":"10","ap":"-2","d":"3","abilities":[]},{"name":"Strike","range":"Melee","a":"4","skill":"3+","s":"20","ap":"-3","d":"8","abilities":[]}]},{"id":"twin-icarus-autocannon","name":"Twin Icarus autocannon","type":"ranged","profiles":[{"name":"Twin Icarus autocannon","range":"48\"","a":"3","skill":"3+","s":"7","ap":"-1","d":"2","abilities":["Anti-Fly 2+","Twin-linked"]}]}],"abilities":[{"id":"seasoned-noble-imperial-knights","name":"Seasoned Noble","label":"Seasoned Noble","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-9 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"paladins-duty-imperial-knights","name":"Paladin\u2019s Duty","label":"Paladin\u2019s Duty","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"code-chivalric-imperial-knights","name":"Code Chivalric","label":"Code Chivalric","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker-imperial-knights","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Knight Paladin","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"ironstorm-missile-pod":"Ironstorm missile pod","meltagun":"Meltagun","questoris-heavy-stubber":"Questoris heavy stubber","rapid-fire-battle-cannon":"Rapid-fire battle cannon","reaper-chainsword":"Reaper chainsword","stormspear-rocket-pod":"Stormspear rocket pod","thunderstrike-gauntlet":"Thunderstrike gauntlet","twin-icarus-autocannon":"Twin Icarus autocannon"},"loadout":{"rows":[{"name":"Knight Paladin","label":"Knight Paladin","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["ironstorm-missile-pod",1]],[["stormspear-rocket-pod",1]],[["twin-icarus-autocannon",1]]]},{"picks":1,"repeats":false,"choices":[[["meltagun",1],["questoris-heavy-stubber",1]],[["questoris-heavy-stubber",2]]]},{"picks":1,"repeats":false,"choices":[[["rapid-fire-battle-cannon",1]]]},{"picks":1,"repeats":false,"choices":[[["reaper-chainsword",1]],[["thunderstrike-gauntlet",1]]]}],"alternate":[],"template":[["meltagun",1],["questoris-heavy-stubber",1],["rapid-fire-battle-cannon",1],["reaper-chainsword",1]],"bare":0,"caps":[["ironstorm-missile-pod",1],["meltagun",1],["questoris-heavy-stubber",2],["rapid-fire-battle-cannon",1],["reaper-chainsword",1],["stormspear-rocket-pod",1],["thunderstrike-gauntlet",1],["twin-icarus-autocannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"knight-preceptor","name":"Knight Preceptor","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Titanic","Towering","Questoris","Character","Imperium","Knight Preceptor"],"factionKeywords":["Imperial Knights"],"owned":["Vehicle","Walker","Titanic","Towering","Questoris","Character","Imperium","Knight Preceptor","Imperial Knights"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,365,1,2],[1,null,380,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["exemplar-of-the-code-imperial-knights","mentor-imperial-knights","deadly-demise","damaged","damaged-objective-control","code-chivalric-imperial-knights","super-heavy-walker-imperial-knights"],"profiles":[{"name":"Knight Preceptor","stats":{"M":"10\"","T":"11","SV":"3+","W":"26","LD":"6+","OC":"10","INV":"-"},"notes":"Invulnerable save 5+ against ranged attacks"}],"base":"170 x 109mm","weapons":[{"id":"ironstorm-missile-pod","name":"Ironstorm missile pod","type":"ranged","profiles":[{"name":"Ironstorm missile pod","range":"48\"","a":"D6+1","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Blast","Indirect Fire"]}]},{"id":"las-impulsor","name":"Las-impulsor","type":"ranged","profiles":[{"name":"Low intensity","range":"36\"","a":"2D6","skill":"3+","s":"7","ap":"-1","d":"2","abilities":["Blast"]},{"name":"High intensity","range":"24\"","a":"D6","skill":"3+","s":"14","ap":"-3","d":"4","abilities":["Blast"]}]},{"id":"meltagun","name":"Meltagun","type":"ranged","profiles":[{"name":"Meltagun","range":"12\"","a":"1","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2"]}]},{"id":"questoris-heavy-stubber","name":"Questoris heavy stubber","type":"ranged","profiles":[{"name":"Questoris heavy stubber","range":"36\"","a":"3","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Rapid Fire 3"]}]},{"id":"questoris-multi-laser","name":"Questoris multi-laser","type":"ranged","profiles":[{"name":"Questoris multi-laser","range":"36\"","a":"4","skill":"3+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"reaper-chainsword","name":"Reaper chainsword","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"12","skill":"3+","s":"9","ap":"-3","d":"2","abilities":[]},{"name":"Strike","range":"Melee","a":"4","skill":"3+","s":"14","ap":"-4","d":"6","abilities":[]}]},{"id":"stormspear-rocket-pod","name":"Stormspear rocket pod","type":"ranged","profiles":[{"name":"Stormspear rocket pod","range":"48\"","a":"3","skill":"3+","s":"8","ap":"-2","d":"D6","abilities":[]}]},{"id":"thunderstrike-gauntlet","name":"Thunderstrike gauntlet","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"8","skill":"3+","s":"10","ap":"-2","d":"3","abilities":[]},{"name":"Strike","range":"Melee","a":"4","skill":"3+","s":"20","ap":"-3","d":"8","abilities":[]}]},{"id":"twin-icarus-autocannon","name":"Twin Icarus autocannon","type":"ranged","profiles":[{"name":"Twin Icarus autocannon","range":"48\"","a":"3","skill":"3+","s":"7","ap":"-1","d":"2","abilities":["Anti-Fly 2+","Twin-linked"]}]}],"abilities":[{"id":"exemplar-of-the-code-imperial-knights","name":"Exemplar of the Code","label":"Exemplar of the Code","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"mentor-imperial-knights","name":"Mentor (Bondsman)","label":"Mentor (Bondsman)","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-9 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"code-chivalric-imperial-knights","name":"Code Chivalric","label":"Code Chivalric","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker-imperial-knights","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Knight Preceptor","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"ironstorm-missile-pod":"Ironstorm missile pod","las-impulsor":"Las-impulsor","meltagun":"Meltagun","questoris-heavy-stubber":"Questoris heavy stubber","questoris-multi-laser":"Questoris multi-laser","reaper-chainsword":"Reaper chainsword","stormspear-rocket-pod":"Stormspear rocket pod","thunderstrike-gauntlet":"Thunderstrike gauntlet","twin-icarus-autocannon":"Twin Icarus autocannon"},"loadout":{"rows":[{"name":"Knight Preceptor","label":"Knight Preceptor","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["ironstorm-missile-pod",1]],[["stormspear-rocket-pod",1]],[["twin-icarus-autocannon",1]]]},{"picks":1,"repeats":false,"choices":[[["las-impulsor",1]]]},{"picks":1,"repeats":false,"choices":[[["meltagun",1]],[["questoris-heavy-stubber",1]],[["questoris-multi-laser",1]]]},{"picks":1,"repeats":false,"choices":[[["reaper-chainsword",1]],[["thunderstrike-gauntlet",1]]]}],"alternate":[],"template":[["las-impulsor",1],["questoris-multi-laser",1],["reaper-chainsword",1]],"bare":0,"caps":[["ironstorm-missile-pod",1],["las-impulsor",1],["meltagun",1],["questoris-heavy-stubber",1],["questoris-multi-laser",1],["reaper-chainsword",1],["stormspear-rocket-pod",1],["thunderstrike-gauntlet",1],["twin-icarus-autocannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[2],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"knight-valiant","name":"Knight Valiant","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Titanic","Towering","Dominus","Character","Imperium","Knight Valiant"],"factionKeywords":["Imperial Knights"],"owned":["Vehicle","Walker","Titanic","Towering","Dominus","Character","Imperium","Knight Valiant","Imperial Knights"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,390,1,2],[1,null,405,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["ion-aegis-imperial-knights","thundershock-imperial-knights","deadly-demise","damaged","damaged-objective-control","code-chivalric-imperial-knights","super-heavy-walker-imperial-knights"],"profiles":[{"name":"Knight Valiant","stats":{"M":"8\"","T":"12","SV":"3+","W":"28","LD":"6+","OC":"10","INV":"-"},"notes":"Invulnerable save 5+ against ranged attacks"}],"base":"170 x 109mm","weapons":[{"id":"conflagration-cannon","name":"Conflagration cannon","type":"ranged","profiles":[{"name":"Conflagration cannon","range":"18\"","a":"3D6","skill":"N/A","s":"8","ap":"-1","d":"2","abilities":["Ignores Cover","Torrent"]}]},{"id":"shieldbreaker-missile-launcher","name":"Shieldbreaker missile launcher","type":"ranged","profiles":[{"name":"Shieldbreaker missile launcher","range":"72\"","a":"1","skill":"3+","s":"12","ap":"-6","d":"D6+1","abilities":["Anti-Titanic 4+","Devastating Wounds"]}]},{"id":"thundercoil-harpoon","name":"Thundercoil harpoon","type":"ranged","profiles":[{"name":"Thundercoil harpoon","range":"12\"","a":"D3","skill":"3+","s":"24","ap":"-6","d":"10","abilities":["Blast","Devastating Wounds"]}]},{"id":"titanic-feet-knight-valiant","name":"Titanic feet","type":"melee","profiles":[{"name":"Titanic feet","range":"Melee","a":"4","skill":"4+","s":"8","ap":"-1","d":"2","abilities":[]}]},{"id":"twin-meltagun","name":"Twin meltagun","type":"ranged","profiles":[{"name":"Twin meltagun","range":"12\"","a":"1","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2","Twin-linked"]}]},{"id":"twin-siegebreaker-cannon","name":"Twin siegebreaker cannon","type":"ranged","profiles":[{"name":"Twin siegebreaker cannon","range":"36\"","a":"D6","skill":"3+","s":"6","ap":"0","d":"1","abilities":["Blast","Twin-linked"]}]}],"abilities":[{"id":"ion-aegis-imperial-knights","name":"Ion Aegis (Aura)","label":"Ion Aegis (Aura)","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"thundershock-imperial-knights","name":"Thundershock","label":"Thundershock","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6+2","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-10 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"code-chivalric-imperial-knights","name":"Code Chivalric","label":"Code Chivalric","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker-imperial-knights","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Knight Valiant","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"conflagration-cannon":"Conflagration cannon","shieldbreaker-missile-launcher":"Shieldbreaker missile launcher","thundercoil-harpoon":"Thundercoil harpoon","titanic-feet-knight-valiant":"Titanic feet","twin-meltagun":"Twin meltagun","twin-siegebreaker-cannon":"Twin siegebreaker cannon"},"loadout":{"rows":[{"name":"Knight Valiant","label":"Knight Valiant","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["conflagration-cannon",1],["shieldbreaker-missile-launcher",1],["thundercoil-harpoon",1],["titanic-feet-knight-valiant",1],["twin-meltagun",2],["twin-siegebreaker-cannon",2]],[["conflagration-cannon",1],["shieldbreaker-missile-launcher",2],["thundercoil-harpoon",1],["titanic-feet-knight-valiant",1],["twin-meltagun",2],["twin-siegebreaker-cannon",1]]]}],"alternate":[],"template":[["conflagration-cannon",1],["shieldbreaker-missile-launcher",2],["thundercoil-harpoon",1],["titanic-feet-knight-valiant",1],["twin-meltagun",2],["twin-siegebreaker-cannon",1]],"bare":0,"caps":[["conflagration-cannon",1],["thundercoil-harpoon",1],["titanic-feet-knight-valiant",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"knight-warden","name":"Knight Warden","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Titanic","Towering","Questoris","Character","Imperium","Knight Warden"],"factionKeywords":["Imperial Knights"],"owned":["Vehicle","Walker","Titanic","Towering","Questoris","Character","Imperium","Knight Warden","Imperial Knights"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,365,1,2],[1,null,380,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["thin-their-ranks-imperial-knights","deadly-demise","damaged","wardens-duty-imperial-knights","damaged-objective-control","code-chivalric-imperial-knights","super-heavy-walker-imperial-knights"],"profiles":[{"name":"Knight Warden","stats":{"M":"10\"","T":"11","SV":"3+","W":"26","LD":"6+","OC":"10","INV":"-"},"notes":"Invulnerable save 5+ against ranged attacks"}],"base":"170 x 109mm","weapons":[{"id":"avenger-gatling-cannon","name":"Avenger gatling cannon","type":"ranged","profiles":[{"name":"Avenger gatling cannon","range":"36\"","a":"18","skill":"3+","s":"6","ap":"-2","d":"2","abilities":[]}]},{"id":"heavy-flamer","name":"Heavy flamer","type":"ranged","profiles":[{"name":"Heavy flamer","range":"12\"","a":"D6","skill":"N/A","s":"5","ap":"-1","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"ironstorm-missile-pod","name":"Ironstorm missile pod","type":"ranged","profiles":[{"name":"Ironstorm missile pod","range":"48\"","a":"D6+1","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Blast","Indirect Fire"]}]},{"id":"meltagun","name":"Meltagun","type":"ranged","profiles":[{"name":"Meltagun","range":"12\"","a":"1","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2"]}]},{"id":"questoris-heavy-stubber","name":"Questoris heavy stubber","type":"ranged","profiles":[{"name":"Questoris heavy stubber","range":"36\"","a":"3","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Rapid Fire 3"]}]},{"id":"reaper-chainsword","name":"Reaper chainsword","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"12","skill":"3+","s":"9","ap":"-3","d":"2","abilities":[]},{"name":"Strike","range":"Melee","a":"4","skill":"3+","s":"14","ap":"-4","d":"6","abilities":[]}]},{"id":"stormspear-rocket-pod","name":"Stormspear rocket pod","type":"ranged","profiles":[{"name":"Stormspear rocket pod","range":"48\"","a":"3","skill":"3+","s":"8","ap":"-2","d":"D6","abilities":[]}]},{"id":"thunderstrike-gauntlet","name":"Thunderstrike gauntlet","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"8","skill":"3+","s":"10","ap":"-2","d":"3","abilities":[]},{"name":"Strike","range":"Melee","a":"4","skill":"3+","s":"20","ap":"-3","d":"8","abilities":[]}]},{"id":"twin-icarus-autocannon","name":"Twin Icarus autocannon","type":"ranged","profiles":[{"name":"Twin Icarus autocannon","range":"48\"","a":"3","skill":"3+","s":"7","ap":"-1","d":"2","abilities":["Anti-Fly 2+","Twin-linked"]}]}],"abilities":[{"id":"thin-their-ranks-imperial-knights","name":"Thin Their Ranks","label":"Thin Their Ranks","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-9 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"wardens-duty-imperial-knights","name":"Warden\u2019s Duty","label":"Warden\u2019s Duty","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"code-chivalric-imperial-knights","name":"Code Chivalric","label":"Code Chivalric","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker-imperial-knights","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Knight Warden","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"avenger-gatling-cannon":"Avenger gatling cannon","heavy-flamer":"Heavy flamer","ironstorm-missile-pod":"Ironstorm missile pod","meltagun":"Meltagun","questoris-heavy-stubber":"Questoris heavy stubber","reaper-chainsword":"Reaper chainsword","stormspear-rocket-pod":"Stormspear rocket pod","thunderstrike-gauntlet":"Thunderstrike gauntlet","twin-icarus-autocannon":"Twin Icarus autocannon"},"loadout":{"rows":[{"name":"Knight Warden","label":"Knight Warden","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["ironstorm-missile-pod",1]],[["stormspear-rocket-pod",1]],[["twin-icarus-autocannon",1]]]},{"picks":1,"repeats":false,"choices":[[["avenger-gatling-cannon",1],["heavy-flamer",1]]]},{"picks":1,"repeats":false,"choices":[[["meltagun",1]],[["questoris-heavy-stubber",1]]]},{"picks":1,"repeats":false,"choices":[[["reaper-chainsword",1]],[["thunderstrike-gauntlet",1]]]}],"alternate":[],"template":[["avenger-gatling-cannon",1],["heavy-flamer",1],["meltagun",1],["reaper-chainsword",1]],"bare":0,"caps":[["avenger-gatling-cannon",1],["heavy-flamer",1],["ironstorm-missile-pod",1],["meltagun",1],["questoris-heavy-stubber",1],["reaper-chainsword",1],["stormspear-rocket-pod",1],["thunderstrike-gauntlet",1],["twin-icarus-autocannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"questoris-knight-magaera","name":"Questoris Knight Magaera","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Character","Titanic","Towering","Imperium","Questoris","Knight Magaera","Questoris Knight Magaera"],"factionKeywords":["Imperial Knights"],"owned":["Vehicle","Walker","Character","Titanic","Towering","Imperium","Questoris","Knight Magaera","Questoris Knight Magaera","Imperial Knights"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,385,1,1],[1,null,400,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["repair-auto-simulacra-imperial-knights","deadly-demise","damaged","magaeras-duty-imperial-knights","damaged-objective-control","code-chivalric-imperial-knights","super-heavy-walker-imperial-knights"],"profiles":[{"name":"Questoris Knight Magaera","stats":{"M":"10\"","T":"11","SV":"3+","W":"26","LD":"6+","OC":"10","INV":"5+"},"notes":""}],"base":"170 x 109mm","weapons":[{"id":"hekaton-siege-claw","name":"Hekaton siege claw","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"8","skill":"3+","s":"10","ap":"-2","d":"3","abilities":[]},{"name":"Strike","range":"Melee","a":"4","skill":"3+","s":"20","ap":"-3","d":"8","abilities":[]}]},{"id":"lightning-cannon","name":"Lightning cannon","type":"ranged","profiles":[{"name":"Lightning cannon","range":"48\"","a":"12","skill":"3+","s":"9","ap":"0","d":"2","abilities":["Sustained Hits 2"]}]},{"id":"phased-plasma-fusil","name":"Phased plasma-fusil","type":"ranged","profiles":[{"name":"Phased plasma-fusil","range":"24\"","a":"2","skill":"3+","s":"8","ap":"-3","d":"2","abilities":["Rapid Fire 2"]}]},{"id":"reaper-chainsword","name":"Reaper chainsword","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"12","skill":"3+","s":"9","ap":"-3","d":"2","abilities":[]},{"name":"Strike","range":"Melee","a":"4","skill":"3+","s":"14","ap":"-4","d":"6","abilities":[]}]},{"id":"twin-rad-cleanser","name":"Twin rad cleanser","type":"ranged","profiles":[{"name":"Twin rad cleanser","range":"12\"","a":"D6","skill":"N/A","s":"2","ap":"0","d":"1","abilities":["Anti-Infantry 2+","Ignores Cover","Torrent","Twin-linked"]}]}],"abilities":[{"id":"repair-auto-simulacra-imperial-knights","name":"Repair Auto-simulacra","label":"Repair Auto-simulacra","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-9 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"magaeras-duty-imperial-knights","name":"Magaera\u2019s Duty","label":"Magaera\u2019s Duty","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"code-chivalric-imperial-knights","name":"Code Chivalric","label":"Code Chivalric","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker-imperial-knights","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Questoris Knight Magaera","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"hekaton-siege-claw":"Hekaton siege claw","lightning-cannon":"Lightning cannon","phased-plasma-fusil":"Phased plasma-fusil","reaper-chainsword":"Reaper chainsword","twin-rad-cleanser":"Twin rad cleanser"},"loadout":{"rows":[{"name":"Questoris Knight Magaera","label":"Questoris Knight Magaera","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["hekaton-siege-claw",1],["twin-rad-cleanser",1]],[["reaper-chainsword",1]]]},{"picks":1,"repeats":false,"choices":[[["lightning-cannon",1],["phased-plasma-fusil",1]]]}],"alternate":[],"template":[["lightning-cannon",1],["phased-plasma-fusil",1],["reaper-chainsword",1]],"bare":0,"caps":[["hekaton-siege-claw",1],["lightning-cannon",1],["phased-plasma-fusil",1],["reaper-chainsword",1],["twin-rad-cleanser",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"questoris-knight-styrix","name":"Questoris Knight Styrix","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Character","Titanic","Towering","Imperium","Questoris","Knight Styrix","Questoris Knight Styrix"],"factionKeywords":["Imperial Knights"],"owned":["Vehicle","Walker","Character","Titanic","Towering","Imperium","Questoris","Knight Styrix","Questoris Knight Styrix","Imperial Knights"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,375,1,1],[1,null,390,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["grav-pinned-imperial-knights","deadly-demise","damaged","styrixs-duty-imperial-knights","damaged-objective-control","code-chivalric-imperial-knights","super-heavy-walker-imperial-knights"],"profiles":[{"name":"Questoris Knight Styrix","stats":{"M":"10\"","T":"11","SV":"3+","W":"26","LD":"6+","OC":"10","INV":"5+"},"notes":""}],"base":"170 x 109mm","weapons":[{"id":"graviton-crusher","name":"Graviton crusher","type":"ranged","profiles":[{"name":"Graviton crusher","range":"18\"","a":"3","skill":"3+","s":"6","ap":"-1","d":"2","abilities":["Anti-Vehicle 2+","Blast"]}]},{"id":"hekaton-siege-claw","name":"Hekaton siege claw","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"8","skill":"3+","s":"10","ap":"-2","d":"3","abilities":[]},{"name":"Strike","range":"Melee","a":"4","skill":"3+","s":"20","ap":"-3","d":"8","abilities":[]}]},{"id":"reaper-chainsword","name":"Reaper chainsword","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"12","skill":"3+","s":"9","ap":"-3","d":"2","abilities":[]},{"name":"Strike","range":"Melee","a":"4","skill":"3+","s":"14","ap":"-4","d":"6","abilities":[]}]},{"id":"twin-rad-cleanser","name":"Twin rad cleanser","type":"ranged","profiles":[{"name":"Twin rad cleanser","range":"12\"","a":"D6","skill":"N/A","s":"2","ap":"0","d":"1","abilities":["Anti-Infantry 2+","Ignores Cover","Torrent","Twin-linked"]}]},{"id":"volkite-chierovile","name":"Volkite chierovile","type":"ranged","profiles":[{"name":"Volkite chierovile","range":"30\"","a":"12","skill":"3+","s":"12","ap":"0","d":"3","abilities":["Devastating Wounds"]}]}],"abilities":[{"id":"grav-pinned-imperial-knights","name":"Grav-pinned","label":"Grav-pinned","kind":"unit","wargear":null,"phases":["movement","shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-9 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"styrixs-duty-imperial-knights","name":"Styrix\u2019s Duty","label":"Styrix\u2019s Duty","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"code-chivalric-imperial-knights","name":"Code Chivalric","label":"Code Chivalric","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker-imperial-knights","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Questoris Knight Styrix","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"graviton-crusher":"Graviton crusher","hekaton-siege-claw":"Hekaton siege claw","reaper-chainsword":"Reaper chainsword","twin-rad-cleanser":"Twin rad cleanser","volkite-chierovile":"Volkite chierovile"},"loadout":{"rows":[{"name":"Questoris Knight Styrix","label":"Questoris Knight Styrix","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["graviton-crusher",1],["volkite-chierovile",1]]]},{"picks":1,"repeats":false,"choices":[[["hekaton-siege-claw",1],["twin-rad-cleanser",1]],[["reaper-chainsword",1]]]}],"alternate":[],"template":[["graviton-crusher",1],["reaper-chainsword",1],["volkite-chierovile",1]],"bare":0,"caps":[["graviton-crusher",1],["hekaton-siege-claw",1],["reaper-chainsword",1],["twin-rad-cleanser",1],["volkite-chierovile",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"sir-hekhtur","name":"Sir Hekhtur","role":"epic-hero","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Imperium","Sir Hekhtur"],"factionKeywords":["Imperial Knights"],"owned":["Infantry","Character","Epic Hero","Imperium","Sir Hekhtur","Imperial Knights"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[],"detachmentPoints":[],"pointsProvisional":true,"wargearCosts":[],"abilityIds":["lone-operative","using-sir-hekhtur-imperial-knights"],"profiles":[{"name":"Sir Hekhtur","stats":{"M":"6\"","T":"3","SV":"4+","W":"3","LD":"5+","OC":"1","INV":"-"},"notes":""}],"base":"25mm","weapons":[{"id":"close-combat-weapon","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"2+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"hekhturs-pistol","name":"Hekhtur\u2019s pistol","type":"ranged","profiles":[{"name":"Hekhtur\u2019s pistol","range":"12\"","a":"1","skill":"2+","s":"5","ap":"-1","d":"2","abilities":["Pistol"]}]}],"abilities":[{"id":"lone-operative","name":"Lone Operative","label":"Lone Operative","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"using-sir-hekhtur-imperial-knights","name":"Using Sir Hekhtur","label":"Using Sir Hekhtur","kind":"unit","wargear":null,"phases":["command","movement","shooting","fight"],"text":""}],"transport":null,"rows":[{"name":"Sir Hekhtur","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":true,"nonCharacterWarlord":false,"noEnhancement":true}],"items":{"close-combat-weapon":"Close combat weapon","hekhturs-pistol":"Hekhtur\u2019s pistol"},"loadout":{"rows":[{"name":"Sir Hekhtur","label":"Sir Hekhtur","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1],["hekhturs-pistol",1]]]}],"alternate":[],"template":[["close-combat-weapon",1],["hekhturs-pistol",1]],"bare":0,"caps":[["close-combat-weapon",1],["hekhturs-pistol",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null}],"detachments":[{"id":"dominus-foebreakers","name":"Dominus Foebreakers","dp":1,"forceDispositions":["Priority Assets"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"rain-of-devastation-imperial-knights","name":"Rain of Devastation","text":"","phases":["shooting"]}],"enhancements":[{"id":"blessed-plate-dominus-foebreakers-imperial-knights","name":"Blessed Plate","cost":30,"detachmentId":"dominus-foebreakers","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Dominus","Imperial Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"archeotech-autoloaders-dominus-foebreakers-imperial-knights","name":"Archeotech Autoloaders","cost":25,"detachmentId":"dominus-foebreakers","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Dominus","Imperial Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"ground-shaking-strides-dominus-foebreakers-imperial-knights","name":"GROUND-SHAKING STRIDES","cp":1,"type":null,"phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Dominus","Imperial Knights"],"text":""},{"id":"foebreaker-firestorm-dominus-foebreakers-imperial-knights","name":"FOEBREAKER FIRESTORM","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Dominus","Imperial Knights"],"text":""},{"id":"fire-shocked-dominus-foebreakers-imperial-knights","name":"FIRE SHOCKED","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Dominus","Imperial Knights"],"text":""}]},{"id":"freeblade-company","name":"Freeblade Company","dp":3,"forceDispositions":["Priority Assets","Purge the Foe"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"knights-of-legend-imperial-knights","name":"Knights of Legend","text":"","phases":["command"]}],"enhancements":[{"id":"mysterious-guardian-freeblade-company-imperial-knights","name":"Mysterious Guardian","cost":35,"detachmentId":"freeblade-company","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Imperial Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"sanctuary-freeblade-company-imperial-knights","name":"Sanctuary","cost":20,"detachmentId":"freeblade-company","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Imperial Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"bringer-of-justice-freeblade-company-imperial-knights","name":"Bringer of Justice","cost":30,"detachmentId":"freeblade-company","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Imperial Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"hunters-eye-freeblade-company-imperial-knights","name":"Hunter\u2019s Eye","cost":25,"detachmentId":"freeblade-company","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Imperial Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"noble-sacrifice-freeblade-company-imperial-knights","name":"NOBLE SACRIFICE","cp":1,"type":"epic-deed","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"strength-from-exile-freeblade-company-imperial-knights","name":"STRENGTH FROM EXILE","cp":1,"type":"battle-tactic","phases":["shooting","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Imperial Knights"],"text":""},{"id":"full-tilt-freeblade-company-imperial-knights","name":"FULL TILT","cp":1,"type":"wargear","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"point-blank-barrage-freeblade-company-imperial-knights","name":"POINT-BLANK BARRAGE","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"survivor-of-strife-freeblade-company-imperial-knights","name":"SURVIVOR OF STRIFE","cp":1,"type":"epic-deed","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Imperial Knights"],"text":""},{"id":"flanking-manoeuvres-freeblade-company-imperial-knights","name":"FLANKING MANOEUVRES","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Armiger"],"text":""}]},{"id":"gate-warden-lance","name":"Gate Warden Lance","dp":2,"forceDispositions":["Take and Hold"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"dauntless-defenders-imperial-knights","name":"Dauntless Defenders","text":"","phases":["command","shooting","fight"]}],"enhancements":[{"id":"acquisitor-at-arms-gate-warden-lance-imperial-knights","name":"Acquisitor-at-Arms","cost":15,"detachmentId":"gate-warden-lance","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Imperial Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"purgations-hand-gate-warden-lance-imperial-knights","name":"Purgation\u2019s Hand","cost":20,"detachmentId":"gate-warden-lance","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Imperial Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"augury-halo-gate-warden-lance-imperial-knights","name":"Augury Halo","cost":20,"detachmentId":"gate-warden-lance","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Imperial Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"vengeful-tread-gate-warden-lance-imperial-knights","name":"Vengeful Tread","cost":15,"detachmentId":"gate-warden-lance","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Imperial Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"drive-them-out-gate-warden-lance-imperial-knights","name":"DRIVE THEM OUT!","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Imperial Knights"],"text":""},{"id":"lancebreaker-gate-warden-lance-imperial-knights","name":"LANCEBREAKER","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Imperial Knights"],"text":""},{"id":"steadfast-superiority-gate-warden-lance-imperial-knights","name":"STEADFAST SUPERIORITY","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Imperial Knights"],"text":""},{"id":"marshal-the-defence-gate-warden-lance-imperial-knights","name":"MARSHAL THE DEFENCE","cp":1,"type":"battle-tactic","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Imperial Knights"],"text":""},{"id":"titanic-bombardment-gate-warden-lance-imperial-knights","name":"TITANIC BOMBARDMENT","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Imperial Knights","Titanic"],"text":""},{"id":"fortress-of-intimidation-gate-warden-lance-imperial-knights","name":"FORTRESS OF INTIMIDATION","cp":1,"type":"epic-deed","phases":["charge"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Imperial Knights","Titanic"],"text":""}]},{"id":"questor-forgepact","name":"Questor Forgepact","dp":1,"forceDispositions":["Disruption"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"cogbound-alliance-imperial-knights","name":"Cogbound Alliance","text":"","phases":["command","shooting"]}],"enhancements":[{"id":"magos-questoris-questor-forgepact-imperial-knights","name":"Magos Questoris","cost":20,"detachmentId":"questor-forgepact","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Tech-Priest"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"knight-of-the-opus-machina-aura-questor-forgepact-imperial-knights","name":"Knight of the Opus Machina (Aura)","cost":15,"detachmentId":"questor-forgepact","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Imperial Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"in-the-shadow-of-giants-questor-forgepact-imperial-knights","name":"In the Shadow of Giants","cp":1,"type":null,"phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Adeptus Mechanicus"],"text":""},{"id":"vengeance-of-the-machine-cult-questor-forgepact-imperial-knights","name":"VENGEANCE OF THE MACHINE CULT","cp":1,"type":"strategic-ploy","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Adeptus Mechanicus"],"text":""},{"id":"omnissiahs-grace-questor-forgepact-imperial-knights","name":"OMNISSIAH\u2019S GRACE","cp":1,"type":"strategic-ploy","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Imperial Knights"],"text":""}]},{"id":"questoris-companions","name":"Questoris Companions","dp":3,"forceDispositions":["Take and Hold","Reconnaissance"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"heroes-of-legend-imperial-knights","name":"Heroes of Legend","text":"","phases":[]},{"id":"valours-reward-imperial-knights","name":"Valour\u2019s Reward","text":"","phases":[]}],"enhancements":[{"id":"herald-of-triumph-questoris-companions-imperial-knights","name":"Herald of Triumph","cost":15,"detachmentId":"questoris-companions","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Imperial Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"wyrmslayer-divination-questoris-companions-imperial-knights","name":"Wyrmslayer Divination","cost":10,"detachmentId":"questoris-companions","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Imperial Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"pennant-of-silvered-fury-questoris-companions-imperial-knights","name":"Pennant of Silvered Fury","cost":15,"detachmentId":"questoris-companions","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Imperial Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"crushing-condemnation-questoris-companions-imperial-knights","name":"Crushing Condemnation","cost":10,"detachmentId":"questoris-companions","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Imperial Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"courageous-stand-questoris-companions-imperial-knights","name":"COURAGEOUS STAND","cp":1,"type":"epic-deed","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Imperial Knights","Titanic"],"text":""},{"id":"titanic-duel-questoris-companions-imperial-knights","name":"TITANIC DUEL","cp":1,"type":"epic-deed","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Imperial Knights","Titanic"],"text":""},{"id":"moment-of-glory-questoris-companions-imperial-knights","name":"MOMENT OF GLORY","cp":1,"type":"epic-deed","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Imperial Knights","Titanic"],"text":""},{"id":"heros-tread-questoris-companions-imperial-knights","name":"HERO\u2019S TREAD","cp":1,"type":"epic-deed","phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"unstoppable-warrior-questoris-companions-imperial-knights","name":"UNSTOPPABLE WARRIOR","cp":2,"type":"epic-deed","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Imperial Knights","Titanic"],"text":""},{"id":"driven-by-the-past-questoris-companions-imperial-knights","name":"DRIVEN BY THE PAST","cp":1,"type":"epic-deed","phases":["charge"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Imperial Knights","Titanic"],"text":""}]},{"id":"spearhead-at-arms","name":"Spearhead-at-Arms","dp":2,"forceDispositions":["Reconnaissance"],"tags":["armigers"],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"knightly-teachings-imperial-knights","name":"Knightly Teachings","text":"","phases":["command"]}],"enhancements":[{"id":"mentors-pride-spearhead-at-arms-imperial-knights","name":"Mentor\u2019s Pride","cost":20,"detachmentId":"spearhead-at-arms","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Imperial Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"fables-of-nightmare-spearhead-at-arms-imperial-knights","name":"Fables of Nightmare","cost":10,"detachmentId":"spearhead-at-arms","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Imperial Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"tales-of-heroism-spearhead-at-arms-imperial-knights","name":"Tales of Heroism","cost":10,"detachmentId":"spearhead-at-arms","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Imperial Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"martial-tuition-spearhead-at-arms-imperial-knights","name":"Martial Tuition","cost":15,"detachmentId":"spearhead-at-arms","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Imperial Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"virtue-of-courage-spearhead-at-arms-imperial-knights","name":"VIRTUE OF COURAGE","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"exemplars-wisdom-spearhead-at-arms-imperial-knights","name":"EXEMPLAR\u2019S WISDOM","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"mantle-of-the-mentor-spearhead-at-arms-imperial-knights","name":"MANTLE OF THE MENTOR","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"thin-their-ranks-spearhead-at-arms-imperial-knights","name":"THIN THEIR RANKS","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"let-duty-be-your-shield-spearhead-at-arms-imperial-knights","name":"LET DUTY BE YOUR SHIELD","cp":1,"type":"epic-deed","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Armiger"],"text":""},{"id":"squires-of-the-hunt-spearhead-at-arms-imperial-knights","name":"SQUIRES OF THE HUNT","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"throne-bonded-outriders","name":"Throne-bonded Outriders","dp":1,"forceDispositions":["Reconnaissance"],"tags":["armigers"],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"driven-from-their-lairs-imperial-knights","name":"Driven from Their Lairs","text":"","phases":["shooting"]}],"enhancements":[{"id":"gyro-optimised-actuators-upgrade-throne-bonded-outriders-imperial-knights","name":"Gyro-optimised Actuators (Upgrade)","cost":15,"detachmentId":"throne-bonded-outriders","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Armiger"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"ancestral-overbleed-upgrade-throne-bonded-outriders-imperial-knights","name":"Ancestral Overbleed (Upgrade)","cost":10,"detachmentId":"throne-bonded-outriders","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Armiger"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"neural-lash-throne-bonded-outriders-imperial-knights","name":"NEURAL LASH","cp":1,"type":null,"phases":["command"],"turn":"either","timing":"once-per-phase","targetKeywords":["Imperial Knights","Titanic"],"text":""},{"id":"helm-conditioning-throne-bonded-outriders-imperial-knights","name":"HELM CONDITIONING","cp":1,"type":null,"phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"honoured-to-serve-throne-bonded-outriders-imperial-knights","name":"HONOURED TO SERVE","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Armiger"],"text":""}]},{"id":"valourstrike-lance","name":"Valourstrike Lance","dp":2,"forceDispositions":["Purge the Foe"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"bold-gallantry-imperial-knights","name":"Bold Gallantry","text":"","phases":["shooting"]}],"enhancements":[{"id":"bearer-of-the-iron-chalice-valourstrike-lance-imperial-knights","name":"Bearer of the Iron Chalice","cost":20,"detachmentId":"valourstrike-lance","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Imperial Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"bearer-of-the-evanescent-ion-valourstrike-lance-imperial-knights","name":"Bearer of the Evanescent Ion","cost":15,"detachmentId":"valourstrike-lance","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Imperial Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"bearer-of-the-judicants-helm-valourstrike-lance-imperial-knights","name":"Bearer of the Judicant\u2019s Helm","cost":25,"detachmentId":"valourstrike-lance","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Imperial Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"bearer-of-the-lancers-sigil-valourstrike-lance-imperial-knights","name":"Bearer of the Lancer\u2019s Sigil","cost":25,"detachmentId":"valourstrike-lance","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Imperial Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"run-them-through-valourstrike-lance-imperial-knights","name":"RUN THEM THROUGH!","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Imperial Knights"],"text":""},{"id":"thunderstomp-valourstrike-lance-imperial-knights","name":"THUNDERSTOMP","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Imperial Knights"],"text":""},{"id":"full-tilt-valourstrike-lance-imperial-knights","name":"FULL TILT","cp":2,"type":"battle-tactic","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Imperial Knights"],"text":""},{"id":"vow-of-retribution-valourstrike-lance-imperial-knights","name":"VOW OF RETRIBUTION","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Imperial Knights"],"text":""},{"id":"tactical-foil-valourstrike-lance-imperial-knights","name":"TACTICAL FOIL","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Imperial Knights"],"text":""},{"id":"rotate-ion-shields-valourstrike-lance-imperial-knights","name":"ROTATE ION SHIELDS","cp":1,"type":"wargear","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Imperial Knights"],"text":""}]}]});
+// Generated by tools/build-data.mjs from @alpaca-software/40kdc-data@1.5.5. Do not edit by hand.
+// Compact tuples:
+//   points:           [models, modelsMax|null, cost, firstCopy|null, lastCopy|null]
+//   detachmentPoints: [detachmentId, models, modelsMax|null, cost, firstCopy|null, lastCopy|null]
+//   wargearCosts:     [itemId, cost per copy]
+//   loadout items:    [itemId, count]; limit points: [fromModels, maxChoices, maxPerChoice|null]; caps: [itemId, max]
+//   sizes[].splits[]: rows = models per loadout row; loadout.rows[r][m] = { mode, picks: [slot][pick] = choice index }
+
+FACTION_LIBRARY.register({
+  id: "imperial-knights",
+  name: "Imperial Knights",
+  parentId: null,
+  keywords: ["Imperium", "Imperial Knights"],
+  alliance: "Imperium",
+  armyRules: [
+    {
+      id: "code-chivalric-imperial-knights",
+      name: "Code Chivalric",
+      sections: [],
+      phases: [],
+      text: "Choose one of the following (Select Deed):\n  - Choose one of the following (Quality: Martial Valour): you can re-roll Hit rolls of 1 with ranged weapons / you can re-roll Hit rolls of 1 with melee weapons / you can re-roll Wound rolls of 1 with ranged weapons / you can re-roll Wound rolls of 1 with melee weapons; if this unit has the CHARACTER keyword, when destroyed by any attack, friendly units are designated as Oath Fulfilled.\n  - Choose one of the following (Quality: Eager for Challenge): add 2\" to this unit's Move characteristic / add 1 to this unit's Advance rolls / add 1 to this unit's Charge rolls; if you hold more objectives than your opponent, friendly units are designated as Oath Fulfilled.\n  - Choose one of the following (Quality: Legacy Unsullied): add 2 to this unit's Objective Control characteristic / add 1 to this unit's Leadership characteristic; if you destroyed at least 0 enemy units this turn, friendly units are designated as Oath Fulfilled.",
+      generated: true,
+      quality: "approx"
+    },
+    {
+      id: "bondsman-imperial-knights",
+      name: "Bondsman",
+      sections: [],
+      phases: [],
+      text: "Each time a friendly unit uses a Bondsman ability, during your Command phase, until the start of your next Command phase:\n  - Select one friendly ARMIGER model that is within 12\" of the triggering unit and not Bondsman-affected. That model is Bondsman-affected by the triggering unit until the start of your next Command phase.",
+      generated: true,
+      quality: null
+    },
+    {
+      id: "super-heavy-walker-imperial-knights",
+      name: "Super-heavy Walker",
+      sections: [],
+      phases: [],
+      text: "When this model ends a Normal, Advance or Fall Back move:\n  - The triggering unit can move over non-Titanic models as though they were not there.\n  - The triggering unit can move over terrain features 4\" or lower as though they were not there.\n  - The triggering unit is eligible to move even if it is within Engagement Range of enemy units.\n  - The triggering unit cannot end a move within Engagement Range of any enemy unit, during its Normal, Advance and Fall Back moves.\n  - The triggering unit can move over terrain features over 4\" as though they were not there.\nWhen this model moves through terrain over 4\" tall:\n  - Roll one D6:\n    - On 1: This unit is Battle-shocked.\n    - On 2-6: Nothing happens.",
+      generated: true,
+      quality: null
+    },
+    {
+      id: "freeblades-imperial-knights",
+      name: "Freeblades",
+      sections: [],
+      phases: [],
+      text: "If every model in your army has the IMPERIUM keyword, you can use this ability:\n  Choose one of the following:\n    - Your army can include at most 1 models from TITANIC IMPERIAL KNIGHTS units.\n    - Your army can include at most 3 models from ARMIGER units.\n  - Friendly TITANIC IMPERIAL KNIGHTS or ARMIGER units cannot be your Warlord.\n  - Friendly TITANIC IMPERIAL KNIGHTS or ARMIGER units cannot be given Enhancements.",
+      generated: true,
+      quality: null
+    }
+  ],
+  keywordLimits: [],
+  choiceGroups: [],
+  units: [
+    {
+      id: "acastus-knight-asterius",
+      name: "Acastus Knight Asterius",
+      aliases: [],
+      bsdata: ["f8d0-fdf2-2e5e-3b74"],
+      itemRefs: {
+        "3104-b624-a035-82f5": "asterius-volkite-culverin",
+        "6a9c-1e8b-698b-5640": "karacnos-mortar-battery",
+        "3a05-e1f7-7966-ce43": "titanic-feet",
+        "4287-98aa-9723-71c5": "twin-conversion-beam-cannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Titanic", "Towering", "Acastus", "Imperium", "Knight Asterius", "Frame", "Acastus Knight Asterius"],
+      factionKeywords: ["Imperial Knights"],
+      owned: [
+        "Vehicle",
+        "Walker",
+        "Titanic",
+        "Towering",
+        "Acastus",
+        "Imperium",
+        "Knight Asterius",
+        "Frame",
+        "Acastus Knight Asterius",
+        "Imperial Knights"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 785, 1, 1], [1, null, 860, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deadly-demise",
+        "sunderer-of-fortresses-imperial-knights",
+        "damaged",
+        "damaged-objective-control",
+        "code-chivalric-imperial-knights",
+        "super-heavy-walker-imperial-knights"
+      ],
+      profiles: [
+        {
+          name: "Acastus Knight Asterius",
+          stats: { M: "8\"", T: "13", SV: "2+", W: "30", LD: "6+", OC: "10", INV: "-" },
+          notes: "Invulnerable save 5+ against ranged attacks"
+        }
+      ],
+      base: "Hull",
+      weapons: [
+        {
+          id: "asterius-volkite-culverin",
+          name: "Asterius volkite culverin",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Asterius volkite culverin",
+              range: "24\"",
+              a: "6",
+              skill: "3+",
+              s: "6",
+              ap: "0",
+              d: "2",
+              abilities: ["Devastating Wounds"]
+            }
+          ]
+        },
+        {
+          id: "karacnos-mortar-battery",
+          name: "Karacnos mortar battery",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Karacnos mortar battery",
+              range: "48\"",
+              a: "D6+3",
+              skill: "3+",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Infantry 2+", "Blast", "Ignores Cover", "Indirect Fire"]
+            }
+          ]
+        },
+        {
+          id: "titanic-feet",
+          name: "Titanic feet",
+          type: "melee",
+          profiles: [{ name: "Titanic feet", range: "Melee", a: "6", skill: "4+", s: "10", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "twin-conversion-beam-cannon",
+          name: "Twin conversion beam cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin conversion beam cannon",
+              range: "48\"",
+              a: "3",
+              skill: "3+",
+              s: "16",
+              ap: "-2",
+              d: "6",
+              abilities: ["Conversion", "Sustained Hits D3", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 2D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "sunderer-of-fortresses-imperial-knights",
+          name: "Sunderer of Fortresses",
+          label: "Sunderer of Fortresses",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "Against VEHICLE targets:\n  - Against a unit that is not a FORTIFICATION:\n    - Improve this model's Strength characteristic by 1.\n    - Improve this model's Damage characteristic by 1.\n  - Against FORTIFICATION targets:\n    - Improve this model's Strength characteristic by 2.\n    - Improve this model's Damage characteristic by 2.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-10 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "code-chivalric-imperial-knights",
+          name: "Code Chivalric",
+          label: "Code Chivalric",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker-imperial-knights",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Acastus Knight Asterius",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "asterius-volkite-culverin": "Asterius volkite culverin",
+        "karacnos-mortar-battery": "Karacnos mortar battery",
+        "titanic-feet": "Titanic feet",
+        "twin-conversion-beam-cannon": "Twin conversion beam cannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Acastus Knight Asterius",
+            label: "Acastus Knight Asterius",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [
+                    ["asterius-volkite-culverin", 2],
+                    ["karacnos-mortar-battery", 1],
+                    ["titanic-feet", 1],
+                    ["twin-conversion-beam-cannon", 2]
+                  ]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [
+              ["asterius-volkite-culverin", 2],
+              ["karacnos-mortar-battery", 1],
+              ["titanic-feet", 1],
+              ["twin-conversion-beam-cannon", 2]
+            ],
+            bare: 0,
+            caps: [["karacnos-mortar-battery", 1], ["titanic-feet", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "acastus-knight-porphyrion",
+      name: "Acastus Knight Porphyrion",
+      aliases: [],
+      bsdata: ["61c9-8baf-22b4-5d84"],
+      itemRefs: {
+        "1961-5261-ccc4-f070": "acastus-autocannon",
+        "4937-89f1-ba77-b223": "acastus-autocannon",
+        "845c-f07d-7d-b5f9": "acastus-ironstorm-missile-pod",
+        "f5b1-c36e-4936-862f": "helios-defence-missiles",
+        "c4da-ff52-1481-95b5": "lascannon",
+        "f156-8ba5-4a15-ef86": "lascannon",
+        "3a05-e1f7-7966-ce43": "titanic-feet",
+        "1d9a-57f1-78bd-f342": "twin-magna-lascannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: [
+        "Vehicle",
+        "Walker",
+        "Titanic",
+        "Towering",
+        "Imperium",
+        "Acastus",
+        "Knight Porphyrion",
+        "Frame",
+        "Acastus Knight Porphyrion"
+      ],
+      factionKeywords: ["Imperial Knights"],
+      owned: [
+        "Vehicle",
+        "Walker",
+        "Titanic",
+        "Towering",
+        "Imperium",
+        "Acastus",
+        "Knight Porphyrion",
+        "Frame",
+        "Acastus Knight Porphyrion",
+        "Imperial Knights"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 725, 1, 1], [1, null, 800, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "bastion-of-firepower-imperial-knights",
+        "deadly-demise",
+        "damaged",
+        "damaged-objective-control",
+        "code-chivalric-imperial-knights",
+        "super-heavy-walker-imperial-knights"
+      ],
+      profiles: [
+        {
+          name: "Acastus Knight Porphyrion",
+          stats: { M: "8\"", T: "13", SV: "2+", W: "30", LD: "6+", OC: "10", INV: "-" },
+          notes: "Invulnerable save 5+ against ranged attacks"
+        }
+      ],
+      base: "Hull",
+      weapons: [
+        {
+          id: "acastus-autocannon",
+          name: "Acastus autocannon",
+          type: "ranged",
+          profiles: [{ name: "Acastus autocannon", range: "48\"", a: "2", skill: "3+", s: "9", ap: "-1", d: "3", abilities: [] }]
+        },
+        {
+          id: "acastus-ironstorm-missile-pod",
+          name: "Acastus ironstorm missile pod",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Acastus ironstorm missile pod",
+              range: "48\"",
+              a: "D6+6",
+              skill: "3+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Blast", "Heavy", "Indirect Fire"]
+            }
+          ]
+        },
+        {
+          id: "helios-defence-missiles",
+          name: "Helios defence missiles",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Helios defence missiles",
+              range: "48\"",
+              a: "3",
+              skill: "3+",
+              s: "10",
+              ap: "-2",
+              d: "D6",
+              abilities: ["Anti-Fly 2+", "Heavy"]
+            }
+          ]
+        },
+        {
+          id: "lascannon",
+          name: "Lascannon",
+          type: "ranged",
+          profiles: [{ name: "Lascannon", range: "48\"", a: "1", skill: "3+", s: "12", ap: "-3", d: "D6+1", abilities: [] }]
+        },
+        {
+          id: "titanic-feet",
+          name: "Titanic feet",
+          type: "melee",
+          profiles: [{ name: "Titanic feet", range: "Melee", a: "6", skill: "4+", s: "10", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "twin-magna-lascannon",
+          name: "Twin magna lascannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin magna lascannon",
+              range: "72\"",
+              a: "D6",
+              skill: "3+",
+              s: "18",
+              ap: "-4",
+              d: "D6+6",
+              abilities: ["Blast", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "bastion-of-firepower-imperial-knights",
+          name: "Bastion of Firepower",
+          label: "Bastion of Firepower",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "If this model remained stationary this turn, until the end of the turn, ranged weapons equipped by this model gain [LETHAL HITS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 2D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-10 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "code-chivalric-imperial-knights",
+          name: "Code Chivalric",
+          label: "Code Chivalric",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker-imperial-knights",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Acastus Knight Porphyrion",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "acastus-autocannon": "Acastus autocannon",
+        "acastus-ironstorm-missile-pod": "Acastus ironstorm missile pod",
+        "helios-defence-missiles": "Helios defence missiles",
+        lascannon: "Lascannon",
+        "titanic-feet": "Titanic feet",
+        "twin-magna-lascannon": "Twin magna lascannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Acastus Knight Porphyrion",
+            label: "Acastus Knight Porphyrion",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["acastus-autocannon", 1], ["lascannon", 1]], [["acastus-autocannon", 2]], [["lascannon", 2]]]
+              },
+              { picks: 1, repeats: false, choices: [[["acastus-ironstorm-missile-pod", 1]], [["helios-defence-missiles", 1]]] },
+              { picks: 1, repeats: false, choices: [[["titanic-feet", 1], ["twin-magna-lascannon", 2]]] }
+            ],
+            alternate: [],
+            template: [["acastus-autocannon", 2], ["acastus-ironstorm-missile-pod", 1], ["titanic-feet", 1], ["twin-magna-lascannon", 2]],
+            bare: 0,
+            caps: [["acastus-ironstorm-missile-pod", 1], ["helios-defence-missiles", 1], ["titanic-feet", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1], [0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "armiger-helverin",
+      name: "Armiger Helverin",
+      aliases: [],
+      bsdata: ["7314-3c4a-36ab-a594"],
+      itemRefs: {
+        "d0c7-36d4-2d50-f975": "armiger-autocannon",
+        "541e-cd89-cb31-4ee6": "armoured-feet",
+        "441c-a2a8-59a4-85a4": "meltagun",
+        "646c-5f7f-cd1c-d5c9": "questoris-heavy-stubber",
+        "93c3-d64f-2d6e-ea": "questoris-heavy-stubber",
+        "eedf-6059-a15-3c86": "questoris-heavy-stubber"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Imperium", "Armiger", "Helverin", "Armiger Helverin"],
+      factionKeywords: ["Imperial Knights"],
+      owned: ["Vehicle", "Walker", "Imperium", "Armiger", "Helverin", "Armiger Helverin", "Imperial Knights"],
+      detachmentKeywords: [["Battleline", "spearhead-at-arms"]],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 140, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "suppression-protocols-imperial-knights",
+        "deadly-demise",
+        "damaged",
+        "damaged-objective-control",
+        "code-chivalric-imperial-knights"
+      ],
+      profiles: [
+        {
+          name: "Armiger Helverin",
+          stats: { M: "12\"", T: "9", SV: "3+", W: "14", LD: "7+", OC: "6", INV: "-" },
+          notes: "Invulnerable save 5+ against ranged attacks"
+        }
+      ],
+      base: "100mm",
+      weapons: [
+        {
+          id: "armiger-autocannon",
+          name: "Armiger autocannon",
+          type: "ranged",
+          profiles: [{ name: "Armiger autocannon", range: "48\"", a: "4", skill: "3+", s: "9", ap: "-1", d: "3", abilities: [] }]
+        },
+        {
+          id: "armoured-feet",
+          name: "Armoured feet",
+          type: "melee",
+          profiles: [{ name: "Armoured feet", range: "Melee", a: "4", skill: "3+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "meltagun",
+          name: "Meltagun",
+          type: "ranged",
+          profiles: [{ name: "Meltagun", range: "12\"", a: "1", skill: "3+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2"] }]
+        },
+        {
+          id: "questoris-heavy-stubber",
+          name: "Questoris heavy stubber",
+          type: "ranged",
+          profiles: [
+            { name: "Questoris heavy stubber", range: "36\"", a: "3", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Rapid Fire 3"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "suppression-protocols-imperial-knights",
+          name: "Suppression Protocols",
+          label: "Suppression Protocols",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the start of your next turn:\n  - Select one enemy unit without the MONSTER or VEHICLE keyword and that was hit by an attack made by the triggering unit by Armiger autocannon during that shooting sequence:\n    - That unit is Suppressed.\n    - While this unit is Suppressed, subtract 1 from that unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-5 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -3 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "code-chivalric-imperial-knights",
+          name: "Code Chivalric",
+          label: "Code Chivalric",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Armiger Helverin",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armiger-autocannon": "Armiger autocannon",
+        "armoured-feet": "Armoured feet",
+        meltagun: "Meltagun",
+        "questoris-heavy-stubber": "Questoris heavy stubber"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Armiger Helverin",
+            label: "Armiger Helverin",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["armiger-autocannon", 2], ["armoured-feet", 1], ["meltagun", 1]],
+                  [["armiger-autocannon", 2], ["armoured-feet", 1], ["questoris-heavy-stubber", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["armiger-autocannon", 2], ["armoured-feet", 1], ["questoris-heavy-stubber", 1]],
+            bare: 0,
+            caps: [["armoured-feet", 1], ["meltagun", 1], ["questoris-heavy-stubber", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "armiger-moirax",
+      name: "Armiger Moirax",
+      aliases: [],
+      bsdata: ["e3dd-7e90-140a-b3ab"],
+      itemRefs: {
+        "541e-cd89-cb31-4ee6": "armoured-feet",
+        "30be-cbba-e2ec-ceeb": "conversion-beam-cannon",
+        "6496-9e76-13ee-bec8": "graviton-pulsar",
+        "b7c9-95ee-4488-9de8": "lightning-lock",
+        "9ab6-3696-208f-51e0": "rad-cleanser",
+        "19d6-17ba-64c-5dd5": "siege-claw",
+        "d21e-d3c2-dfff-ec6d": "volkite-veuglaire"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Imperium", "Armiger", "Moirax", "Armiger Moirax"],
+      factionKeywords: ["Imperial Knights"],
+      owned: ["Vehicle", "Walker", "Imperium", "Armiger", "Moirax", "Armiger Moirax", "Imperial Knights"],
+      detachmentKeywords: [["Battleline", "spearhead-at-arms"]],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 150, 1, 2], [1, null, 160, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deadly-demise",
+        "protection-protocols-imperial-knights",
+        "damaged",
+        "damaged-objective-control",
+        "code-chivalric-imperial-knights"
+      ],
+      profiles: [
+        {
+          name: "Armiger Moirax",
+          stats: { M: "12\"", T: "9", SV: "3+", W: "14", LD: "7+", OC: "6", INV: "-" },
+          notes: "Invulnerable save 5+ against ranged attacks"
+        }
+      ],
+      base: "100mm",
+      weapons: [
+        {
+          id: "armoured-feet",
+          name: "Armoured feet",
+          type: "melee",
+          profiles: [{ name: "Armoured feet", range: "Melee", a: "4", skill: "3+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "conversion-beam-cannon",
+          name: "Conversion beam cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Conversion beam cannon",
+              range: "24\"",
+              a: "1",
+              skill: "3+",
+              s: "10",
+              ap: "-2",
+              d: "3",
+              abilities: ["Conversion", "Sustained Hits D3"]
+            }
+          ]
+        },
+        {
+          id: "graviton-pulsar",
+          name: "Graviton pulsar",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Graviton pulsar",
+              range: "24\"",
+              a: "D6",
+              skill: "3+",
+              s: "7",
+              ap: "-1",
+              d: "2",
+              abilities: ["Anti-Vehicle 2+", "Blast"]
+            }
+          ]
+        },
+        {
+          id: "lightning-lock",
+          name: "Lightning lock",
+          type: "ranged",
+          profiles: [
+            { name: "Lightning lock", range: "36\"", a: "6", skill: "3+", s: "8", ap: "0", d: "1", abilities: ["Sustained Hits 2"] }
+          ]
+        },
+        {
+          id: "rad-cleanser",
+          name: "Rad cleanser",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Rad cleanser",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "2",
+              ap: "0",
+              d: "1",
+              abilities: ["Anti-Infantry 2+", "Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "siege-claw",
+          name: "Siege claw",
+          type: "melee",
+          profiles: [{ name: "Siege claw", range: "Melee", a: "4", skill: "3+", s: "12", ap: "-3", d: "D6+2", abilities: [] }]
+        },
+        {
+          id: "volkite-veuglaire",
+          name: "Volkite veuglaire",
+          type: "ranged",
+          profiles: [
+            { name: "Volkite veuglaire", range: "36\"", a: "4", skill: "3+", s: "8", ap: "0", d: "2", abilities: ["Devastating Wounds"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "protection-protocols-imperial-knights",
+          name: "Protection Protocols",
+          label: "Protection Protocols",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "fight"],
+          text: "You can use this ability: This unit is eligible to be targeted with the Heroic Intervention Stratagem even if it has already been targeted with that Stratagem this phase.\nReduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.\nThis unit's Heroic Intervention ability has no limit on its number of uses, and this use does not count toward that ability's limit for other units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-5 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -3 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "code-chivalric-imperial-knights",
+          name: "Code Chivalric",
+          label: "Code Chivalric",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Armiger Moirax",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-feet": "Armoured feet",
+        "conversion-beam-cannon": "Conversion beam cannon",
+        "graviton-pulsar": "Graviton pulsar",
+        "lightning-lock": "Lightning lock",
+        "rad-cleanser": "Rad cleanser",
+        "siege-claw": "Siege claw",
+        "volkite-veuglaire": "Volkite veuglaire"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Armiger Moirax",
+            label: "Armiger Moirax",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["armoured-feet", 1]]] },
+              {
+                picks: 2,
+                repeats: true,
+                choices: [
+                  [["conversion-beam-cannon", 1]],
+                  [["graviton-pulsar", 1]],
+                  [["lightning-lock", 1]],
+                  [["rad-cleanser", 1], ["siege-claw", 1]],
+                  [["volkite-veuglaire", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["armoured-feet", 1], ["graviton-pulsar", 1], ["volkite-veuglaire", 1]],
+            bare: 0,
+            caps: [
+              ["armoured-feet", 1],
+              ["conversion-beam-cannon", 2],
+              ["graviton-pulsar", 2],
+              ["lightning-lock", 2],
+              ["rad-cleanser", 2],
+              ["siege-claw", 2],
+              ["volkite-veuglaire", 2]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [1, 4]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "armiger-warglaive",
+      name: "Armiger Warglaive",
+      aliases: [],
+      bsdata: ["5bbd-c5d3-58d7-e391"],
+      itemRefs: {
+        "441c-a2a8-59a4-85a4": "meltagun",
+        "646c-5f7f-cd1c-d5c9": "questoris-heavy-stubber",
+        "93c3-d64f-2d6e-ea": "questoris-heavy-stubber",
+        "eedf-6059-a15-3c86": "questoris-heavy-stubber",
+        "f120-b686-d22f-e700": "reaper-chain-cleaver",
+        "b2b4-a523-8dc5-ca7c": "thermal-spear"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Imperium", "Armiger", "Warglaive", "Armiger Warglaive"],
+      factionKeywords: ["Imperial Knights"],
+      owned: ["Vehicle", "Walker", "Imperium", "Armiger", "Warglaive", "Armiger Warglaive", "Imperial Knights"],
+      detachmentKeywords: [["Battleline", "spearhead-at-arms"]],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 140, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "impetuous-glory-imperial-knights",
+        "deadly-demise",
+        "damaged",
+        "damaged-objective-control",
+        "code-chivalric-imperial-knights"
+      ],
+      profiles: [{ name: "Armiger Warglaive", stats: { M: "12\"", T: "9", SV: "3+", W: "14", LD: "7+", OC: "6", INV: "5+" }, notes: "" }],
+      base: "100mm",
+      weapons: [
+        {
+          id: "meltagun",
+          name: "Meltagun",
+          type: "ranged",
+          profiles: [{ name: "Meltagun", range: "12\"", a: "1", skill: "3+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2"] }]
+        },
+        {
+          id: "questoris-heavy-stubber",
+          name: "Questoris heavy stubber",
+          type: "ranged",
+          profiles: [
+            { name: "Questoris heavy stubber", range: "36\"", a: "3", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Rapid Fire 3"] }
+          ]
+        },
+        {
+          id: "reaper-chain-cleaver",
+          name: "Reaper chain-cleaver",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "8", skill: "3+", s: "8", ap: "-2", d: "1", abilities: [] },
+            { name: "Strike", range: "Melee", a: "4", skill: "3+", s: "10", ap: "-3", d: "3", abilities: [] }
+          ]
+        },
+        {
+          id: "thermal-spear",
+          name: "Thermal spear",
+          type: "ranged",
+          profiles: [{ name: "Thermal spear", range: "18\"", a: "2", skill: "3+", s: "12", ap: "-4", d: "D6", abilities: ["Melta 4"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "impetuous-glory-imperial-knights",
+          name: "Impetuous Glory",
+          label: "Impetuous Glory",
+          kind: "unit",
+          wargear: null,
+          phases: ["charge"],
+          text: "When this unit ends a Charge move, until the end of the turn:\n  - Add 1 to the Attacks characteristic of melee reaper chain\u2011cleaver \u2013 strike weapons equipped by this model.\n  - Add 2 to the Attacks characteristic of melee reaper chain\u2011cleaver \u2013 sweep weapons equipped by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-5 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -3 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "code-chivalric-imperial-knights",
+          name: "Code Chivalric",
+          label: "Code Chivalric",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Armiger Warglaive",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        meltagun: "Meltagun",
+        "questoris-heavy-stubber": "Questoris heavy stubber",
+        "reaper-chain-cleaver": "Reaper chain-cleaver",
+        "thermal-spear": "Thermal spear"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Armiger Warglaive",
+            label: "Armiger Warglaive",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["meltagun", 1], ["reaper-chain-cleaver", 1], ["thermal-spear", 1]],
+                  [["questoris-heavy-stubber", 1], ["reaper-chain-cleaver", 1], ["thermal-spear", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["questoris-heavy-stubber", 1], ["reaper-chain-cleaver", 1], ["thermal-spear", 1]],
+            bare: 0,
+            caps: [["meltagun", 1], ["questoris-heavy-stubber", 1], ["reaper-chain-cleaver", 1], ["thermal-spear", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "canis-rex",
+      name: "Canis Rex",
+      aliases: [],
+      bsdata: ["55fb-9c91-1a4f-3037", "84c0-f59d-901a-e94f"],
+      itemRefs: { "70b4-8523-6b7c-1b0a": "freedoms-hand", "f1aa-b2e0-2fa8-4c39": "las-impulsor-canis-rex" },
+      role: "epic-hero",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Titanic", "Towering", "Questoris", "Character", "Epic Hero", "Imperium", "Canis Rex"],
+      factionKeywords: ["Imperial Knights"],
+      owned: [
+        "Vehicle",
+        "Walker",
+        "Titanic",
+        "Towering",
+        "Questoris",
+        "Character",
+        "Epic Hero",
+        "Imperium",
+        "Canis Rex",
+        "Imperial Knights"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 415, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "chainbreaker-imperial-knights",
+        "legendary-freeblade-imperial-knights",
+        "deadly-demise",
+        "damaged",
+        "using-sir-hekhtur-imperial-knights",
+        "damaged-objective-control",
+        "code-chivalric-imperial-knights",
+        "super-heavy-walker-imperial-knights"
+      ],
+      profiles: [
+        {
+          name: "Canis Rex",
+          stats: { M: "10\"", T: "11", SV: "3+", W: "26", LD: "6+", OC: "10", INV: "-" },
+          notes: "Invulnerable save 5+ against ranged attacks"
+        }
+      ],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "chainbreaker-multi-laser",
+          name: "Questoris multi-laser",
+          type: "ranged",
+          profiles: [
+            { name: "Questoris multi-laser", range: "36\"", a: "4", skill: "2+", s: "6", ap: "0", d: "1", abilities: ["Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "freedoms-hand",
+          name: "Freedom\u2019s Hand",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "10", skill: "2+", s: "10", ap: "-2", d: "3", abilities: ["Sustained Hits 1"] },
+            { name: "Strike", range: "Melee", a: "5", skill: "2+", s: "20", ap: "-3", d: "9", abilities: ["Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "las-impulsor-canis-rex",
+          name: "Las-impulsor",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Low intensity",
+              range: "36\"",
+              a: "2D6",
+              skill: "2+",
+              s: "7",
+              ap: "-1",
+              d: "2",
+              abilities: ["Blast", "Sustained Hits 1"]
+            },
+            {
+              name: "High intensity",
+              range: "24\"",
+              a: "D6",
+              skill: "2+",
+              s: "14",
+              ap: "-3",
+              d: "4",
+              abilities: ["Blast", "Sustained Hits 1"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "chainbreaker-imperial-knights",
+          name: "Chainbreaker",
+          label: "Chainbreaker",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "At the start of each phase, you can use this ability, once per battle per unit, select one friendly IMPERIUM unit that is Battle-shocked and within 12\" of this model. That unit is no longer Battle-shocked.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "legendary-freeblade-imperial-knights",
+          name: "Legendary Freeblade",
+          label: "Legendary Freeblade",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "Once per turn, Stratagems that target this model cost 0 CP.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-9 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "using-sir-hekhtur-imperial-knights",
+          name: "Using Sir Hekhtur",
+          label: "Using Sir Hekhtur",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "fight"],
+          text: "If one or more CANIS REX models destroyed, this model can be set up on the battlefield from its Transport.\nFriendly units cannot target this model with Stratagems.\nThis unit is not destroyed until this model is also destroyed.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "code-chivalric-imperial-knights",
+          name: "Code Chivalric",
+          label: "Code Chivalric",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker-imperial-knights",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Canis Rex",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "chainbreaker-multi-laser": "Questoris multi-laser",
+        "freedoms-hand": "Freedom\u2019s Hand",
+        "las-impulsor-canis-rex": "Las-impulsor"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Canis Rex",
+            label: "Canis Rex",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["chainbreaker-multi-laser", 1], ["freedoms-hand", 1], ["las-impulsor-canis-rex", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["chainbreaker-multi-laser", 1], ["freedoms-hand", 1], ["las-impulsor-canis-rex", 1]],
+            bare: 0,
+            caps: [["chainbreaker-multi-laser", 1], ["freedoms-hand", 1], ["las-impulsor-canis-rex", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "cerastus-knight-acheron",
+      name: "Cerastus Knight Acheron",
+      aliases: [],
+      bsdata: ["11d3-167b-6dff-a4c2"],
+      itemRefs: {
+        "c7a9-11d4-625d-2787": "acheron-flame-cannon",
+        "1bbe-fc7c-926e-4181": "reaper-chainfist",
+        "e2aa-5218-7371-8066": "twin-heavy-bolter"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: [
+        "Vehicle",
+        "Walker",
+        "Character",
+        "Titanic",
+        "Towering",
+        "Imperium",
+        "Cerastus",
+        "Knight Acheron",
+        "Cerastus Knight Acheron"
+      ],
+      factionKeywords: ["Imperial Knights"],
+      owned: [
+        "Vehicle",
+        "Walker",
+        "Character",
+        "Titanic",
+        "Towering",
+        "Imperium",
+        "Cerastus",
+        "Knight Acheron",
+        "Cerastus Knight Acheron",
+        "Imperial Knights"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 380, 1, 1], [1, null, 395, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deadly-demise",
+        "searing-flames-imperial-knights",
+        "acherons-duty-imperial-knights",
+        "damaged",
+        "damaged-objective-control",
+        "code-chivalric-imperial-knights",
+        "super-heavy-walker-imperial-knights"
+      ],
+      profiles: [
+        {
+          name: "Cerastus Knight Acheron",
+          stats: { M: "12\"", T: "11", SV: "3+", W: "28", LD: "6+", OC: "10", INV: "-" },
+          notes: "Invulnerable save 5+ against ranged attacks"
+        }
+      ],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "acheron-flame-cannon",
+          name: "Acheron flame cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Acheron flame cannon",
+              range: "18\"",
+              a: "2D6",
+              skill: "N/A",
+              s: "8",
+              ap: "-1",
+              d: "2",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "reaper-chainfist",
+          name: "Reaper chainfist",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "12", skill: "3+", s: "9", ap: "-3", d: "2", abilities: [] },
+            { name: "Strike", range: "Melee", a: "4", skill: "3+", s: "14", ap: "-4", d: "6", abilities: [] }
+          ]
+        },
+        {
+          id: "twin-heavy-bolter",
+          name: "Twin heavy bolter",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin heavy bolter",
+              range: "36\"",
+              a: "3",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "2",
+              abilities: ["Sustained Hits 1", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6+2",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "searing-flames-imperial-knights",
+          name: "Searing Flames",
+          label: "Searing Flames",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the end of the phase:\n  - Select one enemy unit that was hit by an attack made by the triggering unit by Acheron flame cannon during that shooting sequence. That unit cannot benefit from Cover.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "acherons-duty-imperial-knights",
+          name: "Acheron\u2019s Duty",
+          label: "Acheron\u2019s Duty",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "At the start of the Fight phase, once per phase per army, while one or more this units Bondsman-affected by this unit:\n  For each enemy unit: While this unit is within Engagement Range of a friendly unit with the Acherons Duty ability, that unit must take a Battle-shock test, applying -1 to that test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-10 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "code-chivalric-imperial-knights",
+          name: "Code Chivalric",
+          label: "Code Chivalric",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker-imperial-knights",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Cerastus Knight Acheron",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "acheron-flame-cannon": "Acheron flame cannon",
+        "reaper-chainfist": "Reaper chainfist",
+        "twin-heavy-bolter": "Twin heavy bolter"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Cerastus Knight Acheron",
+            label: "Cerastus Knight Acheron",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["acheron-flame-cannon", 1], ["reaper-chainfist", 1], ["twin-heavy-bolter", 1]]] }
+            ],
+            alternate: [],
+            template: [["acheron-flame-cannon", 1], ["reaper-chainfist", 1], ["twin-heavy-bolter", 1]],
+            bare: 0,
+            caps: [["acheron-flame-cannon", 1], ["reaper-chainfist", 1], ["twin-heavy-bolter", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "cerastus-knight-atrapos",
+      name: "Cerastus Knight Atrapos",
+      aliases: [],
+      bsdata: ["37a7-d156-1e4c-8fe1"],
+      itemRefs: { "73e9-498e-2d97-e18": "atrapos-lascutter", "406-60ac-f728-9c6d": "graviton-singularity-cannon" },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: [
+        "Vehicle",
+        "Walker",
+        "Character",
+        "Titanic",
+        "Towering",
+        "Imperium",
+        "Cerastus",
+        "Knight Atrapos",
+        "Cerastus Knight Atrapos"
+      ],
+      factionKeywords: ["Imperial Knights"],
+      owned: [
+        "Vehicle",
+        "Walker",
+        "Character",
+        "Titanic",
+        "Towering",
+        "Imperium",
+        "Cerastus",
+        "Knight Atrapos",
+        "Cerastus Knight Atrapos",
+        "Imperial Knights"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 420, 1, 1], [1, null, 440, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "atrapos-duty-imperial-knights",
+        "macro-extinction-protocols-imperial-knights",
+        "deadly-demise",
+        "damaged",
+        "damaged-objective-control",
+        "code-chivalric-imperial-knights",
+        "super-heavy-walker-imperial-knights"
+      ],
+      profiles: [
+        { name: "Cerastus Knight Atrapos", stats: { M: "12\"", T: "11", SV: "3+", W: "28", LD: "6+", OC: "10", INV: "5+" }, notes: "" }
+      ],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "atrapos-lascutter",
+          name: "Atrapos lascutter",
+          type: "ranged",
+          profiles: [
+            { name: "Low intensity", range: "36\"", a: "2D6", skill: "3+", s: "7", ap: "-1", d: "2", abilities: ["Sustained Hits 1"] },
+            { name: "High intensity", range: "24\"", a: "D6", skill: "3+", s: "14", ap: "-3", d: "4", abilities: ["Sustained Hits 1"] },
+            { name: "Low intensity", range: "Melee", a: "12", skill: "3+", s: "7", ap: "-1", d: "2", abilities: ["Sustained Hits 1"] },
+            { name: "High intensity", range: "Melee", a: "6", skill: "3+", s: "14", ap: "-3", d: "4", abilities: ["Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "graviton-singularity-cannon",
+          name: "Graviton singularity cannon",
+          type: "ranged",
+          profiles: [
+            { name: "Contained", range: "24\"", a: "D3", skill: "3+", s: "16", ap: "-4", d: "D6+1", abilities: ["Blast"] },
+            {
+              name: "Singularity",
+              range: "24\"",
+              a: "D3",
+              skill: "3+",
+              s: "16",
+              ap: "-4",
+              d: "D6+1",
+              abilities: ["Blast", "Devastating Wounds", "Hazardous"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "atrapos-duty-imperial-knights",
+          name: "Atrapos\u2019 Duty (Bondsman)",
+          label: "Atrapos\u2019 Duty (Bondsman)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While the attacking unit is Bondsman-affected by this unit against TITANIC or TOWERING targets:\n  - You can re-roll Hit rolls for attacks made by friendly units.\n  - You can re-roll Wound rolls for attacks made by friendly units.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "macro-extinction-protocols-imperial-knights",
+          name: "Macro-extinction Protocols",
+          label: "Macro-extinction Protocols",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "Against MONSTER or VEHICLE targets:\n  - Add 1 to this model's Hit rolls.\n  - Against TITANIC or TOWERING targets, add 1 to this model's Wound rolls.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6+2",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-10 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "code-chivalric-imperial-knights",
+          name: "Code Chivalric",
+          label: "Code Chivalric",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker-imperial-knights",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Cerastus Knight Atrapos",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "atrapos-lascutter": "Atrapos lascutter", "graviton-singularity-cannon": "Graviton singularity cannon" },
+      loadout: {
+        rows: [
+          {
+            name: "Cerastus Knight Atrapos",
+            label: "Cerastus Knight Atrapos",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["atrapos-lascutter", 1], ["graviton-singularity-cannon", 1]]] }],
+            alternate: [],
+            template: [["atrapos-lascutter", 1], ["graviton-singularity-cannon", 1]],
+            bare: 0,
+            caps: [["atrapos-lascutter", 1], ["graviton-singularity-cannon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "cerastus-knight-castigator",
+      name: "Cerastus Knight Castigator",
+      aliases: [],
+      bsdata: ["1654-5c17-474e-2d84"],
+      itemRefs: { "ae5a-5dc6-9a19-d40": "castigator-bolt-cannon", "c4b7-de58-e772-4156": "tempest-warblade" },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: [
+        "Vehicle",
+        "Walker",
+        "Character",
+        "Titanic",
+        "Towering",
+        "Imperium",
+        "Cerastus",
+        "Knight Castigator",
+        "Cerastus Knight Castigator"
+      ],
+      factionKeywords: ["Imperial Knights"],
+      owned: [
+        "Vehicle",
+        "Walker",
+        "Character",
+        "Titanic",
+        "Towering",
+        "Imperium",
+        "Cerastus",
+        "Knight Castigator",
+        "Cerastus Knight Castigator",
+        "Imperial Knights"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 380, 1, 1], [1, null, 395, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "storm-of-bolts-imperial-knights",
+        "deadly-demise",
+        "castigators-duty-imperial-knights",
+        "damaged",
+        "damaged-objective-control",
+        "code-chivalric-imperial-knights",
+        "super-heavy-walker-imperial-knights"
+      ],
+      profiles: [
+        {
+          name: "Cerastus Knight Castigator",
+          stats: { M: "12\"", T: "11", SV: "3+", W: "28", LD: "6+", OC: "10", INV: "-" },
+          notes: "Invulnerable save 5+ against ranged attacks"
+        }
+      ],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "castigator-bolt-cannon",
+          name: "Castigator bolt cannon",
+          type: "ranged",
+          profiles: [
+            { name: "Castigator bolt cannon", range: "36\"", a: "18", skill: "3+", s: "6", ap: "-2", d: "2", abilities: ["Twin-linked"] }
+          ]
+        },
+        {
+          id: "tempest-warblade",
+          name: "Tempest warblade",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "12", skill: "3+", s: "9", ap: "-3", d: "2", abilities: [] },
+            { name: "Strike", range: "Melee", a: "4", skill: "3+", s: "14", ap: "-4", d: "6", abilities: [] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "storm-of-bolts-imperial-knights",
+          name: "Storm of Bolts",
+          label: "Storm of Bolts",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the start of your next turn:\n  - Select one enemy unit (excluding MONSTER or VEHICLE units) that was hit by an attack made by the triggering unit during that shooting sequence:\n    - While this model is on the battlefield, that unit is Suppressed.\n    - While this unit is Suppressed, subtract 1 from that unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6+2",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "castigators-duty-imperial-knights",
+          name: "Castigator\u2019s Duty",
+          label: "Castigator\u2019s Duty",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While the Castigators Duty is active:\n  - Ranged weapons equipped by this model gain [SUSTAINED HITS 1].\n  - Improve the Armour Penetration characteristic of ranged weapons equipped by this model by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-10 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "code-chivalric-imperial-knights",
+          name: "Code Chivalric",
+          label: "Code Chivalric",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker-imperial-knights",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Cerastus Knight Castigator",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "castigator-bolt-cannon": "Castigator bolt cannon", "tempest-warblade": "Tempest warblade" },
+      loadout: {
+        rows: [
+          {
+            name: "Cerastus Knight Castigator",
+            label: "Cerastus Knight Castigator",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["castigator-bolt-cannon", 1], ["tempest-warblade", 1]]] }],
+            alternate: [],
+            template: [["castigator-bolt-cannon", 1], ["tempest-warblade", 1]],
+            bare: 0,
+            caps: [["castigator-bolt-cannon", 1], ["tempest-warblade", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "cerastus-knight-lancer",
+      name: "Cerastus Knight Lancer",
+      aliases: [],
+      bsdata: ["9ee-e289-bc6c-d943"],
+      itemRefs: { "58f8-dd4e-bb8f-f357": "cerastus-shock-lance" },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Character", "Titanic", "Towering", "Imperium", "Cerastus", "Knight Lancer", "Cerastus Knight Lancer"],
+      factionKeywords: ["Imperial Knights"],
+      owned: [
+        "Vehicle",
+        "Walker",
+        "Character",
+        "Titanic",
+        "Towering",
+        "Imperium",
+        "Cerastus",
+        "Knight Lancer",
+        "Cerastus Knight Lancer",
+        "Imperial Knights"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 415, 1, 1], [1, null, 435, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "shock-charge-imperial-knights",
+        "deadly-demise",
+        "damaged",
+        "lancers-duty-imperial-knights",
+        "damaged-objective-control",
+        "code-chivalric-imperial-knights",
+        "super-heavy-walker-imperial-knights"
+      ],
+      profiles: [
+        { name: "Cerastus Knight Lancer", stats: { M: "14\"", T: "11", SV: "3+", W: "28", LD: "6+", OC: "10", INV: "4+" }, notes: "" }
+      ],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "cerastus-shock-lance",
+          name: "Cerastus shock lance",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Cerastus shock lance",
+              range: "12\"",
+              a: "6",
+              skill: "3+",
+              s: "6",
+              ap: "0",
+              d: "2",
+              abilities: ["Assault", "Sustained Hits 2"]
+            },
+            { name: "Sweep", range: "Melee", a: "10", skill: "2+", s: "10", ap: "-2", d: "3", abilities: [] },
+            { name: "Strike", range: "Melee", a: "5", skill: "2+", s: "20", ap: "-3", d: "8", abilities: ["Lance"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "shock-charge-imperial-knights",
+          name: "Shock Charge",
+          label: "Shock Charge",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "You can use this ability: The Crushing Impact Stratagem that targets this unit costs 0 CP.\nThis model's Crushing Impact ability has no limit on its number of uses, and this use does not count toward that ability's limit for other units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6+2",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-10 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "lancers-duty-imperial-knights",
+          name: "Lancer\u2019s Duty",
+          label: "Lancer\u2019s Duty",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "If a friendly model that is Bondsman-affected by this unit advanced this turn, that model is eligible to declare a charge even if it Advanced this turn.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "code-chivalric-imperial-knights",
+          name: "Code Chivalric",
+          label: "Code Chivalric",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker-imperial-knights",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Cerastus Knight Lancer",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "cerastus-shock-lance": "Cerastus shock lance" },
+      loadout: {
+        rows: [
+          {
+            name: "Cerastus Knight Lancer",
+            label: "Cerastus Knight Lancer",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["cerastus-shock-lance", 1]]] }],
+            alternate: [],
+            template: [["cerastus-shock-lance", 1]],
+            bare: 0,
+            caps: [["cerastus-shock-lance", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "knight-castellan",
+      name: "Knight Castellan",
+      aliases: [],
+      bsdata: ["6e36-f85-1c3b-8bf3"],
+      itemRefs: {
+        "18d7-565e-a1b7-4040": "plasma-decimator",
+        "58a1-cee7-82ae-f860": "shieldbreaker-missile-launcher",
+        "288c-1cbc-8340-9c0a": "titanic-feet-knight-castellan",
+        "65ed-f9fa-c767-15d": "twin-meltagun",
+        "5235-ab7-8eda-29b7": "twin-siegebreaker-cannon",
+        "4a7e-57b0-1b1a-b226": "volcano-lance"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Titanic", "Towering", "Dominus", "Character", "Imperium", "Knight Castellan"],
+      factionKeywords: ["Imperial Knights"],
+      owned: ["Vehicle", "Walker", "Titanic", "Towering", "Dominus", "Character", "Imperium", "Knight Castellan", "Imperial Knights"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 425, 1, 1], [1, null, 450, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "titan-hunter-imperial-knights",
+        "deadly-demise",
+        "damaged",
+        "ion-aegis-imperial-knights",
+        "damaged-objective-control",
+        "code-chivalric-imperial-knights",
+        "super-heavy-walker-imperial-knights"
+      ],
+      profiles: [
+        {
+          name: "Knight Castellan",
+          stats: { M: "8\"", T: "12", SV: "3+", W: "28", LD: "6+", OC: "10", INV: "-" },
+          notes: "Invulnerable save 5+ against ranged attacks"
+        }
+      ],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "plasma-decimator",
+          name: "Plasma decimator",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "48\"", a: "D6+3", skill: "3+", s: "8", ap: "-3", d: "2", abilities: ["Blast"] },
+            { name: "Supercharge", range: "48\"", a: "D6+3", skill: "3+", s: "9", ap: "-4", d: "3", abilities: ["Blast", "Hazardous"] }
+          ]
+        },
+        {
+          id: "shieldbreaker-missile-launcher",
+          name: "Shieldbreaker missile launcher",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Shieldbreaker missile launcher",
+              range: "72\"",
+              a: "1",
+              skill: "3+",
+              s: "12",
+              ap: "-6",
+              d: "D6+1",
+              abilities: ["Anti-Titanic 4+", "Devastating Wounds"]
+            }
+          ]
+        },
+        {
+          id: "titanic-feet-knight-castellan",
+          name: "Titanic feet",
+          type: "melee",
+          profiles: [{ name: "Titanic feet", range: "Melee", a: "4", skill: "4+", s: "8", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "twin-meltagun",
+          name: "Twin meltagun",
+          type: "ranged",
+          profiles: [
+            { name: "Twin meltagun", range: "12\"", a: "1", skill: "3+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2", "Twin-linked"] }
+          ]
+        },
+        {
+          id: "twin-siegebreaker-cannon",
+          name: "Twin siegebreaker cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin siegebreaker cannon",
+              range: "36\"",
+              a: "D6",
+              skill: "3+",
+              s: "6",
+              ap: "0",
+              d: "1",
+              abilities: ["Blast", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "volcano-lance",
+          name: "Volcano lance",
+          type: "ranged",
+          profiles: [{ name: "Volcano lance", range: "72\"", a: "D3", skill: "3+", s: "18", ap: "-5", d: "D6+8", abilities: ["Blast"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "titan-hunter-imperial-knights",
+          name: "Titan Hunter",
+          label: "Titan Hunter",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While making ranged attacks against MONSTER or VEHICLE targets, you can re-roll Damage rolls for attacks made by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6+2",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-10 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "ion-aegis-imperial-knights",
+          name: "Ion Aegis (Aura)",
+          label: "Ion Aegis (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While making ranged attacks, friendly ARMIGER models within 6\" of this model have the Benefit of Cover.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "code-chivalric-imperial-knights",
+          name: "Code Chivalric",
+          label: "Code Chivalric",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker-imperial-knights",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Knight Castellan",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "plasma-decimator": "Plasma decimator",
+        "shieldbreaker-missile-launcher": "Shieldbreaker missile launcher",
+        "titanic-feet-knight-castellan": "Titanic feet",
+        "twin-meltagun": "Twin meltagun",
+        "twin-siegebreaker-cannon": "Twin siegebreaker cannon",
+        "volcano-lance": "Volcano lance"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Knight Castellan",
+            label: "Knight Castellan",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [
+                    ["plasma-decimator", 1],
+                    ["shieldbreaker-missile-launcher", 1],
+                    ["titanic-feet-knight-castellan", 1],
+                    ["twin-meltagun", 2],
+                    ["twin-siegebreaker-cannon", 2],
+                    ["volcano-lance", 1]
+                  ],
+                  [
+                    ["plasma-decimator", 1],
+                    ["shieldbreaker-missile-launcher", 2],
+                    ["titanic-feet-knight-castellan", 1],
+                    ["twin-meltagun", 2],
+                    ["twin-siegebreaker-cannon", 1],
+                    ["volcano-lance", 1]
+                  ]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [
+              ["plasma-decimator", 1],
+              ["shieldbreaker-missile-launcher", 2],
+              ["titanic-feet-knight-castellan", 1],
+              ["twin-meltagun", 2],
+              ["twin-siegebreaker-cannon", 1],
+              ["volcano-lance", 1]
+            ],
+            bare: 0,
+            caps: [["plasma-decimator", 1], ["titanic-feet-knight-castellan", 1], ["volcano-lance", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "knight-crusader",
+      name: "Knight Crusader",
+      aliases: [],
+      bsdata: ["1e27-a6de-3840-a050"],
+      itemRefs: {
+        "4fc1-2679-a110-3cd": "avenger-gatling-cannon",
+        "ca02-db54-10e6-f20e": "heavy-flamer",
+        "45af-c931-489a-2f0e": "ironstorm-missile-pod",
+        "441c-a2a8-59a4-85a4": "meltagun",
+        "646c-5f7f-cd1c-d5c9": "questoris-heavy-stubber",
+        "93c3-d64f-2d6e-ea": "questoris-heavy-stubber",
+        "eedf-6059-a15-3c86": "questoris-heavy-stubber",
+        "d6c0-4d42-c3c4-db8a": "rapid-fire-battle-cannon",
+        "273-38fa-249e-3aa4": "stormspear-rocket-pod",
+        "86c9-46db-4de-4a5d": "thermal-cannon",
+        "288c-1cbc-8340-9c0a": "titanic-feet-knight-crusader",
+        "73fa-8625-9c1a-6652": "twin-icarus-autocannon"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Titanic", "Towering", "Questoris", "Character", "Imperium", "Knight Crusader"],
+      factionKeywords: ["Imperial Knights"],
+      owned: ["Vehicle", "Walker", "Titanic", "Towering", "Questoris", "Character", "Imperium", "Knight Crusader", "Imperial Knights"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 395, 1, 1], [1, null, 415, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [["rapid-fire-battle-cannon", 15]],
+      abilityIds: [
+        "punishing-salvoes-imperial-knights",
+        "deadly-demise",
+        "crusaders-duty-imperial-knights",
+        "damaged",
+        "damaged-objective-control",
+        "code-chivalric-imperial-knights",
+        "super-heavy-walker-imperial-knights"
+      ],
+      profiles: [
+        {
+          name: "Knight Crusader",
+          stats: { M: "10\"", T: "11", SV: "3+", W: "26", LD: "6+", OC: "10", INV: "-" },
+          notes: "Invulnerable save 5+ against ranged attacks"
+        }
+      ],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "avenger-gatling-cannon",
+          name: "Avenger gatling cannon",
+          type: "ranged",
+          profiles: [{ name: "Avenger gatling cannon", range: "36\"", a: "18", skill: "3+", s: "6", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "heavy-flamer",
+          name: "Heavy flamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Heavy flamer",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "ironstorm-missile-pod",
+          name: "Ironstorm missile pod",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Ironstorm missile pod",
+              range: "48\"",
+              a: "D6+1",
+              skill: "3+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Blast", "Indirect Fire"]
+            }
+          ]
+        },
+        {
+          id: "meltagun",
+          name: "Meltagun",
+          type: "ranged",
+          profiles: [{ name: "Meltagun", range: "12\"", a: "1", skill: "3+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2"] }]
+        },
+        {
+          id: "questoris-heavy-stubber",
+          name: "Questoris heavy stubber",
+          type: "ranged",
+          profiles: [
+            { name: "Questoris heavy stubber", range: "36\"", a: "3", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Rapid Fire 3"] }
+          ]
+        },
+        {
+          id: "rapid-fire-battle-cannon",
+          name: "Rapid-fire battle cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Rapid-fire battle cannon",
+              range: "72\"",
+              a: "D6+3",
+              skill: "3+",
+              s: "10",
+              ap: "-1",
+              d: "3",
+              abilities: ["Blast", "Rapid Fire D6+3"]
+            }
+          ]
+        },
+        {
+          id: "stormspear-rocket-pod",
+          name: "Stormspear rocket pod",
+          type: "ranged",
+          profiles: [{ name: "Stormspear rocket pod", range: "48\"", a: "3", skill: "3+", s: "8", ap: "-2", d: "D6", abilities: [] }]
+        },
+        {
+          id: "thermal-cannon",
+          name: "Thermal cannon",
+          type: "ranged",
+          profiles: [
+            { name: "Thermal cannon", range: "24\"", a: "2D3", skill: "3+", s: "12", ap: "-4", d: "D6", abilities: ["Blast", "Melta 6"] }
+          ]
+        },
+        {
+          id: "titanic-feet-knight-crusader",
+          name: "Titanic feet",
+          type: "melee",
+          profiles: [{ name: "Titanic feet", range: "Melee", a: "4", skill: "4+", s: "8", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "twin-icarus-autocannon",
+          name: "Twin Icarus autocannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin Icarus autocannon",
+              range: "48\"",
+              a: "3",
+              skill: "3+",
+              s: "7",
+              ap: "-1",
+              d: "2",
+              abilities: ["Anti-Fly 2+", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "punishing-salvoes-imperial-knights",
+          name: "Punishing Salvoes",
+          label: "Punishing Salvoes",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "shooting", "fight"],
+          text: "During your Movement phase, if this model remained stationary this turn, until the end of the turn, ranged weapons equipped by this model gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "crusaders-duty-imperial-knights",
+          name: "Crusader\u2019s Duty",
+          label: "Crusader\u2019s Duty",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While the attacking unit is Bondsman-affected by this unit, while making ranged attacks, add 1 to friendly units' Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-9 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "code-chivalric-imperial-knights",
+          name: "Code Chivalric",
+          label: "Code Chivalric",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker-imperial-knights",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Knight Crusader",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "avenger-gatling-cannon": "Avenger gatling cannon",
+        "heavy-flamer": "Heavy flamer",
+        "ironstorm-missile-pod": "Ironstorm missile pod",
+        meltagun: "Meltagun",
+        "questoris-heavy-stubber": "Questoris heavy stubber",
+        "rapid-fire-battle-cannon": "Rapid-fire battle cannon",
+        "stormspear-rocket-pod": "Stormspear rocket pod",
+        "thermal-cannon": "Thermal cannon",
+        "titanic-feet-knight-crusader": "Titanic feet",
+        "twin-icarus-autocannon": "Twin Icarus autocannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Knight Crusader",
+            label: "Knight Crusader",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[], [["ironstorm-missile-pod", 1]], [["stormspear-rocket-pod", 1]], [["twin-icarus-autocannon", 1]]]
+              },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["avenger-gatling-cannon", 1], ["heavy-flamer", 1], ["titanic-feet-knight-crusader", 1]]]
+              },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["meltagun", 1], ["questoris-heavy-stubber", 1], ["rapid-fire-battle-cannon", 1]],
+                  [["meltagun", 1], ["thermal-cannon", 1]],
+                  [["questoris-heavy-stubber", 1], ["thermal-cannon", 1]],
+                  [["questoris-heavy-stubber", 2], ["rapid-fire-battle-cannon", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [
+              ["avenger-gatling-cannon", 1],
+              ["heavy-flamer", 1],
+              ["meltagun", 1],
+              ["thermal-cannon", 1],
+              ["titanic-feet-knight-crusader", 1]
+            ],
+            bare: 0,
+            caps: [
+              ["avenger-gatling-cannon", 1],
+              ["heavy-flamer", 1],
+              ["ironstorm-missile-pod", 1],
+              ["meltagun", 1],
+              ["questoris-heavy-stubber", 2],
+              ["rapid-fire-battle-cannon", 1],
+              ["stormspear-rocket-pod", 1],
+              ["thermal-cannon", 1],
+              ["titanic-feet-knight-crusader", 1],
+              ["twin-icarus-autocannon", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "knight-defender",
+      name: "Knight Defender",
+      aliases: [],
+      bsdata: ["f12b-ca2a-9c87-79bb"],
+      itemRefs: {
+        "d956-a7af-5c96-2577": "conversion-beam-obliterator",
+        "6bdb-2665-95ec-fcde": "phosphor-blaster",
+        "615e-5655-130f-d14a": "plasma-executor",
+        "288c-1cbc-8340-9c0a": "titanic-feet-knight-defender",
+        "dbc9-8e4f-edf0-f9d6": "twin-incendine-combustor"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Titanic", "Towering", "Questoris", "Character", "Imperium", "Knight Defender"],
+      factionKeywords: ["Imperial Knights"],
+      owned: ["Vehicle", "Walker", "Titanic", "Towering", "Questoris", "Character", "Imperium", "Knight Defender", "Imperial Knights"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 385, 1, 1], [1, null, 405, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deadly-demise",
+        "selfless-protector-imperial-knights",
+        "damaged",
+        "defenders-duty-imperial-knights",
+        "damaged-objective-control",
+        "code-chivalric-imperial-knights",
+        "super-heavy-walker-imperial-knights"
+      ],
+      profiles: [
+        {
+          name: "Knight Defender",
+          stats: { M: "10\"", T: "11", SV: "3+", W: "26", LD: "6+", OC: "10", INV: "-" },
+          notes: "Invulnerable save 4+ against ranged attacks"
+        }
+      ],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "conversion-beam-obliterator",
+          name: "Conversion beam obliterator",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Conversion beam obliterator",
+              range: "36\"",
+              a: "3",
+              skill: "3+",
+              s: "12",
+              ap: "-2",
+              d: "4",
+              abilities: ["Conversion", "Sustained Hits D3"]
+            }
+          ]
+        },
+        {
+          id: "phosphor-blaster",
+          name: "Phosphor blaster",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Phosphor blaster",
+              range: "24\"",
+              a: "1",
+              skill: "3+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Ignores Cover", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "plasma-executor",
+          name: "Plasma executor",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "36\"", a: "D6+3", skill: "3+", s: "8", ap: "-2", d: "2", abilities: ["Blast"] },
+            { name: "Supercharge", range: "36\"", a: "D6+3", skill: "3+", s: "9", ap: "-3", d: "3", abilities: ["Blast", "Hazardous"] }
+          ]
+        },
+        {
+          id: "titanic-feet-knight-defender",
+          name: "Titanic feet",
+          type: "melee",
+          profiles: [{ name: "Titanic feet", range: "Melee", a: "4", skill: "4+", s: "8", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "twin-incendine-combustor",
+          name: "Twin incendine combustor",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin incendine combustor",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "selfless-protector-imperial-knights",
+          name: "Selfless Protector",
+          label: "Selfless Protector",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "When a ranged attack is allocated to a friendly IMPERIAL KNIGHTS model, unless the target is not fully visible to the attacking model because of this model, until the attacking unit finishes resolving its attacks:\n  - That model has the Benefit of Cover.\n  - That model has a 4+ invulnerable save.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-9 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "defenders-duty-imperial-knights",
+          name: "Defender\u2019s Duty",
+          label: "Defender\u2019s Duty",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When damage is allocated, while the Defenders Duty is active, subtract 1 from the Damage characteristic of that attack.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "code-chivalric-imperial-knights",
+          name: "Code Chivalric",
+          label: "Code Chivalric",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker-imperial-knights",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Knight Defender",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "conversion-beam-obliterator": "Conversion beam obliterator",
+        "phosphor-blaster": "Phosphor blaster",
+        "plasma-executor": "Plasma executor",
+        "titanic-feet-knight-defender": "Titanic feet",
+        "twin-incendine-combustor": "Twin incendine combustor"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Knight Defender",
+            label: "Knight Defender",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [
+                    ["conversion-beam-obliterator", 1],
+                    ["phosphor-blaster", 1],
+                    ["plasma-executor", 1],
+                    ["titanic-feet-knight-defender", 1],
+                    ["twin-incendine-combustor", 1]
+                  ]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [],
+            bare: 0,
+            caps: [
+              ["conversion-beam-obliterator", 1],
+              ["phosphor-blaster", 1],
+              ["plasma-executor", 1],
+              ["titanic-feet-knight-defender", 1],
+              ["twin-incendine-combustor", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "knight-destrier",
+      name: "Knight Destrier",
+      aliases: [],
+      bsdata: ["10d8-d702-f556-5d3c"],
+      itemRefs: {
+        "3ded-7df8-ef3e-913a": "chastiser-gatling-cannon",
+        "fc2d-063a-a9fa-968f": "frag-bombard",
+        "646c-5f7f-cd1c-d5c9": "questoris-heavy-stubber-knight-destrier",
+        "93c3-d64f-2d6e-ea": "questoris-heavy-stubber-knight-destrier",
+        "eedf-6059-a15-3c86": "questoris-heavy-stubber-knight-destrier",
+        "c62a-bc9c-37fb-2b36": "titanic-feet-knight-destrier",
+        "5eae-6800-eb4f-7dc4": "bellatus-reaper-chainsword",
+        "bd55-f48e-6fef-7932": "thundershock-spear"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Titanic", "Towering", "Bellatus", "Character", "Imperium", "Knight Destrier"],
+      factionKeywords: ["Imperial Knights"],
+      owned: ["Vehicle", "Walker", "Titanic", "Towering", "Bellatus", "Character", "Imperium", "Knight Destrier", "Imperial Knights"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 265, 1, 2], [1, null, 280, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "ram-jets-imperial-knights",
+        "thundercharge-imperial-knights",
+        "saturation-fire-imperial-knights",
+        "deadly-demise",
+        "damaged",
+        "damaged-objective-control",
+        "code-chivalric-imperial-knights",
+        "super-heavy-walker-imperial-knights"
+      ],
+      profiles: [
+        {
+          name: "Knight Destrier",
+          stats: { M: "12\"", T: "10", SV: "3+", W: "18", LD: "6+", OC: "8", INV: "-" },
+          notes: "Invulnerable save 5+ against ranged attacks"
+        }
+      ],
+      base: "150 x 95mm",
+      weapons: [
+        {
+          id: "chastiser-gatling-cannon",
+          name: "Chastiser gatling cannon",
+          type: "ranged",
+          profiles: [
+            { name: "Chastiser gatling cannon", range: "24\"", a: "12", skill: "3+", s: "6", ap: "-1", d: "2", abilities: ["Assault"] }
+          ]
+        },
+        {
+          id: "frag-bombard",
+          name: "Frag bombard",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Frag bombard",
+              range: "24\"",
+              a: "D6+3",
+              skill: "3+",
+              s: "7",
+              ap: "-1",
+              d: "2",
+              abilities: ["Rapid Fire D6+3", "Blast", "Assault"]
+            }
+          ]
+        },
+        {
+          id: "questoris-heavy-stubber-knight-destrier",
+          name: "Questoris heavy stubber",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Questoris heavy stubber",
+              range: "36\"",
+              a: "6",
+              skill: "3+",
+              s: "4",
+              ap: "-1",
+              d: "1",
+              abilities: ["Assault", "Rapid Fire 3"]
+            }
+          ]
+        },
+        {
+          id: "titanic-feet-knight-destrier",
+          name: "Titanic feet",
+          type: "melee",
+          profiles: [{ name: "Titanic feet", range: "Melee", a: "4", skill: "4+", s: "8", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "bellatus-reaper-chainsword",
+          name: "Bellatus reaper chainsword",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "10", skill: "3+", s: "8", ap: "-2", d: "2", abilities: [] },
+            { name: "Strike", range: "Melee", a: "5", skill: "3+", s: "12", ap: "-3", d: "D3+3", abilities: [] }
+          ]
+        },
+        {
+          id: "thundershock-spear",
+          name: "Thundershock spear",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "8", skill: "3+", s: "6", ap: "-3", d: "2", abilities: ["Lance"] },
+            { name: "Strike", range: "Melee", a: "4", skill: "3+", s: "12", ap: "-3", d: "D3+3", abilities: ["Lance"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "ram-jets-imperial-knights",
+          name: "Ram Jets",
+          label: "Ram Jets",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this unit is selected to make a Normal or Advance move, until the end of the phase, add D3\" to this model's Move characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "thundercharge-imperial-knights",
+          name: "Thundercharge",
+          label: "Thundercharge",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "If this model is equipped with one weapon named \"Thundershock spear\" and this model is equipped with one weapon named \"Bellatus reaper chainsword\", add 2 to the Attacks characteristic of melee weapons equipped by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "saturation-fire-imperial-knights",
+          name: "Saturation Fire",
+          label: "Saturation Fire",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While making ranged attacks, while the target is within range of an objective marker, ranged weapons equipped by this model gain [IGNORES COVER].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-6 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -4 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "code-chivalric-imperial-knights",
+          name: "Code Chivalric",
+          label: "Code Chivalric",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker-imperial-knights",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Knight Destrier",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "chastiser-gatling-cannon": "Chastiser gatling cannon",
+        "frag-bombard": "Frag bombard",
+        "questoris-heavy-stubber-knight-destrier": "Questoris heavy stubber",
+        "titanic-feet-knight-destrier": "Titanic feet",
+        "bellatus-reaper-chainsword": "Bellatus reaper chainsword",
+        "thundershock-spear": "Thundershock spear"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Knight Destrier",
+            label: "Knight Destrier",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["bellatus-reaper-chainsword", 1], ["chastiser-gatling-cannon", 1]],
+                  [["bellatus-reaper-chainsword", 1], ["frag-bombard", 1]],
+                  [["bellatus-reaper-chainsword", 1], ["thundershock-spear", 1]],
+                  [["chastiser-gatling-cannon", 1], ["frag-bombard", 1]],
+                  [["chastiser-gatling-cannon", 1], ["thundershock-spear", 1]],
+                  [["frag-bombard", 1], ["thundershock-spear", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["questoris-heavy-stubber-knight-destrier", 1], ["titanic-feet-knight-destrier", 1]]] }
+            ],
+            alternate: [],
+            template: [
+              ["chastiser-gatling-cannon", 1],
+              ["frag-bombard", 1],
+              ["questoris-heavy-stubber-knight-destrier", 1],
+              ["titanic-feet-knight-destrier", 1]
+            ],
+            bare: 0,
+            caps: [
+              ["bellatus-reaper-chainsword", 2],
+              ["chastiser-gatling-cannon", 1],
+              ["frag-bombard", 1],
+              ["questoris-heavy-stubber-knight-destrier", 1],
+              ["thundershock-spear", 2],
+              ["titanic-feet-knight-destrier", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[3], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "knight-errant",
+      name: "Knight Errant",
+      aliases: [],
+      bsdata: ["9efd-ec72-353f-4b23"],
+      itemRefs: {
+        "45af-c931-489a-2f0e": "ironstorm-missile-pod",
+        "441c-a2a8-59a4-85a4": "meltagun",
+        "646c-5f7f-cd1c-d5c9": "questoris-heavy-stubber",
+        "93c3-d64f-2d6e-ea": "questoris-heavy-stubber",
+        "eedf-6059-a15-3c86": "questoris-heavy-stubber",
+        "1187-f3db-ea97-bada": "reaper-chainsword",
+        "273-38fa-249e-3aa4": "stormspear-rocket-pod",
+        "86c9-46db-4de-4a5d": "thermal-cannon",
+        "46b4-d0f2-76f3-1fbb": "thunderstrike-gauntlet",
+        "73fa-8625-9c1a-6652": "twin-icarus-autocannon"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Titanic", "Towering", "Questoris", "Character", "Imperium", "Knight Errant"],
+      factionKeywords: ["Imperial Knights"],
+      owned: ["Vehicle", "Walker", "Titanic", "Towering", "Questoris", "Character", "Imperium", "Knight Errant", "Imperial Knights"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 355, 1, 2], [1, null, 370, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "aggressive-assault-imperial-knights",
+        "deadly-demise",
+        "damaged",
+        "errants-duty-imperial-knights",
+        "damaged-objective-control",
+        "code-chivalric-imperial-knights",
+        "super-heavy-walker-imperial-knights"
+      ],
+      profiles: [
+        {
+          name: "Knight Errant",
+          stats: { M: "10\"", T: "11", SV: "3+", W: "26", LD: "6+", OC: "10", INV: "-" },
+          notes: "Invulnerable save 5+ against ranged attacks"
+        }
+      ],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "ironstorm-missile-pod",
+          name: "Ironstorm missile pod",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Ironstorm missile pod",
+              range: "48\"",
+              a: "D6+1",
+              skill: "3+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Blast", "Indirect Fire"]
+            }
+          ]
+        },
+        {
+          id: "meltagun",
+          name: "Meltagun",
+          type: "ranged",
+          profiles: [{ name: "Meltagun", range: "12\"", a: "1", skill: "3+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2"] }]
+        },
+        {
+          id: "questoris-heavy-stubber",
+          name: "Questoris heavy stubber",
+          type: "ranged",
+          profiles: [
+            { name: "Questoris heavy stubber", range: "36\"", a: "3", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Rapid Fire 3"] }
+          ]
+        },
+        {
+          id: "reaper-chainsword",
+          name: "Reaper chainsword",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "12", skill: "3+", s: "9", ap: "-3", d: "2", abilities: [] },
+            { name: "Strike", range: "Melee", a: "4", skill: "3+", s: "14", ap: "-4", d: "6", abilities: [] }
+          ]
+        },
+        {
+          id: "stormspear-rocket-pod",
+          name: "Stormspear rocket pod",
+          type: "ranged",
+          profiles: [{ name: "Stormspear rocket pod", range: "48\"", a: "3", skill: "3+", s: "8", ap: "-2", d: "D6", abilities: [] }]
+        },
+        {
+          id: "thermal-cannon",
+          name: "Thermal cannon",
+          type: "ranged",
+          profiles: [
+            { name: "Thermal cannon", range: "24\"", a: "2D3", skill: "3+", s: "12", ap: "-4", d: "D6", abilities: ["Blast", "Melta 6"] }
+          ]
+        },
+        {
+          id: "thunderstrike-gauntlet",
+          name: "Thunderstrike gauntlet",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "8", skill: "3+", s: "10", ap: "-2", d: "3", abilities: [] },
+            { name: "Strike", range: "Melee", a: "4", skill: "3+", s: "20", ap: "-3", d: "8", abilities: [] }
+          ]
+        },
+        {
+          id: "twin-icarus-autocannon",
+          name: "Twin Icarus autocannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin Icarus autocannon",
+              range: "48\"",
+              a: "3",
+              skill: "3+",
+              s: "7",
+              ap: "-1",
+              d: "2",
+              abilities: ["Anti-Fly 2+", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "aggressive-assault-imperial-knights",
+          name: "Aggressive Assault",
+          label: "Aggressive Assault",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While making ranged attacks, if the target is the closest eligible target, add 1 to this model's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-9 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "errants-duty-imperial-knights",
+          name: "Errant\u2019s Duty",
+          label: "Errant\u2019s Duty",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While the Errants Duty is active, you can use this ability:\n  - You can re-roll the Advance roll.\n  - Ranged weapons equipped by models in this unit gain [ASSAULT].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "code-chivalric-imperial-knights",
+          name: "Code Chivalric",
+          label: "Code Chivalric",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker-imperial-knights",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Knight Errant",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "ironstorm-missile-pod": "Ironstorm missile pod",
+        meltagun: "Meltagun",
+        "questoris-heavy-stubber": "Questoris heavy stubber",
+        "reaper-chainsword": "Reaper chainsword",
+        "stormspear-rocket-pod": "Stormspear rocket pod",
+        "thermal-cannon": "Thermal cannon",
+        "thunderstrike-gauntlet": "Thunderstrike gauntlet",
+        "twin-icarus-autocannon": "Twin Icarus autocannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Knight Errant",
+            label: "Knight Errant",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[], [["ironstorm-missile-pod", 1]], [["stormspear-rocket-pod", 1]], [["twin-icarus-autocannon", 1]]]
+              },
+              { picks: 1, repeats: false, choices: [[["meltagun", 1]], [["questoris-heavy-stubber", 1]]] },
+              { picks: 1, repeats: false, choices: [[["reaper-chainsword", 1]], [["thunderstrike-gauntlet", 1]]] },
+              { picks: 1, repeats: false, choices: [[["thermal-cannon", 1]]] }
+            ],
+            alternate: [],
+            template: [["meltagun", 1], ["reaper-chainsword", 1], ["thermal-cannon", 1]],
+            bare: 0,
+            caps: [
+              ["ironstorm-missile-pod", 1],
+              ["meltagun", 1],
+              ["questoris-heavy-stubber", 1],
+              ["reaper-chainsword", 1],
+              ["stormspear-rocket-pod", 1],
+              ["thermal-cannon", 1],
+              ["thunderstrike-gauntlet", 1],
+              ["twin-icarus-autocannon", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "knight-gallant",
+      name: "Knight Gallant",
+      aliases: [],
+      bsdata: ["eb4-4a67-11e9-3cb8"],
+      itemRefs: {
+        "45af-c931-489a-2f0e": "ironstorm-missile-pod",
+        "441c-a2a8-59a4-85a4": "meltagun",
+        "646c-5f7f-cd1c-d5c9": "questoris-heavy-stubber",
+        "93c3-d64f-2d6e-ea": "questoris-heavy-stubber",
+        "eedf-6059-a15-3c86": "questoris-heavy-stubber",
+        "528-89bb-c0a5-99e7": "reaper-chainsword-knight-gallant",
+        "273-38fa-249e-3aa4": "stormspear-rocket-pod",
+        "78c6-6f21-6c74-ebc6": "thunderstrike-gauntlet-knight-gallant",
+        "73fa-8625-9c1a-6652": "twin-icarus-autocannon"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Titanic", "Towering", "Questoris", "Character", "Imperium", "Knight Gallant"],
+      factionKeywords: ["Imperial Knights"],
+      owned: ["Vehicle", "Walker", "Titanic", "Towering", "Questoris", "Character", "Imperium", "Knight Gallant", "Imperial Knights"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 355, 1, 2], [1, null, 370, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "martial-pride-imperial-knights",
+        "deadly-demise",
+        "damaged",
+        "gallants-duty-imperial-knights",
+        "damaged-objective-control",
+        "code-chivalric-imperial-knights",
+        "super-heavy-walker-imperial-knights"
+      ],
+      profiles: [
+        {
+          name: "Knight Gallant",
+          stats: { M: "12\"", T: "11", SV: "3+", W: "26", LD: "6+", OC: "10", INV: "-" },
+          notes: "Invulnerable save 5+ against ranged attacks"
+        }
+      ],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "ironstorm-missile-pod",
+          name: "Ironstorm missile pod",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Ironstorm missile pod",
+              range: "48\"",
+              a: "D6+1",
+              skill: "3+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Blast", "Indirect Fire"]
+            }
+          ]
+        },
+        {
+          id: "meltagun",
+          name: "Meltagun",
+          type: "ranged",
+          profiles: [{ name: "Meltagun", range: "12\"", a: "1", skill: "3+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2"] }]
+        },
+        {
+          id: "questoris-heavy-stubber",
+          name: "Questoris heavy stubber",
+          type: "ranged",
+          profiles: [
+            { name: "Questoris heavy stubber", range: "36\"", a: "3", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Rapid Fire 3"] }
+          ]
+        },
+        {
+          id: "reaper-chainsword-knight-gallant",
+          name: "Reaper chainsword",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "18", skill: "2+", s: "9", ap: "-3", d: "2", abilities: ["Lethal Hits"] },
+            { name: "Strike", range: "Melee", a: "6", skill: "2+", s: "14", ap: "-4", d: "6", abilities: ["Devastating Wounds"] }
+          ]
+        },
+        {
+          id: "stormspear-rocket-pod",
+          name: "Stormspear rocket pod",
+          type: "ranged",
+          profiles: [{ name: "Stormspear rocket pod", range: "48\"", a: "3", skill: "3+", s: "8", ap: "-2", d: "D6", abilities: [] }]
+        },
+        {
+          id: "thunderstrike-gauntlet-knight-gallant",
+          name: "Thunderstrike gauntlet",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "12", skill: "2+", s: "10", ap: "-2", d: "3", abilities: ["Lethal Hits"] },
+            { name: "Strike", range: "Melee", a: "6", skill: "2+", s: "20", ap: "-3", d: "8", abilities: ["Devastating Wounds"] }
+          ]
+        },
+        {
+          id: "twin-icarus-autocannon",
+          name: "Twin Icarus autocannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin Icarus autocannon",
+              range: "48\"",
+              a: "3",
+              skill: "3+",
+              s: "7",
+              ap: "-1",
+              d: "2",
+              abilities: ["Anti-Fly 2+", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "martial-pride-imperial-knights",
+          name: "Martial Pride",
+          label: "Martial Pride",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "When this unit ends a Consolidation move, if you are engaged on one or more fronts, add 3\" to this unit's Consolidation moves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-9 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "gallants-duty-imperial-knights",
+          name: "Gallant\u2019s Duty",
+          label: "Gallant\u2019s Duty",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While the Gallants Duty is active:\n  - You can re-roll the Charge roll.\n  - While making melee attacks, you can re-roll Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "code-chivalric-imperial-knights",
+          name: "Code Chivalric",
+          label: "Code Chivalric",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker-imperial-knights",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Knight Gallant",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "ironstorm-missile-pod": "Ironstorm missile pod",
+        meltagun: "Meltagun",
+        "questoris-heavy-stubber": "Questoris heavy stubber",
+        "reaper-chainsword-knight-gallant": "Reaper chainsword",
+        "stormspear-rocket-pod": "Stormspear rocket pod",
+        "thunderstrike-gauntlet-knight-gallant": "Thunderstrike gauntlet",
+        "twin-icarus-autocannon": "Twin Icarus autocannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Knight Gallant",
+            label: "Knight Gallant",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[], [["ironstorm-missile-pod", 1]], [["stormspear-rocket-pod", 1]], [["twin-icarus-autocannon", 1]]]
+              },
+              { picks: 1, repeats: false, choices: [[["meltagun", 1]], [["questoris-heavy-stubber", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["reaper-chainsword-knight-gallant", 1], ["thunderstrike-gauntlet-knight-gallant", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["meltagun", 1], ["reaper-chainsword-knight-gallant", 1], ["thunderstrike-gauntlet-knight-gallant", 1]],
+            bare: 0,
+            caps: [
+              ["ironstorm-missile-pod", 1],
+              ["meltagun", 1],
+              ["questoris-heavy-stubber", 1],
+              ["reaper-chainsword-knight-gallant", 1],
+              ["stormspear-rocket-pod", 1],
+              ["thunderstrike-gauntlet-knight-gallant", 1],
+              ["twin-icarus-autocannon", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "knight-paladin",
+      name: "Knight Paladin",
+      aliases: [],
+      bsdata: ["8441-8356-5e7c-69ee"],
+      itemRefs: {
+        "45af-c931-489a-2f0e": "ironstorm-missile-pod",
+        "441c-a2a8-59a4-85a4": "meltagun",
+        "646c-5f7f-cd1c-d5c9": "questoris-heavy-stubber",
+        "93c3-d64f-2d6e-ea": "questoris-heavy-stubber",
+        "eedf-6059-a15-3c86": "questoris-heavy-stubber",
+        "d6c0-4d42-c3c4-db8a": "rapid-fire-battle-cannon",
+        "1187-f3db-ea97-bada": "reaper-chainsword",
+        "273-38fa-249e-3aa4": "stormspear-rocket-pod",
+        "46b4-d0f2-76f3-1fbb": "thunderstrike-gauntlet",
+        "73fa-8625-9c1a-6652": "twin-icarus-autocannon"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Titanic", "Towering", "Questoris", "Character", "Imperium", "Knight Paladin"],
+      factionKeywords: ["Imperial Knights"],
+      owned: ["Vehicle", "Walker", "Titanic", "Towering", "Questoris", "Character", "Imperium", "Knight Paladin", "Imperial Knights"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 375, 1, 2], [1, null, 390, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "seasoned-noble-imperial-knights",
+        "deadly-demise",
+        "damaged",
+        "paladins-duty-imperial-knights",
+        "damaged-objective-control",
+        "code-chivalric-imperial-knights",
+        "super-heavy-walker-imperial-knights"
+      ],
+      profiles: [
+        {
+          name: "Knight Paladin",
+          stats: { M: "10\"", T: "11", SV: "3+", W: "26", LD: "6+", OC: "10", INV: "-" },
+          notes: "Invulnerable save 5+ against ranged attacks"
+        }
+      ],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "ironstorm-missile-pod",
+          name: "Ironstorm missile pod",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Ironstorm missile pod",
+              range: "48\"",
+              a: "D6+1",
+              skill: "3+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Blast", "Indirect Fire"]
+            }
+          ]
+        },
+        {
+          id: "meltagun",
+          name: "Meltagun",
+          type: "ranged",
+          profiles: [{ name: "Meltagun", range: "12\"", a: "1", skill: "3+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2"] }]
+        },
+        {
+          id: "questoris-heavy-stubber",
+          name: "Questoris heavy stubber",
+          type: "ranged",
+          profiles: [
+            { name: "Questoris heavy stubber", range: "36\"", a: "3", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Rapid Fire 3"] }
+          ]
+        },
+        {
+          id: "rapid-fire-battle-cannon",
+          name: "Rapid-fire battle cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Rapid-fire battle cannon",
+              range: "72\"",
+              a: "D6+3",
+              skill: "3+",
+              s: "10",
+              ap: "-1",
+              d: "3",
+              abilities: ["Blast", "Rapid Fire D6+3"]
+            }
+          ]
+        },
+        {
+          id: "reaper-chainsword",
+          name: "Reaper chainsword",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "12", skill: "3+", s: "9", ap: "-3", d: "2", abilities: [] },
+            { name: "Strike", range: "Melee", a: "4", skill: "3+", s: "14", ap: "-4", d: "6", abilities: [] }
+          ]
+        },
+        {
+          id: "stormspear-rocket-pod",
+          name: "Stormspear rocket pod",
+          type: "ranged",
+          profiles: [{ name: "Stormspear rocket pod", range: "48\"", a: "3", skill: "3+", s: "8", ap: "-2", d: "D6", abilities: [] }]
+        },
+        {
+          id: "thunderstrike-gauntlet",
+          name: "Thunderstrike gauntlet",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "8", skill: "3+", s: "10", ap: "-2", d: "3", abilities: [] },
+            { name: "Strike", range: "Melee", a: "4", skill: "3+", s: "20", ap: "-3", d: "8", abilities: [] }
+          ]
+        },
+        {
+          id: "twin-icarus-autocannon",
+          name: "Twin Icarus autocannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin Icarus autocannon",
+              range: "48\"",
+              a: "3",
+              skill: "3+",
+              s: "7",
+              ap: "-1",
+              d: "2",
+              abilities: ["Anti-Fly 2+", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "seasoned-noble-imperial-knights",
+          name: "Seasoned Noble",
+          label: "Seasoned Noble",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While making ranged attacks, if the target is the closest eligible target, improve this model's Armour Penetration characteristic by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-9 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "paladins-duty-imperial-knights",
+          name: "Paladin\u2019s Duty",
+          label: "Paladin\u2019s Duty",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While the Paladins Duty is active:\n  - This unit's weapons gain [LETHAL HITS].\n  - Melee weapons equipped by models in this unit gain [LANCE].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "code-chivalric-imperial-knights",
+          name: "Code Chivalric",
+          label: "Code Chivalric",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker-imperial-knights",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Knight Paladin",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "ironstorm-missile-pod": "Ironstorm missile pod",
+        meltagun: "Meltagun",
+        "questoris-heavy-stubber": "Questoris heavy stubber",
+        "rapid-fire-battle-cannon": "Rapid-fire battle cannon",
+        "reaper-chainsword": "Reaper chainsword",
+        "stormspear-rocket-pod": "Stormspear rocket pod",
+        "thunderstrike-gauntlet": "Thunderstrike gauntlet",
+        "twin-icarus-autocannon": "Twin Icarus autocannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Knight Paladin",
+            label: "Knight Paladin",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[], [["ironstorm-missile-pod", 1]], [["stormspear-rocket-pod", 1]], [["twin-icarus-autocannon", 1]]]
+              },
+              { picks: 1, repeats: false, choices: [[["meltagun", 1], ["questoris-heavy-stubber", 1]], [["questoris-heavy-stubber", 2]]] },
+              { picks: 1, repeats: false, choices: [[["rapid-fire-battle-cannon", 1]]] },
+              { picks: 1, repeats: false, choices: [[["reaper-chainsword", 1]], [["thunderstrike-gauntlet", 1]]] }
+            ],
+            alternate: [],
+            template: [["meltagun", 1], ["questoris-heavy-stubber", 1], ["rapid-fire-battle-cannon", 1], ["reaper-chainsword", 1]],
+            bare: 0,
+            caps: [
+              ["ironstorm-missile-pod", 1],
+              ["meltagun", 1],
+              ["questoris-heavy-stubber", 2],
+              ["rapid-fire-battle-cannon", 1],
+              ["reaper-chainsword", 1],
+              ["stormspear-rocket-pod", 1],
+              ["thunderstrike-gauntlet", 1],
+              ["twin-icarus-autocannon", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "knight-preceptor",
+      name: "Knight Preceptor",
+      aliases: [],
+      bsdata: ["ebd9-7175-3f0c-72a9"],
+      itemRefs: {
+        "45af-c931-489a-2f0e": "ironstorm-missile-pod",
+        "e1a0-435d-be85-5e07": "las-impulsor",
+        "441c-a2a8-59a4-85a4": "meltagun",
+        "646c-5f7f-cd1c-d5c9": "questoris-heavy-stubber",
+        "93c3-d64f-2d6e-ea": "questoris-heavy-stubber",
+        "eedf-6059-a15-3c86": "questoris-heavy-stubber",
+        "43a9-66c5-ec02-baa9": "questoris-multi-laser",
+        "1187-f3db-ea97-bada": "reaper-chainsword",
+        "273-38fa-249e-3aa4": "stormspear-rocket-pod",
+        "46b4-d0f2-76f3-1fbb": "thunderstrike-gauntlet",
+        "73fa-8625-9c1a-6652": "twin-icarus-autocannon"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Titanic", "Towering", "Questoris", "Character", "Imperium", "Knight Preceptor"],
+      factionKeywords: ["Imperial Knights"],
+      owned: ["Vehicle", "Walker", "Titanic", "Towering", "Questoris", "Character", "Imperium", "Knight Preceptor", "Imperial Knights"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 365, 1, 2], [1, null, 380, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "exemplar-of-the-code-imperial-knights",
+        "mentor-imperial-knights",
+        "deadly-demise",
+        "damaged",
+        "damaged-objective-control",
+        "code-chivalric-imperial-knights",
+        "super-heavy-walker-imperial-knights"
+      ],
+      profiles: [
+        {
+          name: "Knight Preceptor",
+          stats: { M: "10\"", T: "11", SV: "3+", W: "26", LD: "6+", OC: "10", INV: "-" },
+          notes: "Invulnerable save 5+ against ranged attacks"
+        }
+      ],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "ironstorm-missile-pod",
+          name: "Ironstorm missile pod",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Ironstorm missile pod",
+              range: "48\"",
+              a: "D6+1",
+              skill: "3+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Blast", "Indirect Fire"]
+            }
+          ]
+        },
+        {
+          id: "las-impulsor",
+          name: "Las-impulsor",
+          type: "ranged",
+          profiles: [
+            { name: "Low intensity", range: "36\"", a: "2D6", skill: "3+", s: "7", ap: "-1", d: "2", abilities: ["Blast"] },
+            { name: "High intensity", range: "24\"", a: "D6", skill: "3+", s: "14", ap: "-3", d: "4", abilities: ["Blast"] }
+          ]
+        },
+        {
+          id: "meltagun",
+          name: "Meltagun",
+          type: "ranged",
+          profiles: [{ name: "Meltagun", range: "12\"", a: "1", skill: "3+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2"] }]
+        },
+        {
+          id: "questoris-heavy-stubber",
+          name: "Questoris heavy stubber",
+          type: "ranged",
+          profiles: [
+            { name: "Questoris heavy stubber", range: "36\"", a: "3", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Rapid Fire 3"] }
+          ]
+        },
+        {
+          id: "questoris-multi-laser",
+          name: "Questoris multi-laser",
+          type: "ranged",
+          profiles: [{ name: "Questoris multi-laser", range: "36\"", a: "4", skill: "3+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "reaper-chainsword",
+          name: "Reaper chainsword",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "12", skill: "3+", s: "9", ap: "-3", d: "2", abilities: [] },
+            { name: "Strike", range: "Melee", a: "4", skill: "3+", s: "14", ap: "-4", d: "6", abilities: [] }
+          ]
+        },
+        {
+          id: "stormspear-rocket-pod",
+          name: "Stormspear rocket pod",
+          type: "ranged",
+          profiles: [{ name: "Stormspear rocket pod", range: "48\"", a: "3", skill: "3+", s: "8", ap: "-2", d: "D6", abilities: [] }]
+        },
+        {
+          id: "thunderstrike-gauntlet",
+          name: "Thunderstrike gauntlet",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "8", skill: "3+", s: "10", ap: "-2", d: "3", abilities: [] },
+            { name: "Strike", range: "Melee", a: "4", skill: "3+", s: "20", ap: "-3", d: "8", abilities: [] }
+          ]
+        },
+        {
+          id: "twin-icarus-autocannon",
+          name: "Twin Icarus autocannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin Icarus autocannon",
+              range: "48\"",
+              a: "3",
+              skill: "3+",
+              s: "7",
+              ap: "-1",
+              d: "2",
+              abilities: ["Anti-Fly 2+", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "exemplar-of-the-code-imperial-knights",
+          name: "Exemplar of the Code",
+          label: "Exemplar of the Code",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "At the start of the battle:\n  - Select one enemy unit (your Quarry target). When your Quarry target is destroyed, you may select one enemy unit to replace it. Only one such designation can be active for this unit. For the rest of the battle, each time this model makes an attack against it, while this unit is a Quarry, you can re-roll Wound rolls for attacks made by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "mentor-imperial-knights",
+          name: "Mentor (Bondsman)",
+          label: "Mentor (Bondsman)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While the attacking unit is Bondsman-affected by this unit and this unit is a Quarry, you can re-roll Wound rolls for attacks made by friendly units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-9 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "code-chivalric-imperial-knights",
+          name: "Code Chivalric",
+          label: "Code Chivalric",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker-imperial-knights",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Knight Preceptor",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "ironstorm-missile-pod": "Ironstorm missile pod",
+        "las-impulsor": "Las-impulsor",
+        meltagun: "Meltagun",
+        "questoris-heavy-stubber": "Questoris heavy stubber",
+        "questoris-multi-laser": "Questoris multi-laser",
+        "reaper-chainsword": "Reaper chainsword",
+        "stormspear-rocket-pod": "Stormspear rocket pod",
+        "thunderstrike-gauntlet": "Thunderstrike gauntlet",
+        "twin-icarus-autocannon": "Twin Icarus autocannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Knight Preceptor",
+            label: "Knight Preceptor",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[], [["ironstorm-missile-pod", 1]], [["stormspear-rocket-pod", 1]], [["twin-icarus-autocannon", 1]]]
+              },
+              { picks: 1, repeats: false, choices: [[["las-impulsor", 1]]] },
+              { picks: 1, repeats: false, choices: [[["meltagun", 1]], [["questoris-heavy-stubber", 1]], [["questoris-multi-laser", 1]]] },
+              { picks: 1, repeats: false, choices: [[["reaper-chainsword", 1]], [["thunderstrike-gauntlet", 1]]] }
+            ],
+            alternate: [],
+            template: [["las-impulsor", 1], ["questoris-multi-laser", 1], ["reaper-chainsword", 1]],
+            bare: 0,
+            caps: [
+              ["ironstorm-missile-pod", 1],
+              ["las-impulsor", 1],
+              ["meltagun", 1],
+              ["questoris-heavy-stubber", 1],
+              ["questoris-multi-laser", 1],
+              ["reaper-chainsword", 1],
+              ["stormspear-rocket-pod", 1],
+              ["thunderstrike-gauntlet", 1],
+              ["twin-icarus-autocannon", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [2], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "knight-valiant",
+      name: "Knight Valiant",
+      aliases: [],
+      bsdata: ["8fb9-50b2-adc6-161a"],
+      itemRefs: {
+        "be5c-af2b-86d3-da18": "conflagration-cannon",
+        "58a1-cee7-82ae-f860": "shieldbreaker-missile-launcher",
+        "9a45-74ba-e166-9692": "thundercoil-harpoon",
+        "288c-1cbc-8340-9c0a": "titanic-feet-knight-valiant",
+        "65ed-f9fa-c767-15d": "twin-meltagun",
+        "5235-ab7-8eda-29b7": "twin-siegebreaker-cannon"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Titanic", "Towering", "Dominus", "Character", "Imperium", "Knight Valiant"],
+      factionKeywords: ["Imperial Knights"],
+      owned: ["Vehicle", "Walker", "Titanic", "Towering", "Dominus", "Character", "Imperium", "Knight Valiant", "Imperial Knights"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 390, 1, 2], [1, null, 405, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "ion-aegis-imperial-knights",
+        "thundershock-imperial-knights",
+        "deadly-demise",
+        "damaged",
+        "damaged-objective-control",
+        "code-chivalric-imperial-knights",
+        "super-heavy-walker-imperial-knights"
+      ],
+      profiles: [
+        {
+          name: "Knight Valiant",
+          stats: { M: "8\"", T: "12", SV: "3+", W: "28", LD: "6+", OC: "10", INV: "-" },
+          notes: "Invulnerable save 5+ against ranged attacks"
+        }
+      ],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "conflagration-cannon",
+          name: "Conflagration cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Conflagration cannon",
+              range: "18\"",
+              a: "3D6",
+              skill: "N/A",
+              s: "8",
+              ap: "-1",
+              d: "2",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "shieldbreaker-missile-launcher",
+          name: "Shieldbreaker missile launcher",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Shieldbreaker missile launcher",
+              range: "72\"",
+              a: "1",
+              skill: "3+",
+              s: "12",
+              ap: "-6",
+              d: "D6+1",
+              abilities: ["Anti-Titanic 4+", "Devastating Wounds"]
+            }
+          ]
+        },
+        {
+          id: "thundercoil-harpoon",
+          name: "Thundercoil harpoon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Thundercoil harpoon",
+              range: "12\"",
+              a: "D3",
+              skill: "3+",
+              s: "24",
+              ap: "-6",
+              d: "10",
+              abilities: ["Blast", "Devastating Wounds"]
+            }
+          ]
+        },
+        {
+          id: "titanic-feet-knight-valiant",
+          name: "Titanic feet",
+          type: "melee",
+          profiles: [{ name: "Titanic feet", range: "Melee", a: "4", skill: "4+", s: "8", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "twin-meltagun",
+          name: "Twin meltagun",
+          type: "ranged",
+          profiles: [
+            { name: "Twin meltagun", range: "12\"", a: "1", skill: "3+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2", "Twin-linked"] }
+          ]
+        },
+        {
+          id: "twin-siegebreaker-cannon",
+          name: "Twin siegebreaker cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin siegebreaker cannon",
+              range: "36\"",
+              a: "D6",
+              skill: "3+",
+              s: "6",
+              ap: "0",
+              d: "1",
+              abilities: ["Blast", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "ion-aegis-imperial-knights",
+          name: "Ion Aegis (Aura)",
+          label: "Ion Aegis (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While making ranged attacks, friendly ARMIGER models within 6\" of this model have the Benefit of Cover.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "thundershock-imperial-knights",
+          name: "Thundershock",
+          label: "Thundershock",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "During your Shooting phase:\n  - When this model selects its targets with thundercoil harpoon weapons:\n    For each enemy unit that is the same unit as the target unit or an enemy unit within 6\" of the target unit:\n      - Roll one D6: on a 4+, that unit is struck by arcing energies until the end of the phase.\n  - After this model resolves its attacks:\n    For each unit that is struck by arcing energies: That unit suffers D3 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6+2",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-10 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "code-chivalric-imperial-knights",
+          name: "Code Chivalric",
+          label: "Code Chivalric",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker-imperial-knights",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Knight Valiant",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "conflagration-cannon": "Conflagration cannon",
+        "shieldbreaker-missile-launcher": "Shieldbreaker missile launcher",
+        "thundercoil-harpoon": "Thundercoil harpoon",
+        "titanic-feet-knight-valiant": "Titanic feet",
+        "twin-meltagun": "Twin meltagun",
+        "twin-siegebreaker-cannon": "Twin siegebreaker cannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Knight Valiant",
+            label: "Knight Valiant",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [
+                    ["conflagration-cannon", 1],
+                    ["shieldbreaker-missile-launcher", 1],
+                    ["thundercoil-harpoon", 1],
+                    ["titanic-feet-knight-valiant", 1],
+                    ["twin-meltagun", 2],
+                    ["twin-siegebreaker-cannon", 2]
+                  ],
+                  [
+                    ["conflagration-cannon", 1],
+                    ["shieldbreaker-missile-launcher", 2],
+                    ["thundercoil-harpoon", 1],
+                    ["titanic-feet-knight-valiant", 1],
+                    ["twin-meltagun", 2],
+                    ["twin-siegebreaker-cannon", 1]
+                  ]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [
+              ["conflagration-cannon", 1],
+              ["shieldbreaker-missile-launcher", 2],
+              ["thundercoil-harpoon", 1],
+              ["titanic-feet-knight-valiant", 1],
+              ["twin-meltagun", 2],
+              ["twin-siegebreaker-cannon", 1]
+            ],
+            bare: 0,
+            caps: [["conflagration-cannon", 1], ["thundercoil-harpoon", 1], ["titanic-feet-knight-valiant", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "knight-warden",
+      name: "Knight Warden",
+      aliases: [],
+      bsdata: ["c609-c87e-f9dd-5006"],
+      itemRefs: {
+        "4fc1-2679-a110-3cd": "avenger-gatling-cannon",
+        "ca02-db54-10e6-f20e": "heavy-flamer",
+        "45af-c931-489a-2f0e": "ironstorm-missile-pod",
+        "441c-a2a8-59a4-85a4": "meltagun",
+        "646c-5f7f-cd1c-d5c9": "questoris-heavy-stubber",
+        "93c3-d64f-2d6e-ea": "questoris-heavy-stubber",
+        "eedf-6059-a15-3c86": "questoris-heavy-stubber",
+        "1187-f3db-ea97-bada": "reaper-chainsword",
+        "273-38fa-249e-3aa4": "stormspear-rocket-pod",
+        "46b4-d0f2-76f3-1fbb": "thunderstrike-gauntlet",
+        "73fa-8625-9c1a-6652": "twin-icarus-autocannon"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Titanic", "Towering", "Questoris", "Character", "Imperium", "Knight Warden"],
+      factionKeywords: ["Imperial Knights"],
+      owned: ["Vehicle", "Walker", "Titanic", "Towering", "Questoris", "Character", "Imperium", "Knight Warden", "Imperial Knights"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 365, 1, 2], [1, null, 380, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "thin-their-ranks-imperial-knights",
+        "deadly-demise",
+        "damaged",
+        "wardens-duty-imperial-knights",
+        "damaged-objective-control",
+        "code-chivalric-imperial-knights",
+        "super-heavy-walker-imperial-knights"
+      ],
+      profiles: [
+        {
+          name: "Knight Warden",
+          stats: { M: "10\"", T: "11", SV: "3+", W: "26", LD: "6+", OC: "10", INV: "-" },
+          notes: "Invulnerable save 5+ against ranged attacks"
+        }
+      ],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "avenger-gatling-cannon",
+          name: "Avenger gatling cannon",
+          type: "ranged",
+          profiles: [{ name: "Avenger gatling cannon", range: "36\"", a: "18", skill: "3+", s: "6", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "heavy-flamer",
+          name: "Heavy flamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Heavy flamer",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "ironstorm-missile-pod",
+          name: "Ironstorm missile pod",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Ironstorm missile pod",
+              range: "48\"",
+              a: "D6+1",
+              skill: "3+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Blast", "Indirect Fire"]
+            }
+          ]
+        },
+        {
+          id: "meltagun",
+          name: "Meltagun",
+          type: "ranged",
+          profiles: [{ name: "Meltagun", range: "12\"", a: "1", skill: "3+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2"] }]
+        },
+        {
+          id: "questoris-heavy-stubber",
+          name: "Questoris heavy stubber",
+          type: "ranged",
+          profiles: [
+            { name: "Questoris heavy stubber", range: "36\"", a: "3", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Rapid Fire 3"] }
+          ]
+        },
+        {
+          id: "reaper-chainsword",
+          name: "Reaper chainsword",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "12", skill: "3+", s: "9", ap: "-3", d: "2", abilities: [] },
+            { name: "Strike", range: "Melee", a: "4", skill: "3+", s: "14", ap: "-4", d: "6", abilities: [] }
+          ]
+        },
+        {
+          id: "stormspear-rocket-pod",
+          name: "Stormspear rocket pod",
+          type: "ranged",
+          profiles: [{ name: "Stormspear rocket pod", range: "48\"", a: "3", skill: "3+", s: "8", ap: "-2", d: "D6", abilities: [] }]
+        },
+        {
+          id: "thunderstrike-gauntlet",
+          name: "Thunderstrike gauntlet",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "8", skill: "3+", s: "10", ap: "-2", d: "3", abilities: [] },
+            { name: "Strike", range: "Melee", a: "4", skill: "3+", s: "20", ap: "-3", d: "8", abilities: [] }
+          ]
+        },
+        {
+          id: "twin-icarus-autocannon",
+          name: "Twin Icarus autocannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin Icarus autocannon",
+              range: "48\"",
+              a: "3",
+              skill: "3+",
+              s: "7",
+              ap: "-1",
+              d: "2",
+              abilities: ["Anti-Fly 2+", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "thin-their-ranks-imperial-knights",
+          name: "Thin Their Ranks",
+          label: "Thin Their Ranks",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While making ranged attacks, while the target does not have the MONSTER or VEHICLE keyword, ranged weapons equipped by this model gain [DEVASTATING WOUNDS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-9 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "wardens-duty-imperial-knights",
+          name: "Warden\u2019s Duty",
+          label: "Warden\u2019s Duty",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While the Wardens Duty is active:\n  - This unit's weapons gain [SUSTAINED HITS 1].\n  - Ranged weapons equipped by models in this unit gain [IGNORES COVER].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "code-chivalric-imperial-knights",
+          name: "Code Chivalric",
+          label: "Code Chivalric",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker-imperial-knights",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Knight Warden",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "avenger-gatling-cannon": "Avenger gatling cannon",
+        "heavy-flamer": "Heavy flamer",
+        "ironstorm-missile-pod": "Ironstorm missile pod",
+        meltagun: "Meltagun",
+        "questoris-heavy-stubber": "Questoris heavy stubber",
+        "reaper-chainsword": "Reaper chainsword",
+        "stormspear-rocket-pod": "Stormspear rocket pod",
+        "thunderstrike-gauntlet": "Thunderstrike gauntlet",
+        "twin-icarus-autocannon": "Twin Icarus autocannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Knight Warden",
+            label: "Knight Warden",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[], [["ironstorm-missile-pod", 1]], [["stormspear-rocket-pod", 1]], [["twin-icarus-autocannon", 1]]]
+              },
+              { picks: 1, repeats: false, choices: [[["avenger-gatling-cannon", 1], ["heavy-flamer", 1]]] },
+              { picks: 1, repeats: false, choices: [[["meltagun", 1]], [["questoris-heavy-stubber", 1]]] },
+              { picks: 1, repeats: false, choices: [[["reaper-chainsword", 1]], [["thunderstrike-gauntlet", 1]]] }
+            ],
+            alternate: [],
+            template: [["avenger-gatling-cannon", 1], ["heavy-flamer", 1], ["meltagun", 1], ["reaper-chainsword", 1]],
+            bare: 0,
+            caps: [
+              ["avenger-gatling-cannon", 1],
+              ["heavy-flamer", 1],
+              ["ironstorm-missile-pod", 1],
+              ["meltagun", 1],
+              ["questoris-heavy-stubber", 1],
+              ["reaper-chainsword", 1],
+              ["stormspear-rocket-pod", 1],
+              ["thunderstrike-gauntlet", 1],
+              ["twin-icarus-autocannon", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "questoris-knight-magaera",
+      name: "Questoris Knight Magaera",
+      aliases: [],
+      bsdata: ["adfa-19fc-7337-7350"],
+      itemRefs: {
+        "399f-6556-27f-71": "hekaton-siege-claw",
+        "2708-f76a-56f1-f55e": "lightning-cannon",
+        "6da8-51ad-1ce1-cd25": "phased-plasma-fusil",
+        "1187-f3db-ea97-bada": "reaper-chainsword",
+        "3c65-a624-17db-64c4": "twin-rad-cleanser"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: [
+        "Vehicle",
+        "Walker",
+        "Character",
+        "Titanic",
+        "Towering",
+        "Imperium",
+        "Questoris",
+        "Knight Magaera",
+        "Questoris Knight Magaera"
+      ],
+      factionKeywords: ["Imperial Knights"],
+      owned: [
+        "Vehicle",
+        "Walker",
+        "Character",
+        "Titanic",
+        "Towering",
+        "Imperium",
+        "Questoris",
+        "Knight Magaera",
+        "Questoris Knight Magaera",
+        "Imperial Knights"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 385, 1, 1], [1, null, 400, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "repair-auto-simulacra-imperial-knights",
+        "deadly-demise",
+        "damaged",
+        "magaeras-duty-imperial-knights",
+        "damaged-objective-control",
+        "code-chivalric-imperial-knights",
+        "super-heavy-walker-imperial-knights"
+      ],
+      profiles: [
+        { name: "Questoris Knight Magaera", stats: { M: "10\"", T: "11", SV: "3+", W: "26", LD: "6+", OC: "10", INV: "5+" }, notes: "" }
+      ],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "hekaton-siege-claw",
+          name: "Hekaton siege claw",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "8", skill: "3+", s: "10", ap: "-2", d: "3", abilities: [] },
+            { name: "Strike", range: "Melee", a: "4", skill: "3+", s: "20", ap: "-3", d: "8", abilities: [] }
+          ]
+        },
+        {
+          id: "lightning-cannon",
+          name: "Lightning cannon",
+          type: "ranged",
+          profiles: [
+            { name: "Lightning cannon", range: "48\"", a: "12", skill: "3+", s: "9", ap: "0", d: "2", abilities: ["Sustained Hits 2"] }
+          ]
+        },
+        {
+          id: "phased-plasma-fusil",
+          name: "Phased plasma-fusil",
+          type: "ranged",
+          profiles: [
+            { name: "Phased plasma-fusil", range: "24\"", a: "2", skill: "3+", s: "8", ap: "-3", d: "2", abilities: ["Rapid Fire 2"] }
+          ]
+        },
+        {
+          id: "reaper-chainsword",
+          name: "Reaper chainsword",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "12", skill: "3+", s: "9", ap: "-3", d: "2", abilities: [] },
+            { name: "Strike", range: "Melee", a: "4", skill: "3+", s: "14", ap: "-4", d: "6", abilities: [] }
+          ]
+        },
+        {
+          id: "twin-rad-cleanser",
+          name: "Twin rad cleanser",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin rad cleanser",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "2",
+              ap: "0",
+              d: "1",
+              abilities: ["Anti-Infantry 2+", "Ignores Cover", "Torrent", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "repair-auto-simulacra-imperial-knights",
+          name: "Repair Auto-simulacra",
+          label: "Repair Auto-simulacra",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "At the end of your Command phase, this model regains up to D3 lost wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-9 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "magaeras-duty-imperial-knights",
+          name: "Magaera\u2019s Duty",
+          label: "Magaera\u2019s Duty",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While the Magaeras Duty is active, while making ranged attacks, if the target is the closest eligible target:\n  - Improve this unit's Strength characteristic by 1.\n  - Improve this unit's Armour Penetration characteristic by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "code-chivalric-imperial-knights",
+          name: "Code Chivalric",
+          label: "Code Chivalric",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker-imperial-knights",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Questoris Knight Magaera",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "hekaton-siege-claw": "Hekaton siege claw",
+        "lightning-cannon": "Lightning cannon",
+        "phased-plasma-fusil": "Phased plasma-fusil",
+        "reaper-chainsword": "Reaper chainsword",
+        "twin-rad-cleanser": "Twin rad cleanser"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Questoris Knight Magaera",
+            label: "Questoris Knight Magaera",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["hekaton-siege-claw", 1], ["twin-rad-cleanser", 1]], [["reaper-chainsword", 1]]] },
+              { picks: 1, repeats: false, choices: [[["lightning-cannon", 1], ["phased-plasma-fusil", 1]]] }
+            ],
+            alternate: [],
+            template: [["lightning-cannon", 1], ["phased-plasma-fusil", 1], ["reaper-chainsword", 1]],
+            bare: 0,
+            caps: [
+              ["hekaton-siege-claw", 1],
+              ["lightning-cannon", 1],
+              ["phased-plasma-fusil", 1],
+              ["reaper-chainsword", 1],
+              ["twin-rad-cleanser", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "questoris-knight-styrix",
+      name: "Questoris Knight Styrix",
+      aliases: [],
+      bsdata: ["f8f3-a438-1212-93e8"],
+      itemRefs: {
+        "1f25-f0ec-aeea-b440": "graviton-crusher",
+        "399f-6556-27f-71": "hekaton-siege-claw",
+        "1187-f3db-ea97-bada": "reaper-chainsword",
+        "3c65-a624-17db-64c4": "twin-rad-cleanser",
+        "b689-ef77-3687-fa10": "volkite-chierovile"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: [
+        "Vehicle",
+        "Walker",
+        "Character",
+        "Titanic",
+        "Towering",
+        "Imperium",
+        "Questoris",
+        "Knight Styrix",
+        "Questoris Knight Styrix"
+      ],
+      factionKeywords: ["Imperial Knights"],
+      owned: [
+        "Vehicle",
+        "Walker",
+        "Character",
+        "Titanic",
+        "Towering",
+        "Imperium",
+        "Questoris",
+        "Knight Styrix",
+        "Questoris Knight Styrix",
+        "Imperial Knights"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 375, 1, 1], [1, null, 390, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "grav-pinned-imperial-knights",
+        "deadly-demise",
+        "damaged",
+        "styrixs-duty-imperial-knights",
+        "damaged-objective-control",
+        "code-chivalric-imperial-knights",
+        "super-heavy-walker-imperial-knights"
+      ],
+      profiles: [
+        { name: "Questoris Knight Styrix", stats: { M: "10\"", T: "11", SV: "3+", W: "26", LD: "6+", OC: "10", INV: "5+" }, notes: "" }
+      ],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "graviton-crusher",
+          name: "Graviton crusher",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Graviton crusher",
+              range: "18\"",
+              a: "3",
+              skill: "3+",
+              s: "6",
+              ap: "-1",
+              d: "2",
+              abilities: ["Anti-Vehicle 2+", "Blast"]
+            }
+          ]
+        },
+        {
+          id: "hekaton-siege-claw",
+          name: "Hekaton siege claw",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "8", skill: "3+", s: "10", ap: "-2", d: "3", abilities: [] },
+            { name: "Strike", range: "Melee", a: "4", skill: "3+", s: "20", ap: "-3", d: "8", abilities: [] }
+          ]
+        },
+        {
+          id: "reaper-chainsword",
+          name: "Reaper chainsword",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "12", skill: "3+", s: "9", ap: "-3", d: "2", abilities: [] },
+            { name: "Strike", range: "Melee", a: "4", skill: "3+", s: "14", ap: "-4", d: "6", abilities: [] }
+          ]
+        },
+        {
+          id: "twin-rad-cleanser",
+          name: "Twin rad cleanser",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin rad cleanser",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "2",
+              ap: "0",
+              d: "1",
+              abilities: ["Anti-Infantry 2+", "Ignores Cover", "Torrent", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "volkite-chierovile",
+          name: "Volkite chierovile",
+          type: "ranged",
+          profiles: [
+            { name: "Volkite chierovile", range: "30\"", a: "12", skill: "3+", s: "12", ap: "0", d: "3", abilities: ["Devastating Wounds"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "grav-pinned-imperial-knights",
+          name: "Grav-pinned",
+          label: "Grav-pinned",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "shooting"],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the end of your opponent's next turn:\n  For each enemy INFANTRY unit that was hit by an attack made by the triggering unit by graviton crusher during that shooting sequence:\n    - That unit is grav-pinned.\n    - While the Grav Pinned is active, subtract 2\" from that unit's Move characteristic.\n    - While the Grav Pinned is active, subtract 2 from that unit's Charge rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-9 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "styrixs-duty-imperial-knights",
+          name: "Styrix\u2019s Duty",
+          label: "Styrix\u2019s Duty",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this unit is selected to shoot or when this unit is selected to fight or after the triggering unit resolves its attacks, while the Styrixs Duty is active:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence. That unit must take a Battle-shock test, applying -1 to that test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "code-chivalric-imperial-knights",
+          name: "Code Chivalric",
+          label: "Code Chivalric",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker-imperial-knights",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Questoris Knight Styrix",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "graviton-crusher": "Graviton crusher",
+        "hekaton-siege-claw": "Hekaton siege claw",
+        "reaper-chainsword": "Reaper chainsword",
+        "twin-rad-cleanser": "Twin rad cleanser",
+        "volkite-chierovile": "Volkite chierovile"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Questoris Knight Styrix",
+            label: "Questoris Knight Styrix",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["graviton-crusher", 1], ["volkite-chierovile", 1]]] },
+              { picks: 1, repeats: false, choices: [[["hekaton-siege-claw", 1], ["twin-rad-cleanser", 1]], [["reaper-chainsword", 1]]] }
+            ],
+            alternate: [],
+            template: [["graviton-crusher", 1], ["reaper-chainsword", 1], ["volkite-chierovile", 1]],
+            bare: 0,
+            caps: [
+              ["graviton-crusher", 1],
+              ["hekaton-siege-claw", 1],
+              ["reaper-chainsword", 1],
+              ["twin-rad-cleanser", 1],
+              ["volkite-chierovile", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "sir-hekhtur",
+      name: "Sir Hekhtur",
+      aliases: [],
+      bsdata: ["a41b-81a0-ca89-75c1"],
+      itemRefs: { "b74a-d992-b5eb-23ff": "close-combat-weapon", "e8b4-ffab-1b5c-d2a0": "hekhturs-pistol" },
+      role: "epic-hero",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Imperium", "Sir Hekhtur"],
+      factionKeywords: ["Imperial Knights"],
+      owned: ["Infantry", "Character", "Epic Hero", "Imperium", "Sir Hekhtur", "Imperial Knights"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [],
+      detachmentPoints: [],
+      pointsProvisional: true,
+      wargearCosts: [],
+      abilityIds: ["lone-operative", "using-sir-hekhtur-imperial-knights"],
+      profiles: [{ name: "Sir Hekhtur", stats: { M: "6\"", T: "3", SV: "4+", W: "3", LD: "5+", OC: "1", INV: "-" }, notes: "" }],
+      base: "25mm",
+      weapons: [
+        {
+          id: "close-combat-weapon",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "2+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "hekhturs-pistol",
+          name: "Hekhtur\u2019s pistol",
+          type: "ranged",
+          profiles: [{ name: "Hekhtur\u2019s pistol", range: "12\"", a: "1", skill: "2+", s: "5", ap: "-1", d: "2", abilities: ["Pistol"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "lone-operative",
+          name: "Lone Operative",
+          label: "Lone Operative",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "using-sir-hekhtur-imperial-knights",
+          name: "Using Sir Hekhtur",
+          label: "Using Sir Hekhtur",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "fight"],
+          text: "If one or more CANIS REX models destroyed, this model can be set up on the battlefield from its Transport.\nFriendly units cannot target this model with Stratagems.\nThis unit is not destroyed until this model is also destroyed.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Sir Hekhtur",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: true,
+          nonCharacterWarlord: false,
+          noEnhancement: true
+        }
+      ],
+      items: { "close-combat-weapon": "Close combat weapon", "hekhturs-pistol": "Hekhtur\u2019s pistol" },
+      loadout: {
+        rows: [
+          {
+            name: "Sir Hekhtur",
+            label: "Sir Hekhtur",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["close-combat-weapon", 1], ["hekhturs-pistol", 1]]] }],
+            alternate: [],
+            template: [["close-combat-weapon", 1], ["hekhturs-pistol", 1]],
+            bare: 0,
+            caps: [["close-combat-weapon", 1], ["hekhturs-pistol", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    }
+  ],
+  detachments: [
+    {
+      id: "dominus-foebreakers",
+      name: "Dominus Foebreakers",
+      dp: 1,
+      forceDispositions: ["Priority Assets"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "rain-of-devastation-imperial-knights",
+          name: "Rain of Devastation",
+          phases: ["shooting"],
+          text: "While the target unit is within the terrain area terrain area, add 1 to friendly DOMINUS IMPERIAL KNIGHTS units' Hit rolls.\nApplies to: IMPERIAL KNIGHTS DOMINUS units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "blessed-plate-dominus-foebreakers-imperial-knights",
+          name: "Blessed Plate",
+          cost: 30,
+          detachmentId: "dominus-foebreakers",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Dominus", "Imperial Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 1 to this model's Toughness characteristic.\nApplies to: IMPERIAL KNIGHTS DOMINUS units.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "archeotech-autoloaders-dominus-foebreakers-imperial-knights",
+          name: "Archeotech Autoloaders",
+          cost: 25,
+          detachmentId: "dominus-foebreakers",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Dominus", "Imperial Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "You can re-roll the Attacks roll.\nApplies to: IMPERIAL KNIGHTS DOMINUS units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "ground-shaking-strides-dominus-foebreakers-imperial-knights",
+          name: "GROUND-SHAKING STRIDES",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Dominus", "Imperial Knights"],
+          text: "When a friendly DOMINUS IMPERIAL KNIGHTS unit is selected to move, until the end of the phase, add 2\" to that unit's Move characteristic.\nApplies to: IMPERIAL KNIGHTS DOMINUS units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "foebreaker-firestorm-dominus-foebreakers-imperial-knights",
+          name: "FOEBREAKER FIRESTORM",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Dominus", "Imperial Knights"],
+          text: "When a friendly DOMINUS IMPERIAL KNIGHTS unit that is engaged is selected to shoot, until the end of the phase:\n  - Ranged weapons with [BLAST] equipped by models in that unit lose [BLAST].\n  - Improve the Attacks characteristic of ranged weapons with [BLAST] equipped by models in that unit by 1.\nApplies to: IMPERIAL KNIGHTS DOMINUS units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "fire-shocked-dominus-foebreakers-imperial-knights",
+          name: "FIRE SHOCKED",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Dominus", "Imperial Knights"],
+          text: "After a friendly DOMINUS IMPERIAL KNIGHTS unit shoots, select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence. That unit must take a Battle-shock test, applying -1 to that test.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "freeblade-company",
+      name: "Freeblade Company",
+      dp: 3,
+      forceDispositions: ["Priority Assets", "Purge the Foe"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "knights-of-legend-imperial-knights",
+          name: "Knights of Legend",
+          phases: ["command", "shooting", "fight"],
+          text: "Friendly IMPERIAL KNIGHTS models have Feel No Pain 6+.\nAt the start of your Command phase, friendly IMPERIAL KNIGHTS models regain up to 1 lost wound.\nApplies to: IMPERIAL KNIGHTS units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "mysterious-guardian-freeblade-company-imperial-knights",
+          name: "Mysterious Guardian",
+          cost: 35,
+          detachmentId: "freeblade-company",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Imperial Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the end of your opponent's turn, you can use this ability, once per battle per army, while this unit is unengaged, until the start of your next Shooting phase:\n  - This unit can be placed into Strategic Reserves; it arrives in the Reinforcements step of your next Movement phase, even in the first battle round.\n  - This unit gains the Deep Strike ability.\n  - This unit must make an Ingress move.\nApplies to: IMPERIAL KNIGHTS units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "sanctuary-freeblade-company-imperial-knights",
+          name: "Sanctuary",
+          cost: 20,
+          detachmentId: "freeblade-company",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Imperial Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This model has a 5+ invulnerable save.\nApplies to: IMPERIAL KNIGHTS units.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "bringer-of-justice-freeblade-company-imperial-knights",
+          name: "Bringer of Justice",
+          cost: 30,
+          detachmentId: "freeblade-company",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Imperial Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Improve the Attacks characteristic of melee weapons equipped by this model by 2.\nWhile making melee attacks, add 1 to this model's Hit rolls.\nApplies to: IMPERIAL KNIGHTS units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "hunters-eye-freeblade-company-imperial-knights",
+          name: "Hunter\u2019s Eye",
+          cost: 25,
+          detachmentId: "freeblade-company",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Imperial Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Ranged weapons equipped by this model gain [IGNORES COVER].\nApplies to: IMPERIAL KNIGHTS units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "noble-sacrifice-freeblade-company-imperial-knights",
+          name: "NOBLE SACRIFICE",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "The threshold of this unit's Deadly Demise ability is 4.\nIf this unit has the ARMIGER keyword, add 1 to this unit's Deadly Demise rolls.\nApplies to: IMPERIAL KNIGHTS units.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "strength-from-exile-freeblade-company-imperial-knights",
+          name: "STRENGTH FROM EXILE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Imperial Knights"],
+          text: "While this unit is not within 9\" of a friendly unit other than this unit, until the end of the phase:\n  - You can re-roll Hit rolls of 1.\n  - You can re-roll Wound rolls of 1.\nApplies to: IMPERIAL KNIGHTS units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "full-tilt-freeblade-company-imperial-knights",
+          name: "FULL TILT",
+          cp: 1,
+          type: "wargear",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase, this unit does not make an Advance roll; add 6\" to its Move characteristic instead.\nApplies to: IMPERIAL KNIGHTS units.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "point-blank-barrage-freeblade-company-imperial-knights",
+          name: "POINT-BLANK BARRAGE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase, this unit can target enemy units within Engagement Range of this unit with weapons with [BLAST].\nApplies to: IMPERIAL KNIGHTS units.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "survivor-of-strife-freeblade-company-imperial-knights",
+          name: "SURVIVOR OF STRIFE",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Imperial Knights"],
+          text: "When an enemy unit targets this unit, when the attack's S is more than the target's T, until the end of the phase, subtract 1 from the attacking unit's Wound rolls.\nApplies to: IMPERIAL KNIGHTS units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "flanking-manoeuvres-freeblade-company-imperial-knights",
+          name: "FLANKING MANOEUVRES",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Armiger"],
+          text: "At the end of your opponent's Fight phase, this unit can be placed into Strategic Reserves.\nApplies to: IMPERIAL KNIGHTS ARMIGER units.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "gate-warden-lance",
+      name: "Gate Warden Lance",
+      dp: 2,
+      forceDispositions: ["Take and Hold"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "dauntless-defenders-imperial-knights",
+          name: "Dauntless Defenders",
+          phases: ["command", "shooting", "fight"],
+          text: "At the start of the first battle round, while this unit is within Defensive Line:\n  - This unit ignores any modifiers to its Hit rolls.\n  - This model's weapons gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      enhancements: [
+        {
+          id: "acquisitor-at-arms-gate-warden-lance-imperial-knights",
+          name: "Acquisitor-at-Arms",
+          cost: 15,
+          detachmentId: "gate-warden-lance",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Imperial Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "purgations-hand-gate-warden-lance-imperial-knights",
+          name: "Purgation\u2019s Hand",
+          cost: 20,
+          detachmentId: "gate-warden-lance",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Imperial Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While making melee attacks, while this unit is within Defensive Line:\n  - You can re-roll Hit rolls of 1 for attacks made by this model.\n  - You can re-roll Wound rolls of 1 for attacks made by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "augury-halo-gate-warden-lance-imperial-knights",
+          name: "Augury Halo",
+          cost: 20,
+          detachmentId: "gate-warden-lance",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Imperial Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While making ranged attacks, while this unit is within Defensive Line, this model's weapons gain [IGNORES COVER].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "vengeful-tread-gate-warden-lance-imperial-knights",
+          name: "Vengeful Tread",
+          cost: 15,
+          detachmentId: "gate-warden-lance",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Imperial Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "You can use this ability: Once per turn per model, the Crushing Impact Stratagem that targets this unit costs 0 CP.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "drive-them-out-gate-warden-lance-imperial-knights",
+          name: "DRIVE THEM OUT!",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Imperial Knights"],
+          text: "While the target unit is within Defensive Line, until the end of the phase, this unit scores Critical Hits on Hit rolls of 5+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "lancebreaker-gate-warden-lance-imperial-knights",
+          name: "LANCEBREAKER",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Imperial Knights"],
+          text: "When an enemy unit targets this unit, when the attack's S is more than the target's T, until the end of the phase, subtract 1 from the attacking unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "steadfast-superiority-gate-warden-lance-imperial-knights",
+          name: "STEADFAST SUPERIORITY",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Imperial Knights"],
+          text: "Until the end of the phase, you can re-roll Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "marshal-the-defence-gate-warden-lance-imperial-knights",
+          name: "MARSHAL THE DEFENCE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Imperial Knights"],
+          text: "Until the end of the phase, add 3\" to this unit's Move characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "titanic-bombardment-gate-warden-lance-imperial-knights",
+          name: "TITANIC BOMBARDMENT",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Imperial Knights", "Titanic"],
+          text: "Until the end of the phase, ranged weapons equipped by models in this unit gain [SUSTAINED HITS 2].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "fortress-of-intimidation-gate-warden-lance-imperial-knights",
+          name: "FORTRESS OF INTIMIDATION",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["charge"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Imperial Knights", "Titanic"],
+          text: "At the start of your opponent's Charge phase, until the end of the phase:\n  - When an enemy unit selects this unit as a charge target, the triggering unit must take a Battle-shock test, applying -1 to that test.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "questor-forgepact",
+      name: "Questor Forgepact",
+      dp: 1,
+      forceDispositions: ["Disruption"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "cogbound-alliance-imperial-knights",
+          name: "Cogbound Alliance",
+          phases: ["command", "shooting"],
+          text: "If this unit has the IMPERIAL KNIGHTS keyword:\n  - Add 1 to the Ballistic Skill characteristic of friendly ADEPTUS MECHANICUS units within 6\".\n  - Ranged weapons equipped by friendly ADEPTUS MECHANICUS units within 6\" gain [HEAVY].\nIf this unit has the TECH PRIEST keyword, during the Command phase:\n  - Select up to one friendly IMPERIAL KNIGHTS model within 3\" of this model (each model can be selected for this ability at most once per phase across your army). That model regains up to D3 lost wounds.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      enhancements: [
+        {
+          id: "magos-questoris-questor-forgepact-imperial-knights",
+          name: "Magos Questoris",
+          cost: 20,
+          detachmentId: "questor-forgepact",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Tech-Priest"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "knight-of-the-opus-machina-aura-questor-forgepact-imperial-knights",
+          name: "Knight of the Opus Machina (Aura)",
+          cost: 15,
+          detachmentId: "questor-forgepact",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Imperial Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While a friendly ADEPTUS MECHANICUS unit is within 6\" of this model, improve the Weapon Skill characteristic of melee weapons equipped by that unit by 1; improve the Armour Penetration characteristic of melee weapons equipped by that unit by 1.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "in-the-shadow-of-giants-questor-forgepact-imperial-knights",
+          name: "In the Shadow of Giants",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Mechanicus"],
+          text: "When a friendly ADEPTUS MECHANICUS unit is selected to make an Advance or Fall Back move, until the end of the phase, that unit is eligible to start an Action.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "vengeance-of-the-machine-cult-questor-forgepact-imperial-knights",
+          name: "VENGEANCE OF THE MACHINE CULT",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Adeptus Mechanicus"],
+          text: "Each time an enemy unit destroys a friendly IMPERIAL KNIGHTS TITANIC unit, for the rest of the battle:\n  - The triggering unit is Marked.\n  - While the target is Marked, you can re-roll Wound rolls for attacks made by friendly ADEPTUS MECHANICUS units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "omnissiahs-grace-questor-forgepact-imperial-knights",
+          name: "OMNISSIAH\u2019S GRACE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Imperial Knights"],
+          text: "When damage is allocated to a friendly IMPERIAL KNIGHTS unit, until the end of the phase, this unit has Feel No Pain 5+ against mortal wounds.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "questoris-companions",
+      name: "Questoris Companions",
+      dp: 3,
+      forceDispositions: ["Take and Hold", "Reconnaissance"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "heroes-of-legend-imperial-knights",
+          name: "Heroes of Legend",
+          phases: [],
+          text: "At the start of your turn, if the Code Chivalric oath is fulfilled, this unit resolves the Code Chivalric Oath procedure again.\nWhen selecting deeds and qualities for Code Chivalric for this unit; exclude previously selected deeds and qualities; if a duplicate is rolled, choose an unselected result in that domain; stop when every domain is exhausted.\nFriendly models with the Code Chivalric ability retain qualities from fulfilled Code Chivalric Oaths.\nFor this unit, on completion of additional Code Chivalric deeds, regardless of how those deeds were selected, replace their reward with: you gain 1 CP.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "valours-reward-imperial-knights",
+          name: "Valour\u2019s Reward",
+          phases: [],
+          text: "For the rest of the battle:\n  - Friendly units that are designated as Enhancement Expended cannot use Enhancements.\n  - When you fulfil an Oath, friendly units that are designated as Enhancement Expended are no longer designated as Enhancement Expended.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      enhancements: [
+        {
+          id: "herald-of-triumph-questoris-companions-imperial-knights",
+          name: "Herald of Triumph",
+          cost: 15,
+          detachmentId: "questoris-companions",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Imperial Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When this unit ends a Charge move, you can use this ability:\n  For each enemy unit within Engagement Range of this model:\n    - This model is designated as Enhancement Expended.\n    - That unit must take a Battle-shock test, applying -1 to that test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "wyrmslayer-divination-questoris-companions-imperial-knights",
+          name: "Wyrmslayer Divination",
+          cost: 10,
+          detachmentId: "questoris-companions",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Imperial Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When this unit is selected to shoot, you can use this ability, during your Shooting phase, until the end of the phase:\n  - This model is designated as Enhancement Expended.\n  - Against FLY targets, you can re-roll Hit rolls for attacks made by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "pennant-of-silvered-fury-questoris-companions-imperial-knights",
+          name: "Pennant of Silvered Fury",
+          cost: 15,
+          detachmentId: "questoris-companions",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Imperial Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When this unit is selected to fight, you can use this ability, until the end of the phase:\n  - This model is designated as Enhancement Expended.\n  - Melee weapons equipped by this model gain [SUSTAINED HITS 2].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "crushing-condemnation-questoris-companions-imperial-knights",
+          name: "Crushing Condemnation",
+          cost: 10,
+          detachmentId: "questoris-companions",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Imperial Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "After this unit resolves its attacks in a fight, you can use this ability, if this model has destroyed one or more enemy units with those attacks:\n  - Select one enemy unit that is unengaged, within 12\" of this model and visible to this model:\n    - This model is designated as Enhancement Expended.\n    - Roll 6 D6: for each 4+, that unit suffers 1 mortal wound.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "courageous-stand-questoris-companions-imperial-knights",
+          name: "COURAGEOUS STAND",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Imperial Knights", "Titanic"],
+          text: "When an enemy unit targets this unit, until the end of the phase, this unit has Feel No Pain 6+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "titanic-duel-questoris-companions-imperial-knights",
+          name: "TITANIC DUEL",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Imperial Knights", "Titanic"],
+          text: "Against MONSTER, TITANIC or WALKER targets, until the end of the phase:\n  - Add 1 to this model's Hit rolls.\n  - Add 1 to this model's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "moment-of-glory-questoris-companions-imperial-knights",
+          name: "MOMENT OF GLORY",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Imperial Knights", "Titanic"],
+          text: "When a friendly IMPERIAL KNIGHTS TITANIC unit is selected to make a Consolidation move, until the end of the phase:\n  - When this unit ends a Consolidation move, if you are engaged on one or more fronts, add 3\" to that unit's Consolidation moves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "heros-tread-questoris-companions-imperial-knights",
+          name: "HERO\u2019S TREAD",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "unstoppable-warrior-questoris-companions-imperial-knights",
+          name: "UNSTOPPABLE WARRIOR",
+          cp: 2,
+          type: "epic-deed",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Imperial Knights", "Titanic"],
+          text: "Each time a friendly IMPERIAL KNIGHTS TITANIC unit Falls Back, until the end of the turn:\n  - That unit is eligible to shoot in a turn in which it Fell Back.\n  - That unit is eligible to declare a charge in a turn in which it Fell Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "driven-by-the-past-questoris-companions-imperial-knights",
+          name: "DRIVEN BY THE PAST",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["charge"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Imperial Knights", "Titanic"],
+          text: "Until the end of the turn, this unit is eligible to declare a charge in a turn in which it Advanced.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "spearhead-at-arms",
+      name: "Spearhead-at-Arms",
+      dp: 2,
+      forceDispositions: ["Reconnaissance"],
+      tags: ["armigers"],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "knightly-teachings-imperial-knights",
+          name: "Knightly Teachings",
+          phases: ["command"],
+          text: "Each time a friendly model uses a Bondsman ability, you can use this ability, unless a friendly model other than that unit used that same ability this turn, for this activation:\n  - Unless your army is honoured, replace that ability's selection with up to 3 friendly ARMIGER models within 12\" of that unit that are not Bondsman-affected; those recipients are affected by that same ability until the start of your next Command phase.\n  - If your army is honoured, replace that ability's selection with up to 3 friendly ARMIGER models within 15\" of that unit that are not Bondsman-affected; those recipients are affected by that same ability until the start of your next Command phase.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "mentors-pride-spearhead-at-arms-imperial-knights",
+          name: "Mentor\u2019s Pride",
+          cost: 20,
+          detachmentId: "spearhead-at-arms",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Imperial Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While 2 or more this units Bondsman-affected by this unit and the attacking unit is Bondsman-affected by this unit, you can re-roll Hit rolls of 1 for attacks made by friendly units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "fables-of-nightmare-spearhead-at-arms-imperial-knights",
+          name: "Fables of Nightmare",
+          cost: 10,
+          detachmentId: "spearhead-at-arms",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Imperial Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While 2 or more this units Bondsman-affected by this unit, melee weapons equipped by friendly ARMIGER units that are Bondsman-affected by this unit gain [PRECISION].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "tales-of-heroism-spearhead-at-arms-imperial-knights",
+          name: "Tales of Heroism",
+          cost: 10,
+          detachmentId: "spearhead-at-arms",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Imperial Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "martial-tuition-spearhead-at-arms-imperial-knights",
+          name: "Martial Tuition",
+          cost: 15,
+          detachmentId: "spearhead-at-arms",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Imperial Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "virtue-of-courage-spearhead-at-arms-imperial-knights",
+          name: "VIRTUE OF COURAGE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "At the start of the Fight phase:\n  - Select one enemy unit (your Virtue of Courage Target). Until the end of the phase, each time an ARMIGER model in the lead target or the bondsmen target makes an attack against it:\n    - If the lead target has the ARMIGER keyword, add 1 to the lead target's Hit rolls.\n    - Add 1 to the bondsmen target's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "exemplars-wisdom-spearhead-at-arms-imperial-knights",
+          name: "EXEMPLAR\u2019S WISDOM",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "After a friendly IMPERIAL KNIGHTS TITANIC model shoots:\n  - Select one enemy unit that was hit by an attack made by the triggering model during that shooting sequence (your Exemplars Wisdom Target). Until the end of the phase, each time a model in the bondsmen target makes an attack against it, improve the Armour Penetration characteristic of that attack by 1 if it is made by the bondsmen target.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "mantle-of-the-mentor-spearhead-at-arms-imperial-knights",
+          name: "MANTLE OF THE MENTOR",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "At the start of your Shooting phase, until the end of the phase:\n  - The first target is eligible to shoot even if it Fell Back this turn.\n  - The third target is eligible to shoot even if it Fell Back this turn.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "thin-their-ranks-spearhead-at-arms-imperial-knights",
+          name: "THIN THEIR RANKS",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "At the start of your Shooting phase, until the end of the phase:\n  - Ranged weapons equipped by the first target gain [RAPID FIRE 1].\n  - Ranged weapons equipped by the third target gain [RAPID FIRE 1].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "let-duty-be-your-shield-spearhead-at-arms-imperial-knights",
+          name: "LET DUTY BE YOUR SHIELD",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Armiger"],
+          text: "When an enemy unit targets this unit, until the end of the phase, worsen the Armour Penetration characteristic of the attacking unit's attacks by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "squires-of-the-hunt-spearhead-at-arms-imperial-knights",
+          name: "SQUIRES OF THE HUNT",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "throne-bonded-outriders",
+      name: "Throne-bonded Outriders",
+      dp: 1,
+      forceDispositions: ["Reconnaissance"],
+      tags: ["armigers"],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "driven-from-their-lairs-imperial-knights",
+          name: "Driven from Their Lairs",
+          phases: ["shooting"],
+          text: "For the rest of the battle, ranged weapons equipped by models in this unit gain [IGNORES COVER].\nApplies to: IMPERIAL KNIGHTS ARMIGER units.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      enhancements: [
+        {
+          id: "gyro-optimised-actuators-upgrade-throne-bonded-outriders-imperial-knights",
+          name: "Gyro-optimised Actuators (Upgrade)",
+          cost: 15,
+          detachmentId: "throne-bonded-outriders",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Armiger"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit gains the MOBILE keyword.\nApplies to: IMPERIAL KNIGHTS ARMIGER units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "ancestral-overbleed-upgrade-throne-bonded-outriders-imperial-knights",
+          name: "Ancestral Overbleed (Upgrade)",
+          cost: 10,
+          detachmentId: "throne-bonded-outriders",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Armiger"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When you target this unit with the Fire Overwatch Stratagem or when you target this unit with the Heroic Intervention Stratagem, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.\nApplies to: IMPERIAL KNIGHTS ARMIGER units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "neural-lash-throne-bonded-outriders-imperial-knights",
+          name: "NEURAL LASH",
+          cp: 1,
+          type: null,
+          phases: ["command"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Imperial Knights", "Titanic"],
+          text: "Select one friendly ARMIGER unit that is Battle-shocked and within 12\" of this unit and with the ARMIGER keyword. That unit is no longer Battle-shocked.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "helm-conditioning-throne-bonded-outriders-imperial-knights",
+          name: "HELM CONDITIONING",
+          cp: 1,
+          type: null,
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase, the range of that unit's Bondsman ability is 18\".\nApplies to: IMPERIAL KNIGHTS units.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "honoured-to-serve-throne-bonded-outriders-imperial-knights",
+          name: "HONOURED TO SERVE",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Armiger"],
+          text: "After a friendly ARMIGER unit shoots, until the end of the phase, that unit is eligible to start an Action even if it has already shot this phase.\nApplies to: IMPERIAL KNIGHTS ARMIGER units.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "valourstrike-lance",
+      name: "Valourstrike Lance",
+      dp: 2,
+      forceDispositions: ["Purge the Foe"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "bold-gallantry-imperial-knights",
+          name: "Bold Gallantry",
+          phases: ["shooting"],
+          text: "Each time a friendly IMPERIAL KNIGHTS unit ends an Advance move, until the end of the turn, ranged weapons equipped by friendly IMPERIAL KNIGHTS models gain [ASSAULT].",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "bearer-of-the-iron-chalice-valourstrike-lance-imperial-knights",
+          name: "Bearer of the Iron Chalice",
+          cost: 20,
+          detachmentId: "valourstrike-lance",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Imperial Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the end of your Movement phase:\n  - Select one friendly IMPERIAL KNIGHTS model other than this unit that is within 12\" of this model and visible to this model:\n    - Unless your army is honoured, that model regains up to D3 lost wounds.\n    - If your army is honoured, that model regains up to 3 lost wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "bearer-of-the-evanescent-ion-valourstrike-lance-imperial-knights",
+          name: "Bearer of the Evanescent Ion",
+          cost: 15,
+          detachmentId: "valourstrike-lance",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Imperial Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the end of your Movement phase, until the start of your next Movement phase, select one friendly IMPERIAL KNIGHTS model other than this unit that is within 12\" of this model and visible to this model. That model gains the Stealth ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "bearer-of-the-judicants-helm-valourstrike-lance-imperial-knights",
+          name: "Bearer of the Judicant\u2019s Helm",
+          cost: 25,
+          detachmentId: "valourstrike-lance",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Imperial Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the start of your Shooting phase, until the end of the phase, select one friendly IMPERIAL KNIGHTS model other than this unit that is within 12\" of this model and visible to this model. Ranged weapons equipped by that model gain [IGNORES COVER].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "bearer-of-the-lancers-sigil-valourstrike-lance-imperial-knights",
+          name: "Bearer of the Lancer\u2019s Sigil",
+          cost: 25,
+          detachmentId: "valourstrike-lance",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Imperial Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the start of your Charge phase, you can use this ability, until the end of the phase, select one friendly IMPERIAL KNIGHTS model other than this unit that is within 12\" of this model and visible to this model. You can re-roll the Charge roll for that model.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "run-them-through-valourstrike-lance-imperial-knights",
+          name: "RUN THEM THROUGH!",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Imperial Knights"],
+          text: "Until the end of the phase, melee weapons equipped by models in this unit gain [LANCE].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "thunderstomp-valourstrike-lance-imperial-knights",
+          name: "THUNDERSTOMP",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Imperial Knights"],
+          text: "Until the end of the phase:\n  - Set the Attacks characteristic of melee armoured feet weapons equipped by this model to 8.\n  - Set the Attacks characteristic of melee titanic feet weapons equipped by this model to 12.\n  - Improve the Armour Penetration characteristic of melee Armoured feet weapons equipped by this model by 1.\n  - Improve the Armour Penetration characteristic of melee Titanic feet weapons equipped by this model by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "full-tilt-valourstrike-lance-imperial-knights",
+          name: "FULL TILT",
+          cp: 2,
+          type: "battle-tactic",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Imperial Knights"],
+          text: "Until the end of the phase:\n  - Add 2\" to this unit's Move characteristic.\n  - Add 2 to this unit's Advance rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "vow-of-retribution-valourstrike-lance-imperial-knights",
+          name: "VOW OF RETRIBUTION",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Imperial Knights"],
+          text: "Until the end of the phase, ranged weapons equipped by models in this unit gain [LETHAL HITS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "tactical-foil-valourstrike-lance-imperial-knights",
+          name: "TACTICAL FOIL",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Imperial Knights"],
+          text: "Each time an enemy unit ends a Normal, Advance or Fall Back move, this model can make a Normal move of up to D6\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "rotate-ion-shields-valourstrike-lance-imperial-knights",
+          name: "ROTATE ION SHIELDS",
+          cp: 1,
+          type: "wargear",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Imperial Knights"],
+          text: "When an enemy unit targets this unit, until the end of the phase, this unit has a 4+ invulnerable save.",
+          generated: true,
+          quality: null
+        }
+      ]
+    }
+  ]
+});

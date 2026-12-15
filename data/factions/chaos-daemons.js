@@ -1,1 +1,11370 @@
-FACTION_LIBRARY.register({"id":"chaos-daemons","name":"Chaos Daemons","parentId":null,"keywords":["Chaos","Daemons","Legiones Daemonica"],"alliance":"Chaos","armyRules":[{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","text":"","sections":[],"phases":[]},{"id":"daemonic-pact-chaos-daemons","name":"Daemonic Pact","text":"","sections":[],"phases":[]}],"keywordLimits":[],"choiceGroups":[{"id":"daemonic-allegiance","name":"Daemonic Allegiance","detachmentId":null,"mandatory":true,"minUnits":null,"maxUnits":null}],"units":[{"id":"belakor","name":"Be\u2019lakor","role":"epic-hero","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Character","Epic Hero","Chaos","Daemon","Be\u2019lakor","Psyker","Fly"],"factionKeywords":["Legiones Daemonica"],"owned":["Monster","Character","Epic Hero","Chaos","Daemon","Be\u2019lakor","Psyker","Fly","Legiones Daemonica","Daemons"],"detachmentKeywords":[["Shadow Legion","shadow-legion"]],"choiceKeywords":[],"characterBase":true,"points":[[1,null,390,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","deep-strike","shadow-form-abilities-chaos-daemons","stealth","supreme-commander-chaos-daemons","the-dark-master-chaos-daemons","the-shadow-of-chaos-chaos-daemons","damaged"],"profiles":[{"name":"Be\u2019lakor","stats":{"M":"12\"","T":"11","SV":"3+","W":"20","LD":"6+","OC":"5","INV":"4+"},"notes":""}],"base":"100mm","weapons":[{"id":"betraying-shades","name":"Betraying Shades","type":"ranged","profiles":[{"name":"Witchfire","range":"18\"","a":"9","skill":"2+","s":"5","ap":"-2","d":"1","abilities":["Devastating Wounds","Ignores Cover","Psychic"]},{"name":"Focused witchfire","range":"18\"","a":"12","skill":"2+","s":"6","ap":"-3","d":"1","abilities":["Devastating Wounds","Hazardous","Ignores Cover","Psychic"]}]},{"id":"the-blade-of-shadows","name":"The Blade of Shadows","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"14","skill":"2+","s":"8","ap":"-3","d":"1","abilities":["Sustained Hits 1"]},{"name":"Strike","range":"Melee","a":"7","skill":"2+","s":"14","ap":"-4","d":"D6+1","abilities":["Devastating Wounds"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"shadow-form-abilities-chaos-daemons","name":"Shadow Form Abilities","label":"Shadow Form Abilities","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"supreme-commander-chaos-daemons","name":"Supreme Commander","label":"Supreme Commander","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"the-dark-master-chaos-daemons","name":"The Dark Master (Aura)","label":"The Dark Master (Aura)","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-7 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Be\u2019lakor","min":1,"max":1,"leader":false,"supreme":true,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"betraying-shades":"Betraying Shades","the-blade-of-shadows":"The Blade of Shadows"},"loadout":{"rows":[{"name":"Be\u2019lakor","label":"Be\u2019lakor","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["betraying-shades",1],["the-blade-of-shadows",1]]]}],"alternate":[],"template":[["betraying-shades",1],["the-blade-of-shadows",1]],"bare":0,"caps":[["betraying-shades",1],["the-blade-of-shadows",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"beasts-of-nurgle","name":"Beasts of Nurgle","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Beast","Chaos","Daemon","Nurgle","Beasts of Nurgle"],"factionKeywords":["Legiones Daemonica"],"owned":["Beast","Chaos","Daemon","Nurgle","Beasts of Nurgle","Legiones Daemonica","Daemons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,80,null,null],[2,null,150,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","grotesque-regeneration-chaos-daemons","scouts","deep-strike","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Beasts of Nurgle","stats":{"M":"6\"","T":"9","SV":"6+","W":"7","LD":"7+","OC":"3","INV":"5+"},"notes":""}],"base":"60mm","weapons":[{"id":"putrid-appendages","name":"Putrid appendages","type":"melee","profiles":[{"name":"Putrid appendages","range":"Melee","a":"6","skill":"4+","s":"6","ap":"-1","d":"2","abilities":["Devastating Wounds"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 1","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"grotesque-regeneration-chaos-daemons","name":"Grotesque Regeneration","label":"Grotesque Regeneration","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 6\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Beast of Nurgle","min":1,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"putrid-appendages":"Putrid appendages"},"loadout":{"rows":[{"name":"Beast of Nurgle","label":"Beast of Nurgle","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["putrid-appendages",1]]]}],"alternate":[],"template":[["putrid-appendages",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"bloodcrushers","name":"Bloodcrushers","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Chaos","Daemon","Khorne","Bloodcrushers"],"factionKeywords":["Legiones Daemonica"],"owned":["Mounted","Chaos","Daemon","Khorne","Bloodcrushers","Legiones Daemonica","Daemons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,95,1,2],[4,6,210,1,2],[3,null,135,3,null],[4,6,250,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["brass-stampede-chaos-daemons","deep-strike","daemonic-icon-chaos-daemons","instrument-of-chaos-chaos-daemons","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Bloodcrusher","stats":{"M":"10\"","T":"7","SV":"3+","W":"4","LD":"7+","OC":"2","INV":"5+"},"notes":""}],"base":"90 x 52.5mm","weapons":[{"id":"hellblade","name":"Hellblade","type":"melee","profiles":[{"name":"Hellblade","range":"Melee","a":"2","skill":"3+","s":"5","ap":"-2","d":"2","abilities":[]}]},{"id":"juggernauts-bladed-horn","name":"Juggernaut\u2019s bladed horn","type":"melee","profiles":[{"name":"Juggernaut\u2019s bladed horn","range":"Melee","a":"4","skill":"4+","s":"6","ap":"-1","d":"1","abilities":["Extra Attacks","Lance"]}]}],"abilities":[{"id":"brass-stampede-chaos-daemons","name":"Brass Stampede","label":"Brass Stampede","kind":"unit","wargear":null,"phases":["charge"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"daemonic-icon-chaos-daemons","name":"Daemonic Icon","label":"Daemonic Icon","kind":"unit","wargear":"daemonic-icon","phases":["command"],"text":""},{"id":"instrument-of-chaos-chaos-daemons","name":"Instrument of Chaos","label":"Instrument of Chaos","kind":"unit","wargear":"instrument-of-chaos","phases":["charge"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Bloodhunter","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Bloodcrusher","min":2,"max":5,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"hellblade":"Hellblade","juggernauts-bladed-horn":"Juggernaut\u2019s bladed horn","daemonic-icon":"Daemonic Icon","instrument-of-chaos":"Instrument of Chaos"},"loadout":{"rows":[{"name":"Bloodhunter","label":"Bloodhunter","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["hellblade",1],["juggernauts-bladed-horn",1]]]}],"alternate":[],"template":[["hellblade",1],["juggernauts-bladed-horn",1]],"bare":0,"caps":[["hellblade",1],["juggernauts-bladed-horn",1]],"individual":false},{"name":"Bloodcrusher","label":"Bloodcrusher","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["daemonic-icon",1]],[["instrument-of-chaos",1]]]},{"picks":1,"repeats":false,"choices":[[["hellblade",1],["juggernauts-bladed-horn",1]]]}],"alternate":[],"template":[["hellblade",1],["juggernauts-bladed-horn",1]],"bare":0,"caps":[["daemonic-icon",1],["instrument-of-chaos",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Bloodcrusher","points":[[0,1,null]],"choices":[[["daemonic-icon",1]]]},{"row":"Bloodcrusher","points":[[0,1,null]],"choices":[[["instrument-of-chaos",1]]]}],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[1,2],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[1,3],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"bloodletters","name":"Bloodletters","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Battleline","Chaos","Daemon","Khorne","Bloodletters"],"factionKeywords":["Legiones Daemonica"],"owned":["Infantry","Battleline","Chaos","Daemon","Khorne","Bloodletters","Legiones Daemonica","Daemons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[10,null,110,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["bane-of-cowards-chaos-daemons","deep-strike","daemonic-icon-chaos-daemons","instrument-of-chaos-chaos-daemons","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Bloodletter","stats":{"M":"8\"","T":"4","SV":"7+","W":"1","LD":"7+","OC":"2","INV":"5+"},"notes":""}],"base":"32mm","weapons":[{"id":"hellblade","name":"Hellblade","type":"melee","profiles":[{"name":"Hellblade","range":"Melee","a":"2","skill":"3+","s":"5","ap":"-2","d":"2","abilities":[]}]}],"abilities":[{"id":"bane-of-cowards-chaos-daemons","name":"Bane of Cowards","label":"Bane of Cowards","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"daemonic-icon-chaos-daemons","name":"Daemonic Icon","label":"Daemonic Icon","kind":"unit","wargear":"daemonic-icon","phases":["command"],"text":""},{"id":"instrument-of-chaos-chaos-daemons","name":"Instrument of Chaos","label":"Instrument of Chaos","kind":"unit","wargear":"instrument-of-chaos","phases":["charge"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Bloodreaper","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Bloodletter","min":9,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"hellblade":"Hellblade","daemonic-icon":"Daemonic Icon","instrument-of-chaos":"Instrument of Chaos"},"loadout":{"rows":[{"name":"Bloodreaper","label":"Bloodreaper","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["hellblade",1]]]}],"alternate":[],"template":[["hellblade",1]],"bare":0,"caps":[["hellblade",1]],"individual":false},{"name":"Bloodletter","label":"Bloodletter","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["daemonic-icon",1]],[["instrument-of-chaos",1]]]},{"picks":1,"repeats":false,"choices":[[["hellblade",1]]]}],"alternate":[],"template":[["hellblade",1]],"bare":0,"caps":[["daemonic-icon",1],["instrument-of-chaos",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Bloodletter","points":[[0,1,null]],"choices":[[["daemonic-icon",1]]]},{"row":"Bloodletter","points":[[0,1,null]],"choices":[[["instrument-of-chaos",1]]]}],"uniform":[]},"sizes":[{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"bloodmaster","name":"Bloodmaster","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Chaos","Daemon","Khorne","Bloodmaster"],"factionKeywords":["Legiones Daemonica"],"owned":["Infantry","Character","Chaos","Daemon","Khorne","Bloodmaster","Legiones Daemonica","Daemons"],"detachmentKeywords":[["Shadow Legion","shadow-legion"]],"choiceKeywords":[],"characterBase":true,"points":[[1,null,65,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["a-gory-path-chaos-daemons","bloodmaster-chaos-daemons","leader","deep-strike","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Bloodmaster","stats":{"M":"8\"","T":"4","SV":"5+","W":"4","LD":"7+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"blade-of-blood","name":"Blade of blood","type":"melee","profiles":[{"name":"Blade of blood","range":"Melee","a":"5","skill":"2+","s":"6","ap":"-2","d":"3","abilities":[]}]}],"abilities":[{"id":"a-gory-path-chaos-daemons","name":"A Gory Path","label":"A Gory Path","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"bloodmaster-chaos-daemons","name":"Bloodmaster","label":"Bloodmaster","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Bloodmaster","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"blade-of-blood":"Blade of blood"},"loadout":{"rows":[{"name":"Bloodmaster","label":"Bloodmaster","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["blade-of-blood",1]]]}],"alternate":[],"template":[["blade-of-blood",1]],"bare":0,"caps":[["blade-of-blood",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["bloodletters"],"groups":[]}},{"id":"bloodthirster","name":"Bloodthirster","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Character","Fly","Chaos","Daemon","Khorne","Bloodthirster"],"factionKeywords":["Legiones Daemonica"],"owned":["Monster","Character","Fly","Chaos","Daemon","Khorne","Bloodthirster","Legiones Daemonica","Daemons"],"detachmentKeywords":[["Shadow Legion","shadow-legion"]],"choiceKeywords":[],"characterBase":true,"points":[[1,null,320,1,2],[1,null,335,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["daemon-lord-of-khorne-chaos-daemons","relentless-carnage-chaos-daemons","deep-strike","deadly-demise","damaged","greater-daemon-of-khorne-chaos-daemons","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Bloodthirster","stats":{"M":"12\"","T":"11","SV":"3+","W":"18","LD":"6+","OC":"5","INV":"4+"},"notes":""}],"base":"120 x 92mm","weapons":[{"id":"axe-of-khorne","name":"Axe of Khorne","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"16","skill":"2+","s":"8","ap":"-2","d":"1","abilities":[]},{"name":"Strike","range":"Melee","a":"8","skill":"2+","s":"14","ap":"-4","d":"D3+1","abilities":[]}]},{"id":"bloodflail","name":"Bloodflail","type":"ranged","profiles":[{"name":"Bloodflail","range":"12\"","a":"1","skill":"2+","s":"16","ap":"-3","d":"D6+1","abilities":["Devastating Wounds"]}]},{"id":"great-axe-of-khorne","name":"Great axe of Khorne","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"14","skill":"2+","s":"10","ap":"-2","d":"2","abilities":[]},{"name":"Strike","range":"Melee","a":"7","skill":"2+","s":"16","ap":"-4","d":"D6+2","abilities":[]}]},{"id":"hellfire-breath","name":"Hellfire breath","type":"ranged","profiles":[{"name":"Hellfire breath","range":"12\"","a":"D6","skill":"N/A","s":"5","ap":"-1","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"lash-of-khorne","name":"Lash of Khorne","type":"ranged","profiles":[{"name":"Lash of Khorne","range":"12\"","a":"6","skill":"2+","s":"8","ap":"-1","d":"2","abilities":[]}]}],"abilities":[{"id":"daemon-lord-of-khorne-chaos-daemons","name":"Daemon Lord of Khorne (Aura)","label":"Daemon Lord of Khorne (Aura)","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"relentless-carnage-chaos-daemons","name":"Relentless Carnage","label":"Relentless Carnage","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-6 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"greater-daemon-of-khorne-chaos-daemons","name":"Greater Daemon of Khorne (Aura)","label":"Greater Daemon of Khorne (Aura)","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Bloodthirster","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"axe-of-khorne":"Axe of Khorne","bloodflail":"Bloodflail","great-axe-of-khorne":"Great axe of Khorne","hellfire-breath":"Hellfire breath","lash-of-khorne":"Lash of Khorne"},"loadout":{"rows":[{"name":"Bloodthirster","label":"Bloodthirster","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["axe-of-khorne",1],["bloodflail",1]],[["axe-of-khorne",1],["lash-of-khorne",1]],[["great-axe-of-khorne",1]]]},{"picks":1,"repeats":false,"choices":[[["hellfire-breath",1]]]}],"alternate":[],"template":[["great-axe-of-khorne",1],["hellfire-breath",1]],"bare":0,"caps":[["axe-of-khorne",1],["bloodflail",1],["great-axe-of-khorne",1],["hellfire-breath",1],["lash-of-khorne",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[2],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"blue-horrors","name":"Blue Horrors","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Battleline","Chaos","Daemon","Tzeentch","Horrors","Brimstone","Blue","Blue Horrors"],"factionKeywords":["Legiones Daemonica"],"owned":["Infantry","Battleline","Chaos","Daemon","Tzeentch","Horrors","Brimstone","Blue","Blue Horrors","Legiones Daemonica","Daemons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[10,null,125,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["exploding-horrors-chaos-daemons","sullen-malevolence-chaos-daemons","deep-strike","infiltrators","split-chaos-daemons","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Brimstone Horror","stats":{"M":"6\"","T":"3","SV":"7+","W":"1","LD":"8+","OC":"1","INV":"4+"},"notes":""}],"base":"25mm","weapons":[{"id":"blue-claws","name":"Blue claws","type":"melee","profiles":[{"name":"Blue claws","range":"Melee","a":"1","skill":"5+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"coruscating-blue-flames","name":"Coruscating blue flames","type":"ranged","profiles":[{"name":"Coruscating blue flames","range":"18\"","a":"2","skill":"4+","s":"3","ap":"-1","d":"1","abilities":["Pistol","Psychic"]}]}],"abilities":[{"id":"exploding-horrors-chaos-daemons","name":"Exploding Horrors","label":"Exploding Horrors","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"sullen-malevolence-chaos-daemons","name":"Sullen Malevolence (Aura)","label":"Sullen Malevolence (Aura)","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"infiltrators","name":"Infiltrators","label":"Infiltrators","kind":"core","wargear":null,"phases":[],"text":""},{"id":"split-chaos-daemons","name":"Split","label":"Split","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Blue Horror","min":10,"max":10,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"blue-claws":"Blue claws","coruscating-blue-flames":"Coruscating blue flames"},"loadout":{"rows":[{"name":"Blue Horror","label":"Blue Horror","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["blue-claws",1],["coruscating-blue-flames",1]]]}],"alternate":[],"template":[["blue-claws",1],["coruscating-blue-flames",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":10,"splits":[{"rows":[10],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"burning-chariot","name":"Burning Chariot","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Fly","Chaos","Daemon","Tzeentch","Burning Chariot"],"factionKeywords":["Legiones Daemonica"],"owned":["Mounted","Fly","Chaos","Daemon","Tzeentch","Burning Chariot","Legiones Daemonica","Daemons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,115,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["eldritch-flames-chaos-daemons","deep-strike","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Burning Chariot","stats":{"M":"12\"","T":"8","SV":"7+","W":"9","LD":"7+","OC":"3","INV":"4+"},"notes":""}],"base":"120 x 92mm","weapons":[{"id":"fire-of-tzeentch","name":"Fire of Tzeentch","type":"ranged","profiles":[{"name":"Pink fire","range":"12\"","a":"2D6","skill":"N/A","s":"5","ap":"-1","d":"1","abilities":["Ignores Cover","Psychic","Torrent"]},{"name":"Blue fire","range":"18\"","a":"3","skill":"3+","s":"9","ap":"-3","d":"3","abilities":["Ignores Cover","Psychic"]}]},{"id":"flamer-mouths","name":"Flamer mouths","type":"melee","profiles":[{"name":"Flamer mouths","range":"Melee","a":"6","skill":"4+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"screamer-bites","name":"Screamer bites","type":"melee","profiles":[{"name":"Screamer bites","range":"Melee","a":"6","skill":"3+","s":"6","ap":"-2","d":"2","abilities":["Anti-Monster 4+","Anti-Vehicle 4+","Extra Attacks"]}]}],"abilities":[{"id":"eldritch-flames-chaos-daemons","name":"Eldritch Flames (Psychic)","label":"Eldritch Flames (Psychic)","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Burning Chariot","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"fire-of-tzeentch":"Fire of Tzeentch","flamer-mouths":"Flamer mouths","screamer-bites":"Screamer bites"},"loadout":{"rows":[{"name":"Burning Chariot","label":"Burning Chariot","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["fire-of-tzeentch",1],["flamer-mouths",1],["screamer-bites",1]]]}],"alternate":[],"template":[["fire-of-tzeentch",1],["flamer-mouths",1],["screamer-bites",1]],"bare":0,"caps":[["fire-of-tzeentch",1],["flamer-mouths",1],["screamer-bites",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"changecaster","name":"Changecaster","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Psyker","Chaos","Daemon","Tzeentch","Changecaster"],"factionKeywords":["Legiones Daemonica"],"owned":["Infantry","Character","Psyker","Chaos","Daemon","Tzeentch","Changecaster","Legiones Daemonica","Daemons"],"detachmentKeywords":[["Shadow Legion","shadow-legion"]],"choiceKeywords":[],"characterBase":true,"points":[[1,null,60,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["changecaster-chaos-daemons","leader","storm-of-mutating-sorcery-chaos-daemons","deep-strike","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Changecaster","stats":{"M":"6\"","T":"3","SV":"6+","W":"3","LD":"7+","OC":"1","INV":"4+"},"notes":""}],"base":"32mm","weapons":[{"id":"arcane-fireball","name":"Arcane Fireball","type":"ranged","profiles":[{"name":"Witchfire","range":"18\"","a":"3","skill":"3+","s":"5","ap":"-1","d":"D3","abilities":["Psychic"]},{"name":"Focused witchfire","range":"18\"","a":"3","skill":"3+","s":"6","ap":"-2","d":"D3","abilities":["Devastating Wounds","Hazardous","Psychic"]}]},{"id":"herald-combat-weapon","name":"Herald combat weapon","type":"melee","profiles":[{"name":"Herald combat weapon","range":"Melee","a":"3","skill":"4+","s":"4","ap":"-1","d":"1","abilities":["Psychic"]}]}],"abilities":[{"id":"changecaster-chaos-daemons","name":"Changecaster","label":"Changecaster","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"storm-of-mutating-sorcery-chaos-daemons","name":"Storm of Mutating Sorcery (Psychic)","label":"Storm of Mutating Sorcery (Psychic)","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Changecaster","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"arcane-fireball":"Arcane Fireball","herald-combat-weapon":"Herald combat weapon"},"loadout":{"rows":[{"name":"Changecaster","label":"Changecaster","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["arcane-fireball",1],["herald-combat-weapon",1]]]}],"alternate":[],"template":[["arcane-fireball",1],["herald-combat-weapon",1]],"bare":0,"caps":[["arcane-fireball",1],["herald-combat-weapon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["blue-horrors","pink-horrors"],"groups":[]}},{"id":"contorted-epitome","name":"Contorted Epitome","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Psyker","Chaos","Slaanesh","Contorted Epitome"],"factionKeywords":["Legiones Daemonica"],"owned":["Infantry","Character","Psyker","Chaos","Slaanesh","Contorted Epitome","Legiones Daemonica","Daemons"],"detachmentKeywords":[["Shadow Legion","shadow-legion"]],"choiceKeywords":[],"characterBase":true,"points":[[1,null,115,1,2],[1,null,125,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["horrible-fascination-chaos-daemons","leader","swallow-energy-chaos-daemons","deep-strike","fights-first","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Contorted Epitome","stats":{"M":"9\"","T":"6","SV":"5+","W":"8","LD":"7+","OC":"2","INV":"4+"},"notes":""}],"base":"75 x 42mm","weapons":[{"id":"coiled-tentacles","name":"Coiled tentacles","type":"melee","profiles":[{"name":"Coiled tentacles","range":"Melee","a":"D6","skill":"4+","s":"5","ap":"-1","d":"2","abilities":["Extra Attacks"]}]},{"id":"ravaging-claws-contorted-epitome","name":"Ravaging claws","type":"melee","profiles":[{"name":"Ravaging claws","range":"Melee","a":"8","skill":"2+","s":"4","ap":"-1","d":"1","abilities":["Devastating Wounds"]}]}],"abilities":[{"id":"horrible-fascination-chaos-daemons","name":"Horrible Fascination (Psychic)","label":"Horrible Fascination (Psychic)","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"swallow-energy-chaos-daemons","name":"Swallow Energy (Psychic)","label":"Swallow Energy (Psychic)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"fights-first","name":"Fights First","label":"Fights First","kind":"core","wargear":null,"phases":["fight"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Contorted Epitome","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"coiled-tentacles":"Coiled tentacles","ravaging-claws-contorted-epitome":"Ravaging claws"},"loadout":{"rows":[{"name":"Contorted Epitome","label":"Contorted Epitome","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["coiled-tentacles",1],["ravaging-claws-contorted-epitome",1]]]}],"alternate":[],"template":[["coiled-tentacles",1],["ravaging-claws-contorted-epitome",1]],"bare":0,"caps":[["coiled-tentacles",1],["ravaging-claws-contorted-epitome",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["daemonettes"],"groups":[]}},{"id":"daemon-prince-of-chaos","name":"Daemon Prince of Chaos","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Character","Chaos","Daemon Prince of Chaos","Daemon"],"factionKeywords":["Legiones Daemonica"],"owned":["Monster","Character","Chaos","Daemon Prince of Chaos","Daemon","Legiones Daemonica","Daemons"],"detachmentKeywords":[],"choiceKeywords":[["Khorne","daemonic-allegiance"],["Nurgle","daemonic-allegiance"],["Slaanesh","daemonic-allegiance"],["Tzeentch","daemonic-allegiance"]],"characterBase":true,"points":[[1,null,165,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["daemonic-lord-chaos-daemons","prince-of-darkness-chaos-daemons","unholy-vigour-chaos-daemons","deep-strike","deadly-demise","daemonic-allegiance-chaos-daemons","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Daemon Prince of Chaos","stats":{"M":"8\"","T":"10","SV":"2+","W":"10","LD":"6+","OC":"3","INV":"4+"},"notes":""}],"base":"60mm","weapons":[{"id":"hellforged-weapons","name":"Hellforged weapons","type":"melee","profiles":[{"name":"Strike","range":"Melee","a":"6","skill":"2+","s":"8","ap":"-2","d":"3","abilities":[]},{"name":"Sweep","range":"Melee","a":"14","skill":"2+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"infernal-cannon","name":"Infernal cannon","type":"ranged","profiles":[{"name":"Infernal cannon","range":"24\"","a":"3","skill":"2+","s":"5","ap":"-1","d":"2","abilities":[]}]}],"abilities":[{"id":"daemonic-lord-chaos-daemons","name":"Daemonic Lord","label":"Daemonic Lord","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"prince-of-darkness-chaos-daemons","name":"Prince of Darkness (Aura)","label":"Prince of Darkness (Aura)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"unholy-vigour-chaos-daemons","name":"Unholy Vigour","label":"Unholy Vigour","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"daemonic-allegiance-chaos-daemons","name":"Daemonic Allegiance","label":"Daemonic Allegiance","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Daemon Prince of Chaos","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"hellforged-weapons":"Hellforged weapons","infernal-cannon":"Infernal cannon"},"loadout":{"rows":[{"name":"Daemon Prince of Chaos","label":"Daemon Prince of Chaos","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["hellforged-weapons",1],["infernal-cannon",1]]]}],"alternate":[],"template":[["hellforged-weapons",1],["infernal-cannon",1]],"bare":0,"caps":[["hellforged-weapons",1],["infernal-cannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"daemon-prince-of-chaos-with-wings","name":"Daemon Prince of Chaos with Wings","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Character","Fly","Chaos","Daemon Prince of Chaos with Wings","Daemon"],"factionKeywords":["Legiones Daemonica"],"owned":["Monster","Character","Fly","Chaos","Daemon Prince of Chaos with Wings","Daemon","Legiones Daemonica","Daemons"],"detachmentKeywords":[],"choiceKeywords":[["Khorne","daemonic-allegiance"],["Nurgle","daemonic-allegiance"],["Slaanesh","daemonic-allegiance"],["Tzeentch","daemonic-allegiance"]],"characterBase":true,"points":[[1,null,190,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["harbinger-of-death-chaos-daemons","malefic-destruction-chaos-daemons","deep-strike","deadly-demise","daemonic-allegiance-chaos-daemons","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Daemon Prince of Chaos with Wings","stats":{"M":"12\"","T":"9","SV":"2+","W":"10","LD":"6+","OC":"3","INV":"4+"},"notes":""}],"base":"60mm","weapons":[{"id":"hellforged-weapons","name":"Hellforged weapons","type":"melee","profiles":[{"name":"Strike","range":"Melee","a":"6","skill":"2+","s":"8","ap":"-2","d":"3","abilities":[]},{"name":"Sweep","range":"Melee","a":"14","skill":"2+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"infernal-cannon","name":"Infernal cannon","type":"ranged","profiles":[{"name":"Infernal cannon","range":"24\"","a":"3","skill":"2+","s":"5","ap":"-1","d":"2","abilities":[]}]}],"abilities":[{"id":"harbinger-of-death-chaos-daemons","name":"Harbinger of Death","label":"Harbinger of Death","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"malefic-destruction-chaos-daemons","name":"Malefic Destruction","label":"Malefic Destruction","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"daemonic-allegiance-chaos-daemons","name":"Daemonic Allegiance","label":"Daemonic Allegiance","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Daemon Prince of Chaos with Wings","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"hellforged-weapons":"Hellforged weapons","infernal-cannon":"Infernal cannon"},"loadout":{"rows":[{"name":"Daemon Prince of Chaos with Wings","label":"Daemon Prince of Chaos with Wings","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["hellforged-weapons",1],["infernal-cannon",1]]]}],"alternate":[],"template":[["hellforged-weapons",1],["infernal-cannon",1]],"bare":0,"caps":[["hellforged-weapons",1],["infernal-cannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"daemonettes","name":"Daemonettes","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Battleline","Chaos","Daemon","Slaanesh","Daemonettes"],"factionKeywords":["Legiones Daemonica"],"owned":["Infantry","Battleline","Chaos","Daemon","Slaanesh","Daemonettes","Legiones Daemonica","Daemons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[10,null,100,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["daemonic-icon-chaos-daemons","horrifying-beauty-chaos-daemons","instrument-of-chaos-chaos-daemons","deep-strike","fights-first","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Daemonette","stats":{"M":"9\"","T":"3","SV":"7+","W":"1","LD":"7+","OC":"2","INV":"5+"},"notes":""}],"base":"25mm","weapons":[{"id":"slashing-claws","name":"Slashing claws","type":"melee","profiles":[{"name":"Slashing claws","range":"Melee","a":"3","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Devastating Wounds"]}]}],"abilities":[{"id":"daemonic-icon-chaos-daemons","name":"Daemonic Icon","label":"Daemonic Icon","kind":"unit","wargear":"daemonic-icon","phases":["command"],"text":""},{"id":"horrifying-beauty-chaos-daemons","name":"Horrifying Beauty","label":"Horrifying Beauty","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"instrument-of-chaos-chaos-daemons","name":"Instrument of Chaos","label":"Instrument of Chaos","kind":"unit","wargear":"instrument-of-chaos","phases":["charge"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"fights-first","name":"Fights First","label":"Fights First","kind":"core","wargear":null,"phases":["fight"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Alluress","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Daemonette","min":9,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"slashing-claws":"Slashing claws","daemonic-icon":"Daemonic Icon","instrument-of-chaos":"Instrument of Chaos"},"loadout":{"rows":[{"name":"Alluress","label":"Alluress","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["slashing-claws",1]]]}],"alternate":[],"template":[["slashing-claws",1]],"bare":0,"caps":[["slashing-claws",1]],"individual":false},{"name":"Daemonette","label":"Daemonette","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["daemonic-icon",1]],[["instrument-of-chaos",1]]]},{"picks":1,"repeats":false,"choices":[[["slashing-claws",1]]]}],"alternate":[],"template":[["slashing-claws",1]],"bare":0,"caps":[["daemonic-icon",1],["instrument-of-chaos",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Daemonette","points":[[0,1,null]],"choices":[[["daemonic-icon",1]]]},{"row":"Daemonette","points":[[0,1,null]],"choices":[[["instrument-of-chaos",1]]]}],"uniform":[]},"sizes":[{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"epidemius","name":"Epidemius","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Chaos","Daemon","Nurgle","Epidemius"],"factionKeywords":["Legiones Daemonica"],"owned":["Infantry","Character","Epic Hero","Chaos","Daemon","Nurgle","Epidemius","Legiones Daemonica","Daemons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,80,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["blessed-by-the-plague-god-chaos-daemons","leader","tally-of-pestilence-chaos-daemons","deep-strike","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Epidemius","stats":{"M":"5\"","T":"5","SV":"6+","W":"8","LD":"7+","OC":"2","INV":"5+"},"notes":""}],"base":"60mm","weapons":[{"id":"balesword-and-nurgling-attendants","name":"Balesword and Nurgling attendants","type":"melee","profiles":[{"name":"Balesword and Nurgling attendants","range":"Melee","a":"D6+3","skill":"3+","s":"5","ap":"-2","d":"2","abilities":["Lethal Hits"]}]}],"abilities":[{"id":"blessed-by-the-plague-god-chaos-daemons","name":"Blessed by the Plague God","label":"Blessed by the Plague God","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"tally-of-pestilence-chaos-daemons","name":"Tally of Pestilence","label":"Tally of Pestilence","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Epidemius","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"balesword-and-nurgling-attendants":"Balesword and Nurgling attendants"},"loadout":{"rows":[{"name":"Epidemius","label":"Epidemius","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["balesword-and-nurgling-attendants",1]]]}],"alternate":[],"template":[["balesword-and-nurgling-attendants",1]],"bare":0,"caps":[["balesword-and-nurgling-attendants",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["plaguebearers"],"groups":[]}},{"id":"exalted-flamer","name":"Exalted Flamer","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Fly","Chaos","Daemon","Tzeentch","Exalted Flamer"],"factionKeywords":["Legiones Daemonica"],"owned":["Infantry","Character","Fly","Chaos","Daemon","Tzeentch","Exalted Flamer","Legiones Daemonica","Daemons"],"detachmentKeywords":[["Shadow Legion","shadow-legion"]],"choiceKeywords":[],"characterBase":true,"points":[[1,null,65,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["blazing-warpfire-chaos-daemons","flames-of-change-chaos-daemons","leader","manifestation-of-destruction-chaos-daemons","deep-strike","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Exalted Flamer","stats":{"M":"9\"","T":"4","SV":"7+","W":"6","LD":"7+","OC":"1","INV":"4+"},"notes":""}],"base":"75 x 42mm","weapons":[{"id":"fire-of-tzeentch","name":"Fire of Tzeentch","type":"ranged","profiles":[{"name":"Pink fire","range":"12\"","a":"2D6","skill":"N/A","s":"5","ap":"-1","d":"1","abilities":["Ignores Cover","Psychic","Torrent"]},{"name":"Blue fire","range":"18\"","a":"3","skill":"3+","s":"9","ap":"-3","d":"3","abilities":["Ignores Cover","Psychic"]}]},{"id":"flamer-mouths-exalted-flamer","name":"Flamer mouths","type":"melee","profiles":[{"name":"Flamer mouths","range":"Melee","a":"4","skill":"4+","s":"5","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"blazing-warpfire-chaos-daemons","name":"Blazing Warpfire (Psychic)","label":"Blazing Warpfire (Psychic)","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"flames-of-change-chaos-daemons","name":"Flames of Change (Psychic)","label":"Flames of Change (Psychic)","kind":"unit","wargear":null,"phases":["movement","shooting","charge"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"manifestation-of-destruction-chaos-daemons","name":"Manifestation of Destruction","label":"Manifestation of Destruction","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Exalted Flamer","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":true,"nonCharacterWarlord":false,"noEnhancement":true}],"items":{"fire-of-tzeentch":"Fire of Tzeentch","flamer-mouths-exalted-flamer":"Flamer mouths"},"loadout":{"rows":[{"name":"Exalted Flamer","label":"Exalted Flamer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["fire-of-tzeentch",1],["flamer-mouths-exalted-flamer",1]]]}],"alternate":[],"template":[["fire-of-tzeentch",1],["flamer-mouths-exalted-flamer",1]],"bare":0,"caps":[["fire-of-tzeentch",1],["flamer-mouths-exalted-flamer",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["flamers"],"groups":[]}},{"id":"fateskimmer","name":"Fateskimmer","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Character","Fly","Psyker","Chaos","Daemon","Tzeentch","Fateskimmer"],"factionKeywords":["Legiones Daemonica"],"owned":["Mounted","Character","Fly","Psyker","Chaos","Daemon","Tzeentch","Fateskimmer","Legiones Daemonica","Daemons"],"detachmentKeywords":[["Shadow Legion","shadow-legion"]],"choiceKeywords":[],"characterBase":true,"points":[[1,null,95,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["fateskimmer-chaos-daemons","leader","rider-of-the-immaterial-winds-chaos-daemons","deep-strike","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Fateskimmer","stats":{"M":"12\"","T":"7","SV":"6+","W":"9","LD":"7+","OC":"3","INV":"4+"},"notes":""}],"base":"120 x 92mm","weapons":[{"id":"arcane-fireball","name":"Arcane Fireball","type":"ranged","profiles":[{"name":"Witchfire","range":"18\"","a":"3","skill":"3+","s":"5","ap":"-1","d":"D3","abilities":["Psychic"]},{"name":"Focused witchfire","range":"18\"","a":"3","skill":"3+","s":"6","ap":"-2","d":"D3","abilities":["Devastating Wounds","Hazardous","Psychic"]}]},{"id":"herald-combat-weapon","name":"Herald combat weapon","type":"melee","profiles":[{"name":"Herald combat weapon","range":"Melee","a":"3","skill":"4+","s":"4","ap":"-1","d":"1","abilities":["Psychic"]}]},{"id":"screamer-bites","name":"Screamer bites","type":"melee","profiles":[{"name":"Screamer bites","range":"Melee","a":"6","skill":"3+","s":"6","ap":"-2","d":"2","abilities":["Anti-Monster 4+","Anti-Vehicle 4+","Extra Attacks"]}]}],"abilities":[{"id":"fateskimmer-chaos-daemons","name":"Fateskimmer","label":"Fateskimmer","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"rider-of-the-immaterial-winds-chaos-daemons","name":"Rider of the Immaterial Winds","label":"Rider of the Immaterial Winds","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Fateskimmer","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"arcane-fireball":"Arcane Fireball","herald-combat-weapon":"Herald combat weapon","screamer-bites":"Screamer bites"},"loadout":{"rows":[{"name":"Fateskimmer","label":"Fateskimmer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["arcane-fireball",1],["herald-combat-weapon",1],["screamer-bites",1]]]}],"alternate":[],"template":[["arcane-fireball",1],["herald-combat-weapon",1],["screamer-bites",1]],"bare":0,"caps":[["arcane-fireball",1],["herald-combat-weapon",1],["screamer-bites",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["screamers"],"groups":[]}},{"id":"feculent-gnarlmaw","name":"Feculent Gnarlmaw","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Fortification","Chaos","Daemon","Nurgle","Feculent Gnarlmaw","Frame"],"factionKeywords":["Legiones Daemonica"],"owned":["Fortification","Chaos","Daemon","Nurgle","Feculent Gnarlmaw","Frame","Legiones Daemonica","Daemons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,100,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["diseased-cover-chaos-daemons","fortification-chaos-daemons","shroud-of-flies-chaos-daemons","infiltrators","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Feculent Gnarlmaw","stats":{"M":"-","T":"9","SV":"4+","W":"9","LD":"7+","OC":"0","INV":"-"},"notes":""}],"base":"Hull","weapons":[],"abilities":[{"id":"diseased-cover-chaos-daemons","name":"Diseased Cover","label":"Diseased Cover","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"fortification-chaos-daemons","name":"Fortification","label":"Fortification","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"shroud-of-flies-chaos-daemons","name":"Shroud of Flies","label":"Shroud of Flies","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"infiltrators","name":"Infiltrators","label":"Infiltrators","kind":"core","wargear":null,"phases":[],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Feculent Gnarlmaw","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{},"loadout":{"rows":[{"name":"Feculent Gnarlmaw","label":"Feculent Gnarlmaw","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[]]}],"alternate":[],"template":[],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"fiends","name":"Fiends","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Beast","Chaos","Daemon","Slaanesh","Fiends"],"factionKeywords":["Legiones Daemonica"],"owned":["Beast","Chaos","Daemon","Slaanesh","Fiends","Legiones Daemonica","Daemons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,90,1,2],[4,6,190,1,2],[3,null,115,3,null],[4,6,215,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["soporific-musk-chaos-daemons","deep-strike","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Fiend","stats":{"M":"12\"","T":"5","SV":"7+","W":"4","LD":"7+","OC":"2","INV":"5+"},"notes":""}],"base":"75 x 42mm","weapons":[{"id":"barbed-tail-and-dissecting-claws","name":"Barbed tail and dissecting claws","type":"melee","profiles":[{"name":"Barbed tail and dissecting claws","range":"Melee","a":"5","skill":"3+","s":"5","ap":"-2","d":"2","abilities":["Devastating Wounds"]}]}],"abilities":[{"id":"soporific-musk-chaos-daemons","name":"Soporific Musk","label":"Soporific Musk","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Blissbringer","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Fiend","min":2,"max":5,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"barbed-tail-and-dissecting-claws":"Barbed tail and dissecting claws"},"loadout":{"rows":[{"name":"Blissbringer","label":"Blissbringer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["barbed-tail-and-dissecting-claws",1]]]}],"alternate":[],"template":[["barbed-tail-and-dissecting-claws",1]],"bare":0,"caps":[["barbed-tail-and-dissecting-claws",1]],"individual":false},{"name":"Fiend","label":"Fiend","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["barbed-tail-and-dissecting-claws",1]]]}],"alternate":[],"template":[["barbed-tail-and-dissecting-claws",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[1,2],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[1,3],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"flamers","name":"Flamers","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Fly","Chaos","Daemon","Tzeentch","Flamers"],"factionKeywords":["Legiones Daemonica"],"owned":["Infantry","Fly","Chaos","Daemon","Tzeentch","Flamers","Legiones Daemonica","Daemons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,65,null,null],[4,6,130,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["bounding-leaps-chaos-daemons","deep-strike","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Flamer","stats":{"M":"9\"","T":"4","SV":"7+","W":"3","LD":"7+","OC":"1","INV":"4+"},"notes":""}],"base":"32mm","weapons":[{"id":"flamer-mouths-flamers","name":"Flamer mouths","type":"melee","profiles":[{"name":"Flamer mouths","range":"Melee","a":"3","skill":"4+","s":"4","ap":"0","d":"1","abilities":[]}]},{"id":"flickering-flames","name":"Flickering flames","type":"ranged","profiles":[{"name":"Flickering flames","range":"12\"","a":"D6","skill":"N/A","s":"4","ap":"-1","d":"1","abilities":["Ignores Cover","Psychic","Torrent"]}]}],"abilities":[{"id":"bounding-leaps-chaos-daemons","name":"Bounding Leaps","label":"Bounding Leaps","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Pyrocaster","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Flamer","min":2,"max":5,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"flamer-mouths-flamers":"Flamer mouths","flickering-flames":"Flickering flames"},"loadout":{"rows":[{"name":"Pyrocaster","label":"Pyrocaster","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["flamer-mouths-flamers",1],["flickering-flames",1]]]}],"alternate":[],"template":[["flamer-mouths-flamers",1],["flickering-flames",1]],"bare":0,"caps":[["flamer-mouths-flamers",1],["flickering-flames",1]],"individual":false},{"name":"Flamer","label":"Flamer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["flamer-mouths-flamers",1],["flickering-flames",1]]]}],"alternate":[],"template":[["flamer-mouths-flamers",1],["flickering-flames",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[1,2],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[1,3],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"flesh-hounds","name":"Flesh Hounds","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Beast","Chaos","Daemon","Khorne","Flesh Hounds"],"factionKeywords":["Legiones Daemonica"],"owned":["Beast","Chaos","Daemon","Khorne","Flesh Hounds","Legiones Daemonica","Daemons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,80,null,null],[6,10,150,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["collar-of-khorne-chaos-daemons","hunters-from-the-warp-chaos-daemons","deep-strike","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Flesh Hound","stats":{"M":"12\"","T":"4","SV":"7+","W":"2","LD":"7+","OC":"1","INV":"5+"},"notes":""}],"base":"60 x 35.5mm","weapons":[{"id":"burning-roar","name":"Burning roar","type":"ranged","profiles":[{"name":"Burning roar","range":"12\"","a":"D6","skill":"N/A","s":"4","ap":"0","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"gore-drenched-fangs","name":"Gore-drenched fangs","type":"melee","profiles":[{"name":"Gore-drenched fangs","range":"Melee","a":"3","skill":"3+","s":"5","ap":"-1","d":"1","abilities":[]}]}],"abilities":[{"id":"collar-of-khorne-chaos-daemons","name":"Collar of Khorne","label":"Collar of Khorne","kind":"unit","wargear":"collar-of-khorne","phases":[],"text":""},{"id":"hunters-from-the-warp-chaos-daemons","name":"Hunters from the Warp","label":"Hunters from the Warp","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Gore Hound","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Flesh Hound","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"burning-roar":"Burning roar","gore-drenched-fangs":"Gore-drenched fangs","collar-of-khorne":"Collar of Khorne"},"loadout":{"rows":[{"name":"Gore Hound","label":"Gore Hound","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["burning-roar",1],["collar-of-khorne",1],["gore-drenched-fangs",1]]]}],"alternate":[],"template":[["burning-roar",1],["collar-of-khorne",1],["gore-drenched-fangs",1]],"bare":0,"caps":[["burning-roar",1],["collar-of-khorne",1],["gore-drenched-fangs",1]],"individual":false},{"name":"Flesh Hound","label":"Flesh Hound","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["collar-of-khorne",1],["gore-drenched-fangs",1]]]}],"alternate":[],"template":[["collar-of-khorne",1],["gore-drenched-fangs",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"fluxmaster","name":"Fluxmaster","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Character","Fly","Psyker","Chaos","Daemon","Tzeentch","Fluxmaster"],"factionKeywords":["Legiones Daemonica"],"owned":["Mounted","Character","Fly","Psyker","Chaos","Daemon","Tzeentch","Fluxmaster","Legiones Daemonica","Daemons"],"detachmentKeywords":[["Shadow Legion","shadow-legion"]],"choiceKeywords":[],"characterBase":true,"points":[[1,null,70,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["altered-reality-chaos-daemons","fluxmaster-chaos-daemons","leader","deep-strike","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Fluxmaster","stats":{"M":"12\"","T":"4","SV":"6+","W":"4","LD":"7+","OC":"1","INV":"4+"},"notes":""}],"base":"Flying base (large)","weapons":[{"id":"arcane-fireball","name":"Arcane Fireball","type":"ranged","profiles":[{"name":"Witchfire","range":"18\"","a":"3","skill":"3+","s":"5","ap":"-1","d":"D3","abilities":["Psychic"]},{"name":"Focused witchfire","range":"18\"","a":"3","skill":"3+","s":"6","ap":"-2","d":"D3","abilities":["Devastating Wounds","Hazardous","Psychic"]}]},{"id":"herald-combat-weapon","name":"Herald combat weapon","type":"melee","profiles":[{"name":"Herald combat weapon","range":"Melee","a":"3","skill":"4+","s":"4","ap":"-1","d":"1","abilities":["Psychic"]}]}],"abilities":[{"id":"altered-reality-chaos-daemons","name":"Altered Reality (Psychic)","label":"Altered Reality (Psychic)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"fluxmaster-chaos-daemons","name":"Fluxmaster","label":"Fluxmaster","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Fluxmaster","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"arcane-fireball":"Arcane Fireball","herald-combat-weapon":"Herald combat weapon"},"loadout":{"rows":[{"name":"Fluxmaster","label":"Fluxmaster","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["arcane-fireball",1],["herald-combat-weapon",1]]]}],"alternate":[],"template":[["arcane-fireball",1],["herald-combat-weapon",1]],"bare":0,"caps":[["arcane-fireball",1],["herald-combat-weapon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["blue-horrors","pink-horrors"],"groups":[]}},{"id":"great-unclean-one","name":"Great Unclean One","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Character","Psyker","Chaos","Daemon","Nurgle","Great Unclean One"],"factionKeywords":["Legiones Daemonica"],"owned":["Monster","Character","Psyker","Chaos","Daemon","Nurgle","Great Unclean One","Legiones Daemonica","Daemons"],"detachmentKeywords":[["Shadow Legion","shadow-legion"]],"choiceKeywords":[],"characterBase":true,"points":[[1,null,265,1,2],[1,null,280,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["daemon-lord-of-nurgle-chaos-daemons","nurgles-rot-chaos-daemons","deep-strike","feel-no-pain","deadly-demise","greater-daemon-of-nurgle-chaos-daemons","damaged","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Great Unclean One","stats":{"M":"7\"","T":"12","SV":"5+","W":"20","LD":"6+","OC":"5","INV":"4+"},"notes":""}],"base":"130mm","weapons":[{"id":"bileblade","name":"Bileblade","type":"melee","profiles":[{"name":"Bileblade","range":"Melee","a":"3","skill":"2+","s":"6","ap":"-2","d":"2","abilities":["Extra Attacks","Lethal Hits"]}]},{"id":"bilesword","name":"Bilesword","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"12","skill":"2+","s":"7","ap":"-1","d":"1","abilities":["Lethal Hits"]},{"name":"Strike","range":"Melee","a":"6","skill":"2+","s":"10","ap":"-2","d":"D6+1","abilities":["Lethal Hits"]}]},{"id":"doomsday-bell","name":"Doomsday bell","type":"melee","profiles":[{"name":"Doomsday bell","range":"Melee","a":"6","skill":"2+","s":"7","ap":"-1","d":"2","abilities":["Lethal Hits","Reverberating Summons"]}]},{"id":"plague-flail","name":"Plague flail","type":"ranged","profiles":[{"name":"Plague flail","range":"6\"","a":"D6+1","skill":"3+","s":"7","ap":"-2","d":"2","abilities":[]}]},{"id":"putrid-vomit","name":"Putrid vomit","type":"ranged","profiles":[{"name":"Putrid vomit","range":"12\"","a":"D6+3","skill":"N/A","s":"5","ap":"-2","d":"1","abilities":["Ignores Cover","Torrent"]}]}],"abilities":[{"id":"daemon-lord-of-nurgle-chaos-daemons","name":"Daemon Lord of Nurgle (Aura)","label":"Daemon Lord of Nurgle (Aura)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"nurgles-rot-chaos-daemons","name":"Nurgle\u2019s Rot (Psychic)","label":"Nurgle\u2019s Rot (Psychic)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 6+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"greater-daemon-of-nurgle-chaos-daemons","name":"Greater Daemon of Nurgle (Aura)","label":"Greater Daemon of Nurgle (Aura)","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-7 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Great Unclean One","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"bileblade":"Bileblade","bilesword":"Bilesword","doomsday-bell":"Doomsday bell","plague-flail":"Plague flail","putrid-vomit":"Putrid vomit"},"loadout":{"rows":[{"name":"Great Unclean One","label":"Great Unclean One","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bileblade",1]],[["plague-flail",1]]]},{"picks":1,"repeats":false,"choices":[[["bilesword",1]],[["doomsday-bell",1]]]},{"picks":1,"repeats":false,"choices":[[["putrid-vomit",1]]]}],"alternate":[],"template":[["bilesword",1],["plague-flail",1],["putrid-vomit",1]],"bare":0,"caps":[["bileblade",1],["bilesword",1],["doomsday-bell",1],["plague-flail",1],["putrid-vomit",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"hellflayers","name":"Hellflayers","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Chaos","Daemon","Slaanesh","Hellflayers"],"factionKeywords":["Legiones Daemonica"],"owned":["Mounted","Chaos","Daemon","Slaanesh","Hellflayers","Legiones Daemonica","Daemons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,80,null,null],[2,null,160,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["cutting-down-the-foe-chaos-daemons","deep-strike","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Hellflayers","stats":{"M":"14\"","T":"6","SV":"5+","W":"7","LD":"7+","OC":"3","INV":"5+"},"notes":""}],"base":"120 x 92mm","weapons":[{"id":"lashes-of-torment","name":"Lashes of torment","type":"ranged","profiles":[{"name":"Ranged","range":"12\"","a":"3","skill":"3+","s":"4","ap":"-1","d":"2","abilities":["Anti-Infantry 3+","Assault","Pistol"]},{"name":"Melee","range":"Melee","a":"3","skill":"3+","s":"4","ap":"-1","d":"2","abilities":["Anti-Infantry 3+","Extra Attacks"]}]},{"id":"seeker-tongues","name":"Seeker tongues","type":"melee","profiles":[{"name":"Seeker tongues","range":"Melee","a":"4","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Extra Attacks","Lethal Hits"]}]},{"id":"slashing-claws-hellflayers","name":"Slashing claws","type":"melee","profiles":[{"name":"Slashing claws","range":"Melee","a":"8","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Devastating Wounds"]}]}],"abilities":[{"id":"cutting-down-the-foe-chaos-daemons","name":"Cutting Down the Foe","label":"Cutting Down the Foe","kind":"unit","wargear":null,"phases":["charge","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Hellflayer","min":1,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"lashes-of-torment":"Lashes of torment","seeker-tongues":"Seeker tongues","slashing-claws-hellflayers":"Slashing claws"},"loadout":{"rows":[{"name":"Hellflayer","label":"Hellflayer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["lashes-of-torment",1],["seeker-tongues",1],["slashing-claws-hellflayers",1]]]}],"alternate":[],"template":[["lashes-of-torment",1],["seeker-tongues",1],["slashing-claws-hellflayers",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"horticulous-slimux","name":"Horticulous Slimux","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Character","Epic Hero","Chaos","Daemon","Nurgle","Horticulous Slimux"],"factionKeywords":["Legiones Daemonica"],"owned":["Mounted","Character","Epic Hero","Chaos","Daemon","Nurgle","Horticulous Slimux","Legiones Daemonica","Daemons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,120,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["beast-handler-chaos-daemons","leader","seed-the-garden-of-nurgle-chaos-daemons","deep-strike","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Horticulous Slimux","stats":{"M":"6\"","T":"10","SV":"3+","W":"10","LD":"7+","OC":"2","INV":"4+"},"notes":""}],"base":"105 x 70mm","weapons":[{"id":"acidic-maw","name":"Acidic maw","type":"melee","profiles":[{"name":"Acidic maw","range":"Melee","a":"2","skill":"4+","s":"7","ap":"-4","d":"3","abilities":["Devastating Wounds","Extra Attacks"]}]},{"id":"lopping-shears","name":"Lopping shears","type":"melee","profiles":[{"name":"Lopping shears","range":"Melee","a":"4","skill":"3+","s":"6","ap":"-2","d":"3","abilities":["Lethal Hits"]}]}],"abilities":[{"id":"beast-handler-chaos-daemons","name":"Beast Handler","label":"Beast Handler","kind":"unit","wargear":null,"phases":["command","charge","fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"seed-the-garden-of-nurgle-chaos-daemons","name":"Seed the Garden of Nurgle","label":"Seed the Garden of Nurgle","kind":"unit","wargear":null,"phases":["command","movement"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Horticulous Slimux","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"acidic-maw":"Acidic maw","lopping-shears":"Lopping shears"},"loadout":{"rows":[{"name":"Horticulous Slimux","label":"Horticulous Slimux","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["acidic-maw",1],["lopping-shears",1]]]}],"alternate":[],"template":[["acidic-maw",1],["lopping-shears",1]],"bare":0,"caps":[["acidic-maw",1],["lopping-shears",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["beasts-of-nurgle"],"groups":[]}},{"id":"infernal-enrapturess","name":"Infernal Enrapturess","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Chaos","Daemon","Slaanesh","Infernal Enrapturess"],"factionKeywords":["Legiones Daemonica"],"owned":["Infantry","Character","Chaos","Daemon","Slaanesh","Infernal Enrapturess","Legiones Daemonica","Daemons"],"detachmentKeywords":[["Shadow Legion","shadow-legion"]],"choiceKeywords":[],"characterBase":true,"points":[[1,null,60,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["discordant-disruption-chaos-daemons","harmonic-alignment-chaos-daemons","leader","deep-strike","fights-first","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Infernal Enrapturess","stats":{"M":"9\"","T":"3","SV":"7+","W":"3","LD":"7+","OC":"1","INV":"5+"},"notes":""}],"base":"60 x 35.5mm","weapons":[{"id":"heartstring-lyre","name":"Heartstring lyre","type":"ranged","profiles":[{"name":"Euphonic blast","range":"24\"","a":"1","skill":"3+","s":"12","ap":"-3","d":"D6+1","abilities":["Assault"]},{"name":"Cacophonous melody","range":"18\"","a":"6","skill":"3+","s":"6","ap":"0","d":"1","abilities":["Assault"]}]},{"id":"ravaging-claws-infernal-enrapturess","name":"Ravaging claws","type":"melee","profiles":[{"name":"Ravaging claws","range":"Melee","a":"5","skill":"2+","s":"4","ap":"-1","d":"1","abilities":["Devastating Wounds"]}]}],"abilities":[{"id":"discordant-disruption-chaos-daemons","name":"Discordant Disruption (Aura)","label":"Discordant Disruption (Aura)","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"harmonic-alignment-chaos-daemons","name":"Harmonic Alignment","label":"Harmonic Alignment","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"fights-first","name":"Fights First","label":"Fights First","kind":"core","wargear":null,"phases":["fight"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Infernal Enrapturess","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"heartstring-lyre":"Heartstring lyre","ravaging-claws-infernal-enrapturess":"Ravaging claws"},"loadout":{"rows":[{"name":"Infernal Enrapturess","label":"Infernal Enrapturess","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["heartstring-lyre",1],["ravaging-claws-infernal-enrapturess",1]]]}],"alternate":[],"template":[["heartstring-lyre",1],["ravaging-claws-infernal-enrapturess",1]],"bare":0,"caps":[["heartstring-lyre",1],["ravaging-claws-infernal-enrapturess",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["daemonettes"],"groups":[]}},{"id":"kairos-fateweaver","name":"Kairos Fateweaver","role":"epic-hero","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Character","Epic Hero","Fly","Psyker","Chaos","Daemon","Tzeentch","Kairos Fateweaver"],"factionKeywords":["Legiones Daemonica"],"owned":["Monster","Character","Epic Hero","Fly","Psyker","Chaos","Daemon","Tzeentch","Kairos Fateweaver","Legiones Daemonica","Daemons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,305,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["one-head-looks-back-chaos-daemons","one-head-looks-forward-chaos-daemons","deep-strike","deadly-demise","greater-daemon-of-tzeentch-chaos-daemons","damaged","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Kairos Fateweaver","stats":{"M":"12\"","T":"10","SV":"6+","W":"20","LD":"6+","OC":"5","INV":"4+"},"notes":""}],"base":"100mm","weapons":[{"id":"infernal-gateway","name":"Infernal Gateway","type":"ranged","profiles":[{"name":"Focused witchfire","range":"24\"","a":"D3+6","skill":"2+","s":"9","ap":"-2","d":"3","abilities":["Blast","Hazardous","Indirect Fire","Psychic"]},{"name":"Witchfire","range":"24\"","a":"D6+3","skill":"2+","s":"9","ap":"-2","d":"D3","abilities":["Blast","Indirect Fire","Psychic"]}]},{"id":"staff-of-tomorrow","name":"Staff of Tomorrow","type":"melee","profiles":[{"name":"Staff of Tomorrow","range":"Melee","a":"5","skill":"3+","s":"8","ap":"-2","d":"2D3","abilities":["Psychic"]}]}],"abilities":[{"id":"one-head-looks-back-chaos-daemons","name":"One Head Looks Back (Aura)","label":"One Head Looks Back (Aura)","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"one-head-looks-forward-chaos-daemons","name":"One Head Looks Forward","label":"One Head Looks Forward","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"greater-daemon-of-tzeentch-chaos-daemons","name":"Greater Daemon of Tzeentch (Aura)","label":"Greater Daemon of Tzeentch (Aura)","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-7 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Kairos Fateweaver","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"infernal-gateway":"Infernal Gateway","staff-of-tomorrow":"Staff of Tomorrow"},"loadout":{"rows":[{"name":"Kairos Fateweaver","label":"Kairos Fateweaver","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["infernal-gateway",1],["staff-of-tomorrow",1]]]}],"alternate":[],"template":[["infernal-gateway",1],["staff-of-tomorrow",1]],"bare":0,"caps":[["infernal-gateway",1],["staff-of-tomorrow",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"karanak","name":"Karanak","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Beast","Character","Epic Hero","Chaos","Daemon","Khorne","Karanak"],"factionKeywords":["Legiones Daemonica"],"owned":["Beast","Character","Epic Hero","Chaos","Daemon","Khorne","Karanak","Legiones Daemonica","Daemons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,70,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["brass-collar-of-bloody-vengeance-chaos-daemons","leader","pack-leader-chaos-daemons","prey-of-the-blood-god-chaos-daemons","deep-strike","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Karanak","stats":{"M":"12\"","T":"4","SV":"7+","W":"5","LD":"7+","OC":"3","INV":"4+"},"notes":""}],"base":"75 x 42mm","weapons":[{"id":"scalding-roar","name":"Scalding roar","type":"ranged","profiles":[{"name":"Scalding roar","range":"12\"","a":"D6+3","skill":"N/A","s":"5","ap":"-1","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"soul-rending-fangs","name":"Soul-rending fangs","type":"melee","profiles":[{"name":"Soul-rending fangs","range":"Melee","a":"6","skill":"2+","s":"6","ap":"-2","d":"2","abilities":["Anti-Character 3+","Precision"]}]}],"abilities":[{"id":"brass-collar-of-bloody-vengeance-chaos-daemons","name":"Brass Collar of Bloody Vengeance","label":"Brass Collar of Bloody Vengeance","kind":"unit","wargear":"brass-collar-of-bloody-vengeance","phases":[],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"pack-leader-chaos-daemons","name":"Pack Leader","label":"Pack Leader","kind":"unit","wargear":null,"phases":["movement","charge"],"text":""},{"id":"prey-of-the-blood-god-chaos-daemons","name":"Prey of the Blood God","label":"Prey of the Blood God","kind":"unit","wargear":null,"phases":["command","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Karanak","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"scalding-roar":"Scalding roar","soul-rending-fangs":"Soul-rending fangs","brass-collar-of-bloody-vengeance":"Brass Collar of Bloody Vengeance"},"loadout":{"rows":[{"name":"Karanak","label":"Karanak","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["brass-collar-of-bloody-vengeance",1],["scalding-roar",1],["soul-rending-fangs",1]]]}],"alternate":[],"template":[],"bare":0,"caps":[["brass-collar-of-bloody-vengeance",1],["scalding-roar",1],["soul-rending-fangs",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["flesh-hounds"],"groups":[]}},{"id":"keeper-of-secrets","name":"Keeper of Secrets","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Character","Psyker","Chaos","Daemon","Slaanesh","Keeper of Secrets"],"factionKeywords":["Legiones Daemonica"],"owned":["Monster","Character","Psyker","Chaos","Daemon","Slaanesh","Keeper of Secrets","Legiones Daemonica","Daemons"],"detachmentKeywords":[["Shadow Legion","shadow-legion"]],"choiceKeywords":[],"characterBase":true,"points":[[1,null,265,1,2],[1,null,280,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["daemon-lord-of-slaanesh-chaos-daemons","greater-daemon-of-slaanesh-chaos-daemons","mesmerising-form-chaos-daemons","shining-aegis-chaos-daemons","deep-strike","deadly-demise","damaged","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Keeper of Secrets","stats":{"M":"14\"","T":"10","SV":"5+","W":"18","LD":"6+","OC":"5","INV":"4+"},"notes":""}],"base":"100mm","weapons":[{"id":"living-whip","name":"Living whip","type":"ranged","profiles":[{"name":"Living whip","range":"12\"","a":"6","skill":"2+","s":"6","ap":"-1","d":"2","abilities":["Assault"]}]},{"id":"phantasmagoria","name":"Phantasmagoria","type":"ranged","profiles":[{"name":"Witchfire","range":"18\"","a":"6","skill":"2+","s":"6","ap":"-2","d":"1","abilities":["Devastating Wounds","Psychic"]},{"name":"Focused witchfire","range":"18\"","a":"9","skill":"2+","s":"6","ap":"-2","d":"1","abilities":["Devastating Wounds","Hazardous","Psychic"]}]},{"id":"ritual-knife","name":"Ritual knife","type":"melee","profiles":[{"name":"Ritual knife","range":"Melee","a":"3","skill":"2+","s":"6","ap":"-2","d":"2","abilities":["Extra Attacks"]}]},{"id":"snapping-claws","name":"Snapping claws","type":"melee","profiles":[{"name":"Snapping claws","range":"Melee","a":"4","skill":"2+","s":"6","ap":"-2","d":"3","abilities":["Devastating Wounds","Extra Attacks"]}]},{"id":"witstealer-sword","name":"Witstealer sword","type":"melee","profiles":[{"name":"Witstealer sword","range":"Melee","a":"6","skill":"2+","s":"8","ap":"-2","d":"3","abilities":[]}]}],"abilities":[{"id":"daemon-lord-of-slaanesh-chaos-daemons","name":"Daemon Lord of Slaanesh (Aura)","label":"Daemon Lord of Slaanesh (Aura)","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"greater-daemon-of-slaanesh-chaos-daemons","name":"Greater Daemon of Slaanesh (Aura)","label":"Greater Daemon of Slaanesh (Aura)","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"mesmerising-form-chaos-daemons","name":"Mesmerising Form","label":"Mesmerising Form","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"shining-aegis-chaos-daemons","name":"Shining Aegis","label":"Shining Aegis","kind":"unit","wargear":"shining-aegis","phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-6 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Keeper of Secrets","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"living-whip":"Living whip","phantasmagoria":"Phantasmagoria","ritual-knife":"Ritual knife","snapping-claws":"Snapping claws","witstealer-sword":"Witstealer sword","shining-aegis":"Shining aegis"},"loadout":{"rows":[{"name":"Keeper of Secrets","label":"Keeper of Secrets","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["living-whip",1]],[["ritual-knife",1]],[["shining-aegis",1]]]},{"picks":1,"repeats":false,"choices":[[["phantasmagoria",1],["snapping-claws",1],["witstealer-sword",1]]]}],"alternate":[],"template":[["phantasmagoria",1],["snapping-claws",1],["witstealer-sword",1]],"bare":0,"caps":[["living-whip",1],["phantasmagoria",1],["ritual-knife",1],["shining-aegis",1],["snapping-claws",1],["witstealer-sword",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"lord-of-change","name":"Lord of Change","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Character","Fly","Psyker","Chaos","Daemon","Tzeentch","Lord of Change"],"factionKeywords":["Legiones Daemonica"],"owned":["Monster","Character","Fly","Psyker","Chaos","Daemon","Tzeentch","Lord of Change","Legiones Daemonica","Daemons"],"detachmentKeywords":[["Shadow Legion","shadow-legion"]],"choiceKeywords":[],"characterBase":true,"points":[[1,null,320,1,2],[1,null,340,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["daemon-lord-of-tzeentch-chaos-daemons","greater-daemon-of-tzeentch-chaos-daemons","master-of-magicks-chaos-daemons","deep-strike","deadly-demise","damaged","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Lord of Change","stats":{"M":"12\"","T":"10","SV":"6+","W":"18","LD":"6+","OC":"5","INV":"4+"},"notes":""}],"base":"100mm","weapons":[{"id":"baleful-sword","name":"Baleful sword","type":"melee","profiles":[{"name":"Baleful sword","range":"Melee","a":"3","skill":"3+","s":"7","ap":"-2","d":"3","abilities":["Extra Attacks"]}]},{"id":"bolt-of-change","name":"Bolt of Change","type":"ranged","profiles":[{"name":"Witchfire","range":"18\"","a":"9","skill":"2+","s":"9","ap":"-1","d":"1","abilities":["Psychic"]},{"name":"Focused witchfire","range":"18\"","a":"9","skill":"2+","s":"9","ap":"-2","d":"3","abilities":["Hazardous","Psychic"]}]},{"id":"rod-of-sorcery","name":"Rod of sorcery","type":"ranged","profiles":[{"name":"Rod of sorcery","range":"18\"","a":"6","skill":"2+","s":"8","ap":"-1","d":"2","abilities":["Psychic"]}]},{"id":"staff-of-tzeentch","name":"Staff of Tzeentch","type":"melee","profiles":[{"name":"Staff of Tzeentch","range":"Melee","a":"5","skill":"3+","s":"6","ap":"-1","d":"3","abilities":["Psychic"]}]}],"abilities":[{"id":"daemon-lord-of-tzeentch-chaos-daemons","name":"Daemon Lord of Tzeentch (Aura)","label":"Daemon Lord of Tzeentch (Aura)","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"greater-daemon-of-tzeentch-chaos-daemons","name":"Greater Daemon of Tzeentch (Aura)","label":"Greater Daemon of Tzeentch (Aura)","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"master-of-magicks-chaos-daemons","name":"Master of Magicks (Psychic)","label":"Master of Magicks (Psychic)","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-7 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Lord of Change","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"baleful-sword":"Baleful sword","bolt-of-change":"Bolt of Change","rod-of-sorcery":"Rod of sorcery","staff-of-tzeentch":"Staff of Tzeentch"},"loadout":{"rows":[{"name":"Lord of Change","label":"Lord of Change","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["baleful-sword",1]],[["rod-of-sorcery",1]]]},{"picks":1,"repeats":false,"choices":[[["bolt-of-change",1],["staff-of-tzeentch",1]]]}],"alternate":[],"template":[["bolt-of-change",1],["staff-of-tzeentch",1]],"bare":0,"caps":[["baleful-sword",1],["bolt-of-change",1],["rod-of-sorcery",1],["staff-of-tzeentch",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"nurglings","name":"Nurglings","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Swarm","Battleline","Chaos","Daemon","Nurgle","Nurglings"],"factionKeywords":["Legiones Daemonica"],"owned":["Swarm","Battleline","Chaos","Daemon","Nurgle","Nurglings","Legiones Daemonica","Daemons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,45,null,null],[4,6,90,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["infiltrators","mischief-makers-chaos-daemons","deep-strike","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Nurglings","stats":{"M":"5\"","T":"3","SV":"7+","W":"4","LD":"8+","OC":"0","INV":"5+"},"notes":""}],"base":"40mm","weapons":[{"id":"diseased-claws-and-teeth","name":"Diseased claws and teeth","type":"melee","profiles":[{"name":"Diseased claws and teeth","range":"Melee","a":"4","skill":"5+","s":"2","ap":"0","d":"1","abilities":["Lethal Hits"]}]}],"abilities":[{"id":"infiltrators","name":"Infiltrators","label":"Infiltrators","kind":"core","wargear":null,"phases":[],"text":""},{"id":"mischief-makers-chaos-daemons","name":"Mischief Makers","label":"Mischief Makers","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Nurgling Swarm","min":3,"max":6,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"diseased-claws-and-teeth":"Diseased claws and teeth"},"loadout":{"rows":[{"name":"Nurgling Swarm","label":"Nurgling Swarm","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["diseased-claws-and-teeth",1]]]}],"alternate":[],"template":[["diseased-claws-and-teeth",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":5,"splits":[{"rows":[5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"pink-horrors","name":"Pink Horrors","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Battleline","Chaos","Daemon","Tzeentch","Horrors","Pink","Brimstone","Blue","Pink Horrors"],"factionKeywords":["Legiones Daemonica"],"owned":["Infantry","Battleline","Chaos","Daemon","Tzeentch","Horrors","Pink","Brimstone","Blue","Pink Horrors","Legiones Daemonica","Daemons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[10,null,150,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["horrors-are-pink-horrors-are-blue-where-once-there-was-one-now-there-are-two-chaos-daemons","split-pink-horrors-chaos-daemons","deep-strike","daemonic-icon-chaos-daemons","instrument-of-chaos-chaos-daemons","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Pink Horror","stats":{"M":"6\"","T":"3","SV":"7+","W":"1","LD":"7+","OC":"2","INV":"4+"},"notes":""},{"name":"Brimstone Horror","stats":{"M":"6\"","T":"3","SV":"7+","W":"1","LD":"8+","OC":"1","INV":"4+"},"notes":""}],"base":"32mm","weapons":[{"id":"coruscating-pink-flames","name":"Coruscating Pink Flames","type":"ranged","profiles":[{"name":"Coruscating Pink Flames","range":"18\"","a":"2","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Pistol","Psychic"]}]},{"id":"pink-claws","name":"Pink claws","type":"melee","profiles":[{"name":"Pink claws","range":"Melee","a":"1","skill":"4+","s":"3","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"horrors-are-pink-horrors-are-blue-where-once-there-was-one-now-there-are-two-chaos-daemons","name":"HORRORS ARE PINK. HORRORS ARE BLUE. WHERE ONCE THERE WAS ONE, NOW THERE ARE TWO.","label":"HORRORS ARE PINK. HORRORS ARE BLUE. WHERE ONCE THERE WAS ONE, NOW THERE ARE TWO.","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"split-pink-horrors-chaos-daemons","name":"Split","label":"Split","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"daemonic-icon-chaos-daemons","name":"Daemonic Icon","label":"Daemonic Icon","kind":"unit","wargear":"daemonic-icon","phases":["command"],"text":""},{"id":"instrument-of-chaos-chaos-daemons","name":"Instrument of Chaos","label":"Instrument of Chaos","kind":"unit","wargear":"instrument-of-chaos","phases":["charge"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Pink Horror","min":10,"max":10,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"coruscating-pink-flames":"Coruscating Pink Flames","pink-claws":"Pink claws","daemonic-icon":"Daemonic Icon","instrument-of-chaos":"Instrument of Chaos"},"loadout":{"rows":[{"name":"Pink Horror","label":"Pink Horror","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["daemonic-icon",1]],[["instrument-of-chaos",1]]]},{"picks":1,"repeats":false,"choices":[[["coruscating-pink-flames",1],["pink-claws",1]]]}],"alternate":[],"template":[["coruscating-pink-flames",1],["pink-claws",1]],"bare":0,"caps":[["daemonic-icon",1],["instrument-of-chaos",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Pink Horror","points":[[0,1,null]],"choices":[[["daemonic-icon",1]]]},{"row":"Pink Horror","points":[[0,1,null]],"choices":[[["instrument-of-chaos",1]]]}],"uniform":[]},"sizes":[{"models":10,"splits":[{"rows":[10],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"plague-drones","name":"Plague Drones","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Fly","Chaos","Daemon","Nurgle","Plague Drones"],"factionKeywords":["Legiones Daemonica"],"owned":["Mounted","Fly","Chaos","Daemon","Nurgle","Plague Drones","Legiones Daemonica","Daemons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,110,null,null],[4,6,220,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deaths-heads-chaos-daemons","deep-strike","daemonic-icon-chaos-daemons","instrument-of-chaos-chaos-daemons","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Plague Drone","stats":{"M":"10\"","T":"8","SV":"6+","W":"5","LD":"7+","OC":"2","INV":"5+"},"notes":""}],"base":"Flying base (large)","weapons":[{"id":"deaths-heads","name":"Death\u2019s heads","type":"ranged","profiles":[{"name":"Death\u2019s heads","range":"12\"","a":"D3","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Blast","Lethal Hits"]}]},{"id":"foul-mouthparts","name":"Foul mouthparts","type":"melee","profiles":[{"name":"Foul mouthparts","range":"Melee","a":"2","skill":"4+","s":"5","ap":"-1","d":"2","abilities":["Extra Attacks","Lethal Hits"]}]},{"id":"plaguesword","name":"Plaguesword","type":"melee","profiles":[{"name":"Plaguesword","range":"Melee","a":"2","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Lethal Hits"]}]}],"abilities":[{"id":"deaths-heads-chaos-daemons","name":"Death\u2019s Heads","label":"Death\u2019s Heads","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"daemonic-icon-chaos-daemons","name":"Daemonic Icon","label":"Daemonic Icon","kind":"unit","wargear":"daemonic-icon","phases":["command"],"text":""},{"id":"instrument-of-chaos-chaos-daemons","name":"Instrument of Chaos","label":"Instrument of Chaos","kind":"unit","wargear":"instrument-of-chaos","phases":["charge"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Plaguebringer","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Plague Drone","min":2,"max":5,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"deaths-heads":"Death\u2019s heads","foul-mouthparts":"Foul mouthparts","plaguesword":"Plaguesword","daemonic-icon":"Daemonic Icon","instrument-of-chaos":"Instrument of Chaos"},"loadout":{"rows":[{"name":"Plaguebringer","label":"Plaguebringer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["deaths-heads",1],["foul-mouthparts",1],["plaguesword",1]]]}],"alternate":[],"template":[["deaths-heads",1],["foul-mouthparts",1],["plaguesword",1]],"bare":0,"caps":[["deaths-heads",1],["foul-mouthparts",1],["plaguesword",1]],"individual":false},{"name":"Plague Drone","label":"Plague Drone","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["daemonic-icon",1]],[["instrument-of-chaos",1]]]},{"picks":1,"repeats":false,"choices":[[["deaths-heads",1],["foul-mouthparts",1],["plaguesword",1]]]}],"alternate":[],"template":[["deaths-heads",1],["foul-mouthparts",1],["plaguesword",1]],"bare":0,"caps":[["daemonic-icon",1],["instrument-of-chaos",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Plague Drone","points":[[0,1,null]],"choices":[[["daemonic-icon",1]]]},{"row":"Plague Drone","points":[[0,1,null]],"choices":[[["instrument-of-chaos",1]]]}],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[1,2],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[1,3],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"plaguebearers","name":"Plaguebearers","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Battleline","Chaos","Daemon","Nurgle","Plaguebearers"],"factionKeywords":["Legiones Daemonica"],"owned":["Infantry","Battleline","Chaos","Daemon","Nurgle","Plaguebearers","Legiones Daemonica","Daemons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[10,null,115,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["infected-outbreak-chaos-daemons","deep-strike","daemonic-icon-chaos-daemons","instrument-of-chaos-chaos-daemons","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Plaguebearer","stats":{"M":"5\"","T":"5","SV":"7+","W":"2","LD":"7+","OC":"2","INV":"5+"},"notes":""}],"base":"32mm","weapons":[{"id":"plaguesword","name":"Plaguesword","type":"melee","profiles":[{"name":"Plaguesword","range":"Melee","a":"2","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Lethal Hits"]}]}],"abilities":[{"id":"infected-outbreak-chaos-daemons","name":"Infected Outbreak","label":"Infected Outbreak","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"daemonic-icon-chaos-daemons","name":"Daemonic Icon","label":"Daemonic Icon","kind":"unit","wargear":"daemonic-icon","phases":["command"],"text":""},{"id":"instrument-of-chaos-chaos-daemons","name":"Instrument of Chaos","label":"Instrument of Chaos","kind":"unit","wargear":"instrument-of-chaos","phases":["charge"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Plagueridden","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Plaguebearer","min":9,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"plaguesword":"Plaguesword","daemonic-icon":"Daemonic Icon","instrument-of-chaos":"Instrument of Chaos"},"loadout":{"rows":[{"name":"Plagueridden","label":"Plagueridden","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["plaguesword",1]]]}],"alternate":[],"template":[["plaguesword",1]],"bare":0,"caps":[["plaguesword",1]],"individual":false},{"name":"Plaguebearer","label":"Plaguebearer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["daemonic-icon",1]],[["instrument-of-chaos",1]]]},{"picks":1,"repeats":false,"choices":[[["plaguesword",1]]]}],"alternate":[],"template":[["plaguesword",1]],"bare":0,"caps":[["daemonic-icon",1],["instrument-of-chaos",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Plaguebearer","points":[[0,1,null]],"choices":[[["daemonic-icon",1]]]},{"row":"Plaguebearer","points":[[0,1,null]],"choices":[[["instrument-of-chaos",1]]]}],"uniform":[]},"sizes":[{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"poxbringer","name":"Poxbringer","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Psyker","Chaos","Daemon","Nurgle","Poxbringer"],"factionKeywords":["Legiones Daemonica"],"owned":["Infantry","Character","Psyker","Chaos","Daemon","Nurgle","Poxbringer","Legiones Daemonica","Daemons"],"detachmentKeywords":[["Shadow Legion","shadow-legion"]],"choiceKeywords":[],"characterBase":true,"points":[[1,null,60,1,2],[1,null,70,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["feculent-despair-chaos-daemons","feel-no-pain","leader","poxbringer-chaos-daemons","deep-strike"],"profiles":[{"name":"Poxbringer","stats":{"M":"5\"","T":"5","SV":"7+","W":"5","LD":"7+","OC":"1","INV":"5+"},"notes":""}],"base":"32mm","weapons":[{"id":"foul-balesword","name":"Foul balesword","type":"melee","profiles":[{"name":"Foul balesword","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"2","abilities":["Lethal Hits"]}]}],"abilities":[{"id":"feculent-despair-chaos-daemons","name":"Feculent Despair (Aura, Psychic)","label":"Feculent Despair (Aura, Psychic)","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 5+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"poxbringer-chaos-daemons","name":"Poxbringer","label":"Poxbringer","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""}],"transport":null,"rows":[{"name":"Poxbringer","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"foul-balesword":"Foul balesword"},"loadout":{"rows":[{"name":"Poxbringer","label":"Poxbringer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["foul-balesword",1]]]}],"alternate":[],"template":[["foul-balesword",1]],"bare":0,"caps":[["foul-balesword",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["plaguebearers"],"groups":[]}},{"id":"rendmaster-on-blood-throne","name":"Rendmaster on Blood Throne","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Character","Chaos","Daemon","Khorne","Rendmaster on Blood Throne"],"factionKeywords":["Legiones Daemonica"],"owned":["Mounted","Character","Chaos","Daemon","Khorne","Rendmaster on Blood Throne","Legiones Daemonica","Daemons"],"detachmentKeywords":[["Shadow Legion","shadow-legion"]],"choiceKeywords":[],"characterBase":true,"points":[[1,null,160,1,2],[1,null,180,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["blood-throne-chaos-daemons","champion-slayer-chaos-daemons","deep-strike","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Rendmaster on Blood Throne","stats":{"M":"8\"","T":"9","SV":"4+","W":"9","LD":"7+","OC":"3","INV":"4+"},"notes":""}],"base":"120 x 92mm","weapons":[{"id":"attendants-hellblades","name":"Attendants\u2019 hellblades","type":"melee","profiles":[{"name":"Attendants\u2019 hellblades","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"2","abilities":["Extra Attacks"]}]},{"id":"blade-of-blood","name":"Blade of blood","type":"melee","profiles":[{"name":"Blade of blood","range":"Melee","a":"5","skill":"2+","s":"6","ap":"-2","d":"3","abilities":[]}]}],"abilities":[{"id":"blood-throne-chaos-daemons","name":"Blood Throne","label":"Blood Throne","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"champion-slayer-chaos-daemons","name":"Champion Slayer","label":"Champion Slayer","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Rendmaster on Blood Throne","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"attendants-hellblades":"Attendants\u2019 hellblades","blade-of-blood":"Blade of blood"},"loadout":{"rows":[{"name":"Rendmaster on Blood Throne","label":"Rendmaster on Blood Throne","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["attendants-hellblades",1],["blade-of-blood",1]]]}],"alternate":[],"template":[["attendants-hellblades",1],["blade-of-blood",1]],"bare":0,"caps":[["attendants-hellblades",1],["blade-of-blood",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"rotigus","name":"Rotigus","role":"epic-hero","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Character","Epic Hero","Psyker","Chaos","Daemon","Nurgle","Rotigus"],"factionKeywords":["Legiones Daemonica"],"owned":["Monster","Character","Epic Hero","Psyker","Chaos","Daemon","Nurgle","Rotigus","Legiones Daemonica","Daemons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,280,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","deluge-of-nurgle-chaos-daemons","feel-no-pain","greater-daemon-of-nurgle-chaos-daemons","virulent-blessing-chaos-daemons","deep-strike","damaged","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Rotigus","stats":{"M":"7\"","T":"12","SV":"5+","W":"22","LD":"6+","OC":"5","INV":"4+"},"notes":""}],"base":"130mm","weapons":[{"id":"gnarlrod","name":"Gnarlrod","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"14","skill":"2+","s":"8","ap":"-1","d":"1","abilities":["Lethal Hits","Psychic"]},{"name":"Strike","range":"Melee","a":"7","skill":"2+","s":"10","ap":"-3","d":"3","abilities":["Lethal Hits","Psychic"]}]},{"id":"streams-of-brackish-filth","name":"Streams of brackish filth","type":"ranged","profiles":[{"name":"Streams of brackish filth","range":"12\"","a":"2D6","skill":"N/A","s":"8","ap":"-2","d":"1","abilities":["Devastating Wounds","Ignores Cover","Torrent"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deluge-of-nurgle-chaos-daemons","name":"Deluge of Nurgle (Aura)","label":"Deluge of Nurgle (Aura)","kind":"unit","wargear":null,"phases":["command","movement"],"text":""},{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 6+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"greater-daemon-of-nurgle-chaos-daemons","name":"Greater Daemon of Nurgle (Aura)","label":"Greater Daemon of Nurgle (Aura)","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"virulent-blessing-chaos-daemons","name":"Virulent Blessing (Psychic)","label":"Virulent Blessing (Psychic)","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-7 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Rotigus","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"gnarlrod":"Gnarlrod","streams-of-brackish-filth":"Streams of brackish filth"},"loadout":{"rows":[{"name":"Rotigus","label":"Rotigus","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["gnarlrod",1],["streams-of-brackish-filth",1]]]}],"alternate":[],"template":[["gnarlrod",1],["streams-of-brackish-filth",1]],"bare":0,"caps":[["gnarlrod",1],["streams-of-brackish-filth",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"screamers","name":"Screamers","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Beast","Fly","Chaos","Daemon","Tzeentch","Screamers"],"factionKeywords":["Legiones Daemonica"],"owned":["Beast","Fly","Chaos","Daemon","Tzeentch","Screamers","Legiones Daemonica","Daemons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,80,null,null],[4,6,160,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["slashing-dive-chaos-daemons","deep-strike","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Screamers","stats":{"M":"14\"","T":"4","SV":"6+","W":"3","LD":"7+","OC":"1","INV":"4+"},"notes":""}],"base":"Flying base (small)","weapons":[{"id":"lamprey-bite","name":"Lamprey bite","type":"melee","profiles":[{"name":"Lamprey bite","range":"Melee","a":"3","skill":"3+","s":"6","ap":"-2","d":"2","abilities":["Anti-Monster 4+","Anti-Vehicle 4+"]}]}],"abilities":[{"id":"slashing-dive-chaos-daemons","name":"Slashing Dive","label":"Slashing Dive","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Screamer","min":3,"max":6,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"lamprey-bite":"Lamprey bite"},"loadout":{"rows":[{"name":"Screamer","label":"Screamer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["lamprey-bite",1]]]}],"alternate":[],"template":[["lamprey-bite",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":5,"splits":[{"rows":[5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"seekers","name":"Seekers","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Chaos","Daemon","Slaanesh","Seekers"],"factionKeywords":["Legiones Daemonica"],"owned":["Mounted","Chaos","Daemon","Slaanesh","Seekers","Legiones Daemonica","Daemons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,85,null,null],[6,10,155,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["scouts","unholy-speed-chaos-daemons","deep-strike","daemonic-icon-chaos-daemons","instrument-of-chaos-chaos-daemons","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Seeker","stats":{"M":"14\"","T":"4","SV":"7+","W":"2","LD":"7+","OC":"1","INV":"5+"},"notes":""}],"base":"60 x 35.5mm","weapons":[{"id":"lashing-tongue","name":"Lashing tongue","type":"melee","profiles":[{"name":"Lashing tongue","range":"Melee","a":"2","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Extra Attacks","Lethal Hits"]}]},{"id":"slashing-claws","name":"Slashing claws","type":"melee","profiles":[{"name":"Slashing claws","range":"Melee","a":"3","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Devastating Wounds"]}]}],"abilities":[{"id":"scouts","name":"Scouts","label":"Scouts 9\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"unholy-speed-chaos-daemons","name":"Unholy Speed","label":"Unholy Speed","kind":"unit","wargear":null,"phases":["movement","charge"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"daemonic-icon-chaos-daemons","name":"Daemonic Icon","label":"Daemonic Icon","kind":"unit","wargear":"daemonic-icon","phases":["command"],"text":""},{"id":"instrument-of-chaos-chaos-daemons","name":"Instrument of Chaos","label":"Instrument of Chaos","kind":"unit","wargear":"instrument-of-chaos","phases":["charge"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Heartseeker","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Seeker","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"lashing-tongue":"Lashing tongue","slashing-claws":"Slashing claws","daemonic-icon":"Daemonic Icon","instrument-of-chaos":"Instrument of Chaos"},"loadout":{"rows":[{"name":"Heartseeker","label":"Heartseeker","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["lashing-tongue",1],["slashing-claws",1]]]}],"alternate":[],"template":[["lashing-tongue",1],["slashing-claws",1]],"bare":0,"caps":[["lashing-tongue",1],["slashing-claws",1]],"individual":false},{"name":"Seeker","label":"Seeker","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["daemonic-icon",1]],[["instrument-of-chaos",1]]]},{"picks":1,"repeats":false,"choices":[[["lashing-tongue",1],["slashing-claws",1]]]}],"alternate":[],"template":[["lashing-tongue",1],["slashing-claws",1]],"bare":0,"caps":[["daemonic-icon",1],["instrument-of-chaos",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Seeker","points":[[0,1,null]],"choices":[[["daemonic-icon",1]]]},{"row":"Seeker","points":[[0,1,null]],"choices":[[["instrument-of-chaos",1]]]}],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"shalaxi-helbane","name":"Shalaxi Helbane","role":"epic-hero","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Character","Epic Hero","Psyker","Chaos","Daemon","Slaanesh","Shalaxi Helbane"],"factionKeywords":["Legiones Daemonica"],"owned":["Monster","Character","Epic Hero","Psyker","Chaos","Daemon","Slaanesh","Shalaxi Helbane","Legiones Daemonica","Daemons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,315,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["monarch-of-the-hunt-chaos-daemons","no-prey-can-evade-chaos-daemons","deep-strike","deadly-demise","greater-daemon-of-slaanesh-chaos-daemons","damaged","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Shalaxi Helbane","stats":{"M":"14\"","T":"10","SV":"3+","W":"20","LD":"6+","OC":"5","INV":"4+"},"notes":""}],"base":"100mm","weapons":[{"id":"lash-of-slaanesh","name":"Lash of Slaanesh","type":"ranged","profiles":[{"name":"Lash of Slaanesh","range":"12\"","a":"6","skill":"2+","s":"6","ap":"-1","d":"2","abilities":["Assault"]}]},{"id":"pavane-of-slaanesh","name":"Pavane of Slaanesh","type":"ranged","profiles":[{"name":"Witchfire","range":"18\"","a":"D6","skill":"2+","s":"9","ap":"-1","d":"D3","abilities":["Devastating Wounds","Psychic"]},{"name":"Focused witchfire","range":"18\"","a":"D6","skill":"2+","s":"9","ap":"-2","d":"D3","abilities":["Devastating Wounds","Hazardous","Psychic","Sustained Hits 3"]}]},{"id":"snapping-claws","name":"Snapping claws","type":"melee","profiles":[{"name":"Snapping claws","range":"Melee","a":"4","skill":"2+","s":"6","ap":"-2","d":"3","abilities":["Devastating Wounds","Extra Attacks"]}]},{"id":"soulpiercer","name":"Soulpiercer","type":"melee","profiles":[{"name":"Soulpiercer","range":"Melee","a":"6","skill":"2+","s":"12","ap":"-3","d":"D6+2","abilities":["Precision"]}]}],"abilities":[{"id":"monarch-of-the-hunt-chaos-daemons","name":"Monarch of the Hunt","label":"Monarch of the Hunt","kind":"unit","wargear":null,"phases":["command","fight"],"text":""},{"id":"no-prey-can-evade-chaos-daemons","name":"No Prey Can Evade","label":"No Prey Can Evade","kind":"unit","wargear":null,"phases":["movement","charge"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"greater-daemon-of-slaanesh-chaos-daemons","name":"Greater Daemon of Slaanesh (Aura)","label":"Greater Daemon of Slaanesh (Aura)","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-7 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Shalaxi Helbane","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"lash-of-slaanesh":"Lash of Slaanesh","pavane-of-slaanesh":"Pavane of Slaanesh","snapping-claws":"Snapping claws","soulpiercer":"Soulpiercer"},"loadout":{"rows":[{"name":"Shalaxi Helbane","label":"Shalaxi Helbane","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["lash-of-slaanesh",1],["pavane-of-slaanesh",1],["snapping-claws",1],["soulpiercer",1]]]}],"alternate":[],"template":[["lash-of-slaanesh",1],["pavane-of-slaanesh",1],["snapping-claws",1],["soulpiercer",1]],"bare":0,"caps":[["lash-of-slaanesh",1],["pavane-of-slaanesh",1],["snapping-claws",1],["soulpiercer",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"skarbrand","name":"Skarbrand","role":"epic-hero","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Character","Epic Hero","Chaos","Daemon","Khorne","Skarbrand"],"factionKeywords":["Legiones Daemonica"],"owned":["Monster","Character","Epic Hero","Chaos","Daemon","Khorne","Skarbrand","Legiones Daemonica","Daemons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,330,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["greater-daemon-of-khorne-chaos-daemons","murderlust-chaos-daemons","rage-embodied-chaos-daemons","deep-strike","deadly-demise","damaged-1-7-wounds-remaining-chaos-daemons","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Skarbrand","stats":{"M":"10\"","T":"11","SV":"3+","W":"20","LD":"6+","OC":"5","INV":"4+"},"notes":""}],"base":"100mm","weapons":[{"id":"bellow-of-endless-fury","name":"Bellow of endless fury","type":"ranged","profiles":[{"name":"Bellow of endless fury","range":"12\"","a":"2D6","skill":"N/A","s":"8","ap":"-1","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"slaughter-and-carnage","name":"Slaughter and Carnage","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"16","skill":"2+","s":"8","ap":"-2","d":"2","abilities":[]},{"name":"Strike","range":"Melee","a":"8","skill":"2+","s":"16","ap":"-4","d":"6","abilities":[]}]}],"abilities":[{"id":"greater-daemon-of-khorne-chaos-daemons","name":"Greater Daemon of Khorne (Aura)","label":"Greater Daemon of Khorne (Aura)","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"murderlust-chaos-daemons","name":"Murderlust","label":"Murderlust","kind":"unit","wargear":null,"phases":["movement","charge"],"text":""},{"id":"rage-embodied-chaos-daemons","name":"Rage Embodied (Aura)","label":"Rage Embodied (Aura)","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged-1-7-wounds-remaining-chaos-daemons","name":"DAMAGED: 1-7 WOUNDS REMAINING","label":"DAMAGED: 1-7 WOUNDS REMAINING","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Skarbrand","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"bellow-of-endless-fury":"Bellow of endless fury","slaughter-and-carnage":"Slaughter and Carnage"},"loadout":{"rows":[{"name":"Skarbrand","label":"Skarbrand","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bellow-of-endless-fury",1],["slaughter-and-carnage",1]]]}],"alternate":[],"template":[["bellow-of-endless-fury",1],["slaughter-and-carnage",1]],"bare":0,"caps":[["bellow-of-endless-fury",1],["slaughter-and-carnage",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"skull-altar","name":"Skull Altar","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Fortification","Chaos","Daemon","Khorne","Skull Altar","Frame"],"factionKeywords":["Legiones Daemonica"],"owned":["Fortification","Chaos","Daemon","Khorne","Skull Altar","Frame","Legiones Daemonica","Daemons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,105,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["cover-chaos-daemons","shadow-of-khorne-chaos-daemons","fortification-chaos-daemons","infiltrators","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Skull Altar","stats":{"M":"-","T":"12","SV":"3+","W":"10","LD":"7+","OC":"0","INV":"-"},"notes":""}],"base":"Hull","weapons":[],"abilities":[{"id":"cover-chaos-daemons","name":"Cover","label":"Cover","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"shadow-of-khorne-chaos-daemons","name":"Shadow of Khorne","label":"Shadow of Khorne","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"fortification-chaos-daemons","name":"Fortification","label":"Fortification","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"infiltrators","name":"Infiltrators","label":"Infiltrators","kind":"core","wargear":null,"phases":[],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Skull Altar","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{},"loadout":{"rows":[{"name":"Skull Altar","label":"Skull Altar","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[]]}],"alternate":[],"template":[],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"skull-cannon","name":"Skull Cannon","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Chaos","Daemon","Khorne","Skull Cannon"],"factionKeywords":["Legiones Daemonica"],"owned":["Mounted","Chaos","Daemon","Khorne","Skull Cannon","Legiones Daemonica","Daemons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,100,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["skulls-of-the-fallen-chaos-daemons","deep-strike","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Skull Cannon","stats":{"M":"8\"","T":"9","SV":"4+","W":"9","LD":"7+","OC":"3","INV":"4+"},"notes":""}],"base":"120 x 92mm","weapons":[{"id":"attendants-hellblades","name":"Attendants\u2019 hellblades","type":"melee","profiles":[{"name":"Attendants\u2019 hellblades","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"2","abilities":["Extra Attacks"]}]},{"id":"biting-maw","name":"Biting maw","type":"melee","profiles":[{"name":"Biting maw","range":"Melee","a":"2","skill":"4+","s":"6","ap":"0","d":"2","abilities":[]}]},{"id":"skull-cannon","name":"Skull cannon","type":"ranged","profiles":[{"name":"Skull cannon","range":"48\"","a":"D6+2","skill":"3+","s":"9","ap":"-1","d":"2","abilities":["Blast"]}]}],"abilities":[{"id":"skulls-of-the-fallen-chaos-daemons","name":"Skulls of the Fallen","label":"Skulls of the Fallen","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Skull Cannon","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"attendants-hellblades":"Attendants\u2019 hellblades","biting-maw":"Biting maw","skull-cannon":"Skull cannon"},"loadout":{"rows":[{"name":"Skull Cannon","label":"Skull Cannon","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["attendants-hellblades",1],["biting-maw",1],["skull-cannon",1]]]}],"alternate":[],"template":[["attendants-hellblades",1],["biting-maw",1],["skull-cannon",1]],"bare":0,"caps":[["attendants-hellblades",1],["biting-maw",1],["skull-cannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"skullmaster","name":"Skullmaster","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Character","Chaos","Daemon","Khorne","Skullmaster"],"factionKeywords":["Legiones Daemonica"],"owned":["Mounted","Character","Chaos","Daemon","Khorne","Skullmaster","Legiones Daemonica","Daemons"],"detachmentKeywords":[["Shadow Legion","shadow-legion"]],"choiceKeywords":[],"characterBase":true,"points":[[1,null,85,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["devastating-charge-chaos-daemons","leader","skullmasters-fury-chaos-daemons","deep-strike","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Skullmaster","stats":{"M":"10\"","T":"7","SV":"3+","W":"6","LD":"7+","OC":"2","INV":"4+"},"notes":""}],"base":"90 x 52.5mm","weapons":[{"id":"blade-of-blood","name":"Blade of blood","type":"melee","profiles":[{"name":"Blade of blood","range":"Melee","a":"5","skill":"2+","s":"6","ap":"-2","d":"3","abilities":[]}]},{"id":"juggernauts-bladed-horn","name":"Juggernaut\u2019s bladed horn","type":"melee","profiles":[{"name":"Juggernaut\u2019s bladed horn","range":"Melee","a":"4","skill":"4+","s":"6","ap":"-1","d":"1","abilities":["Extra Attacks","Lance"]}]}],"abilities":[{"id":"devastating-charge-chaos-daemons","name":"Devastating Charge","label":"Devastating Charge","kind":"unit","wargear":null,"phases":["charge"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"skullmasters-fury-chaos-daemons","name":"Skullmaster\u2019s Fury","label":"Skullmaster\u2019s Fury","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Skullmaster","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"blade-of-blood":"Blade of blood","juggernauts-bladed-horn":"Juggernaut\u2019s bladed horn"},"loadout":{"rows":[{"name":"Skullmaster","label":"Skullmaster","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["blade-of-blood",1],["juggernauts-bladed-horn",1]]]}],"alternate":[],"template":[["blade-of-blood",1],["juggernauts-bladed-horn",1]],"bare":0,"caps":[["blade-of-blood",1],["juggernauts-bladed-horn",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["bloodcrushers"],"groups":[]}},{"id":"skulltaker","name":"Skulltaker","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Chaos","Daemon","Khorne","Skulltaker"],"factionKeywords":["Legiones Daemonica"],"owned":["Infantry","Character","Epic Hero","Chaos","Daemon","Khorne","Skulltaker","Legiones Daemonica","Daemons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,85,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["leader","lord-of-decapitations-chaos-daemons","skulls-for-khorne-chaos-daemons","deep-strike","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Skulltaker","stats":{"M":"8\"","T":"4","SV":"4+","W":"5","LD":"7+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"the-slayer-sword","name":"The Slayer Sword","type":"melee","profiles":[{"name":"The Slayer Sword","range":"Melee","a":"6","skill":"2+","s":"6","ap":"-2","d":"3","abilities":["Devastating Wounds","Precision"]}]}],"abilities":[{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"lord-of-decapitations-chaos-daemons","name":"Lord of Decapitations","label":"Lord of Decapitations","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"skulls-for-khorne-chaos-daemons","name":"Skulls for Khorne","label":"Skulls for Khorne","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Skulltaker","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"the-slayer-sword":"The Slayer Sword"},"loadout":{"rows":[{"name":"Skulltaker","label":"Skulltaker","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["the-slayer-sword",1]]]}],"alternate":[],"template":[["the-slayer-sword",1]],"bare":0,"caps":[["the-slayer-sword",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["bloodletters"],"groups":[]}},{"id":"sloppity-bilepiper","name":"Sloppity Bilepiper","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Chaos","Daemon","Nurgle","Sloppity Bilepiper"],"factionKeywords":["Legiones Daemonica"],"owned":["Infantry","Character","Chaos","Daemon","Nurgle","Sloppity Bilepiper","Legiones Daemonica","Daemons"],"detachmentKeywords":[["Shadow Legion","shadow-legion"]],"choiceKeywords":[],"characterBase":true,"points":[[1,null,55,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["disease-of-mirth-chaos-daemons","jolly-gutpipes-chaos-daemons","leader","deep-strike","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Sloppity Bilepiper","stats":{"M":"5\"","T":"5","SV":"7+","W":"5","LD":"7+","OC":"1","INV":"5+"},"notes":""}],"base":"32mm","weapons":[{"id":"marotter","name":"Marotter","type":"melee","profiles":[{"name":"Marotter","range":"Melee","a":"4","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Lethal Hits"]}]}],"abilities":[{"id":"disease-of-mirth-chaos-daemons","name":"Disease of Mirth (Aura)","label":"Disease of Mirth (Aura)","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"jolly-gutpipes-chaos-daemons","name":"Jolly Gutpipes","label":"Jolly Gutpipes","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Sloppity Bilepiper","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"marotter":"Marotter"},"loadout":{"rows":[{"name":"Sloppity Bilepiper","label":"Sloppity Bilepiper","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["marotter",1]]]}],"alternate":[],"template":[["marotter",1]],"bare":0,"caps":[["marotter",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["plaguebearers"],"groups":[]}},{"id":"soul-grinder","name":"Soul Grinder","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Chaos","Soul Grinder","Daemon"],"factionKeywords":["Legiones Daemonica"],"owned":["Vehicle","Walker","Chaos","Soul Grinder","Daemon","Legiones Daemonica","Daemons"],"detachmentKeywords":[],"choiceKeywords":[["Khorne","daemonic-allegiance"],["Nurgle","daemonic-allegiance"],["Slaanesh","daemonic-allegiance"],["Tzeentch","daemonic-allegiance"]],"characterBase":false,"points":[[1,null,180,1,2],[1,null,195,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["daemonic-allegiance-soul-grinder-chaos-daemons","deadly-demise","deep-strike","scuttling-walker-chaos-daemons","damaged","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Soul Grinder","stats":{"M":"8\"","T":"11","SV":"3+","W":"14","LD":"7+","OC":"5","INV":"4+"},"notes":""}],"base":"160mm","weapons":[{"id":"harvester-cannon","name":"Harvester cannon","type":"ranged","profiles":[{"name":"Harvester cannon","range":"36\"","a":"3","skill":"3+","s":"10","ap":"-1","d":"3","abilities":[]}]},{"id":"iron-claw","name":"Iron claw","type":"melee","profiles":[{"name":"Iron claw","range":"Melee","a":"5","skill":"3+","s":"16","ap":"-3","d":"D6+2","abilities":[]}]},{"id":"phlegm-bombardment","name":"Phlegm bombardment","type":"ranged","profiles":[{"name":"Phlegm bombardment","range":"36\"","a":"D6+1","skill":"3+","s":"7","ap":"-1","d":"2","abilities":["Blast","Indirect Fire","Lethal Hits"]}]},{"id":"scream-of-despair","name":"Scream of despair","type":"ranged","profiles":[{"name":"Scream of despair","range":"24\"","a":"6","skill":"3+","s":"9","ap":"-2","d":"2","abilities":["Devastating Wounds","Sustained Hits 1"]}]},{"id":"torrent-of-burning-blood","name":"Torrent of burning blood","type":"ranged","profiles":[{"name":"Torrent of burning blood","range":"12\"","a":"2D6","skill":"N/A","s":"5","ap":"-1","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"warp-gaze","name":"Warp gaze","type":"ranged","profiles":[{"name":"Warp gaze","range":"48\"","a":"D3","skill":"3+","s":"12","ap":"-2","d":"D6+2","abilities":["Blast"]}]},{"id":"warpclaw","name":"Warpclaw","type":"melee","profiles":[{"name":"Warpclaw","range":"Melee","a":"6","skill":"3+","s":"8","ap":"-1","d":"2","abilities":["Extra Attacks"]}]},{"id":"warpsword","name":"Warpsword","type":"melee","profiles":[{"name":"Warpsword","range":"Melee","a":"3","skill":"3+","s":"8","ap":"-2","d":"D6","abilities":["Extra Attacks"]}]}],"abilities":[{"id":"daemonic-allegiance-soul-grinder-chaos-daemons","name":"Daemonic Allegiance","label":"Daemonic Allegiance","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"scuttling-walker-chaos-daemons","name":"Scuttling Walker","label":"Scuttling Walker","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-5 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Soul Grinder","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"harvester-cannon":"Harvester cannon","iron-claw":"Iron claw","phlegm-bombardment":"Phlegm bombardment","scream-of-despair":"Scream of despair","torrent-of-burning-blood":"Torrent of burning blood","warp-gaze":"Warp gaze","warpclaw":"Warpclaw","warpsword":"Warpsword"},"loadout":{"rows":[{"name":"Soul Grinder","label":"Soul Grinder","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["harvester-cannon",1],["iron-claw",1]]]},{"picks":1,"repeats":false,"choices":[[["phlegm-bombardment",1]],[["scream-of-despair",1]],[["torrent-of-burning-blood",1]],[["warp-gaze",1]],[]]},{"picks":1,"repeats":false,"choices":[[["warpclaw",1]],[["warpsword",1]]]}],"alternate":[],"template":[["harvester-cannon",1],["iron-claw",1],["warpsword",1]],"bare":0,"caps":[["harvester-cannon",1],["iron-claw",1],["phlegm-bombardment",1],["scream-of-despair",1],["torrent-of-burning-blood",1],["warp-gaze",1],["warpclaw",1],["warpsword",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[4],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"spoilpox-scrivener","name":"Spoilpox Scrivener","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Chaos","Daemon","Nurgle","Spoilpox Scrivener"],"factionKeywords":["Legiones Daemonica"],"owned":["Infantry","Character","Chaos","Daemon","Nurgle","Spoilpox Scrivener","Legiones Daemonica","Daemons"],"detachmentKeywords":[["Shadow Legion","shadow-legion"]],"choiceKeywords":[],"characterBase":true,"points":[[1,null,60,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["keep-counting-chaos-daemons","leader","meet-your-quota-chaos-daemons","deep-strike","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Spoilpox Scrivener","stats":{"M":"5\"","T":"5","SV":"7+","W":"5","LD":"6+","OC":"1","INV":"5+"},"notes":""}],"base":"40mm","weapons":[{"id":"disgusting-sneezes","name":"Disgusting sneezes","type":"ranged","profiles":[{"name":"Disgusting sneezes","range":"6\"","a":"D6","skill":"N/A","s":"3","ap":"0","d":"1","abilities":["Pistol","Torrent"]}]},{"id":"plaguesword-and-distended-maw","name":"Plaguesword and distended maw","type":"melee","profiles":[{"name":"Plaguesword and distended maw","range":"Melee","a":"6","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Lethal Hits"]}]}],"abilities":[{"id":"keep-counting-chaos-daemons","name":"Keep Counting!","label":"Keep Counting!","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"meet-your-quota-chaos-daemons","name":"Meet Your Quota!","label":"Meet Your Quota!","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Spoilpox Scrivener","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"disgusting-sneezes":"Disgusting sneezes","plaguesword-and-distended-maw":"Plaguesword and distended maw"},"loadout":{"rows":[{"name":"Spoilpox Scrivener","label":"Spoilpox Scrivener","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["disgusting-sneezes",1],["plaguesword-and-distended-maw",1]]]}],"alternate":[],"template":[["disgusting-sneezes",1],["plaguesword-and-distended-maw",1]],"bare":0,"caps":[["disgusting-sneezes",1],["plaguesword-and-distended-maw",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["plaguebearers"],"groups":[]}},{"id":"syllesske","name":"Syll\u2019Esske","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Character","Epic Hero","Psyker","Chaos","Daemon","Slaanesh","Syll\u2019Esske"],"factionKeywords":["Legiones Daemonica"],"owned":["Monster","Character","Epic Hero","Psyker","Chaos","Daemon","Slaanesh","Syll\u2019Esske","Legiones Daemonica","Daemons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,120,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["leader","deep-strike","delightful-agonies-chaos-daemons","prince-of-slaanesh-chaos-daemons","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Syll\u2019Esske","stats":{"M":"9\"","T":"6","SV":"6+","W":"9","LD":"6+","OC":"2","INV":"4+"},"notes":""}],"base":"50mm","weapons":[{"id":"axe-of-dominion","name":"Axe of Dominion","type":"melee","profiles":[{"name":"Axe of Dominion","range":"Melee","a":"6","skill":"3+","s":"7","ap":"-2","d":"3","abilities":[]}]},{"id":"cacophonic-choir","name":"Cacophonic choir","type":"ranged","profiles":[{"name":"Focused witchfire","range":"12\"","a":"2D6","skill":"N/A","s":"6","ap":"-1","d":"1","abilities":["Devastating Wounds","Hazardous","Ignores Cover","Psychic","Torrent"]},{"name":"Witchfire","range":"12\"","a":"D6","skill":"N/A","s":"6","ap":"-1","d":"1","abilities":["Devastating Wounds","Ignores Cover","Psychic","Torrent"]}]},{"id":"scourging-whip","name":"Scourging whip","type":"ranged","profiles":[{"name":"Ranged","range":"9\"","a":"6","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Assault"]},{"name":"Melee","range":"Melee","a":"6","skill":"2+","s":"4","ap":"-1","d":"1","abilities":["Extra Attacks"]}]}],"abilities":[{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"delightful-agonies-chaos-daemons","name":"Delightful Agonies","label":"Delightful Agonies","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"prince-of-slaanesh-chaos-daemons","name":"Prince of Slaanesh","label":"Prince of Slaanesh","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Syll\u2019Esske","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"axe-of-dominion":"Axe of Dominion","cacophonic-choir":"Cacophonic choir","scourging-whip":"Scourging whip"},"loadout":{"rows":[{"name":"Syll\u2019Esske","label":"Syll\u2019Esske","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["axe-of-dominion",1],["cacophonic-choir",1],["scourging-whip",1]]]}],"alternate":[],"template":[["axe-of-dominion",1],["cacophonic-choir",1],["scourging-whip",1]],"bare":0,"caps":[["axe-of-dominion",1],["cacophonic-choir",1],["scourging-whip",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["daemonettes"],"groups":[]}},{"id":"the-blue-scribes","name":"The Blue Scribes","role":"epic-hero","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Character","Epic Hero","Fly","Chaos","Daemon","Tzeentch","The Blue Scribes"],"factionKeywords":["Legiones Daemonica"],"owned":["Mounted","Character","Epic Hero","Fly","Chaos","Daemon","Tzeentch","The Blue Scribes","Legiones Daemonica","Daemons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,75,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["ptarixs-sorcerous-syphon-chaos-daemons","xiratps-sorcerous-barrages-chaos-daemons","deep-strike","lone-operative","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"The Blue Scribes","stats":{"M":"12\"","T":"4","SV":"6+","W":"6","LD":"8+","OC":"2","INV":"4+"},"notes":""}],"base":"Flying base (large)","weapons":[{"id":"sharp-quills","name":"Sharp quills","type":"melee","profiles":[{"name":"Sharp quills","range":"Melee","a":"4","skill":"5+","s":"2","ap":"0","d":"1","abilities":["Anti-Psyker 2+"]}]}],"abilities":[{"id":"ptarixs-sorcerous-syphon-chaos-daemons","name":"P\u2019tarix\u2019s Sorcerous Syphon (Aura)","label":"P\u2019tarix\u2019s Sorcerous Syphon (Aura)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"xiratps-sorcerous-barrages-chaos-daemons","name":"Xirat\u2019p\u2019s Sorcerous Barrages (Psychic)","label":"Xirat\u2019p\u2019s Sorcerous Barrages (Psychic)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"lone-operative","name":"Lone Operative","label":"Lone Operative","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"The Blue Scribes","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"sharp-quills":"Sharp quills"},"loadout":{"rows":[{"name":"The Blue Scribes","label":"The Blue Scribes","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["sharp-quills",1]]]}],"alternate":[],"template":[["sharp-quills",1]],"bare":0,"caps":[["sharp-quills",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"the-changeling","name":"The Changeling","role":"epic-hero","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Psyker","Chaos","Daemon","Tzeentch","The Changeling"],"factionKeywords":["Legiones Daemonica"],"owned":["Infantry","Character","Epic Hero","Psyker","Chaos","Daemon","Tzeentch","The Changeling","Legiones Daemonica","Daemons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,105,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["formless-horror-chaos-daemons","mischief-and-confusion-chaos-daemons","stealth","deep-strike","lone-operative","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"The Changeling","stats":{"M":"6\"","T":"3","SV":"7+","W":"5","LD":"7+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"infernal-flames","name":"Infernal Flames","type":"ranged","profiles":[{"name":"Witchfire","range":"12\"","a":"D6","skill":"N/A","s":"6","ap":"-1","d":"1","abilities":["Ignores Cover","Psychic","Torrent"]},{"name":"Focused witchfire","range":"12\"","a":"D6+3","skill":"N/A","s":"6","ap":"-1","d":"D3","abilities":["Hazardous","Ignores Cover","Psychic","Torrent"]}]},{"id":"the-tricksters-staff","name":"The Trickster\u2019s Staff","type":"melee","profiles":[{"name":"The Trickster\u2019s Staff","range":"Melee","a":"3","skill":"4+","s":"4","ap":"-1","d":"D3","abilities":["Psychic"]}]}],"abilities":[{"id":"formless-horror-chaos-daemons","name":"Formless Horror","label":"Formless Horror","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"mischief-and-confusion-chaos-daemons","name":"Mischief and Confusion","label":"Mischief and Confusion","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"lone-operative","name":"Lone Operative","label":"Lone Operative","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"The Changeling","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"infernal-flames":"Infernal Flames","the-tricksters-staff":"The Trickster\u2019s Staff"},"loadout":{"rows":[{"name":"The Changeling","label":"The Changeling","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["infernal-flames",1],["the-tricksters-staff",1]]]}],"alternate":[],"template":[["infernal-flames",1],["the-tricksters-staff",1]],"bare":0,"caps":[["infernal-flames",1],["the-tricksters-staff",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"the-masque-of-slaanesh","name":"The Masque of Slaanesh","role":"epic-hero","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Fly","Chaos","Daemon","Slaanesh","The Masque of Slaanesh"],"factionKeywords":["Legiones Daemonica"],"owned":["Infantry","Character","Epic Hero","Fly","Chaos","Daemon","Slaanesh","The Masque of Slaanesh","Legiones Daemonica","Daemons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,95,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["dazzling-acrobatics-chaos-daemons","fights-first","lone-operative","the-eternal-dance-chaos-daemons","deep-strike","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"The Masque of Slaanesh","stats":{"M":"9\"","T":"3","SV":"7+","W":"4","LD":"7+","OC":"1","INV":"4+"},"notes":""}],"base":"32mm","weapons":[{"id":"serrated-claws","name":"Serrated claws","type":"melee","profiles":[{"name":"Serrated claws","range":"Melee","a":"6","skill":"2+","s":"4","ap":"-1","d":"2","abilities":["Devastating Wounds"]}]}],"abilities":[{"id":"dazzling-acrobatics-chaos-daemons","name":"Dazzling Acrobatics","label":"Dazzling Acrobatics","kind":"unit","wargear":null,"phases":["movement","charge"],"text":""},{"id":"fights-first","name":"Fights First","label":"Fights First","kind":"core","wargear":null,"phases":["fight"],"text":""},{"id":"lone-operative","name":"Lone Operative","label":"Lone Operative","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"the-eternal-dance-chaos-daemons","name":"The Eternal Dance","label":"The Eternal Dance","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"The Masque of Slaanesh","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"serrated-claws":"Serrated claws"},"loadout":{"rows":[{"name":"The Masque of Slaanesh","label":"The Masque of Slaanesh","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["serrated-claws",1]]]}],"alternate":[],"template":[["serrated-claws",1]],"bare":0,"caps":[["serrated-claws",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"tormentbringer","name":"Tormentbringer","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Character","Psyker","Chaos","Daemon","Slaanesh","Tormentbringer on Exalted Seeker Chariot","Tormentbringer"],"factionKeywords":["Legiones Daemonica"],"owned":["Mounted","Character","Psyker","Chaos","Daemon","Slaanesh","Tormentbringer on Exalted Seeker Chariot","Tormentbringer","Legiones Daemonica","Daemons"],"detachmentKeywords":[["Shadow Legion","shadow-legion"]],"choiceKeywords":[],"characterBase":true,"points":[[1,null,135,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["hysterical-frenzy-chaos-daemons","leader","tormentbringer-chaos-daemons","deep-strike","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Tormentbringer","stats":{"M":"14\"","T":"6","SV":"5+","W":"12","LD":"7+","OC":"3","INV":"4+"},"notes":""}],"base":"120 x 92mm","weapons":[{"id":"lashes-of-torment-tormentbringer","name":"Lashes of torment","type":"ranged","profiles":[{"name":"Ranged","range":"12\"","a":"6","skill":"2+","s":"4","ap":"-1","d":"2","abilities":["Anti-Infantry 3+","Assault","Pistol"]},{"name":"Melee","range":"Melee","a":"6","skill":"2+","s":"4","ap":"-1","d":"2","abilities":["Anti-Infantry 3+","Extra Attacks"]}]},{"id":"seeker-tongues","name":"Seeker tongues","type":"melee","profiles":[{"name":"Seeker tongues","range":"Melee","a":"4","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Extra Attacks","Lethal Hits"]}]},{"id":"slashing-claws-tormentbringer","name":"Slashing claws","type":"melee","profiles":[{"name":"Slashing claws","range":"Melee","a":"8","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Devastating Wounds"]}]}],"abilities":[{"id":"hysterical-frenzy-chaos-daemons","name":"Hysterical Frenzy","label":"Hysterical Frenzy","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"tormentbringer-chaos-daemons","name":"Tormentbringer (Aura)","label":"Tormentbringer (Aura)","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Tormentbringer","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"lashes-of-torment-tormentbringer":"Lashes of torment","seeker-tongues":"Seeker tongues","slashing-claws-tormentbringer":"Slashing claws"},"loadout":{"rows":[{"name":"Tormentbringer","label":"Tormentbringer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["lashes-of-torment-tormentbringer",1],["seeker-tongues",1],["slashing-claws-tormentbringer",1]]]}],"alternate":[],"template":[],"bare":0,"caps":[["lashes-of-torment-tormentbringer",1],["seeker-tongues",1],["slashing-claws-tormentbringer",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["hellflayers"],"groups":[]}},{"id":"tranceweaver","name":"Tranceweaver","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Psyker","Chaos","Daemon","Slaanesh","Tranceweaver"],"factionKeywords":["Legiones Daemonica"],"owned":["Infantry","Character","Psyker","Chaos","Daemon","Slaanesh","Tranceweaver","Legiones Daemonica","Daemons"],"detachmentKeywords":[["Shadow Legion","shadow-legion"]],"choiceKeywords":[],"characterBase":true,"points":[[1,null,60,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["leader","symphony-of-pain-chaos-daemons","tranceweaver-chaos-daemons","deep-strike","fights-first","the-shadow-of-chaos-chaos-daemons"],"profiles":[{"name":"Tranceweaver","stats":{"M":"9\"","T":"3","SV":"7+","W":"3","LD":"7+","OC":"1","INV":"5+"},"notes":""}],"base":"32mm","weapons":[{"id":"ravaging-claws","name":"Ravaging claws","type":"melee","profiles":[{"name":"Ravaging claws","range":"Melee","a":"6","skill":"2+","s":"4","ap":"-1","d":"1","abilities":["Devastating Wounds"]}]}],"abilities":[{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"symphony-of-pain-chaos-daemons","name":"Symphony of Pain (Psychic)","label":"Symphony of Pain (Psychic)","kind":"unit","wargear":null,"phases":["movement","shooting","fight"],"text":""},{"id":"tranceweaver-chaos-daemons","name":"Tranceweaver","label":"Tranceweaver","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"fights-first","name":"Fights First","label":"Fights First","kind":"core","wargear":null,"phases":["fight"],"text":""},{"id":"the-shadow-of-chaos-chaos-daemons","name":"The Shadow of Chaos","label":"The Shadow of Chaos","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Tranceweaver","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"ravaging-claws":"Ravaging claws"},"loadout":{"rows":[{"name":"Tranceweaver","label":"Tranceweaver","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["ravaging-claws",1]]]}],"alternate":[],"template":[["ravaging-claws",1]],"bare":0,"caps":[["ravaging-claws",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["daemonettes"],"groups":[]}}],"detachments":[{"id":"blood-legion","name":"Blood Legion","dp":2,"forceDispositions":["Purge the Foe"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"murdercall-chaos-daemons","name":"Murdercall","text":"","phases":["movement"]},{"id":"blood-tainted-chaos-daemons","name":"Blood Tainted","text":"","phases":[]}],"enhancements":[{"id":"slaughterthirst-aura-blood-legion-chaos-daemons","name":"Slaughterthirst (Aura)","cost":25,"detachmentId":"blood-legion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Khorne","Legiones Daemonica"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"furys-cage-blood-legion-chaos-daemons","name":"Fury\u2019s Cage","cost":20,"detachmentId":"blood-legion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Khorne","Legiones Daemonica","Monster"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"brazenmaw-blood-legion-chaos-daemons","name":"Brazenmaw","cost":15,"detachmentId":"blood-legion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Khorne","Legiones Daemonica"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"gateway-unto-damnation-blood-legion-chaos-daemons","name":"Gateway Unto Damnation","cost":10,"detachmentId":"blood-legion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Khorne","Legiones Daemonica","Monster"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"wrath-undeniable-blood-legion-chaos-daemons","name":"WRATH UNDENIABLE","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Khorne","Legiones Daemonica"],"text":""},{"id":"gore-hungry-onslaught-blood-legion-chaos-daemons","name":"GORE-HUNGRY ONSLAUGHT","cp":1,"type":"strategic-ploy","phases":["charge","movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Khorne","Legiones Daemonica"],"text":""},{"id":"skulls-beget-blood-blood-legion-chaos-daemons","name":"SKULLS BEGET BLOOD","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Khorne","Legiones Daemonica"],"text":""},{"id":"blood-begets-skulls-blood-legion-chaos-daemons","name":"BLOOD BEGETS SKULLS","cp":1,"type":"strategic-ploy","phases":["charge"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Khorne","Legiones Daemonica"],"text":""},{"id":"fools-flight-blood-legion-chaos-daemons","name":"FOOL\u2019S FLIGHT","cp":2,"type":"strategic-ploy","phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Khorne","Legiones Daemonica"],"text":""},{"id":"sheathed-in-brass-blood-legion-chaos-daemons","name":"SHEATHED IN BRASS","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Khorne","Legiones Daemonica"],"text":""}]},{"id":"cavalcade-of-chaos","name":"Cavalcade of Chaos","dp":1,"forceDispositions":["Disruption"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"unholy-avalanche-chaos-daemons","name":"Unholy Avalanche","text":"","phases":["movement","shooting","charge"]}],"enhancements":[{"id":"apocalyptic-steeds-upgrade-cavalcade-of-chaos-chaos-daemons","name":"Apocalyptic Steeds (Upgrade)","cost":10,"detachmentId":"cavalcade-of-chaos","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Legiones Daemonica","Mounted"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"soul-shattering-charge-upgrade-cavalcade-of-chaos-chaos-daemons","name":"Soul-shattering Charge (Upgrade)","cost":10,"detachmentId":"cavalcade-of-chaos","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Legiones Daemonica","Mounted"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"from-beyond-the-veil-cavalcade-of-chaos-chaos-daemons","name":"FROM BEYOND THE VEIL","cp":2,"type":null,"phases":["movement"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"inescapable-manifestations-cavalcade-of-chaos-chaos-daemons","name":"INESCAPABLE MANIFESTATIONS","cp":1,"type":null,"phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Legiones Daemonica","Mounted"],"text":""},{"id":"warp-riders-cavalcade-of-chaos-chaos-daemons","name":"WARP-RIDERS","cp":1,"type":null,"phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Legiones Daemonica","Mounted"],"text":""}]},{"id":"daemonic-incursion","name":"Daemonic Incursion","dp":3,"forceDispositions":["Take and Hold","Disruption"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"warp-rifts-chaos-daemons","name":"Warp Rifts","text":"","phases":["command","movement"]}],"enhancements":[{"id":"argath-the-king-of-blades-daemonic-incursion-chaos-daemons","name":"A\u2019rgath, The King of Blades","cost":20,"detachmentId":"daemonic-incursion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Khorne","Legiones Daemonica"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"the-everstave-daemonic-incursion-chaos-daemons","name":"The Everstave","cost":25,"detachmentId":"daemonic-incursion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Legiones Daemonica","Tzeentch"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"the-endless-gift-daemonic-incursion-chaos-daemons","name":"The Endless Gift","cost":30,"detachmentId":"daemonic-incursion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Legiones Daemonica","Nurgle"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"soulstealer-daemonic-incursion-chaos-daemons","name":"Soulstealer","cost":15,"detachmentId":"daemonic-incursion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Legiones Daemonica","Slaanesh"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"corrupt-realspace-daemonic-incursion-chaos-daemons","name":"CORRUPT REALSPACE","cp":1,"type":"strategic-ploy","phases":["command"],"turn":"either","timing":"once-per-phase","targetKeywords":["Legiones Daemonica"],"text":""},{"id":"draught-of-terror-daemonic-incursion-chaos-daemons","name":"DRAUGHT OF TERROR","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Legiones Daemonica"],"text":""},{"id":"warp-surge-daemonic-incursion-chaos-daemons","name":"WARP SURGE","cp":1,"type":"strategic-ploy","phases":["charge"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Legiones Daemonica"],"text":""},{"id":"denizens-of-the-warp-daemonic-incursion-chaos-daemons","name":"DENIZENS OF THE WARP","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Legiones Daemonica"],"text":""},{"id":"the-realm-of-chaos-daemonic-incursion-chaos-daemons","name":"THE REALM OF CHAOS","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"daemonic-invulnerability-daemonic-incursion-chaos-daemons","name":"DAEMONIC INVULNERABILITY","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Legiones Daemonica"],"text":""}]},{"id":"legion-of-excess","name":"Legion of Excess","dp":2,"forceDispositions":["Priority Assets"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"beguiling-aura-chaos-daemons","name":"Beguiling Aura","text":"","phases":["charge"]},{"id":"seductive-gambit-chaos-daemons","name":"Seductive Gambit","text":"","phases":["shooting","charge","fight"]}],"enhancements":[{"id":"false-majesty-aura-legion-of-excess-chaos-daemons","name":"False Majesty (Aura)","cost":30,"detachmentId":"legion-of-excess","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Legiones Daemonica","Slaanesh"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"dreaming-crown-aura-legion-of-excess-chaos-daemons","name":"Dreaming Crown (Aura)","cost":30,"detachmentId":"legion-of-excess","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Legiones Daemonica","Slaanesh"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"avatar-of-perfection-legion-of-excess-chaos-daemons","name":"Avatar of Perfection","cost":15,"detachmentId":"legion-of-excess","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Legiones Daemonica","Monster","Slaanesh"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"soul-glutton-legion-of-excess-chaos-daemons","name":"Soul Glutton","cost":10,"detachmentId":"legion-of-excess","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Legiones Daemonica","Monster","Slaanesh"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"rapturous-agony-legion-of-excess-chaos-daemons","name":"THIEVES OF PAIN","cp":1,"type":"strategic-ploy","phases":["shooting","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Legiones Daemonica","Slaanesh"],"text":""},{"id":"archagonists-legion-of-excess-chaos-daemons","name":"ARCHAGONISTS","cp":2,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"sensory-excruciation-legion-of-excess-chaos-daemons","name":"SENSORY EXCRUCIATION","cp":1,"type":"strategic-ploy","phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Legiones Daemonica","Monster","Slaanesh"],"text":""},{"id":"phantasmal-longing-legion-of-excess-chaos-daemons","name":"PHANTASMAL LONGING","cp":1,"type":"strategic-ploy","phases":["charge","movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Legiones Daemonica","Slaanesh"],"text":""},{"id":"cavalcade-of-blades-legion-of-excess-chaos-daemons","name":"CAVALCADE OF BLADES","cp":1,"type":"battle-tactic","phases":["charge"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Legiones Daemonica","Slaanesh"],"text":""},{"id":"overwhelming-excess-legion-of-excess-chaos-daemons","name":"OVERWHELMING EXCESS","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Legiones Daemonica","Slaanesh"],"text":""}]},{"id":"lords-of-the-warp","name":"Lords of the Warp","dp":1,"forceDispositions":["Take and Hold"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"loci-of-power-chaos-daemons","name":"Loci of Power","text":"","phases":["command","fight"]}],"enhancements":[{"id":"swollen-with-power-upgrade-lords-of-the-warp-chaos-daemons","name":"Swollen with Power (Upgrade)","cost":10,"detachmentId":"lords-of-the-warp","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Character","Legiones Daemonica"]],"datasheetGroups":[],"excluded":["Monster"],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"bilious-blessing-lords-of-the-warp-chaos-daemons","name":"BILIOUS BLESSING","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Character","Legiones Daemonica","Nurgle"],"text":""},{"id":"carnival-of-excess-lords-of-the-warp-chaos-daemons","name":"CARNIVAL OF EXCESS","cp":1,"type":null,"phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"call-to-murder-lords-of-the-warp-chaos-daemons","name":"CALL TO MURDER","cp":1,"type":null,"phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Character","Khorne","Legiones Daemonica"],"text":""},{"id":"skirling-magicks-lords-of-the-warp-chaos-daemons","name":"SKIRLING MAGICKS","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Character","Legiones Daemonica","Tzeentch"],"text":""}]},{"id":"plague-legion","name":"Plague Legion","dp":2,"forceDispositions":["Take and Hold"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"melancholic-miasma-chaos-daemons","name":"Melancholic Miasma","text":"","phases":["command"]}],"enhancements":[{"id":"cankerblight-aura-plague-legion-chaos-daemons","name":"Cankerblight (Aura)","cost":15,"detachmentId":"plague-legion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Legiones Daemonica","Nurgle"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"maggot-maws-plague-legion-chaos-daemons","name":"Maggot Maws","cost":15,"detachmentId":"plague-legion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Legiones Daemonica","Nurgle"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"droning-shroud-aura-plague-legion-chaos-daemons","name":"Droning Shroud (Aura)","cost":35,"detachmentId":"plague-legion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Legiones Daemonica","Monster","Nurgle"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"font-of-spores-aura-plague-legion-chaos-daemons","name":"Font of Spores (Aura)","cost":20,"detachmentId":"plague-legion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Legiones Daemonica","Monster","Nurgle"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"seeping-virulence-plague-legion-chaos-daemons","name":"SEEPING VIRULENCE","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Legiones Daemonica","Nurgle"],"text":""},{"id":"fever-visions-plague-legion-chaos-daemons","name":"FEVER VISIONS","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Legiones Daemonica","Nurgle"],"text":""},{"id":"foetid-resurgence-plague-legion-chaos-daemons","name":"FOETID RESURGENCE","cp":2,"type":"strategic-ploy","phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Legiones Daemonica","Nurgle"],"text":""},{"id":"rot-and-renewal-plague-legion-chaos-daemons","name":"ROT AND RENEWAL","cp":1,"type":"strategic-ploy","phases":["charge","movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Legiones Daemonica","Nurgle"],"text":""},{"id":"murkshadows-plague-legion-chaos-daemons","name":"MURKSHADOWS","cp":1,"type":"battle-tactic","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Infantry","Legiones Daemonica","Nurgle"],"text":""},{"id":"plague-of-woes-plague-legion-chaos-daemons","name":"PLAGUE OF WOES","cp":1,"type":"strategic-ploy","phases":["command"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"scintillating-legion","name":"Scintillating Legion","dp":2,"forceDispositions":["Priority Assets"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"fates-in-flux-chaos-daemons","name":"Fates In Flux","text":"","phases":["command"]}],"enhancements":[{"id":"inescapable-eye-scintillating-legion-chaos-daemons","name":"Inescapable Eye","cost":15,"detachmentId":"scintillating-legion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Legiones Daemonica","Tzeentch"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"infernal-puppeteer-scintillating-legion-chaos-daemons","name":"Infernal Puppeteer","cost":20,"detachmentId":"scintillating-legion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Legiones Daemonica","Monster","Tzeentch"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"neverblade-scintillating-legion-chaos-daemons","name":"Neverblade","cost":25,"detachmentId":"scintillating-legion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Legiones Daemonica","Monster","Tzeentch"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"improbable-shield-aura-scintillating-legion-chaos-daemons","name":"Improbable Shield (Aura)","cost":30,"detachmentId":"scintillating-legion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Legiones Daemonica","Tzeentch"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"impossible-eclipse-scintillating-legion-chaos-daemons","name":"IMPOSSIBLE ECLIPSE","cp":1,"type":"strategic-ploy","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Legiones Daemonica","Monster","Tzeentch"],"text":""},{"id":"pyrogenesis-scintillating-legion-chaos-daemons","name":"PYROGENESIS","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Legiones Daemonica","Tzeentch"],"text":""},{"id":"flickering-reality-scintillating-legion-chaos-daemons","name":"FLICKERING REALITY","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"fateborne-nightmares-scintillating-legion-chaos-daemons","name":"FATEBORNE NIGHTMARES","cp":1,"type":"strategic-ploy","phases":["charge","movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Legiones Daemonica","Tzeentch"],"text":""},{"id":"ficklefire-scintillating-legion-chaos-daemons","name":"FICKLEFIRE","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Legiones Daemonica","Tzeentch"],"text":""},{"id":"delirium-unmade-scintillating-legion-chaos-daemons","name":"DELIRIUM UNMADE","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"shadow-legion","name":"Shadow Legion","dp":2,"forceDispositions":["Purge the Foe"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":["daemon-prince-of-chaos","daemon-prince-of-chaos-with-wings","epidemius","horticulous-slimux","kairos-fateweaver","karanak","rotigus","shalaxi-helbane","skarbrand","skulltaker","syllesske","the-blue-scribes","the-changeling","the-masque-of-slaanesh"],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"first-prince-of-chaos-chaos-daemons","name":"First Prince of Chaos","text":"","phases":["command","movement","shooting","charge","fight"]}],"enhancements":[{"id":"leaping-shadows-shadow-legion-chaos-daemons","name":"Leaping Shadows","cost":25,"detachmentId":"shadow-legion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Shadow Legion"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"mantle-of-gloom-aura-shadow-legion-chaos-daemons","name":"Mantle of Gloom (Aura)","cost":20,"detachmentId":"shadow-legion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Shadow Legion"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"fade-to-darkness-shadow-legion-chaos-daemons","name":"Fade to Darkness","cost":30,"detachmentId":"shadow-legion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Shadow Legion"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"malice-made-manifest-shadow-legion-chaos-daemons","name":"Malice Made Manifest","cost":25,"detachmentId":"shadow-legion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Shadow Legion"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"spiteful-demise-shadow-legion-chaos-daemons","name":"SPITEFUL DEMISE","cp":1,"type":"strategic-ploy","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Shadow Legion"],"text":""},{"id":"channelled-wrath-shadow-legion-chaos-daemons","name":"CHANNELLED WRATH","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Shadow Legion"],"text":""},{"id":"death-denied-shadow-legion-chaos-daemons","name":"DEATH DENIED","cp":1,"type":"battle-tactic","phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Shadow Legion"],"text":""},{"id":"encroaching-darkness-shadow-legion-chaos-daemons","name":"ENCROACHING DARKNESS","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"shade-path-shadow-legion-chaos-daemons","name":"SHADE PATH","cp":2,"type":"battle-tactic","phases":["charge"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Shadow Legion"],"text":""},{"id":"binding-shadow-shadow-legion-chaos-daemons","name":"BINDING SHADOW","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"warptide","name":"Warptide","dp":1,"forceDispositions":["Reconnaissance"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"shudderblink-chaos-daemons","name":"Shudderblink","text":"","phases":["movement","shooting","charge"]}],"enhancements":[{"id":"bane-forged-weapons-upgrade-warptide-chaos-daemons","name":"Bane-forged Weapons (Upgrade)","cost":15,"detachmentId":"warptide","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Battleline","Legiones Daemonica"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"soul-hungry-slaughterers-upgrade-warptide-chaos-daemons","name":"Soul-hungry Slaughterers (Upgrade)","cost":10,"detachmentId":"warptide","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Battleline","Legiones Daemonica"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"soulseeing-warptide-chaos-daemons","name":"SOULSEEING","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Battleline","Legiones Daemonica"],"text":""},{"id":"incorporeal-entities-warptide-chaos-daemons","name":"INCORPOREAL ENTITIES","cp":1,"type":null,"phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Battleline","Legiones Daemonica"],"text":""},{"id":"daemonic-infestation-warptide-chaos-daemons","name":"DAEMONIC INFESTATION","cp":1,"type":null,"phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Battleline","Legiones Daemonica"],"text":""}]}]});
+// Generated by tools/build-data.mjs from @alpaca-software/40kdc-data@1.5.5. Do not edit by hand.
+// Compact tuples:
+//   points:           [models, modelsMax|null, cost, firstCopy|null, lastCopy|null]
+//   detachmentPoints: [detachmentId, models, modelsMax|null, cost, firstCopy|null, lastCopy|null]
+//   wargearCosts:     [itemId, cost per copy]
+//   loadout items:    [itemId, count]; limit points: [fromModels, maxChoices, maxPerChoice|null]; caps: [itemId, max]
+//   sizes[].splits[]: rows = models per loadout row; loadout.rows[r][m] = { mode, picks: [slot][pick] = choice index }
+
+FACTION_LIBRARY.register({
+  id: "chaos-daemons",
+  name: "Chaos Daemons",
+  parentId: null,
+  keywords: ["Chaos", "Daemons", "Legiones Daemonica"],
+  alliance: "Chaos",
+  armyRules: [
+    {
+      id: "the-shadow-of-chaos-chaos-daemons",
+      name: "The Shadow of Chaos",
+      sections: [],
+      phases: [],
+      text: "If your Army Faction is CHAOS DAEMONS, your deployment zone is within The Shadow of Chaos. At the start of each phase, if you control at least half of the objectives in no man's land, no man's land is within The Shadow of Chaos until the end of the phase (evaluated once at that time). At the start of each phase, if you control at least half of the objectives in your opponent's deployment zone, your opponent's deployment zone is within The Shadow of Chaos until the end of the phase (evaluated once at that time).\nWhen a friendly LEGIONES DAEMONICA unit takes a Battle-shock test, if your Army Faction is CHAOS DAEMONS, while the triggering unit is within The Shadow of Chaos, add 1 to the triggering unit's Battle-shock rolls; if the triggering battle shock roll succeeded, unless the triggering unit has the BATTLELINE keyword and the triggering battle shock roll succeeded, one model in the triggering unit regains up to D3 lost wounds; if the triggering unit has the BATTLELINE keyword and the triggering battle shock roll succeeded, return D3 destroyed models (excluding CHARACTER models) to the triggering unit, each with its full wounds remaining.\nWhen an enemy unit takes a Battle-shock test, if your Army Faction is CHAOS DAEMONS, while the triggering unit is within The Shadow of Chaos or while the triggering unit is within 6\" of a friendly unit with the BLOODTHIRSTER, GREAT UNCLEAN ONE, KAIROS FATEWEAVER, KEEPER OF SECRETS, LORD OF CHANGE, ROTIGUS, SHALAXI HELBANE or SKARBRAND keyword, subtract 1 from the triggering unit's Battle-shock rolls; if the triggering battle shock roll was a failure, the triggering unit suffers D3 mortal wounds.",
+      generated: true,
+      quality: null
+    },
+    {
+      id: "daemonic-pact-chaos-daemons",
+      name: "Daemonic Pact",
+      sections: [],
+      phases: [],
+      text: "Your army can include LEGIONES DAEMONICA units.\nFriendly LEGIONES DAEMONICA units cannot be your Warlord.\nFriendly LEGIONES DAEMONICA units cannot be given Enhancements.",
+      generated: true,
+      quality: "provisional"
+    }
+  ],
+  keywordLimits: [],
+  choiceGroups: [
+    { id: "daemonic-allegiance", name: "Daemonic Allegiance", detachmentId: null, mandatory: true, minUnits: null, maxUnits: null }
+  ],
+  units: [
+    {
+      id: "belakor",
+      name: "Be\u2019lakor",
+      aliases: [],
+      bsdata: ["2c37-2898-8350-ef45"],
+      itemRefs: { "cb50-3b65-7876-1f60": "betraying-shades", "1582-1e81-f69e-3f06": "the-blade-of-shadows" },
+      role: "epic-hero",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Character", "Epic Hero", "Chaos", "Daemon", "Be\u2019lakor", "Psyker", "Fly"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Monster", "Character", "Epic Hero", "Chaos", "Daemon", "Be\u2019lakor", "Psyker", "Fly", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [["Shadow Legion", "shadow-legion"]],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 390, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deadly-demise",
+        "deep-strike",
+        "shadow-form-abilities-chaos-daemons",
+        "stealth",
+        "supreme-commander-chaos-daemons",
+        "the-dark-master-chaos-daemons",
+        "the-shadow-of-chaos-chaos-daemons",
+        "damaged"
+      ],
+      profiles: [{ name: "Be\u2019lakor", stats: { M: "12\"", T: "11", SV: "3+", W: "20", LD: "6+", OC: "5", INV: "4+" }, notes: "" }],
+      base: "100mm",
+      weapons: [
+        {
+          id: "betraying-shades",
+          name: "Betraying Shades",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Witchfire",
+              range: "18\"",
+              a: "9",
+              skill: "2+",
+              s: "5",
+              ap: "-2",
+              d: "1",
+              abilities: ["Devastating Wounds", "Ignores Cover", "Psychic"]
+            },
+            {
+              name: "Focused witchfire",
+              range: "18\"",
+              a: "12",
+              skill: "2+",
+              s: "6",
+              ap: "-3",
+              d: "1",
+              abilities: ["Devastating Wounds", "Hazardous", "Ignores Cover", "Psychic"]
+            }
+          ]
+        },
+        {
+          id: "the-blade-of-shadows",
+          name: "The Blade of Shadows",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "14", skill: "2+", s: "8", ap: "-3", d: "1", abilities: ["Sustained Hits 1"] },
+            { name: "Strike", range: "Melee", a: "7", skill: "2+", s: "14", ap: "-4", d: "D6+1", abilities: ["Devastating Wounds"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "shadow-form-abilities-chaos-daemons",
+          name: "Shadow Form Abilities",
+          label: "Shadow Form Abilities",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "shooting", "fight"],
+          text: "Until the end of the battle round:\n  - At the start of the battle round:\n    - Select one:\n      - Wreathed in Shadows: Enemy models cannot target friendly units with the LEGIONES DAEMONICA or SHADOW LEGION keyword within 6\" of this model with ranged attacks unless the attacking model is within 18\".\n      - Pall of Despair: Enemy units within 9\" of this model must take a Battle-shock test; this model regains up to D3 lost wounds.\n      - Shadow Lord: You can re-roll Hit rolls of 1 for attacks made by friendly units with the LEGIONES DAEMONICA or SHADOW LEGION keyword within 6\" of this model.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "supreme-commander-chaos-daemons",
+          name: "Supreme Commander",
+          label: "Supreme Commander",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is friendly, this unit must be your Warlord.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "the-dark-master-chaos-daemons",
+          name: "The Dark Master (Aura)",
+          label: "The Dark Master (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "A terrain area is designated as Shadow of Chaos.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-7 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Be\u2019lakor",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: true,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "betraying-shades": "Betraying Shades", "the-blade-of-shadows": "The Blade of Shadows" },
+      loadout: {
+        rows: [
+          {
+            name: "Be\u2019lakor",
+            label: "Be\u2019lakor",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["betraying-shades", 1], ["the-blade-of-shadows", 1]]] }],
+            alternate: [],
+            template: [["betraying-shades", 1], ["the-blade-of-shadows", 1]],
+            bare: 0,
+            caps: [["betraying-shades", 1], ["the-blade-of-shadows", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "beasts-of-nurgle",
+      name: "Beasts of Nurgle",
+      aliases: [],
+      bsdata: ["2de0-5897-f724-a592"],
+      itemRefs: { "23ce-ae71-4a30-c513": "putrid-appendages" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Beast", "Chaos", "Daemon", "Nurgle", "Beasts of Nurgle"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Beast", "Chaos", "Daemon", "Nurgle", "Beasts of Nurgle", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 80, null, null], [2, null, 150, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["deadly-demise", "grotesque-regeneration-chaos-daemons", "scouts", "deep-strike", "the-shadow-of-chaos-chaos-daemons"],
+      profiles: [{ name: "Beasts of Nurgle", stats: { M: "6\"", T: "9", SV: "6+", W: "7", LD: "7+", OC: "3", INV: "5+" }, notes: "" }],
+      base: "60mm",
+      weapons: [
+        {
+          id: "putrid-appendages",
+          name: "Putrid appendages",
+          type: "melee",
+          profiles: [
+            { name: "Putrid appendages", range: "Melee", a: "6", skill: "4+", s: "6", ap: "-1", d: "2", abilities: ["Devastating Wounds"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 1",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "grotesque-regeneration-chaos-daemons",
+          name: "Grotesque Regeneration",
+          label: "Grotesque Regeneration",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "At the end of each phase, if this unit has the BEASTS OF NURGLE keyword, while the model has lost wounds, unless this model was destroyed this phase, until the end of the phase, set this model's Wounds characteristic to 7.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 6\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Beast of Nurgle",
+          min: 1,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "putrid-appendages": "Putrid appendages" },
+      loadout: {
+        rows: [
+          {
+            name: "Beast of Nurgle",
+            label: "Beast of Nurgle",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["putrid-appendages", 1]]] }],
+            alternate: [],
+            template: [["putrid-appendages", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        { models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] },
+        {
+          models: 2,
+          splits: [{ rows: [2], loadout: { rows: [[{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]], unit: [] } }]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "bloodcrushers",
+      name: "Bloodcrushers",
+      aliases: [],
+      bsdata: ["2f31-9132-b703-5fd8"],
+      itemRefs: { "e4f0-79-126a-ac41": "hellblade", "4848-c7ef-a65f-d15c": "juggernauts-bladed-horn" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Chaos", "Daemon", "Khorne", "Bloodcrushers"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Mounted", "Chaos", "Daemon", "Khorne", "Bloodcrushers", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 95, 1, 2], [4, 6, 210, 1, 2], [3, null, 135, 3, null], [4, 6, 250, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "brass-stampede-chaos-daemons",
+        "deep-strike",
+        "daemonic-icon-chaos-daemons",
+        "instrument-of-chaos-chaos-daemons",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "Bloodcrusher", stats: { M: "10\"", T: "7", SV: "3+", W: "4", LD: "7+", OC: "2", INV: "5+" }, notes: "" }],
+      base: "90 x 52.5mm",
+      weapons: [
+        {
+          id: "hellblade",
+          name: "Hellblade",
+          type: "melee",
+          profiles: [{ name: "Hellblade", range: "Melee", a: "2", skill: "3+", s: "5", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "juggernauts-bladed-horn",
+          name: "Juggernaut\u2019s bladed horn",
+          type: "melee",
+          profiles: [
+            {
+              name: "Juggernaut\u2019s bladed horn",
+              range: "Melee",
+              a: "4",
+              skill: "4+",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Extra Attacks", "Lance"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "brass-stampede-chaos-daemons",
+          name: "Brass Stampede",
+          label: "Brass Stampede",
+          kind: "unit",
+          wargear: null,
+          phases: ["charge"],
+          text: "When this unit ends a Charge move, select one enemy unit that is within Engagement Range of this unit. Roll one D6 for each model in this unit: for each 4+, that unit suffers D3 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "daemonic-icon-chaos-daemons",
+          name: "Daemonic Icon",
+          label: "Daemonic Icon",
+          kind: "unit",
+          wargear: "daemonic-icon",
+          phases: ["command"],
+          text: "Set this unit's Leadership characteristic to 6+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "instrument-of-chaos-chaos-daemons",
+          name: "Instrument of Chaos",
+          label: "Instrument of Chaos",
+          kind: "unit",
+          wargear: "instrument-of-chaos",
+          phases: ["charge"],
+          text: "Add 1 to this unit's Charge rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Bloodhunter",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Bloodcrusher",
+          min: 2,
+          max: 5,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        hellblade: "Hellblade",
+        "juggernauts-bladed-horn": "Juggernaut\u2019s bladed horn",
+        "daemonic-icon": "Daemonic Icon",
+        "instrument-of-chaos": "Instrument of Chaos"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Bloodhunter",
+            label: "Bloodhunter",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["hellblade", 1], ["juggernauts-bladed-horn", 1]]] }],
+            alternate: [],
+            template: [["hellblade", 1], ["juggernauts-bladed-horn", 1]],
+            bare: 0,
+            caps: [["hellblade", 1], ["juggernauts-bladed-horn", 1]],
+            individual: false
+          },
+          {
+            name: "Bloodcrusher",
+            label: "Bloodcrusher",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["daemonic-icon", 1]], [["instrument-of-chaos", 1]]] },
+              { picks: 1, repeats: false, choices: [[["hellblade", 1], ["juggernauts-bladed-horn", 1]]] }
+            ],
+            alternate: [],
+            template: [["hellblade", 1], ["juggernauts-bladed-horn", 1]],
+            bare: 0,
+            caps: [["daemonic-icon", 1], ["instrument-of-chaos", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: "Bloodcrusher", points: [[0, 1, null]], choices: [[["daemonic-icon", 1]]] },
+          { row: "Bloodcrusher", points: [[0, 1, null]], choices: [[["instrument-of-chaos", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [1, 2],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0], [0]] }, { mode: "regular", picks: [[0], [0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [1, 3],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0], [0]] }, { mode: "regular", picks: [[0], [0]] }, { mode: "regular", picks: [[0], [0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "bloodletters",
+      name: "Bloodletters",
+      aliases: [],
+      bsdata: ["4ecc-6aa5-da28-2c57"],
+      itemRefs: { "e4f0-79-126a-ac41": "hellblade" },
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Battleline", "Chaos", "Daemon", "Khorne", "Bloodletters"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Infantry", "Battleline", "Chaos", "Daemon", "Khorne", "Bloodletters", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[10, null, 110, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "bane-of-cowards-chaos-daemons",
+        "deep-strike",
+        "daemonic-icon-chaos-daemons",
+        "instrument-of-chaos-chaos-daemons",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "Bloodletter", stats: { M: "8\"", T: "4", SV: "7+", W: "1", LD: "7+", OC: "2", INV: "5+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "hellblade",
+          name: "Hellblade",
+          type: "melee",
+          profiles: [{ name: "Hellblade", range: "Melee", a: "2", skill: "3+", s: "5", ap: "-2", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "bane-of-cowards-chaos-daemons",
+          name: "Bane of Cowards",
+          label: "Bane of Cowards",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Each time an enemy unit (excluding MONSTER or VEHICLE units) starts a Fall Back move, while the triggering unit is within Engagement Range of a friendly unit with the Bane of Cowards ability:\n  - While the triggering unit is Battle-shocked, the triggering unit must take a Desperate Escape test, applying -1 to that test.\n  - While the triggering unit is not Battle-shocked, the triggering unit must take a Desperate Escape test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "daemonic-icon-chaos-daemons",
+          name: "Daemonic Icon",
+          label: "Daemonic Icon",
+          kind: "unit",
+          wargear: "daemonic-icon",
+          phases: ["command"],
+          text: "Set this unit's Leadership characteristic to 6+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "instrument-of-chaos-chaos-daemons",
+          name: "Instrument of Chaos",
+          label: "Instrument of Chaos",
+          kind: "unit",
+          wargear: "instrument-of-chaos",
+          phases: ["charge"],
+          text: "Add 1 to this unit's Charge rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Bloodreaper",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Bloodletter",
+          min: 9,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { hellblade: "Hellblade", "daemonic-icon": "Daemonic Icon", "instrument-of-chaos": "Instrument of Chaos" },
+      loadout: {
+        rows: [
+          {
+            name: "Bloodreaper",
+            label: "Bloodreaper",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["hellblade", 1]]] }],
+            alternate: [],
+            template: [["hellblade", 1]],
+            bare: 0,
+            caps: [["hellblade", 1]],
+            individual: false
+          },
+          {
+            name: "Bloodletter",
+            label: "Bloodletter",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["daemonic-icon", 1]], [["instrument-of-chaos", 1]]] },
+              { picks: 1, repeats: false, choices: [[["hellblade", 1]]] }
+            ],
+            alternate: [],
+            template: [["hellblade", 1]],
+            bare: 0,
+            caps: [["daemonic-icon", 1], ["instrument-of-chaos", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: "Bloodletter", points: [[0, 1, null]], choices: [[["daemonic-icon", 1]]] },
+          { row: "Bloodletter", points: [[0, 1, null]], choices: [[["instrument-of-chaos", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "bloodmaster",
+      name: "Bloodmaster",
+      aliases: [],
+      bsdata: ["ccae-b5f1-8787-4c7d"],
+      itemRefs: { "2eac-78bf-beb7-bfea": "blade-of-blood" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Chaos", "Daemon", "Khorne", "Bloodmaster"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Infantry", "Character", "Chaos", "Daemon", "Khorne", "Bloodmaster", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [["Shadow Legion", "shadow-legion"]],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 65, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["a-gory-path-chaos-daemons", "bloodmaster-chaos-daemons", "leader", "deep-strike", "the-shadow-of-chaos-chaos-daemons"],
+      profiles: [{ name: "Bloodmaster", stats: { M: "8\"", T: "4", SV: "5+", W: "4", LD: "7+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "blade-of-blood",
+          name: "Blade of blood",
+          type: "melee",
+          profiles: [{ name: "Blade of blood", range: "Melee", a: "5", skill: "2+", s: "6", ap: "-2", d: "3", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "a-gory-path-chaos-daemons",
+          name: "A Gory Path",
+          label: "A Gory Path",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "When this unit ends a Consolidation move, the triggering unit can Consolidate up to 6\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "bloodmaster-chaos-daemons",
+          name: "Bloodmaster",
+          label: "Bloodmaster",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While this model is leading a unit, add 1 to this unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Bloodmaster",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "blade-of-blood": "Blade of blood" },
+      loadout: {
+        rows: [
+          {
+            name: "Bloodmaster",
+            label: "Bloodmaster",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["blade-of-blood", 1]]] }],
+            alternate: [],
+            template: [["blade-of-blood", 1]],
+            bare: 0,
+            caps: [["blade-of-blood", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["bloodletters"], groups: [] }
+    },
+    {
+      id: "bloodthirster",
+      name: "Bloodthirster",
+      aliases: [],
+      bsdata: ["a018-ca33-afd0-be83"],
+      itemRefs: {
+        "945c-410b-bb08-6b96": "bloodflail",
+        "f55d-30fe-6117-ac": "great-axe-of-khorne",
+        "8484-4b54-f9e6-844b": "hellfire-breath",
+        "f6ad-57be-9bc1-153b": "lash-of-khorne"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Character", "Fly", "Chaos", "Daemon", "Khorne", "Bloodthirster"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Monster", "Character", "Fly", "Chaos", "Daemon", "Khorne", "Bloodthirster", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [["Shadow Legion", "shadow-legion"]],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 320, 1, 2], [1, null, 335, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "daemon-lord-of-khorne-chaos-daemons",
+        "relentless-carnage-chaos-daemons",
+        "deep-strike",
+        "deadly-demise",
+        "damaged",
+        "greater-daemon-of-khorne-chaos-daemons",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "Bloodthirster", stats: { M: "12\"", T: "11", SV: "3+", W: "18", LD: "6+", OC: "5", INV: "4+" }, notes: "" }],
+      base: "120 x 92mm",
+      weapons: [
+        {
+          id: "axe-of-khorne",
+          name: "Axe of Khorne",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "16", skill: "2+", s: "8", ap: "-2", d: "1", abilities: [] },
+            { name: "Strike", range: "Melee", a: "8", skill: "2+", s: "14", ap: "-4", d: "D3+1", abilities: [] }
+          ]
+        },
+        {
+          id: "bloodflail",
+          name: "Bloodflail",
+          type: "ranged",
+          profiles: [
+            { name: "Bloodflail", range: "12\"", a: "1", skill: "2+", s: "16", ap: "-3", d: "D6+1", abilities: ["Devastating Wounds"] }
+          ]
+        },
+        {
+          id: "great-axe-of-khorne",
+          name: "Great axe of Khorne",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "14", skill: "2+", s: "10", ap: "-2", d: "2", abilities: [] },
+            { name: "Strike", range: "Melee", a: "7", skill: "2+", s: "16", ap: "-4", d: "D6+2", abilities: [] }
+          ]
+        },
+        {
+          id: "hellfire-breath",
+          name: "Hellfire breath",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Hellfire breath",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "lash-of-khorne",
+          name: "Lash of Khorne",
+          type: "ranged",
+          profiles: [{ name: "Lash of Khorne", range: "12\"", a: "6", skill: "2+", s: "8", ap: "-1", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "daemon-lord-of-khorne-chaos-daemons",
+          name: "Daemon Lord of Khorne (Aura)",
+          label: "Daemon Lord of Khorne (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "While making melee attacks, while a friendly KHORNE LEGIONES DAEMONICA unit is within 6\" of this model, add 1 to that unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "relentless-carnage-chaos-daemons",
+          name: "Relentless Carnage",
+          label: "Relentless Carnage",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "At the end of the Fight phase, you can use this ability, select one enemy unit that is within Engagement Range of this model. Roll 8 D6: for each 4+, that unit suffers 1 mortal wound.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-6 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "greater-daemon-of-khorne-chaos-daemons",
+          name: "Greater Daemon of Khorne (Aura)",
+          label: "Greater Daemon of Khorne (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "While a friendly KHORNE LEGIONES DAEMONICA unit is within 6\" of this model, that unit counts as being within The Shadow of Chaos.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Bloodthirster",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "axe-of-khorne": "Axe of Khorne",
+        bloodflail: "Bloodflail",
+        "great-axe-of-khorne": "Great axe of Khorne",
+        "hellfire-breath": "Hellfire breath",
+        "lash-of-khorne": "Lash of Khorne"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Bloodthirster",
+            label: "Bloodthirster",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["axe-of-khorne", 1], ["bloodflail", 1]],
+                  [["axe-of-khorne", 1], ["lash-of-khorne", 1]],
+                  [["great-axe-of-khorne", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["hellfire-breath", 1]]] }
+            ],
+            alternate: [],
+            template: [["great-axe-of-khorne", 1], ["hellfire-breath", 1]],
+            bare: 0,
+            caps: [["axe-of-khorne", 1], ["bloodflail", 1], ["great-axe-of-khorne", 1], ["hellfire-breath", 1], ["lash-of-khorne", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[2], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "blue-horrors",
+      name: "Blue Horrors",
+      aliases: [],
+      bsdata: ["b795-b936-ad61-e407"],
+      itemRefs: { "82df-455-2fe4-57ea": "blue-claws", "8427-8fbe-c12f-a0a4": "coruscating-blue-flames" },
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Battleline", "Chaos", "Daemon", "Tzeentch", "Horrors", "Brimstone", "Blue", "Blue Horrors"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: [
+        "Infantry",
+        "Battleline",
+        "Chaos",
+        "Daemon",
+        "Tzeentch",
+        "Horrors",
+        "Brimstone",
+        "Blue",
+        "Blue Horrors",
+        "Legiones Daemonica",
+        "Daemons"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[10, null, 125, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "exploding-horrors-chaos-daemons",
+        "sullen-malevolence-chaos-daemons",
+        "deep-strike",
+        "infiltrators",
+        "split-chaos-daemons",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "Brimstone Horror", stats: { M: "6\"", T: "3", SV: "7+", W: "1", LD: "8+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "25mm",
+      weapons: [
+        {
+          id: "blue-claws",
+          name: "Blue claws",
+          type: "melee",
+          profiles: [{ name: "Blue claws", range: "Melee", a: "1", skill: "5+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "coruscating-blue-flames",
+          name: "Coruscating blue flames",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Coruscating blue flames",
+              range: "18\"",
+              a: "2",
+              skill: "4+",
+              s: "3",
+              ap: "-1",
+              d: "1",
+              abilities: ["Pistol", "Psychic"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "exploding-horrors-chaos-daemons",
+          name: "Exploding Horrors",
+          label: "Exploding Horrors",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "When this unit is selected to fight, you can use this ability:\n  - Select one enemy unit that is within Engagement Range of this unit (referred to below as the enemy):\n    - Select one or more friendly BRIMSTONE models in this unit (referred to below as the horrors):\n      - For each selected model:\n        - Roll one D6: on a 4+, destroy that model; the chosen enemy suffers 1 mortal wound.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "sullen-malevolence-chaos-daemons",
+          name: "Sullen Malevolence (Aura)",
+          label: "Sullen Malevolence (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "If this unit contains one or more BLUE models, while an enemy unit is within 6\" of this unit, worsen that unit's Leadership characteristic by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "infiltrators",
+          name: "Infiltrators",
+          label: "Infiltrators",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "split-chaos-daemons",
+          name: "Split",
+          label: "Split",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When a friendly BLUE model in this unit is destroyed, after the attacking unit has resolved its attacks, while this unit is on the battlefield:\n  - Roll one D6: on a 4+, add 1 Brimstone Horror model to this unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Blue Horror",
+          min: 10,
+          max: 10,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "blue-claws": "Blue claws", "coruscating-blue-flames": "Coruscating blue flames" },
+      loadout: {
+        rows: [
+          {
+            name: "Blue Horror",
+            label: "Blue Horror",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["blue-claws", 1], ["coruscating-blue-flames", 1]]] }],
+            alternate: [],
+            template: [["blue-claws", 1], ["coruscating-blue-flames", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [10],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "burning-chariot",
+      name: "Burning Chariot",
+      aliases: [],
+      bsdata: ["f6eb-b62f-5baf-d96d"],
+      itemRefs: { "58d7-f285-9f6b-ca2f": "flamer-mouths", "498a-320e-3213-22bf": "screamer-bites", "532d-38ed-1fba-6912": "screamer-bites" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Fly", "Chaos", "Daemon", "Tzeentch", "Burning Chariot"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Mounted", "Fly", "Chaos", "Daemon", "Tzeentch", "Burning Chariot", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 115, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["eldritch-flames-chaos-daemons", "deep-strike", "the-shadow-of-chaos-chaos-daemons"],
+      profiles: [{ name: "Burning Chariot", stats: { M: "12\"", T: "8", SV: "7+", W: "9", LD: "7+", OC: "3", INV: "4+" }, notes: "" }],
+      base: "120 x 92mm",
+      weapons: [
+        {
+          id: "fire-of-tzeentch",
+          name: "Fire of Tzeentch",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Pink fire",
+              range: "12\"",
+              a: "2D6",
+              skill: "N/A",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Psychic", "Torrent"]
+            },
+            { name: "Blue fire", range: "18\"", a: "3", skill: "3+", s: "9", ap: "-3", d: "3", abilities: ["Ignores Cover", "Psychic"] }
+          ]
+        },
+        {
+          id: "flamer-mouths",
+          name: "Flamer mouths",
+          type: "melee",
+          profiles: [{ name: "Flamer mouths", range: "Melee", a: "6", skill: "4+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "screamer-bites",
+          name: "Screamer bites",
+          type: "melee",
+          profiles: [
+            {
+              name: "Screamer bites",
+              range: "Melee",
+              a: "6",
+              skill: "3+",
+              s: "6",
+              ap: "-2",
+              d: "2",
+              abilities: ["Anti-Monster 4+", "Anti-Vehicle 4+", "Extra Attacks"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "eldritch-flames-chaos-daemons",
+          name: "Eldritch Flames (Psychic)",
+          label: "Eldritch Flames (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the end of the phase:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence. That unit cannot benefit from Cover.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Burning Chariot",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "fire-of-tzeentch": "Fire of Tzeentch", "flamer-mouths": "Flamer mouths", "screamer-bites": "Screamer bites" },
+      loadout: {
+        rows: [
+          {
+            name: "Burning Chariot",
+            label: "Burning Chariot",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["fire-of-tzeentch", 1], ["flamer-mouths", 1], ["screamer-bites", 1]]] }],
+            alternate: [],
+            template: [["fire-of-tzeentch", 1], ["flamer-mouths", 1], ["screamer-bites", 1]],
+            bare: 0,
+            caps: [["fire-of-tzeentch", 1], ["flamer-mouths", 1], ["screamer-bites", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "changecaster",
+      name: "Changecaster",
+      aliases: [],
+      bsdata: ["8b7c-d709-90d4-298e"],
+      itemRefs: { "2024-6ff7-2d17-938d": "arcane-fireball", "8a1b-35-5c24-d81c": "herald-combat-weapon" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Psyker", "Chaos", "Daemon", "Tzeentch", "Changecaster"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Infantry", "Character", "Psyker", "Chaos", "Daemon", "Tzeentch", "Changecaster", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [["Shadow Legion", "shadow-legion"]],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 60, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "changecaster-chaos-daemons",
+        "leader",
+        "storm-of-mutating-sorcery-chaos-daemons",
+        "deep-strike",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "Changecaster", stats: { M: "6\"", T: "3", SV: "6+", W: "3", LD: "7+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "arcane-fireball",
+          name: "Arcane Fireball",
+          type: "ranged",
+          profiles: [
+            { name: "Witchfire", range: "18\"", a: "3", skill: "3+", s: "5", ap: "-1", d: "D3", abilities: ["Psychic"] },
+            {
+              name: "Focused witchfire",
+              range: "18\"",
+              a: "3",
+              skill: "3+",
+              s: "6",
+              ap: "-2",
+              d: "D3",
+              abilities: ["Devastating Wounds", "Hazardous", "Psychic"]
+            }
+          ]
+        },
+        {
+          id: "herald-combat-weapon",
+          name: "Herald combat weapon",
+          type: "melee",
+          profiles: [
+            { name: "Herald combat weapon", range: "Melee", a: "3", skill: "4+", s: "4", ap: "-1", d: "1", abilities: ["Psychic"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "changecaster-chaos-daemons",
+          name: "Changecaster",
+          label: "Changecaster",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While this model is leading a unit, ranged weapons equipped by models in this unit gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "storm-of-mutating-sorcery-chaos-daemons",
+          name: "Storm of Mutating Sorcery (Psychic)",
+          label: "Storm of Mutating Sorcery (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "After this unit resolves its attacks, during your Shooting phase:\n  - Select one enemy INFANTRY unit that was hit by an attack made by the triggering unit during that shooting sequence. That unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Changecaster",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "arcane-fireball": "Arcane Fireball", "herald-combat-weapon": "Herald combat weapon" },
+      loadout: {
+        rows: [
+          {
+            name: "Changecaster",
+            label: "Changecaster",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["arcane-fireball", 1], ["herald-combat-weapon", 1]]] }],
+            alternate: [],
+            template: [["arcane-fireball", 1], ["herald-combat-weapon", 1]],
+            bare: 0,
+            caps: [["arcane-fireball", 1], ["herald-combat-weapon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["blue-horrors", "pink-horrors"], groups: [] }
+    },
+    {
+      id: "contorted-epitome",
+      name: "Contorted Epitome",
+      aliases: [],
+      bsdata: ["36df-8f40-8a6b-7d4c"],
+      itemRefs: { "8357-5556-7641-9dcf": "coiled-tentacles", "dcae-96ce-cb39-7691": "ravaging-claws-contorted-epitome" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Psyker", "Chaos", "Slaanesh", "Contorted Epitome"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Infantry", "Character", "Psyker", "Chaos", "Slaanesh", "Contorted Epitome", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [["Shadow Legion", "shadow-legion"]],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 115, 1, 2], [1, null, 125, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "horrible-fascination-chaos-daemons",
+        "leader",
+        "swallow-energy-chaos-daemons",
+        "deep-strike",
+        "fights-first",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "Contorted Epitome", stats: { M: "9\"", T: "6", SV: "5+", W: "8", LD: "7+", OC: "2", INV: "4+" }, notes: "" }],
+      base: "75 x 42mm",
+      weapons: [
+        {
+          id: "coiled-tentacles",
+          name: "Coiled tentacles",
+          type: "melee",
+          profiles: [
+            { name: "Coiled tentacles", range: "Melee", a: "D6", skill: "4+", s: "5", ap: "-1", d: "2", abilities: ["Extra Attacks"] }
+          ]
+        },
+        {
+          id: "ravaging-claws-contorted-epitome",
+          name: "Ravaging claws",
+          type: "melee",
+          profiles: [
+            { name: "Ravaging claws", range: "Melee", a: "8", skill: "2+", s: "4", ap: "-1", d: "1", abilities: ["Devastating Wounds"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "horrible-fascination-chaos-daemons",
+          name: "Horrible Fascination (Psychic)",
+          label: "Horrible Fascination (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "At the start of your opponent's Shooting phase, you can use this ability, once per phase per army, if this model has the PSYKER keyword, while this model is friendly and this model has the Horrible Fascination ability, until the end of the phase:\n  - Select one enemy unit that is within 12\" of this model and visible to this model:\n    - Roll one D6:\n      - On 1: This model suffers D3 mortal wounds.\n      - On 2-5: Subtract 1 from that unit's Hit rolls.\n      - On 6: That unit cannot shoot.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "swallow-energy-chaos-daemons",
+          name: "Swallow Energy (Psychic)",
+          label: "Swallow Energy (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is leading a unit, this unit has Feel No Pain 4+ against Psychic Attacks and mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "fights-first",
+          name: "Fights First",
+          label: "Fights First",
+          kind: "core",
+          wargear: null,
+          phases: ["fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Contorted Epitome",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "coiled-tentacles": "Coiled tentacles", "ravaging-claws-contorted-epitome": "Ravaging claws" },
+      loadout: {
+        rows: [
+          {
+            name: "Contorted Epitome",
+            label: "Contorted Epitome",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["coiled-tentacles", 1], ["ravaging-claws-contorted-epitome", 1]]] }],
+            alternate: [],
+            template: [["coiled-tentacles", 1], ["ravaging-claws-contorted-epitome", 1]],
+            bare: 0,
+            caps: [["coiled-tentacles", 1], ["ravaging-claws-contorted-epitome", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["daemonettes"], groups: [] }
+    },
+    {
+      id: "daemon-prince-of-chaos",
+      name: "Daemon Prince of Chaos",
+      aliases: [],
+      bsdata: ["497d-e065-f5a5-5e80"],
+      itemRefs: {
+        "4dda-d9d2-153f-f294": "hellforged-weapons",
+        "62ad-595b-9abf-db": "hellforged-weapons",
+        "347c-42b8-a58c-176c": "infernal-cannon",
+        "caa2-e441-2c31-454": "infernal-cannon"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Character", "Chaos", "Daemon Prince of Chaos", "Daemon"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Monster", "Character", "Chaos", "Daemon Prince of Chaos", "Daemon", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Khorne", "daemonic-allegiance"],
+        ["Nurgle", "daemonic-allegiance"],
+        ["Slaanesh", "daemonic-allegiance"],
+        ["Tzeentch", "daemonic-allegiance"]
+      ],
+      characterBase: true,
+      points: [[1, null, 165, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "daemonic-lord-chaos-daemons",
+        "prince-of-darkness-chaos-daemons",
+        "unholy-vigour-chaos-daemons",
+        "deep-strike",
+        "deadly-demise",
+        "daemonic-allegiance-chaos-daemons",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [
+        { name: "Daemon Prince of Chaos", stats: { M: "8\"", T: "10", SV: "2+", W: "10", LD: "6+", OC: "3", INV: "4+" }, notes: "" }
+      ],
+      base: "60mm",
+      weapons: [
+        {
+          id: "hellforged-weapons",
+          name: "Hellforged weapons",
+          type: "melee",
+          profiles: [
+            { name: "Strike", range: "Melee", a: "6", skill: "2+", s: "8", ap: "-2", d: "3", abilities: [] },
+            { name: "Sweep", range: "Melee", a: "14", skill: "2+", s: "6", ap: "0", d: "1", abilities: [] }
+          ]
+        },
+        {
+          id: "infernal-cannon",
+          name: "Infernal cannon",
+          type: "ranged",
+          profiles: [{ name: "Infernal cannon", range: "24\"", a: "3", skill: "2+", s: "5", ap: "-1", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "daemonic-lord-chaos-daemons",
+          name: "Daemonic Lord",
+          label: "Daemonic Lord",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is within 3\" of a friendly INFANTRY LEGIONES DAEMONICA unit, this model gains the Lone Operative ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "prince-of-darkness-chaos-daemons",
+          name: "Prince of Darkness (Aura)",
+          label: "Prince of Darkness (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While a friendly LEGIONES DAEMONICA unit is within 6\" of this model, that unit gains the Stealth ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "unholy-vigour-chaos-daemons",
+          name: "Unholy Vigour",
+          label: "Unholy Vigour",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "At the start of each phase, you can use this ability, once per battle per unit, until the end of the phase, this model has a 3+ invulnerable save.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "daemonic-allegiance-chaos-daemons",
+          name: "Daemonic Allegiance",
+          label: "Daemonic Allegiance",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Daemon Prince of Chaos",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "hellforged-weapons": "Hellforged weapons", "infernal-cannon": "Infernal cannon" },
+      loadout: {
+        rows: [
+          {
+            name: "Daemon Prince of Chaos",
+            label: "Daemon Prince of Chaos",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["hellforged-weapons", 1], ["infernal-cannon", 1]]] }],
+            alternate: [],
+            template: [["hellforged-weapons", 1], ["infernal-cannon", 1]],
+            bare: 0,
+            caps: [["hellforged-weapons", 1], ["infernal-cannon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "daemon-prince-of-chaos-with-wings",
+      name: "Daemon Prince of Chaos with Wings",
+      aliases: [],
+      bsdata: ["5800-3978-370d-b573"],
+      itemRefs: {
+        "4dda-d9d2-153f-f294": "hellforged-weapons",
+        "62ad-595b-9abf-db": "hellforged-weapons",
+        "347c-42b8-a58c-176c": "infernal-cannon",
+        "caa2-e441-2c31-454": "infernal-cannon"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Character", "Fly", "Chaos", "Daemon Prince of Chaos with Wings", "Daemon"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Monster", "Character", "Fly", "Chaos", "Daemon Prince of Chaos with Wings", "Daemon", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Khorne", "daemonic-allegiance"],
+        ["Nurgle", "daemonic-allegiance"],
+        ["Slaanesh", "daemonic-allegiance"],
+        ["Tzeentch", "daemonic-allegiance"]
+      ],
+      characterBase: true,
+      points: [[1, null, 190, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "harbinger-of-death-chaos-daemons",
+        "malefic-destruction-chaos-daemons",
+        "deep-strike",
+        "deadly-demise",
+        "daemonic-allegiance-chaos-daemons",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [
+        {
+          name: "Daemon Prince of Chaos with Wings",
+          stats: { M: "12\"", T: "9", SV: "2+", W: "10", LD: "6+", OC: "3", INV: "4+" },
+          notes: ""
+        }
+      ],
+      base: "60mm",
+      weapons: [
+        {
+          id: "hellforged-weapons",
+          name: "Hellforged weapons",
+          type: "melee",
+          profiles: [
+            { name: "Strike", range: "Melee", a: "6", skill: "2+", s: "8", ap: "-2", d: "3", abilities: [] },
+            { name: "Sweep", range: "Melee", a: "14", skill: "2+", s: "6", ap: "0", d: "1", abilities: [] }
+          ]
+        },
+        {
+          id: "infernal-cannon",
+          name: "Infernal cannon",
+          type: "ranged",
+          profiles: [{ name: "Infernal cannon", range: "24\"", a: "3", skill: "2+", s: "5", ap: "-1", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "harbinger-of-death-chaos-daemons",
+          name: "Harbinger of Death",
+          label: "Harbinger of Death",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "When this unit is selected to fight, until the end of the phase:\n  Choose one of the following:\n    - Hellforged weapons equipped by this model gain [LETHAL HITS].\n    - Hellforged weapons equipped by this model gain [PRECISION].\n    - Hellforged weapons equipped by this model gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "malefic-destruction-chaos-daemons",
+          name: "Malefic Destruction",
+          label: "Malefic Destruction",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "At the start of the Fight phase, you can use this ability, once per battle per unit, until the end of the phase, add 3 to the Attacks characteristic of melee hellforged weapons equipped by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "daemonic-allegiance-chaos-daemons",
+          name: "Daemonic Allegiance",
+          label: "Daemonic Allegiance",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Daemon Prince of Chaos with Wings",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "hellforged-weapons": "Hellforged weapons", "infernal-cannon": "Infernal cannon" },
+      loadout: {
+        rows: [
+          {
+            name: "Daemon Prince of Chaos with Wings",
+            label: "Daemon Prince of Chaos with Wings",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["hellforged-weapons", 1], ["infernal-cannon", 1]]] }],
+            alternate: [],
+            template: [["hellforged-weapons", 1], ["infernal-cannon", 1]],
+            bare: 0,
+            caps: [["hellforged-weapons", 1], ["infernal-cannon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "daemonettes",
+      name: "Daemonettes",
+      aliases: [],
+      bsdata: ["41c2-d2e6-ae43-3beb"],
+      itemRefs: {
+        "15b6-f40d-3bf0-1d17": "slashing-claws",
+        "763c-8fa-5c79-a9da": "slashing-claws",
+        "aaf9-cc79-8b53-280c": "slashing-claws",
+        "d35b-e124-f249-607b": "slashing-claws"
+      },
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Battleline", "Chaos", "Daemon", "Slaanesh", "Daemonettes"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Infantry", "Battleline", "Chaos", "Daemon", "Slaanesh", "Daemonettes", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[10, null, 100, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "daemonic-icon-chaos-daemons",
+        "horrifying-beauty-chaos-daemons",
+        "instrument-of-chaos-chaos-daemons",
+        "deep-strike",
+        "fights-first",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "Daemonette", stats: { M: "9\"", T: "3", SV: "7+", W: "1", LD: "7+", OC: "2", INV: "5+" }, notes: "" }],
+      base: "25mm",
+      weapons: [
+        {
+          id: "slashing-claws",
+          name: "Slashing claws",
+          type: "melee",
+          profiles: [
+            { name: "Slashing claws", range: "Melee", a: "3", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Devastating Wounds"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "daemonic-icon-chaos-daemons",
+          name: "Daemonic Icon",
+          label: "Daemonic Icon",
+          kind: "unit",
+          wargear: "daemonic-icon",
+          phases: ["command"],
+          text: "Set this unit's Leadership characteristic to 6+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "horrifying-beauty-chaos-daemons",
+          name: "Horrifying Beauty",
+          label: "Horrifying Beauty",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "At the start of the Fight phase, once per phase per army, until the end of the phase:\n  For each enemy unit: While this unit is within Engagement Range of a friendly unit with the Horrifying Beauty ability, while this unit is Below Half-strength, that unit must take a Battle-shock test, applying -1 to that test; unless this unit is Below Half-strength, that unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "instrument-of-chaos-chaos-daemons",
+          name: "Instrument of Chaos",
+          label: "Instrument of Chaos",
+          kind: "unit",
+          wargear: "instrument-of-chaos",
+          phases: ["charge"],
+          text: "Add 1 to this unit's Charge rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "fights-first",
+          name: "Fights First",
+          label: "Fights First",
+          kind: "core",
+          wargear: null,
+          phases: ["fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Alluress",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Daemonette",
+          min: 9,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "slashing-claws": "Slashing claws", "daemonic-icon": "Daemonic Icon", "instrument-of-chaos": "Instrument of Chaos" },
+      loadout: {
+        rows: [
+          {
+            name: "Alluress",
+            label: "Alluress",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["slashing-claws", 1]]] }],
+            alternate: [],
+            template: [["slashing-claws", 1]],
+            bare: 0,
+            caps: [["slashing-claws", 1]],
+            individual: false
+          },
+          {
+            name: "Daemonette",
+            label: "Daemonette",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["daemonic-icon", 1]], [["instrument-of-chaos", 1]]] },
+              { picks: 1, repeats: false, choices: [[["slashing-claws", 1]]] }
+            ],
+            alternate: [],
+            template: [["slashing-claws", 1]],
+            bare: 0,
+            caps: [["daemonic-icon", 1], ["instrument-of-chaos", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: "Daemonette", points: [[0, 1, null]], choices: [[["daemonic-icon", 1]]] },
+          { row: "Daemonette", points: [[0, 1, null]], choices: [[["instrument-of-chaos", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "epidemius",
+      name: "Epidemius",
+      aliases: [],
+      bsdata: ["5851-dc90-9afe-76a7"],
+      itemRefs: { "92f6-d41b-6c2a-d511": "balesword-and-nurgling-attendants" },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Chaos", "Daemon", "Nurgle", "Epidemius"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Infantry", "Character", "Epic Hero", "Chaos", "Daemon", "Nurgle", "Epidemius", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 80, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "blessed-by-the-plague-god-chaos-daemons",
+        "leader",
+        "tally-of-pestilence-chaos-daemons",
+        "deep-strike",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "Epidemius", stats: { M: "5\"", T: "5", SV: "6+", W: "8", LD: "7+", OC: "2", INV: "5+" }, notes: "" }],
+      base: "60mm",
+      weapons: [
+        {
+          id: "balesword-and-nurgling-attendants",
+          name: "Balesword and Nurgling attendants",
+          type: "melee",
+          profiles: [
+            {
+              name: "Balesword and Nurgling attendants",
+              range: "Melee",
+              a: "D6+3",
+              skill: "3+",
+              s: "5",
+              ap: "-2",
+              d: "2",
+              abilities: ["Lethal Hits"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "blessed-by-the-plague-god-chaos-daemons",
+          name: "Blessed by the Plague God",
+          label: "Blessed by the Plague God",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is leading a unit, this unit has a 4+ invulnerable save.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "tally-of-pestilence-chaos-daemons",
+          name: "Tally of Pestilence",
+          label: "Tally of Pestilence",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "You gain 1 CP.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Epidemius",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "balesword-and-nurgling-attendants": "Balesword and Nurgling attendants" },
+      loadout: {
+        rows: [
+          {
+            name: "Epidemius",
+            label: "Epidemius",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["balesword-and-nurgling-attendants", 1]]] }],
+            alternate: [],
+            template: [["balesword-and-nurgling-attendants", 1]],
+            bare: 0,
+            caps: [["balesword-and-nurgling-attendants", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["plaguebearers"], groups: [] }
+    },
+    {
+      id: "exalted-flamer",
+      name: "Exalted Flamer",
+      aliases: [],
+      bsdata: ["de54-5b38-8ca1-c39c"],
+      itemRefs: { "b334-3c4-c0e0-6cc0": "flamer-mouths-exalted-flamer" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Fly", "Chaos", "Daemon", "Tzeentch", "Exalted Flamer"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Infantry", "Character", "Fly", "Chaos", "Daemon", "Tzeentch", "Exalted Flamer", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [["Shadow Legion", "shadow-legion"]],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 65, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "blazing-warpfire-chaos-daemons",
+        "flames-of-change-chaos-daemons",
+        "leader",
+        "manifestation-of-destruction-chaos-daemons",
+        "deep-strike",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "Exalted Flamer", stats: { M: "9\"", T: "4", SV: "7+", W: "6", LD: "7+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "75 x 42mm",
+      weapons: [
+        {
+          id: "fire-of-tzeentch",
+          name: "Fire of Tzeentch",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Pink fire",
+              range: "12\"",
+              a: "2D6",
+              skill: "N/A",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Psychic", "Torrent"]
+            },
+            { name: "Blue fire", range: "18\"", a: "3", skill: "3+", s: "9", ap: "-3", d: "3", abilities: ["Ignores Cover", "Psychic"] }
+          ]
+        },
+        {
+          id: "flamer-mouths-exalted-flamer",
+          name: "Flamer mouths",
+          type: "melee",
+          profiles: [{ name: "Flamer mouths", range: "Melee", a: "4", skill: "4+", s: "5", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "blazing-warpfire-chaos-daemons",
+          name: "Blazing Warpfire (Psychic)",
+          label: "Blazing Warpfire (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While this model is leading a unit, ranged weapons equipped by models in this unit gain [ASSAULT].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "flames-of-change-chaos-daemons",
+          name: "Flames of Change (Psychic)",
+          label: "Flames of Change (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "shooting", "charge"],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the end of your opponent's next turn:\n  - Select one enemy unit without the MONSTER or VEHICLE keyword and that was hit by an attack made by the triggering unit during that shooting sequence:\n    - Roll one D6: on a 4+, that unit is Aflame.\n    - While the selected unit is Aflame, subtract 2\" from that unit's Move characteristic.\n    - While the selected unit is Aflame:\n      - Subtract 2 from this unit's Advance rolls.\n      - Subtract 2 from this unit's Charge rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "manifestation-of-destruction-chaos-daemons",
+          name: "Manifestation of Destruction",
+          label: "Manifestation of Destruction",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "This unit cannot be your Warlord.\nThis unit cannot be given Enhancements.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Exalted Flamer",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: true,
+          nonCharacterWarlord: false,
+          noEnhancement: true
+        }
+      ],
+      items: { "fire-of-tzeentch": "Fire of Tzeentch", "flamer-mouths-exalted-flamer": "Flamer mouths" },
+      loadout: {
+        rows: [
+          {
+            name: "Exalted Flamer",
+            label: "Exalted Flamer",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["fire-of-tzeentch", 1], ["flamer-mouths-exalted-flamer", 1]]] }],
+            alternate: [],
+            template: [["fire-of-tzeentch", 1], ["flamer-mouths-exalted-flamer", 1]],
+            bare: 0,
+            caps: [["fire-of-tzeentch", 1], ["flamer-mouths-exalted-flamer", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["flamers"], groups: [] }
+    },
+    {
+      id: "fateskimmer",
+      name: "Fateskimmer",
+      aliases: [],
+      bsdata: ["c199-b27c-7cc2-7935"],
+      itemRefs: {
+        "2024-6ff7-2d17-938d": "arcane-fireball",
+        "8a1b-35-5c24-d81c": "herald-combat-weapon",
+        "498a-320e-3213-22bf": "screamer-bites",
+        "532d-38ed-1fba-6912": "screamer-bites"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Character", "Fly", "Psyker", "Chaos", "Daemon", "Tzeentch", "Fateskimmer"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Mounted", "Character", "Fly", "Psyker", "Chaos", "Daemon", "Tzeentch", "Fateskimmer", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [["Shadow Legion", "shadow-legion"]],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 95, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "fateskimmer-chaos-daemons",
+        "leader",
+        "rider-of-the-immaterial-winds-chaos-daemons",
+        "deep-strike",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "Fateskimmer", stats: { M: "12\"", T: "7", SV: "6+", W: "9", LD: "7+", OC: "3", INV: "4+" }, notes: "" }],
+      base: "120 x 92mm",
+      weapons: [
+        {
+          id: "arcane-fireball",
+          name: "Arcane Fireball",
+          type: "ranged",
+          profiles: [
+            { name: "Witchfire", range: "18\"", a: "3", skill: "3+", s: "5", ap: "-1", d: "D3", abilities: ["Psychic"] },
+            {
+              name: "Focused witchfire",
+              range: "18\"",
+              a: "3",
+              skill: "3+",
+              s: "6",
+              ap: "-2",
+              d: "D3",
+              abilities: ["Devastating Wounds", "Hazardous", "Psychic"]
+            }
+          ]
+        },
+        {
+          id: "herald-combat-weapon",
+          name: "Herald combat weapon",
+          type: "melee",
+          profiles: [
+            { name: "Herald combat weapon", range: "Melee", a: "3", skill: "4+", s: "4", ap: "-1", d: "1", abilities: ["Psychic"] }
+          ]
+        },
+        {
+          id: "screamer-bites",
+          name: "Screamer bites",
+          type: "melee",
+          profiles: [
+            {
+              name: "Screamer bites",
+              range: "Melee",
+              a: "6",
+              skill: "3+",
+              s: "6",
+              ap: "-2",
+              d: "2",
+              abilities: ["Anti-Monster 4+", "Anti-Vehicle 4+", "Extra Attacks"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "fateskimmer-chaos-daemons",
+          name: "Fateskimmer",
+          label: "Fateskimmer",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While this model is leading a unit, melee weapons equipped by models in this unit gain [LETHAL HITS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "rider-of-the-immaterial-winds-chaos-daemons",
+          name: "Rider of the Immaterial Winds",
+          label: "Rider of the Immaterial Winds",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "At the end of your opponent's turn, you can use this ability, once per battle per unit, while this unit is unengaged, this unit can be placed into Strategic Reserves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Fateskimmer",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "arcane-fireball": "Arcane Fireball", "herald-combat-weapon": "Herald combat weapon", "screamer-bites": "Screamer bites" },
+      loadout: {
+        rows: [
+          {
+            name: "Fateskimmer",
+            label: "Fateskimmer",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["arcane-fireball", 1], ["herald-combat-weapon", 1], ["screamer-bites", 1]]] }],
+            alternate: [],
+            template: [["arcane-fireball", 1], ["herald-combat-weapon", 1], ["screamer-bites", 1]],
+            bare: 0,
+            caps: [["arcane-fireball", 1], ["herald-combat-weapon", 1], ["screamer-bites", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["screamers"], groups: [] }
+    },
+    {
+      id: "feculent-gnarlmaw",
+      name: "Feculent Gnarlmaw",
+      aliases: [],
+      bsdata: ["13f0-d2b5-6201-ba84"],
+      itemRefs: {},
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Fortification", "Chaos", "Daemon", "Nurgle", "Feculent Gnarlmaw", "Frame"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Fortification", "Chaos", "Daemon", "Nurgle", "Feculent Gnarlmaw", "Frame", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 100, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "diseased-cover-chaos-daemons",
+        "fortification-chaos-daemons",
+        "shroud-of-flies-chaos-daemons",
+        "infiltrators",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "Feculent Gnarlmaw", stats: { M: "-", T: "9", SV: "4+", W: "9", LD: "7+", OC: "0", INV: "-" }, notes: "" }],
+      base: "Hull",
+      weapons: [],
+      abilities: [
+        {
+          id: "diseased-cover-chaos-daemons",
+          name: "Diseased Cover",
+          label: "Diseased Cover",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "When a ranged attack is allocated, unless the target is not fully visible to the attacking model because of this model, that unit has the Benefit of Cover.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "fortification-chaos-daemons",
+          name: "Fortification",
+          label: "Fortification",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "During the Shooting phase, subtract 1 from the attacking unit's Hit rolls.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "shroud-of-flies-chaos-daemons",
+          name: "Shroud of Flies",
+          label: "Shroud of Flies",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While a friendly LEGIONES DAEMONICA NURGLE unit is within 6\" of this unit, that unit gains the Stealth ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "infiltrators",
+          name: "Infiltrators",
+          label: "Infiltrators",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Feculent Gnarlmaw",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {},
+      loadout: {
+        rows: [
+          {
+            name: "Feculent Gnarlmaw",
+            label: "Feculent Gnarlmaw",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[]] }],
+            alternate: [],
+            template: [],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "fiends",
+      name: "Fiends",
+      aliases: [],
+      bsdata: ["32a6-181f-de05-f37a", "d1ee-8d05-4fae-1727"],
+      itemRefs: { "c92-c79c-76c0-a497": "barbed-tail-and-dissecting-claws" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Beast", "Chaos", "Daemon", "Slaanesh", "Fiends"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Beast", "Chaos", "Daemon", "Slaanesh", "Fiends", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 90, 1, 2], [4, 6, 190, 1, 2], [3, null, 115, 3, null], [4, 6, 215, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["soporific-musk-chaos-daemons", "deep-strike", "the-shadow-of-chaos-chaos-daemons"],
+      profiles: [{ name: "Fiend", stats: { M: "12\"", T: "5", SV: "7+", W: "4", LD: "7+", OC: "2", INV: "5+" }, notes: "" }],
+      base: "75 x 42mm",
+      weapons: [
+        {
+          id: "barbed-tail-and-dissecting-claws",
+          name: "Barbed tail and dissecting claws",
+          type: "melee",
+          profiles: [
+            {
+              name: "Barbed tail and dissecting claws",
+              range: "Melee",
+              a: "5",
+              skill: "3+",
+              s: "5",
+              ap: "-2",
+              d: "2",
+              abilities: ["Devastating Wounds"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "soporific-musk-chaos-daemons",
+          name: "Soporific Musk",
+          label: "Soporific Musk",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Each time an enemy unit (excluding MONSTER or VEHICLE units) starts a Fall Back move, while the triggering unit is within Engagement Range of a friendly unit with the Soporific Musk ability:\n  - While the triggering unit is Battle-shocked, the triggering unit must take a Desperate Escape test, applying -1 to that test.\n  - While the triggering unit is not Battle-shocked, the triggering unit must take a Desperate Escape test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Blissbringer",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Fiend",
+          min: 2,
+          max: 5,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "barbed-tail-and-dissecting-claws": "Barbed tail and dissecting claws" },
+      loadout: {
+        rows: [
+          {
+            name: "Blissbringer",
+            label: "Blissbringer",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["barbed-tail-and-dissecting-claws", 1]]] }],
+            alternate: [],
+            template: [["barbed-tail-and-dissecting-claws", 1]],
+            bare: 0,
+            caps: [["barbed-tail-and-dissecting-claws", 1]],
+            individual: false
+          },
+          {
+            name: "Fiend",
+            label: "Fiend",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["barbed-tail-and-dissecting-claws", 1]]] }],
+            alternate: [],
+            template: [["barbed-tail-and-dissecting-claws", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [1, 2],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[0]] }], [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [1, 3],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "flamers",
+      name: "Flamers",
+      aliases: [],
+      bsdata: ["5f23-4d6-f2f9-5973"],
+      itemRefs: {
+        "1c7f-c635-a77f-9204": "flamer-mouths-flamers",
+        "fec2-85a0-1492-9c0e": "flamer-mouths-flamers",
+        "7472-d1a5-5fbe-4052": "flickering-flames",
+        "bebc-8637-c456-1c0f": "flickering-flames"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Fly", "Chaos", "Daemon", "Tzeentch", "Flamers"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Infantry", "Fly", "Chaos", "Daemon", "Tzeentch", "Flamers", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 65, null, null], [4, 6, 130, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["bounding-leaps-chaos-daemons", "deep-strike", "the-shadow-of-chaos-chaos-daemons"],
+      profiles: [{ name: "Flamer", stats: { M: "9\"", T: "4", SV: "7+", W: "3", LD: "7+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "flamer-mouths-flamers",
+          name: "Flamer mouths",
+          type: "melee",
+          profiles: [{ name: "Flamer mouths", range: "Melee", a: "3", skill: "4+", s: "4", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "flickering-flames",
+          name: "Flickering flames",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Flickering flames",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "4",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Psychic", "Torrent"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "bounding-leaps-chaos-daemons",
+          name: "Bounding Leaps",
+          label: "Bounding Leaps",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "This unit is eligible to shoot in a turn in which it Fell Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Pyrocaster",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Flamer",
+          min: 2,
+          max: 5,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "flamer-mouths-flamers": "Flamer mouths", "flickering-flames": "Flickering flames" },
+      loadout: {
+        rows: [
+          {
+            name: "Pyrocaster",
+            label: "Pyrocaster",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["flamer-mouths-flamers", 1], ["flickering-flames", 1]]] }],
+            alternate: [],
+            template: [["flamer-mouths-flamers", 1], ["flickering-flames", 1]],
+            bare: 0,
+            caps: [["flamer-mouths-flamers", 1], ["flickering-flames", 1]],
+            individual: false
+          },
+          {
+            name: "Flamer",
+            label: "Flamer",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["flamer-mouths-flamers", 1], ["flickering-flames", 1]]] }],
+            alternate: [],
+            template: [["flamer-mouths-flamers", 1], ["flickering-flames", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [1, 2],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[0]] }], [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [1, 3],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "flesh-hounds",
+      name: "Flesh Hounds",
+      aliases: [],
+      bsdata: ["fd31-64a2-b20f-f0bc"],
+      itemRefs: { "d7a9-5697-357-855d": "burning-roar", "5b35-b4f7-dffe-e4bb": "gore-drenched-fangs" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Beast", "Chaos", "Daemon", "Khorne", "Flesh Hounds"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Beast", "Chaos", "Daemon", "Khorne", "Flesh Hounds", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 80, null, null], [6, 10, 150, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "collar-of-khorne-chaos-daemons",
+        "hunters-from-the-warp-chaos-daemons",
+        "deep-strike",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "Flesh Hound", stats: { M: "12\"", T: "4", SV: "7+", W: "2", LD: "7+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "60 x 35.5mm",
+      weapons: [
+        {
+          id: "burning-roar",
+          name: "Burning roar",
+          type: "ranged",
+          profiles: [
+            { name: "Burning roar", range: "12\"", a: "D6", skill: "N/A", s: "4", ap: "0", d: "1", abilities: ["Ignores Cover", "Torrent"] }
+          ]
+        },
+        {
+          id: "gore-drenched-fangs",
+          name: "Gore-drenched fangs",
+          type: "melee",
+          profiles: [{ name: "Gore-drenched fangs", range: "Melee", a: "3", skill: "3+", s: "5", ap: "-1", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "collar-of-khorne-chaos-daemons",
+          name: "Collar of Khorne",
+          label: "Collar of Khorne",
+          kind: "unit",
+          wargear: "collar-of-khorne",
+          phases: [],
+          text: "This model has Feel No Pain 3+ against Psychic Attacks.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "hunters-from-the-warp-chaos-daemons",
+          name: "Hunters from the Warp",
+          label: "Hunters from the Warp",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "At the end of your opponent's turn, you can use this ability, while this unit is unengaged, this unit can be placed into Strategic Reserves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Gore Hound",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Flesh Hound",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "burning-roar": "Burning roar", "gore-drenched-fangs": "Gore-drenched fangs", "collar-of-khorne": "Collar of Khorne" },
+      loadout: {
+        rows: [
+          {
+            name: "Gore Hound",
+            label: "Gore Hound",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["burning-roar", 1], ["collar-of-khorne", 1], ["gore-drenched-fangs", 1]]] }],
+            alternate: [],
+            template: [["burning-roar", 1], ["collar-of-khorne", 1], ["gore-drenched-fangs", 1]],
+            bare: 0,
+            caps: [["burning-roar", 1], ["collar-of-khorne", 1], ["gore-drenched-fangs", 1]],
+            individual: false
+          },
+          {
+            name: "Flesh Hound",
+            label: "Flesh Hound",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["collar-of-khorne", 1], ["gore-drenched-fangs", 1]]] }],
+            alternate: [],
+            template: [["collar-of-khorne", 1], ["gore-drenched-fangs", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "fluxmaster",
+      name: "Fluxmaster",
+      aliases: [],
+      bsdata: ["eba5-8a7a-fc5b-d7ec"],
+      itemRefs: { "2024-6ff7-2d17-938d": "arcane-fireball", "8a1b-35-5c24-d81c": "herald-combat-weapon" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Character", "Fly", "Psyker", "Chaos", "Daemon", "Tzeentch", "Fluxmaster"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Mounted", "Character", "Fly", "Psyker", "Chaos", "Daemon", "Tzeentch", "Fluxmaster", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [["Shadow Legion", "shadow-legion"]],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 70, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "altered-reality-chaos-daemons",
+        "fluxmaster-chaos-daemons",
+        "leader",
+        "deep-strike",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "Fluxmaster", stats: { M: "12\"", T: "4", SV: "6+", W: "4", LD: "7+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "Flying base (large)",
+      weapons: [
+        {
+          id: "arcane-fireball",
+          name: "Arcane Fireball",
+          type: "ranged",
+          profiles: [
+            { name: "Witchfire", range: "18\"", a: "3", skill: "3+", s: "5", ap: "-1", d: "D3", abilities: ["Psychic"] },
+            {
+              name: "Focused witchfire",
+              range: "18\"",
+              a: "3",
+              skill: "3+",
+              s: "6",
+              ap: "-2",
+              d: "D3",
+              abilities: ["Devastating Wounds", "Hazardous", "Psychic"]
+            }
+          ]
+        },
+        {
+          id: "herald-combat-weapon",
+          name: "Herald combat weapon",
+          type: "melee",
+          profiles: [
+            { name: "Herald combat weapon", range: "Melee", a: "3", skill: "4+", s: "4", ap: "-1", d: "1", abilities: ["Psychic"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "altered-reality-chaos-daemons",
+          name: "Altered Reality (Psychic)",
+          label: "Altered Reality (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "After a Hit roll is made, you can use this ability or after a Wound roll is made, you can use this ability or after a saving throw is made, you can use this ability, once per battle round per unit, this unit's Any rolls count as 6.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "fluxmaster-chaos-daemons",
+          name: "Fluxmaster",
+          label: "Fluxmaster",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "This unit gains the Stealth ability.\nAgainst melee attacks, subtract 1 from the attacking unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Fluxmaster",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "arcane-fireball": "Arcane Fireball", "herald-combat-weapon": "Herald combat weapon" },
+      loadout: {
+        rows: [
+          {
+            name: "Fluxmaster",
+            label: "Fluxmaster",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["arcane-fireball", 1], ["herald-combat-weapon", 1]]] }],
+            alternate: [],
+            template: [["arcane-fireball", 1], ["herald-combat-weapon", 1]],
+            bare: 0,
+            caps: [["arcane-fireball", 1], ["herald-combat-weapon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["blue-horrors", "pink-horrors"], groups: [] }
+    },
+    {
+      id: "great-unclean-one",
+      name: "Great Unclean One",
+      aliases: [],
+      bsdata: ["d490-6c4d-e83b-b183"],
+      itemRefs: {
+        "7c03-9d0f-1bd7-fc65": "bileblade",
+        "9f7c-9afa-4eee-8cca": "bilesword",
+        "2b79-2650-4b79-7ad9": "doomsday-bell",
+        "fea6-d9bc-41b9-26f5": "plague-flail",
+        "be79-7c87-f13b-b20": "putrid-vomit"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Character", "Psyker", "Chaos", "Daemon", "Nurgle", "Great Unclean One"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Monster", "Character", "Psyker", "Chaos", "Daemon", "Nurgle", "Great Unclean One", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [["Shadow Legion", "shadow-legion"]],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 265, 1, 2], [1, null, 280, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "daemon-lord-of-nurgle-chaos-daemons",
+        "nurgles-rot-chaos-daemons",
+        "deep-strike",
+        "feel-no-pain",
+        "deadly-demise",
+        "greater-daemon-of-nurgle-chaos-daemons",
+        "damaged",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "Great Unclean One", stats: { M: "7\"", T: "12", SV: "5+", W: "20", LD: "6+", OC: "5", INV: "4+" }, notes: "" }],
+      base: "130mm",
+      weapons: [
+        {
+          id: "bileblade",
+          name: "Bileblade",
+          type: "melee",
+          profiles: [
+            {
+              name: "Bileblade",
+              range: "Melee",
+              a: "3",
+              skill: "2+",
+              s: "6",
+              ap: "-2",
+              d: "2",
+              abilities: ["Extra Attacks", "Lethal Hits"]
+            }
+          ]
+        },
+        {
+          id: "bilesword",
+          name: "Bilesword",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "12", skill: "2+", s: "7", ap: "-1", d: "1", abilities: ["Lethal Hits"] },
+            { name: "Strike", range: "Melee", a: "6", skill: "2+", s: "10", ap: "-2", d: "D6+1", abilities: ["Lethal Hits"] }
+          ]
+        },
+        {
+          id: "doomsday-bell",
+          name: "Doomsday bell",
+          type: "melee",
+          profiles: [
+            {
+              name: "Doomsday bell",
+              range: "Melee",
+              a: "6",
+              skill: "2+",
+              s: "7",
+              ap: "-1",
+              d: "2",
+              abilities: ["Lethal Hits", "Reverberating Summons"]
+            }
+          ]
+        },
+        {
+          id: "plague-flail",
+          name: "Plague flail",
+          type: "ranged",
+          profiles: [{ name: "Plague flail", range: "6\"", a: "D6+1", skill: "3+", s: "7", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "putrid-vomit",
+          name: "Putrid vomit",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Putrid vomit",
+              range: "12\"",
+              a: "D6+3",
+              skill: "N/A",
+              s: "5",
+              ap: "-2",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "daemon-lord-of-nurgle-chaos-daemons",
+          name: "Daemon Lord of Nurgle (Aura)",
+          label: "Daemon Lord of Nurgle (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While a friendly LEGIONES DAEMONICA NURGLE unit is within 6\" of this model, add 1 to that unit's Toughness characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "nurgles-rot-chaos-daemons",
+          name: "Nurgle\u2019s Rot (Psychic)",
+          label: "Nurgle\u2019s Rot (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "At the end of your Movement phase, you can use this ability, until the start of your next Movement phase, select one enemy unit within 12\" of this model. Subtract 1 from that unit's Toughness characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 6+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "greater-daemon-of-nurgle-chaos-daemons",
+          name: "Greater Daemon of Nurgle (Aura)",
+          label: "Greater Daemon of Nurgle (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "While a friendly LEGIONES DAEMONICA NURGLE unit is within 6\" of this model, that unit counts as being within The Shadow of Chaos.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-7 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Great Unclean One",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        bileblade: "Bileblade",
+        bilesword: "Bilesword",
+        "doomsday-bell": "Doomsday bell",
+        "plague-flail": "Plague flail",
+        "putrid-vomit": "Putrid vomit"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Great Unclean One",
+            label: "Great Unclean One",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["bileblade", 1]], [["plague-flail", 1]]] },
+              { picks: 1, repeats: false, choices: [[["bilesword", 1]], [["doomsday-bell", 1]]] },
+              { picks: 1, repeats: false, choices: [[["putrid-vomit", 1]]] }
+            ],
+            alternate: [],
+            template: [["bilesword", 1], ["plague-flail", 1], ["putrid-vomit", 1]],
+            bare: 0,
+            caps: [["bileblade", 1], ["bilesword", 1], ["doomsday-bell", 1], ["plague-flail", 1], ["putrid-vomit", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1], [0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "hellflayers",
+      name: "Hellflayers",
+      aliases: [],
+      bsdata: ["e8d-bf22-b29-d20e"],
+      itemRefs: {
+        "b7e3-d5ef-6724-2613": "lashes-of-torment",
+        "332c-33a-3e8d-2c83": "seeker-tongues",
+        "96fd-cab1-c43f-5c49": "seeker-tongues",
+        "6610-6dcb-81e0-593a": "slashing-claws-hellflayers"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Chaos", "Daemon", "Slaanesh", "Hellflayers"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Mounted", "Chaos", "Daemon", "Slaanesh", "Hellflayers", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 80, null, null], [2, null, 160, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["cutting-down-the-foe-chaos-daemons", "deep-strike", "the-shadow-of-chaos-chaos-daemons"],
+      profiles: [{ name: "Hellflayers", stats: { M: "14\"", T: "6", SV: "5+", W: "7", LD: "7+", OC: "3", INV: "5+" }, notes: "" }],
+      base: "120 x 92mm",
+      weapons: [
+        {
+          id: "lashes-of-torment",
+          name: "Lashes of torment",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Ranged",
+              range: "12\"",
+              a: "3",
+              skill: "3+",
+              s: "4",
+              ap: "-1",
+              d: "2",
+              abilities: ["Anti-Infantry 3+", "Assault", "Pistol"]
+            },
+            {
+              name: "Melee",
+              range: "Melee",
+              a: "3",
+              skill: "3+",
+              s: "4",
+              ap: "-1",
+              d: "2",
+              abilities: ["Anti-Infantry 3+", "Extra Attacks"]
+            }
+          ]
+        },
+        {
+          id: "seeker-tongues",
+          name: "Seeker tongues",
+          type: "melee",
+          profiles: [
+            {
+              name: "Seeker tongues",
+              range: "Melee",
+              a: "4",
+              skill: "4+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Extra Attacks", "Lethal Hits"]
+            }
+          ]
+        },
+        {
+          id: "slashing-claws-hellflayers",
+          name: "Slashing claws",
+          type: "melee",
+          profiles: [
+            { name: "Slashing claws", range: "Melee", a: "8", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Devastating Wounds"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "cutting-down-the-foe-chaos-daemons",
+          name: "Cutting Down the Foe",
+          label: "Cutting Down the Foe",
+          kind: "unit",
+          wargear: null,
+          phases: ["charge", "fight"],
+          text: "While making melee attacks, if this unit charged this turn:\n  - Improve this unit's Strength characteristic by 1.\n  - Improve this unit's Damage characteristic by 1.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Hellflayer",
+          min: 1,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "lashes-of-torment": "Lashes of torment",
+        "seeker-tongues": "Seeker tongues",
+        "slashing-claws-hellflayers": "Slashing claws"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Hellflayer",
+            label: "Hellflayer",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["lashes-of-torment", 1], ["seeker-tongues", 1], ["slashing-claws-hellflayers", 1]]] }
+            ],
+            alternate: [],
+            template: [["lashes-of-torment", 1], ["seeker-tongues", 1], ["slashing-claws-hellflayers", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        { models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] },
+        {
+          models: 2,
+          splits: [{ rows: [2], loadout: { rows: [[{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]], unit: [] } }]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "horticulous-slimux",
+      name: "Horticulous Slimux",
+      aliases: [],
+      bsdata: ["7151-238f-a6eb-2f94"],
+      itemRefs: { "a747-d5bd-cec3-7d3c": "acidic-maw", "8b15-f5-5111-f890": "lopping-shears" },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Character", "Epic Hero", "Chaos", "Daemon", "Nurgle", "Horticulous Slimux"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Mounted", "Character", "Epic Hero", "Chaos", "Daemon", "Nurgle", "Horticulous Slimux", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 120, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "beast-handler-chaos-daemons",
+        "leader",
+        "seed-the-garden-of-nurgle-chaos-daemons",
+        "deep-strike",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "Horticulous Slimux", stats: { M: "6\"", T: "10", SV: "3+", W: "10", LD: "7+", OC: "2", INV: "4+" }, notes: "" }],
+      base: "105 x 70mm",
+      weapons: [
+        {
+          id: "acidic-maw",
+          name: "Acidic maw",
+          type: "melee",
+          profiles: [
+            {
+              name: "Acidic maw",
+              range: "Melee",
+              a: "2",
+              skill: "4+",
+              s: "7",
+              ap: "-4",
+              d: "3",
+              abilities: ["Devastating Wounds", "Extra Attacks"]
+            }
+          ]
+        },
+        {
+          id: "lopping-shears",
+          name: "Lopping shears",
+          type: "melee",
+          profiles: [{ name: "Lopping shears", range: "Melee", a: "4", skill: "3+", s: "6", ap: "-2", d: "3", abilities: ["Lethal Hits"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "beast-handler-chaos-daemons",
+          name: "Beast Handler",
+          label: "Beast Handler",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "charge", "fight"],
+          text: "While this model is leading a unit, you can re-roll the Charge roll.\nOnce per battle per unit:\n  - This unit is eligible to be targeted with the Heroic Intervention Stratagem even if it has already been targeted with that Stratagem this phase.\n  - Reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.\n  - This unit's Heroic Intervention ability has no limit on its number of uses, and this use does not count toward that ability's limit for other units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "seed-the-garden-of-nurgle-chaos-daemons",
+          name: "Seed the Garden of Nurgle",
+          label: "Seed the Garden of Nurgle",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement"],
+          text: "At the end of the turn during your Movement phase, while this unit is within a terrain area, for the rest of the battle, a terrain area is designated as Shadow of Chaos.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Horticulous Slimux",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "acidic-maw": "Acidic maw", "lopping-shears": "Lopping shears" },
+      loadout: {
+        rows: [
+          {
+            name: "Horticulous Slimux",
+            label: "Horticulous Slimux",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["acidic-maw", 1], ["lopping-shears", 1]]] }],
+            alternate: [],
+            template: [["acidic-maw", 1], ["lopping-shears", 1]],
+            bare: 0,
+            caps: [["acidic-maw", 1], ["lopping-shears", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["beasts-of-nurgle"], groups: [] }
+    },
+    {
+      id: "infernal-enrapturess",
+      name: "Infernal Enrapturess",
+      aliases: [],
+      bsdata: ["2cc5-ef65-c4b9-28c6"],
+      itemRefs: { "6da0-93f1-60e2-e265": "heartstring-lyre", "e89f-fad7-b3b3-9200": "ravaging-claws-infernal-enrapturess" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Chaos", "Daemon", "Slaanesh", "Infernal Enrapturess"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Infantry", "Character", "Chaos", "Daemon", "Slaanesh", "Infernal Enrapturess", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [["Shadow Legion", "shadow-legion"]],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 60, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "discordant-disruption-chaos-daemons",
+        "harmonic-alignment-chaos-daemons",
+        "leader",
+        "deep-strike",
+        "fights-first",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "Infernal Enrapturess", stats: { M: "9\"", T: "3", SV: "7+", W: "3", LD: "7+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "60 x 35.5mm",
+      weapons: [
+        {
+          id: "heartstring-lyre",
+          name: "Heartstring lyre",
+          type: "ranged",
+          profiles: [
+            { name: "Euphonic blast", range: "24\"", a: "1", skill: "3+", s: "12", ap: "-3", d: "D6+1", abilities: ["Assault"] },
+            { name: "Cacophonous melody", range: "18\"", a: "6", skill: "3+", s: "6", ap: "0", d: "1", abilities: ["Assault"] }
+          ]
+        },
+        {
+          id: "ravaging-claws-infernal-enrapturess",
+          name: "Ravaging claws",
+          type: "melee",
+          profiles: [
+            { name: "Ravaging claws", range: "Melee", a: "5", skill: "2+", s: "4", ap: "-1", d: "1", abilities: ["Devastating Wounds"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "discordant-disruption-chaos-daemons",
+          name: "Discordant Disruption (Aura)",
+          label: "Discordant Disruption (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While an enemy PSYKER unit is within 12\" of this model, weapons with [PSYCHIC] equipped by that unit gain [HAZARDOUS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "harmonic-alignment-chaos-daemons",
+          name: "Harmonic Alignment",
+          label: "Harmonic Alignment",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "While this model is leading a unit, during your Command phase, you can return D3 destroyed Bodyguard models to this unit, each with its full wounds remaining.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "fights-first",
+          name: "Fights First",
+          label: "Fights First",
+          kind: "core",
+          wargear: null,
+          phases: ["fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Infernal Enrapturess",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "heartstring-lyre": "Heartstring lyre", "ravaging-claws-infernal-enrapturess": "Ravaging claws" },
+      loadout: {
+        rows: [
+          {
+            name: "Infernal Enrapturess",
+            label: "Infernal Enrapturess",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["heartstring-lyre", 1], ["ravaging-claws-infernal-enrapturess", 1]]] }],
+            alternate: [],
+            template: [["heartstring-lyre", 1], ["ravaging-claws-infernal-enrapturess", 1]],
+            bare: 0,
+            caps: [["heartstring-lyre", 1], ["ravaging-claws-infernal-enrapturess", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["daemonettes"], groups: [] }
+    },
+    {
+      id: "kairos-fateweaver",
+      name: "Kairos Fateweaver",
+      aliases: [],
+      bsdata: ["6df5-f246-6bd-55b8"],
+      itemRefs: { "6d7d-2763-378d-54de": "infernal-gateway", "ce51-41ab-fe5d-2402": "staff-of-tomorrow" },
+      role: "epic-hero",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Character", "Epic Hero", "Fly", "Psyker", "Chaos", "Daemon", "Tzeentch", "Kairos Fateweaver"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: [
+        "Monster",
+        "Character",
+        "Epic Hero",
+        "Fly",
+        "Psyker",
+        "Chaos",
+        "Daemon",
+        "Tzeentch",
+        "Kairos Fateweaver",
+        "Legiones Daemonica",
+        "Daemons"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 305, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "one-head-looks-back-chaos-daemons",
+        "one-head-looks-forward-chaos-daemons",
+        "deep-strike",
+        "deadly-demise",
+        "greater-daemon-of-tzeentch-chaos-daemons",
+        "damaged",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "Kairos Fateweaver", stats: { M: "12\"", T: "10", SV: "6+", W: "20", LD: "6+", OC: "5", INV: "4+" }, notes: "" }],
+      base: "100mm",
+      weapons: [
+        {
+          id: "infernal-gateway",
+          name: "Infernal Gateway",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Focused witchfire",
+              range: "24\"",
+              a: "D3+6",
+              skill: "2+",
+              s: "9",
+              ap: "-2",
+              d: "3",
+              abilities: ["Blast", "Hazardous", "Indirect Fire", "Psychic"]
+            },
+            {
+              name: "Witchfire",
+              range: "24\"",
+              a: "D6+3",
+              skill: "2+",
+              s: "9",
+              ap: "-2",
+              d: "D3",
+              abilities: ["Blast", "Indirect Fire", "Psychic"]
+            }
+          ]
+        },
+        {
+          id: "staff-of-tomorrow",
+          name: "Staff of Tomorrow",
+          type: "melee",
+          profiles: [{ name: "Staff of Tomorrow", range: "Melee", a: "5", skill: "3+", s: "8", ap: "-2", d: "2D3", abilities: ["Psychic"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "one-head-looks-back-chaos-daemons",
+          name: "One Head Looks Back (Aura)",
+          label: "One Head Looks Back (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "When an enemy unit within 12\" of this model is targeted with a Stratagem, you can use this ability, once per turn per model, increase the CP cost of that use of the Stratagem by 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "one-head-looks-forward-chaos-daemons",
+          name: "One Head Looks Forward",
+          label: "One Head Looks Forward",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "At the end of your Command phase, while this model is on the battlefield:\n  - This model must take a Leadership test.\n  - If the triggering leadership roll succeeded, you gain 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "greater-daemon-of-tzeentch-chaos-daemons",
+          name: "Greater Daemon of Tzeentch (Aura)",
+          label: "Greater Daemon of Tzeentch (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "While a friendly LEGIONES DAEMONICA TZEENTCH unit is within 6\" of this model, that unit counts as being within The Shadow of Chaos.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-7 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Kairos Fateweaver",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "infernal-gateway": "Infernal Gateway", "staff-of-tomorrow": "Staff of Tomorrow" },
+      loadout: {
+        rows: [
+          {
+            name: "Kairos Fateweaver",
+            label: "Kairos Fateweaver",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["infernal-gateway", 1], ["staff-of-tomorrow", 1]]] }],
+            alternate: [],
+            template: [["infernal-gateway", 1], ["staff-of-tomorrow", 1]],
+            bare: 0,
+            caps: [["infernal-gateway", 1], ["staff-of-tomorrow", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "karanak",
+      name: "Karanak",
+      aliases: [],
+      bsdata: ["8436-cec1-e65a-d1a7"],
+      itemRefs: { "0cb2-1f91-0fc0-c69e": "scalding-roar", "65ef-e78a-ac45-b60a": "soul-rending-fangs" },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Beast", "Character", "Epic Hero", "Chaos", "Daemon", "Khorne", "Karanak"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Beast", "Character", "Epic Hero", "Chaos", "Daemon", "Khorne", "Karanak", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 70, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "brass-collar-of-bloody-vengeance-chaos-daemons",
+        "leader",
+        "pack-leader-chaos-daemons",
+        "prey-of-the-blood-god-chaos-daemons",
+        "deep-strike",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "Karanak", stats: { M: "12\"", T: "4", SV: "7+", W: "5", LD: "7+", OC: "3", INV: "4+" }, notes: "" }],
+      base: "75 x 42mm",
+      weapons: [
+        {
+          id: "scalding-roar",
+          name: "Scalding roar",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Scalding roar",
+              range: "12\"",
+              a: "D6+3",
+              skill: "N/A",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "soul-rending-fangs",
+          name: "Soul-rending fangs",
+          type: "melee",
+          profiles: [
+            {
+              name: "Soul-rending fangs",
+              range: "Melee",
+              a: "6",
+              skill: "2+",
+              s: "6",
+              ap: "-2",
+              d: "2",
+              abilities: ["Anti-Character 3+", "Precision"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "brass-collar-of-bloody-vengeance-chaos-daemons",
+          name: "Brass Collar of Bloody Vengeance",
+          label: "Brass Collar of Bloody Vengeance",
+          kind: "unit",
+          wargear: "brass-collar-of-bloody-vengeance",
+          phases: [],
+          text: "This model has Feel No Pain 3+ against Psychic Attacks and mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "pack-leader-chaos-daemons",
+          name: "Pack Leader",
+          label: "Pack Leader",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "charge"],
+          text: "While this model is leading a unit, you can use this ability:\n  Choose one of the following:\n    - You can re-roll the Charge roll.\n    - You can re-roll the Advance roll.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "prey-of-the-blood-god-chaos-daemons",
+          name: "Prey of the Blood God",
+          label: "Prey of the Blood God",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "fight"],
+          text: "At the start of the first battle round:\n  - Select one enemy unit (referred to below as the prey selection) (your Prey target). When your Prey target is destroyed, you must select one enemy unit (referred to below as the prey selection) to replace it. Only one such designation can be active for this unit. For the rest of the battle, each time a model in this unit makes an attack against it, while making melee attacks, while this unit is a prey, you can re-roll Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Karanak",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "scalding-roar": "Scalding roar",
+        "soul-rending-fangs": "Soul-rending fangs",
+        "brass-collar-of-bloody-vengeance": "Brass Collar of Bloody Vengeance"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Karanak",
+            label: "Karanak",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["brass-collar-of-bloody-vengeance", 1], ["scalding-roar", 1], ["soul-rending-fangs", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [],
+            bare: 0,
+            caps: [["brass-collar-of-bloody-vengeance", 1], ["scalding-roar", 1], ["soul-rending-fangs", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["flesh-hounds"], groups: [] }
+    },
+    {
+      id: "keeper-of-secrets",
+      name: "Keeper of Secrets",
+      aliases: [],
+      bsdata: ["a903-dd97-339d-6899"],
+      itemRefs: {
+        "b8d9-92ad-63b2-bc74": "living-whip",
+        "7c05-e818-3a21-f029": "phantasmagoria",
+        "1df1-a091-c2f2-eafc": "ritual-knife",
+        "60fe-c677-379b-8b49": "snapping-claws",
+        "7042-de94-8978-d9f9": "snapping-claws",
+        "333c-78e7-ed7c-4553": "witstealer-sword"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Character", "Psyker", "Chaos", "Daemon", "Slaanesh", "Keeper of Secrets"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Monster", "Character", "Psyker", "Chaos", "Daemon", "Slaanesh", "Keeper of Secrets", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [["Shadow Legion", "shadow-legion"]],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 265, 1, 2], [1, null, 280, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "daemon-lord-of-slaanesh-chaos-daemons",
+        "greater-daemon-of-slaanesh-chaos-daemons",
+        "mesmerising-form-chaos-daemons",
+        "shining-aegis-chaos-daemons",
+        "deep-strike",
+        "deadly-demise",
+        "damaged",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "Keeper of Secrets", stats: { M: "14\"", T: "10", SV: "5+", W: "18", LD: "6+", OC: "5", INV: "4+" }, notes: "" }],
+      base: "100mm",
+      weapons: [
+        {
+          id: "living-whip",
+          name: "Living whip",
+          type: "ranged",
+          profiles: [{ name: "Living whip", range: "12\"", a: "6", skill: "2+", s: "6", ap: "-1", d: "2", abilities: ["Assault"] }]
+        },
+        {
+          id: "phantasmagoria",
+          name: "Phantasmagoria",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Witchfire",
+              range: "18\"",
+              a: "6",
+              skill: "2+",
+              s: "6",
+              ap: "-2",
+              d: "1",
+              abilities: ["Devastating Wounds", "Psychic"]
+            },
+            {
+              name: "Focused witchfire",
+              range: "18\"",
+              a: "9",
+              skill: "2+",
+              s: "6",
+              ap: "-2",
+              d: "1",
+              abilities: ["Devastating Wounds", "Hazardous", "Psychic"]
+            }
+          ]
+        },
+        {
+          id: "ritual-knife",
+          name: "Ritual knife",
+          type: "melee",
+          profiles: [{ name: "Ritual knife", range: "Melee", a: "3", skill: "2+", s: "6", ap: "-2", d: "2", abilities: ["Extra Attacks"] }]
+        },
+        {
+          id: "snapping-claws",
+          name: "Snapping claws",
+          type: "melee",
+          profiles: [
+            {
+              name: "Snapping claws",
+              range: "Melee",
+              a: "4",
+              skill: "2+",
+              s: "6",
+              ap: "-2",
+              d: "3",
+              abilities: ["Devastating Wounds", "Extra Attacks"]
+            }
+          ]
+        },
+        {
+          id: "witstealer-sword",
+          name: "Witstealer sword",
+          type: "melee",
+          profiles: [{ name: "Witstealer sword", range: "Melee", a: "6", skill: "2+", s: "8", ap: "-2", d: "3", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "daemon-lord-of-slaanesh-chaos-daemons",
+          name: "Daemon Lord of Slaanesh (Aura)",
+          label: "Daemon Lord of Slaanesh (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "While a friendly LEGIONES DAEMONICA SLAANESH unit is within 6\" of this model, improve the Armour Penetration characteristic of melee weapons equipped by that unit by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "greater-daemon-of-slaanesh-chaos-daemons",
+          name: "Greater Daemon of Slaanesh (Aura)",
+          label: "Greater Daemon of Slaanesh (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "While a friendly LEGIONES DAEMONICA SLAANESH unit is within 6\" of this model, that unit counts as being within The Shadow of Chaos.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "mesmerising-form-chaos-daemons",
+          name: "Mesmerising Form",
+          label: "Mesmerising Form",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Subtract 1 from the attacking unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "shining-aegis-chaos-daemons",
+          name: "Shining Aegis",
+          label: "Shining Aegis",
+          kind: "unit",
+          wargear: "shining-aegis",
+          phases: [],
+          text: "Set this model's Save characteristic to 3+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-6 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Keeper of Secrets",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "living-whip": "Living whip",
+        phantasmagoria: "Phantasmagoria",
+        "ritual-knife": "Ritual knife",
+        "snapping-claws": "Snapping claws",
+        "witstealer-sword": "Witstealer sword",
+        "shining-aegis": "Shining aegis"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Keeper of Secrets",
+            label: "Keeper of Secrets",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["living-whip", 1]], [["ritual-knife", 1]], [["shining-aegis", 1]]] },
+              { picks: 1, repeats: false, choices: [[["phantasmagoria", 1], ["snapping-claws", 1], ["witstealer-sword", 1]]] }
+            ],
+            alternate: [],
+            template: [["phantasmagoria", 1], ["snapping-claws", 1], ["witstealer-sword", 1]],
+            bare: 0,
+            caps: [
+              ["living-whip", 1],
+              ["phantasmagoria", 1],
+              ["ritual-knife", 1],
+              ["shining-aegis", 1],
+              ["snapping-claws", 1],
+              ["witstealer-sword", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "lord-of-change",
+      name: "Lord of Change",
+      aliases: [],
+      bsdata: ["3600-9f92-933-bf54"],
+      itemRefs: {
+        "f552-1495-3154-1e61": "baleful-sword",
+        "8440-a7a8-b859-2ac3": "bolt-of-change",
+        "2b05-a636-23ce-28e": "rod-of-sorcery",
+        "dc95-31f-eded-9d6b": "staff-of-tzeentch"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Character", "Fly", "Psyker", "Chaos", "Daemon", "Tzeentch", "Lord of Change"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Monster", "Character", "Fly", "Psyker", "Chaos", "Daemon", "Tzeentch", "Lord of Change", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [["Shadow Legion", "shadow-legion"]],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 320, 1, 2], [1, null, 340, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "daemon-lord-of-tzeentch-chaos-daemons",
+        "greater-daemon-of-tzeentch-chaos-daemons",
+        "master-of-magicks-chaos-daemons",
+        "deep-strike",
+        "deadly-demise",
+        "damaged",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "Lord of Change", stats: { M: "12\"", T: "10", SV: "6+", W: "18", LD: "6+", OC: "5", INV: "4+" }, notes: "" }],
+      base: "100mm",
+      weapons: [
+        {
+          id: "baleful-sword",
+          name: "Baleful sword",
+          type: "melee",
+          profiles: [{ name: "Baleful sword", range: "Melee", a: "3", skill: "3+", s: "7", ap: "-2", d: "3", abilities: ["Extra Attacks"] }]
+        },
+        {
+          id: "bolt-of-change",
+          name: "Bolt of Change",
+          type: "ranged",
+          profiles: [
+            { name: "Witchfire", range: "18\"", a: "9", skill: "2+", s: "9", ap: "-1", d: "1", abilities: ["Psychic"] },
+            { name: "Focused witchfire", range: "18\"", a: "9", skill: "2+", s: "9", ap: "-2", d: "3", abilities: ["Hazardous", "Psychic"] }
+          ]
+        },
+        {
+          id: "rod-of-sorcery",
+          name: "Rod of sorcery",
+          type: "ranged",
+          profiles: [{ name: "Rod of sorcery", range: "18\"", a: "6", skill: "2+", s: "8", ap: "-1", d: "2", abilities: ["Psychic"] }]
+        },
+        {
+          id: "staff-of-tzeentch",
+          name: "Staff of Tzeentch",
+          type: "melee",
+          profiles: [{ name: "Staff of Tzeentch", range: "Melee", a: "5", skill: "3+", s: "6", ap: "-1", d: "3", abilities: ["Psychic"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "daemon-lord-of-tzeentch-chaos-daemons",
+          name: "Daemon Lord of Tzeentch (Aura)",
+          label: "Daemon Lord of Tzeentch (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While making ranged attacks, while a friendly LEGIONES DAEMONICA TZEENTCH unit is within 6\" of this model, add 1 to that unit's Strength characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "greater-daemon-of-tzeentch-chaos-daemons",
+          name: "Greater Daemon of Tzeentch (Aura)",
+          label: "Greater Daemon of Tzeentch (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "While a friendly LEGIONES DAEMONICA TZEENTCH unit is within 6\" of this model, that unit counts as being within The Shadow of Chaos.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "master-of-magicks-chaos-daemons",
+          name: "Master of Magicks (Psychic)",
+          label: "Master of Magicks (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "During your Shooting phase, until the end of the phase:\n  Choose one of the following:\n    - Ranged Bolt of Change weapons equipped by this model gain [IGNORES COVER].\n    - Ranged Bolt of Change weapons equipped by this model gain [LETHAL HITS].\n    - Ranged Bolt of Change weapons equipped by this model gain [SUSTAINED HITS D3].",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-7 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Lord of Change",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "baleful-sword": "Baleful sword",
+        "bolt-of-change": "Bolt of Change",
+        "rod-of-sorcery": "Rod of sorcery",
+        "staff-of-tzeentch": "Staff of Tzeentch"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Lord of Change",
+            label: "Lord of Change",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["baleful-sword", 1]], [["rod-of-sorcery", 1]]] },
+              { picks: 1, repeats: false, choices: [[["bolt-of-change", 1], ["staff-of-tzeentch", 1]]] }
+            ],
+            alternate: [],
+            template: [["bolt-of-change", 1], ["staff-of-tzeentch", 1]],
+            bare: 0,
+            caps: [["baleful-sword", 1], ["bolt-of-change", 1], ["rod-of-sorcery", 1], ["staff-of-tzeentch", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "nurglings",
+      name: "Nurglings",
+      aliases: [],
+      bsdata: ["e403-3a9-279e-41b7"],
+      itemRefs: { "2aea-961-8345-fce5": "diseased-claws-and-teeth" },
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Swarm", "Battleline", "Chaos", "Daemon", "Nurgle", "Nurglings"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Swarm", "Battleline", "Chaos", "Daemon", "Nurgle", "Nurglings", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 45, null, null], [4, 6, 90, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["infiltrators", "mischief-makers-chaos-daemons", "deep-strike", "the-shadow-of-chaos-chaos-daemons"],
+      profiles: [{ name: "Nurglings", stats: { M: "5\"", T: "3", SV: "7+", W: "4", LD: "8+", OC: "0", INV: "5+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "diseased-claws-and-teeth",
+          name: "Diseased claws and teeth",
+          type: "melee",
+          profiles: [
+            { name: "Diseased claws and teeth", range: "Melee", a: "4", skill: "5+", s: "2", ap: "0", d: "1", abilities: ["Lethal Hits"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "infiltrators",
+          name: "Infiltrators",
+          label: "Infiltrators",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "mischief-makers-chaos-daemons",
+          name: "Mischief Makers",
+          label: "Mischief Makers",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "When an enemy unit (excluding TITANIC units) is selected to fight, while the triggering unit is within Engagement Range of a friendly unit with the Mischief Makers ability, while making melee attacks, until the end of the phase, subtract 1 from the triggering unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Nurgling Swarm",
+          min: 3,
+          max: 6,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "diseased-claws-and-teeth": "Diseased claws and teeth" },
+      loadout: {
+        rows: [
+          {
+            name: "Nurgling Swarm",
+            label: "Nurgling Swarm",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["diseased-claws-and-teeth", 1]]] }],
+            alternate: [],
+            template: [["diseased-claws-and-teeth", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [4],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [6],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "pink-horrors",
+      name: "Pink Horrors",
+      aliases: [],
+      bsdata: ["e7b8-aa40-6da7-778e"],
+      itemRefs: { "b99-af3a-9728-26ad": "coruscating-pink-flames", "5afb-65ea-e6fc-f8e8": "pink-claws" },
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Battleline", "Chaos", "Daemon", "Tzeentch", "Horrors", "Pink", "Brimstone", "Blue", "Pink Horrors"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: [
+        "Infantry",
+        "Battleline",
+        "Chaos",
+        "Daemon",
+        "Tzeentch",
+        "Horrors",
+        "Pink",
+        "Brimstone",
+        "Blue",
+        "Pink Horrors",
+        "Legiones Daemonica",
+        "Daemons"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[10, null, 150, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "horrors-are-pink-horrors-are-blue-where-once-there-was-one-now-there-are-two-chaos-daemons",
+        "split-pink-horrors-chaos-daemons",
+        "deep-strike",
+        "daemonic-icon-chaos-daemons",
+        "instrument-of-chaos-chaos-daemons",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [
+        { name: "Pink Horror", stats: { M: "6\"", T: "3", SV: "7+", W: "1", LD: "7+", OC: "2", INV: "4+" }, notes: "" },
+        { name: "Brimstone Horror", stats: { M: "6\"", T: "3", SV: "7+", W: "1", LD: "8+", OC: "1", INV: "4+" }, notes: "" }
+      ],
+      base: "32mm",
+      weapons: [
+        {
+          id: "coruscating-pink-flames",
+          name: "Coruscating Pink Flames",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Coruscating Pink Flames",
+              range: "18\"",
+              a: "2",
+              skill: "3+",
+              s: "4",
+              ap: "-1",
+              d: "1",
+              abilities: ["Pistol", "Psychic"]
+            }
+          ]
+        },
+        {
+          id: "pink-claws",
+          name: "Pink claws",
+          type: "melee",
+          profiles: [{ name: "Pink claws", range: "Melee", a: "1", skill: "4+", s: "3", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "horrors-are-pink-horrors-are-blue-where-once-there-was-one-now-there-are-two-chaos-daemons",
+          name: "HORRORS ARE PINK. HORRORS ARE BLUE. WHERE ONCE THERE WAS ONE, NOW THERE ARE TWO.",
+          label: "HORRORS ARE PINK. HORRORS ARE BLUE. WHERE ONCE THERE WAS ONE, NOW THERE ARE TWO.",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "If this unit contains at most 0 PINK models, this unit uses the Blue Horrors datasheet from now on, keeping its lost wounds and its position.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "split-pink-horrors-chaos-daemons",
+          name: "Split",
+          label: "Split",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When a friendly model with the BLUE or PINK keyword in this unit is destroyed, after the attacking unit has resolved its attacks, while this unit is on the battlefield:\n  - Roll one D6: on a 4+, if that model has the PINK keyword, add 2 Blue Horror models to this unit; if that model has the BLUE keyword, add 1 Brimstone Horror model to this unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "daemonic-icon-chaos-daemons",
+          name: "Daemonic Icon",
+          label: "Daemonic Icon",
+          kind: "unit",
+          wargear: "daemonic-icon",
+          phases: ["command"],
+          text: "Set this unit's Leadership characteristic to 6+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "instrument-of-chaos-chaos-daemons",
+          name: "Instrument of Chaos",
+          label: "Instrument of Chaos",
+          kind: "unit",
+          wargear: "instrument-of-chaos",
+          phases: ["charge"],
+          text: "Add 1 to this unit's Charge rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Pink Horror",
+          min: 10,
+          max: 10,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "coruscating-pink-flames": "Coruscating Pink Flames",
+        "pink-claws": "Pink claws",
+        "daemonic-icon": "Daemonic Icon",
+        "instrument-of-chaos": "Instrument of Chaos"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Pink Horror",
+            label: "Pink Horror",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["daemonic-icon", 1]], [["instrument-of-chaos", 1]]] },
+              { picks: 1, repeats: false, choices: [[["coruscating-pink-flames", 1], ["pink-claws", 1]]] }
+            ],
+            alternate: [],
+            template: [["coruscating-pink-flames", 1], ["pink-claws", 1]],
+            bare: 0,
+            caps: [["daemonic-icon", 1], ["instrument-of-chaos", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: "Pink Horror", points: [[0, 1, null]], choices: [[["daemonic-icon", 1]]] },
+          { row: "Pink Horror", points: [[0, 1, null]], choices: [[["instrument-of-chaos", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [10],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "plague-drones",
+      name: "Plague Drones",
+      aliases: [],
+      bsdata: ["d620-146a-41cd-f28f"],
+      itemRefs: {
+        "2d7d-44fb-2655-6d2a": "deaths-heads",
+        "3156-db9a-a252-c3ad": "deaths-heads",
+        "079d-855c-775a-6c0f": "foul-mouthparts",
+        "9699-ae25-a6ab-e82d": "foul-mouthparts",
+        "2227-4cd9-af64-0935": "plaguesword",
+        "aff5-8490-1671-1e91": "plaguesword",
+        "b217-c5b1-1bce-54c5": "plaguesword",
+        "d6dd-4957-a9bb-e7c2": "plaguesword"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Fly", "Chaos", "Daemon", "Nurgle", "Plague Drones"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Mounted", "Fly", "Chaos", "Daemon", "Nurgle", "Plague Drones", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 110, null, null], [4, 6, 220, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deaths-heads-chaos-daemons",
+        "deep-strike",
+        "daemonic-icon-chaos-daemons",
+        "instrument-of-chaos-chaos-daemons",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "Plague Drone", stats: { M: "10\"", T: "8", SV: "6+", W: "5", LD: "7+", OC: "2", INV: "5+" }, notes: "" }],
+      base: "Flying base (large)",
+      weapons: [
+        {
+          id: "deaths-heads",
+          name: "Death\u2019s heads",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Death\u2019s heads",
+              range: "12\"",
+              a: "D3",
+              skill: "4+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Blast", "Lethal Hits"]
+            }
+          ]
+        },
+        {
+          id: "foul-mouthparts",
+          name: "Foul mouthparts",
+          type: "melee",
+          profiles: [
+            {
+              name: "Foul mouthparts",
+              range: "Melee",
+              a: "2",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "2",
+              abilities: ["Extra Attacks", "Lethal Hits"]
+            }
+          ]
+        },
+        {
+          id: "plaguesword",
+          name: "Plaguesword",
+          type: "melee",
+          profiles: [{ name: "Plaguesword", range: "Melee", a: "2", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Lethal Hits"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "deaths-heads-chaos-daemons",
+          name: "Death\u2019s Heads",
+          label: "Death\u2019s Heads",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the end of the turn:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence (your Deaths Heads Target). Until the end of the turn, each time a friendly unit makes an attack against it, you can re-roll Wound rolls for attacks made by friendly LEGIONES DAEMONICA NURGLE units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "daemonic-icon-chaos-daemons",
+          name: "Daemonic Icon",
+          label: "Daemonic Icon",
+          kind: "unit",
+          wargear: "daemonic-icon",
+          phases: ["command"],
+          text: "Set this unit's Leadership characteristic to 6+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "instrument-of-chaos-chaos-daemons",
+          name: "Instrument of Chaos",
+          label: "Instrument of Chaos",
+          kind: "unit",
+          wargear: "instrument-of-chaos",
+          phases: ["charge"],
+          text: "Add 1 to this unit's Charge rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Plaguebringer",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Plague Drone",
+          min: 2,
+          max: 5,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "deaths-heads": "Death\u2019s heads",
+        "foul-mouthparts": "Foul mouthparts",
+        plaguesword: "Plaguesword",
+        "daemonic-icon": "Daemonic Icon",
+        "instrument-of-chaos": "Instrument of Chaos"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Plaguebringer",
+            label: "Plaguebringer",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["deaths-heads", 1], ["foul-mouthparts", 1], ["plaguesword", 1]]] }],
+            alternate: [],
+            template: [["deaths-heads", 1], ["foul-mouthparts", 1], ["plaguesword", 1]],
+            bare: 0,
+            caps: [["deaths-heads", 1], ["foul-mouthparts", 1], ["plaguesword", 1]],
+            individual: false
+          },
+          {
+            name: "Plague Drone",
+            label: "Plague Drone",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["daemonic-icon", 1]], [["instrument-of-chaos", 1]]] },
+              { picks: 1, repeats: false, choices: [[["deaths-heads", 1], ["foul-mouthparts", 1], ["plaguesword", 1]]] }
+            ],
+            alternate: [],
+            template: [["deaths-heads", 1], ["foul-mouthparts", 1], ["plaguesword", 1]],
+            bare: 0,
+            caps: [["daemonic-icon", 1], ["instrument-of-chaos", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: "Plague Drone", points: [[0, 1, null]], choices: [[["daemonic-icon", 1]]] },
+          { row: "Plague Drone", points: [[0, 1, null]], choices: [[["instrument-of-chaos", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [1, 2],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0], [0]] }, { mode: "regular", picks: [[0], [0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [1, 3],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0], [0]] }, { mode: "regular", picks: [[0], [0]] }, { mode: "regular", picks: [[0], [0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "plaguebearers",
+      name: "Plaguebearers",
+      aliases: [],
+      bsdata: ["d1eb-b092-d944-e729"],
+      itemRefs: {
+        "2227-4cd9-af64-0935": "plaguesword",
+        "aff5-8490-1671-1e91": "plaguesword",
+        "b217-c5b1-1bce-54c5": "plaguesword",
+        "d6dd-4957-a9bb-e7c2": "plaguesword"
+      },
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Battleline", "Chaos", "Daemon", "Nurgle", "Plaguebearers"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Infantry", "Battleline", "Chaos", "Daemon", "Nurgle", "Plaguebearers", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[10, null, 115, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "infected-outbreak-chaos-daemons",
+        "deep-strike",
+        "daemonic-icon-chaos-daemons",
+        "instrument-of-chaos-chaos-daemons",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "Plaguebearer", stats: { M: "5\"", T: "5", SV: "7+", W: "2", LD: "7+", OC: "2", INV: "5+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "plaguesword",
+          name: "Plaguesword",
+          type: "melee",
+          profiles: [{ name: "Plaguesword", range: "Melee", a: "2", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Lethal Hits"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "infected-outbreak-chaos-daemons",
+          name: "Infected Outbreak",
+          label: "Infected Outbreak",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "At the end of your Command phase, while this unit is within range of an objective marker you control, objective markers this unit controls remain under your control until your opponent's Level of Control over them is greater than yours at the end of a phase.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "daemonic-icon-chaos-daemons",
+          name: "Daemonic Icon",
+          label: "Daemonic Icon",
+          kind: "unit",
+          wargear: "daemonic-icon",
+          phases: ["command"],
+          text: "Set this unit's Leadership characteristic to 6+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "instrument-of-chaos-chaos-daemons",
+          name: "Instrument of Chaos",
+          label: "Instrument of Chaos",
+          kind: "unit",
+          wargear: "instrument-of-chaos",
+          phases: ["charge"],
+          text: "Add 1 to this unit's Charge rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Plagueridden",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Plaguebearer",
+          min: 9,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { plaguesword: "Plaguesword", "daemonic-icon": "Daemonic Icon", "instrument-of-chaos": "Instrument of Chaos" },
+      loadout: {
+        rows: [
+          {
+            name: "Plagueridden",
+            label: "Plagueridden",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["plaguesword", 1]]] }],
+            alternate: [],
+            template: [["plaguesword", 1]],
+            bare: 0,
+            caps: [["plaguesword", 1]],
+            individual: false
+          },
+          {
+            name: "Plaguebearer",
+            label: "Plaguebearer",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["daemonic-icon", 1]], [["instrument-of-chaos", 1]]] },
+              { picks: 1, repeats: false, choices: [[["plaguesword", 1]]] }
+            ],
+            alternate: [],
+            template: [["plaguesword", 1]],
+            bare: 0,
+            caps: [["daemonic-icon", 1], ["instrument-of-chaos", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: "Plaguebearer", points: [[0, 1, null]], choices: [[["daemonic-icon", 1]]] },
+          { row: "Plaguebearer", points: [[0, 1, null]], choices: [[["instrument-of-chaos", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "poxbringer",
+      name: "Poxbringer",
+      aliases: [],
+      bsdata: ["7b06-189d-b11e-c189"],
+      itemRefs: { "2220-e447-4060-99d": "foul-balesword" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Psyker", "Chaos", "Daemon", "Nurgle", "Poxbringer"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Infantry", "Character", "Psyker", "Chaos", "Daemon", "Nurgle", "Poxbringer", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [["Shadow Legion", "shadow-legion"]],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 60, 1, 2], [1, null, 70, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["feculent-despair-chaos-daemons", "feel-no-pain", "leader", "poxbringer-chaos-daemons", "deep-strike"],
+      profiles: [{ name: "Poxbringer", stats: { M: "5\"", T: "5", SV: "7+", W: "5", LD: "7+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "foul-balesword",
+          name: "Foul balesword",
+          type: "melee",
+          profiles: [{ name: "Foul balesword", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-2", d: "2", abilities: ["Lethal Hits"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "feculent-despair-chaos-daemons",
+          name: "Feculent Despair (Aura, Psychic)",
+          label: "Feculent Despair (Aura, Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "When this unit takes a Battle-shock test, while an enemy unit is within 6\" of this model, subtract 1 from that unit's Battle-shock rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 5+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "poxbringer-chaos-daemons",
+          name: "Poxbringer",
+          label: "Poxbringer",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While this model is leading a unit, this unit scores Critical Hits on Hit rolls of 5+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Poxbringer",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "foul-balesword": "Foul balesword" },
+      loadout: {
+        rows: [
+          {
+            name: "Poxbringer",
+            label: "Poxbringer",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["foul-balesword", 1]]] }],
+            alternate: [],
+            template: [["foul-balesword", 1]],
+            bare: 0,
+            caps: [["foul-balesword", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["plaguebearers"], groups: [] }
+    },
+    {
+      id: "rendmaster-on-blood-throne",
+      name: "Rendmaster on Blood Throne",
+      aliases: [],
+      bsdata: ["d1cc-e17a-f1a1-4349"],
+      itemRefs: {
+        "7f70-709e-68c5-64be": "attendants-hellblades",
+        "be24-e201-ab94-952a": "attendants-hellblades",
+        "2eac-78bf-beb7-bfea": "blade-of-blood"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Character", "Chaos", "Daemon", "Khorne", "Rendmaster on Blood Throne"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Mounted", "Character", "Chaos", "Daemon", "Khorne", "Rendmaster on Blood Throne", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [["Shadow Legion", "shadow-legion"]],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 160, 1, 2], [1, null, 180, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["blood-throne-chaos-daemons", "champion-slayer-chaos-daemons", "deep-strike", "the-shadow-of-chaos-chaos-daemons"],
+      profiles: [
+        { name: "Rendmaster on Blood Throne", stats: { M: "8\"", T: "9", SV: "4+", W: "9", LD: "7+", OC: "3", INV: "4+" }, notes: "" }
+      ],
+      base: "120 x 92mm",
+      weapons: [
+        {
+          id: "attendants-hellblades",
+          name: "Attendants\u2019 hellblades",
+          type: "melee",
+          profiles: [
+            {
+              name: "Attendants\u2019 hellblades",
+              range: "Melee",
+              a: "4",
+              skill: "3+",
+              s: "5",
+              ap: "-2",
+              d: "2",
+              abilities: ["Extra Attacks"]
+            }
+          ]
+        },
+        {
+          id: "blade-of-blood",
+          name: "Blade of blood",
+          type: "melee",
+          profiles: [{ name: "Blade of blood", range: "Melee", a: "5", skill: "2+", s: "6", ap: "-2", d: "3", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "blood-throne-chaos-daemons",
+          name: "Blood Throne",
+          label: "Blood Throne",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "At the start of the Fight phase:\n  - Select one enemy unit that is within 18\" of this model and visible to this model (your Blood Throne Target). Until the end of the phase, each time a friendly unit makes an attack against it:\n    - Improve the Strength characteristic of that attack by 1 if it is made by a friendly KHORNE LEGIONES DAEMONICA unit.\n    - Improve the Armour Penetration characteristic of that attack by 1 if it is made by a friendly KHORNE LEGIONES DAEMONICA unit.\n    - Improve the Damage characteristic of that attack by 1 if it is made by a friendly KHORNE LEGIONES DAEMONICA unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "champion-slayer-chaos-daemons",
+          name: "Champion Slayer",
+          label: "Champion Slayer",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While making melee attacks against CHARACTER or MONSTER targets, you can re-roll Wound rolls for attacks made by this model.\nEach time this model destroys an enemy unit with the CHARACTER or MONSTER keyword, this model regains up to D6 lost wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Rendmaster on Blood Throne",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "attendants-hellblades": "Attendants\u2019 hellblades", "blade-of-blood": "Blade of blood" },
+      loadout: {
+        rows: [
+          {
+            name: "Rendmaster on Blood Throne",
+            label: "Rendmaster on Blood Throne",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["attendants-hellblades", 1], ["blade-of-blood", 1]]] }],
+            alternate: [],
+            template: [["attendants-hellblades", 1], ["blade-of-blood", 1]],
+            bare: 0,
+            caps: [["attendants-hellblades", 1], ["blade-of-blood", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "rotigus",
+      name: "Rotigus",
+      aliases: [],
+      bsdata: ["cff8-7388-a2c9-946c"],
+      itemRefs: { "4c24-4198-62aa-1952": "gnarlrod", "a4b7-9da7-94ca-490d": "streams-of-brackish-filth" },
+      role: "epic-hero",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Character", "Epic Hero", "Psyker", "Chaos", "Daemon", "Nurgle", "Rotigus"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Monster", "Character", "Epic Hero", "Psyker", "Chaos", "Daemon", "Nurgle", "Rotigus", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 280, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deadly-demise",
+        "deluge-of-nurgle-chaos-daemons",
+        "feel-no-pain",
+        "greater-daemon-of-nurgle-chaos-daemons",
+        "virulent-blessing-chaos-daemons",
+        "deep-strike",
+        "damaged",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "Rotigus", stats: { M: "7\"", T: "12", SV: "5+", W: "22", LD: "6+", OC: "5", INV: "4+" }, notes: "" }],
+      base: "130mm",
+      weapons: [
+        {
+          id: "gnarlrod",
+          name: "Gnarlrod",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "14", skill: "2+", s: "8", ap: "-1", d: "1", abilities: ["Lethal Hits", "Psychic"] },
+            { name: "Strike", range: "Melee", a: "7", skill: "2+", s: "10", ap: "-3", d: "3", abilities: ["Lethal Hits", "Psychic"] }
+          ]
+        },
+        {
+          id: "streams-of-brackish-filth",
+          name: "Streams of brackish filth",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Streams of brackish filth",
+              range: "12\"",
+              a: "2D6",
+              skill: "N/A",
+              s: "8",
+              ap: "-2",
+              d: "1",
+              abilities: ["Devastating Wounds", "Ignores Cover", "Torrent"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deluge-of-nurgle-chaos-daemons",
+          name: "Deluge of Nurgle (Aura)",
+          label: "Deluge of Nurgle (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement"],
+          text: "While an enemy unit is within 6\" of this model, subtract 2\" from that unit's Move characteristic; subtract 1 from that unit's Objective Control characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 6+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "greater-daemon-of-nurgle-chaos-daemons",
+          name: "Greater Daemon of Nurgle (Aura)",
+          label: "Greater Daemon of Nurgle (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "While a friendly LEGIONES DAEMONICA NURGLE unit is within 6\" of this model, that unit counts as being within The Shadow of Chaos.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "virulent-blessing-chaos-daemons",
+          name: "Virulent Blessing (Psychic)",
+          label: "Virulent Blessing (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "At the start of the Fight phase, you can use this ability, until the end of the phase, select up to one enemy unit within 24\" of this model visible to this model. If the target unit is the same unit as the selected unit, add 1 to friendly NURGLE LEGIONES DAEMONICA units' Damage characteristic.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-7 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Rotigus",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { gnarlrod: "Gnarlrod", "streams-of-brackish-filth": "Streams of brackish filth" },
+      loadout: {
+        rows: [
+          {
+            name: "Rotigus",
+            label: "Rotigus",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["gnarlrod", 1], ["streams-of-brackish-filth", 1]]] }],
+            alternate: [],
+            template: [["gnarlrod", 1], ["streams-of-brackish-filth", 1]],
+            bare: 0,
+            caps: [["gnarlrod", 1], ["streams-of-brackish-filth", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "screamers",
+      name: "Screamers",
+      aliases: [],
+      bsdata: ["550b-c5ab-5e27-f59b"],
+      itemRefs: { "962b-6255-2648-cd0f": "lamprey-bite" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Beast", "Fly", "Chaos", "Daemon", "Tzeentch", "Screamers"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Beast", "Fly", "Chaos", "Daemon", "Tzeentch", "Screamers", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 80, null, null], [4, 6, 160, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["slashing-dive-chaos-daemons", "deep-strike", "the-shadow-of-chaos-chaos-daemons"],
+      profiles: [{ name: "Screamers", stats: { M: "14\"", T: "4", SV: "6+", W: "3", LD: "7+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "Flying base (small)",
+      weapons: [
+        {
+          id: "lamprey-bite",
+          name: "Lamprey bite",
+          type: "melee",
+          profiles: [
+            {
+              name: "Lamprey bite",
+              range: "Melee",
+              a: "3",
+              skill: "3+",
+              s: "6",
+              ap: "-2",
+              d: "2",
+              abilities: ["Anti-Monster 4+", "Anti-Vehicle 4+"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "slashing-dive-chaos-daemons",
+          name: "Slashing Dive",
+          label: "Slashing Dive",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "When this unit ends a Normal move, you can use this ability, during your Movement phase:\n  - Select one enemy unit that was moved over by this model during that move. Roll one D6 for each model in this unit: for each 4+, that unit suffers 1 mortal wound.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Screamer",
+          min: 3,
+          max: 6,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "lamprey-bite": "Lamprey bite" },
+      loadout: {
+        rows: [
+          {
+            name: "Screamer",
+            label: "Screamer",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["lamprey-bite", 1]]] }],
+            alternate: [],
+            template: [["lamprey-bite", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [4],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [6],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "seekers",
+      name: "Seekers",
+      aliases: [],
+      bsdata: ["112d-8078-777f-76a5"],
+      itemRefs: {
+        "15b6-f40d-3bf0-1d17": "slashing-claws",
+        "763c-8fa-5c79-a9da": "slashing-claws",
+        "aaf9-cc79-8b53-280c": "slashing-claws",
+        "d35b-e124-f249-607b": "slashing-claws"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Chaos", "Daemon", "Slaanesh", "Seekers"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Mounted", "Chaos", "Daemon", "Slaanesh", "Seekers", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 85, null, null], [6, 10, 155, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "scouts",
+        "unholy-speed-chaos-daemons",
+        "deep-strike",
+        "daemonic-icon-chaos-daemons",
+        "instrument-of-chaos-chaos-daemons",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "Seeker", stats: { M: "14\"", T: "4", SV: "7+", W: "2", LD: "7+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "60 x 35.5mm",
+      weapons: [
+        {
+          id: "lashing-tongue",
+          name: "Lashing tongue",
+          type: "melee",
+          profiles: [
+            {
+              name: "Lashing tongue",
+              range: "Melee",
+              a: "2",
+              skill: "4+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Extra Attacks", "Lethal Hits"]
+            }
+          ]
+        },
+        {
+          id: "slashing-claws",
+          name: "Slashing claws",
+          type: "melee",
+          profiles: [
+            { name: "Slashing claws", range: "Melee", a: "3", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Devastating Wounds"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 9\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "unholy-speed-chaos-daemons",
+          name: "Unholy Speed",
+          label: "Unholy Speed",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "charge"],
+          text: "You can re-roll the Charge roll.\nYou can re-roll the Advance roll.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "daemonic-icon-chaos-daemons",
+          name: "Daemonic Icon",
+          label: "Daemonic Icon",
+          kind: "unit",
+          wargear: "daemonic-icon",
+          phases: ["command"],
+          text: "Set this unit's Leadership characteristic to 6+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "instrument-of-chaos-chaos-daemons",
+          name: "Instrument of Chaos",
+          label: "Instrument of Chaos",
+          kind: "unit",
+          wargear: "instrument-of-chaos",
+          phases: ["charge"],
+          text: "Add 1 to this unit's Charge rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Heartseeker",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Seeker",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "lashing-tongue": "Lashing tongue",
+        "slashing-claws": "Slashing claws",
+        "daemonic-icon": "Daemonic Icon",
+        "instrument-of-chaos": "Instrument of Chaos"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Heartseeker",
+            label: "Heartseeker",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["lashing-tongue", 1], ["slashing-claws", 1]]] }],
+            alternate: [],
+            template: [["lashing-tongue", 1], ["slashing-claws", 1]],
+            bare: 0,
+            caps: [["lashing-tongue", 1], ["slashing-claws", 1]],
+            individual: false
+          },
+          {
+            name: "Seeker",
+            label: "Seeker",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["daemonic-icon", 1]], [["instrument-of-chaos", 1]]] },
+              { picks: 1, repeats: false, choices: [[["lashing-tongue", 1], ["slashing-claws", 1]]] }
+            ],
+            alternate: [],
+            template: [["lashing-tongue", 1], ["slashing-claws", 1]],
+            bare: 0,
+            caps: [["daemonic-icon", 1], ["instrument-of-chaos", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: "Seeker", points: [[0, 1, null]], choices: [[["daemonic-icon", 1]]] },
+          { row: "Seeker", points: [[0, 1, null]], choices: [[["instrument-of-chaos", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "shalaxi-helbane",
+      name: "Shalaxi Helbane",
+      aliases: [],
+      bsdata: ["c49d-5ebc-4ee4-689e"],
+      itemRefs: {
+        "1d7-9c03-f75f-67d5": "lash-of-slaanesh",
+        "5363-99aa-8201-864e": "pavane-of-slaanesh",
+        "60fe-c677-379b-8b49": "snapping-claws",
+        "7042-de94-8978-d9f9": "snapping-claws",
+        "bddb-93c6-348a-a2be": "soulpiercer"
+      },
+      role: "epic-hero",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Character", "Epic Hero", "Psyker", "Chaos", "Daemon", "Slaanesh", "Shalaxi Helbane"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: [
+        "Monster",
+        "Character",
+        "Epic Hero",
+        "Psyker",
+        "Chaos",
+        "Daemon",
+        "Slaanesh",
+        "Shalaxi Helbane",
+        "Legiones Daemonica",
+        "Daemons"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 315, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "monarch-of-the-hunt-chaos-daemons",
+        "no-prey-can-evade-chaos-daemons",
+        "deep-strike",
+        "deadly-demise",
+        "greater-daemon-of-slaanesh-chaos-daemons",
+        "damaged",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "Shalaxi Helbane", stats: { M: "14\"", T: "10", SV: "3+", W: "20", LD: "6+", OC: "5", INV: "4+" }, notes: "" }],
+      base: "100mm",
+      weapons: [
+        {
+          id: "lash-of-slaanesh",
+          name: "Lash of Slaanesh",
+          type: "ranged",
+          profiles: [{ name: "Lash of Slaanesh", range: "12\"", a: "6", skill: "2+", s: "6", ap: "-1", d: "2", abilities: ["Assault"] }]
+        },
+        {
+          id: "pavane-of-slaanesh",
+          name: "Pavane of Slaanesh",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Witchfire",
+              range: "18\"",
+              a: "D6",
+              skill: "2+",
+              s: "9",
+              ap: "-1",
+              d: "D3",
+              abilities: ["Devastating Wounds", "Psychic"]
+            },
+            {
+              name: "Focused witchfire",
+              range: "18\"",
+              a: "D6",
+              skill: "2+",
+              s: "9",
+              ap: "-2",
+              d: "D3",
+              abilities: ["Devastating Wounds", "Hazardous", "Psychic", "Sustained Hits 3"]
+            }
+          ]
+        },
+        {
+          id: "snapping-claws",
+          name: "Snapping claws",
+          type: "melee",
+          profiles: [
+            {
+              name: "Snapping claws",
+              range: "Melee",
+              a: "4",
+              skill: "2+",
+              s: "6",
+              ap: "-2",
+              d: "3",
+              abilities: ["Devastating Wounds", "Extra Attacks"]
+            }
+          ]
+        },
+        {
+          id: "soulpiercer",
+          name: "Soulpiercer",
+          type: "melee",
+          profiles: [{ name: "Soulpiercer", range: "Melee", a: "6", skill: "2+", s: "12", ap: "-3", d: "D6+2", abilities: ["Precision"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "monarch-of-the-hunt-chaos-daemons",
+          name: "Monarch of the Hunt",
+          label: "Monarch of the Hunt",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "fight"],
+          text: "At the start of the first battle round:\n  - Select one enemy unit (your Quarry target). When your Quarry target is destroyed, you must select one enemy unit to replace it. Only one such designation can be active for this unit. For the rest of the battle, each time this model makes an attack against it, while making melee attacks, while that unit is a Quarry, you can re-roll Hit rolls for attacks made by this model; you can re-roll Wound rolls for attacks made by this model.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "no-prey-can-evade-chaos-daemons",
+          name: "No Prey Can Evade",
+          label: "No Prey Can Evade",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "charge"],
+          text: "You can re-roll the Charge roll.\nYou can re-roll the Advance roll.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "greater-daemon-of-slaanesh-chaos-daemons",
+          name: "Greater Daemon of Slaanesh (Aura)",
+          label: "Greater Daemon of Slaanesh (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "While a friendly LEGIONES DAEMONICA SLAANESH unit is within 6\" of this model, that unit counts as being within The Shadow of Chaos.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-7 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Shalaxi Helbane",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "lash-of-slaanesh": "Lash of Slaanesh",
+        "pavane-of-slaanesh": "Pavane of Slaanesh",
+        "snapping-claws": "Snapping claws",
+        soulpiercer: "Soulpiercer"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Shalaxi Helbane",
+            label: "Shalaxi Helbane",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["lash-of-slaanesh", 1], ["pavane-of-slaanesh", 1], ["snapping-claws", 1], ["soulpiercer", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["lash-of-slaanesh", 1], ["pavane-of-slaanesh", 1], ["snapping-claws", 1], ["soulpiercer", 1]],
+            bare: 0,
+            caps: [["lash-of-slaanesh", 1], ["pavane-of-slaanesh", 1], ["snapping-claws", 1], ["soulpiercer", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "skarbrand",
+      name: "Skarbrand",
+      aliases: [],
+      bsdata: ["7998-d0a-baa4-e8b3"],
+      itemRefs: { "573b-877e-5437-c3be": "bellow-of-endless-fury", "d231-290d-7de8-bc49": "slaughter-and-carnage" },
+      role: "epic-hero",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Character", "Epic Hero", "Chaos", "Daemon", "Khorne", "Skarbrand"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Monster", "Character", "Epic Hero", "Chaos", "Daemon", "Khorne", "Skarbrand", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 330, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "greater-daemon-of-khorne-chaos-daemons",
+        "murderlust-chaos-daemons",
+        "rage-embodied-chaos-daemons",
+        "deep-strike",
+        "deadly-demise",
+        "damaged-1-7-wounds-remaining-chaos-daemons",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "Skarbrand", stats: { M: "10\"", T: "11", SV: "3+", W: "20", LD: "6+", OC: "5", INV: "4+" }, notes: "" }],
+      base: "100mm",
+      weapons: [
+        {
+          id: "bellow-of-endless-fury",
+          name: "Bellow of endless fury",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Bellow of endless fury",
+              range: "12\"",
+              a: "2D6",
+              skill: "N/A",
+              s: "8",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "slaughter-and-carnage",
+          name: "Slaughter and Carnage",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "16", skill: "2+", s: "8", ap: "-2", d: "2", abilities: [] },
+            { name: "Strike", range: "Melee", a: "8", skill: "2+", s: "16", ap: "-4", d: "6", abilities: [] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "greater-daemon-of-khorne-chaos-daemons",
+          name: "Greater Daemon of Khorne (Aura)",
+          label: "Greater Daemon of Khorne (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "While a friendly KHORNE LEGIONES DAEMONICA unit is within 6\" of this model, that unit counts as being within The Shadow of Chaos.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "murderlust-chaos-daemons",
+          name: "Murderlust",
+          label: "Murderlust",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "charge"],
+          text: "This unit is eligible to declare a charge in a turn in which it Advanced.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "rage-embodied-chaos-daemons",
+          name: "Rage Embodied (Aura)",
+          label: "Rage Embodied (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While a friendly KHORNE LEGIONES DAEMONICA unit is within 6\" of this model, add 1 to the Attacks characteristic of melee weapons equipped by that unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-1-7-wounds-remaining-chaos-daemons",
+          name: "DAMAGED: 1-7 WOUNDS REMAINING",
+          label: "DAMAGED: 1-7 WOUNDS REMAINING",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While the model has 7 or fewer wounds remaining, add 2 to the Attacks characteristic of melee slaughter and carnage weapons equipped by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Skarbrand",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "bellow-of-endless-fury": "Bellow of endless fury", "slaughter-and-carnage": "Slaughter and Carnage" },
+      loadout: {
+        rows: [
+          {
+            name: "Skarbrand",
+            label: "Skarbrand",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["bellow-of-endless-fury", 1], ["slaughter-and-carnage", 1]]] }],
+            alternate: [],
+            template: [["bellow-of-endless-fury", 1], ["slaughter-and-carnage", 1]],
+            bare: 0,
+            caps: [["bellow-of-endless-fury", 1], ["slaughter-and-carnage", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "skull-altar",
+      name: "Skull Altar",
+      aliases: [],
+      bsdata: ["464a-b548-355f-2058"],
+      itemRefs: {},
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Fortification", "Chaos", "Daemon", "Khorne", "Skull Altar", "Frame"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Fortification", "Chaos", "Daemon", "Khorne", "Skull Altar", "Frame", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 105, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "cover-chaos-daemons",
+        "shadow-of-khorne-chaos-daemons",
+        "fortification-chaos-daemons",
+        "infiltrators",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "Skull Altar", stats: { M: "-", T: "12", SV: "3+", W: "10", LD: "7+", OC: "0", INV: "-" }, notes: "" }],
+      base: "Hull",
+      weapons: [],
+      abilities: [
+        {
+          id: "cover-chaos-daemons",
+          name: "Cover",
+          label: "Cover",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "When a ranged attack is allocated, unless the target is not fully visible to the attacking model because of this model, that unit has the Benefit of Cover.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "shadow-of-khorne-chaos-daemons",
+          name: "Shadow of Khorne",
+          label: "Shadow of Khorne",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "Units within 6\" of this model count as being within The Shadow of Chaos.\nAfter a friendly KHORNE LEGIONES DAEMONICA unit takes a Battle-shock test within 6\" of this model, you can use this ability: you can re-roll the Battle-shock roll.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "fortification-chaos-daemons",
+          name: "Fortification",
+          label: "Fortification",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "During the Shooting phase, subtract 1 from the attacking unit's Hit rolls.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "infiltrators",
+          name: "Infiltrators",
+          label: "Infiltrators",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Skull Altar",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {},
+      loadout: {
+        rows: [
+          {
+            name: "Skull Altar",
+            label: "Skull Altar",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[]] }],
+            alternate: [],
+            template: [],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "skull-cannon",
+      name: "Skull Cannon",
+      aliases: [],
+      bsdata: ["fd37-8a80-3da8-f262"],
+      itemRefs: {
+        "7f70-709e-68c5-64be": "attendants-hellblades",
+        "be24-e201-ab94-952a": "attendants-hellblades",
+        "c245-c736-9e3-62c9": "biting-maw",
+        "ed00-c1a2-b9d4-5d62": "skull-cannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Chaos", "Daemon", "Khorne", "Skull Cannon"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Mounted", "Chaos", "Daemon", "Khorne", "Skull Cannon", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 100, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["skulls-of-the-fallen-chaos-daemons", "deep-strike", "the-shadow-of-chaos-chaos-daemons"],
+      profiles: [{ name: "Skull Cannon", stats: { M: "8\"", T: "9", SV: "4+", W: "9", LD: "7+", OC: "3", INV: "4+" }, notes: "" }],
+      base: "120 x 92mm",
+      weapons: [
+        {
+          id: "attendants-hellblades",
+          name: "Attendants\u2019 hellblades",
+          type: "melee",
+          profiles: [
+            {
+              name: "Attendants\u2019 hellblades",
+              range: "Melee",
+              a: "4",
+              skill: "3+",
+              s: "5",
+              ap: "-2",
+              d: "2",
+              abilities: ["Extra Attacks"]
+            }
+          ]
+        },
+        {
+          id: "biting-maw",
+          name: "Biting maw",
+          type: "melee",
+          profiles: [{ name: "Biting maw", range: "Melee", a: "2", skill: "4+", s: "6", ap: "0", d: "2", abilities: [] }]
+        },
+        {
+          id: "skull-cannon",
+          name: "Skull cannon",
+          type: "ranged",
+          profiles: [{ name: "Skull cannon", range: "48\"", a: "D6+2", skill: "3+", s: "9", ap: "-1", d: "2", abilities: ["Blast"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "skulls-of-the-fallen-chaos-daemons",
+          name: "Skulls of the Fallen",
+          label: "Skulls of the Fallen",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "After this unit resolves its attacks, during your Shooting phase:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence. That unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Skull Cannon",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "attendants-hellblades": "Attendants\u2019 hellblades", "biting-maw": "Biting maw", "skull-cannon": "Skull cannon" },
+      loadout: {
+        rows: [
+          {
+            name: "Skull Cannon",
+            label: "Skull Cannon",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["attendants-hellblades", 1], ["biting-maw", 1], ["skull-cannon", 1]]] }],
+            alternate: [],
+            template: [["attendants-hellblades", 1], ["biting-maw", 1], ["skull-cannon", 1]],
+            bare: 0,
+            caps: [["attendants-hellblades", 1], ["biting-maw", 1], ["skull-cannon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "skullmaster",
+      name: "Skullmaster",
+      aliases: [],
+      bsdata: ["dd30-ba4c-34a4-e788"],
+      itemRefs: { "2eac-78bf-beb7-bfea": "blade-of-blood", "4848-c7ef-a65f-d15c": "juggernauts-bladed-horn" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Character", "Chaos", "Daemon", "Khorne", "Skullmaster"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Mounted", "Character", "Chaos", "Daemon", "Khorne", "Skullmaster", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [["Shadow Legion", "shadow-legion"]],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 85, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "devastating-charge-chaos-daemons",
+        "leader",
+        "skullmasters-fury-chaos-daemons",
+        "deep-strike",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "Skullmaster", stats: { M: "10\"", T: "7", SV: "3+", W: "6", LD: "7+", OC: "2", INV: "4+" }, notes: "" }],
+      base: "90 x 52.5mm",
+      weapons: [
+        {
+          id: "blade-of-blood",
+          name: "Blade of blood",
+          type: "melee",
+          profiles: [{ name: "Blade of blood", range: "Melee", a: "5", skill: "2+", s: "6", ap: "-2", d: "3", abilities: [] }]
+        },
+        {
+          id: "juggernauts-bladed-horn",
+          name: "Juggernaut\u2019s bladed horn",
+          type: "melee",
+          profiles: [
+            {
+              name: "Juggernaut\u2019s bladed horn",
+              range: "Melee",
+              a: "4",
+              skill: "4+",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Extra Attacks", "Lance"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "devastating-charge-chaos-daemons",
+          name: "Devastating Charge",
+          label: "Devastating Charge",
+          kind: "unit",
+          wargear: null,
+          phases: ["charge"],
+          text: "When this unit ends a Charge move:\n  For each enemy unit within Engagement Range of this unit: That unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "skullmasters-fury-chaos-daemons",
+          name: "Skullmaster\u2019s Fury",
+          label: "Skullmaster\u2019s Fury",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this unit ends a Charge move, while this model is leading a unit, until the end of the turn, melee Juggernaut\u2019s bladed horns weapons equipped by models in this unit gain [DEVASTATING WOUNDS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Skullmaster",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "blade-of-blood": "Blade of blood", "juggernauts-bladed-horn": "Juggernaut\u2019s bladed horn" },
+      loadout: {
+        rows: [
+          {
+            name: "Skullmaster",
+            label: "Skullmaster",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["blade-of-blood", 1], ["juggernauts-bladed-horn", 1]]] }],
+            alternate: [],
+            template: [["blade-of-blood", 1], ["juggernauts-bladed-horn", 1]],
+            bare: 0,
+            caps: [["blade-of-blood", 1], ["juggernauts-bladed-horn", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["bloodcrushers"], groups: [] }
+    },
+    {
+      id: "skulltaker",
+      name: "Skulltaker",
+      aliases: [],
+      bsdata: ["8872-785a-1efa-7ca1"],
+      itemRefs: { "fcdc-51d3-89ab-f5b6": "the-slayer-sword" },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Chaos", "Daemon", "Khorne", "Skulltaker"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Infantry", "Character", "Epic Hero", "Chaos", "Daemon", "Khorne", "Skulltaker", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 85, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "leader",
+        "lord-of-decapitations-chaos-daemons",
+        "skulls-for-khorne-chaos-daemons",
+        "deep-strike",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "Skulltaker", stats: { M: "8\"", T: "4", SV: "4+", W: "5", LD: "7+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "the-slayer-sword",
+          name: "The Slayer Sword",
+          type: "melee",
+          profiles: [
+            {
+              name: "The Slayer Sword",
+              range: "Melee",
+              a: "6",
+              skill: "2+",
+              s: "6",
+              ap: "-2",
+              d: "3",
+              abilities: ["Devastating Wounds", "Precision"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "lord-of-decapitations-chaos-daemons",
+          name: "Lord of Decapitations",
+          label: "Lord of Decapitations",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While this model is leading a unit, melee weapons equipped by models in this unit gain [DEVASTATING WOUNDS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "skulls-for-khorne-chaos-daemons",
+          name: "Skulls for Khorne",
+          label: "Skulls for Khorne",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "Against CHARACTER targets:\n  - You can re-roll Hit rolls for attacks made by this model.\n  - You can re-roll Wound rolls for attacks made by this model.\nEach time this model destroys an enemy CHARACTER unit, you gain 1 CP.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Skulltaker",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "the-slayer-sword": "The Slayer Sword" },
+      loadout: {
+        rows: [
+          {
+            name: "Skulltaker",
+            label: "Skulltaker",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["the-slayer-sword", 1]]] }],
+            alternate: [],
+            template: [["the-slayer-sword", 1]],
+            bare: 0,
+            caps: [["the-slayer-sword", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["bloodletters"], groups: [] }
+    },
+    {
+      id: "sloppity-bilepiper",
+      name: "Sloppity Bilepiper",
+      aliases: [],
+      bsdata: ["3da0-5db0-7531-33b6"],
+      itemRefs: { "97c1-6af9-68ad-459a": "marotter" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Chaos", "Daemon", "Nurgle", "Sloppity Bilepiper"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Infantry", "Character", "Chaos", "Daemon", "Nurgle", "Sloppity Bilepiper", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [["Shadow Legion", "shadow-legion"]],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 55, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "disease-of-mirth-chaos-daemons",
+        "jolly-gutpipes-chaos-daemons",
+        "leader",
+        "deep-strike",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "Sloppity Bilepiper", stats: { M: "5\"", T: "5", SV: "7+", W: "5", LD: "7+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "marotter",
+          name: "Marotter",
+          type: "melee",
+          profiles: [{ name: "Marotter", range: "Melee", a: "4", skill: "3+", s: "5", ap: "0", d: "1", abilities: ["Lethal Hits"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "disease-of-mirth-chaos-daemons",
+          name: "Disease of Mirth (Aura)",
+          label: "Disease of Mirth (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "At the start of the Fight phase, while an enemy unit (excluding MONSTER or VEHICLE units) is within 6\" of this model, that unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "jolly-gutpipes-chaos-daemons",
+          name: "Jolly Gutpipes",
+          label: "Jolly Gutpipes",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "While this model is leading a unit, you can use this ability:\n  - Add 1\" to this unit's Move characteristic.\n  - You can re-roll the Advance roll.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Sloppity Bilepiper",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { marotter: "Marotter" },
+      loadout: {
+        rows: [
+          {
+            name: "Sloppity Bilepiper",
+            label: "Sloppity Bilepiper",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["marotter", 1]]] }],
+            alternate: [],
+            template: [["marotter", 1]],
+            bare: 0,
+            caps: [["marotter", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["plaguebearers"], groups: [] }
+    },
+    {
+      id: "soul-grinder",
+      name: "Soul Grinder",
+      aliases: [],
+      bsdata: [],
+      itemRefs: {},
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Chaos", "Soul Grinder", "Daemon"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Vehicle", "Walker", "Chaos", "Soul Grinder", "Daemon", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Khorne", "daemonic-allegiance"],
+        ["Nurgle", "daemonic-allegiance"],
+        ["Slaanesh", "daemonic-allegiance"],
+        ["Tzeentch", "daemonic-allegiance"]
+      ],
+      characterBase: false,
+      points: [[1, null, 180, 1, 2], [1, null, 195, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "daemonic-allegiance-soul-grinder-chaos-daemons",
+        "deadly-demise",
+        "deep-strike",
+        "scuttling-walker-chaos-daemons",
+        "damaged",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "Soul Grinder", stats: { M: "8\"", T: "11", SV: "3+", W: "14", LD: "7+", OC: "5", INV: "4+" }, notes: "" }],
+      base: "160mm",
+      weapons: [
+        {
+          id: "harvester-cannon",
+          name: "Harvester cannon",
+          type: "ranged",
+          profiles: [{ name: "Harvester cannon", range: "36\"", a: "3", skill: "3+", s: "10", ap: "-1", d: "3", abilities: [] }]
+        },
+        {
+          id: "iron-claw",
+          name: "Iron claw",
+          type: "melee",
+          profiles: [{ name: "Iron claw", range: "Melee", a: "5", skill: "3+", s: "16", ap: "-3", d: "D6+2", abilities: [] }]
+        },
+        {
+          id: "phlegm-bombardment",
+          name: "Phlegm bombardment",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Phlegm bombardment",
+              range: "36\"",
+              a: "D6+1",
+              skill: "3+",
+              s: "7",
+              ap: "-1",
+              d: "2",
+              abilities: ["Blast", "Indirect Fire", "Lethal Hits"]
+            }
+          ]
+        },
+        {
+          id: "scream-of-despair",
+          name: "Scream of despair",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Scream of despair",
+              range: "24\"",
+              a: "6",
+              skill: "3+",
+              s: "9",
+              ap: "-2",
+              d: "2",
+              abilities: ["Devastating Wounds", "Sustained Hits 1"]
+            }
+          ]
+        },
+        {
+          id: "torrent-of-burning-blood",
+          name: "Torrent of burning blood",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Torrent of burning blood",
+              range: "12\"",
+              a: "2D6",
+              skill: "N/A",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "warp-gaze",
+          name: "Warp gaze",
+          type: "ranged",
+          profiles: [{ name: "Warp gaze", range: "48\"", a: "D3", skill: "3+", s: "12", ap: "-2", d: "D6+2", abilities: ["Blast"] }]
+        },
+        {
+          id: "warpclaw",
+          name: "Warpclaw",
+          type: "melee",
+          profiles: [{ name: "Warpclaw", range: "Melee", a: "6", skill: "3+", s: "8", ap: "-1", d: "2", abilities: ["Extra Attacks"] }]
+        },
+        {
+          id: "warpsword",
+          name: "Warpsword",
+          type: "melee",
+          profiles: [{ name: "Warpsword", range: "Melee", a: "3", skill: "3+", s: "8", ap: "-2", d: "D6", abilities: ["Extra Attacks"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "daemonic-allegiance-soul-grinder-chaos-daemons",
+          name: "Daemonic Allegiance",
+          label: "Daemonic Allegiance",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "For the rest of the battle:\n  - When selecting your army:\n    - Select one (each can be chosen once per battle):\n      - Khorne: This model gains the KHORNE keyword; this model gains 1 Torrent of Burning Blood weapon.\n      - Tzeentch: This model gains the TZEENTCH keyword; this model gains 1 Warp Gaze weapon.\n      - Nurgle: This model gains the NURGLE keyword; this model gains 1 Phlegm Bombardment weapon.\n      - Slaanesh: This model gains the SLAANESH keyword; this model gains 1 Scream of Despair weapon.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "scuttling-walker-chaos-daemons",
+          name: "Scuttling Walker",
+          label: "Scuttling Walker",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "When this unit ends a Normal or Advance move:\n  - This model can move over friendly Monster models as though they were not there.\n  - This model can move over friendly Vehicle models as though they were not there.\n  - This model can move over terrain features 4\" or lower as though they were not there.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-5 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Soul Grinder",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "harvester-cannon": "Harvester cannon",
+        "iron-claw": "Iron claw",
+        "phlegm-bombardment": "Phlegm bombardment",
+        "scream-of-despair": "Scream of despair",
+        "torrent-of-burning-blood": "Torrent of burning blood",
+        "warp-gaze": "Warp gaze",
+        warpclaw: "Warpclaw",
+        warpsword: "Warpsword"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Soul Grinder",
+            label: "Soul Grinder",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["harvester-cannon", 1], ["iron-claw", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["phlegm-bombardment", 1]],
+                  [["scream-of-despair", 1]],
+                  [["torrent-of-burning-blood", 1]],
+                  [["warp-gaze", 1]],
+                  []
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["warpclaw", 1]], [["warpsword", 1]]] }
+            ],
+            alternate: [],
+            template: [["harvester-cannon", 1], ["iron-claw", 1], ["warpsword", 1]],
+            bare: 0,
+            caps: [
+              ["harvester-cannon", 1],
+              ["iron-claw", 1],
+              ["phlegm-bombardment", 1],
+              ["scream-of-despair", 1],
+              ["torrent-of-burning-blood", 1],
+              ["warp-gaze", 1],
+              ["warpclaw", 1],
+              ["warpsword", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [4], [1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "spoilpox-scrivener",
+      name: "Spoilpox Scrivener",
+      aliases: [],
+      bsdata: ["e7cd-468b-37dd-d82f"],
+      itemRefs: { "d937-6e2e-72f0-ef21": "disgusting-sneezes", "5abd-1e9c-becb-2d4d": "plaguesword-and-distended-maw" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Chaos", "Daemon", "Nurgle", "Spoilpox Scrivener"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Infantry", "Character", "Chaos", "Daemon", "Nurgle", "Spoilpox Scrivener", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [["Shadow Legion", "shadow-legion"]],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 60, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "keep-counting-chaos-daemons",
+        "leader",
+        "meet-your-quota-chaos-daemons",
+        "deep-strike",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "Spoilpox Scrivener", stats: { M: "5\"", T: "5", SV: "7+", W: "5", LD: "6+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "disgusting-sneezes",
+          name: "Disgusting sneezes",
+          type: "ranged",
+          profiles: [
+            { name: "Disgusting sneezes", range: "6\"", a: "D6", skill: "N/A", s: "3", ap: "0", d: "1", abilities: ["Pistol", "Torrent"] }
+          ]
+        },
+        {
+          id: "plaguesword-and-distended-maw",
+          name: "Plaguesword and distended maw",
+          type: "melee",
+          profiles: [
+            {
+              name: "Plaguesword and distended maw",
+              range: "Melee",
+              a: "6",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Lethal Hits"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "keep-counting-chaos-daemons",
+          name: "Keep Counting!",
+          label: "Keep Counting!",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While this model is leading a unit, melee weapons equipped by models in this unit gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "meet-your-quota-chaos-daemons",
+          name: "Meet Your Quota!",
+          label: "Meet Your Quota!",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "While this model is leading a unit, add 1 to this unit's Objective Control characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Spoilpox Scrivener",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "disgusting-sneezes": "Disgusting sneezes", "plaguesword-and-distended-maw": "Plaguesword and distended maw" },
+      loadout: {
+        rows: [
+          {
+            name: "Spoilpox Scrivener",
+            label: "Spoilpox Scrivener",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["disgusting-sneezes", 1], ["plaguesword-and-distended-maw", 1]]] }],
+            alternate: [],
+            template: [["disgusting-sneezes", 1], ["plaguesword-and-distended-maw", 1]],
+            bare: 0,
+            caps: [["disgusting-sneezes", 1], ["plaguesword-and-distended-maw", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["plaguebearers"], groups: [] }
+    },
+    {
+      id: "syllesske",
+      name: "Syll\u2019Esske",
+      aliases: [],
+      bsdata: ["27f6-d907-66f-ca28"],
+      itemRefs: {
+        "9e6a-1b87-6546-77b7": "axe-of-dominion",
+        "ee05-5bae-382d-8ad5": "cacophonic-choir",
+        "8300-9db4-3632-e1a8": "scourging-whip"
+      },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Character", "Epic Hero", "Psyker", "Chaos", "Daemon", "Slaanesh", "Syll\u2019Esske"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: [
+        "Monster",
+        "Character",
+        "Epic Hero",
+        "Psyker",
+        "Chaos",
+        "Daemon",
+        "Slaanesh",
+        "Syll\u2019Esske",
+        "Legiones Daemonica",
+        "Daemons"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 120, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "leader",
+        "deep-strike",
+        "delightful-agonies-chaos-daemons",
+        "prince-of-slaanesh-chaos-daemons",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "Syll\u2019Esske", stats: { M: "9\"", T: "6", SV: "6+", W: "9", LD: "6+", OC: "2", INV: "4+" }, notes: "" }],
+      base: "50mm",
+      weapons: [
+        {
+          id: "axe-of-dominion",
+          name: "Axe of Dominion",
+          type: "melee",
+          profiles: [{ name: "Axe of Dominion", range: "Melee", a: "6", skill: "3+", s: "7", ap: "-2", d: "3", abilities: [] }]
+        },
+        {
+          id: "cacophonic-choir",
+          name: "Cacophonic choir",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Focused witchfire",
+              range: "12\"",
+              a: "2D6",
+              skill: "N/A",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Devastating Wounds", "Hazardous", "Ignores Cover", "Psychic", "Torrent"]
+            },
+            {
+              name: "Witchfire",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Devastating Wounds", "Ignores Cover", "Psychic", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "scourging-whip",
+          name: "Scourging whip",
+          type: "ranged",
+          profiles: [
+            { name: "Ranged", range: "9\"", a: "6", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Assault"] },
+            { name: "Melee", range: "Melee", a: "6", skill: "2+", s: "4", ap: "-1", d: "1", abilities: ["Extra Attacks"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "delightful-agonies-chaos-daemons",
+          name: "Delightful Agonies",
+          label: "Delightful Agonies",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "At the end of each phase, if this model was destroyed this phase (one or more times), the first time this battle per model, roll one D6: on a 2+, this model can be set up on the battlefield as close as possible to where it was destroyed and not within Engagement Range of any enemy units, with its full wounds remaining.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "prince-of-slaanesh-chaos-daemons",
+          name: "Prince of Slaanesh",
+          label: "Prince of Slaanesh",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is leading a unit, while making melee attacks, this unit scores Critical Wounds on Wound rolls of 5+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Syll\u2019Esske",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "axe-of-dominion": "Axe of Dominion", "cacophonic-choir": "Cacophonic choir", "scourging-whip": "Scourging whip" },
+      loadout: {
+        rows: [
+          {
+            name: "Syll\u2019Esske",
+            label: "Syll\u2019Esske",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["axe-of-dominion", 1], ["cacophonic-choir", 1], ["scourging-whip", 1]]] }],
+            alternate: [],
+            template: [["axe-of-dominion", 1], ["cacophonic-choir", 1], ["scourging-whip", 1]],
+            bare: 0,
+            caps: [["axe-of-dominion", 1], ["cacophonic-choir", 1], ["scourging-whip", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["daemonettes"], groups: [] }
+    },
+    {
+      id: "the-blue-scribes",
+      name: "The Blue Scribes",
+      aliases: [],
+      bsdata: ["caf1-8818-9e65-7154"],
+      itemRefs: { "570d-1bd7-4179-ad0e": "sharp-quills" },
+      role: "epic-hero",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Character", "Epic Hero", "Fly", "Chaos", "Daemon", "Tzeentch", "The Blue Scribes"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: [
+        "Mounted",
+        "Character",
+        "Epic Hero",
+        "Fly",
+        "Chaos",
+        "Daemon",
+        "Tzeentch",
+        "The Blue Scribes",
+        "Legiones Daemonica",
+        "Daemons"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 75, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "ptarixs-sorcerous-syphon-chaos-daemons",
+        "xiratps-sorcerous-barrages-chaos-daemons",
+        "deep-strike",
+        "lone-operative",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "The Blue Scribes", stats: { M: "12\"", T: "4", SV: "6+", W: "6", LD: "8+", OC: "2", INV: "4+" }, notes: "" }],
+      base: "Flying base (large)",
+      weapons: [
+        {
+          id: "sharp-quills",
+          name: "Sharp quills",
+          type: "melee",
+          profiles: [{ name: "Sharp quills", range: "Melee", a: "4", skill: "5+", s: "2", ap: "0", d: "1", abilities: ["Anti-Psyker 2+"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "ptarixs-sorcerous-syphon-chaos-daemons",
+          name: "P\u2019tarix\u2019s Sorcerous Syphon (Aura)",
+          label: "P\u2019tarix\u2019s Sorcerous Syphon (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While making psychic attacks, while an enemy unit is within 12\" of this model, subtract 1 from that unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "xiratps-sorcerous-barrages-chaos-daemons",
+          name: "Xirat\u2019p\u2019s Sorcerous Barrages (Psychic)",
+          label: "Xirat\u2019p\u2019s Sorcerous Barrages (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "At the end of your Movement phase:\n  For each enemy unit within 6\" of this model:\n    - Roll one D6:\n      - On 1: Nothing happens.\n      - On 2-3: That unit suffers 1 mortal wound.\n      - On 4-5: That unit suffers D3 mortal wounds.\n      - On 6: That unit suffers D6 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "lone-operative",
+          name: "Lone Operative",
+          label: "Lone Operative",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "The Blue Scribes",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "sharp-quills": "Sharp quills" },
+      loadout: {
+        rows: [
+          {
+            name: "The Blue Scribes",
+            label: "The Blue Scribes",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["sharp-quills", 1]]] }],
+            alternate: [],
+            template: [["sharp-quills", 1]],
+            bare: 0,
+            caps: [["sharp-quills", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "the-changeling",
+      name: "The Changeling",
+      aliases: [],
+      bsdata: ["ac75-c011-9a10-2c4a"],
+      itemRefs: { "1d74-d498-28a1-244e": "infernal-flames", "6614-2033-8b5d-ac9d": "the-tricksters-staff" },
+      role: "epic-hero",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Psyker", "Chaos", "Daemon", "Tzeentch", "The Changeling"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: [
+        "Infantry",
+        "Character",
+        "Epic Hero",
+        "Psyker",
+        "Chaos",
+        "Daemon",
+        "Tzeentch",
+        "The Changeling",
+        "Legiones Daemonica",
+        "Daemons"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 105, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "formless-horror-chaos-daemons",
+        "mischief-and-confusion-chaos-daemons",
+        "stealth",
+        "deep-strike",
+        "lone-operative",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "The Changeling", stats: { M: "6\"", T: "3", SV: "7+", W: "5", LD: "7+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "infernal-flames",
+          name: "Infernal Flames",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Witchfire",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Psychic", "Torrent"]
+            },
+            {
+              name: "Focused witchfire",
+              range: "12\"",
+              a: "D6+3",
+              skill: "N/A",
+              s: "6",
+              ap: "-1",
+              d: "D3",
+              abilities: ["Hazardous", "Ignores Cover", "Psychic", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "the-tricksters-staff",
+          name: "The Trickster\u2019s Staff",
+          type: "melee",
+          profiles: [
+            { name: "The Trickster\u2019s Staff", range: "Melee", a: "3", skill: "4+", s: "4", ap: "-1", d: "D3", abilities: ["Psychic"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "formless-horror-chaos-daemons",
+          name: "Formless Horror",
+          label: "Formless Horror",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When an enemy unit selects its targets, until the end of the phase:\n  - The triggering unit must take a Battle-shock test.\n  - If the triggering battle shock roll was a failure, the triggering unit cannot target this model with attacks.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "mischief-and-confusion-chaos-daemons",
+          name: "Mischief and Confusion",
+          label: "Mischief and Confusion",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "At the start of your opponent's Shooting phase, until the end of the phase:\n  - Select one enemy unit that is within 12\" of this model and visible to this model:\n    - Roll one D6:\n      - On 1: Nothing happens.\n      - On 2-5: Subtract 1 from that unit's Hit rolls.\n      - On 6: That unit cannot shoot.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "lone-operative",
+          name: "Lone Operative",
+          label: "Lone Operative",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "The Changeling",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "infernal-flames": "Infernal Flames", "the-tricksters-staff": "The Trickster\u2019s Staff" },
+      loadout: {
+        rows: [
+          {
+            name: "The Changeling",
+            label: "The Changeling",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["infernal-flames", 1], ["the-tricksters-staff", 1]]] }],
+            alternate: [],
+            template: [["infernal-flames", 1], ["the-tricksters-staff", 1]],
+            bare: 0,
+            caps: [["infernal-flames", 1], ["the-tricksters-staff", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "the-masque-of-slaanesh",
+      name: "The Masque of Slaanesh",
+      aliases: [],
+      bsdata: ["1567-b99b-bd8f-d485"],
+      itemRefs: { "bbbd-50f9-9b3a-8258": "serrated-claws" },
+      role: "epic-hero",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Fly", "Chaos", "Daemon", "Slaanesh", "The Masque of Slaanesh"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: [
+        "Infantry",
+        "Character",
+        "Epic Hero",
+        "Fly",
+        "Chaos",
+        "Daemon",
+        "Slaanesh",
+        "The Masque of Slaanesh",
+        "Legiones Daemonica",
+        "Daemons"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 95, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "dazzling-acrobatics-chaos-daemons",
+        "fights-first",
+        "lone-operative",
+        "the-eternal-dance-chaos-daemons",
+        "deep-strike",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "The Masque of Slaanesh", stats: { M: "9\"", T: "3", SV: "7+", W: "4", LD: "7+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "serrated-claws",
+          name: "Serrated claws",
+          type: "melee",
+          profiles: [
+            { name: "Serrated claws", range: "Melee", a: "6", skill: "2+", s: "4", ap: "-1", d: "2", abilities: ["Devastating Wounds"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "dazzling-acrobatics-chaos-daemons",
+          name: "Dazzling Acrobatics",
+          label: "Dazzling Acrobatics",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "charge"],
+          text: "This model is eligible to declare a charge in a turn in which it Advanced.\nThis model is eligible to declare a charge in a turn in which it Fell Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "fights-first",
+          name: "Fights First",
+          label: "Fights First",
+          kind: "core",
+          wargear: null,
+          phases: ["fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "lone-operative",
+          name: "Lone Operative",
+          label: "Lone Operative",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-eternal-dance-chaos-daemons",
+          name: "The Eternal Dance",
+          label: "The Eternal Dance",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "At the start of the Fight phase:\n  - Select one enemy unit within 6\" of this model (your The Eternal Dance Target). Until the end of the phase:\n    - Each time a friendly unit makes an attack against it, while making melee attacks, add 1 to friendly LEGIONES DAEMONICA SLAANESH models' Wound rolls.\n    - While it is your target, while making melee attacks, subtract 1 from the selected unit's Wound rolls.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "The Masque of Slaanesh",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "serrated-claws": "Serrated claws" },
+      loadout: {
+        rows: [
+          {
+            name: "The Masque of Slaanesh",
+            label: "The Masque of Slaanesh",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["serrated-claws", 1]]] }],
+            alternate: [],
+            template: [["serrated-claws", 1]],
+            bare: 0,
+            caps: [["serrated-claws", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "tormentbringer",
+      name: "Tormentbringer",
+      aliases: [],
+      bsdata: ["673b-111b-6dcb-352"],
+      itemRefs: {
+        "82d3-b7cf-16f6-1cdd": "lashes-of-torment-tormentbringer",
+        "332c-33a-3e8d-2c83": "seeker-tongues",
+        "96fd-cab1-c43f-5c49": "seeker-tongues",
+        "d5d4-e425-88a4-f0ec": "slashing-claws-tormentbringer"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: [
+        "Mounted",
+        "Character",
+        "Psyker",
+        "Chaos",
+        "Daemon",
+        "Slaanesh",
+        "Tormentbringer on Exalted Seeker Chariot",
+        "Tormentbringer"
+      ],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: [
+        "Mounted",
+        "Character",
+        "Psyker",
+        "Chaos",
+        "Daemon",
+        "Slaanesh",
+        "Tormentbringer on Exalted Seeker Chariot",
+        "Tormentbringer",
+        "Legiones Daemonica",
+        "Daemons"
+      ],
+      detachmentKeywords: [["Shadow Legion", "shadow-legion"]],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 135, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "hysterical-frenzy-chaos-daemons",
+        "leader",
+        "tormentbringer-chaos-daemons",
+        "deep-strike",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "Tormentbringer", stats: { M: "14\"", T: "6", SV: "5+", W: "12", LD: "7+", OC: "3", INV: "4+" }, notes: "" }],
+      base: "120 x 92mm",
+      weapons: [
+        {
+          id: "lashes-of-torment-tormentbringer",
+          name: "Lashes of torment",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Ranged",
+              range: "12\"",
+              a: "6",
+              skill: "2+",
+              s: "4",
+              ap: "-1",
+              d: "2",
+              abilities: ["Anti-Infantry 3+", "Assault", "Pistol"]
+            },
+            {
+              name: "Melee",
+              range: "Melee",
+              a: "6",
+              skill: "2+",
+              s: "4",
+              ap: "-1",
+              d: "2",
+              abilities: ["Anti-Infantry 3+", "Extra Attacks"]
+            }
+          ]
+        },
+        {
+          id: "seeker-tongues",
+          name: "Seeker tongues",
+          type: "melee",
+          profiles: [
+            {
+              name: "Seeker tongues",
+              range: "Melee",
+              a: "4",
+              skill: "4+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Extra Attacks", "Lethal Hits"]
+            }
+          ]
+        },
+        {
+          id: "slashing-claws-tormentbringer",
+          name: "Slashing claws",
+          type: "melee",
+          profiles: [
+            { name: "Slashing claws", range: "Melee", a: "8", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Devastating Wounds"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "hysterical-frenzy-chaos-daemons",
+          name: "Hysterical Frenzy",
+          label: "Hysterical Frenzy",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When a model in this unit is destroyed, unless the triggering unit has fought this phase, do not remove that model yet; after the attacking unit has finished making its attacks, it can fight; then remove it.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "tormentbringer-chaos-daemons",
+          name: "Tormentbringer (Aura)",
+          label: "Tormentbringer (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While a friendly LEGIONES DAEMONICA SLAANESH unit is within 6\" of this model, melee weapons equipped by that unit gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Tormentbringer",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "lashes-of-torment-tormentbringer": "Lashes of torment",
+        "seeker-tongues": "Seeker tongues",
+        "slashing-claws-tormentbringer": "Slashing claws"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Tormentbringer",
+            label: "Tormentbringer",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["lashes-of-torment-tormentbringer", 1], ["seeker-tongues", 1], ["slashing-claws-tormentbringer", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [],
+            bare: 0,
+            caps: [["lashes-of-torment-tormentbringer", 1], ["seeker-tongues", 1], ["slashing-claws-tormentbringer", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["hellflayers"], groups: [] }
+    },
+    {
+      id: "tranceweaver",
+      name: "Tranceweaver",
+      aliases: [],
+      bsdata: ["dba-34e3-46f2-56e0"],
+      itemRefs: { "b56a-fb2-a497-df36": "ravaging-claws" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Psyker", "Chaos", "Daemon", "Slaanesh", "Tranceweaver"],
+      factionKeywords: ["Legiones Daemonica"],
+      owned: ["Infantry", "Character", "Psyker", "Chaos", "Daemon", "Slaanesh", "Tranceweaver", "Legiones Daemonica", "Daemons"],
+      detachmentKeywords: [["Shadow Legion", "shadow-legion"]],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 60, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "leader",
+        "symphony-of-pain-chaos-daemons",
+        "tranceweaver-chaos-daemons",
+        "deep-strike",
+        "fights-first",
+        "the-shadow-of-chaos-chaos-daemons"
+      ],
+      profiles: [{ name: "Tranceweaver", stats: { M: "9\"", T: "3", SV: "7+", W: "3", LD: "7+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "ravaging-claws",
+          name: "Ravaging claws",
+          type: "melee",
+          profiles: [
+            { name: "Ravaging claws", range: "Melee", a: "6", skill: "2+", s: "4", ap: "-1", d: "1", abilities: ["Devastating Wounds"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "symphony-of-pain-chaos-daemons",
+          name: "Symphony of Pain (Psychic)",
+          label: "Symphony of Pain (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "shooting", "fight"],
+          text: "At the end of your Movement phase, you can use this ability:\n  - Select one enemy unit that is Battle-shocked and within 12\" of this model (your Symphony of Pain Target). Until the end of the turn, each time a friendly unit makes an attack against it:\n    - You can re-roll Hit rolls for attacks made by friendly LEGIONES DAEMONICA SLAANESH models.\n    - You can re-roll Wound rolls for attacks made by friendly LEGIONES DAEMONICA SLAANESH models.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "tranceweaver-chaos-daemons",
+          name: "Tranceweaver",
+          label: "Tranceweaver",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While the target is not within range of an objective marker, you can re-roll Hit rolls of 1.\nWhile the target is within range of an objective marker, you can re-roll Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "fights-first",
+          name: "Fights First",
+          label: "Fights First",
+          kind: "core",
+          wargear: null,
+          phases: ["fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "the-shadow-of-chaos-chaos-daemons",
+          name: "The Shadow of Chaos",
+          label: "The Shadow of Chaos",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Tranceweaver",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "ravaging-claws": "Ravaging claws" },
+      loadout: {
+        rows: [
+          {
+            name: "Tranceweaver",
+            label: "Tranceweaver",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["ravaging-claws", 1]]] }],
+            alternate: [],
+            template: [["ravaging-claws", 1]],
+            bare: 0,
+            caps: [["ravaging-claws", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["daemonettes"], groups: [] }
+    }
+  ],
+  detachments: [
+    {
+      id: "blood-legion",
+      name: "Blood Legion",
+      dp: 2,
+      forceDispositions: ["Purge the Foe"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "murdercall-chaos-daemons",
+          name: "Murdercall",
+          phases: ["movement"],
+          text: "Each time an enemy unit (excluding AIRCRAFT units) ends a move, during your opponent's Movement phase, while the triggering unit is within 8\" of a friendly KHORNE LEGIONES DAEMONICA unit:\n  - Select one friendly KHORNE LEGIONES DAEMONICA unit within 8\" of the triggering unit. That unit can make a Surge move of up to D6\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "blood-tainted-chaos-daemons",
+          name: "Blood Tainted",
+          phases: [],
+          text: "At the end of each phase, if one or more enemy units destroyed this phase, while this unit is within range of an objective marker, if you control one or more objectives, objective markers this model controls remain under your control until your opponent's Level of Control over them is greater than yours at the end of a phase.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      enhancements: [
+        {
+          id: "slaughterthirst-aura-blood-legion-chaos-daemons",
+          name: "Slaughterthirst (Aura)",
+          cost: 25,
+          detachmentId: "blood-legion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Khorne", "Legiones Daemonica"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While a friendly KHORNE LEGIONES DAEMONICA unit (excluding MONSTER units) is within 6\" of this model, that unit's weapons gain [LANCE].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "furys-cage-blood-legion-chaos-daemons",
+          name: "Fury\u2019s Cage",
+          cost: 20,
+          detachmentId: "blood-legion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Khorne", "Legiones Daemonica", "Monster"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When this model is selected to fight, you can use this ability, until the end of the phase:\n  - This model suffers D3+1 mortal wounds.\n  - You can re-roll Hit rolls for attacks made by this model.\n  - You can re-roll Wound rolls for attacks made by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "brazenmaw-blood-legion-chaos-daemons",
+          name: "Brazenmaw",
+          cost: 15,
+          detachmentId: "blood-legion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Khorne", "Legiones Daemonica"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 2 to this unit's Charge rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "gateway-unto-damnation-blood-legion-chaos-daemons",
+          name: "Gateway Unto Damnation",
+          cost: 10,
+          detachmentId: "blood-legion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Khorne", "Legiones Daemonica", "Monster"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "wrath-undeniable-blood-legion-chaos-daemons",
+          name: "WRATH UNDENIABLE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Khorne", "Legiones Daemonica"],
+          text: "When an enemy unit targets this unit, until the end of the phase:\n  - When a model in this unit is destroyed, while making melee attacks, unless the triggering unit has fought this phase, roll one D6. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "gore-hungry-onslaught-blood-legion-chaos-daemons",
+          name: "GORE-HUNGRY ONSLAUGHT",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["charge", "movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Khorne", "Legiones Daemonica"],
+          text: "When this unit ends a move, until the end of the phase, this model can move over terrain features as though they were not there.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "skulls-beget-blood-blood-legion-chaos-daemons",
+          name: "SKULLS BEGET BLOOD",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Khorne", "Legiones Daemonica"],
+          text: "Select one enemy unit that is not within Engagement Range of a friendly unit, within 8\" of this unit and visible to this unit. Roll 6 D6: for each 4+, that unit suffers 1 mortal wound.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "blood-begets-skulls-blood-legion-chaos-daemons",
+          name: "BLOOD BEGETS SKULLS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["charge"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Khorne", "Legiones Daemonica"],
+          text: "Until the end of the phase, this unit is eligible to declare a charge in a turn in which it Advanced.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "fools-flight-blood-legion-chaos-daemons",
+          name: "FOOL\u2019S FLIGHT",
+          cp: 2,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Khorne", "Legiones Daemonica"],
+          text: "Until the end of the phase:\n  - Each time an enemy unit Falls Back, this unit is eligible to declare a charge.\n  - When a Charge is declared, units must target enemy units with a charge.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "sheathed-in-brass-blood-legion-chaos-daemons",
+          name: "SHEATHED IN BRASS",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Khorne", "Legiones Daemonica"],
+          text: "When an enemy unit targets this unit, until the end of the phase, set this unit's Save characteristic to 3+.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "cavalcade-of-chaos",
+      name: "Cavalcade of Chaos",
+      dp: 1,
+      forceDispositions: ["Disruption"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "unholy-avalanche-chaos-daemons",
+          name: "Unholy Avalanche",
+          phases: ["movement", "shooting", "charge"],
+          text: "If a friendly LEGIONES DAEMONICA MOUNTED unit fell back this turn, that unit is eligible to shoot even if it Fell Back this turn.\nIf a friendly LEGIONES DAEMONICA MOUNTED unit fell back this turn, that unit is eligible to declare a charge even if it Fell Back this turn.\nApplies to: LEGIONES DAEMONICA MOUNTED units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "apocalyptic-steeds-upgrade-cavalcade-of-chaos-chaos-daemons",
+          name: "Apocalyptic Steeds (Upgrade)",
+          cost: 10,
+          detachmentId: "cavalcade-of-chaos",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Legiones Daemonica", "Mounted"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 1\" to this unit's Move characteristic.\nApplies to: LEGIONES DAEMONICA MOUNTED units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "soul-shattering-charge-upgrade-cavalcade-of-chaos-chaos-daemons",
+          name: "Soul-shattering Charge (Upgrade)",
+          cost: 10,
+          detachmentId: "cavalcade-of-chaos",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Legiones Daemonica", "Mounted"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "If this unit charged this turn, until the end of the phase, this unit is eligible to fight from up to 3\" away.\nApplies to: LEGIONES DAEMONICA MOUNTED units.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      stratagems: [
+        {
+          id: "from-beyond-the-veil-cavalcade-of-chaos-chaos-daemons",
+          name: "FROM BEYOND THE VEIL",
+          cp: 2,
+          type: null,
+          phases: ["movement"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase, this unit can make an Ingress move.\nApplies to: LEGIONES DAEMONICA MOUNTED units.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "inescapable-manifestations-cavalcade-of-chaos-chaos-daemons",
+          name: "INESCAPABLE MANIFESTATIONS",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Legiones Daemonica", "Mounted"],
+          text: "When an enemy unit is selected to make a Fall Back move, while the triggering unit is within Engagement Range of a friendly LEGIONES DAEMONICA MOUNTED unit and the triggering unit is within Engagement Range of this unit, until the end of the phase:\n  - While the triggering unit is Battle-shocked, the triggering unit must take a Desperate Escape test, applying -1 to that test.\n  - While the triggering unit is not Battle-shocked, the triggering unit must take a Desperate Escape test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "warp-riders-cavalcade-of-chaos-chaos-daemons",
+          name: "WARP-RIDERS",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Legiones Daemonica", "Mounted"],
+          text: "When a friendly LEGIONES DAEMONICA MOUNTED unit is selected to move, until the end of the phase, that unit gains the MOBILE keyword.\nApplies to: LEGIONES DAEMONICA MOUNTED units.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "daemonic-incursion",
+      name: "Daemonic Incursion",
+      dp: 3,
+      forceDispositions: ["Take and Hold", "Disruption"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "warp-rifts-chaos-daemons",
+          name: "Warp Rifts",
+          phases: ["command", "movement"],
+          text: "When a friendly LEGIONES DAEMONICA unit is set up, if the triggering unit is using Deep Strike, while the triggering unit is wholly within The Shadow of Chaos or while the triggering unit is wholly within 6\" of a friendly unit with the BLOODTHIRSTER, GREAT UNCLEAN ONE, KAIROS FATEWEAVER, KEEPER OF SECRETS, LORD OF CHANGE, ROTIGUS, SHALAXI HELBANE or SKARBRAND keyword that shares the KHORNE, NURGLE, SLAANESH or TZEENTCH keyword with it, that unit can be set up on the battlefield more than 6\" away from all enemy models.",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "argath-the-king-of-blades-daemonic-incursion-chaos-daemons",
+          name: "A\u2019rgath, The King of Blades",
+          cost: 20,
+          detachmentId: "daemonic-incursion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Khorne", "Legiones Daemonica"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Unless the The Shadow of Chaos is active:\n  - Add 1 to the Attacks characteristic of melee weapons equipped by this model.\n  - Add 1 to the Strength characteristic of melee weapons equipped by this model.\nWhile the The Shadow of Chaos is active:\n  - Add 2 to the Attacks characteristic of melee weapons equipped by this model.\n  - Add 2 to the Strength characteristic of melee weapons equipped by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "the-everstave-daemonic-incursion-chaos-daemons",
+          name: "The Everstave",
+          cost: 25,
+          detachmentId: "daemonic-incursion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Legiones Daemonica", "Tzeentch"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Unless the The Shadow of Chaos is active, add 1 to the Strength characteristic of ranged weapons equipped by this model.\nUnless the The Shadow of Chaos is active, add 3\" to the Range characteristic of ranged weapons equipped by this model.\nWhile the The Shadow of Chaos is active, add 2 to the Strength characteristic of ranged weapons equipped by this model.\nWhile the The Shadow of Chaos is active, add 6\" to the Range characteristic of ranged weapons equipped by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "the-endless-gift-daemonic-incursion-chaos-daemons",
+          name: "The Endless Gift",
+          cost: 30,
+          detachmentId: "daemonic-incursion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Legiones Daemonica", "Nurgle"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This model has Feel No Pain 5+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "soulstealer-daemonic-incursion-chaos-daemons",
+          name: "Soulstealer",
+          cost: 15,
+          detachmentId: "daemonic-incursion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Legiones Daemonica", "Slaanesh"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Each time this model destroys an enemy model, while making melee attacks:\n  - While the The Shadow of Chaos is active:\n    - Roll one D6+1: on a 4+, this model regains up to 1 lost wound.\n  - Unless the The Shadow of Chaos is active:\n    - Roll one D6: on a 4+, this model regains up to 1 lost wound.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "corrupt-realspace-daemonic-incursion-chaos-daemons",
+          name: "CORRUPT REALSPACE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Legiones Daemonica"],
+          text: "At the start of the Command phase, until you no longer control it:\n  - Objective markers this unit controls remain under your control until your opponent's Level of Control over them is greater than yours at the end of a phase.\n  - The objective that this unit was controlling when the rule was triggered is Corrupted.\n  - The area of the battlefield within 6\" of each objective you control tagged corrupted is within your army's Shadow of Chaos.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "draught-of-terror-daemonic-incursion-chaos-daemons",
+          name: "DRAUGHT OF TERROR",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Legiones Daemonica"],
+          text: "Until the end of the phase:\n  - Improve this unit's Armour Penetration characteristic by 1.\n  - While the target is Battle-shocked, you can re-roll Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "warp-surge-daemonic-incursion-chaos-daemons",
+          name: "WARP SURGE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["charge"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Legiones Daemonica"],
+          text: "Until the end of the phase, this unit is eligible to declare a charge in a turn in which it Advanced.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "denizens-of-the-warp-daemonic-incursion-chaos-daemons",
+          name: "DENIZENS OF THE WARP",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Legiones Daemonica"],
+          text: "This unit can be set up on the battlefield more than 6\" away from all enemy models.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "the-realm-of-chaos-daemonic-incursion-chaos-daemons",
+          name: "THE REALM OF CHAOS",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "At the end of your opponent's turn:\n  - Friendly units can be placed into Strategic Reserves; they arrive in the Reinforcements step of your next Movement phase, even in the first battle round.\n  - During your Movement phase, friendly units must make an Ingress move.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "daemonic-invulnerability-daemonic-incursion-chaos-daemons",
+          name: "DAEMONIC INVULNERABILITY",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Legiones Daemonica"],
+          text: "When an enemy unit targets this unit, until the end of the phase:\n  - After a saving throw is made, you can re-roll a saving throw roll of 1.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "legion-of-excess",
+      name: "Legion of Excess",
+      dp: 2,
+      forceDispositions: ["Priority Assets"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "beguiling-aura-chaos-daemons",
+          name: "Beguiling Aura",
+          phases: ["charge"],
+          text: "Friendly LEGIONES DAEMONICA SLAANESH units are eligible to declare a charge even if they Fell Back this turn.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "seductive-gambit-chaos-daemons",
+          name: "Seductive Gambit",
+          phases: ["shooting", "charge", "fight"],
+          text: "Friendly LEGIONES DAEMONICA SLAANESH units gain the Seductive Gambit ability.\nWhen this unit ends a Charge move, you can use this ability, until the end of the turn:\n  - This unit loses the Fights First rule.\n  - You can re-roll Hit rolls.\n  - You can re-roll Wound rolls of 1.\nApplies to: LEGIONES DAEMONICA SLAANESH units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "false-majesty-aura-legion-of-excess-chaos-daemons",
+          name: "False Majesty (Aura)",
+          cost: 30,
+          detachmentId: "legion-of-excess",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Legiones Daemonica", "Slaanesh"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While making melee attacks, while a friendly LEGIONES DAEMONICA SLAANESH unit (excluding MONSTER units) is within 6\" of this model, add 1 to that unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dreaming-crown-aura-legion-of-excess-chaos-daemons",
+          name: "Dreaming Crown (Aura)",
+          cost: 30,
+          detachmentId: "legion-of-excess",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Legiones Daemonica", "Slaanesh"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While making melee attacks, while a friendly LEGIONES DAEMONICA SLAANESH unit (excluding MONSTER units) is within 6\" of this model, add 1 to that unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "avatar-of-perfection-legion-of-excess-chaos-daemons",
+          name: "Avatar of Perfection",
+          cost: 15,
+          detachmentId: "legion-of-excess",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Legiones Daemonica", "Monster", "Slaanesh"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the start of each phase, you can use this ability, while a friendly unit other than this unit is not within 6\" of this model:\n  - You can re-roll the Advance roll.\n  - You can re-roll the Charge roll.\n  - This model ignores any modifiers to its Move characteristics.\n  - This model ignores any modifiers to its Charge and Advance rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "soul-glutton-legion-of-excess-chaos-daemons",
+          name: "Soul Glutton",
+          cost: 10,
+          detachmentId: "legion-of-excess",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Legiones Daemonica", "Monster", "Slaanesh"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the end of the Fight phase, you can use this ability, if this model has destroyed one or more enemy models this phase, this model regains up to D3 lost wounds.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "rapturous-agony-legion-of-excess-chaos-daemons",
+          name: "THIEVES OF PAIN",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Legiones Daemonica", "Slaanesh"],
+          text: "When an enemy unit targets a friendly LEGIONES DAEMONICA SLAANESH unit (excluding MONSTER or VEHICLE units), when the attack's S is more than the target's T, until the end of the phase, subtract 1 from the attacking unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "archagonists-legion-of-excess-chaos-daemons",
+          name: "ARCHAGONISTS",
+          cp: 2,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase:\n  - Add 1 to the first target's Wound rolls.\n  - Add 1 to the second target's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "sensory-excruciation-legion-of-excess-chaos-daemons",
+          name: "SENSORY EXCRUCIATION",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Legiones Daemonica", "Monster", "Slaanesh"],
+          text: "Until the end of the phase:\n  For each unit: While this unit is on the battlefield and this unit is within The Shadow of Chaos, while this unit is Below Half-strength, that unit must take a Battle-shock test, applying -1 to that test; unless this unit is Below Half-strength, that unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "phantasmal-longing-legion-of-excess-chaos-daemons",
+          name: "PHANTASMAL LONGING",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["charge", "movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Legiones Daemonica", "Slaanesh"],
+          text: "When this unit ends a move, until the end of the phase, this model can move over terrain features as though they were not there.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "cavalcade-of-blades-legion-of-excess-chaos-daemons",
+          name: "CAVALCADE OF BLADES",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["charge"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Legiones Daemonica", "Slaanesh"],
+          text: "Each time a friendly LEGIONES DAEMONICA SLAANESH unit ends a Charge move:\n  - Select one enemy unit that is within Engagement Range of this unit:\n    - Unless this unit has the MONSTER keyword, roll one D6 for each friendly model in this unit that is within Engagement Range of the selected unit: for each 4+, that unit suffers 1 mortal wound.\n    - If this unit has the MONSTER keyword, roll 6 D6: for each 4+, that unit suffers 1 mortal wound.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "overwhelming-excess-legion-of-excess-chaos-daemons",
+          name: "OVERWHELMING EXCESS",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Legiones Daemonica", "Slaanesh"],
+          text: "When an enemy unit targets this unit, until the end of the phase, subtract 1 from the attacking unit's Hit rolls.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "lords-of-the-warp",
+      name: "Lords of the Warp",
+      dp: 1,
+      forceDispositions: ["Take and Hold"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "loci-of-power-chaos-daemons",
+          name: "Loci of Power",
+          phases: ["command", "fight"],
+          text: "Improve friendly CHARACTER LEGIONES DAEMONICA units (excluding MONSTER units)'s Leadership characteristic by 1.\nImprove friendly CHARACTER LEGIONES DAEMONICA units (excluding MONSTER units)'s Objective Control characteristic by 1.\nApplies to: LEGIONES DAEMONICA CHARACTER units (excluding MONSTER units).",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "swollen-with-power-upgrade-lords-of-the-warp-chaos-daemons",
+          name: "Swollen with Power (Upgrade)",
+          cost: 10,
+          detachmentId: "lords-of-the-warp",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Character", "Legiones Daemonica"]],
+          datasheetGroups: [],
+          excluded: ["Monster"],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 2 to this model's Wounds characteristic.\nApplies to: LEGIONES DAEMONICA CHARACTER units (excluding MONSTER units).",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "bilious-blessing-lords-of-the-warp-chaos-daemons",
+          name: "BILIOUS BLESSING",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Character", "Legiones Daemonica", "Nurgle"],
+          text: "At the start of your Shooting phase, select one enemy unit visible to this model that is within 8\" of this unit. Roll 7 D6: for each 4+, that unit suffers 1 mortal wound.\nApplies to: LEGIONES DAEMONICA CHARACTER NURGLE units (excluding MONSTER units).",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "carnival-of-excess-lords-of-the-warp-chaos-daemons",
+          name: "CARNIVAL OF EXCESS",
+          cp: 1,
+          type: null,
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase:\n  - This unit gains the Fights First ability.\n  - This unit is eligible to fight, and must be the next unit selected to fight.\nApplies to: LEGIONES DAEMONICA CHARACTER SLAANESH units (excluding MONSTER units).",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "call-to-murder-lords-of-the-warp-chaos-daemons",
+          name: "CALL TO MURDER",
+          cp: 1,
+          type: null,
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Character", "Khorne", "Legiones Daemonica"],
+          text: "When a friendly CHARACTER KHORNE LEGIONES DAEMONICA unit (excluding MONSTER units) is selected to fight, if the triggering unit charged this turn, until the end of the phase, improve the Attacks characteristic of melee weapons equipped by models in that unit by 1.\nApplies to: LEGIONES DAEMONICA CHARACTER KHORNE units (excluding MONSTER units).",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "skirling-magicks-lords-of-the-warp-chaos-daemons",
+          name: "SKIRLING MAGICKS",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Character", "Legiones Daemonica", "Tzeentch"],
+          text: "When a friendly CHARACTER LEGIONES DAEMONICA TZEENTCH unit (excluding MONSTER units) is selected to shoot, until the end of the phase, ranged weapons equipped by models in that unit gain [LETHAL HITS].\nApplies to: LEGIONES DAEMONICA CHARACTER TZEENTCH units (excluding MONSTER units).",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "plague-legion",
+      name: "Plague Legion",
+      dp: 2,
+      forceDispositions: ["Take and Hold"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "melancholic-miasma-chaos-daemons",
+          name: "Melancholic Miasma",
+          phases: ["command"],
+          text: "While an enemy unit is within 9\" of a friendly LEGIONES DAEMONICA NURGLE unit, that unit counts as being within The Shadow of Chaos.\nSelect one enemy unit that is within The Shadow of Chaos. During the Command phase, that unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "cankerblight-aura-plague-legion-chaos-daemons",
+          name: "Cankerblight (Aura)",
+          cost: 15,
+          detachmentId: "plague-legion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Legiones Daemonica", "Nurgle"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When an enemy unit (excluding MONSTER or VEHICLE units) fails a Battle-shock test, you can use this ability, while the triggering unit is within 6\" of this model, for this activation:\n  - Destroy 1 model in the triggering unit (chosen by its controlling player).\n  - Your army's Daemonic Terror rule inflicts no mortal wounds on the triggering unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "maggot-maws-plague-legion-chaos-daemons",
+          name: "Maggot Maws",
+          cost: 15,
+          detachmentId: "plague-legion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Legiones Daemonica", "Nurgle"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "During your Shooting phase, for this activation:\n  - Select one enemy unit that is within 6\" of this model:\n    - That unit must take a Battle-shock test.\n    - Roll one D6: on a 3+, that unit suffers D3 mortal wounds.\n    - Your army's Daemonic Terror rule inflicts no mortal wounds on that unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "droning-shroud-aura-plague-legion-chaos-daemons",
+          name: "Droning Shroud (Aura)",
+          cost: 35,
+          detachmentId: "plague-legion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Legiones Daemonica", "Monster", "Nurgle"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While a friendly LEGIONES DAEMONICA NURGLE unit is within 6\" of this model, while the attacking unit is within 18\" of this unit, enemy units can target that unit with ranged weapons.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "font-of-spores-aura-plague-legion-chaos-daemons",
+          name: "Font of Spores (Aura)",
+          cost: 20,
+          detachmentId: "plague-legion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Legiones Daemonica", "Monster", "Nurgle"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While a friendly LEGIONES DAEMONICA NURGLE unit is within 6\" of this model, improve that unit's Armour Penetration characteristic by 1.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "seeping-virulence-plague-legion-chaos-daemons",
+          name: "SEEPING VIRULENCE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Legiones Daemonica", "Nurgle"],
+          text: "Until the end of the phase, this unit scores Critical Hits on Hit rolls of 5+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "fever-visions-plague-legion-chaos-daemons",
+          name: "FEVER VISIONS",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Legiones Daemonica", "Nurgle"],
+          text: "Until the end of the phase, add 1 to this unit's Hit rolls.\nAfter this unit resolves its attacks, until the end of the phase:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence. That unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "foetid-resurgence-plague-legion-chaos-daemons",
+          name: "FOETID RESURGENCE",
+          cp: 2,
+          type: "strategic-ploy",
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Legiones Daemonica", "Nurgle"],
+          text: "Unless this unit has the BATTLELINE keyword, unless this unit has the MONSTER keyword, return 1 destroyed model (excluding CHARACTER models) to this unit, each with its full wounds remaining.\nIf this unit has the BATTLELINE keyword, unless this unit has the MONSTER keyword, return D3 destroyed models (excluding CHARACTER models) to this unit, each with its full wounds remaining.\nIf this unit has the MONSTER keyword, one model in this unit regains up to D3+1 lost wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "rot-and-renewal-plague-legion-chaos-daemons",
+          name: "ROT AND RENEWAL",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["charge", "movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Legiones Daemonica", "Nurgle"],
+          text: "When this unit ends a move, until the end of the phase, this unit can move over terrain features as though they were not there.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "murkshadows-plague-legion-chaos-daemons",
+          name: "MURKSHADOWS",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Infantry", "Legiones Daemonica", "Nurgle"],
+          text: "When this unit ends a Normal move, until the end of the phase, add 5\" to this unit's Move characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "plague-of-woes-plague-legion-chaos-daemons",
+          name: "PLAGUE OF WOES",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "scintillating-legion",
+      name: "Scintillating Legion",
+      dp: 2,
+      forceDispositions: ["Priority Assets"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "fates-in-flux-chaos-daemons",
+          name: "Fates In Flux",
+          phases: ["command"],
+          text: "If this unit has the LEGIONES DAEMONICA and TZEENTCH keywords, until the end of the phase, discard a die from your Flux tokens and use its value in place of an Advance, Hit, Wound, Damage, saving throw or Hazard roll.",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "inescapable-eye-scintillating-legion-chaos-daemons",
+          name: "Inescapable Eye",
+          cost: 15,
+          detachmentId: "scintillating-legion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Legiones Daemonica", "Tzeentch"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "During your Command phase, while this model is on the battlefield, if your opponent has one or more Flux tokens, you gain 1 Flux token.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "infernal-puppeteer-scintillating-legion-chaos-daemons",
+          name: "Infernal Puppeteer",
+          cost: 20,
+          detachmentId: "scintillating-legion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Legiones Daemonica", "Monster", "Tzeentch"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When this unit is selected to shoot, during your Shooting phase, until this unit has resolved its ranged attacks:\n  For each enemy unit: While this unit is visible to a friendly LEGIONES DAEMONICA TZEENTCH unit, add 9\" to that unit's detection range.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "neverblade-scintillating-legion-chaos-daemons",
+          name: "Neverblade",
+          cost: 25,
+          detachmentId: "scintillating-legion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Legiones Daemonica", "Monster", "Tzeentch"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Improve the Strength characteristic of melee weapons equipped by this model by 2.\nImprove the Attacks characteristic of melee weapons equipped by this model by 1.\nImprove the Armour Penetration characteristic of melee weapons equipped by this model by 1.\nWhile making melee attacks, add 1 to this model's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "improbable-shield-aura-scintillating-legion-chaos-daemons",
+          name: "Improbable Shield (Aura)",
+          cost: 30,
+          detachmentId: "scintillating-legion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Legiones Daemonica", "Tzeentch"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While a friendly LEGIONES DAEMONICA TZEENTCH unit is within 6\" of this model, that unit has Feel No Pain 4+ against Psychic Attacks and mortal wounds.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "impossible-eclipse-scintillating-legion-chaos-daemons",
+          name: "IMPOSSIBLE ECLIPSE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Legiones Daemonica", "Monster", "Tzeentch"],
+          text: "Until the end of the phase:\n  Choose one of the following:\n    - No man's land is within your army's Shadow of Chaos.\n    - Your opponent's deployment zone is within your army's Shadow of Chaos.\n    - Spend 1 Flux token; no man's land and your opponent's deployment zone are within your army's Shadow of Chaos.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "pyrogenesis-scintillating-legion-chaos-daemons",
+          name: "PYROGENESIS",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Legiones Daemonica", "Tzeentch"],
+          text: "Until the end of the phase:\n  - You can: while this unit is not designated as Pyrogenesis Flux Spent, spend 1 Flux token; this unit is designated as Pyrogenesis Flux Spent until the end of the phase.\n  - While this unit is not designated as Pyrogenesis Flux Spent, add 2 to this unit's Strength characteristic.\n  - While this unit is designated as Pyrogenesis Flux Spent, add 3 to this unit's Strength characteristic.\n  - While this unit is designated as Pyrogenesis Flux Spent, improve this unit's Armour Penetration characteristic by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "flickering-reality-scintillating-legion-chaos-daemons",
+          name: "FLICKERING REALITY",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "fateborne-nightmares-scintillating-legion-chaos-daemons",
+          name: "FATEBORNE NIGHTMARES",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["charge", "movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Legiones Daemonica", "Tzeentch"],
+          text: "When this unit ends a move, until the end of the phase, this unit can move over terrain features as though they were not there.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "ficklefire-scintillating-legion-chaos-daemons",
+          name: "FICKLEFIRE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Legiones Daemonica", "Tzeentch"],
+          text: "Until the end of the phase:\n  - This unit is eligible to shoot even if it is within Engagement Range of enemy units.\n  - When an enemy model is destroyed, until the end of the phase:\n    - Roll one D6: on a 5+, while that model is within Engagement Range of this unit, after the attacking unit resolves its attacks, this unit suffers 1 mortal wound.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "delirium-unmade-scintillating-legion-chaos-daemons",
+          name: "DELIRIUM UNMADE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "shadow-legion",
+      name: "Shadow Legion",
+      dp: 2,
+      forceDispositions: ["Purge the Foe"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [
+        "daemon-prince-of-chaos",
+        "daemon-prince-of-chaos-with-wings",
+        "epidemius",
+        "horticulous-slimux",
+        "kairos-fateweaver",
+        "karanak",
+        "rotigus",
+        "shalaxi-helbane",
+        "skarbrand",
+        "skulltaker",
+        "syllesske",
+        "the-blue-scribes",
+        "the-changeling",
+        "the-masque-of-slaanesh"
+      ],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "first-prince-of-chaos-chaos-daemons",
+          name: "First Prince of Chaos",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "If your Army Faction is CHAOS DAEMONS:\n  - Friendly KHORNE SHADOW LEGION units gain the Murderer\u2019s Cowl ability:\n    - Ranged weapons equipped by models in this unit gain [ASSAULT].\n    - This unit is eligible to declare a charge in a turn in which it Advanced.\n  - Friendly SHADOW LEGION TZEENTCH units gain the Penumbral Puppetry ability:\n    - This unit gains the Stealth ability.\n    - Against melee attacks, subtract 1 from the attacking unit's Hit rolls.\n  - Friendly NURGLE SHADOW LEGION units gain the Gloam Rot ability:\n    - When the attack's S is more than the target's T, subtract 1 from the attacking unit's Wound rolls.\n  - Friendly SHADOW LEGION SLAANESH units gain the Shadow\u2019s Caress ability:\n    - Your opponent cannot target this unit with Overwatch.\n  - Friendly SHADOW LEGION UNDIVIDED units gain the Disciples of Be\u2019lakor ability:\n    - This unit gains Dark Pacts, whatever your Army Faction is.\n    - If this unit has the BE'LAKOR keyword, this unit's Dark Pact rolls automatically succeed.\n    - If this unit is a SHADOW LEGION HERETIC ASTARTES unit, this unit gains the Deep Strike ability.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "leaping-shadows-shadow-legion-chaos-daemons",
+          name: "Leaping Shadows",
+          cost: 25,
+          detachmentId: "shadow-legion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Shadow Legion"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit gains the Scouts 9\" ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "mantle-of-gloom-aura-shadow-legion-chaos-daemons",
+          name: "Mantle of Gloom (Aura)",
+          cost: 20,
+          detachmentId: "shadow-legion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Shadow Legion"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While an enemy unit is within Engagement Range of this unit, subtract 1 from that unit's Objective Control characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "fade-to-darkness-shadow-legion-chaos-daemons",
+          name: "Fade to Darkness",
+          cost: 30,
+          detachmentId: "shadow-legion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Shadow Legion"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the end of the Fight phase, you can use this ability, if this unit has destroyed one or more enemy units this phase, while this unit is unengaged, this unit can be placed into Strategic Reserves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "malice-made-manifest-shadow-legion-chaos-daemons",
+          name: "Malice Made Manifest",
+          cost: 25,
+          detachmentId: "shadow-legion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Shadow Legion"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the start of the Fight phase:\n  - Select one enemy unit that is within Engagement Range of this unit:\n    - Roll one D6:\n      - On 1: Nothing happens.\n      - On 2-5: That unit suffers D3 mortal wounds.\n      - On 6: That unit suffers 3 mortal wounds.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "spiteful-demise-shadow-legion-chaos-daemons",
+          name: "SPITEFUL DEMISE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Shadow Legion"],
+          text: "Each time a friendly SHADOW LEGION unit is destroyed, before its Deadly Demise roll is made, until the end of the phase:\n  - This unit is eligible to be targeted with Stratagems even if it has just been destroyed.\n  For each enemy unit within Engagement Range of this unit:\n    - If this unit has the SLAANESH keyword:\n      - Roll one D6:\n        - On 1: Nothing happens.\n        - On 2-3: That unit suffers D3 mortal wounds.\n        - On 4-6: That unit suffers 3 mortal wounds.\n    - Unless this unit has the SLAANESH keyword:\n      - Roll one D6:\n        - On 1-3: Nothing happens.\n        - On 4-5: That unit suffers D3 mortal wounds.\n        - On 6: That unit suffers 3 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "channelled-wrath-shadow-legion-chaos-daemons",
+          name: "CHANNELLED WRATH",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Shadow Legion"],
+          text: "Until the end of the phase:\n  - Melee weapons equipped by models in this unit gain [LANCE].\n  - If this unit has the KHORNE keyword, improve the Armour Penetration characteristic of melee weapons equipped by models in this unit by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "death-denied-shadow-legion-chaos-daemons",
+          name: "DEATH DENIED",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Shadow Legion"],
+          text: "One model in this unit regains up to 3 lost wounds.\nIf this unit has the TZEENTCH keyword, return 1 destroyed model (excluding CHARACTER models) to this unit, each with its full wounds remaining.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "encroaching-darkness-shadow-legion-chaos-daemons",
+          name: "ENCROACHING DARKNESS",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase:\n  - The first target's weapons gain [IGNORES COVER].\n  - The second target's weapons gain [IGNORES COVER].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "shade-path-shadow-legion-chaos-daemons",
+          name: "SHADE PATH",
+          cp: 2,
+          type: "battle-tactic",
+          phases: ["charge"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Shadow Legion"],
+          text: "At the start of your opponent's Charge phase, until the end of the phase:\n  - Select one enemy unit visible to this model that is within 12\" of this unit:\n    - When a Charge is declared:\n      - Subtract 1 from this unit's Charge rolls.\n      - If this unit has the NURGLE keyword, that unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "binding-shadow-shadow-legion-chaos-daemons",
+          name: "BINDING SHADOW",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "At the end of your opponent's Fight phase:\n  - The first target must be placed into Strategic Reserves.\n  - The second target must be placed into Strategic Reserves.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "warptide",
+      name: "Warptide",
+      dp: 1,
+      forceDispositions: ["Reconnaissance"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "shudderblink-chaos-daemons",
+          name: "Shudderblink",
+          phases: ["movement", "shooting", "charge"],
+          text: "When a friendly BATTLELINE LEGIONES DAEMONICA unit is selected to make an Advance move, until the end of the turn:\n  - Ranged weapons equipped by that unit gain [ASSAULT].\n  - That unit is eligible to declare a charge.\nApplies to: LEGIONES DAEMONICA BATTLELINE units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "bane-forged-weapons-upgrade-warptide-chaos-daemons",
+          name: "Bane-forged Weapons (Upgrade)",
+          cost: 15,
+          detachmentId: "warptide",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Battleline", "Legiones Daemonica"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Improve this unit's Strength characteristic by 1.\nApplies to: LEGIONES DAEMONICA BATTLELINE units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "soul-hungry-slaughterers-upgrade-warptide-chaos-daemons",
+          name: "Soul-hungry Slaughterers (Upgrade)",
+          cost: 10,
+          detachmentId: "warptide",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Battleline", "Legiones Daemonica"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When you target this unit with the Heroic Intervention Stratagem or when you target this unit with the Fire Overwatch Stratagem, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.\nApplies to: LEGIONES DAEMONICA BATTLELINE units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "soulseeing-warptide-chaos-daemons",
+          name: "SOULSEEING",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Battleline", "Legiones Daemonica"],
+          text: "At the start of your Shooting phase, until the end of the phase, select one enemy unit visible to this model that is within 12\" of this unit. Add 6\" to that unit's detection range.\nApplies to: LEGIONES DAEMONICA BATTLELINE units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "incorporeal-entities-warptide-chaos-daemons",
+          name: "INCORPOREAL ENTITIES",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Battleline", "Legiones Daemonica"],
+          text: "When an enemy unit targets a friendly BATTLELINE LEGIONES DAEMONICA unit, against ranged attacks, when the attack's S is more than the target's T, until the end of the phase, subtract 1 from the attacking unit's Wound rolls.\nApplies to: LEGIONES DAEMONICA BATTLELINE units.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "daemonic-infestation-warptide-chaos-daemons",
+          name: "DAEMONIC INFESTATION",
+          cp: 1,
+          type: null,
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Battleline", "Legiones Daemonica"],
+          text: "This unit regains up to 3 lost wounds.\nApplies to: LEGIONES DAEMONICA BATTLELINE units (excluding PINK or HORRORS units).",
+          generated: true,
+          quality: null
+        }
+      ]
+    }
+  ]
+});

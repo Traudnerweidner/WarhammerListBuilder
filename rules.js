@@ -562,11 +562,11 @@ var ListRules = (function () {
         tiers[j - 1] = swap;
       }
     }
-    chosen = tiers[0];
+    chosen = null;
     for (i = 0; i < tiers.length; i += 1) {
       if (models >= tiers[i][0]) chosen = tiers[i];
     }
-    return chosen[2];
+    return chosen ? chosen[2] : null;
   }
 
   function pointsTable(unit, detachmentIds) {
@@ -590,10 +590,17 @@ var ListRules = (function () {
   function unitCost(unit, models, ordinal, counts, detachmentIds) {
     var base;
     var wargear;
+    var table;
     if (!unit || !integer(models, 1) || !integer(ordinal, 1)) return { points: null, base: null, wargear: null };
-    base = tierCost(pointsTable(unit, isArray(detachmentIds) ? detachmentIds : []), models, ordinal);
+    table = pointsTable(unit, isArray(detachmentIds) ? detachmentIds : []);
+    base = tierCost(table, models, ordinal);
+    if (base === null && table !== unit.points) base = tierCost(unit.points, models, ordinal);
     wargear = counts ? wargearPoints(unit, counts) : null;
     return { points: base === null || wargear === null ? null : base + wargear, base: base, wargear: wargear };
+  }
+
+  function hasEnhancement(entry) {
+    return entry.enhancementId !== null && typeof entry.enhancementId !== 'undefined';
   }
 
   function priceEntries(state) {
@@ -613,8 +620,8 @@ var ListRules = (function () {
       ordinals[entry.unitId] = ordinal;
       unit = findUnit(entry.unitId);
       cost = unitCost(unit, entry.models, ordinal, unit ? loadoutCounts(unit, entry.models, entry.split, entry.loadout) : null, detachmentIds);
-      item = entry.enhancementId ? enhancement(entry.enhancementId) : null;
-      cost.enhancement = entry.enhancementId ? (item ? item.cost : null) : 0;
+      item = hasEnhancement(entry) ? enhancement(entry.enhancementId) : null;
+      cost.enhancement = hasEnhancement(entry) ? (item ? item.cost : null) : 0;
       cost.points = cost.points === null || cost.enhancement === null ? null : cost.points + cost.enhancement;
       cost.ordinal = ordinal;
       cost.provisional = !!(unit && unit.pointsProvisional);
@@ -627,18 +634,41 @@ var ListRules = (function () {
 
   function keywordSet(unit, entry, detachmentIds) {
     var set = {};
+    var chosen;
     var i;
     if (!unit) return set;
     for (i = 0; i < unit.owned.length; i += 1) set[unit.owned[i]] = true;
     for (i = 0; i < unit.detachmentKeywords.length; i += 1) {
       if (contains(detachmentIds, unit.detachmentKeywords[i][1])) set[unit.detachmentKeywords[i][0]] = true;
     }
-    for (i = 0; entry && isArray(entry.keywords) && i < entry.keywords.length; i += 1) set[entry.keywords[i]] = true;
+    chosen = activeKeywords(unit, entry, detachmentIds);
+    for (i = 0; i < chosen.length; i += 1) set[chosen[i]] = true;
     return set;
   }
 
   function choiceGroup(id) {
     return active ? byId(active.choiceGroups, id) : null;
+  }
+
+  function choiceActive(unit, keyword, detachmentIds) {
+    var group;
+    var i;
+    for (i = 0; i < unit.choiceKeywords.length; i += 1) {
+      if (unit.choiceKeywords[i][0] !== keyword) continue;
+      group = choiceGroup(unit.choiceKeywords[i][1]);
+      if (group && (group.detachmentId === null || contains(detachmentIds, group.detachmentId))) return true;
+    }
+    return false;
+  }
+
+  function activeKeywords(unit, entry, detachmentIds) {
+    var result = [];
+    var i;
+    if (!unit || !entry || !isArray(entry.keywords)) return result;
+    for (i = 0; i < entry.keywords.length; i += 1) {
+      if (choiceActive(unit, entry.keywords[i], isArray(detachmentIds) ? detachmentIds : []) && !contains(result, entry.keywords[i])) result.push(entry.keywords[i]);
+    }
+    return result;
   }
 
   function keywordChoices(unit, detachmentIds) {
@@ -692,27 +722,33 @@ var ListRules = (function () {
   function bearerKeywords(unit, set, bodyguardSet) {
     var granted = {};
     var removed = {};
+    var owned = {};
     var changes;
+    var key;
     var i;
     var j;
+    for (key in set) {
+      if (Object.prototype.hasOwnProperty.call(set, key)) owned[keywordKey(key)] = true;
+    }
     if (bodyguardSet) {
       for (i = 0; i < unit.attachChanges.length; i += 1) {
         if (unit.attachChanges[i].predicate !== null && !matchesPredicate(unit.attachChanges[i].predicate, bodyguardSet)) continue;
         changes = unit.attachChanges[i].changes;
         for (j = 0; j < changes.length; j += 1) {
+          key = keywordKey(changes[j][1]);
           if (changes[j][0]) {
-            granted[changes[j][1]] = true;
-            delete removed[changes[j][1]];
+            granted[key] = true;
+            delete removed[key];
           } else {
-            removed[changes[j][1]] = true;
-            delete granted[changes[j][1]];
+            removed[key] = true;
+            delete granted[key];
           }
         }
       }
     }
     return function (keyword) {
-      var key = keywordKey(keyword);
-      return has(granted, key) || (has(set, keyword) && !has(removed, key));
+      var name = keywordKey(keyword);
+      return has(granted, name) || (has(owned, name) && !has(removed, name));
     };
   }
 
@@ -769,13 +805,29 @@ var ListRules = (function () {
     return support ? 'support' : null;
   }
 
+  function targetRole(ctx, index) {
+    var unit = ctx.units[index];
+    var target = entryIndex(ctx.entries, ctx.entries[index].attachedTo);
+    var targetId;
+    var group;
+    var i;
+    if (!unit.attach || target < 0 || target === index || !ctx.units[target]) return null;
+    targetId = ctx.units[target].id;
+    if (contains(unit.attach.ids, targetId)) return unit.attachmentRole || null;
+    for (i = 0; i < unit.attach.groups.length; i += 1) {
+      group = unit.attach.groups[i];
+      if (group.role && contains(group.ids, targetId) && groupApplies(group, ctx.rosterIds)) return group.role;
+    }
+    return null;
+  }
+
   function attachmentRoleIn(ctx, index) {
     var unit = ctx.units[index];
     var entry = ctx.entries[index];
     var item = entry.enhancementId ? enhancement(entry.enhancementId) : null;
     var role;
     if (!unit) return null;
-    role = conditionalRole(unit, ctx.rosterIds) || unit.attachmentRole;
+    role = targetRole(ctx, index) || conditionalRole(unit, ctx.rosterIds) || unit.attachmentRole;
     if (!role && item && item.bodyguards.length) role = 'leader';
     return role || null;
   }
@@ -868,7 +920,7 @@ var ListRules = (function () {
       issues.push({ code: code, message: message });
     }
     if (!contains(ctx.detachmentIds, item.detachmentId)) issue('enhancement-wrong-detachment', item.name + ' is not from a selected detachment (' + entry.id + ').');
-    if (!unit.characterBase && !contains(entry.keywords || [], 'Character') && !item.nonCharacter) {
+    if (!unit.characterBase && !has(set, 'Character') && !item.nonCharacter) {
       issue('enhancement-on-non-character', item.name + ' can only be taken by a CHARACTER (' + entry.id + ').');
     }
     if ((unit.role === 'epic-hero' || has(set, 'Epic Hero')) && !item.epicHero) issue('enhancement-on-epic-hero', item.name + ' cannot be given to an EPIC HERO (' + entry.id + ').');
@@ -921,10 +973,38 @@ var ListRules = (function () {
 
   function availableEnhancements(state, index) {
     var list = enhancements(isArray(state.detachments) ? state.detachments : []);
+    var entries = isArray(state.entries) ? state.entries : [];
+    var size = has(battleSizes, state.battleSize) ? battleSizes[state.battleSize] : null;
+    var entry = entries[index];
+    var uses = {};
+    var counted = {};
+    var countedTotal = 0;
+    var groupTaken = false;
+    var root;
+    var other;
+    var item;
     var result = [];
     var i;
+    if (!entry) return result;
+    root = entryIndex(entries, entry.attachedTo) >= 0 ? entry.attachedTo : entry.id;
+    for (i = 0; i < entries.length; i += 1) {
+      if (i === index || !hasEnhancement(entries[i])) continue;
+      other = entries[i];
+      uses[other.enhancementId] = countOf(uses, other.enhancementId) + 1;
+      item = enhancement(other.enhancementId);
+      if (item && item.counts && !has(counted, item.id)) {
+        counted[item.id] = true;
+        countedTotal += 1;
+      }
+      if (typeof root === 'string' && (other.id === root || other.attachedTo === root)) groupTaken = true;
+    }
     for (i = 0; i < list.length; i += 1) {
-      if (enhancementEligible(state, index, list[i])) result.push(list[i]);
+      item = list[i];
+      if (item.id !== entry.enhancementId) {
+        if (groupTaken || countOf(uses, item.id) >= item.maxTargets) continue;
+        if (size && item.counts && !has(counted, item.id) && countedTotal >= size.enhancements) continue;
+      }
+      if (enhancementEligible(state, index, item)) result.push(item);
     }
     return result;
   }
@@ -948,10 +1028,26 @@ var ListRules = (function () {
   function warlordCandidates(state) {
     var ctx = context(state);
     var result = [];
+    var narrowed;
+    var supreme = [];
     var i;
+    var j;
+    function narrow(test) {
+      narrowed = [];
+      for (j = 0; j < result.length; j += 1) if (test(ctx.units[entryIndex(ctx.entries, result[j])])) narrowed.push(result[j]);
+      if (narrowed.length) result = narrowed;
+    }
     for (i = 0; i < ctx.entries.length; i += 1) {
       if (ctx.units[i] && !warlordBarred(ctx, i) && warlordCharacter(ctx, i)) result.push(ctx.entries[i].id);
     }
+    for (i = 0; i < ctx.detachments.length; i += 1) {
+      if (!ctx.detachments[i].mandatoryWarlords.length) continue;
+      narrow(function (unit) { return contains(ctx.detachments[i].mandatoryWarlords, unit.id); });
+    }
+    for (i = 0; i < ctx.entries.length; i += 1) {
+      if (ctx.units[i] && supremeCommander(ctx, i) && !warlordBarred(ctx, i)) supreme.push(ctx.units[i].id);
+    }
+    if (supreme.length) narrow(function (unit) { return contains(supreme, unit.id); });
     return result;
   }
 
@@ -1254,7 +1350,7 @@ var ListRules = (function () {
       entry = entries[i];
       if (!ctx.units[i]) continue;
       if (entry.attachedTo === null || typeof entry.attachedTo === 'undefined') {
-        if (roles[i] === 'support' && (ctx.units[i].characterBase || contains(entry.keywords || [], 'Character'))) {
+        if (roles[i] === 'support' && (ctx.units[i].characterBase || has(ctx.sets[i], 'Character'))) {
           fail(result, 'leader-must-attach', 'Support character must attach to a unit: ' + entry.id + '.');
         }
       } else {
@@ -1346,6 +1442,11 @@ var ListRules = (function () {
       if (result.dp > result.dpLimit) fail(result, 'detachment-points-over', 'Detachment DP limit exceeded: ' + result.dp + '/' + result.dpLimit + '.');
     }
     if (!ids.length) result.warnings.push('No detachment selected.');
+    if (ids.length && !state.forceDisposition) {
+      result.warnings.push('No Force Disposition selected.');
+    } else if (state.forceDisposition && !contains(forceDispositions(ids), state.forceDisposition)) {
+      result.warnings.push('Force Disposition ' + state.forceDisposition + ' is not offered by any selected detachment.');
+    }
     for (i = 0; i < entries.length; i += 1) result.roles.push(attachmentRoleIn(ctx, i));
     for (i = 0; i < entries.length; i += 1) {
       entry = entries[i];
@@ -1383,7 +1484,7 @@ var ListRules = (function () {
         result.total.unknown += 1;
         result.warnings.push('Unknown points for ' + entry.id + '; total includes only known costs.');
       }
-      if (entry.enhancementId !== null && typeof entry.enhancementId !== 'undefined') {
+      if (hasEnhancement(entry)) {
         item = enhancement(entry.enhancementId);
         if (!item) {
           fail(result, 'unknown-enhancement', 'Unknown enhancement for ' + entry.id + ': ' + entry.enhancementId + '.');
@@ -1442,7 +1543,7 @@ var ListRules = (function () {
 
   function fresh(factionId) {
     return { version: STATE_VERSION, factionId: typeof factionId === 'string' ? factionId : null, name: '',
-      battleSize: 'strike-force', budget: 2000, detachments: [], warlordId: null, entries: [] };
+      battleSize: 'strike-force', budget: 2000, detachments: [], forceDisposition: null, warlordId: null, entries: [] };
   }
 
   function storedFaction(value) {
@@ -1534,7 +1635,7 @@ var ListRules = (function () {
         loadout = copy(loadout);
       }
       enhancementId = null;
-      if (!legacy && entry.enhancementId !== null) {
+      if (!legacy && entry.enhancementId !== null && typeof entry.enhancementId !== 'undefined') {
         if (typeof entry.enhancementId === 'string' && enhancement(entry.enhancementId)) enhancementId = entry.enhancementId;
         else notices.push({ code: 'enhancement-removed', entryId: id, unitId: unit.id });
       } else if (legacy && value.version === 2 && entry.enhancementId !== null && typeof entry.enhancementId !== 'undefined') {
@@ -1567,14 +1668,56 @@ var ListRules = (function () {
       notices.push({ code: 'warlord-removed' });
     }
     for (i = 0; i < value.detachments.length; i += 1) {
-      if (typeof value.detachments[i] !== 'string' || contains(result.detachments, value.detachments[i])) return null;
+      if (typeof value.detachments[i] !== 'string') return null;
+      if (contains(result.detachments, value.detachments[i])) continue;
       if (!findDetachment(value.detachments[i])) {
         notices.push({ code: 'detachment-removed', detachmentId: value.detachments[i] });
         continue;
       }
       result.detachments.push(value.detachments[i]);
     }
+    for (i = 0; i < result.entries.length; i += 1) {
+      entry = result.entries[i];
+      unit = findUnit(entry.unitId);
+      keywordsList = activeKeywords(unit, entry, result.detachments);
+      if (keywordsList.length !== entry.keywords.length) {
+        notices.push({ code: 'keywords-reset', entryId: entry.id, unitId: entry.unitId });
+        entry.keywords = keywordsList;
+      }
+    }
+    if (!legacy && value.forceDisposition !== null && typeof value.forceDisposition !== 'undefined') {
+      if (typeof value.forceDisposition === 'string' && contains(allDispositions(), value.forceDisposition)) result.forceDisposition = value.forceDisposition;
+      else notices.push({ code: 'disposition-removed', name: String(value.forceDisposition).slice(0, 60) });
+    }
     return { state: result, notices: notices };
+  }
+
+  function allDispositions() {
+    var result = [];
+    var i;
+    var j;
+    if (!active) return result;
+    for (i = 0; i < active.detachments.length; i += 1) {
+      for (j = 0; j < active.detachments[i].forceDispositions.length; j += 1) {
+        if (!contains(result, active.detachments[i].forceDispositions[j])) result.push(active.detachments[i].forceDispositions[j]);
+      }
+    }
+    return result;
+  }
+
+  function forceDispositions(detachmentIds) {
+    var result = [];
+    var detachment;
+    var i;
+    var j;
+    for (i = 0; i < (detachmentIds || []).length; i += 1) {
+      detachment = findDetachment(detachmentIds[i]);
+      if (!detachment) continue;
+      for (j = 0; j < detachment.forceDispositions.length; j += 1) {
+        if (!contains(result, detachment.forceDispositions[j])) result.push(detachment.forceDispositions[j]);
+      }
+    }
+    return result;
   }
 
   return {
@@ -1606,7 +1749,9 @@ var ListRules = (function () {
     pointsTable: pointsTable,
     unitCost: unitCost,
     priceEntries: priceEntries,
+    forceDispositions: forceDispositions,
     keywordSet: keywordSet,
+    activeKeywords: activeKeywords,
     keywordChoices: keywordChoices,
     attachmentRole: attachmentRole,
     attachmentTargets: attachmentTargets,

@@ -50,8 +50,52 @@ function phasesOf(pairs) {
   return [...out];
 }
 
+const generatedCache = new Map();
+
+export function generatedText(abilityId) {
+  if (!abilityId) return null;
+  if (generatedCache.has(abilityId)) return generatedCache.get(abilityId);
+  const ability = ds.abilities.get(abilityId);
+  let result = null;
+  if (ability && ability.raw.stub !== true) {
+    const text = ability.describe().trim();
+    if (text && !/^Nothing happens\.?$/i.test(text)) {
+      const notes = ability.raw.community_notes ?? "";
+      const quality = /\[APPROX\]|partial|approximat/i.test(notes) ? "approx"
+        : ability.raw.game_version?.dataslate === "pre-launch-provisional" ? "provisional" : null;
+      result = { text, quality };
+    }
+  }
+  generatedCache.set(abilityId, result);
+  return result;
+}
+
+let manualTexts = null;
+
+function withText(record, overlayText, abilityId, key, where) {
+  if (overlayText) return Object.assign(record, { text: overlayText, generated: false, quality: null });
+  const manual = manualTexts ? manualTexts.lookup(key, record.name, where) : "";
+  if (manual) return Object.assign(record, { text: manual, generated: false, quality: null });
+  const generated = generatedText(abilityId);
+  if (!generated && manualTexts) manualTexts.missing(key, record.name, where);
+  return Object.assign(record, { text: generated ? generated.text : "", generated: !!generated, quality: generated ? generated.quality : null });
+}
+
 function abilityRecord(id) {
   return id ? ds.abilities.get(id)?.raw ?? null : null;
+}
+
+function bsdataIds(record) {
+  return (record.external_refs ?? []).filter((entry) => entry.namespace === "bsdata").map((entry) => entry.id);
+}
+
+function itemRefs(view, items) {
+  const refs = {};
+  for (const weapon of view.weapons) {
+    if (!(weapon.id in items)) continue;
+    for (const id of bsdataIds(weapon.raw)) refs[id] = weapon.id;
+  }
+  return refs;
 }
 
 function itemNames(view, composition) {
@@ -149,24 +193,25 @@ function convertUnit(view, faction, armyKeywords, poolIds, poolViews, overlay, L
   const converted = convertLoadout(composition);
   const items = itemNames(view, composition);
   const keywords = keywordData(raw, armyKeywords);
-  const overlayUnit = overlay ? overlay.unit(raw.id) : null;
+  const texts = overlay?.texts ? overlay : null;
+  const overlayUnit = texts ? texts.unit(raw.id) : null;
   const abilities = [];
   raw.ability_ids.forEach((reference, index) => {
     const ability = view.abilities[index];
     if (!ability || ability.id !== abilityRefs.abilityRefId(reference)) throw new Error(`${raw.id}: ability order mismatch`);
     const value = abilityRefs.abilityRefValue(reference);
     const kind = ability.raw.ability_type === "core" ? "core" : ability.raw.ability_type === "faction" ? "faction" : "unit";
-    const text = overlay && kind === "unit" ? overlay.abilityText(raw.id, ability.name) : "";
-    if (overlay && kind === "unit" && !text) report.missingTexts.push(`${raw.name}: ${ability.name}`);
-    abilities.push({
+    const text = texts && kind === "unit" ? texts.abilityText(raw.id, ability.name) : "";
+    if (texts && kind === "unit" && !text) report.missingTexts.push(`${raw.name}: ${ability.name}`);
+    const record = {
       id: ability.id,
       name: ability.name,
       label: kind === "core" ? coreAbilityLabel(ability.id, ability.name, value) : ability.name,
       kind,
       wargear: abilityRefs.abilityRefWargear(reference) ?? null,
-      phases: phasesOf([["ability", ability.id]]),
-      text
-    });
+      phases: phasesOf([["ability", ability.id]])
+    };
+    abilities.push(kind === "unit" ? withText(record, text, ability.id, "ability:" + ability.id, raw.name) : Object.assign(record, { text: "", generated: false, quality: null }));
   });
   const probe = { unit: { id: raw.id, name: raw.name, items, loadout: converted.layout, sizes: [] } };
   const built = buildSizes(raw, composition, converted, ListRules, probe);
@@ -175,6 +220,9 @@ function convertUnit(view, faction, armyKeywords, poolIds, poolViews, overlay, L
   return {
     id: raw.id,
     name: raw.name,
+    aliases: (raw.aliases ?? []).slice(),
+    bsdata: bsdataIds(raw),
+    itemRefs: itemRefs(view, items),
     role: raw.role ?? null,
     attachmentRole: raw.attachment_role ?? null,
     hint: overlay?.hints[raw.id] ?? "",
@@ -230,19 +278,18 @@ function convertDetachment(raw, overlay, report) {
   const ruleIds = raw.detachment_rule_ids ?? (raw.detachment_rule_id ? [raw.detachment_rule_id] : []);
   const rules = ruleIds.map((id, index) => {
     const ability = abilityRecord(id);
-    return {
+    return withText({
       id,
       name: ability ? ability.name : id,
-      text: index === 0 ? textFor(overlayDetachment, "rule") : "",
       phases: phasesOf([["ability", id], ["detachment-rule", id], ["detachment-rule", raw.id]])
-    };
+    }, index === 0 ? textFor(overlayDetachment, "rule") : "", id, "rule:" + id, "Detachment " + raw.name);
   });
   const enhancements = (raw.enhancement_ids ?? []).map((id) => {
     const item = ds.enhancements.get(id);
     if (!item) throw new Error(`${raw.id}: unknown enhancement ${id}`);
     const overlayItem = overlay ? overlay.enhancement(raw.id, item.name) : null;
     if (overlay && !overlayItem) report.missingTexts.push(`Enhancement ${item.name}`);
-    return {
+    return withText({
       id: item.id,
       name: item.name,
       cost: item.cost ?? 0,
@@ -260,18 +307,17 @@ function convertDetachment(raw, overlay, report) {
       excluded: item.exclusion_keywords ?? [],
       bodyguards: item.attachment_bodyguard_ids ?? [],
       provisional: item.points_provisional === true,
-      text: textFor(overlayItem, "effect"),
       restriction: textFor(overlayItem, "restriction"),
       note: textFor(overlayItem, "ruleNote"),
       phases: phasesOf([["ability", item.ability_id], ["enhancement", item.id]])
-    };
+    }, textFor(overlayItem, "effect"), item.ability_id, "enhancement:" + item.id, "Detachment " + raw.name);
   });
   const stratagems = (raw.stratagem_ids ?? []).map((id) => {
     const item = ds.stratagems.get(id);
     if (!item) throw new Error(`${raw.id}: unknown stratagem ${id}`);
     const overlayItem = overlay ? overlay.stratagem(raw.id, item.name) : null;
     if (overlay && !overlayItem) report.missingTexts.push(`Stratagem ${item.name}`);
-    return {
+    return withText({
       id: item.id,
       name: overlayItem ? overlayItem.name : item.name,
       cp: item.cp_cost,
@@ -279,9 +325,8 @@ function convertDetachment(raw, overlay, report) {
       phases: (item.phases ?? []).slice(),
       turn: item.player_turn ?? "either",
       timing: item.timing ?? null,
-      targetKeywords: item.target_restrictions?.required_keywords ?? [],
-      text: textFor(overlayItem, "effect")
-    };
+      targetKeywords: item.target_restrictions?.required_keywords ?? []
+    }, textFor(overlayItem, "effect"), item.ability_id, "stratagem:" + item.id, "Detachment " + raw.name);
   });
   return {
     id: raw.id,
@@ -307,7 +352,8 @@ export function alliance(keywords) {
   return "Xenos";
 }
 
-export function convertFaction(factionId, overlay, ListRules) {
+export function convertFaction(factionId, overlay, ListRules, manual = null) {
+  manualTexts = manual;
   const faction = ds.factions.get(factionId).raw;
   const report = { notes: [], skipped: [], missingTexts: [] };
   const armyKeywords = new Set(faction.keywords ?? []);
@@ -318,7 +364,8 @@ export function convertFaction(factionId, overlay, ListRules) {
     const unit = convertUnit(view, faction, armyKeywords, poolIds, poolViews, overlay, ListRules, report);
     if (unit.sizes.length) units.push(unit);
   }
-  const detachments = factionDetachments(factionId).map((raw) => convertDetachment(raw, overlay, report));
+  const texts = overlay?.texts ? overlay : null;
+  const detachments = factionDetachments(factionId).map((raw) => convertDetachment(raw, texts, report));
   const groupIds = new Set(units.flatMap((unit) => unit.choiceKeywords.map((entry) => entry[1])));
   const choiceGroups = ds.keywordChoiceGroups.all
     .filter((group) => groupIds.has(group.id))
@@ -334,15 +381,14 @@ export function convertFaction(factionId, overlay, ListRules) {
   const armyRules = (faction.faction_rule_ids ?? []).map((id) => {
     const ability = abilityRecord(id);
     const name = ability ? ability.name : id;
-    const matches = overlay?.armyRule && normalizeName(overlay.armyRule.name) === normalizeName(name);
-    if (overlay && !matches) report.missingTexts.push(`Army rule ${name}`);
-    return {
+    const matches = texts?.armyRule && normalizeName(texts.armyRule.name) === normalizeName(name);
+    if (texts && !matches) report.missingTexts.push(`Army rule ${name}`);
+    return withText({
       id,
       name,
-      text: matches ? overlay.armyRule.text : "",
-      sections: matches ? overlay.armyRule.sections : [],
+      sections: matches ? texts.armyRule.sections : [],
       phases: phasesOf([["ability", id]])
-    };
+    }, matches ? texts.armyRule.text : "", id, "army:" + id, "Fraktionsregel");
   });
   const data = {
     id: faction.id,
@@ -370,6 +416,7 @@ export function convertFaction(factionId, overlay, ListRules) {
       })
     };
   }
+  manualTexts = null;
   return { data, report };
 }
 

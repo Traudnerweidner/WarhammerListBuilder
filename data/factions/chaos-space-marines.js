@@ -1,1 +1,17325 @@
-FACTION_LIBRARY.register({"id":"chaos-space-marines","name":"Chaos Space Marines","parentId":null,"keywords":["Chaos","Heretic Astartes"],"alliance":"Chaos","armyRules":[{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","text":"","sections":[],"phases":[]},{"id":"cults-of-the-dark-gods-chaos-space-marines","name":"Cults of the Dark Gods","text":"","sections":[],"phases":[]}],"keywordLimits":[],"choiceGroups":[{"id":"daemonic-allegiance","name":"Daemonic Allegiance","detachmentId":null,"mandatory":true,"minUnits":null,"maxUnits":null},{"id":"mark-of-chaos-pactbound-zealots","name":"Mark of Chaos","detachmentId":"pactbound-zealots","mandatory":true,"minUnits":null,"maxUnits":null}],"units":[{"id":"abaddon-the-despoiler","name":"Abaddon the Despoiler","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Abaddon The Despoiler","Character","Epic Hero","Terminator","Chaos Undivided","Chaos"],"factionKeywords":["Heretic Astartes"],"owned":["Infantry","Abaddon The Despoiler","Character","Epic Hero","Terminator","Chaos Undivided","Chaos","Heretic Astartes","Abaddon the Despoiler"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,300,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["dark-destiny-chaos-space-marines","leader","supreme-commander-chaos-space-marines","warmaster-chaos-space-marines","deep-strike","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Abaddon the Despoiler","stats":{"M":"5\"","T":"6","SV":"2+","W":"9","LD":"5+","OC":"4","INV":"4+"},"notes":""}],"base":"60mm","weapons":[{"id":"drachnyen","name":"Drach\u2019nyen","type":"melee","profiles":[{"name":"Drach\u2019nyen","range":"Melee","a":"8","skill":"2+","s":"14","ap":"-4","d":"3","abilities":["Devastating Wounds"]}]},{"id":"talon-of-horus","name":"Talon of Horus","type":"ranged","profiles":[{"name":"Ranged","range":"24\"","a":"4","skill":"2+","s":"5","ap":"-1","d":"2","abilities":["Sustained Hits 1"]},{"name":"Melee","range":"Melee","a":"14","skill":"2+","s":"7","ap":"-3","d":"1","abilities":["Devastating Wounds"]}]}],"abilities":[{"id":"dark-destiny-chaos-space-marines","name":"Dark Destiny","label":"Dark Destiny","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"supreme-commander-chaos-space-marines","name":"Supreme Commander","label":"Supreme Commander","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"warmaster-chaos-space-marines","name":"Warmaster","label":"Warmaster","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Abaddon the Despoiler","min":1,"max":1,"leader":false,"supreme":true,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"drachnyen":"Drach\u2019nyen","talon-of-horus":"Talon of Horus"},"loadout":{"rows":[{"name":"Abaddon the Despoiler","label":"Abaddon the Despoiler","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["drachnyen",1],["talon-of-horus",1]]]}],"alternate":[],"template":[["drachnyen",1],["talon-of-horus",1]],"bare":0,"caps":[["drachnyen",1],["talon-of-horus",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":[],"groups":[{"role":"leader","ids":["chaos-terminator-squad","chosen"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":null,"excludedDetachment":"pactbound-zealots","sharedKeyword":null},{"role":"leader","ids":["chaos-terminator-squad","chosen"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Chaos Undivided"},{"role":"leader","ids":["chaos-terminator-squad","chosen"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Nurgle"},{"role":"leader","ids":["chaos-terminator-squad","chosen"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Khorne"},{"role":"leader","ids":["chaos-terminator-squad","chosen"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Tzeentch"},{"role":"leader","ids":["chaos-terminator-squad","chosen"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Slaanesh"}]}},{"id":"accursed-cultists","name":"Accursed Cultists","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Chaos","Damned","Accursed Cultists"],"factionKeywords":["Heretic Astartes"],"owned":["Infantry","Chaos","Damned","Accursed Cultists","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":false,"points":[[8,null,90,1,2],[9,16,185,1,2],[8,null,110,3,null],[9,16,205,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["howling-horde-chaos-space-marines","feel-no-pain","scouts","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Mutant","stats":{"M":"6\"","T":"4","SV":"6+","W":"1","LD":"7+","OC":"1","INV":"-"},"notes":""},{"name":"Torment","stats":{"M":"6\"","T":"4","SV":"6+","W":"3","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"25mm","weapons":[{"id":"blasphemous-appendages","name":"Blasphemous appendages","type":"melee","profiles":[{"name":"Blasphemous appendages","range":"Melee","a":"2","skill":"4+","s":"4","ap":"0","d":"1","abilities":[]}]},{"id":"hideous-mutations-accursed-cultists","name":"Hideous mutations","type":"melee","profiles":[{"name":"Hideous mutations","range":"Melee","a":"D6+2","skill":"4+","s":"5","ap":"-1","d":"2","abilities":[]}]}],"abilities":[{"id":"howling-horde-chaos-space-marines","name":"Howling Horde","label":"Howling Horde","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 6+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 6\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Torment","min":3,"max":6,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Mutant","min":5,"max":10,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"blasphemous-appendages":"Blasphemous appendages","hideous-mutations-accursed-cultists":"Hideous mutations"},"loadout":{"rows":[{"name":"Torment","label":"Torment","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["hideous-mutations-accursed-cultists",1]]]}],"alternate":[],"template":[["hideous-mutations-accursed-cultists",1]],"bare":0,"caps":[],"individual":false},{"name":"Mutant","label":"Mutant","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["blasphemous-appendages",1]]]}],"alternate":[],"template":[["blasphemous-appendages",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":8,"splits":[{"rows":[3,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[3,6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}},{"rows":[4,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[3,7],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}},{"rows":[4,6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}},{"rows":[5,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":11,"splits":[{"rows":[3,8],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}},{"rows":[5,6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}},{"rows":[4,7],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}},{"rows":[6,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":12,"splits":[{"rows":[3,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}},{"rows":[6,6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}},{"rows":[5,7],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}},{"rows":[4,8],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":13,"splits":[{"rows":[3,10],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}},{"rows":[6,7],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}},{"rows":[5,8],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}},{"rows":[4,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":14,"splits":[{"rows":[4,10],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}},{"rows":[6,8],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}},{"rows":[5,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":15,"splits":[{"rows":[5,10],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}},{"rows":[6,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":16,"splits":[{"rows":[6,10],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"chaos-bikers","name":"Chaos Bikers","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Grenades","Chaos","Chaos Bikers"],"factionKeywords":["Heretic Astartes"],"owned":["Mounted","Grenades","Chaos","Chaos Bikers","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":false,"points":[[3,null,80,null,null],[4,6,150,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["rapid-assault-chaos-space-marines","chaos-icon-chaos-space-marines","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Chaos Biker","stats":{"M":"12\"","T":"6","SV":"3+","W":"3","LD":"6+","OC":"2","INV":"-"},"notes":""}],"base":"75 x 42mm","weapons":[{"id":"accursed-weapon","name":"Accursed weapon","type":"melee","profiles":[{"name":"Accursed weapon","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"1","abilities":[]}]},{"id":"astartes-chainsword","name":"Astartes chainsword","type":"melee","profiles":[{"name":"Astartes chainsword","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-1","d":"1","abilities":[]}]},{"id":"bolt-pistol-chaos-bikers","name":"Bolt pistol","type":"ranged","profiles":[{"name":"Bolt pistol","range":"12\"","a":"1","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Pistol"]}]},{"id":"close-combat-weapon-chaos-bikers","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close Combat Weapon","range":"Melee","a":"3","skill":"3+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"combi-bolter","name":"Combi-bolter","type":"ranged","profiles":[{"name":"Combi-bolter","range":"24\"","a":"2","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Rapid Fire 2"]}]},{"id":"combi-weapon","name":"Combi-weapon","type":"ranged","profiles":[{"name":"Combi-weapon","range":"24\"","a":"1","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Anti-Infantry 4+","Devastating Wounds","Rapid Fire 1"]}]},{"id":"flamer","name":"Flamer","type":"ranged","profiles":[{"name":"Flamer","range":"12\"","a":"D6","skill":"N/A","s":"4","ap":"0","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"meltagun","name":"Meltagun","type":"ranged","profiles":[{"name":"Meltagun","range":"12\"","a":"1","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2"]}]},{"id":"plasma-gun","name":"Plasma gun","type":"ranged","profiles":[{"name":"Standard","range":"24\"","a":"1","skill":"3+","s":"7","ap":"-2","d":"1","abilities":["Rapid Fire 1"]},{"name":"Supercharge","range":"24\"","a":"1","skill":"3+","s":"8","ap":"-3","d":"2","abilities":["Hazardous","Rapid Fire 1"]}]},{"id":"plasma-pistol","name":"Plasma pistol","type":"ranged","profiles":[{"name":"Standard","range":"12\"","a":"1","skill":"3+","s":"7","ap":"-2","d":"1","abilities":["Pistol"]},{"name":"Supercharge","range":"12\"","a":"1","skill":"3+","s":"8","ap":"-3","d":"2","abilities":["Hazardous","Pistol"]}]},{"id":"power-fist","name":"Power fist","type":"melee","profiles":[{"name":"Power fist","range":"Melee","a":"3","skill":"3+","s":"8","ap":"-2","d":"2","abilities":[]}]}],"abilities":[{"id":"rapid-assault-chaos-space-marines","name":"Rapid Assault","label":"Rapid Assault","kind":"unit","wargear":null,"phases":["shooting","charge","fight"],"text":""},{"id":"chaos-icon-chaos-space-marines","name":"Chaos Icon","label":"Chaos Icon","kind":"unit","wargear":"chaos-icon","phases":["shooting","fight"],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Biker Champion","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Chaos Biker","min":2,"max":5,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"accursed-weapon":"Accursed weapon","astartes-chainsword":"Astartes chainsword","bolt-pistol-chaos-bikers":"Bolt pistol","close-combat-weapon-chaos-bikers":"Close combat weapon","combi-bolter":"Combi-bolter","combi-weapon":"Combi-weapon","flamer":"Flamer","meltagun":"Meltagun","plasma-gun":"Plasma gun","plasma-pistol":"Plasma pistol","power-fist":"Power fist","chaos-icon":"Chaos icon"},"loadout":{"rows":[{"name":"Biker Champion","label":"Biker Champion","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["chaos-icon",1]]]},{"picks":1,"repeats":false,"choices":[[["accursed-weapon",1]],[["astartes-chainsword",1]],[["bolt-pistol-chaos-bikers",1]],[["plasma-pistol",1]],[["power-fist",1]]]},{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-chaos-bikers",1],["combi-bolter",1]]]}],"alternate":[],"template":[["bolt-pistol-chaos-bikers",1],["close-combat-weapon-chaos-bikers",1],["combi-bolter",1]],"bare":0,"caps":[["accursed-weapon",1],["astartes-chainsword",1],["bolt-pistol-chaos-bikers",1],["chaos-icon",1],["close-combat-weapon-chaos-bikers",1],["combi-bolter",1],["plasma-pistol",1],["power-fist",1]],"individual":false},{"name":"Chaos Biker","label":"Chaos Biker","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["chaos-icon",1]]]},{"picks":1,"repeats":false,"choices":[[["astartes-chainsword",1]],[["bolt-pistol-chaos-bikers",1]]]},{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-chaos-bikers",1]]]},{"picks":1,"repeats":false,"choices":[[["combi-bolter",1],["flamer",1]],[["combi-bolter",1],["meltagun",1]],[["combi-bolter",1],["plasma-gun",1]],[["combi-bolter",1]],[["combi-weapon",1]]]}],"alternate":[],"template":[["bolt-pistol-chaos-bikers",1],["close-combat-weapon-chaos-bikers",1],["combi-bolter",1]],"bare":0,"caps":[["chaos-icon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":null,"points":[[0,1,null]],"choices":[[["chaos-icon",1]]]},{"row":"Chaos Biker","points":[[0,2,null]],"choices":[[["combi-weapon",1]],[["flamer",1]],[["meltagun",1]],[["plasma-gun",1]]]}],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[1,2],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[2],[0]]}],[{"mode":"regular","picks":[[0],[1],[0],[3]]},{"mode":"regular","picks":[[0],[1],[0],[3]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[1,3],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[2],[0]]}],[{"mode":"regular","picks":[[0],[1],[0],[3]]},{"mode":"regular","picks":[[0],[1],[0],[3]]},{"mode":"regular","picks":[[0],[1],[0],[3]]}]],"unit":[]}}]},{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[2],[0]]}],[{"mode":"regular","picks":[[0],[1],[0],[3]]},{"mode":"regular","picks":[[0],[1],[0],[3]]},{"mode":"regular","picks":[[0],[1],[0],[3]]},{"mode":"regular","picks":[[0],[1],[0],[3]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[2],[0]]}],[{"mode":"regular","picks":[[0],[1],[0],[3]]},{"mode":"regular","picks":[[0],[1],[0],[3]]},{"mode":"regular","picks":[[0],[1],[0],[3]]},{"mode":"regular","picks":[[0],[1],[0],[3]]},{"mode":"regular","picks":[[0],[1],[0],[3]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"chaos-land-raider","name":"Chaos Land Raider","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Transport","Smoke","Chaos","Land Raider","Frame","Chaos Land Raider"],"factionKeywords":["Heretic Astartes"],"owned":["Vehicle","Transport","Smoke","Chaos","Land Raider","Frame","Chaos Land Raider","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":false,"points":[[1,null,220,1,2],[1,null,240,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["assault-ramp-chaos-space-marines","deadly-demise","damaged","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Chaos Land Raider","stats":{"M":"10\"","T":"12","SV":"2+","W":"16","LD":"6+","OC":"5","INV":"-"},"notes":""}],"base":"Hull","weapons":[{"id":"armoured-tracks","name":"Armoured tracks","type":"melee","profiles":[{"name":"Armoured tracks","range":"Melee","a":"6","skill":"4+","s":"8","ap":"0","d":"1","abilities":[]}]},{"id":"combi-bolter","name":"Combi-bolter","type":"ranged","profiles":[{"name":"Combi-bolter","range":"24\"","a":"2","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Rapid Fire 2"]}]},{"id":"combi-weapon-chaos-land-raider","name":"Combi-weapon","type":"ranged","profiles":[{"name":"Combi-weapon","range":"24\"","a":"1","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Anti-Infantry 4+","Devastating Wounds","Rapid Fire 1"]}]},{"id":"havoc-launcher","name":"Havoc launcher","type":"ranged","profiles":[{"name":"Havoc launcher","range":"48\"","a":"D6","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Blast"]}]},{"id":"soulshatter-lascannon","name":"Soulshatter lascannon","type":"ranged","profiles":[{"name":"Soulshatter lascannon","range":"48\"","a":"2","skill":"3+","s":"12","ap":"-3","d":"D6+1","abilities":[]}]},{"id":"twin-heavy-bolter","name":"Twin heavy bolter","type":"ranged","profiles":[{"name":"Twin heavy bolter","range":"36\"","a":"3","skill":"3+","s":"5","ap":"-1","d":"2","abilities":["Sustained Hits 1","Twin-linked"]}]}],"abilities":[{"id":"assault-ramp-chaos-space-marines","name":"Assault Ramp","label":"Assault Ramp","kind":"unit","wargear":null,"phases":["movement","charge"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-5 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":{"capacity":12,"excluded":[]},"rows":[{"name":"Chaos Land Raider","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-tracks":"Armoured tracks","combi-bolter":"Combi-bolter","combi-weapon-chaos-land-raider":"Combi-weapon","havoc-launcher":"Havoc launcher","soulshatter-lascannon":"Soulshatter lascannon","twin-heavy-bolter":"Twin heavy bolter"},"loadout":{"rows":[{"name":"Chaos Land Raider","label":"Chaos Land Raider","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["combi-bolter",1]],[["combi-weapon-chaos-land-raider",1]]]},{"picks":1,"repeats":false,"choices":[[],[["havoc-launcher",1]]]},{"picks":1,"repeats":false,"choices":[[["armoured-tracks",1],["soulshatter-lascannon",2],["twin-heavy-bolter",1]]]}],"alternate":[],"template":[["armoured-tracks",1],["soulshatter-lascannon",2],["twin-heavy-bolter",1]],"bare":0,"caps":[["armoured-tracks",1],["combi-bolter",1],["combi-weapon-chaos-land-raider",1],["havoc-launcher",1],["twin-heavy-bolter",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"chaos-lord","name":"Chaos Lord","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Grenades","Chaos","Chaos Lord"],"factionKeywords":["Heretic Astartes"],"owned":["Infantry","Character","Grenades","Chaos","Chaos Lord","Heretic Astartes"],"detachmentKeywords":[["Shadow Legion","shadow-legion"]],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":true,"points":[[1,null,95,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["chance-for-glory-chaos-space-marines","leader","lord-of-chaos-chaos-space-marines","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Chaos Lord","stats":{"M":"6\"","T":"5","SV":"3+","W":"5","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"accursed-weapon-chaos-lord","name":"Accursed weapon","type":"melee","profiles":[{"name":"Accursed weapon","range":"Melee","a":"6","skill":"2+","s":"5","ap":"-2","d":"1","abilities":[]}]},{"id":"astartes-chainsword-chaos-lord","name":"Astartes chainsword","type":"melee","profiles":[{"name":"Astartes chainsword","range":"Melee","a":"7","skill":"2+","s":"5","ap":"-1","d":"1","abilities":[]}]},{"id":"daemon-hammer","name":"Daemon hammer","type":"melee","profiles":[{"name":"Daemon hammer","range":"Melee","a":"5","skill":"3+","s":"8","ap":"-2","d":"2","abilities":["Devastating Wounds"]}]},{"id":"plasma-pistol-chaos-lord","name":"Plasma pistol","type":"ranged","profiles":[{"name":"Standard","range":"12\"","a":"1","skill":"2+","s":"7","ap":"-2","d":"1","abilities":["Pistol"]},{"name":"Supercharge","range":"12\"","a":"1","skill":"2+","s":"8","ap":"-3","d":"2","abilities":["Hazardous","Pistol"]}]},{"id":"power-fist-chaos-lord","name":"Power fist","type":"melee","profiles":[{"name":"Power fist","range":"Melee","a":"5","skill":"2+","s":"8","ap":"-2","d":"2","abilities":[]}]}],"abilities":[{"id":"chance-for-glory-chaos-space-marines","name":"Chance for Glory","label":"Chance for Glory","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"lord-of-chaos-chaos-space-marines","name":"Lord of Chaos","label":"Lord of Chaos","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Chaos Lord","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"accursed-weapon-chaos-lord":"Accursed weapon","astartes-chainsword-chaos-lord":"Astartes chainsword","daemon-hammer":"Daemon hammer","plasma-pistol-chaos-lord":"Plasma pistol","power-fist-chaos-lord":"Power fist"},"loadout":{"rows":[{"name":"Chaos Lord","label":"Chaos Lord","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["accursed-weapon-chaos-lord",1]],[["astartes-chainsword-chaos-lord",1]],[["daemon-hammer",1]]]},{"picks":1,"repeats":false,"choices":[[["plasma-pistol-chaos-lord",1]],[["power-fist-chaos-lord",1]]]}],"alternate":[],"template":[["daemon-hammer",1],["plasma-pistol-chaos-lord",1]],"bare":0,"caps":[["accursed-weapon-chaos-lord",1],["astartes-chainsword-chaos-lord",1],["daemon-hammer",1],["plasma-pistol-chaos-lord",1],["power-fist-chaos-lord",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[2],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":[],"groups":[{"role":"leader","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":null,"excludedDetachment":"pactbound-zealots","sharedKeyword":null},{"role":"leader","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Chaos Undivided"},{"role":"leader","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Nurgle"},{"role":"leader","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Khorne"},{"role":"leader","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Tzeentch"},{"role":"leader","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Slaanesh"}]}},{"id":"chaos-lord-in-terminator-armour","name":"Chaos Lord in Terminator Armour","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Chaos","Terminator","Chaos Lord","Chaos Lord in Terminator Armour"],"factionKeywords":["Heretic Astartes"],"owned":["Infantry","Character","Chaos","Terminator","Chaos Lord","Chaos Lord in Terminator Armour","Heretic Astartes"],"detachmentKeywords":[["Shadow Legion","shadow-legion"]],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":true,"points":[[1,null,90,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["formidably-resilient-chaos-space-marines","leader","deep-strike","lord-of-chaos-chaos-space-marines","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Chaos Lord in Terminator Armour","stats":{"M":"5\"","T":"6","SV":"2+","W":"6","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"chainfist-chaos-lord-in-terminator-armour","name":"Chainfist","type":"melee","profiles":[{"name":"Chainfist","range":"Melee","a":"5","skill":"3+","s":"8","ap":"-2","d":"2","abilities":["Anti-Vehicle 3+"]}]},{"id":"combi-bolter-chaos-lord-in-terminator-armour","name":"Combi-bolter","type":"ranged","profiles":[{"name":"Combi-bolter","range":"24\"","a":"2","skill":"2+","s":"5","ap":"-1","d":"1","abilities":["Rapid Fire 2"]}]},{"id":"combi-weapon-chaos-lord-in-terminator-armour","name":"Combi-weapon","type":"ranged","profiles":[{"name":"Combi-weapon","range":"24\"","a":"1","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Anti-Infantry 4+","Devastating Wounds","Rapid Fire 1"]}]},{"id":"exalted-weapon","name":"Exalted weapon","type":"melee","profiles":[{"name":"Exalted weapon","range":"Melee","a":"6","skill":"2+","s":"5","ap":"-2","d":"2","abilities":[]}]},{"id":"paired-accursed-weapons-chaos-lord-in-terminator-armour","name":"Paired accursed weapons","type":"melee","profiles":[{"name":"Paired accursed weapons","range":"Melee","a":"7","skill":"2+","s":"5","ap":"-2","d":"1","abilities":["Twin-linked"]}]},{"id":"power-fist-chaos-lord-in-terminator-armour","name":"Power fist","type":"melee","profiles":[{"name":"Power fist","range":"Melee","a":"5","skill":"2+","s":"8","ap":"-2","d":"2","abilities":[]}]}],"abilities":[{"id":"formidably-resilient-chaos-space-marines","name":"Formidably Resilient","label":"Formidably Resilient","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"lord-of-chaos-chaos-space-marines","name":"Lord of Chaos","label":"Lord of Chaos","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Chaos Lord in Terminator Armour","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"chainfist-chaos-lord-in-terminator-armour":"Chainfist","combi-bolter-chaos-lord-in-terminator-armour":"Combi-bolter","combi-weapon-chaos-lord-in-terminator-armour":"Combi-weapon","exalted-weapon":"Exalted weapon","paired-accursed-weapons-chaos-lord-in-terminator-armour":"Paired accursed weapons","power-fist-chaos-lord-in-terminator-armour":"Power fist"},"loadout":{"rows":[{"name":"Chaos Lord in Terminator Armour","label":"Chaos Lord in Terminator Armour","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["chainfist-chaos-lord-in-terminator-armour",1],["combi-bolter-chaos-lord-in-terminator-armour",1]],[["chainfist-chaos-lord-in-terminator-armour",1],["combi-weapon-chaos-lord-in-terminator-armour",1]],[["combi-bolter-chaos-lord-in-terminator-armour",1],["exalted-weapon",1]],[["combi-bolter-chaos-lord-in-terminator-armour",1],["power-fist-chaos-lord-in-terminator-armour",1]],[["combi-weapon-chaos-lord-in-terminator-armour",1],["exalted-weapon",1]],[["combi-weapon-chaos-lord-in-terminator-armour",1],["power-fist-chaos-lord-in-terminator-armour",1]],[["paired-accursed-weapons-chaos-lord-in-terminator-armour",1]]]}],"alternate":[],"template":[],"bare":0,"caps":[["chainfist-chaos-lord-in-terminator-armour",1],["combi-bolter-chaos-lord-in-terminator-armour",1],["combi-weapon-chaos-lord-in-terminator-armour",1],["exalted-weapon",1],["paired-accursed-weapons-chaos-lord-in-terminator-armour",1],["power-fist-chaos-lord-in-terminator-armour",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[2]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":[],"groups":[{"role":"leader","ids":["chaos-terminator-squad"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":null,"excludedDetachment":"pactbound-zealots","sharedKeyword":null},{"role":"leader","ids":["chaos-terminator-squad"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Chaos Undivided"},{"role":"leader","ids":["chaos-terminator-squad"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Nurgle"},{"role":"leader","ids":["chaos-terminator-squad"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Khorne"},{"role":"leader","ids":["chaos-terminator-squad"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Tzeentch"},{"role":"leader","ids":["chaos-terminator-squad"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Slaanesh"}]}},{"id":"chaos-lord-with-jump-pack","name":"Chaos Lord with Jump Pack","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Jump Pack","Fly","Grenades","Chaos","Chaos Lord","Chaos Lord with Jump Pack"],"factionKeywords":["Heretic Astartes"],"owned":["Infantry","Character","Jump Pack","Fly","Grenades","Chaos","Chaos Lord","Chaos Lord with Jump Pack","Heretic Astartes"],"detachmentKeywords":[["Shadow Legion","shadow-legion"]],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":true,"points":[[1,null,85,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["cruel-hunter-chaos-space-marines","leader","deep-strike","lord-of-chaos-chaos-space-marines","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Chaos Lord with Jump Pack","stats":{"M":"12\"","T":"5","SV":"3+","W":"5","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"accursed-weapon-chaos-lord-with-jump-pack","name":"Accursed weapon","type":"melee","profiles":[{"name":"Accursed weapon","range":"Melee","a":"6","skill":"2+","s":"5","ap":"-2","d":"1","abilities":[]}]},{"id":"bolt-pistol-chaos-lord-with-jump-pack","name":"Bolt Pistol","type":"ranged","profiles":[{"name":"Bolt Pistol","range":"12\"","a":"1","skill":"2+","s":"5","ap":"-1","d":"1","abilities":["Pistol"]}]},{"id":"plasma-pistol-chaos-lord-with-jump-pack","name":"Plasma pistol","type":"ranged","profiles":[{"name":"Standard","range":"12\"","a":"1","skill":"2+","s":"7","ap":"-2","d":"1","abilities":["Pistol"]},{"name":"Supercharge","range":"12\"","a":"1","skill":"2+","s":"8","ap":"-3","d":"2","abilities":["Hazardous","Pistol"]}]},{"id":"power-fist-chaos-lord-with-jump-pack","name":"Power fist","type":"melee","profiles":[{"name":"Power fist","range":"Melee","a":"5","skill":"2+","s":"8","ap":"-2","d":"2","abilities":[]}]},{"id":"twin-lightning-claws","name":"Twin lightning claws","type":"melee","profiles":[{"name":"Twin lightning claws","range":"Melee","a":"6","skill":"2+","s":"5","ap":"-2","d":"1","abilities":["Twin-linked"]}]}],"abilities":[{"id":"cruel-hunter-chaos-space-marines","name":"Cruel Hunter","label":"Cruel Hunter","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"lord-of-chaos-chaos-space-marines","name":"Lord of Chaos","label":"Lord of Chaos","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Chaos Lord with Jump Pack","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"accursed-weapon-chaos-lord-with-jump-pack":"Accursed weapon","bolt-pistol-chaos-lord-with-jump-pack":"Bolt Pistol","plasma-pistol-chaos-lord-with-jump-pack":"Plasma pistol","power-fist-chaos-lord-with-jump-pack":"Power fist","twin-lightning-claws":"Twin lightning claws"},"loadout":{"rows":[{"name":"Chaos Lord with Jump Pack","label":"Chaos Lord with Jump Pack","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["accursed-weapon-chaos-lord-with-jump-pack",1],["bolt-pistol-chaos-lord-with-jump-pack",1]],[["accursed-weapon-chaos-lord-with-jump-pack",1],["plasma-pistol-chaos-lord-with-jump-pack",1]],[["bolt-pistol-chaos-lord-with-jump-pack",1],["power-fist-chaos-lord-with-jump-pack",1]],[["plasma-pistol-chaos-lord-with-jump-pack",1],["power-fist-chaos-lord-with-jump-pack",1]],[["twin-lightning-claws",1]]]}],"alternate":[],"template":[["accursed-weapon-chaos-lord-with-jump-pack",1],["bolt-pistol-chaos-lord-with-jump-pack",1]],"bare":0,"caps":[["accursed-weapon-chaos-lord-with-jump-pack",1],["bolt-pistol-chaos-lord-with-jump-pack",1],["plasma-pistol-chaos-lord-with-jump-pack",1],["power-fist-chaos-lord-with-jump-pack",1],["twin-lightning-claws",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":[],"groups":[{"role":"leader","ids":["raptors"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":null,"excludedDetachment":"pactbound-zealots","sharedKeyword":null},{"role":"leader","ids":["raptors"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Chaos Undivided"},{"role":"leader","ids":["raptors"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Nurgle"},{"role":"leader","ids":["raptors"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Khorne"},{"role":"leader","ids":["raptors"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Tzeentch"},{"role":"leader","ids":["raptors"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Slaanesh"}]}},{"id":"chaos-predator-annihilator","name":"Chaos Predator Annihilator","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Smoke","Chaos","Predator Annihilator","Frame","Chaos Predator Annihilator"],"factionKeywords":["Heretic Astartes"],"owned":["Vehicle","Smoke","Chaos","Predator Annihilator","Frame","Chaos Predator Annihilator","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":false,"points":[[1,null,140,1,2],[1,null,150,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["annihilator-chaos-space-marines","deadly-demise","damaged","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Chaos Predator Annihilator","stats":{"M":"10\"","T":"10","SV":"3+","W":"11","LD":"6+","OC":"3","INV":"-"},"notes":""}],"base":"Hull","weapons":[{"id":"armoured-tracks-chaos-predator-annihilator","name":"Armoured tracks","type":"melee","profiles":[{"name":"Armoured tracks","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"combi-bolter","name":"Combi-bolter","type":"ranged","profiles":[{"name":"Combi-bolter","range":"24\"","a":"2","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Rapid Fire 2"]}]},{"id":"combi-weapon-chaos-predator-annihilator","name":"Combi-weapon","type":"ranged","profiles":[{"name":"Combi-weapon","range":"24\"","a":"1","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Anti-Infantry 4+","Devastating Wounds","Rapid Fire 1"]}]},{"id":"havoc-launcher","name":"Havoc launcher","type":"ranged","profiles":[{"name":"Havoc launcher","range":"48\"","a":"D6","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Blast"]}]},{"id":"heavy-bolter-chaos-predator-annihilator","name":"Heavy bolter","type":"ranged","profiles":[{"name":"Heavy bolter","range":"36\"","a":"3","skill":"3+","s":"5","ap":"-1","d":"2","abilities":["Sustained Hits 1"]}]},{"id":"lascannon","name":"Lascannon","type":"ranged","profiles":[{"name":"Lascannon","range":"48\"","a":"1","skill":"3+","s":"12","ap":"-3","d":"D6+1","abilities":[]}]},{"id":"predator-twin-lascannon","name":"Predator twin lascannon","type":"ranged","profiles":[{"name":"Predator twin lascannon","range":"48\"","a":"1","skill":"3+","s":"14","ap":"-3","d":"D6+1","abilities":["Twin-linked"]}]}],"abilities":[{"id":"annihilator-chaos-space-marines","name":"Annihilator","label":"Annihilator","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Chaos Predator Annihilator","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-tracks-chaos-predator-annihilator":"Armoured tracks","combi-bolter":"Combi-bolter","combi-weapon-chaos-predator-annihilator":"Combi-weapon","havoc-launcher":"Havoc launcher","heavy-bolter-chaos-predator-annihilator":"Heavy bolter","lascannon":"Lascannon","predator-twin-lascannon":"Predator twin lascannon"},"loadout":{"rows":[{"name":"Chaos Predator Annihilator","label":"Chaos Predator Annihilator","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["combi-bolter",1]],[["combi-weapon-chaos-predator-annihilator",1]]]},{"picks":1,"repeats":false,"choices":[[],[["havoc-launcher",1]]]},{"picks":1,"repeats":false,"choices":[[],[["heavy-bolter-chaos-predator-annihilator",2]],[["lascannon",2]]]},{"picks":1,"repeats":false,"choices":[[["armoured-tracks-chaos-predator-annihilator",1],["predator-twin-lascannon",1]]]}],"alternate":[],"template":[["armoured-tracks-chaos-predator-annihilator",1],["predator-twin-lascannon",1]],"bare":0,"caps":[["armoured-tracks-chaos-predator-annihilator",1],["combi-bolter",1],["combi-weapon-chaos-predator-annihilator",1],["havoc-launcher",1],["predator-twin-lascannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"chaos-predator-destructor","name":"Chaos Predator Destructor","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Smoke","Chaos","Predator Destructor","Frame","Chaos Predator Destructor"],"factionKeywords":["Heretic Astartes"],"owned":["Vehicle","Smoke","Chaos","Predator Destructor","Frame","Chaos Predator Destructor","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":false,"points":[[1,null,145,1,2],[1,null,155,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["destructor-chaos-space-marines","deadly-demise","damaged","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Chaos Predator Destructor","stats":{"M":"10\"","T":"10","SV":"3+","W":"11","LD":"6+","OC":"3","INV":"-"},"notes":""}],"base":"Hull","weapons":[{"id":"armoured-tracks-chaos-predator-destructor","name":"Armoured tracks","type":"melee","profiles":[{"name":"Armoured tracks","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"combi-bolter","name":"Combi-bolter","type":"ranged","profiles":[{"name":"Combi-bolter","range":"24\"","a":"2","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Rapid Fire 2"]}]},{"id":"combi-weapon-chaos-predator-destructor","name":"Combi-weapon","type":"ranged","profiles":[{"name":"Combi-weapon","range":"24\"","a":"1","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Anti-Infantry 4+","Devastating Wounds","Rapid Fire 1"]}]},{"id":"havoc-launcher","name":"Havoc launcher","type":"ranged","profiles":[{"name":"Havoc launcher","range":"48\"","a":"D6","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Blast"]}]},{"id":"heavy-bolter-chaos-predator-destructor","name":"Heavy bolter","type":"ranged","profiles":[{"name":"Heavy bolter","range":"36\"","a":"3","skill":"3+","s":"5","ap":"-1","d":"2","abilities":["Sustained Hits 1"]}]},{"id":"lascannon","name":"Lascannon","type":"ranged","profiles":[{"name":"Lascannon","range":"48\"","a":"1","skill":"3+","s":"12","ap":"-3","d":"D6+1","abilities":[]}]},{"id":"predator-autocannon","name":"Predator autocannon","type":"ranged","profiles":[{"name":"Predator autocannon","range":"48\"","a":"4","skill":"3+","s":"9","ap":"-1","d":"3","abilities":["Rapid Fire 2"]}]}],"abilities":[{"id":"destructor-chaos-space-marines","name":"Destructor","label":"Destructor","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Chaos Predator Destructor","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-tracks-chaos-predator-destructor":"Armoured tracks","combi-bolter":"Combi-bolter","combi-weapon-chaos-predator-destructor":"Combi-weapon","havoc-launcher":"Havoc launcher","heavy-bolter-chaos-predator-destructor":"Heavy bolter","lascannon":"Lascannon","predator-autocannon":"Predator autocannon"},"loadout":{"rows":[{"name":"Chaos Predator Destructor","label":"Chaos Predator Destructor","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["combi-bolter",1]],[["combi-weapon-chaos-predator-destructor",1]]]},{"picks":1,"repeats":false,"choices":[[],[["havoc-launcher",1]]]},{"picks":1,"repeats":false,"choices":[[],[["heavy-bolter-chaos-predator-destructor",2]],[["lascannon",2]]]},{"picks":1,"repeats":false,"choices":[[["armoured-tracks-chaos-predator-destructor",1],["predator-autocannon",1]]]}],"alternate":[],"template":[["armoured-tracks-chaos-predator-destructor",1],["predator-autocannon",1]],"bare":0,"caps":[["armoured-tracks-chaos-predator-destructor",1],["combi-bolter",1],["combi-weapon-chaos-predator-destructor",1],["havoc-launcher",1],["predator-autocannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"chaos-rhino","name":"Chaos Rhino","role":"dedicated-transport","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Transport","Dedicated Transport","Smoke","Chaos","Rhino","Frame","Chaos Rhino"],"factionKeywords":["Heretic Astartes"],"owned":["Vehicle","Transport","Dedicated Transport","Smoke","Chaos","Rhino","Frame","Chaos Rhino","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":false,"points":[[1,null,65,1,3],[1,null,75,4,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["firing-deck","self-repair-chaos-space-marines","deadly-demise","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Chaos Rhino","stats":{"M":"12\"","T":"9","SV":"3+","W":"10","LD":"6+","OC":"2","INV":"-"},"notes":""}],"base":"Hull","weapons":[{"id":"armoured-tracks-chaos-rhino","name":"Armoured tracks","type":"melee","profiles":[{"name":"Armoured tracks","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"combi-bolter","name":"Combi-bolter","type":"ranged","profiles":[{"name":"Combi-bolter","range":"24\"","a":"2","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Rapid Fire 2"]}]},{"id":"combi-weapon-chaos-rhino","name":"Combi-weapon","type":"ranged","profiles":[{"name":"Combi-weapon","range":"24\"","a":"1","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Anti-Infantry 4+","Devastating Wounds","Rapid Fire 1"]}]},{"id":"havoc-launcher","name":"Havoc launcher","type":"ranged","profiles":[{"name":"Havoc launcher","range":"48\"","a":"D6","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Blast"]}]}],"abilities":[{"id":"firing-deck","name":"Firing Deck","label":"Firing Deck 2","kind":"core","wargear":null,"phases":["movement","shooting"],"text":""},{"id":"self-repair-chaos-space-marines","name":"Self Repair","label":"Self Repair","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":{"capacity":12,"excluded":["Jump Pack"]},"rows":[{"name":"Chaos Rhino","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-tracks-chaos-rhino":"Armoured tracks","combi-bolter":"Combi-bolter","combi-weapon-chaos-rhino":"Combi-weapon","havoc-launcher":"Havoc launcher"},"loadout":{"rows":[{"name":"Chaos Rhino","label":"Chaos Rhino","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-tracks-chaos-rhino",1]]]},{"picks":1,"repeats":false,"choices":[[["combi-bolter",1],["combi-weapon-chaos-rhino",1],["havoc-launcher",1]],[["combi-bolter",1],["combi-weapon-chaos-rhino",1]],[["combi-bolter",1],["havoc-launcher",1]],[["combi-bolter",1]],[["combi-bolter",2],["havoc-launcher",1]],[["combi-bolter",2]],[["combi-weapon-chaos-rhino",1],["havoc-launcher",1]],[["havoc-launcher",1]]]}],"alternate":[],"template":[["armoured-tracks-chaos-rhino",1],["combi-bolter",1]],"bare":0,"caps":[["armoured-tracks-chaos-rhino",1],["combi-bolter",2],["combi-weapon-chaos-rhino",1],["havoc-launcher",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[3]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"chaos-spawn","name":"Chaos Spawn","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Beast","Chaos","Chaos Spawn"],"factionKeywords":["Heretic Astartes"],"owned":["Beast","Chaos","Chaos Spawn","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":false,"points":[[2,null,60,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["feel-no-pain","mind-breaking-mutations-chaos-space-marines","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Chaos Spawn","stats":{"M":"8\"","T":"5","SV":"4+","W":"4","LD":"7+","OC":"0","INV":"-"},"notes":""}],"base":"50mm","weapons":[{"id":"hideous-mutations-chaos-spawn","name":"Hideous mutations","type":"melee","profiles":[{"name":"Hideous mutations","range":"Melee","a":"D6+2","skill":"4+","s":"5","ap":"-1","d":"2","abilities":[]}]}],"abilities":[{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 5+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"mind-breaking-mutations-chaos-space-marines","name":"Mind-breaking Mutations (Aura)","label":"Mind-breaking Mutations (Aura)","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Chaos Spawn","min":2,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"hideous-mutations-chaos-spawn":"Hideous mutations"},"loadout":{"rows":[{"name":"Chaos Spawn","label":"Chaos Spawn","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["hideous-mutations-chaos-spawn",1]]]}],"alternate":[],"template":[["hideous-mutations-chaos-spawn",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"chaos-terminator-squad","name":"Chaos Terminator Squad","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Chaos","Terminator","Chaos Terminator Squad"],"factionKeywords":["Heretic Astartes"],"owned":["Infantry","Chaos","Terminator","Chaos Terminator Squad","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":false,"points":[[5,null,185,1,2],[6,10,370,1,2],[5,null,215,3,null],[6,10,400,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["despoilers-chaos-space-marines","deep-strike","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Chaos Terminator","stats":{"M":"5\"","T":"6","SV":"2+","W":"3","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"accursed-weapon","name":"Accursed weapon","type":"melee","profiles":[{"name":"Accursed weapon","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"1","abilities":[]}]},{"id":"chainfist","name":"Chainfist","type":"melee","profiles":[{"name":"Chainfist","range":"Melee","a":"3","skill":"4+","s":"8","ap":"-2","d":"2","abilities":["Anti-Vehicle 3+"]}]},{"id":"combi-bolter","name":"Combi-bolter","type":"ranged","profiles":[{"name":"Combi-bolter","range":"24\"","a":"2","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Rapid Fire 2"]}]},{"id":"combi-weapon-chaos-terminator-squad","name":"Combi-weapon","type":"ranged","profiles":[{"name":"Combi-weapon","range":"24\"","a":"1","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Anti-Infantry 4+","Devastating Wounds","Rapid Fire 1"]}]},{"id":"heavy-flamer","name":"Heavy flamer","type":"ranged","profiles":[{"name":"Heavy flamer","range":"12\"","a":"D6","skill":"N/A","s":"5","ap":"-1","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"paired-accursed-weapons-chaos-terminator-squad","name":"Paired accursed weapons","type":"melee","profiles":[{"name":"Paired accursed weapons","range":"Melee","a":"5","skill":"3+","s":"5","ap":"-2","d":"1","abilities":["Twin-linked"]}]},{"id":"power-fist","name":"Power fist","type":"melee","profiles":[{"name":"Power fist","range":"Melee","a":"3","skill":"3+","s":"8","ap":"-2","d":"2","abilities":[]}]},{"id":"reaper-autocannon","name":"Reaper autocannon","type":"ranged","profiles":[{"name":"Reaper autocannon","range":"36\"","a":"4","skill":"3+","s":"7","ap":"-1","d":"1","abilities":["Devastating Wounds","Sustained Hits 1"]}]}],"abilities":[{"id":"despoilers-chaos-space-marines","name":"Despoilers","label":"Despoilers","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Terminator Champion","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Chaos Terminator","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"accursed-weapon":"Accursed weapon","chainfist":"Chainfist","combi-bolter":"Combi-bolter","combi-weapon-chaos-terminator-squad":"Combi-weapon","heavy-flamer":"Heavy flamer","paired-accursed-weapons-chaos-terminator-squad":"Paired accursed weapons","power-fist":"Power fist","reaper-autocannon":"Reaper autocannon"},"loadout":{"rows":[{"name":"Terminator Champion","label":"Terminator Champion","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["accursed-weapon",1]],[["chainfist",1]],[["power-fist",1]]]},{"picks":1,"repeats":false,"choices":[[["combi-bolter",1]],[["combi-weapon-chaos-terminator-squad",1]]]}],"alternate":[{"picks":1,"repeats":false,"choices":[[["paired-accursed-weapons-chaos-terminator-squad",1]]]}],"template":[["accursed-weapon",1],["combi-bolter",1]],"bare":0,"caps":[["accursed-weapon",1],["chainfist",1],["combi-bolter",1],["combi-weapon-chaos-terminator-squad",1],["paired-accursed-weapons-chaos-terminator-squad",1],["power-fist",1]],"individual":false},{"name":"Chaos Terminator","label":"Chaos Terminator","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["accursed-weapon",1]],[["chainfist",1]],[["power-fist",1]]]},{"picks":1,"repeats":false,"choices":[[["combi-bolter",1]],[["combi-weapon-chaos-terminator-squad",1]],[["heavy-flamer",1]],[["reaper-autocannon",1]]]}],"alternate":[{"picks":1,"repeats":false,"choices":[[["paired-accursed-weapons-chaos-terminator-squad",1]]]}],"template":[["accursed-weapon",1],["combi-bolter",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":null,"points":[[0,1,null],[10,2,null]],"choices":[[["chainfist",1]]]},{"row":null,"points":[[0,1,null],[10,2,null]],"choices":[[["paired-accursed-weapons-chaos-terminator-squad",1]]]},{"row":null,"points":[[0,3,null],[10,6,null]],"choices":[[["power-fist",1]]]},{"row":"Chaos Terminator","points":[[0,1,null],[10,2,null]],"choices":[[["heavy-flamer",1]],[["reaper-autocannon",1]]]}],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"chaos-vindicator","name":"Chaos Vindicator","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Smoke","Chaos","Vindicator","Frame","Chaos Vindicator"],"factionKeywords":["Heretic Astartes"],"owned":["Vehicle","Smoke","Chaos","Vindicator","Frame","Chaos Vindicator","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":false,"points":[[1,null,180,1,2],[1,null,190,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","siege-shield-chaos-space-marines","damaged","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Chaos Vindicator","stats":{"M":"9\"","T":"11","SV":"2+","W":"11","LD":"6+","OC":"3","INV":"-"},"notes":""}],"base":"Hull","weapons":[{"id":"armoured-tracks-chaos-vindicator","name":"Armoured tracks","type":"melee","profiles":[{"name":"Armoured tracks","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"combi-bolter","name":"Combi-bolter","type":"ranged","profiles":[{"name":"Combi-bolter","range":"24\"","a":"2","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Rapid Fire 2"]}]},{"id":"combi-weapon-chaos-vindicator","name":"Combi-weapon","type":"ranged","profiles":[{"name":"Combi-weapon","range":"24\"","a":"1","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Anti-Infantry 4+","Devastating Wounds","Rapid Fire 1"]}]},{"id":"demolisher-cannon","name":"Demolisher cannon","type":"ranged","profiles":[{"name":"Demolisher cannon","range":"24\"","a":"D6+3","skill":"3+","s":"14","ap":"-3","d":"D6","abilities":["Blast"]}]},{"id":"havoc-launcher","name":"Havoc launcher","type":"ranged","profiles":[{"name":"Havoc launcher","range":"48\"","a":"D6","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Blast"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"siege-shield-chaos-space-marines","name":"Siege Shield","label":"Siege Shield","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Chaos Vindicator","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-tracks-chaos-vindicator":"Armoured tracks","combi-bolter":"Combi-bolter","combi-weapon-chaos-vindicator":"Combi-weapon","demolisher-cannon":"Demolisher cannon","havoc-launcher":"Havoc launcher"},"loadout":{"rows":[{"name":"Chaos Vindicator","label":"Chaos Vindicator","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["combi-bolter",1]],[["combi-weapon-chaos-vindicator",1]]]},{"picks":1,"repeats":false,"choices":[[],[["havoc-launcher",1]]]},{"picks":1,"repeats":false,"choices":[[["armoured-tracks-chaos-vindicator",1],["demolisher-cannon",1]]]}],"alternate":[],"template":[["armoured-tracks-chaos-vindicator",1],["demolisher-cannon",1]],"bare":0,"caps":[["armoured-tracks-chaos-vindicator",1],["combi-bolter",1],["combi-weapon-chaos-vindicator",1],["demolisher-cannon",1],["havoc-launcher",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"chosen","name":"Chosen","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Grenades","Chaos","Chosen"],"factionKeywords":["Heretic Astartes"],"owned":["Infantry","Grenades","Chaos","Chosen","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":false,"points":[[5,null,140,1,2],[6,10,280,1,2],[5,null,150,3,null],[6,10,290,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["chosen-marauders-chaos-space-marines","chaos-icon-chaos-space-marines","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Chosen","stats":{"M":"6\"","T":"5","SV":"3+","W":"3","LD":"6+","OC":"1","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"accursed-weapon","name":"Accursed weapon","type":"melee","profiles":[{"name":"Accursed weapon","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"1","abilities":[]}]},{"id":"bolt-pistol-chosen","name":"Bolt pistol","type":"ranged","profiles":[{"name":"Bolt pistol","range":"12\"","a":"1","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Pistol"]}]},{"id":"boltgun-chosen","name":"Boltgun","type":"ranged","profiles":[{"name":"Boltgun","range":"24\"","a":"2","skill":"3+","s":"5","ap":"-1","d":"1","abilities":[]}]},{"id":"combi-weapon-chosen","name":"Combi-weapon","type":"ranged","profiles":[{"name":"Combi-weapon","range":"24\"","a":"1","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Anti-Infantry 4+","Devastating Wounds","Rapid Fire 1"]}]},{"id":"paired-accursed-weapons-chosen","name":"Paired accursed weapons","type":"melee","profiles":[{"name":"Paired accursed weapons","range":"Melee","a":"5","skill":"3+","s":"5","ap":"-2","d":"1","abilities":["Twin-linked"]}]},{"id":"plasma-pistol","name":"Plasma pistol","type":"ranged","profiles":[{"name":"Standard","range":"12\"","a":"1","skill":"3+","s":"7","ap":"-2","d":"1","abilities":["Pistol"]},{"name":"Supercharge","range":"12\"","a":"1","skill":"3+","s":"8","ap":"-3","d":"2","abilities":["Hazardous","Pistol"]}]},{"id":"power-fist-chosen","name":"Power fist","type":"melee","profiles":[{"name":"Power fist","range":"Melee","a":"4","skill":"3+","s":"8","ap":"-2","d":"2","abilities":[]}]}],"abilities":[{"id":"chosen-marauders-chaos-space-marines","name":"Chosen Marauders","label":"Chosen Marauders","kind":"unit","wargear":null,"phases":["movement","shooting","charge"],"text":""},{"id":"chaos-icon-chaos-space-marines","name":"Chaos Icon","label":"Chaos Icon","kind":"unit","wargear":"chaos-icon","phases":["shooting","fight"],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Chosen Champion","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Chosen","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"accursed-weapon":"Accursed weapon","bolt-pistol-chosen":"Bolt pistol","boltgun-chosen":"Boltgun","combi-weapon-chosen":"Combi-weapon","paired-accursed-weapons-chosen":"Paired accursed weapons","plasma-pistol":"Plasma pistol","power-fist-chosen":"Power fist","chaos-icon":"Chaos icon"},"loadout":{"rows":[{"name":"Chosen Champion","label":"Chosen Champion","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["chaos-icon",1]]]},{"picks":1,"repeats":false,"choices":[[["accursed-weapon",1],["bolt-pistol-chosen",1],["boltgun-chosen",1]],[["accursed-weapon",1],["bolt-pistol-chosen",1],["combi-weapon-chosen",1]],[["accursed-weapon",1],["boltgun-chosen",1],["plasma-pistol",1]],[["accursed-weapon",1],["combi-weapon-chosen",1],["plasma-pistol",1]],[["bolt-pistol-chosen",1],["boltgun-chosen",1],["power-fist-chosen",1]],[["bolt-pistol-chosen",1],["paired-accursed-weapons-chosen",1]],[["boltgun-chosen",1],["plasma-pistol",1],["power-fist-chosen",1]],[["paired-accursed-weapons-chosen",1],["plasma-pistol",1]]]}],"alternate":[],"template":[["accursed-weapon",1],["bolt-pistol-chosen",1],["boltgun-chosen",1]],"bare":0,"caps":[["accursed-weapon",1],["bolt-pistol-chosen",1],["boltgun-chosen",1],["chaos-icon",1],["combi-weapon-chosen",1],["paired-accursed-weapons-chosen",1],["plasma-pistol",1],["power-fist-chosen",1]],"individual":false},{"name":"Chosen","label":"Chosen","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["chaos-icon",1]]]},{"picks":1,"repeats":false,"choices":[[["accursed-weapon",1],["bolt-pistol-chosen",1],["boltgun-chosen",1]],[["accursed-weapon",1],["bolt-pistol-chosen",1],["combi-weapon-chosen",1]],[["accursed-weapon",1],["boltgun-chosen",1],["plasma-pistol",1]],[["accursed-weapon",1],["combi-weapon-chosen",1],["plasma-pistol",1]],[["bolt-pistol-chosen",1],["boltgun-chosen",1],["power-fist-chosen",1]],[["bolt-pistol-chosen",1],["paired-accursed-weapons-chosen",1]],[["boltgun-chosen",1],["plasma-pistol",1],["power-fist-chosen",1]],[["paired-accursed-weapons-chosen",1],["plasma-pistol",1]]]}],"alternate":[],"template":[["accursed-weapon",1],["bolt-pistol-chosen",1],["boltgun-chosen",1]],"bare":0,"caps":[["chaos-icon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":null,"points":[[0,1,null],[10,2,null]],"choices":[[["paired-accursed-weapons-chosen",1]]]},{"row":null,"points":[[0,1,null],[10,2,null]],"choices":[[["power-fist-chosen",1]]]},{"row":null,"points":[[0,1,null]],"choices":[[["chaos-icon",1]]]},{"row":null,"points":[[5,2,null],[10,4,null]],"choices":[[["combi-weapon-chosen",1]]]},{"row":null,"points":[[5,2,null],[10,4,null]],"choices":[[["plasma-pistol",1]]]}],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"cultist-firebrand","name":"Cultist Firebrand","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Grenades","Chaos","Damned","Cultist Firebrand"],"factionKeywords":["Heretic Astartes"],"owned":["Infantry","Character","Grenades","Chaos","Damned","Cultist Firebrand","Heretic Astartes"],"detachmentKeywords":[["Shadow Legion","shadow-legion"]],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":true,"points":[[1,null,45,1,2],[1,null,50,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["cursed-flames-chaos-space-marines","fiery-faith-chaos-space-marines","leader","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Cultist Firebrand","stats":{"M":"6\"","T":"4","SV":"4+","W":"4","LD":"6+","OC":"1","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"balefire-pike","name":"Balefire pike","type":"ranged","profiles":[{"name":"Balefire pike","range":"12\"","a":"D6+3","skill":"N/A","s":"5","ap":"-1","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"close-combat-weapon-cultist-firebrand","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"4","skill":"4+","s":"4","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"cursed-flames-chaos-space-marines","name":"Cursed Flames","label":"Cursed Flames","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"fiery-faith-chaos-space-marines","name":"Fiery Faith","label":"Fiery Faith","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Cultist Firebrand","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"balefire-pike":"Balefire pike","close-combat-weapon-cultist-firebrand":"Close combat weapon"},"loadout":{"rows":[{"name":"Cultist Firebrand","label":"Cultist Firebrand","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["balefire-pike",1],["close-combat-weapon-cultist-firebrand",1]]]}],"alternate":[],"template":[["balefire-pike",1],["close-combat-weapon-cultist-firebrand",1]],"bare":0,"caps":[["balefire-pike",1],["close-combat-weapon-cultist-firebrand",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":[],"groups":[{"role":"leader","ids":["accursed-cultists","cultist-mob"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Chaos Undivided"},{"role":"leader","ids":["accursed-cultists","cultist-mob"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Nurgle"},{"role":"leader","ids":["accursed-cultists","cultist-mob"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Khorne"},{"role":"leader","ids":["accursed-cultists","cultist-mob"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Tzeentch"},{"role":"leader","ids":["accursed-cultists","cultist-mob"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Slaanesh"},{"role":"leader","ids":["accursed-cultists","cultist-mob"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":null,"excludedDetachment":"pactbound-zealots","sharedKeyword":null}]}},{"id":"cultist-mob","name":"Cultist Mob","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Battleline","Grenades","Chaos","Damned","Cultist Mob"],"factionKeywords":["Heretic Astartes"],"owned":["Infantry","Battleline","Grenades","Chaos","Damned","Cultist Mob","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":false,"points":[[10,null,50,null,null],[11,20,90,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["for-the-dark-gods-chaos-space-marines","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Chaos Cultist","stats":{"M":"6\"","T":"3","SV":"6+","W":"1","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"25mm","weapons":[{"id":"autopistol","name":"Autopistol","type":"ranged","profiles":[{"name":"Autopistol","range":"12\"","a":"1","skill":"4+","s":"3","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"bolt-pistol-cultist-mob","name":"Bolt pistol","type":"ranged","profiles":[{"name":"Bolt pistol","range":"12\"","a":"1","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"brutal-assault-weapon","name":"Brutal assault weapon","type":"melee","profiles":[{"name":"Brutal assault weapon","range":"Melee","a":"2","skill":"4+","s":"3","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"for-the-dark-gods-chaos-space-marines","name":"For the Dark Gods","label":"For the Dark Gods","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Cultist Champion","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Chaos Cultist","min":9,"max":19,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"autopistol":"Autopistol","bolt-pistol-cultist-mob":"Bolt pistol","brutal-assault-weapon":"Brutal assault weapon"},"loadout":{"rows":[{"name":"Cultist Champion","label":"Cultist Champion","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["autopistol",1],["brutal-assault-weapon",1]],[["bolt-pistol-cultist-mob",1],["brutal-assault-weapon",1]]]}],"alternate":[],"template":[["autopistol",1],["brutal-assault-weapon",1]],"bare":0,"caps":[["autopistol",1],["bolt-pistol-cultist-mob",1],["brutal-assault-weapon",1]],"individual":false},{"name":"Chaos Cultist","label":"Chaos Cultist","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["autopistol",1],["brutal-assault-weapon",1]]]}],"alternate":[],"template":[["autopistol",1],["brutal-assault-weapon",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":11,"splits":[{"rows":[1,10],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":12,"splits":[{"rows":[1,11],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":13,"splits":[{"rows":[1,12],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":14,"splits":[{"rows":[1,13],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":15,"splits":[{"rows":[1,14],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":16,"splits":[{"rows":[1,15],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":17,"splits":[{"rows":[1,16],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":18,"splits":[{"rows":[1,17],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":19,"splits":[{"rows":[1,18],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":20,"splits":[{"rows":[1,19],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"cypher","name":"Cypher","role":"epic-hero","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Chaos","Fallen","Cypher"],"factionKeywords":["Heretic Astartes"],"owned":["Infantry","Character","Epic Hero","Chaos","Fallen","Cypher","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,95,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["agent-of-discord-chaos-space-marines","guns-blazing-chaos-space-marines","lone-operative","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Cypher","stats":{"M":"6\"","T":"5","SV":"3+","W":"5","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"32mm","weapons":[{"id":"cyphers-bolt-pistol","name":"Cypher\u2019s bolt pistol","type":"ranged","profiles":[{"name":"Ranged","range":"12\"","a":"6","skill":"2+","s":"5","ap":"-1","d":"1","abilities":["Assault","Pistol","Sustained Hits 1"]},{"name":"Melee","range":"Melee","a":"6","skill":"2+","s":"5","ap":"-1","d":"1","abilities":["Sustained Hits 1"]}]},{"id":"cyphers-plasma-pistol","name":"Cypher\u2019s plasma pistol","type":"ranged","profiles":[{"name":"Ranged","range":"12\"","a":"3","skill":"2+","s":"8","ap":"-3","d":"2","abilities":["Assault","Pistol","Sustained Hits 1"]},{"name":"Melee","range":"Melee","a":"3","skill":"2+","s":"8","ap":"-3","d":"2","abilities":["Extra Attacks"]}]}],"abilities":[{"id":"agent-of-discord-chaos-space-marines","name":"Agent of Discord (Aura)","label":"Agent of Discord (Aura)","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"guns-blazing-chaos-space-marines","name":"Guns Blazing","label":"Guns Blazing","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"lone-operative","name":"Lone Operative","label":"Lone Operative","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Cypher","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"cyphers-bolt-pistol":"Cypher\u2019s bolt pistol","cyphers-plasma-pistol":"Cypher\u2019s plasma pistol"},"loadout":{"rows":[{"name":"Cypher","label":"Cypher","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["cyphers-bolt-pistol",1],["cyphers-plasma-pistol",1]]]}],"alternate":[],"template":[["cyphers-bolt-pistol",1],["cyphers-plasma-pistol",1]],"bare":0,"caps":[["cyphers-bolt-pistol",1],["cyphers-plasma-pistol",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"dark-apostle","name":"Dark Apostle","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Grenades","Chaos","Character","Dark Apostle"],"factionKeywords":["Heretic Astartes"],"owned":["Infantry","Grenades","Chaos","Character","Dark Apostle","Heretic Astartes"],"detachmentKeywords":[["Shadow Legion","shadow-legion"]],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":true,"points":[[3,null,70,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["dark-zealotry-chaos-space-marines","demagogue-chaos-space-marines","leader","malign-sacrifice-chaos-space-marines","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Dark Apostle","stats":{"M":"6\"","T":"5","SV":"3+","W":"4","LD":"5+","OC":"1","INV":"4+"},"notes":""},{"name":"Dark Disciple","stats":{"M":"6\"","T":"5","SV":"6+","W":"1","LD":"7+","OC":"1","INV":"4+"},"notes":""}],"base":"25mm","weapons":[{"id":"accursed-crozius","name":"Accursed crozius","type":"melee","profiles":[{"name":"Accursed crozius","range":"Melee","a":"5","skill":"2+","s":"6","ap":"-1","d":"2","abilities":[]}]},{"id":"bolt-pistol-dark-apostle","name":"Bolt pistol","type":"ranged","profiles":[{"name":"Bolt pistol","range":"12\"","a":"1","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Pistol"]}]},{"id":"close-combat-weapon-dark-apostle","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"1","skill":"4+","s":"3","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"dark-zealotry-chaos-space-marines","name":"Dark Zealotry","label":"Dark Zealotry","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"demagogue-chaos-space-marines","name":"Demagogue","label":"Demagogue","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"malign-sacrifice-chaos-space-marines","name":"Malign Sacrifice","label":"Malign Sacrifice","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Dark Apostle","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Dark Disciple","min":2,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"accursed-crozius":"Accursed crozius","bolt-pistol-dark-apostle":"Bolt pistol","close-combat-weapon-dark-apostle":"Close combat weapon"},"loadout":{"rows":[{"name":"Dark Apostle","label":"Dark Apostle","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["accursed-crozius",1],["bolt-pistol-dark-apostle",1]]]}],"alternate":[],"template":[["accursed-crozius",1],["bolt-pistol-dark-apostle",1]],"bare":0,"caps":[["accursed-crozius",1],["bolt-pistol-dark-apostle",1]],"individual":false},{"name":"Dark Disciple","label":"Dark Disciple","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-dark-apostle",1]]]}],"alternate":[],"template":[["close-combat-weapon-dark-apostle",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[1,2],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":[],"groups":[{"role":"leader","ids":["accursed-cultists","chosen","cultist-mob","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":null,"excludedDetachment":"pactbound-zealots","sharedKeyword":null},{"role":"leader","ids":["accursed-cultists","chosen","cultist-mob","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Chaos Undivided"},{"role":"leader","ids":["accursed-cultists","chosen","cultist-mob","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Nurgle"},{"role":"leader","ids":["accursed-cultists","chosen","cultist-mob","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Khorne"},{"role":"leader","ids":["accursed-cultists","chosen","cultist-mob","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Tzeentch"},{"role":"leader","ids":["accursed-cultists","chosen","cultist-mob","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Slaanesh"}]}},{"id":"dark-commune","name":"Dark Commune","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Grenades","Chaos","Damned","Dark Commune","Character","Cult Demagogue","Psyker"],"factionKeywords":["Heretic Astartes"],"owned":["Infantry","Grenades","Chaos","Damned","Dark Commune","Character","Cult Demagogue","Psyker","Heretic Astartes"],"detachmentKeywords":[["Shadow Legion","shadow-legion"]],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":true,"points":[[5,null,90,1,2],[5,null,100,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["chaos-icon-chaos-space-marines","dark-ritual-chaos-space-marines","faithful-flock-chaos-space-marines","leader","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Cult Demagogue","stats":{"M":"6\"","T":"3","SV":"6+","W":"4","LD":"6+","OC":"1","INV":"-"},"notes":""},{"name":"Blessed Blade","stats":{"M":"6\"","T":"3","SV":"6+","W":"1","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"autopistol","name":"Autopistol","type":"ranged","profiles":[{"name":"Autopistol","range":"12\"","a":"1","skill":"4+","s":"3","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"close-combat-weapon-dark-commune","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"1","skill":"4+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"commune-blade","name":"Commune blade","type":"melee","profiles":[{"name":"Commune blade","range":"Melee","a":"2","skill":"4+","s":"4","ap":"-2","d":"1","abilities":[]}]},{"id":"commune-stave","name":"Commune stave","type":"melee","profiles":[{"name":"Commune stave","range":"Melee","a":"2","skill":"4+","s":"3","ap":"0","d":"D3","abilities":["Devastating Wounds"]}]},{"id":"warp-curse","name":"Warp Curse","type":"ranged","profiles":[{"name":"Witchfire","range":"18\"","a":"3","skill":"3+","s":"4","ap":"-1","d":"2","abilities":["Psychic"]},{"name":"Focused witchfire","range":"18\"","a":"3","skill":"3+","s":"5","ap":"-1","d":"2","abilities":["Hazardous","Psychic","Sustained Hits 2"]}]}],"abilities":[{"id":"chaos-icon-chaos-space-marines","name":"Chaos Icon","label":"Chaos Icon","kind":"unit","wargear":"chaos-icon","phases":["shooting","fight"],"text":""},{"id":"dark-ritual-chaos-space-marines","name":"Dark Ritual","label":"Dark Ritual","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"faithful-flock-chaos-space-marines","name":"Faithful Flock","label":"Faithful Flock","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Cult Demagogue","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Mindwitch","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Iconarch","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Blessed Blade","min":2,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"autopistol":"Autopistol","close-combat-weapon-dark-commune":"Close combat weapon","commune-blade":"Commune blade","commune-stave":"Commune stave","warp-curse":"Warp Curse","chaos-icon":"Chaos icon"},"loadout":{"rows":[{"name":"Cult Demagogue","label":"Cult Demagogue","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["autopistol",1],["commune-stave",1]]]}],"alternate":[],"template":[["autopistol",1],["commune-stave",1]],"bare":0,"caps":[["autopistol",1],["commune-stave",1]],"individual":false},{"name":"Mindwitch","label":"Mindwitch","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-dark-commune",1],["warp-curse",1]]]}],"alternate":[],"template":[["close-combat-weapon-dark-commune",1],["warp-curse",1]],"bare":0,"caps":[["close-combat-weapon-dark-commune",1],["warp-curse",1]],"individual":false},{"name":"Iconarch","label":"Iconarch","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["autopistol",1],["chaos-icon",1],["close-combat-weapon-dark-commune",1]]]}],"alternate":[],"template":[["autopistol",1],["chaos-icon",1],["close-combat-weapon-dark-commune",1]],"bare":0,"caps":[["autopistol",1],["chaos-icon",1],["close-combat-weapon-dark-commune",1]],"individual":false},{"name":"Blessed Blade","label":"Blessed Blade","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["commune-blade",1]]]}],"alternate":[],"template":[["commune-blade",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,1,1,2],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":[],"groups":[{"role":"leader","ids":["accursed-cultists","cultist-mob"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":null,"excludedDetachment":"pactbound-zealots","sharedKeyword":null},{"role":"leader","ids":["accursed-cultists","cultist-mob"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Chaos Undivided"},{"role":"leader","ids":["accursed-cultists","cultist-mob"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Nurgle"},{"role":"leader","ids":["accursed-cultists","cultist-mob"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Khorne"},{"role":"leader","ids":["accursed-cultists","cultist-mob"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Tzeentch"},{"role":"leader","ids":["accursed-cultists","cultist-mob"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Slaanesh"}]}},{"id":"defiler","name":"Defiler","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Chaos","Daemon","Defiler"],"factionKeywords":["Heretic Astartes"],"owned":["Vehicle","Walker","Chaos","Daemon","Defiler","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":false,"points":[[1,null,300,1,1],[1,null,350,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[["hades-lascannon",15],["heavy-reaper-autocannon",15]],"abilityIds":["daemonforge-chaos-space-marines","deadly-demise","scuttling-walker-chaos-space-marines","damaged","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Defiler","stats":{"M":"12\"","T":"11","SV":"3+","W":"18","LD":"6+","OC":"5","INV":"5+"},"notes":""}],"base":"160mm","weapons":[{"id":"defiler-claws","name":"Defiler claws","type":"melee","profiles":[{"name":"Defiler claws","range":"Melee","a":"5","skill":"3+","s":"16","ap":"-3","d":"D6+1","abilities":[]}]},{"id":"defiler-cannon","name":"Defiler cannon","type":"ranged","profiles":[{"name":"Defiler cannon","range":"48\"","a":"D6+3","skill":"3+","s":"10","ap":"-1","d":"3","abilities":["Blast"]}]},{"id":"excruciator-cannon","name":"Excruciator cannon","type":"ranged","profiles":[{"name":"Excruciator cannon","range":"36\"","a":"6","skill":"3+","s":"6","ap":"-1","d":"2","abilities":[]}]},{"id":"heavy-missile-launcher","name":"Heavy missile launcher","type":"ranged","profiles":[{"name":"krak","range":"48\"","a":"2","skill":"3+","s":"10","ap":"-2","d":"D6+1","abilities":[]},{"name":"frag","range":"48\"","a":"2D6","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Blast"]}]},{"id":"heavy-baleflamer","name":"Heavy baleflamer","type":"ranged","profiles":[{"name":"Heavy baleflamer","range":"12\"","a":"D6+3","skill":"N/A","s":"7","ap":"-2","d":"2","abilities":["Ignores Cover","Torrent"]}]},{"id":"heavy-reaper-autocannon","name":"Heavy reaper autocannon","type":"ranged","profiles":[{"name":"Heavy reaper autocannon","range":"48\"","a":"4","skill":"3+","s":"9","ap":"-1","d":"3","abilities":["Sustained Hits 1","Devastating Wounds"]}]},{"id":"hades-lascannon","name":"Hades lascannon","type":"ranged","profiles":[{"name":"Hades lascannon","range":"48\"","a":"2","skill":"3+","s":"12","ap":"-3","d":"D6+1","abilities":[]}]},{"id":"electroscourge","name":"Electroscourge","type":"melee","profiles":[{"name":"Electroscourge","range":"Melee","a":"5","skill":"3+","s":"12","ap":"-2","d":"2","abilities":["Sustained Hits 2","Extra Attacks"]}]},{"id":"ectoplasma-destructor","name":"Ectoplasma destructor","type":"ranged","profiles":[{"name":"Ectoplasma destructor","range":"36\"","a":"D6","skill":"3+","s":"12","ap":"-3","d":"3","abilities":["Blast"]}]},{"id":"magma-cutters-defiler","name":"Magma cutters","type":"ranged","profiles":[{"name":"Magma cutters","range":"12\"","a":"2","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2"]}]}],"abilities":[{"id":"daemonforge-chaos-space-marines","name":"Daemonforge","label":"Daemonforge","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"scuttling-walker-chaos-space-marines","name":"Scuttling Walker","label":"Scuttling Walker","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-6 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Defiler","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"defiler-claws":"Defiler claws","defiler-cannon":"Defiler cannon","excruciator-cannon":"Excruciator cannon","heavy-missile-launcher":"Heavy missile launcher","heavy-baleflamer":"Heavy baleflamer","heavy-reaper-autocannon":"Heavy reaper autocannon","hades-lascannon":"Hades lascannon","electroscourge":"Electroscourge","ectoplasma-destructor":"Ectoplasma destructor","magma-cutters-defiler":"Magma cutters"},"loadout":{"rows":[{"name":"Defiler","label":"Defiler","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["defiler-cannon",1]],[["ectoplasma-destructor",1]]]},{"picks":1,"repeats":false,"choices":[[["defiler-claws",1]]]},{"picks":1,"repeats":false,"choices":[[["electroscourge",1],["hades-lascannon",1]],[["electroscourge",1],["heavy-baleflamer",1]],[["electroscourge",1],["heavy-missile-launcher",1]],[["electroscourge",1],["heavy-reaper-autocannon",1]],[["hades-lascannon",1],["heavy-baleflamer",1]],[["hades-lascannon",1],["heavy-missile-launcher",1]],[["hades-lascannon",1],["heavy-reaper-autocannon",1]],[["hades-lascannon",2]],[["heavy-baleflamer",1],["heavy-missile-launcher",1]],[["heavy-baleflamer",1],["heavy-reaper-autocannon",1]],[["heavy-missile-launcher",1],["heavy-reaper-autocannon",1]],[["heavy-reaper-autocannon",2]]]},{"picks":1,"repeats":false,"choices":[[["excruciator-cannon",2]],[["magma-cutters-defiler",2]]]}],"alternate":[],"template":[["defiler-cannon",1],["defiler-claws",1],["excruciator-cannon",2],["heavy-baleflamer",1],["heavy-missile-launcher",1]],"bare":0,"caps":[["defiler-cannon",1],["defiler-claws",1],["ectoplasma-destructor",1],["electroscourge",2],["hades-lascannon",2],["heavy-baleflamer",1],["heavy-missile-launcher",1],["heavy-reaper-autocannon",2]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[8],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"fabius-bile","name":"Fabius Bile","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Chaos","Chaos Undivided","Character","Epic Hero","Fabius Bile"],"factionKeywords":["Heretic Astartes"],"owned":["Infantry","Chaos","Chaos Undivided","Character","Epic Hero","Fabius Bile","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[2,null,110,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["chirurgeon-chaos-space-marines","enhanced-warriors-chaos-space-marines","leader","surgeon-acolyte-chaos-space-marines","feel-no-pain","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Fabius Bile","stats":{"M":"6\"","T":"5","SV":"3+","W":"5","LD":"6+","OC":"1","INV":"-"},"notes":""},{"name":"Surgeon Acolyte","stats":{"M":"6\"","T":"5","SV":"6+","W":"1","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"chirurgeon","name":"Chirurgeon","type":"melee","profiles":[{"name":"Chirurgeon","range":"Melee","a":"2","skill":"2+","s":"4","ap":"0","d":"1","abilities":["Extra Attacks"]}]},{"id":"rod-of-torment","name":"Rod of Torment","type":"melee","profiles":[{"name":"Rod of Torment","range":"Melee","a":"6","skill":"2+","s":"5","ap":"-1","d":"3","abilities":[]}]},{"id":"surgeon-acolytes-tools","name":"Surgeon Acolyte\u2019s tools","type":"melee","profiles":[{"name":"Surgeon Acolyte\u2019s tools","range":"Melee","a":"1","skill":"5+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"xyclos-needler","name":"Xyclos Needler","type":"ranged","profiles":[{"name":"Xyclos Needler","range":"18\"","a":"3","skill":"2+","s":"2","ap":"-1","d":"2","abilities":["Anti-Infantry 2+","Pistol"]}]}],"abilities":[{"id":"chirurgeon-chaos-space-marines","name":"Chirurgeon","label":"Chirurgeon","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"enhanced-warriors-chaos-space-marines","name":"Enhanced Warriors","label":"Enhanced Warriors","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"surgeon-acolyte-chaos-space-marines","name":"Surgeon Acolyte","label":"Surgeon Acolyte","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 5+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Fabius Bile","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Surgeon Acolyte","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"chirurgeon":"Chirurgeon","rod-of-torment":"Rod of Torment","surgeon-acolytes-tools":"Surgeon Acolyte\u2019s tools","xyclos-needler":"Xyclos Needler"},"loadout":{"rows":[{"name":"Fabius Bile","label":"Fabius Bile","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["chirurgeon",1],["rod-of-torment",1],["xyclos-needler",1]]]}],"alternate":[],"template":[["chirurgeon",1],["rod-of-torment",1],["xyclos-needler",1]],"bare":0,"caps":[["chirurgeon",1],["rod-of-torment",1],["xyclos-needler",1]],"individual":false},{"name":"Surgeon Acolyte","label":"Surgeon Acolyte","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["surgeon-acolytes-tools",1]]]}],"alternate":[],"template":[["surgeon-acolytes-tools",1]],"bare":0,"caps":[["surgeon-acolytes-tools",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":2,"splits":[{"rows":[1,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":[],"groups":[{"role":"leader","ids":["accursed-cultists","chosen","cultist-mob","legionaries","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":null,"excludedDetachment":"pactbound-zealots","sharedKeyword":null},{"role":"leader","ids":["accursed-cultists","chosen","cultist-mob","legionaries","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Chaos Undivided"},{"role":"leader","ids":["accursed-cultists","chosen","cultist-mob","legionaries","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Nurgle"},{"role":"leader","ids":["accursed-cultists","chosen","cultist-mob","legionaries","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Khorne"},{"role":"leader","ids":["accursed-cultists","chosen","cultist-mob","legionaries","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Tzeentch"},{"role":"leader","ids":["accursed-cultists","chosen","cultist-mob","legionaries","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Slaanesh"}]}},{"id":"fellgor-beastmen","name":"Fellgor Beastmen","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Grenades","Chaos","Damned","Fellgor Beastmen"],"factionKeywords":["Heretic Astartes"],"owned":["Infantry","Grenades","Chaos","Damned","Fellgor Beastmen","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":false,"points":[[10,null,60,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["bestial-raiders-chaos-space-marines","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Fellgor Beastmen","stats":{"M":"6\"","T":"4","SV":"5+","W":"1","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"autopistol","name":"Autopistol","type":"ranged","profiles":[{"name":"Autopistol","range":"12\"","a":"1","skill":"4+","s":"3","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"bolt-pistol-fellgor-beastmen","name":"Bolt pistol","type":"ranged","profiles":[{"name":"Bolt pistol","range":"12\"","a":"1","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"chainsword-fellgor-beastmen","name":"Chainsword","type":"melee","profiles":[{"name":"Chainsword","range":"Melee","a":"3","skill":"4+","s":"4","ap":"0","d":"1","abilities":[]}]},{"id":"close-combat-weapon-fellgor-beastmen","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"4+","s":"4","ap":"0","d":"1","abilities":[]}]},{"id":"corrupted-stave","name":"Corrupted stave","type":"ranged","profiles":[{"name":"Ranged","range":"18\"","a":"D3","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Devastating Wounds","Psychic"]},{"name":"Melee","range":"Melee","a":"2","skill":"4+","s":"4","ap":"-1","d":"D3","abilities":["Devastating Wounds","Psychic"]}]},{"id":"great-weapon","name":"Great weapon","type":"melee","profiles":[{"name":"Great weapon","range":"Melee","a":"2","skill":"5+","s":"8","ap":"-1","d":"2","abilities":[]}]},{"id":"plasma-pistol-fellgor-beastmen","name":"Plasma pistol","type":"ranged","profiles":[{"name":"Standard","range":"12\"","a":"1","skill":"4+","s":"7","ap":"-2","d":"1","abilities":["Pistol"]},{"name":"Supercharge","range":"12\"","a":"1","skill":"4+","s":"8","ap":"-3","d":"2","abilities":["Hazardous","Pistol"]}]}],"abilities":[{"id":"bestial-raiders-chaos-space-marines","name":"Bestial Raiders","label":"Bestial Raiders","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Fellgor Champion","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Fellgor Beastmen","min":9,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"autopistol":"Autopistol","bolt-pistol-fellgor-beastmen":"Bolt pistol","chainsword-fellgor-beastmen":"Chainsword","close-combat-weapon-fellgor-beastmen":"Close combat weapon","corrupted-stave":"Corrupted stave","great-weapon":"Great weapon","plasma-pistol-fellgor-beastmen":"Plasma pistol"},"loadout":{"rows":[{"name":"Fellgor Champion","label":"Fellgor Champion","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bolt-pistol-fellgor-beastmen",1]],[["plasma-pistol-fellgor-beastmen",1]]]},{"picks":1,"repeats":false,"choices":[[["chainsword-fellgor-beastmen",1]]]}],"alternate":[],"template":[["bolt-pistol-fellgor-beastmen",1],["chainsword-fellgor-beastmen",1]],"bare":0,"caps":[["bolt-pistol-fellgor-beastmen",1],["chainsword-fellgor-beastmen",1],["plasma-pistol-fellgor-beastmen",1]],"individual":false},{"name":"Fellgor Beastmen","label":"Fellgor Beastmen","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["autopistol",1]]]},{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-fellgor-beastmen",1]],[["corrupted-stave",1]],[["great-weapon",1]]]}],"alternate":[],"template":[["autopistol",1],["close-combat-weapon-fellgor-beastmen",1]],"bare":0,"caps":[["corrupted-stave",1],["great-weapon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Fellgor Beastmen","points":[[0,1,null]],"choices":[[["corrupted-stave",1]]]},{"row":"Fellgor Beastmen","points":[[0,1,null]],"choices":[[["great-weapon",1]]]}],"uniform":[]},"sizes":[{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"forgefiend","name":"Forgefiend","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Chaos","Daemon","Forgefiend"],"factionKeywords":["Heretic Astartes"],"owned":["Vehicle","Walker","Chaos","Daemon","Forgefiend","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":false,"points":[[1,null,155,1,2],[1,null,165,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[["ectoplasma-cannon",5]],"abilityIds":["daemonic-ordnance-chaos-space-marines","deadly-demise","damaged","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Forgefiend","stats":{"M":"8\"","T":"10","SV":"3+","W":"12","LD":"6+","OC":"3","INV":"5+"},"notes":""}],"base":"120 x 92mm","weapons":[{"id":"armoured-limbs","name":"Armoured limbs","type":"melee","profiles":[{"name":"Armoured limbs","range":"Melee","a":"2","skill":"3+","s":"6","ap":"0","d":"2","abilities":[]}]},{"id":"ectoplasma-cannon","name":"Ectoplasma cannon","type":"ranged","profiles":[{"name":"Ectoplasma cannon","range":"36\"","a":"D3","skill":"3+","s":"10","ap":"-3","d":"3","abilities":["Blast"]}]},{"id":"forgefiend-jaws","name":"Forgefiend jaws","type":"melee","profiles":[{"name":"Forgefiend jaws","range":"Melee","a":"5","skill":"3+","s":"7","ap":"0","d":"2","abilities":[]}]},{"id":"hades-autocannon","name":"Hades autocannon","type":"ranged","profiles":[{"name":"Hades autocannon","range":"36\"","a":"6","skill":"3+","s":"8","ap":"-1","d":"2","abilities":[]}]},{"id":"hades-autocannon","name":"Hades autocannon","type":"ranged","profiles":[{"name":"Hades autocannon","range":"36\"","a":"6","skill":"3+","s":"8","ap":"-1","d":"2","abilities":[]}]}],"abilities":[{"id":"daemonic-ordnance-chaos-space-marines","name":"Daemonic Ordnance","label":"Daemonic Ordnance","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Forgefiend","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-limbs":"Armoured limbs","ectoplasma-cannon":"Ectoplasma cannon","forgefiend-jaws":"Forgefiend jaws","hades-autocannon":"Hades autocannon"},"loadout":{"rows":[{"name":"Forgefiend","label":"Forgefiend","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-limbs",1],["ectoplasma-cannon",1]],[["forgefiend-jaws",1]]]},{"picks":1,"repeats":false,"choices":[[["ectoplasma-cannon",2]],[["hades-autocannon",2]]]}],"alternate":[],"template":[["forgefiend-jaws",1],["hades-autocannon",2]],"bare":0,"caps":[["armoured-limbs",1],["forgefiend-jaws",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"haarken-worldclaimer","name":"Haarken Worldclaimer","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Fly","Jump Pack","Chaos","Chaos Undivided","Haarken Worldclaimer"],"factionKeywords":["Heretic Astartes"],"owned":["Infantry","Character","Epic Hero","Fly","Jump Pack","Chaos","Chaos Undivided","Haarken Worldclaimer","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,95,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["head-taker-chaos-space-marines","herald-of-the-apocalypse-chaos-space-marines","leader","deep-strike","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Haarken Worldclaimer","stats":{"M":"12\"","T":"5","SV":"3+","W":"5","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"helspear","name":"Helspear","type":"ranged","profiles":[{"name":"Ranged","range":"12\"","a":"1","skill":"2+","s":"8","ap":"-3","d":"3","abilities":["Assault","Sustained Hits D3"]},{"name":"Melee","range":"Melee","a":"1","skill":"2+","s":"8","ap":"-3","d":"3","abilities":["Extra Attacks","Lance","Sustained Hits D3"]}]},{"id":"heralds-talon","name":"Herald\u2019s Talon","type":"melee","profiles":[{"name":"Herald\u2019s Talon","range":"Melee","a":"6","skill":"2+","s":"5","ap":"-2","d":"2","abilities":["Precision"]}]}],"abilities":[{"id":"head-taker-chaos-space-marines","name":"Head Taker","label":"Head Taker","kind":"unit","wargear":null,"phases":["charge"],"text":""},{"id":"herald-of-the-apocalypse-chaos-space-marines","name":"Herald of the Apocalypse (Aura)","label":"Herald of the Apocalypse (Aura)","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Haarken Worldclaimer","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"helspear":"Helspear","heralds-talon":"Herald\u2019s Talon"},"loadout":{"rows":[{"name":"Haarken Worldclaimer","label":"Haarken Worldclaimer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["helspear",1],["heralds-talon",1]]]}],"alternate":[],"template":[["helspear",1],["heralds-talon",1]],"bare":0,"caps":[["helspear",1],["heralds-talon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":[],"groups":[{"role":"leader","ids":["raptors"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":null,"excludedDetachment":"pactbound-zealots","sharedKeyword":null},{"role":"leader","ids":["raptors"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Chaos Undivided"},{"role":"leader","ids":["raptors"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Nurgle"},{"role":"leader","ids":["raptors"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Khorne"},{"role":"leader","ids":["raptors"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Tzeentch"},{"role":"leader","ids":["raptors"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Slaanesh"}]}},{"id":"havocs","name":"Havocs","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Chaos","Havocs"],"factionKeywords":["Heretic Astartes"],"owned":["Infantry","Chaos","Havocs","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":false,"points":[[5,null,135,1,2],[5,null,145,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["stabilisation-talons-chaos-space-marines","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Havoc","stats":{"M":"5\"","T":"5","SV":"3+","W":"3","LD":"6+","OC":"1","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"accursed-weapon","name":"Accursed weapon","type":"melee","profiles":[{"name":"Accursed weapon","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"1","abilities":[]}]},{"id":"astartes-chainsword-havocs","name":"Astartes chainsword","type":"melee","profiles":[{"name":"Astartes chainsword","range":"Melee","a":"5","skill":"3+","s":"5","ap":"-1","d":"1","abilities":[]}]},{"id":"boltgun-havocs","name":"Boltgun","type":"ranged","profiles":[{"name":"Boltgun","range":"24\"","a":"2","skill":"3+","s":"5","ap":"-1","d":"1","abilities":[]}]},{"id":"close-combat-weapon-havocs","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close Combat Weapon","range":"Melee","a":"3","skill":"3+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"flamer","name":"Flamer","type":"ranged","profiles":[{"name":"Flamer","range":"12\"","a":"D6","skill":"N/A","s":"4","ap":"0","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"havoc-autocannon","name":"Havoc autocannon","type":"ranged","profiles":[{"name":"Havoc autocannon","range":"48\"","a":"2","skill":"3+","s":"9","ap":"-1","d":"3","abilities":[]}]},{"id":"havoc-heavy-bolter","name":"Havoc heavy bolter","type":"ranged","profiles":[{"name":"Havoc heavy bolter","range":"36\"","a":"3","skill":"3+","s":"5","ap":"-1","d":"2","abilities":["Sustained Hits 1"]}]},{"id":"havoc-lascannon","name":"Havoc lascannon","type":"ranged","profiles":[{"name":"Havoc lascannon","range":"48\"","a":"1","skill":"3+","s":"12","ap":"-3","d":"D6+1","abilities":[]}]},{"id":"havoc-missile-launcher","name":"Havoc missile launcher","type":"ranged","profiles":[{"name":"Krak","range":"48\"","a":"1","skill":"3+","s":"9","ap":"-2","d":"D6","abilities":[]},{"name":"Frag","range":"48\"","a":"D6","skill":"3+","s":"4","ap":"0","d":"1","abilities":["Blast"]}]},{"id":"havoc-reaper-chaincannon","name":"Havoc reaper chaincannon","type":"ranged","profiles":[{"name":"Havoc reaper chaincannon","range":"24\"","a":"8","skill":"3+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"meltagun","name":"Meltagun","type":"ranged","profiles":[{"name":"Meltagun","range":"12\"","a":"1","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2"]}]},{"id":"plasma-gun","name":"Plasma gun","type":"ranged","profiles":[{"name":"Standard","range":"24\"","a":"1","skill":"3+","s":"7","ap":"-2","d":"1","abilities":["Rapid Fire 1"]},{"name":"Supercharge","range":"24\"","a":"1","skill":"3+","s":"8","ap":"-3","d":"2","abilities":["Hazardous","Rapid Fire 1"]}]},{"id":"plasma-pistol","name":"Plasma pistol","type":"ranged","profiles":[{"name":"Standard","range":"12\"","a":"1","skill":"3+","s":"7","ap":"-2","d":"1","abilities":["Pistol"]},{"name":"Supercharge","range":"12\"","a":"1","skill":"3+","s":"8","ap":"-3","d":"2","abilities":["Hazardous","Pistol"]}]},{"id":"power-fist","name":"Power fist","type":"melee","profiles":[{"name":"Power fist","range":"Melee","a":"3","skill":"3+","s":"8","ap":"-2","d":"2","abilities":[]}]}],"abilities":[{"id":"stabilisation-talons-chaos-space-marines","name":"Stabilisation Talons","label":"Stabilisation Talons","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Havoc Champion","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Havoc","min":4,"max":4,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"accursed-weapon":"Accursed weapon","astartes-chainsword-havocs":"Astartes chainsword","boltgun-havocs":"Boltgun","close-combat-weapon-havocs":"Close combat weapon","flamer":"Flamer","havoc-autocannon":"Havoc autocannon","havoc-heavy-bolter":"Havoc heavy bolter","havoc-lascannon":"Havoc lascannon","havoc-missile-launcher":"Havoc missile launcher","havoc-reaper-chaincannon":"Havoc reaper chaincannon","meltagun":"Meltagun","plasma-gun":"Plasma gun","plasma-pistol":"Plasma pistol","power-fist":"Power fist"},"loadout":{"rows":[{"name":"Havoc Champion","label":"Havoc Champion","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["accursed-weapon",1]],[["astartes-chainsword-havocs",1]],[["power-fist",1]]]},{"picks":1,"repeats":false,"choices":[[["accursed-weapon",1]],[["boltgun-havocs",1]],[["flamer",1]],[["meltagun",1]],[["plasma-gun",1]],[["plasma-pistol",1]],[["power-fist",1]]]}],"alternate":[],"template":[["astartes-chainsword-havocs",1],["flamer",1]],"bare":0,"caps":[["accursed-weapon",2],["astartes-chainsword-havocs",1],["boltgun-havocs",1],["flamer",1],["meltagun",1],["plasma-gun",1],["plasma-pistol",1],["power-fist",2]],"individual":false},{"name":"Havoc","label":"Havoc","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-havocs",1]]]},{"picks":1,"repeats":false,"choices":[[["havoc-autocannon",1]],[["havoc-heavy-bolter",1]],[["havoc-lascannon",1]],[["havoc-missile-launcher",1]],[["havoc-reaper-chaincannon",1]]]}],"alternate":[],"template":[["close-combat-weapon-havocs",1],["havoc-autocannon",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[2]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[2]]},{"mode":"regular","picks":[[0],[2]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"helbrute","name":"Helbrute","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Chaos","Helbrute"],"factionKeywords":["Heretic Astartes"],"owned":["Vehicle","Walker","Chaos","Helbrute","Heretic Astartes"],"detachmentKeywords":[["Contagion Engines","contagion-engines"]],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":false,"points":[[1,null,125,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["dark-ascension-chaos-space-marines","deadly-demise","devoted-to-destruction-chaos-space-marines","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Helbrute","stats":{"M":"6\"","T":"9","SV":"2+","W":"8","LD":"6+","OC":"3","INV":"-"},"notes":""}],"base":"60mm","weapons":[{"id":"close-combat-weapon-helbrute","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"5","skill":"3+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"combi-bolter","name":"Combi-bolter","type":"ranged","profiles":[{"name":"Combi-bolter","range":"24\"","a":"2","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Rapid Fire 2"]}]},{"id":"heavy-flamer","name":"Heavy flamer","type":"ranged","profiles":[{"name":"Heavy flamer","range":"12\"","a":"D6","skill":"N/A","s":"5","ap":"-1","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"helbrute-fist","name":"Helbrute fist","type":"melee","profiles":[{"name":"Helbrute fist","range":"Melee","a":"5","skill":"3+","s":"12","ap":"-2","d":"3","abilities":[]}]},{"id":"helbrute-hammer","name":"Helbrute hammer","type":"melee","profiles":[{"name":"Helbrute hammer","range":"Melee","a":"5","skill":"4+","s":"14","ap":"-3","d":"D6+1","abilities":[]}]},{"id":"helbrute-plasma-cannon","name":"Helbrute plasma cannon","type":"ranged","profiles":[{"name":"Helbrute plasma cannon","range":"36\"","a":"D3","skill":"3+","s":"8","ap":"-3","d":"3","abilities":["Blast","Hazardous"]}]},{"id":"missile-launcher-helbrute","name":"Missile launcher","type":"ranged","profiles":[{"name":"Krak","range":"48\"","a":"1","skill":"3+","s":"9","ap":"-2","d":"D6","abilities":[]},{"name":"Frag","range":"48\"","a":"D6","skill":"3+","s":"4","ap":"0","d":"1","abilities":["Blast"]}]},{"id":"multi-melta","name":"Multi-melta","type":"ranged","profiles":[{"name":"Multi-melta","range":"18\"","a":"2","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2"]}]},{"id":"power-scourge","name":"Power scourge","type":"melee","profiles":[{"name":"Power scourge","range":"Melee","a":"8","skill":"3+","s":"7","ap":"-1","d":"2","abilities":[]}]},{"id":"twin-autocannon","name":"Twin autocannon","type":"ranged","profiles":[{"name":"Twin autocannon","range":"48\"","a":"2","skill":"3+","s":"9","ap":"-1","d":"3","abilities":["Twin-linked"]}]},{"id":"twin-heavy-bolter","name":"Twin heavy bolter","type":"ranged","profiles":[{"name":"Twin heavy bolter","range":"36\"","a":"3","skill":"3+","s":"5","ap":"-1","d":"2","abilities":["Sustained Hits 1","Twin-linked"]}]},{"id":"twin-lascannon","name":"Twin lascannon","type":"ranged","profiles":[{"name":"Twin lascannon","range":"48\"","a":"1","skill":"3+","s":"12","ap":"-3","d":"D6+1","abilities":["Twin-linked"]}]}],"abilities":[{"id":"dark-ascension-chaos-space-marines","name":"Dark Ascension (Aura)","label":"Dark Ascension (Aura)","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 1","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"devoted-to-destruction-chaos-space-marines","name":"Devoted to Destruction","label":"Devoted to Destruction","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Helbrute","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon-helbrute":"Close combat weapon","combi-bolter":"Combi-bolter","heavy-flamer":"Heavy flamer","helbrute-fist":"Helbrute fist","helbrute-hammer":"Helbrute hammer","helbrute-plasma-cannon":"Helbrute plasma cannon","missile-launcher-helbrute":"Missile launcher","multi-melta":"Multi-melta","power-scourge":"Power scourge","twin-autocannon":"Twin autocannon","twin-heavy-bolter":"Twin heavy bolter","twin-lascannon":"Twin lascannon"},"loadout":{"rows":[{"name":"Helbrute","label":"Helbrute","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-helbrute",1]]]},{"picks":1,"repeats":false,"choices":[[["combi-bolter",1],["heavy-flamer",1],["helbrute-fist",2]],[["combi-bolter",1],["helbrute-fist",1],["helbrute-hammer",1]],[["combi-bolter",1],["helbrute-fist",1],["helbrute-plasma-cannon",1]],[["combi-bolter",1],["helbrute-fist",1],["missile-launcher-helbrute",1]],[["combi-bolter",1],["helbrute-fist",1],["multi-melta",1]],[["combi-bolter",1],["helbrute-fist",1],["power-scourge",1]],[["combi-bolter",1],["helbrute-fist",1],["twin-autocannon",1]],[["combi-bolter",1],["helbrute-fist",1],["twin-heavy-bolter",1]],[["combi-bolter",1],["helbrute-fist",1],["twin-lascannon",1]],[["combi-bolter",1],["helbrute-fist",2]],[["combi-bolter",2],["helbrute-fist",2]],[["heavy-flamer",1],["helbrute-fist",1],["helbrute-hammer",1]],[["heavy-flamer",1],["helbrute-fist",1],["helbrute-plasma-cannon",1]],[["heavy-flamer",1],["helbrute-fist",1],["missile-launcher-helbrute",1]],[["heavy-flamer",1],["helbrute-fist",1],["multi-melta",1]],[["heavy-flamer",1],["helbrute-fist",1],["power-scourge",1]],[["heavy-flamer",1],["helbrute-fist",1],["twin-autocannon",1]],[["heavy-flamer",1],["helbrute-fist",1],["twin-heavy-bolter",1]],[["heavy-flamer",1],["helbrute-fist",1],["twin-lascannon",1]],[["heavy-flamer",1],["helbrute-fist",2]],[["heavy-flamer",2],["helbrute-fist",2]],[["helbrute-fist",1],["helbrute-hammer",1]],[["helbrute-fist",1],["helbrute-plasma-cannon",1]],[["helbrute-fist",1],["missile-launcher-helbrute",1]],[["helbrute-fist",1],["multi-melta",1]],[["helbrute-fist",1],["power-scourge",1]],[["helbrute-fist",1],["twin-autocannon",1]],[["helbrute-fist",1],["twin-heavy-bolter",1]],[["helbrute-fist",1],["twin-lascannon",1]],[["helbrute-fist",2]],[["helbrute-hammer",1],["helbrute-plasma-cannon",1]],[["helbrute-hammer",1],["multi-melta",1]],[["helbrute-hammer",1],["twin-autocannon",1]],[["helbrute-hammer",1],["twin-heavy-bolter",1]],[["helbrute-hammer",1],["twin-lascannon",1]],[["helbrute-plasma-cannon",1],["missile-launcher-helbrute",1]],[["helbrute-plasma-cannon",1],["power-scourge",1]],[["missile-launcher-helbrute",1],["multi-melta",1]],[["missile-launcher-helbrute",1],["twin-autocannon",1]],[["missile-launcher-helbrute",1],["twin-heavy-bolter",1]],[["missile-launcher-helbrute",1],["twin-lascannon",1]],[["multi-melta",1],["power-scourge",1]],[["power-scourge",1],["twin-autocannon",1]],[["power-scourge",1],["twin-heavy-bolter",1]],[["power-scourge",1],["twin-lascannon",1]]]}],"alternate":[],"template":[["close-combat-weapon-helbrute",1],["missile-launcher-helbrute",1],["multi-melta",1]],"bare":0,"caps":[["close-combat-weapon-helbrute",1],["helbrute-fist",2],["helbrute-hammer",1],["helbrute-plasma-cannon",1],["missile-launcher-helbrute",1],["multi-melta",1],["power-scourge",1],["twin-autocannon",1],["twin-heavy-bolter",1],["twin-lascannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[37]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"heldrake","name":"Heldrake","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Fly","Chaos","Daemon","Heldrake"],"factionKeywords":["Heretic Astartes"],"owned":["Vehicle","Fly","Chaos","Daemon","Heldrake","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":false,"points":[[1,null,175,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["airborne-predator-chaos-space-marines","hover","deadly-demise","damaged","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Heldrake","stats":{"M":"12\"","T":"9","SV":"3+","W":"12","LD":"6+","OC":"0","INV":"5+"},"notes":""}],"base":"120 x 92mm","weapons":[{"id":"baleflamer","name":"Baleflamer","type":"ranged","profiles":[{"name":"Baleflamer","range":"12\"","a":"D6+3","skill":"N/A","s":"6","ap":"-1","d":"2","abilities":["Ignores Cover","Torrent"]}]},{"id":"hades-autocannon","name":"Hades autocannon","type":"ranged","profiles":[{"name":"Hades autocannon","range":"36\"","a":"6","skill":"3+","s":"8","ap":"-1","d":"2","abilities":[]}]},{"id":"heldrake-claws","name":"Heldrake claws","type":"melee","profiles":[{"name":"Heldrake claws","range":"Melee","a":"5","skill":"3+","s":"7","ap":"-1","d":"2","abilities":["Anti-Fly 2+","Devastating Wounds"]}]}],"abilities":[{"id":"airborne-predator-chaos-space-marines","name":"Airborne Predator","label":"Airborne Predator","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"hover","name":"Hover","label":"Hover","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Heldrake","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"baleflamer":"Baleflamer","hades-autocannon":"Hades autocannon","heldrake-claws":"Heldrake claws"},"loadout":{"rows":[{"name":"Heldrake","label":"Heldrake","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["baleflamer",1]],[["hades-autocannon",1]]]},{"picks":1,"repeats":false,"choices":[[["heldrake-claws",1]]]}],"alternate":[],"template":[["hades-autocannon",1],["heldrake-claws",1]],"bare":0,"caps":[["baleflamer",1],["hades-autocannon",1],["heldrake-claws",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"heretic-astartes-daemon-prince","name":"Heretic Astartes Daemon Prince","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Character","Chaos","Daemon","Daemon Prince","Heretic Astartes Daemon Prince"],"factionKeywords":["Heretic Astartes"],"owned":["Monster","Character","Chaos","Daemon","Daemon Prince","Heretic Astartes Daemon Prince","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[["Khorne","daemonic-allegiance"],["Nurgle","daemonic-allegiance"],["Slaanesh","daemonic-allegiance"],["Tzeentch","daemonic-allegiance"]],"characterBase":true,"points":[[1,null,155,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["ascended-daemon-chaos-space-marines","daemonic-allegiance-chaos-space-marines","dark-blessing-chaos-space-marines","deadly-demise","lord-of-chaos-heretic-astartes-daemon-prince-chaos-space-marines","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Heretic Astartes Daemon Prince","stats":{"M":"8\"","T":"10","SV":"2+","W":"10","LD":"6+","OC":"3","INV":"4+"},"notes":""}],"base":"60mm","weapons":[{"id":"hellforged-weapons","name":"Hellforged weapons","type":"melee","profiles":[{"name":"Strike","range":"Melee","a":"6","skill":"2+","s":"8","ap":"-2","d":"3","abilities":[]},{"name":"Sweep","range":"Melee","a":"14","skill":"2+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"infernal-cannon","name":"Infernal cannon","type":"ranged","profiles":[{"name":"Infernal cannon","range":"24\"","a":"3","skill":"2+","s":"5","ap":"-1","d":"2","abilities":[]}]}],"abilities":[{"id":"ascended-daemon-chaos-space-marines","name":"Ascended Daemon","label":"Ascended Daemon","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"daemonic-allegiance-chaos-space-marines","name":"Daemonic Allegiance","label":"Daemonic Allegiance","kind":"unit","wargear":null,"phases":["command","movement","shooting","fight"],"text":""},{"id":"dark-blessing-chaos-space-marines","name":"Dark Blessing (Aura)","label":"Dark Blessing (Aura)","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"lord-of-chaos-heretic-astartes-daemon-prince-chaos-space-marines","name":"Lord of Chaos","label":"Lord of Chaos","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Heretic Astartes Daemon Prince","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"hellforged-weapons":"Hellforged weapons","infernal-cannon":"Infernal cannon"},"loadout":{"rows":[{"name":"Heretic Astartes Daemon Prince","label":"Heretic Astartes Daemon Prince","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["hellforged-weapons",1],["infernal-cannon",1]]]}],"alternate":[],"template":[["hellforged-weapons",1],["infernal-cannon",1]],"bare":0,"caps":[["hellforged-weapons",1],["infernal-cannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"heretic-astartes-daemon-prince-with-wings","name":"Heretic Astartes Daemon Prince with Wings","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Fly","Character","Chaos","Daemon","Daemon Prince with Wings","Heretic Astartes Daemon Prince with Wings"],"factionKeywords":["Heretic Astartes"],"owned":["Monster","Fly","Character","Chaos","Daemon","Daemon Prince with Wings","Heretic Astartes Daemon Prince with Wings","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[["Khorne","daemonic-allegiance"],["Nurgle","daemonic-allegiance"],["Slaanesh","daemonic-allegiance"],["Tzeentch","daemonic-allegiance"]],"characterBase":true,"points":[[1,null,170,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["daemonic-destruction-chaos-space-marines","deep-strike","flying-horror-chaos-space-marines","deadly-demise","daemonic-allegiance-chaos-space-marines","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Heretic Astartes Daemon Prince with Wings","stats":{"M":"12\"","T":"9","SV":"2+","W":"10","LD":"6+","OC":"3","INV":"4+"},"notes":""}],"base":"60mm","weapons":[{"id":"hellforged-weapons","name":"Hellforged weapons","type":"melee","profiles":[{"name":"Strike","range":"Melee","a":"6","skill":"2+","s":"8","ap":"-2","d":"3","abilities":[]},{"name":"Sweep","range":"Melee","a":"14","skill":"2+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"infernal-cannon","name":"Infernal cannon","type":"ranged","profiles":[{"name":"Infernal cannon","range":"24\"","a":"3","skill":"2+","s":"5","ap":"-1","d":"2","abilities":[]}]}],"abilities":[{"id":"daemonic-destruction-chaos-space-marines","name":"Daemonic Destruction","label":"Daemonic Destruction","kind":"unit","wargear":null,"phases":["charge"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"flying-horror-chaos-space-marines","name":"Flying Horror","label":"Flying Horror","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"daemonic-allegiance-chaos-space-marines","name":"Daemonic Allegiance","label":"Daemonic Allegiance","kind":"unit","wargear":null,"phases":["command","movement","shooting","fight"],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Heretic Astartes Daemon Prince with Wings","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"hellforged-weapons":"Hellforged weapons","infernal-cannon":"Infernal cannon"},"loadout":{"rows":[{"name":"Heretic Astartes Daemon Prince with Wings","label":"Heretic Astartes Daemon Prince with Wings","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["hellforged-weapons",1],["infernal-cannon",1]]]}],"alternate":[],"template":[["hellforged-weapons",1],["infernal-cannon",1]],"bare":0,"caps":[["hellforged-weapons",1],["infernal-cannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"huron-blackheart","name":"Huron Blackheart","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Chaos","Chaos Undivided","Huron Blackheart"],"factionKeywords":["Heretic Astartes"],"owned":["Infantry","Character","Epic Hero","Chaos","Chaos Undivided","Huron Blackheart","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,135,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["hamadryas-knowledge-chaos-space-marines","leader","lord-of-badab-chaos-space-marines","deep-strike","feel-no-pain","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Huron Blackheart","stats":{"M":"6\"","T":"6","SV":"3+","W":"5","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"50mm","weapons":[{"id":"tyrants-claw-and-exalted-power-weapon","name":"Tyrant\u2019s Claw and exalted power weapon","type":"melee","profiles":[{"name":"Tyrant\u2019s Claw and exalted power weapon","range":"Melee","a":"6","skill":"2+","s":"8","ap":"-3","d":"3","abilities":[]}]},{"id":"tyrants-claw-heavy-flamer","name":"Tyrant\u2019s Claw heavy flamer","type":"ranged","profiles":[{"name":"Tyrant\u2019s Claw heavy flamer","range":"12\"","a":"D6+2","skill":"N/A","s":"6","ap":"-1","d":"1","abilities":["Ignores Cover","Torrent","Pistol"]}]}],"abilities":[{"id":"hamadryas-knowledge-chaos-space-marines","name":"Hamadrya\u2019s Knowledge (Psychic)","label":"Hamadrya\u2019s Knowledge (Psychic)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"lord-of-badab-chaos-space-marines","name":"Lord of Badab (Aura)","label":"Lord of Badab (Aura)","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 5+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Huron Blackheart","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"tyrants-claw-and-exalted-power-weapon":"Tyrant\u2019s Claw and exalted power weapon","tyrants-claw-heavy-flamer":"Tyrant\u2019s Claw heavy flamer"},"loadout":{"rows":[{"name":"Huron Blackheart","label":"Huron Blackheart","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["tyrants-claw-and-exalted-power-weapon",1],["tyrants-claw-heavy-flamer",1]]]}],"alternate":[],"template":[["tyrants-claw-and-exalted-power-weapon",1],["tyrants-claw-heavy-flamer",1]],"bare":0,"caps":[["tyrants-claw-and-exalted-power-weapon",1],["tyrants-claw-heavy-flamer",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":[],"groups":[{"role":"leader","ids":["chaos-terminator-squad","chosen","legionaries","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":null,"excludedDetachment":"pactbound-zealots","sharedKeyword":null},{"role":"leader","ids":["chaos-terminator-squad","chosen","legionaries","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Chaos Undivided"},{"role":"leader","ids":["chaos-terminator-squad","chosen","legionaries","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Nurgle"},{"role":"leader","ids":["chaos-terminator-squad","chosen","legionaries","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Khorne"},{"role":"leader","ids":["chaos-terminator-squad","chosen","legionaries","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Tzeentch"},{"role":"leader","ids":["chaos-terminator-squad","chosen","legionaries","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Slaanesh"}]}},{"id":"khorne-lord-of-skulls","name":"Khorne Lord of Skulls","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Titanic","Towering","Chaos","Khorne","Daemon","Lord of Skulls","Frame","Khorne Lord of Skulls"],"factionKeywords":["Heretic Astartes"],"owned":["Vehicle","Titanic","Towering","Chaos","Khorne","Daemon","Lord of Skulls","Frame","Khorne Lord of Skulls","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,450,1,1],[1,null,475,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","plough-through-the-enemy-chaos-space-marines","damaged","damaged-objective-control","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Khorne Lord of Skulls","stats":{"M":"8\"","T":"13","SV":"3+","W":"24","LD":"6+","OC":"8","INV":"5+"},"notes":""}],"base":"Hull","weapons":[{"id":"daemongore-cannon","name":"Daemongore cannon","type":"ranged","profiles":[{"name":"Daemongore cannon","range":"18\"","a":"D6","skill":"3+","s":"14","ap":"-4","d":"D6+2","abilities":["Blast"]}]},{"id":"gorestorm-cannon","name":"Gorestorm cannon","type":"ranged","profiles":[{"name":"Gorestorm cannon","range":"24\"","a":"D6+3","skill":"3+","s":"10","ap":"-2","d":"3","abilities":["Blast"]}]},{"id":"great-cleaver-of-khorne","name":"Great cleaver of Khorne","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"15","skill":"3+","s":"8","ap":"-2","d":"2","abilities":[]},{"name":"Strike","range":"Melee","a":"5","skill":"3+","s":"16","ap":"-4","d":"8","abilities":[]}]},{"id":"hades-gatling-cannon","name":"Hades gatling cannon","type":"ranged","profiles":[{"name":"Hades gatling cannon","range":"48\"","a":"12","skill":"3+","s":"8","ap":"-2","d":"2","abilities":["Sustained Hits 1"]}]},{"id":"ichor-cannon","name":"Ichor cannon","type":"ranged","profiles":[{"name":"Ichor cannon","range":"48\"","a":"2D6","skill":"3+","s":"7","ap":"-2","d":"2","abilities":["Blast"]}]},{"id":"skullhurler","name":"Skullhurler","type":"ranged","profiles":[{"name":"Skullhurler","range":"60\"","a":"2D6","skill":"3+","s":"14","ap":"-3","d":"3","abilities":[]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6+2","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"plough-through-the-enemy-chaos-space-marines","name":"Plough Through the Enemy","label":"Plough Through the Enemy","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-8 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -4 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Khorne Lord of Skulls","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"daemongore-cannon":"Daemongore cannon","gorestorm-cannon":"Gorestorm cannon","great-cleaver-of-khorne":"Great cleaver of Khorne","hades-gatling-cannon":"Hades gatling cannon","ichor-cannon":"Ichor cannon","skullhurler":"Skullhurler"},"loadout":{"rows":[{"name":"Khorne Lord of Skulls","label":"Khorne Lord of Skulls","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["daemongore-cannon",1]],[["gorestorm-cannon",1]],[["ichor-cannon",1]]]},{"picks":1,"repeats":false,"choices":[[["great-cleaver-of-khorne",1]]]},{"picks":1,"repeats":false,"choices":[[["hades-gatling-cannon",1]],[["skullhurler",1]]]}],"alternate":[],"template":[["gorestorm-cannon",1],["great-cleaver-of-khorne",1],["hades-gatling-cannon",1]],"bare":0,"caps":[["daemongore-cannon",1],["gorestorm-cannon",1],["great-cleaver-of-khorne",1],["hades-gatling-cannon",1],["ichor-cannon",1],["skullhurler",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"kravek-morne","name":"Kravek Morne","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Chaos","Chaos Undivided","Terminator","Kravek Morne"],"factionKeywords":["Heretic Astartes"],"owned":["Infantry","Character","Epic Hero","Chaos","Chaos Undivided","Terminator","Kravek Morne","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,130,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["architect-of-ruin-chaos-space-marines","deep-strike","headlong-destruction-chaos-space-marines","leader","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Kravek Morne","stats":{"M":"5\"","T":"6","SV":"2+","W":"6","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"50mm","weapons":[{"id":"baleflamer","name":"Baleflamer","type":"ranged","profiles":[{"name":"Baleflamer","range":"12\"","a":"D6+3","skill":"N/A","s":"6","ap":"-1","d":"2","abilities":["Ignores Cover","Torrent"]}]},{"id":"combi-bolter-kravek-morne","name":"Combi-bolter","type":"ranged","profiles":[{"name":"Combi-bolter","range":"24\"","a":"2","skill":"2+","s":"5","ap":"-1","d":"1","abilities":["Rapid Fire 2"]}]},{"id":"last-argument-and-power-fist","name":"Last Argument and power fist","type":"melee","profiles":[{"name":"Last Argument and power fist","range":"Melee","a":"7","skill":"2+","s":"10","ap":"-2","d":"2","abilities":["Devastating Wounds"]}]},{"id":"servo-harness","name":"Servo-harness","type":"melee","profiles":[{"name":"Servo-harness","range":"Melee","a":"3","skill":"2+","s":"6","ap":"-2","d":"2","abilities":["Extra Attacks","Anti-Vehicle 2+"]}]}],"abilities":[{"id":"architect-of-ruin-chaos-space-marines","name":"Architect of Ruin","label":"Architect of Ruin","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"headlong-destruction-chaos-space-marines","name":"Headlong Destruction","label":"Headlong Destruction","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Kravek Morne","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"baleflamer":"Baleflamer","combi-bolter-kravek-morne":"Combi-bolter","last-argument-and-power-fist":"Last Argument and power fist","servo-harness":"Servo-harness"},"loadout":{"rows":[{"name":"Kravek Morne","label":"Kravek Morne","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["baleflamer",1],["combi-bolter-kravek-morne",1],["last-argument-and-power-fist",1],["servo-harness",1]]]}],"alternate":[],"template":[["baleflamer",1],["combi-bolter-kravek-morne",1],["last-argument-and-power-fist",1],["servo-harness",1]],"bare":0,"caps":[["baleflamer",1],["combi-bolter-kravek-morne",1],["last-argument-and-power-fist",1],["servo-harness",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":[],"groups":[{"role":"leader","ids":["chaos-terminator-squad","mutilators","obliterators"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":null,"excludedDetachment":"pactbound-zealots","sharedKeyword":null},{"role":"leader","ids":["chaos-terminator-squad","mutilators","obliterators"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Chaos Undivided"},{"role":"leader","ids":["chaos-terminator-squad","mutilators","obliterators"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Nurgle"},{"role":"leader","ids":["chaos-terminator-squad","mutilators","obliterators"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Khorne"},{"role":"leader","ids":["chaos-terminator-squad","mutilators","obliterators"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Tzeentch"},{"role":"leader","ids":["chaos-terminator-squad","mutilators","obliterators"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Slaanesh"}]}},{"id":"legionaries","name":"Legionaries","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Battleline","Chaos","Grenades","Legionaries"],"factionKeywords":["Heretic Astartes"],"owned":["Infantry","Battleline","Chaos","Grenades","Legionaries","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":false,"points":[[5,null,95,null,null],[6,10,180,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["veterans-of-the-long-war-chaos-space-marines","chaos-icon-chaos-space-marines","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Legionary","stats":{"M":"6\"","T":"5","SV":"3+","W":"2","LD":"6+","OC":"2","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"accursed-weapon","name":"Accursed weapon","type":"melee","profiles":[{"name":"Accursed weapon","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"1","abilities":[]}]},{"id":"astartes-chainsword","name":"Astartes chainsword","type":"melee","profiles":[{"name":"Astartes chainsword","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-1","d":"1","abilities":[]}]},{"id":"balefire-tome","name":"Balefire tome","type":"ranged","profiles":[{"name":"Balefire tome","range":"18\"","a":"2","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Psychic"]}]},{"id":"bolt-pistol-legionaries","name":"Bolt pistol","type":"ranged","profiles":[{"name":"Bolt pistol","range":"12\"","a":"1","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Pistol"]}]},{"id":"boltgun-legionaries","name":"Boltgun","type":"ranged","profiles":[{"name":"Boltgun","range":"24\"","a":"2","skill":"3+","s":"5","ap":"-1","d":"1","abilities":[]}]},{"id":"close-combat-weapon-legionaries","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close Combat Weapon","range":"Melee","a":"3","skill":"3+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"flamer","name":"Flamer","type":"ranged","profiles":[{"name":"Flamer","range":"12\"","a":"D6","skill":"N/A","s":"4","ap":"0","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"havoc-autocannon-legionaries","name":"Havoc autocannon","type":"ranged","profiles":[{"name":"Havoc autocannon","range":"48\"","a":"2","skill":"4+","s":"9","ap":"-1","d":"3","abilities":[]}]},{"id":"heavy-bolter","name":"Heavy bolter","type":"ranged","profiles":[{"name":"Heavy bolter","range":"36\"","a":"3","skill":"4+","s":"5","ap":"-1","d":"2","abilities":["Heavy","Sustained Hits 1"]}]},{"id":"heavy-melee-weapon","name":"Heavy melee weapon","type":"melee","profiles":[{"name":"Heavy melee weapon","range":"Melee","a":"3","skill":"3+","s":"8","ap":"-2","d":"2","abilities":[]}]},{"id":"lascannon-legionaries","name":"Lascannon","type":"ranged","profiles":[{"name":"Lascannon","range":"48\"","a":"1","skill":"4+","s":"12","ap":"-3","d":"D6+1","abilities":["Heavy"]}]},{"id":"meltagun","name":"Meltagun","type":"ranged","profiles":[{"name":"Meltagun","range":"12\"","a":"1","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2"]}]},{"id":"missile-launcher","name":"Missile launcher","type":"ranged","profiles":[{"name":"Krak","range":"48\"","a":"1","skill":"4+","s":"9","ap":"-2","d":"D6","abilities":["Heavy"]},{"name":"Frag","range":"48\"","a":"D6","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Blast","Heavy"]}]},{"id":"plasma-gun","name":"Plasma gun","type":"ranged","profiles":[{"name":"Standard","range":"24\"","a":"1","skill":"3+","s":"7","ap":"-2","d":"1","abilities":["Rapid Fire 1"]},{"name":"Supercharge","range":"24\"","a":"1","skill":"3+","s":"8","ap":"-3","d":"2","abilities":["Hazardous","Rapid Fire 1"]}]},{"id":"plasma-pistol","name":"Plasma pistol","type":"ranged","profiles":[{"name":"Standard","range":"12\"","a":"1","skill":"3+","s":"7","ap":"-2","d":"1","abilities":["Pistol"]},{"name":"Supercharge","range":"12\"","a":"1","skill":"3+","s":"8","ap":"-3","d":"2","abilities":["Hazardous","Pistol"]}]},{"id":"reaper-chaincannon","name":"Reaper chaincannon","type":"ranged","profiles":[{"name":"Reaper chaincannon","range":"24\"","a":"8","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Heavy"]}]}],"abilities":[{"id":"veterans-of-the-long-war-chaos-space-marines","name":"Veterans of the Long War","label":"Veterans of the Long War","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"chaos-icon-chaos-space-marines","name":"Chaos Icon","label":"Chaos Icon","kind":"unit","wargear":"chaos-icon","phases":["shooting","fight"],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Aspiring Champion","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Legionary","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"accursed-weapon":"Accursed weapon","astartes-chainsword":"Astartes chainsword","balefire-tome":"Balefire tome","bolt-pistol-legionaries":"Bolt pistol","boltgun-legionaries":"Boltgun","close-combat-weapon-legionaries":"Close combat weapon","flamer":"Flamer","havoc-autocannon-legionaries":"Havoc autocannon","heavy-bolter":"Heavy bolter","heavy-melee-weapon":"Heavy melee weapon","lascannon-legionaries":"Lascannon","meltagun":"Meltagun","missile-launcher":"Missile launcher","plasma-gun":"Plasma gun","plasma-pistol":"Plasma pistol","reaper-chaincannon":"Reaper chaincannon","chaos-icon":"Chaos icon"},"loadout":{"rows":[{"name":"Aspiring Champion","label":"Aspiring Champion","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["chaos-icon",1]]]},{"picks":1,"repeats":false,"choices":[[["accursed-weapon",1],["astartes-chainsword",1]],[["accursed-weapon",1],["bolt-pistol-legionaries",1]],[["accursed-weapon",1],["boltgun-legionaries",1]],[["accursed-weapon",1],["heavy-melee-weapon",1]],[["accursed-weapon",1],["plasma-pistol",1]],[["accursed-weapon",2]],[["astartes-chainsword",1],["bolt-pistol-legionaries",1]],[["astartes-chainsword",1],["boltgun-legionaries",1]],[["astartes-chainsword",1],["heavy-melee-weapon",1],["plasma-pistol",1]],[["astartes-chainsword",1],["heavy-melee-weapon",1]],[["astartes-chainsword",1],["plasma-pistol",1]],[["astartes-chainsword",2]],[["bolt-pistol-legionaries",1],["boltgun-legionaries",1]],[["bolt-pistol-legionaries",1],["heavy-melee-weapon",1]],[["bolt-pistol-legionaries",1],["plasma-pistol",1]],[["boltgun-legionaries",1],["heavy-melee-weapon",1]],[["boltgun-legionaries",1],["plasma-pistol",1]],[["heavy-melee-weapon",1],["plasma-pistol",1]],[["heavy-melee-weapon",2]]]},{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-legionaries",1]]]}],"alternate":[],"template":[["bolt-pistol-legionaries",1],["boltgun-legionaries",1],["close-combat-weapon-legionaries",1]],"bare":0,"caps":[["accursed-weapon",2],["astartes-chainsword",2],["bolt-pistol-legionaries",1],["boltgun-legionaries",1],["chaos-icon",1],["close-combat-weapon-legionaries",1],["heavy-melee-weapon",2],["plasma-pistol",2]],"individual":false},{"name":"Legionary","label":"Legionary","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["chaos-icon",1]]]},{"picks":1,"repeats":false,"choices":[[["astartes-chainsword",1],["plasma-pistol",1]],[["astartes-chainsword",1]],[["balefire-tome",1]],[["boltgun-legionaries",1]],[["flamer",1]],[["havoc-autocannon-legionaries",1]],[["heavy-bolter",1]],[["heavy-melee-weapon",1]],[["lascannon-legionaries",1]],[["meltagun",1]],[["missile-launcher",1]],[["plasma-gun",1]],[["reaper-chaincannon",1]]]},{"picks":1,"repeats":false,"choices":[[["bolt-pistol-legionaries",1],["close-combat-weapon-legionaries",1]]]}],"alternate":[],"template":[["bolt-pistol-legionaries",1],["boltgun-legionaries",1],["close-combat-weapon-legionaries",1]],"bare":0,"caps":[["balefire-tome",1],["chaos-icon",1],["flamer",1],["havoc-autocannon-legionaries",1],["heavy-bolter",1],["heavy-melee-weapon",1],["lascannon-legionaries",1],["meltagun",1],["missile-launcher",1],["plasma-gun",1],["plasma-pistol",1],["reaper-chaincannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":null,"points":[[0,1,null]],"choices":[[["chaos-icon",1]]]},{"row":"Legionary","points":[[0,1,null],[10,2,null]],"choices":[[["flamer",1]],[["havoc-autocannon-legionaries",1]],[["heavy-bolter",1]],[["lascannon-legionaries",1]],[["meltagun",1]],[["missile-launcher",1]],[["plasma-gun",1]],[["plasma-pistol",1]],[["reaper-chaincannon",1]]]},{"row":"Legionary","points":[[0,1,null]],"choices":[[["balefire-tome",1]]]},{"row":"Legionary","points":[[0,1,null]],"choices":[[["heavy-melee-weapon",1]]]}],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[12],[0]]}],[{"mode":"regular","picks":[[0],[3],[0]]},{"mode":"regular","picks":[[0],[3],[0]]},{"mode":"regular","picks":[[0],[3],[0]]},{"mode":"regular","picks":[[0],[3],[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[12],[0]]}],[{"mode":"regular","picks":[[0],[3],[0]]},{"mode":"regular","picks":[[0],[3],[0]]},{"mode":"regular","picks":[[0],[3],[0]]},{"mode":"regular","picks":[[0],[3],[0]]},{"mode":"regular","picks":[[0],[3],[0]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[12],[0]]}],[{"mode":"regular","picks":[[0],[3],[0]]},{"mode":"regular","picks":[[0],[3],[0]]},{"mode":"regular","picks":[[0],[3],[0]]},{"mode":"regular","picks":[[0],[3],[0]]},{"mode":"regular","picks":[[0],[3],[0]]},{"mode":"regular","picks":[[0],[3],[0]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[12],[0]]}],[{"mode":"regular","picks":[[0],[3],[0]]},{"mode":"regular","picks":[[0],[3],[0]]},{"mode":"regular","picks":[[0],[3],[0]]},{"mode":"regular","picks":[[0],[3],[0]]},{"mode":"regular","picks":[[0],[3],[0]]},{"mode":"regular","picks":[[0],[3],[0]]},{"mode":"regular","picks":[[0],[3],[0]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[12],[0]]}],[{"mode":"regular","picks":[[0],[3],[0]]},{"mode":"regular","picks":[[0],[3],[0]]},{"mode":"regular","picks":[[0],[3],[0]]},{"mode":"regular","picks":[[0],[3],[0]]},{"mode":"regular","picks":[[0],[3],[0]]},{"mode":"regular","picks":[[0],[3],[0]]},{"mode":"regular","picks":[[0],[3],[0]]},{"mode":"regular","picks":[[0],[3],[0]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[12],[0]]}],[{"mode":"regular","picks":[[0],[3],[0]]},{"mode":"regular","picks":[[0],[3],[0]]},{"mode":"regular","picks":[[0],[3],[0]]},{"mode":"regular","picks":[[0],[3],[0]]},{"mode":"regular","picks":[[0],[3],[0]]},{"mode":"regular","picks":[[0],[3],[0]]},{"mode":"regular","picks":[[0],[3],[0]]},{"mode":"regular","picks":[[0],[3],[0]]},{"mode":"regular","picks":[[0],[3],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"lord-discordant-on-helstalker","name":"Lord Discordant on Helstalker","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Character","Chaos","Daemon","Lord Discordant","Lord Discordant on Helstalker"],"factionKeywords":["Heretic Astartes"],"owned":["Mounted","Character","Chaos","Daemon","Lord Discordant","Lord Discordant on Helstalker","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":true,"points":[[1,null,155,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["corrupt-machine-spirits-chaos-space-marines","spirit-thief-chaos-space-marines","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Lord Discordant on Helstalker","stats":{"M":"14\"","T":"9","SV":"2+","W":"10","LD":"6+","OC":"4","INV":"4+"},"notes":""}],"base":"120 x 92mm","weapons":[{"id":"baleflamer","name":"Baleflamer","type":"ranged","profiles":[{"name":"Baleflamer","range":"12\"","a":"D6+3","skill":"N/A","s":"6","ap":"-1","d":"2","abilities":["Ignores Cover","Torrent"]}]},{"id":"bladed-limbs","name":"Bladed limbs","type":"melee","profiles":[{"name":"Bladed limbs","range":"Melee","a":"4","skill":"3+","s":"6","ap":"-1","d":"2","abilities":["Extra Attacks"]}]},{"id":"bolt-pistol-lord-discordant-on-helstalker","name":"Bolt Pistol","type":"ranged","profiles":[{"name":"Bolt Pistol","range":"12\"","a":"1","skill":"2+","s":"5","ap":"-1","d":"1","abilities":["Pistol"]}]},{"id":"helstalker-autocannon","name":"Helstalker autocannon","type":"ranged","profiles":[{"name":"Helstalker autocannon","range":"48\"","a":"3","skill":"2+","s":"9","ap":"-1","d":"3","abilities":[]}]},{"id":"impaler-chainglaive","name":"Impaler chainglaive","type":"melee","profiles":[{"name":"Impaler chainglaive","range":"Melee","a":"5","skill":"2+","s":"8","ap":"-3","d":"3","abilities":["Lance"]}]},{"id":"magma-cutter","name":"Magma cutter","type":"ranged","profiles":[{"name":"Magma cutter","range":"6\"","a":"2","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2"]}]},{"id":"techno-virus-injector","name":"Techno-virus injector","type":"melee","profiles":[{"name":"Techno-virus injector","range":"Melee","a":"1","skill":"3+","s":"3","ap":"-3","d":"2","abilities":["Anti-Vehicle 2+","Extra Attacks"]}]}],"abilities":[{"id":"corrupt-machine-spirits-chaos-space-marines","name":"Corrupt Machine Spirits","label":"Corrupt Machine Spirits","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"spirit-thief-chaos-space-marines","name":"Spirit Thief","label":"Spirit Thief","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Lord Discordant on Helstalker","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"baleflamer":"Baleflamer","bladed-limbs":"Bladed limbs","bolt-pistol-lord-discordant-on-helstalker":"Bolt Pistol","helstalker-autocannon":"Helstalker autocannon","impaler-chainglaive":"Impaler chainglaive","magma-cutter":"Magma cutter","techno-virus-injector":"Techno-virus injector"},"loadout":{"rows":[{"name":"Lord Discordant on Helstalker","label":"Lord Discordant on Helstalker","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["baleflamer",1]],[["helstalker-autocannon",1]]]},{"picks":1,"repeats":false,"choices":[[["bladed-limbs",1],["bolt-pistol-lord-discordant-on-helstalker",1],["impaler-chainglaive",1]]]},{"picks":1,"repeats":false,"choices":[[["magma-cutter",1]],[["techno-virus-injector",1]]]}],"alternate":[],"template":[["bladed-limbs",1],["bolt-pistol-lord-discordant-on-helstalker",1],["helstalker-autocannon",1],["impaler-chainglaive",1],["techno-virus-injector",1]],"bare":0,"caps":[["baleflamer",1],["bladed-limbs",1],["bolt-pistol-lord-discordant-on-helstalker",1],["helstalker-autocannon",1],["impaler-chainglaive",1],["magma-cutter",1],["techno-virus-injector",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"master-of-executions","name":"Master of Executions","role":"character","attachmentRole":"support","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Grenades","Chaos","Master of Executions"],"factionKeywords":["Heretic Astartes"],"owned":["Infantry","Character","Grenades","Chaos","Master of Executions","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":true,"points":[[1,null,75,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["trophy-taker-chaos-space-marines","warp-sighted-butcher-chaos-space-marines","support","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Master of Executions","stats":{"M":"6\"","T":"5","SV":"3+","W":"4","LD":"6+","OC":"1","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"axe-of-dismemberment","name":"Axe of dismemberment","type":"melee","profiles":[{"name":"Axe of dismemberment","range":"Melee","a":"5","skill":"2+","s":"7","ap":"-2","d":"2","abilities":["Devastating Wounds","Precision"]}]},{"id":"bolt-pistol-master-of-executions","name":"Bolt pistol","type":"ranged","profiles":[{"name":"Bolt pistol","range":"12\"","a":"1","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Pistol"]}]}],"abilities":[{"id":"trophy-taker-chaos-space-marines","name":"Trophy Taker","label":"Trophy Taker","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"warp-sighted-butcher-chaos-space-marines","name":"Warp-sighted Butcher","label":"Warp-sighted Butcher","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"support","name":"Support","label":"Support","kind":"core","wargear":null,"phases":[],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Master of Executions","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"axe-of-dismemberment":"Axe of dismemberment","bolt-pistol-master-of-executions":"Bolt pistol"},"loadout":{"rows":[{"name":"Master of Executions","label":"Master of Executions","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["axe-of-dismemberment",1],["bolt-pistol-master-of-executions",1]]]}],"alternate":[],"template":[["axe-of-dismemberment",1],["bolt-pistol-master-of-executions",1]],"bare":0,"caps":[["axe-of-dismemberment",1],["bolt-pistol-master-of-executions",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":[],"groups":[{"role":"support","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":null,"excludedDetachment":"pactbound-zealots","sharedKeyword":null},{"role":"support","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Chaos Undivided"},{"role":"support","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Nurgle"},{"role":"support","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Khorne"},{"role":"support","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Tzeentch"},{"role":"support","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Slaanesh"}]}},{"id":"master-of-possession","name":"Master of Possession","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Psyker","Chaos","Master of Possession"],"factionKeywords":["Heretic Astartes"],"owned":["Infantry","Character","Psyker","Chaos","Master of Possession","Heretic Astartes"],"detachmentKeywords":[["Shadow Legion","shadow-legion"]],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":true,"points":[[1,null,65,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["daemonkin-chaos-space-marines","leader","sacrificial-dagger-chaos-space-marines","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Master of Possession","stats":{"M":"8\"","T":"5","SV":"3+","W":"4","LD":"6+","OC":"1","INV":"5+"},"notes":""}],"base":"40mm","weapons":[{"id":"bolt-pistol-master-of-possession","name":"Bolt pistol","type":"ranged","profiles":[{"name":"Bolt pistol","range":"12\"","a":"1","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Pistol"]}]},{"id":"rite-of-possession","name":"Rite of Possession","type":"ranged","profiles":[{"name":"Witchfire","range":"18\"","a":"2","skill":"3+","s":"4","ap":"-3","d":"2","abilities":["Anti-Psyker 2+","Pistol","Precision","Psychic"]},{"name":"Focused witchfire","range":"18\"","a":"2","skill":"3+","s":"6","ap":"-3","d":"3","abilities":["Anti-Psyker 2+","Hazardous","Pistol","Precision","Psychic"]}]},{"id":"staff-of-possession","name":"Staff of possession","type":"melee","profiles":[{"name":"Staff of possession","range":"Melee","a":"4","skill":"3+","s":"6","ap":"-1","d":"D3","abilities":["Anti-Psyker 2+","Psychic"]}]}],"abilities":[{"id":"daemonkin-chaos-space-marines","name":"Daemonkin (Psychic)","label":"Daemonkin (Psychic)","kind":"unit","wargear":null,"phases":["movement","charge"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"sacrificial-dagger-chaos-space-marines","name":"Sacrificial Dagger","label":"Sacrificial Dagger","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Master of Possession","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"bolt-pistol-master-of-possession":"Bolt pistol","rite-of-possession":"Rite of Possession","staff-of-possession":"Staff of possession"},"loadout":{"rows":[{"name":"Master of Possession","label":"Master of Possession","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bolt-pistol-master-of-possession",1],["rite-of-possession",1],["staff-of-possession",1]]]}],"alternate":[],"template":[["bolt-pistol-master-of-possession",1],["rite-of-possession",1],["staff-of-possession",1]],"bare":0,"caps":[["bolt-pistol-master-of-possession",1],["rite-of-possession",1],["staff-of-possession",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":[],"groups":[{"role":"leader","ids":["chosen","legionaries","nemesis-claw","possessed","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":null,"excludedDetachment":"pactbound-zealots","sharedKeyword":null},{"role":"leader","ids":["chosen","legionaries","nemesis-claw","possessed","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Chaos Undivided"},{"role":"leader","ids":["chosen","legionaries","nemesis-claw","possessed","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Nurgle"},{"role":"leader","ids":["chosen","legionaries","nemesis-claw","possessed","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Khorne"},{"role":"leader","ids":["chosen","legionaries","nemesis-claw","possessed","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Tzeentch"},{"role":"leader","ids":["chosen","legionaries","nemesis-claw","possessed","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Slaanesh"}]}},{"id":"masters-of-the-maelstrom","name":"Masters of the Maelstrom","role":"epic-hero","attachmentRole":"support","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Epic Hero","Grenades","Chaos","Chaos Undivided","Masters of the Maelstrom","Psyker"],"factionKeywords":["Heretic Astartes"],"owned":["Infantry","Epic Hero","Grenades","Chaos","Chaos Undivided","Masters of the Maelstrom","Psyker","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[5,null,150,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["choice-samples-chaos-space-marines","fleet-command-chaos-space-marines","plunder-chaos-space-marines","support","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Katar Garrix","stats":{"M":"6\"","T":"5","SV":"3+","W":"4","LD":"6+","OC":"1","INV":"-"},"notes":""},{"name":"The Enforcer","stats":{"M":"6\"","T":"3","SV":"4+","W":"3","LD":"6+","OC":"1","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"absolvor-bolt-pistol","name":"Absolvor bolt pistol","type":"ranged","profiles":[{"name":"Absolvor bolt pistol","range":"18\"","a":"1","skill":"3+","s":"5","ap":"-1","d":"2","abilities":["Pistol"]}]},{"id":"axe-of-ending","name":"Axe of Ending","type":"melee","profiles":[{"name":"Axe of Ending","range":"Melee","a":"6","skill":"2+","s":"6","ap":"-2","d":"2","abilities":["Anti-Character 2+","Precision"]}]},{"id":"bionic-gauntlet","name":"Bionic gauntlet","type":"melee","profiles":[{"name":"Bionic gauntlet","range":"Melee","a":"1","skill":"2+","s":"6","ap":"-2","d":"2","abilities":[]}]},{"id":"bolt-pistol-masters-of-the-maelstrom","name":"Bolt pistol","type":"ranged","profiles":[{"name":"Bolt pistol","range":"12\"","a":"1","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Pistol"]}]},{"id":"force-stave","name":"Force stave","type":"melee","profiles":[{"name":"Force stave","range":"Melee","a":"4","skill":"2+","s":"6","ap":"-2","d":"2","abilities":["Psychic"]}]},{"id":"laspistol","name":"Laspistol","type":"ranged","profiles":[{"name":"Laspistol","range":"12\"","a":"1","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Pistol"]}]},{"id":"londaxi-maimer","name":"Londaxi maimer","type":"ranged","profiles":[{"name":"Londaxi maimer","range":"18\"","a":"3","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Assault"]}]},{"id":"mind-wrench","name":"Mind Wrench","type":"ranged","profiles":[{"name":"Mind Wrench","range":"12\"","a":"1","skill":"2+","s":"6","ap":"-2","d":"D6+1","abilities":["Precision","Psychic"]}]},{"id":"power-sabre","name":"Power sabre","type":"melee","profiles":[{"name":"Power sabre","range":"Melee","a":"4","skill":"3+","s":"4","ap":"-2","d":"1","abilities":[]}]},{"id":"reductor-array","name":"Reductor array","type":"melee","profiles":[{"name":"Reductor array","range":"Melee","a":"6","skill":"3+","s":"4","ap":"-2","d":"1","abilities":[]}]}],"abilities":[{"id":"choice-samples-chaos-space-marines","name":"Choice Samples","label":"Choice Samples","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"fleet-command-chaos-space-marines","name":"Fleet Command","label":"Fleet Command","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"plunder-chaos-space-marines","name":"Plunder","label":"Plunder","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"support","name":"Support","label":"Support","kind":"core","wargear":null,"phases":[],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Garreon the Corpsemaster","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Garlon Souleater","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Katar Garrix","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Captain Sargotta","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"The Enforcer","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"absolvor-bolt-pistol":"Absolvor bolt pistol","axe-of-ending":"Axe of Ending","bionic-gauntlet":"Bionic gauntlet","bolt-pistol-masters-of-the-maelstrom":"Bolt pistol","force-stave":"Force stave","laspistol":"Laspistol","londaxi-maimer":"Londaxi maimer","mind-wrench":"Mind Wrench","power-sabre":"Power sabre","reductor-array":"Reductor array"},"loadout":{"rows":[{"name":"Garreon the Corpsemaster","label":"Garreon the Corpsemaster","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["absolvor-bolt-pistol",1],["reductor-array",1]]]}],"alternate":[],"template":[["absolvor-bolt-pistol",1],["reductor-array",1]],"bare":0,"caps":[["absolvor-bolt-pistol",1],["reductor-array",1]],"individual":false},{"name":"Garlon Souleater","label":"Garlon Souleater","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["force-stave",1],["mind-wrench",1]]]}],"alternate":[],"template":[["force-stave",1],["mind-wrench",1]],"bare":0,"caps":[["force-stave",1],["mind-wrench",1]],"individual":false},{"name":"Katar Garrix","label":"Katar Garrix","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["axe-of-ending",1],["bolt-pistol-masters-of-the-maelstrom",1]]]}],"alternate":[],"template":[["axe-of-ending",1],["bolt-pistol-masters-of-the-maelstrom",1]],"bare":0,"caps":[["axe-of-ending",1],["bolt-pistol-masters-of-the-maelstrom",1]],"individual":false},{"name":"Captain Sargotta","label":"Captain Sargotta","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["laspistol",1],["power-sabre",1]]]}],"alternate":[],"template":[["laspistol",1],["power-sabre",1]],"bare":0,"caps":[["laspistol",1],["power-sabre",1]],"individual":false},{"name":"The Enforcer","label":"The Enforcer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bionic-gauntlet",1],["londaxi-maimer",1]]]}],"alternate":[],"template":[["bionic-gauntlet",1],["londaxi-maimer",1]],"bare":0,"caps":[["bionic-gauntlet",1],["londaxi-maimer",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,1,1,1,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":[],"groups":[{"role":"support","ids":["chosen","legionaries","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":null,"excludedDetachment":"pactbound-zealots","sharedKeyword":null},{"role":"support","ids":["chosen","legionaries","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Chaos Undivided"},{"role":"support","ids":["chosen","legionaries","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Nurgle"},{"role":"support","ids":["chosen","legionaries","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Khorne"},{"role":"support","ids":["chosen","legionaries","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Tzeentch"},{"role":"support","ids":["chosen","legionaries","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Slaanesh"}]}},{"id":"maulerfiend","name":"Maulerfiend","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Chaos","Daemon","Maulerfiend"],"factionKeywords":["Heretic Astartes"],"owned":["Vehicle","Walker","Chaos","Daemon","Maulerfiend","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":false,"points":[[1,null,125,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["siege-crawler-chaos-space-marines","deadly-demise","damaged","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Maulerfiend","stats":{"M":"10\"","T":"10","SV":"3+","W":"12","LD":"6+","OC":"3","INV":"5+"},"notes":""}],"base":"120 x 92mm","weapons":[{"id":"lasher-tendrils","name":"Lasher tendrils","type":"melee","profiles":[{"name":"Lasher tendrils","range":"Melee","a":"6","skill":"3+","s":"7","ap":"-1","d":"1","abilities":["Extra Attacks"]}]},{"id":"magma-cutters","name":"Magma cutters","type":"ranged","profiles":[{"name":"Magma cutters","range":"6\"","a":"2","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2"]}]},{"id":"maulerfiend-fists","name":"Maulerfiend fists","type":"melee","profiles":[{"name":"Maulerfiend fists","range":"Melee","a":"6","skill":"3+","s":"14","ap":"-2","d":"D6+1","abilities":[]}]}],"abilities":[{"id":"siege-crawler-chaos-space-marines","name":"Siege Crawler","label":"Siege Crawler","kind":"unit","wargear":null,"phases":["movement","charge"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Maulerfiend","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"lasher-tendrils":"Lasher tendrils","magma-cutters":"Magma cutters","maulerfiend-fists":"Maulerfiend fists"},"loadout":{"rows":[{"name":"Maulerfiend","label":"Maulerfiend","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["lasher-tendrils",1]],[["magma-cutters",2]]]},{"picks":1,"repeats":false,"choices":[[["maulerfiend-fists",1]]]}],"alternate":[],"template":[["lasher-tendrils",1],["maulerfiend-fists",1]],"bare":0,"caps":[["lasher-tendrils",1],["maulerfiend-fists",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"mutilators","name":"Mutilators","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Chaos","Daemon","Infantry","Mutilators"],"factionKeywords":["Heretic Astartes"],"owned":["Chaos","Daemon","Infantry","Mutilators","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":false,"points":[[3,null,165,1,2],[3,null,185,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deep-strike","crushing-charge-chaos-space-marines","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Mutilators","stats":{"M":"5\"","T":"7","SV":"2+","W":"5","LD":"6+","OC":"2","INV":"5+"},"notes":""}],"base":"50mm","weapons":[{"id":"fleshmetal-weapons","name":"Fleshmetal weapons","type":"melee","profiles":[{"name":"clawed sweeps","range":"Melee","a":"6","skill":"3+","s":"6","ap":"-2","d":"1","abilities":[]},{"name":"rending strikes","range":"Melee","a":"4","skill":"3+","s":"9","ap":"-3","d":"3","abilities":[]},{"name":"thunderous blows","range":"Melee","a":"2","skill":"3+","s":"12","ap":"-4","d":"D6+2","abilities":[]}]}],"abilities":[{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"crushing-charge-chaos-space-marines","name":"Crushing Charge","label":"Crushing Charge","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Mutilator","min":3,"max":3,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"fleshmetal-weapons":"Fleshmetal weapons"},"loadout":{"rows":[{"name":"Mutilator","label":"Mutilator","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["fleshmetal-weapons",1]]]}],"alternate":[],"template":[["fleshmetal-weapons",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"nemesis-claw","name":"Nemesis Claw","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Psyker","Chaos","Grenades","Nemesis Claw"],"factionKeywords":["Heretic Astartes"],"owned":["Infantry","Psyker","Chaos","Grenades","Nemesis Claw","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":false,"points":[[5,null,105,null,null],[6,10,190,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["attached-unit-chaos-space-marines","stealth","visions-of-suffering-chaos-space-marines","voice-eater-chaos-space-marines","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Legionary","stats":{"M":"6\"","T":"5","SV":"3+","W":"2","LD":"6+","OC":"1","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"accursed-weapon","name":"Accursed weapon","type":"melee","profiles":[{"name":"Accursed weapon","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"1","abilities":[]}]},{"id":"astartes-chainsword","name":"Astartes chainsword","type":"melee","profiles":[{"name":"Astartes chainsword","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-1","d":"1","abilities":[]}]},{"id":"bolt-pistol-nemesis-claw","name":"Bolt pistol","type":"ranged","profiles":[{"name":"Bolt pistol","range":"12\"","a":"1","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Pistol"]}]},{"id":"boltgun-nemesis-claw","name":"Boltgun","type":"ranged","profiles":[{"name":"Boltgun","range":"24\"","a":"2","skill":"3+","s":"5","ap":"-1","d":"1","abilities":[]}]},{"id":"close-combat-weapon","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"3","skill":"3+","s":"4","ap":"0","d":"1","abilities":[]}]},{"id":"flamer","name":"Flamer","type":"ranged","profiles":[{"name":"Flamer","range":"12\"","a":"D6","skill":"N/A","s":"4","ap":"0","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"heavy-bolter","name":"Heavy bolter","type":"ranged","profiles":[{"name":"Heavy bolter","range":"36\"","a":"3","skill":"4+","s":"5","ap":"-1","d":"2","abilities":["Heavy","Sustained Hits 1"]}]},{"id":"meltagun","name":"Meltagun","type":"ranged","profiles":[{"name":"Meltagun","range":"12\"","a":"1","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2"]}]},{"id":"missile-launcher","name":"Missile launcher","type":"ranged","profiles":[{"name":"Krak","range":"48\"","a":"1","skill":"4+","s":"9","ap":"-2","d":"D6","abilities":["Heavy"]},{"name":"Frag","range":"48\"","a":"D6","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Blast","Heavy"]}]},{"id":"nostraman-chainblade","name":"Nostraman chainblade","type":"melee","profiles":[{"name":"Nostraman chainblade","range":"Melee","a":"5","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Sustained Hits 1"]}]},{"id":"nostraman-chainglaive","name":"Nostraman chainglaive","type":"melee","profiles":[{"name":"Nostraman chainglaive","range":"Melee","a":"4","skill":"3+","s":"8","ap":"-2","d":"1","abilities":["Sustained Hits 1"]}]},{"id":"paired-accursed-weapons","name":"Paired accursed weapons","type":"melee","profiles":[{"name":"Paired accursed weapons","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"1","abilities":["Twin-linked"]}]},{"id":"plasma-gun","name":"Plasma gun","type":"ranged","profiles":[{"name":"Standard","range":"24\"","a":"1","skill":"3+","s":"7","ap":"-2","d":"1","abilities":["Rapid Fire 1"]},{"name":"Supercharge","range":"24\"","a":"1","skill":"3+","s":"8","ap":"-3","d":"2","abilities":["Hazardous","Rapid Fire 1"]}]},{"id":"plasma-pistol","name":"Plasma pistol","type":"ranged","profiles":[{"name":"Standard","range":"12\"","a":"1","skill":"3+","s":"7","ap":"-2","d":"1","abilities":["Pistol"]},{"name":"Supercharge","range":"12\"","a":"1","skill":"3+","s":"8","ap":"-3","d":"2","abilities":["Hazardous","Pistol"]}]},{"id":"power-fist","name":"Power fist","type":"melee","profiles":[{"name":"Power fist","range":"Melee","a":"3","skill":"3+","s":"8","ap":"-2","d":"2","abilities":[]}]}],"abilities":[{"id":"attached-unit-chaos-space-marines","name":"Attached Unit","label":"Attached Unit","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"visions-of-suffering-chaos-space-marines","name":"Visions of Suffering (Psychic)","label":"Visions of Suffering (Psychic)","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"voice-eater-chaos-space-marines","name":"Voice Eater","label":"Voice Eater","kind":"unit","wargear":"voice-eater","phases":["command"],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Visionary","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Legionary","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"accursed-weapon":"Accursed weapon","astartes-chainsword":"Astartes chainsword","bolt-pistol-nemesis-claw":"Bolt pistol","boltgun-nemesis-claw":"Boltgun","close-combat-weapon":"Close combat weapon","flamer":"Flamer","heavy-bolter":"Heavy bolter","meltagun":"Meltagun","missile-launcher":"Missile launcher","nostraman-chainblade":"Nostraman chainblade","nostraman-chainglaive":"Nostraman chainglaive","paired-accursed-weapons":"Paired accursed weapons","plasma-gun":"Plasma gun","plasma-pistol":"Plasma pistol","power-fist":"Power fist","voice-eater":"Voice Eater"},"loadout":{"rows":[{"name":"Visionary","label":"Visionary","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["accursed-weapon",1]],[["nostraman-chainblade",1]],[["power-fist",1]]]},{"picks":1,"repeats":false,"choices":[[["bolt-pistol-nemesis-claw",1]],[["plasma-pistol",1]]]}],"alternate":[],"template":[["bolt-pistol-nemesis-claw",1],["nostraman-chainblade",1]],"bare":0,"caps":[["accursed-weapon",1],["bolt-pistol-nemesis-claw",1],["nostraman-chainblade",1],["plasma-pistol",1],["power-fist",1]],"individual":false},{"name":"Legionary","label":"Legionary","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["accursed-weapon",1]],[["astartes-chainsword",1],["voice-eater",1]],[["astartes-chainsword",1]],[["boltgun-nemesis-claw",1]],[["boltgun-nemesis-claw",1]],[["flamer",1]],[["heavy-bolter",1]],[["meltagun",1]],[["missile-launcher",1]],[["nostraman-chainglaive",1]],[["paired-accursed-weapons",1]],[["plasma-gun",1]]]},{"picks":1,"repeats":false,"choices":[[["bolt-pistol-nemesis-claw",1],["close-combat-weapon",1]]]}],"alternate":[],"template":[["bolt-pistol-nemesis-claw",1],["boltgun-nemesis-claw",1],["close-combat-weapon",1]],"bare":0,"caps":[["accursed-weapon",1],["flamer",1],["heavy-bolter",1],["meltagun",1],["missile-launcher",1],["nostraman-chainglaive",1],["paired-accursed-weapons",1],["plasma-gun",1],["voice-eater",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Legionary","points":[[0,1,null]],"choices":[[["flamer",1]],[["meltagun",1]],[["plasma-gun",1]]]},{"row":"Legionary","points":[[0,4,1]],"choices":[[["accursed-weapon",1]],[["nostraman-chainglaive",1]],[["paired-accursed-weapons",1]],[["voice-eater",1]]]},{"row":"Legionary","points":[[10,1,null]],"choices":[[["heavy-bolter",1]],[["missile-launcher",1]]]}],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0]]}],[{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0]]}],[{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0]]}],[{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0]]}],[{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0]]}],[{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0]]}],[{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"noctilith-crown","name":"Noctilith Crown","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Fortification","Chaos","Noctilith Crown","Frame"],"factionKeywords":["Heretic Astartes"],"owned":["Fortification","Chaos","Noctilith Crown","Frame","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":false,"points":[[1,null,125,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["fortification-chaos-space-marines","malevolent-locus-chaos-space-marines","malign-cover-chaos-space-marines","deadly-demise","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Noctilith Crown","stats":{"M":"-","T":"11","SV":"3+","W":"14","LD":"6+","OC":"0","INV":"-"},"notes":""}],"base":"Hull","weapons":[{"id":"lashing-warp-energies","name":"Lashing warp energies","type":"ranged","profiles":[{"name":"Lashing warp energies","range":"6\"","a":"8","skill":"4+","s":"8","ap":"-1","d":"2","abilities":[]}]}],"abilities":[{"id":"fortification-chaos-space-marines","name":"Fortification","label":"Fortification","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"malevolent-locus-chaos-space-marines","name":"Malevolent Locus (Aura)","label":"Malevolent Locus (Aura)","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"malign-cover-chaos-space-marines","name":"Malign Cover","label":"Malign Cover","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Noctilith Crown","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"lashing-warp-energies":"Lashing warp energies"},"loadout":{"rows":[{"name":"Noctilith Crown","label":"Noctilith Crown","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["lashing-warp-energies",1]]]}],"alternate":[],"template":[["lashing-warp-energies",1]],"bare":0,"caps":[["lashing-warp-energies",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"obliterators","name":"Obliterators","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Chaos","Daemon","Obliterators"],"factionKeywords":["Heretic Astartes"],"owned":["Infantry","Chaos","Daemon","Obliterators","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":false,"points":[[2,null,160,1,2],[2,null,170,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["warp-rift-firepower-chaos-space-marines","deep-strike","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Obliterators","stats":{"M":"4\"","T":"7","SV":"2+","W":"5","LD":"6+","OC":"2","INV":"5+"},"notes":""}],"base":"50mm","weapons":[{"id":"crushing-fists","name":"Crushing fists","type":"melee","profiles":[{"name":"Crushing fists","range":"Melee","a":"4","skill":"3+","s":"9","ap":"-2","d":"2","abilities":[]}]},{"id":"fleshmetal-guns","name":"Fleshmetal guns","type":"ranged","profiles":[{"name":"Warp hail","range":"24\"","a":"D6+3","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Sustained Hits 1"]},{"name":"Ruinous salvo","range":"24\"","a":"D6","skill":"3+","s":"8","ap":"-2","d":"2","abilities":["Blast"]},{"name":"Focused malice","range":"18\"","a":"D3","skill":"3+","s":"12","ap":"-3","d":"4","abilities":["Melta 2"]}]}],"abilities":[{"id":"warp-rift-firepower-chaos-space-marines","name":"Warp Rift Firepower","label":"Warp Rift Firepower","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Obliterator","min":2,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"crushing-fists":"Crushing fists","fleshmetal-guns":"Fleshmetal guns"},"loadout":{"rows":[{"name":"Obliterator","label":"Obliterator","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["crushing-fists",1],["fleshmetal-guns",1]]]}],"alternate":[],"template":[["crushing-fists",1],["fleshmetal-guns",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"possessed","name":"Possessed","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Chaos","Daemon","Possessed"],"factionKeywords":["Heretic Astartes"],"owned":["Infantry","Chaos","Daemon","Possessed","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":false,"points":[[5,null,130,1,2],[6,10,260,1,2],[5,null,150,3,null],[6,10,280,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["unholy-bloodshed-chaos-space-marines","chaos-icon-chaos-space-marines","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Possessed","stats":{"M":"9\"","T":"6","SV":"3+","W":"3","LD":"6+","OC":"1","INV":"5+"},"notes":""}],"base":"40mm","weapons":[{"id":"hideous-mutations-possessed","name":"Hideous mutations","type":"melee","profiles":[{"name":"Hideous mutations","range":"Melee","a":"4","skill":"3+","s":"6","ap":"-1","d":"2","abilities":[]}]}],"abilities":[{"id":"unholy-bloodshed-chaos-space-marines","name":"Unholy Bloodshed","label":"Unholy Bloodshed","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"chaos-icon-chaos-space-marines","name":"Chaos Icon","label":"Chaos Icon","kind":"unit","wargear":"chaos-icon","phases":["shooting","fight"],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Possessed Champion","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Possessed","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"hideous-mutations-possessed":"Hideous mutations","chaos-icon":"Chaos icon"},"loadout":{"rows":[{"name":"Possessed Champion","label":"Possessed Champion","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["chaos-icon",1]]]},{"picks":1,"repeats":false,"choices":[[["hideous-mutations-possessed",1]]]}],"alternate":[],"template":[["hideous-mutations-possessed",1]],"bare":0,"caps":[["chaos-icon",1],["hideous-mutations-possessed",1]],"individual":false},{"name":"Possessed","label":"Possessed","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["chaos-icon",1]]]},{"picks":1,"repeats":false,"choices":[[["hideous-mutations-possessed",1]]]}],"alternate":[],"template":[["hideous-mutations-possessed",1]],"bare":0,"caps":[["chaos-icon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":null,"points":[[0,1,null]],"choices":[[["chaos-icon",1]]]}],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"raptors","name":"Raptors","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Fly","Jump Pack","Grenades","Chaos","Raptors"],"factionKeywords":["Heretic Astartes"],"owned":["Infantry","Fly","Jump Pack","Grenades","Chaos","Raptors","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":false,"points":[[5,null,115,1,2],[6,10,225,1,2],[5,null,125,3,null],[6,10,235,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["fearsome-chaos-space-marines","terrifying-assault-chaos-space-marines","deep-strike","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Raptor","stats":{"M":"12\"","T":"5","SV":"3+","W":"2","LD":"6+","OC":"1","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"accursed-weapon","name":"Accursed weapon","type":"melee","profiles":[{"name":"Accursed weapon","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"1","abilities":[]}]},{"id":"astartes-chainsword","name":"Astartes chainsword","type":"melee","profiles":[{"name":"Astartes chainsword","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-1","d":"1","abilities":[]}]},{"id":"bolt-pistol-raptors","name":"Bolt pistol","type":"ranged","profiles":[{"name":"Bolt pistol","range":"12\"","a":"1","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Pistol"]}]},{"id":"close-combat-weapon-raptors","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close Combat Weapon","range":"Melee","a":"3","skill":"3+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"flamer","name":"Flamer","type":"ranged","profiles":[{"name":"Flamer","range":"12\"","a":"D6","skill":"N/A","s":"4","ap":"0","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"heavy-melee-weapon","name":"Heavy melee weapon","type":"melee","profiles":[{"name":"Heavy melee weapon","range":"Melee","a":"3","skill":"3+","s":"8","ap":"-2","d":"2","abilities":[]}]},{"id":"meltagun","name":"Meltagun","type":"ranged","profiles":[{"name":"Meltagun","range":"12\"","a":"1","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2"]}]},{"id":"mutations","name":"Mutations","type":"melee","profiles":[{"name":"Mutations","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"1","abilities":[]}]},{"id":"plasma-gun","name":"Plasma gun","type":"ranged","profiles":[{"name":"Standard","range":"24\"","a":"1","skill":"3+","s":"7","ap":"-2","d":"1","abilities":["Rapid Fire 1"]},{"name":"Supercharge","range":"24\"","a":"1","skill":"3+","s":"8","ap":"-3","d":"2","abilities":["Hazardous","Rapid Fire 1"]}]},{"id":"plasma-pistol","name":"Plasma pistol","type":"ranged","profiles":[{"name":"Standard","range":"12\"","a":"1","skill":"3+","s":"7","ap":"-2","d":"1","abilities":["Pistol"]},{"name":"Supercharge","range":"12\"","a":"1","skill":"3+","s":"8","ap":"-3","d":"2","abilities":["Hazardous","Pistol"]}]}],"abilities":[{"id":"fearsome-chaos-space-marines","name":"Fearsome (Aura)","label":"Fearsome (Aura)","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"terrifying-assault-chaos-space-marines","name":"Terrifying Assault","label":"Terrifying Assault","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Raptor Champion","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Raptor","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"accursed-weapon":"Accursed weapon","astartes-chainsword":"Astartes chainsword","bolt-pistol-raptors":"Bolt pistol","close-combat-weapon-raptors":"Close combat weapon","flamer":"Flamer","heavy-melee-weapon":"Heavy melee weapon","meltagun":"Meltagun","mutations":"Mutations","plasma-gun":"Plasma gun","plasma-pistol":"Plasma pistol"},"loadout":{"rows":[{"name":"Raptor Champion","label":"Raptor Champion","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["accursed-weapon",1]],[["astartes-chainsword",1]],[["heavy-melee-weapon",1]]]},{"picks":1,"repeats":false,"choices":[[["bolt-pistol-raptors",1]],[["plasma-pistol",1]]]}],"alternate":[],"template":[["astartes-chainsword",1],["bolt-pistol-raptors",1]],"bare":0,"caps":[["accursed-weapon",1],["astartes-chainsword",1],["bolt-pistol-raptors",1],["heavy-melee-weapon",1],["plasma-pistol",1]],"individual":false},{"name":"Raptor","label":"Raptor","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["astartes-chainsword",1],["bolt-pistol-raptors",1]],[["astartes-chainsword",1],["plasma-pistol",1]],[["bolt-pistol-raptors",1],["close-combat-weapon-raptors",1],["flamer",1]],[["bolt-pistol-raptors",1],["close-combat-weapon-raptors",1],["meltagun",1]],[["bolt-pistol-raptors",1],["close-combat-weapon-raptors",1],["plasma-gun",1]],[["bolt-pistol-raptors",1],["heavy-melee-weapon",1]],[["bolt-pistol-raptors",1],["mutations",1]]]}],"alternate":[],"template":[["astartes-chainsword",1],["bolt-pistol-raptors",1]],"bare":0,"caps":[["flamer",2],["meltagun",2],["plasma-gun",2]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Raptor","points":[[0,2,null],[10,4,null]],"choices":[[["flamer",1]],[["meltagun",1]],[["plasma-gun",1]]]},{"row":"Raptor","points":[[5,1,null],[10,2,null]],"choices":[[["mutations",1]]]},{"row":"Raptor","points":[[5,2,null],[10,4,null]],"choices":[[["heavy-melee-weapon",1]]]},{"row":"Raptor","points":[[5,2,null],[10,4,null]],"choices":[[["plasma-pistol",1]]]}],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"red-corsairs-raiders","name":"Red Corsairs Raiders","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Grenades","Chaos","Red Corsairs Raiders"],"factionKeywords":["Heretic Astartes"],"owned":["Infantry","Grenades","Chaos","Red Corsairs Raiders","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":false,"points":[[5,null,120,1,2],[6,10,220,1,2],[5,null,130,3,null],[6,10,230,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["infiltrators","trophy-takers-chaos-space-marines","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Red Corsairs Raider","stats":{"M":"6\"","T":"5","SV":"3+","W":"3","LD":"6+","OC":"2","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"bolt-pistol-red-corsairs-raiders","name":"Bolt pistol","type":"ranged","profiles":[{"name":"Bolt pistol","range":"12\"","a":"1","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Pistol"]}]},{"id":"boltgun-red-corsairs-raiders","name":"Boltgun","type":"ranged","profiles":[{"name":"Boltgun","range":"24\"","a":"2","skill":"3+","s":"5","ap":"-1","d":"1","abilities":[]}]},{"id":"hand-flamer","name":"Hand flamer","type":"ranged","profiles":[{"name":"Hand flamer","range":"12\"","a":"D6","skill":"N/A","s":"3","ap":"0","d":"1","abilities":["Ignores Cover","Pistol","Torrent"]}]},{"id":"meltagun","name":"Meltagun","type":"ranged","profiles":[{"name":"Meltagun","range":"12\"","a":"1","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2"]}]},{"id":"power-fist","name":"Power fist","type":"melee","profiles":[{"name":"Power fist","range":"Melee","a":"3","skill":"3+","s":"8","ap":"-2","d":"2","abilities":[]}]},{"id":"reavers-blade","name":"Reaver\u2019s blade","type":"melee","profiles":[{"name":"Reaver\u2019s blade","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-1","d":"1","abilities":[]}]}],"abilities":[{"id":"infiltrators","name":"Infiltrators","label":"Infiltrators","kind":"core","wargear":null,"phases":[],"text":""},{"id":"trophy-takers-chaos-space-marines","name":"Trophy Takers","label":"Trophy Takers","kind":"unit","wargear":null,"phases":["command","shooting","fight"],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Red Corsairs Raider Champion","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Red Corsairs Raider","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"bolt-pistol-red-corsairs-raiders":"Bolt pistol","boltgun-red-corsairs-raiders":"Boltgun","hand-flamer":"Hand flamer","meltagun":"Meltagun","power-fist":"Power fist","reavers-blade":"Reaver\u2019s blade"},"loadout":{"rows":[{"name":"Red Corsairs Raider Champion","label":"Red Corsairs Raider Champion","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bolt-pistol-red-corsairs-raiders",1],["boltgun-red-corsairs-raiders",1],["reavers-blade",1]],[["boltgun-red-corsairs-raiders",1],["hand-flamer",1],["reavers-blade",1]]]}],"alternate":[],"template":[["bolt-pistol-red-corsairs-raiders",1],["boltgun-red-corsairs-raiders",1],["reavers-blade",1]],"bare":0,"caps":[["bolt-pistol-red-corsairs-raiders",1],["boltgun-red-corsairs-raiders",1],["hand-flamer",1],["reavers-blade",1]],"individual":false},{"name":"Red Corsairs Raider","label":"Red Corsairs Raider","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bolt-pistol-red-corsairs-raiders",1],["boltgun-red-corsairs-raiders",1],["power-fist",1]],[["bolt-pistol-red-corsairs-raiders",1],["boltgun-red-corsairs-raiders",1],["reavers-blade",1]],[["bolt-pistol-red-corsairs-raiders",1],["meltagun",1],["reavers-blade",1]]]}],"alternate":[],"template":[["bolt-pistol-red-corsairs-raiders",1],["boltgun-red-corsairs-raiders",1],["reavers-blade",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Red Corsairs Raider","points":[[5,1,null],[10,2,null]],"choices":[[["meltagun",1]]]},{"row":"Red Corsairs Raider","points":[[5,1,null],[10,2,null]],"choices":[[["power-fist",1]]]}],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"red-corsairs-reave-captain","name":"Red Corsairs Reave-Captain","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Chaos","Red Corsairs Reave-Captain"],"factionKeywords":["Heretic Astartes"],"owned":["Infantry","Character","Chaos","Red Corsairs Reave-Captain","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":true,"points":[[1,null,65,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["brutal-raider-chaos-space-marines","leader","raiders-due-chaos-space-marines","infiltrators","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Red Corsairs Reave-Captain","stats":{"M":"6\"","T":"5","SV":"3+","W":"5","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"bolt-pistol-red-corsairs-reave-captain","name":"Bolt Pistol","type":"ranged","profiles":[{"name":"Bolt Pistol","range":"12\"","a":"1","skill":"2+","s":"5","ap":"-1","d":"1","abilities":["Pistol"]}]},{"id":"plasma-pistol-red-corsairs-reave-captain","name":"Plasma pistol","type":"ranged","profiles":[{"name":"Standard","range":"12\"","a":"1","skill":"2+","s":"7","ap":"-2","d":"1","abilities":["Pistol"]},{"name":"Supercharge","range":"12\"","a":"1","skill":"2+","s":"8","ap":"-3","d":"2","abilities":["Hazardous","Pistol"]}]},{"id":"power-maul","name":"Power maul","type":"melee","profiles":[{"name":"Power maul","range":"Melee","a":"5","skill":"2+","s":"5","ap":"-2","d":"2","abilities":[]}]},{"id":"power-sword","name":"Power sword","type":"melee","profiles":[{"name":"Power sword","range":"Melee","a":"7","skill":"2+","s":"5","ap":"-2","d":"1","abilities":["Sustained Hits 1"]}]}],"abilities":[{"id":"brutal-raider-chaos-space-marines","name":"Brutal Raider","label":"Brutal Raider","kind":"unit","wargear":null,"phases":["charge","fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"raiders-due-chaos-space-marines","name":"Raider\u2019s Due","label":"Raider\u2019s Due","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"infiltrators","name":"Infiltrators","label":"Infiltrators","kind":"core","wargear":null,"phases":[],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Red Corsairs Reave-Captain","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"bolt-pistol-red-corsairs-reave-captain":"Bolt Pistol","plasma-pistol-red-corsairs-reave-captain":"Plasma pistol","power-maul":"Power maul","power-sword":"Power sword"},"loadout":{"rows":[{"name":"Red Corsairs Reave-Captain","label":"Red Corsairs Reave-Captain","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["plasma-pistol-red-corsairs-reave-captain",1]]]},{"picks":1,"repeats":false,"choices":[[["bolt-pistol-red-corsairs-reave-captain",1]]]},{"picks":1,"repeats":false,"choices":[[["power-maul",1]],[["power-sword",1]]]}],"alternate":[],"template":[["bolt-pistol-red-corsairs-reave-captain",1],["power-sword",1]],"bare":0,"caps":[["bolt-pistol-red-corsairs-reave-captain",1],["plasma-pistol-red-corsairs-reave-captain",1],["power-maul",1],["power-sword",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":[],"groups":[{"role":"leader","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":null,"excludedDetachment":"pactbound-zealots","sharedKeyword":null},{"role":"leader","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Chaos Undivided"},{"role":"leader","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Nurgle"},{"role":"leader","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Khorne"},{"role":"leader","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Tzeentch"},{"role":"leader","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Slaanesh"}]}},{"id":"sorcerer","name":"Sorcerer","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Psyker","Grenades","Chaos","Sorcerer"],"factionKeywords":["Heretic Astartes"],"owned":["Infantry","Character","Psyker","Grenades","Chaos","Sorcerer","Heretic Astartes"],"detachmentKeywords":[["Shadow Legion","shadow-legion"]],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":true,"points":[[1,null,65,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["gift-of-chaos-chaos-space-marines","leader","prescience-chaos-space-marines","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Sorcerer","stats":{"M":"6\"","T":"5","SV":"3+","W":"4","LD":"6+","OC":"1","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"bolt-pistol-sorcerer","name":"Bolt pistol","type":"ranged","profiles":[{"name":"Bolt pistol","range":"12\"","a":"1","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Pistol"]}]},{"id":"force-weapon","name":"Force weapon","type":"melee","profiles":[{"name":"Force weapon","range":"Melee","a":"4","skill":"3+","s":"6","ap":"-1","d":"D3","abilities":["Psychic"]}]},{"id":"infernal-gaze","name":"Infernal Gaze","type":"ranged","profiles":[{"name":"Witchfire","range":"24\"","a":"D6","skill":"3+","s":"5","ap":"-1","d":"D3","abilities":["Psychic"]},{"name":"Focused witchfire","range":"24\"","a":"D6","skill":"3+","s":"6","ap":"-2","d":"D3","abilities":["Devastating Wounds","Hazardous","Psychic"]}]}],"abilities":[{"id":"gift-of-chaos-chaos-space-marines","name":"Gift of Chaos (Psychic)","label":"Gift of Chaos (Psychic)","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"prescience-chaos-space-marines","name":"Prescience (Psychic)","label":"Prescience (Psychic)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Sorcerer","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"bolt-pistol-sorcerer":"Bolt pistol","force-weapon":"Force weapon","infernal-gaze":"Infernal Gaze"},"loadout":{"rows":[{"name":"Sorcerer","label":"Sorcerer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bolt-pistol-sorcerer",1],["force-weapon",1],["infernal-gaze",1]]]}],"alternate":[],"template":[],"bare":0,"caps":[["bolt-pistol-sorcerer",1],["force-weapon",1],["infernal-gaze",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":[],"groups":[{"role":"leader","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":null,"excludedDetachment":"pactbound-zealots","sharedKeyword":null},{"role":"leader","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Chaos Undivided"},{"role":"leader","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Nurgle"},{"role":"leader","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Khorne"},{"role":"leader","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Tzeentch"},{"role":"leader","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Slaanesh"}]}},{"id":"sorcerer-in-terminator-armour","name":"Sorcerer in Terminator Armour","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Psyker","Chaos","Terminator","Sorcerer in Terminator Armour"],"factionKeywords":["Heretic Astartes"],"owned":["Infantry","Character","Psyker","Chaos","Terminator","Sorcerer in Terminator Armour","Heretic Astartes"],"detachmentKeywords":[["Shadow Legion","shadow-legion"]],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":true,"points":[[1,null,85,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["chaos-familiar-chaos-space-marines","death-hex-chaos-space-marines","leader","warptime-chaos-space-marines","deep-strike","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Sorcerer in Terminator Armour","stats":{"M":"5\"","T":"6","SV":"2+","W":"5","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"combi-bolter","name":"Combi-bolter","type":"ranged","profiles":[{"name":"Combi-bolter","range":"24\"","a":"2","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Rapid Fire 2"]}]},{"id":"combi-weapon-sorcerer-in-terminator-armour","name":"Combi-weapon","type":"ranged","profiles":[{"name":"Combi-weapon","range":"24\"","a":"1","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Anti-Infantry 4+","Devastating Wounds","Rapid Fire 1"]}]},{"id":"force-weapon","name":"Force weapon","type":"melee","profiles":[{"name":"Force weapon","range":"Melee","a":"4","skill":"3+","s":"6","ap":"-1","d":"D3","abilities":["Psychic"]}]},{"id":"infernal-gaze","name":"Infernal Gaze","type":"ranged","profiles":[{"name":"Witchfire","range":"24\"","a":"D6","skill":"3+","s":"5","ap":"-1","d":"D3","abilities":["Psychic"]},{"name":"Focused witchfire","range":"24\"","a":"D6","skill":"3+","s":"6","ap":"-2","d":"D3","abilities":["Devastating Wounds","Hazardous","Psychic"]}]}],"abilities":[{"id":"chaos-familiar-chaos-space-marines","name":"Chaos Familiar","label":"Chaos Familiar","kind":"unit","wargear":"chaos-familiar","phases":["shooting","fight"],"text":""},{"id":"death-hex-chaos-space-marines","name":"Death Hex (Psychic)","label":"Death Hex (Psychic)","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"warptime-chaos-space-marines","name":"Warptime (Psychic)","label":"Warptime (Psychic)","kind":"unit","wargear":null,"phases":["movement","charge"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Sorcerer in Terminator Armour","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"combi-bolter":"Combi-bolter","combi-weapon-sorcerer-in-terminator-armour":"Combi-weapon","force-weapon":"Force weapon","infernal-gaze":"Infernal Gaze","chaos-familiar":"Chaos familiar"},"loadout":{"rows":[{"name":"Sorcerer in Terminator Armour","label":"Sorcerer in Terminator Armour","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["chaos-familiar",1]]]},{"picks":1,"repeats":false,"choices":[[["combi-bolter",1]],[["combi-weapon-sorcerer-in-terminator-armour",1]]]},{"picks":1,"repeats":false,"choices":[[["force-weapon",1],["infernal-gaze",1]]]}],"alternate":[],"template":[["combi-bolter",1],["force-weapon",1],["infernal-gaze",1]],"bare":0,"caps":[["chaos-familiar",1],["combi-bolter",1],["combi-weapon-sorcerer-in-terminator-armour",1],["force-weapon",1],["infernal-gaze",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":[],"groups":[{"role":"leader","ids":["chaos-terminator-squad"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":null,"excludedDetachment":"pactbound-zealots","sharedKeyword":null},{"role":"leader","ids":["chaos-terminator-squad"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Chaos Undivided"},{"role":"leader","ids":["chaos-terminator-squad"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Nurgle"},{"role":"leader","ids":["chaos-terminator-squad"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Khorne"},{"role":"leader","ids":["chaos-terminator-squad"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Tzeentch"},{"role":"leader","ids":["chaos-terminator-squad"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Slaanesh"}]}},{"id":"traitor-enforcer","name":"Traitor Enforcer","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Grenades","Chaos","Damned","Character","Traitor Enforcer"],"factionKeywords":["Heretic Astartes"],"owned":["Infantry","Grenades","Chaos","Damned","Character","Traitor Enforcer","Heretic Astartes"],"detachmentKeywords":[["Shadow Legion","shadow-legion"]],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":true,"points":[[2,null,70,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["brutal-example-chaos-space-marines","leader","mutated-bodyguard-chaos-space-marines","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Traitor Enforcer","stats":{"M":"6\"","T":"3","SV":"5+","W":"3","LD":"6+","OC":"1","INV":"5+"},"notes":""},{"name":"Traitor Ogryn","stats":{"M":"6\"","T":"6","SV":"5+","W":"4","LD":"7+","OC":"1","INV":"5+"},"notes":""}],"base":"40mm","weapons":[{"id":"bolt-pistol","name":"Bolt pistol","type":"ranged","profiles":[{"name":"Bolt pistol","range":"12\"","a":"1","skill":"3+","s":"4","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"ogryn-weapons","name":"Ogryn weapons","type":"melee","profiles":[{"name":"Ogryn weapons","range":"Melee","a":"5","skill":"3+","s":"7","ap":"-1","d":"2","abilities":[]}]},{"id":"power-fist-traitor-enforcer","name":"Power fist","type":"melee","profiles":[{"name":"Power fist","range":"Melee","a":"3","skill":"3+","s":"6","ap":"-2","d":"2","abilities":[]}]}],"abilities":[{"id":"brutal-example-chaos-space-marines","name":"Brutal Example","label":"Brutal Example","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"mutated-bodyguard-chaos-space-marines","name":"Mutated Bodyguard","label":"Mutated Bodyguard","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Traitor Enforcer","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Traitor Ogryn","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"bolt-pistol":"Bolt pistol","ogryn-weapons":"Ogryn weapons","power-fist-traitor-enforcer":"Power fist"},"loadout":{"rows":[{"name":"Traitor Enforcer","label":"Traitor Enforcer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bolt-pistol",1],["power-fist-traitor-enforcer",1]]]}],"alternate":[],"template":[["bolt-pistol",1],["power-fist-traitor-enforcer",1]],"bare":0,"caps":[["bolt-pistol",1],["power-fist-traitor-enforcer",1]],"individual":false},{"name":"Traitor Ogryn","label":"Traitor Ogryn","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["ogryn-weapons",1]]]}],"alternate":[],"template":[["ogryn-weapons",1]],"bare":0,"caps":[["ogryn-weapons",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":2,"splits":[{"rows":[1,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":[],"groups":[{"role":"leader","ids":["traitor-guardsmen-squad"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":null,"excludedDetachment":"pactbound-zealots","sharedKeyword":null},{"role":"leader","ids":["traitor-guardsmen-squad"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Chaos Undivided"},{"role":"leader","ids":["traitor-guardsmen-squad"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Nurgle"},{"role":"leader","ids":["traitor-guardsmen-squad"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Khorne"},{"role":"leader","ids":["traitor-guardsmen-squad"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Tzeentch"},{"role":"leader","ids":["traitor-guardsmen-squad"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Slaanesh"}]}},{"id":"traitor-guardsmen-squad","name":"Traitor Guardsmen Squad","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Grenades","Chaos","Damned","Traitor Guardsmen Squad"],"factionKeywords":["Heretic Astartes"],"owned":["Infantry","Grenades","Chaos","Damned","Traitor Guardsmen Squad","Heretic Astartes"],"detachmentKeywords":[["Battleline","chaos-cult"]],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":false,"points":[[10,null,65,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["twisted-defence-force-chaos-space-marines","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Traitor Guardsmen","stats":{"M":"6\"","T":"3","SV":"5+","W":"1","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"25mm","weapons":[{"id":"boltgun-traitor-guardsmen-squad","name":"Boltgun","type":"ranged","profiles":[{"name":"Boltgun","range":"24\"","a":"1","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Rapid Fire 1"]}]},{"id":"chainsword","name":"Chainsword","type":"melee","profiles":[{"name":"Chainsword","range":"Melee","a":"3","skill":"4+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"close-combat-weapon-traitor-guardsmen-squad","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"1","skill":"4+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"corrupted-pistol","name":"Corrupted pistol","type":"ranged","profiles":[{"name":"Corrupted pistol","range":"12\"","a":"1","skill":"4+","s":"4","ap":"-1","d":"1","abilities":["Pistol"]}]},{"id":"cultist-grenade-launcher","name":"Cultist grenade launcher","type":"ranged","profiles":[{"name":"Krak","range":"24\"","a":"1","skill":"4+","s":"9","ap":"-2","d":"D3","abilities":[]},{"name":"Frag","range":"24\"","a":"D3","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Blast"]}]},{"id":"cultist-sniper-rifle","name":"Cultist sniper rifle","type":"ranged","profiles":[{"name":"Cultist sniper rifle","range":"36\"","a":"1","skill":"4+","s":"4","ap":"-2","d":"2","abilities":["Heavy","Precision"]}]},{"id":"flamer","name":"Flamer","type":"ranged","profiles":[{"name":"Flamer","range":"12\"","a":"D6","skill":"N/A","s":"4","ap":"0","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"lasgun","name":"Lasgun","type":"ranged","profiles":[{"name":"Lasgun","range":"24\"","a":"1","skill":"4+","s":"3","ap":"0","d":"1","abilities":["Rapid Fire 1"]}]},{"id":"meltagun-traitor-guardsmen-squad","name":"Meltagun","type":"ranged","profiles":[{"name":"Meltagun","range":"12\"","a":"1","skill":"4+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2"]}]},{"id":"plasma-gun-traitor-guardsmen-squad","name":"Plasma gun","type":"ranged","profiles":[{"name":"Standard","range":"24\"","a":"1","skill":"4+","s":"7","ap":"-2","d":"1","abilities":["Rapid Fire 1"]},{"name":"Supercharge","range":"24\"","a":"1","skill":"4+","s":"8","ap":"-3","d":"2","abilities":["Hazardous","Rapid Fire 1"]}]},{"id":"power-weapon","name":"Power weapon","type":"melee","profiles":[{"name":"Power weapon","range":"Melee","a":"2","skill":"4+","s":"4","ap":"-2","d":"1","abilities":[]}]}],"abilities":[{"id":"twisted-defence-force-chaos-space-marines","name":"Twisted Defence Force","label":"Twisted Defence Force","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Traitor Sergeant","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Traitor Guardsmen","min":9,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"boltgun-traitor-guardsmen-squad":"Boltgun","chainsword":"Chainsword","close-combat-weapon-traitor-guardsmen-squad":"Close combat weapon","corrupted-pistol":"Corrupted pistol","cultist-grenade-launcher":"Cultist grenade launcher","cultist-sniper-rifle":"Cultist sniper rifle","flamer":"Flamer","lasgun":"Lasgun","meltagun-traitor-guardsmen-squad":"Meltagun","plasma-gun-traitor-guardsmen-squad":"Plasma gun","power-weapon":"Power weapon"},"loadout":{"rows":[{"name":"Traitor Sergeant","label":"Traitor Sergeant","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["boltgun-traitor-guardsmen-squad",1]],[["corrupted-pistol",1]]]},{"picks":1,"repeats":false,"choices":[[["chainsword",1]],[["close-combat-weapon-traitor-guardsmen-squad",1]],[["power-weapon",1]]]}],"alternate":[],"template":[["close-combat-weapon-traitor-guardsmen-squad",1],["corrupted-pistol",1]],"bare":0,"caps":[["boltgun-traitor-guardsmen-squad",1],["chainsword",1],["close-combat-weapon-traitor-guardsmen-squad",1],["corrupted-pistol",1],["power-weapon",1]],"individual":false},{"name":"Traitor Guardsmen","label":"Traitor Guardsmen","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-traitor-guardsmen-squad",1]]]},{"picks":1,"repeats":false,"choices":[[["cultist-grenade-launcher",1]],[["cultist-sniper-rifle",1]],[["flamer",1]],[["lasgun",1]],[["meltagun-traitor-guardsmen-squad",1]],[["plasma-gun-traitor-guardsmen-squad",1]]]}],"alternate":[],"template":[["close-combat-weapon-traitor-guardsmen-squad",1],["lasgun",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Traitor Guardsmen","points":[[0,3,1]],"choices":[[["cultist-grenade-launcher",1]],[["cultist-sniper-rifle",1]],[["flamer",1]],[["meltagun-traitor-guardsmen-squad",1]],[["plasma-gun-traitor-guardsmen-squad",1]]]}],"uniform":[]},"sizes":[{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[1]]}],[{"mode":"regular","picks":[[0],[3]]},{"mode":"regular","picks":[[0],[3]]},{"mode":"regular","picks":[[0],[3]]},{"mode":"regular","picks":[[0],[3]]},{"mode":"regular","picks":[[0],[3]]},{"mode":"regular","picks":[[0],[3]]},{"mode":"regular","picks":[[0],[3]]},{"mode":"regular","picks":[[0],[3]]},{"mode":"regular","picks":[[0],[3]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"vashtorr-the-arkifane","name":"Vashtorr the Arkifane","role":"epic-hero","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Character","Epic Hero","Fly","Chaos","Daemon","Vashtorr the Arkifane"],"factionKeywords":["Heretic Astartes"],"owned":["Monster","Character","Epic Hero","Fly","Chaos","Daemon","Vashtorr the Arkifane","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,220,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["indentured-daemon-engines-chaos-space-marines","reorder-reality-chaos-space-marines","unholy-mechanisms-chaos-space-marines","deep-strike","deadly-demise","damaged","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Vashtorr the Arkifane","stats":{"M":"12\"","T":"10","SV":"2+","W":"14","LD":"6+","OC":"3","INV":"4+"},"notes":""}],"base":"80mm","weapons":[{"id":"vashtorrs-claw","name":"Vashtorr\u2019s claw","type":"ranged","profiles":[{"name":"Vashtorr\u2019s claw","range":"12\"","a":"D6","skill":"N/A","s":"5","ap":"-2","d":"1","abilities":["Anti-Vehicle 4+","Torrent"]}]},{"id":"vashtorrs-hammer","name":"Vashtorr\u2019s hammer","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"12","skill":"2+","s":"8","ap":"-1","d":"2","abilities":["Anti-Vehicle 4+","Devastating Wounds"]},{"name":"Strike","range":"Melee","a":"6","skill":"2+","s":"14","ap":"-3","d":"3","abilities":["Anti-Vehicle 4+","Devastating Wounds"]}]}],"abilities":[{"id":"indentured-daemon-engines-chaos-space-marines","name":"Indentured Daemon Engines","label":"Indentured Daemon Engines","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"reorder-reality-chaos-space-marines","name":"Reorder Reality","label":"Reorder Reality","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"unholy-mechanisms-chaos-space-marines","name":"Unholy Mechanisms (Aura)","label":"Unholy Mechanisms (Aura)","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Vashtorr the Arkifane","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"vashtorrs-claw":"Vashtorr\u2019s claw","vashtorrs-hammer":"Vashtorr\u2019s hammer"},"loadout":{"rows":[{"name":"Vashtorr the Arkifane","label":"Vashtorr the Arkifane","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["vashtorrs-claw",1],["vashtorrs-hammer",1]]]}],"alternate":[],"template":[["vashtorrs-claw",1],["vashtorrs-hammer",1]],"bare":0,"caps":[["vashtorrs-claw",1],["vashtorrs-hammer",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"venomcrawler","name":"Venomcrawler","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Chaos","Daemon","Venomcrawler"],"factionKeywords":["Heretic Astartes"],"owned":["Vehicle","Walker","Chaos","Daemon","Venomcrawler","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":false,"points":[[1,null,120,1,2],[1,null,130,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["soul-eater-chaos-space-marines","deadly-demise","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Venomcrawler","stats":{"M":"12\"","T":"9","SV":"3+","W":"9","LD":"6+","OC":"3","INV":"5+"},"notes":""}],"base":"100mm","weapons":[{"id":"excruciator-cannon","name":"Excruciator cannon","type":"ranged","profiles":[{"name":"Excruciator cannon","range":"36\"","a":"6","skill":"3+","s":"6","ap":"-1","d":"2","abilities":[]}]},{"id":"soulflayer-tendrils-and-claws","name":"Soulflayer tendrils and claws","type":"melee","profiles":[{"name":"Soulflayer tendrils and claws","range":"Melee","a":"6","skill":"3+","s":"6","ap":"-1","d":"2","abilities":[]}]}],"abilities":[{"id":"soul-eater-chaos-space-marines","name":"Soul Eater","label":"Soul Eater","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Venomcrawler","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"excruciator-cannon":"Excruciator cannon","soulflayer-tendrils-and-claws":"Soulflayer tendrils and claws"},"loadout":{"rows":[{"name":"Venomcrawler","label":"Venomcrawler","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["excruciator-cannon",2],["soulflayer-tendrils-and-claws",1]]]}],"alternate":[],"template":[["excruciator-cannon",2],["soulflayer-tendrils-and-claws",1]],"bare":0,"caps":[["soulflayer-tendrils-and-claws",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"warp-talons","name":"Warp Talons","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Fly","Jump Pack","Grenades","Chaos","Daemon","Warp Talons"],"factionKeywords":["Heretic Astartes"],"owned":["Infantry","Fly","Jump Pack","Grenades","Chaos","Daemon","Warp Talons","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":false,"points":[[5,null,130,1,2],[6,10,290,1,2],[5,null,140,3,null],[6,10,300,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["warp-strike-chaos-space-marines","deep-strike","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Warp Talon","stats":{"M":"12\"","T":"5","SV":"3+","W":"2","LD":"6+","OC":"1","INV":"5+"},"notes":""}],"base":"32mm","weapons":[{"id":"warp-claws","name":"Warp claws","type":"melee","profiles":[{"name":"Warp claws","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"1","abilities":["Twin-linked"]}]}],"abilities":[{"id":"warp-strike-chaos-space-marines","name":"Warp Strike","label":"Warp Strike","kind":"unit","wargear":null,"phases":["movement","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Warp Talon Champion","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Warp Talon","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"warp-claws":"Warp claws"},"loadout":{"rows":[{"name":"Warp Talon Champion","label":"Warp Talon Champion","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["warp-claws",1]]]}],"alternate":[],"template":[["warp-claws",1]],"bare":0,"caps":[["warp-claws",1]],"individual":false},{"name":"Warp Talon","label":"Warp Talon","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["warp-claws",1]]]}],"alternate":[],"template":[["warp-claws",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"warpsmith","name":"Warpsmith","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Grenades","Chaos","Warpsmith"],"factionKeywords":["Heretic Astartes"],"owned":["Infantry","Character","Grenades","Chaos","Warpsmith","Heretic Astartes"],"detachmentKeywords":[],"choiceKeywords":[["Chaos Undivided","mark-of-chaos-pactbound-zealots"],["Khorne","mark-of-chaos-pactbound-zealots"],["Nurgle","mark-of-chaos-pactbound-zealots"],["Slaanesh","mark-of-chaos-pactbound-zealots"],["Tzeentch","mark-of-chaos-pactbound-zealots"]],"characterBase":true,"points":[[1,null,65,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["enrage-machine-spirits-chaos-space-marines","leader","master-of-mechanisms-chaos-space-marines","warpsmith-chaos-space-marines","dark-pacts-chaos-space-marines"],"profiles":[{"name":"Warpsmith","stats":{"M":"6\"","T":"5","SV":"2+","W":"4","LD":"6+","OC":"1","INV":"-"},"notes":""}],"base":"60 x 35.5mm","weapons":[{"id":"flamer-tendril","name":"Flamer tendril","type":"ranged","profiles":[{"name":"Flamer tendril","range":"12\"","a":"D6","skill":"N/A","s":"3","ap":"0","d":"1","abilities":["Ignores Cover","Pistol","Torrent"]}]},{"id":"forge-weapon","name":"Forge weapon","type":"melee","profiles":[{"name":"Forge weapon","range":"Melee","a":"4","skill":"3+","s":"6","ap":"-2","d":"2","abilities":["Anti-Vehicle 4+"]}]},{"id":"melta-tendril","name":"Melta tendril","type":"ranged","profiles":[{"name":"Melta tendril","range":"6\"","a":"1","skill":"2+","s":"8","ap":"-4","d":"D3","abilities":["Melta 2","Pistol"]}]},{"id":"plasma-pistol-warpsmith","name":"Plasma pistol","type":"ranged","profiles":[{"name":"Standard","range":"12\"","a":"1","skill":"2+","s":"7","ap":"-2","d":"1","abilities":["Pistol"]},{"name":"Supercharge","range":"12\"","a":"1","skill":"2+","s":"8","ap":"-3","d":"2","abilities":["Hazardous","Pistol"]}]}],"abilities":[{"id":"enrage-machine-spirits-chaos-space-marines","name":"Enrage Machine Spirits","label":"Enrage Machine Spirits","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"master-of-mechanisms-chaos-space-marines","name":"Master of Mechanisms","label":"Master of Mechanisms","kind":"unit","wargear":null,"phases":["command","shooting","fight"],"text":""},{"id":"warpsmith-chaos-space-marines","name":"Warpsmith","label":"Warpsmith","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"dark-pacts-chaos-space-marines","name":"Dark Pacts","label":"Dark Pacts","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Warpsmith","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"flamer-tendril":"Flamer tendril","forge-weapon":"Forge weapon","melta-tendril":"Melta tendril","plasma-pistol-warpsmith":"Plasma pistol"},"loadout":{"rows":[{"name":"Warpsmith","label":"Warpsmith","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["flamer-tendril",1],["forge-weapon",1],["melta-tendril",1],["plasma-pistol-warpsmith",1]]]}],"alternate":[],"template":[["flamer-tendril",1],["forge-weapon",1],["melta-tendril",1],["plasma-pistol-warpsmith",1]],"bare":0,"caps":[["flamer-tendril",1],["forge-weapon",1],["melta-tendril",1],["plasma-pistol-warpsmith",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":[],"groups":[{"role":"leader","ids":["chosen","havocs","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":null,"excludedDetachment":"pactbound-zealots","sharedKeyword":null},{"role":"leader","ids":["chosen","havocs","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Chaos Undivided"},{"role":"leader","ids":["chosen","havocs","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Nurgle"},{"role":"leader","ids":["chosen","havocs","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Khorne"},{"role":"leader","ids":["chosen","havocs","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Tzeentch"},{"role":"leader","ids":["chosen","havocs","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Slaanesh"}]}}],"detachments":[{"id":"cabal-of-chaos","name":"Cabal of Chaos","dp":1,"forceDispositions":["Disruption"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"empyric-wellspring-chaos-space-marines","name":"Empyric Wellspring","text":"","phases":["shooting","fight"]}],"enhancements":[{"id":"touched-by-the-warp-cabal-of-chaos-chaos-space-marines","name":"Touched by the Warp","cost":10,"detachmentId":"cabal-of-chaos","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes"]],"datasheetGroups":[],"excluded":["Khorne"],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"conduit-of-chaos-cabal-of-chaos-chaos-space-marines","name":"Conduit of Chaos","cost":20,"detachmentId":"cabal-of-chaos","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Daemon","Heretic Astartes"]],"datasheetGroups":[],"excluded":["Khorne"],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"fleshy-curse-cabal-of-chaos-chaos-space-marines","name":"FLESHY CURSE","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes","Psyker"],"text":""},{"id":"infernal-vigour-cabal-of-chaos-chaos-space-marines","name":"INFERNAL VIGOUR","cp":1,"type":null,"phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"wreathed-in-warpflame-cabal-of-chaos-chaos-space-marines","name":"WREATHED IN WARPFLAME","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes","Psyker"],"text":""}]},{"id":"chaos-cult","name":"Chaos Cult","dp":2,"forceDispositions":["Priority Assets"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"desperate-devotion-chaos-space-marines","name":"Desperate Devotion","text":"","phases":["movement","shooting","charge","fight"]}],"enhancements":[{"id":"cultists-brand-chaos-cult-chaos-space-marines","name":"Cultist\u2019s Brand","cost":30,"detachmentId":"chaos-cult","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Dark Apostle"],["Damned"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"amulet-of-tainted-vigour-chaos-cult-chaos-space-marines","name":"Amulet of Tainted Vigour","cost":20,"detachmentId":"chaos-cult","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Dark Apostle"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"incendiary-goad-chaos-cult-chaos-space-marines","name":"Incendiary Goad","cost":25,"detachmentId":"chaos-cult","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Dark Apostle"],["Damned"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"warped-foresight-chaos-cult-chaos-space-marines","name":"Warped Foresight","cost":10,"detachmentId":"chaos-cult","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Damned"],["Dark Apostle"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"chosen-for-glory-chaos-cult-chaos-space-marines","name":"CHOSEN FOR GLORY","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Damned"],"text":""},{"id":"selfless-demise-chaos-cult-chaos-space-marines","name":"SELFLESS DEMISE","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Damned"],"text":""},{"id":"infernal-sacrifice-chaos-cult-chaos-space-marines","name":"INFERNAL SACRIFICE","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Damned"],"text":""},{"id":"crazed-focus-chaos-cult-chaos-space-marines","name":"CRAZED FOCUS","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Damned"],"text":""},{"id":"reckless-haste-chaos-cult-chaos-space-marines","name":"RECKLESS HASTE","cp":1,"type":"strategic-ploy","phases":["charge"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Damned"],"text":""},{"id":"mortal-thralls-chaos-cult-chaos-space-marines","name":"MORTAL THRALLS","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"creations-of-bile","name":"Creations of Bile","dp":3,"forceDispositions":["Take and Hold","Purge the Foe"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"experimental-augmentations-chaos-space-marines","name":"Experimental Augmentations","text":"","phases":["command","movement","shooting","fight"]}],"enhancements":[{"id":"surgical-precision-creations-of-bile-chaos-space-marines","name":"Surgical Precision","cost":10,"detachmentId":"creations-of-bile","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes"]],"datasheetGroups":[],"excluded":["Damned"],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"living-carapace-creations-of-bile-chaos-space-marines","name":"Living Carapace","cost":15,"detachmentId":"creations-of-bile","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Chaos Lord"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"helm-of-all-seeing-creations-of-bile-chaos-space-marines","name":"Helm of All-Seeing","cost":25,"detachmentId":"creations-of-bile","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes","Infantry"]],"datasheetGroups":[],"excluded":["Damned"],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"prime-test-subject-creations-of-bile-chaos-space-marines","name":"Prime Test Subject","cost":35,"detachmentId":"creations-of-bile","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes","Infantry"]],"datasheetGroups":[],"excluded":["Damned"],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"monstrous-visages-creations-of-bile-chaos-space-marines","name":"MONSTROUS VISAGES","cp":1,"type":"strategic-ploy","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Heretic Astartes","Infantry"],"text":""},{"id":"masters-are-watching-creations-of-bile-chaos-space-marines","name":"MASTERS ARE WATCHING","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Heretic Astartes","Infantry"],"text":""},{"id":"specimens-for-the-spider-creations-of-bile-chaos-space-marines","name":"SPECIMENS FOR THE SPIDER","cp":2,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Heretic Astartes","Infantry"],"text":""},{"id":"delayed-mutations-creations-of-bile-chaos-space-marines","name":"DELAYED MUTATIONS","cp":2,"type":"strategic-ploy","phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes","Infantry"],"text":""},{"id":"diabolic-regeneration-creations-of-bile-chaos-space-marines","name":"DIABOLIC REGENERATION","cp":1,"type":"strategic-ploy","phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes","Infantry"],"text":""},{"id":"autostimulants-creations-of-bile-chaos-space-marines","name":"AUTOSTIMULANTS","cp":1,"type":"strategic-ploy","phases":["charge"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes","Infantry"],"text":""}]},{"id":"cult-of-the-arkifane","name":"Cult of the Arkifane","dp":2,"forceDispositions":["Priority Assets"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"soul-forge-boons-chaos-space-marines","name":"Soul Forge Boons","text":"","phases":["movement","shooting","fight"]}],"enhancements":[{"id":"wyredjinn-cult-of-the-arkifane-chaos-space-marines","name":"Wyredjinn","cost":25,"detachmentId":"cult-of-the-arkifane","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes"]],"datasheetGroups":[],"excluded":["Damned"],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"cybinfernal-font-cult-of-the-arkifane-chaos-space-marines","name":"Cybinfernal Font","cost":20,"detachmentId":"cult-of-the-arkifane","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes"]],"datasheetGroups":[],"excluded":["Damned"],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"mark-of-the-soul-forges-cult-of-the-arkifane-chaos-space-marines","name":"Mark of the Soul Forges","cost":20,"detachmentId":"cult-of-the-arkifane","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes"]],"datasheetGroups":[],"excluded":["Damned"],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"crown-of-worms-cult-of-the-arkifane-chaos-space-marines","name":"Crown of Worms","cost":15,"detachmentId":"cult-of-the-arkifane","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Warpsmith"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"touch-of-the-arkifane-cult-of-the-arkifane-chaos-space-marines","name":"TOUCH OF THE ARKIFANE","cp":1,"type":"battle-tactic","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"balefire-boon-cult-of-the-arkifane-chaos-space-marines","name":"BALEFIRE BOON","cp":1,"type":"battle-tactic","phases":["shooting","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["SOUL FORGE"],"text":""},{"id":"soul-tally-offerings-cult-of-the-arkifane-chaos-space-marines","name":"Soul-Tally Offerings","cp":2,"type":"battle-tactic","phases":["shooting","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["SOUL FORGE"],"text":""},{"id":"biomechanoid-regeneration-cult-of-the-arkifane-chaos-space-marines","name":"BIOMECHANOID REGENERATION","cp":1,"type":"epic-deed","phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"forge-fire-surge-cult-of-the-arkifane-chaos-space-marines","name":"FORGE-FIRE SURGE","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"unholy-fortitude-cult-of-the-arkifane-chaos-space-marines","name":"UNHOLY FORTITUDE","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["SOUL FORGE"],"text":""}]},{"id":"deceptors","name":"Deceptors","dp":2,"forceDispositions":["Disruption"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"masters-of-misdirection-chaos-space-marines","name":"Masters of Misdirection","text":"","phases":["command"]}],"enhancements":[{"id":"falsehood-deceptors-chaos-space-marines","name":"Falsehood","cost":10,"detachmentId":"deceptors","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Chaos Lord"]],"datasheetGroups":[],"excluded":["Jump Pack","Terminator"],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"cursed-fang-deceptors-chaos-space-marines","name":"Cursed Fang","cost":10,"detachmentId":"deceptors","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes","Infantry"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"shroud-of-obfuscation-deceptors-chaos-space-marines","name":"Shroud of Obfuscation","cost":15,"detachmentId":"deceptors","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes","Infantry"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"soul-link-deceptors-chaos-space-marines","name":"Soul Link","cost":5,"detachmentId":"deceptors","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes","Infantry"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"detonator-deceptors-chaos-space-marines","name":"DETONATOR","cp":1,"type":"wargear","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Character","Heretic Astartes"],"text":""},{"id":"from-all-sides-deceptors-chaos-space-marines","name":"FROM ALL SIDES","cp":1,"type":"battle-tactic","phases":["charge"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"pick-them-off-deceptors-chaos-space-marines","name":"PICK THEM OFF","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"coils-of-deception-deceptors-chaos-space-marines","name":"COILS OF DECEPTION","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"relentless-pursuit-deceptors-chaos-space-marines","name":"RELENTLESS PURSUIT","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"scrambled-coordinates-deceptors-chaos-space-marines","name":"SCRAMBLED COORDINATES","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""}]},{"id":"devotees-of-destruction","name":"Devotees of Destruction","dp":1,"forceDispositions":["Priority Assets"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"rain-of-ruin-chaos-space-marines","name":"Rain of Ruin","text":"","phases":["shooting"]}],"enhancements":[{"id":"pact-of-destruction-devotees-of-destruction-chaos-space-marines","name":"Pact of Destruction","cost":15,"detachmentId":"devotees-of-destruction","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Warpsmith"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"eye-of-oblivion-devotees-of-destruction-chaos-space-marines","name":"Eye of Oblivion","cost":20,"detachmentId":"devotees-of-destruction","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Warpsmith"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"ruinations-bounty-devotees-of-destruction-chaos-space-marines","name":"RUINATION'S BOUNTY","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"snare-of-fire-devotees-of-destruction-chaos-space-marines","name":"SNARE OF FIRE","cp":1,"type":null,"phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Havocs"],"text":""},{"id":"undying-hatred-devotees-of-destruction-chaos-space-marines","name":"UNDYING HATRED","cp":1,"type":null,"phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"dread-talons","name":"Dread Talons","dp":2,"forceDispositions":["Disruption"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"terror-descends-chaos-space-marines","name":"Terror Descends (Aura)","text":"","phases":["command"]}],"enhancements":[{"id":"nights-shroud-dread-talons-chaos-space-marines","name":"Night\u2019s Shroud","cost":10,"detachmentId":"dread-talons","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Chaos Lord"]],"datasheetGroups":[],"excluded":["Terminator"],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"willbreaker-dread-talons-chaos-space-marines","name":"Willbreaker","cost":10,"detachmentId":"dread-talons","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"warp-fuelled-thrusters-dread-talons-chaos-space-marines","name":"Warp-Fuelled Thrusters","cost":20,"detachmentId":"dread-talons","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Chaos Lord","Jump Pack"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"eater-of-dread-dread-talons-chaos-space-marines","name":"Eater of Dread","cost":15,"detachmentId":"dread-talons","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"depthless-cruelty-dread-talons-chaos-space-marines","name":"DEPTHLESS CRUELTY","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Heretic Astartes","Infantry"],"text":""},{"id":"bloody-example-dread-talons-chaos-space-marines","name":"BLOODY EXAMPLE","cp":1,"type":"epic-deed","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"pitiless-hunters-dread-talons-chaos-space-marines","name":"PITILESS HUNTERS","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes","Infantry"],"text":""},{"id":"relentless-terror-dread-talons-chaos-space-marines","name":"RELENTLESS TERROR","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes","Infantry"],"text":""},{"id":"screaming-descent-dread-talons-chaos-space-marines","name":"SCREAMING DESCENT","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes","Jump Pack"],"text":""},{"id":"merciless-pursuit-dread-talons-chaos-space-marines","name":"MERCILESS PURSUIT","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes","Infantry"],"text":""}]},{"id":"fellhammer-siege-host","name":"Fellhammer Siege-host","dp":2,"forceDispositions":["Take and Hold"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"iron-fortitude-chaos-space-marines","name":"Iron Fortitude","text":"","phases":["shooting"]}],"enhancements":[{"id":"bastion-plate-fellhammer-siege-host-chaos-space-marines","name":"Bastion Plate","cost":10,"detachmentId":"fellhammer-siege-host","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Chaos Lord"]],"datasheetGroups":[],"excluded":["Jump Pack"],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"warp-tracer-fellhammer-siege-host-chaos-space-marines","name":"Warp Tracer","cost":20,"detachmentId":"fellhammer-siege-host","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"ironbound-enmity-fellhammer-siege-host-chaos-space-marines","name":"Ironbound Enmity","cost":15,"detachmentId":"fellhammer-siege-host","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"iron-artifice-fellhammer-siege-host-chaos-space-marines","name":"Iron Artifice","cost":10,"detachmentId":"fellhammer-siege-host","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes","Infantry"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"persistent-assailants-fellhammer-siege-host-chaos-space-marines","name":"PERSISTENT ASSAILANTS","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"brutal-attrition-fellhammer-siege-host-chaos-space-marines","name":"BRUTAL ATTRITION","cp":1,"type":"epic-deed","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Heretic Astartes","Infantry"],"text":""},{"id":"pitiless-cannonade-fellhammer-siege-host-chaos-space-marines","name":"PITILESS CANNONADE","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"point-blank-destruction-fellhammer-siege-host-chaos-space-marines","name":"POINT-BLANK DESTRUCTION","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"steadfast-determination-fellhammer-siege-host-chaos-space-marines","name":"STEADFAST DETERMINATION","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"siegecraft-fellhammer-siege-host-chaos-space-marines","name":"SIEGECRAFT","cp":1,"type":"strategic-ploy","phases":["charge"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""}]},{"id":"hurons-marauders","name":"Huron\u2019s Marauders","dp":3,"forceDispositions":["Disruption","Purge the Foe"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"tyrannical-motivation-chaos-space-marines","name":"Tyrannical Motivation","text":"","phases":["command","shooting","charge","fight"]}],"enhancements":[{"id":"voice-of-the-tyrant-hurons-marauders-chaos-space-marines","name":"Voice of the Tyrant","cost":25,"detachmentId":"hurons-marauders","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes"]],"datasheetGroups":[],"excluded":["Damned"],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"raid-leader-hurons-marauders-chaos-space-marines","name":"Raid Leader","cost":20,"detachmentId":"hurons-marauders","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes"]],"datasheetGroups":[],"excluded":["Damned"],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"dread-reputation-hurons-marauders-chaos-space-marines","name":"Dread Reputation","cost":25,"detachmentId":"hurons-marauders","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes"]],"datasheetGroups":[],"excluded":["Damned"],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"eager-for-bloodshed-hurons-marauders-chaos-space-marines","name":"Eager for Bloodshed","cost":30,"detachmentId":"hurons-marauders","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"hardened-killers-hurons-marauders-chaos-space-marines","name":"HARDENED KILLERS","cp":1,"type":"battle-tactic","phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"at-the-tyrants-command-hurons-marauders-chaos-space-marines","name":"AT THE TYRANT\u2019S COMMAND","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"seize-the-prize-hurons-marauders-chaos-space-marines","name":"SEIZE THE PRIZE","cp":1,"type":"battle-tactic","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"reavers-flurry-hurons-marauders-chaos-space-marines","name":"REAVERS\u2019 FLURRY","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"to-the-favoured-the-spoils-hurons-marauders-chaos-space-marines","name":"TO THE FAVOURED THE SPOILS","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"encircling-surge-hurons-marauders-chaos-space-marines","name":"ENCIRCLING SURGE","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""}]},{"id":"murdertalon-raiders","name":"Murdertalon Raiders","dp":1,"forceDispositions":["Reconnaissance"],"tags":["nightmare"],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"prey-on-the-weak-chaos-space-marines","name":"Prey on the Weak","text":"","phases":["shooting","fight"]}],"enhancements":[{"id":"shadowcowl-talisman-murdertalon-raiders-chaos-space-marines","name":"Shadowcowl Talisman","cost":20,"detachmentId":"murdertalon-raiders","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["chaos-lord-with-jump-pack",["Heretic Astartes"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"pact-of-cursed-pinions-murdertalon-raiders-chaos-space-marines","name":"Pact of Cursed Pinions","cost":20,"detachmentId":"murdertalon-raiders","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["chaos-lord-with-jump-pack",["Heretic Astartes"]]],"excluded":[],"bodyguards":["warp-talons"],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"plunging-talons-murdertalon-raiders-chaos-space-marines","name":"PLUNGING TALONS","cp":1,"type":null,"phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Fly","Heretic Astartes","Infantry"],"text":""},{"id":"raking-pass-murdertalon-raiders-chaos-space-marines","name":"RAKING PASS","cp":1,"type":null,"phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Fly","Heretic Astartes","Infantry"],"text":""},{"id":"warp-twisted-terrors-murdertalon-raiders-chaos-space-marines","name":"WARP-TWISTED TERRORS","cp":1,"type":null,"phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Warp Talons"],"text":""}]},{"id":"nightmare-hunt","name":"Nightmare Hunt","dp":2,"forceDispositions":["Disruption"],"tags":["nightmare"],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"terror-made-manifest-chaos-space-marines","name":"Terror Made Manifest","text":"","phases":["shooting","fight"]}],"enhancements":[{"id":"greyveil-hex-nightmare-hunt-chaos-space-marines","name":"Greyveil Hex","cost":25,"detachmentId":"nightmare-hunt","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Chaos Lord"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"warp-fuelled-thrusters-nightmare-hunt-chaos-space-marines","name":"Warp-fuelled Thrusters","cost":20,"detachmentId":"nightmare-hunt","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Chaos Lord","Jump Pack"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":["movement"]},{"id":"terrorglut-parasite-nightmare-hunt-chaos-space-marines","name":"Terrorglut Parasite","cost":20,"detachmentId":"nightmare-hunt","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"sorrowscent-vulture-nightmare-hunt-chaos-space-marines","name":"Sorrowscent Vulture","cost":35,"detachmentId":"nightmare-hunt","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Chaos Lord","Jump Pack"]],"datasheetGroups":[],"excluded":[],"bodyguards":["warp-talons"],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"talons-sunk-deep-nightmare-hunt-chaos-space-marines","name":"TALONS SUNK DEEP","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Heretic Astartes","Infantry"],"text":""},{"id":"prey-on-the-weak-nightmare-hunt-chaos-space-marines","name":"PREY ON THE WEAK","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Heretic Astartes","Infantry"],"text":""},{"id":"sadistic-display-nightmare-hunt-chaos-space-marines","name":"SADISTIC DISPLAY","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"malicious-surge-nightmare-hunt-chaos-space-marines","name":"MALICIOUS SURGE","cp":1,"type":"strategic-ploy","phases":["charge"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes","Infantry"],"text":""},{"id":"relentless-terror-nightmare-hunt-chaos-space-marines","name":"RELENTLESS TERROR","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"horrific-incursion-nightmare-hunt-chaos-space-marines","name":"HORRIFIC INCURSION","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""}]},{"id":"pactbound-zealots","name":"Pactbound Zealots","dp":3,"forceDispositions":["Disruption","Priority Assets"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"marks-of-chaos-chaos-space-marines","name":"Marks of Chaos","text":"","phases":["shooting","fight"]}],"enhancements":[{"id":"talisman-of-burning-blood-pactbound-zealots-chaos-space-marines","name":"Talisman of Burning Blood","cost":15,"detachmentId":"pactbound-zealots","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes","Khorne"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"eye-of-tzeentch-pactbound-zealots-chaos-space-marines","name":"Eye of Tzeentch","cost":15,"detachmentId":"pactbound-zealots","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes","Tzeentch"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"orbs-of-unlife-pactbound-zealots-chaos-space-marines","name":"Orbs of Unlife","cost":15,"detachmentId":"pactbound-zealots","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes","Nurgle"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"intoxicating-elixir-pactbound-zealots-chaos-space-marines","name":"Intoxicating Elixir","cost":15,"detachmentId":"pactbound-zealots","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes","Slaanesh"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"eye-of-the-gods-pactbound-zealots-chaos-space-marines","name":"EYE OF THE GODS","cp":1,"type":"epic-deed","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Character","Heretic Astartes"],"text":""},{"id":"eternal-hate-pactbound-zealots-chaos-space-marines","name":"ETERNAL HATE","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"profane-zeal-pactbound-zealots-chaos-space-marines","name":"PROFANE ZEAL","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Chaos Undivided","Heretic Astartes"],"text":""},{"id":"skinshift-pactbound-zealots-chaos-space-marines","name":"SKINSHIFT","cp":1,"type":"epic-deed","phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"torpefying-refrain-pactbound-zealots-chaos-space-marines","name":"TORPEFYING REFRAIN","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"festering-miasma-pactbound-zealots-chaos-space-marines","name":"FESTERING MIASMA","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""}]},{"id":"renegade-raiders","name":"Renegade Raiders","dp":3,"forceDispositions":["Priority Assets","Reconnaissance"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"raiders-and-reavers-chaos-space-marines","name":"Raiders and Reavers","text":"","phases":["shooting","fight"]}],"enhancements":[{"id":"despots-claim-renegade-raiders-chaos-space-marines","name":"Despot\u2019s Claim","cost":15,"detachmentId":"renegade-raiders","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"dread-reaver-renegade-raiders-chaos-space-marines","name":"Dread Reaver","cost":15,"detachmentId":"renegade-raiders","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"mark-of-the-hound-renegade-raiders-chaos-space-marines","name":"Mark of the Hound","cost":25,"detachmentId":"renegade-raiders","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"tyrants-lash-renegade-raiders-chaos-space-marines","name":"Tyrant\u2019s Lash","cost":20,"detachmentId":"renegade-raiders","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"unfailingly-obdurate-renegade-raiders-chaos-space-marines","name":"UNFAILINGLY OBDURATE","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"scour-and-seize-renegade-raiders-chaos-space-marines","name":"SCOUR AND SEIZE","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"opportunistic-raiders-renegade-raiders-chaos-space-marines","name":"OPPORTUNISTIC RAIDERS","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"warpcharged-engines-renegade-raiders-chaos-space-marines","name":"WARPCHARGED ENGINES","cp":1,"type":"wargear","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"ruinous-raid-renegade-raiders-chaos-space-marines","name":"RUINOUS RAID","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"reavers-haste-renegade-raiders-chaos-space-marines","name":"REAVER\u2019S HASTE","cp":1,"type":"strategic-ploy","phases":["charge"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""}]},{"id":"renegade-warband","name":"Renegade Warband","dp":2,"forceDispositions":["Priority Assets"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"slaves-to-none-chaos-space-marines","name":"Slaves to None","text":"","phases":["command","movement","shooting","charge","fight"]}],"enhancements":[{"id":"weaponised-hatred-renegade-warband-chaos-space-marines","name":"Weaponised Hatred","cost":35,"detachmentId":"renegade-warband","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"eyes-of-the-hunter-renegade-warband-chaos-space-marines","name":"Eyes of the Hunter","cost":15,"detachmentId":"renegade-warband","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"fratricidal-trophies-renegade-warband-chaos-space-marines","name":"Fratricidal Trophies","cost":5,"detachmentId":"renegade-warband","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes","Terminator"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"empyric-symbiote-renegade-warband-chaos-space-marines","name":"Empyric Symbiote","cost":15,"detachmentId":"renegade-warband","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"never-outgunned-renegade-warband-chaos-space-marines","name":"NEVER OUTGUNNED","cp":1,"type":"epic-deed","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"vengeful-destruction-renegade-warband-chaos-space-marines","name":"VENGEFUL DESTRUCTION","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"undying-hatred-renegade-warband-chaos-space-marines","name":"UNDYING HATRED","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"renegade-claim-renegade-warband-chaos-space-marines","name":"RENEGADE CLAIM","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"corrupted-munitions-renegade-warband-chaos-space-marines","name":"CORRUPTED MUNITIONS","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"reavers-reaction-renegade-warband-chaos-space-marines","name":"REAVERS\u2019 REACTION","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""}]},{"id":"soulforged-warpack","name":"Soulforged Warpack","dp":2,"forceDispositions":["Take and Hold"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"debt-to-the-soul-forge-chaos-space-marines","name":"Debt to the Soul Forge","text":"","phases":["shooting","fight"]}],"enhancements":[{"id":"invigorated-mechatendrils-soulforged-warpack-chaos-space-marines","name":"Invigorated Mechatendrils","cost":15,"detachmentId":"soulforged-warpack","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Warpsmith"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"tempting-addendum-soulforged-warpack-chaos-space-marines","name":"Tempting Addendum","cost":40,"detachmentId":"soulforged-warpack","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"forges-blessing-soulforged-warpack-chaos-space-marines","name":"Forge\u2019s Blessing","cost":20,"detachmentId":"soulforged-warpack","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"soul-harvester-soulforged-warpack-chaos-space-marines","name":"Soul Harvester","cost":15,"detachmentId":"soulforged-warpack","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"desperate-pledge-soulforged-warpack-chaos-space-marines","name":"DESPERATE PLEDGE","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Daemon","Heretic Astartes","Vehicle"],"text":""},{"id":"glut-of-souls-soulforged-warpack-chaos-space-marines","name":"GLUT OF SOULS","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"daemonic-possession-soulforged-warpack-chaos-space-marines","name":"DAEMONIC POSSESSION","cp":1,"type":"epic-deed","phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes","Vehicle"],"text":""},{"id":"unstoppable-rampage-soulforged-warpack-chaos-space-marines","name":"UNSTOPPABLE RAMPAGE","cp":1,"type":"strategic-ploy","phases":["charge","movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"predatory-pursuit-soulforged-warpack-chaos-space-marines","name":"PREDATORY PURSUIT","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"feeding-frenzy-soulforged-warpack-chaos-space-marines","name":"FEEDING FRENZY","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"veterans-of-the-long-war","name":"Veterans of the Long War","dp":2,"forceDispositions":["Take and Hold"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"focus-of-hatred-chaos-space-marines","name":"Focus of Hatred","text":"","phases":["command","shooting","fight"]}],"enhancements":[{"id":"warmasters-gift-veterans-of-the-long-war-chaos-space-marines","name":"Warmaster\u2019s Gift","cost":15,"detachmentId":"veterans-of-the-long-war","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Chaos Lord"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"eager-for-vengeance-veterans-of-the-long-war-chaos-space-marines","name":"Eager for Vengeance","cost":20,"detachmentId":"veterans-of-the-long-war","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes"]],"datasheetGroups":[],"excluded":["Damned"],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"eye-of-abaddon-veterans-of-the-long-war-chaos-space-marines","name":"Eye of Abaddon","cost":15,"detachmentId":"veterans-of-the-long-war","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes"]],"datasheetGroups":[],"excluded":["Damned"],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"mark-of-legend-veterans-of-the-long-war-chaos-space-marines","name":"Mark of Legend","cost":10,"detachmentId":"veterans-of-the-long-war","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes"]],"datasheetGroups":[],"excluded":["Damned"],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"endless-ire-veterans-of-the-long-war-chaos-space-marines","name":"ENDLESS IRE","cp":2,"type":"epic-deed","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Character","Heretic Astartes"],"text":""},{"id":"contemptuous-disregard-veterans-of-the-long-war-chaos-space-marines","name":"CONTEMPTUOUS DISREGARD","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"bringers-of-despair-veterans-of-the-long-war-chaos-space-marines","name":"BRINGERS OF DESPAIR","cp":1,"type":"epic-deed","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"black-crusade-veterans-of-the-long-war-chaos-space-marines","name":"BLACK CRUSADE","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"let-the-galaxy-burn-veterans-of-the-long-war-chaos-space-marines","name":"LET THE GALAXY BURN","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"millennia-of-experience-veterans-of-the-long-war-chaos-space-marines","name":"MILLENNIA OF EXPERIENCE","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""}]},{"id":"warpstrike-champions","name":"Warpstrike Champions","dp":2,"forceDispositions":["Disruption"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"warp-portals-chaos-space-marines","name":"Warp Portals","text":"","phases":["movement"]}],"enhancements":[{"id":"infernal-fulgurite-warpstrike-champions-chaos-space-marines","name":"Infernal Fulgurite","cost":20,"detachmentId":"warpstrike-champions","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Heretic Astartes"]],"datasheetGroups":[],"excluded":["Damned"],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"eye-of-the-warp-warpstrike-champions-chaos-space-marines","name":"Eye of the Warp","cost":15,"detachmentId":"warpstrike-champions","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":["deep-strike"],"keywordGroups":[["Heretic Astartes"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"akshurs-binding-runes-warpstrike-champions-chaos-space-marines","name":"Akshur\u2019s Binding Runes","cost":20,"detachmentId":"warpstrike-champions","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":["deep-strike"],"keywordGroups":[["Heretic Astartes"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"tzagulla-warpstrike-champions-chaos-space-marines","name":"Tzagulla","cost":25,"detachmentId":"warpstrike-champions","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":["deep-strike"],"keywordGroups":[["Heretic Astartes"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"empyric-dislocation-warpstrike-champions-chaos-space-marines","name":"EMPYRIC DISLOCATION","cp":1,"type":"battle-tactic","phases":["shooting","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"armour-of-corruption-warpstrike-champions-chaos-space-marines","name":"ARMOUR OF CORRUPTION","cp":2,"type":"strategic-ploy","phases":["fight"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"warp-flicker-warpstrike-champions-chaos-space-marines","name":"WARP FLICKER","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"warp-tainted-warpstrike-champions-chaos-space-marines","name":"WARP-TAINTED","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"siegebreaker-strike-warpstrike-champions-chaos-space-marines","name":"SIEGEBREAKER STRIKE","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""},{"id":"portal-of-spite-warpstrike-champions-chaos-space-marines","name":"PORTAL OF SPITE","cp":1,"type":"battle-tactic","phases":["charge"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Heretic Astartes"],"text":""}]}]});
+// Generated by tools/build-data.mjs from @alpaca-software/40kdc-data@1.5.5. Do not edit by hand.
+// Compact tuples:
+//   points:           [models, modelsMax|null, cost, firstCopy|null, lastCopy|null]
+//   detachmentPoints: [detachmentId, models, modelsMax|null, cost, firstCopy|null, lastCopy|null]
+//   wargearCosts:     [itemId, cost per copy]
+//   loadout items:    [itemId, count]; limit points: [fromModels, maxChoices, maxPerChoice|null]; caps: [itemId, max]
+//   sizes[].splits[]: rows = models per loadout row; loadout.rows[r][m] = { mode, picks: [slot][pick] = choice index }
+
+FACTION_LIBRARY.register({
+  id: "chaos-space-marines",
+  name: "Chaos Space Marines",
+  parentId: null,
+  keywords: ["Chaos", "Heretic Astartes"],
+  alliance: "Chaos",
+  armyRules: [
+    {
+      id: "dark-pacts-chaos-space-marines",
+      name: "Dark Pacts",
+      sections: [],
+      phases: [],
+      text: "When this unit is selected to shoot, you can use this ability or when this unit is selected to fight, you can use this ability, if your Army Faction is CHAOS SPACE MARINES, while the triggering unit has the Dark Pacts ability, until the end of the phase:\n  - This unit must take a Leadership test.\n  - If the triggering leadership roll was a failure, the triggering unit suffers D3 mortal wounds.\n  Choose one of the following:\n    - The triggering unit's weapons gain [LETHAL HITS].\n    - The triggering unit's weapons gain [SUSTAINED HITS 1].",
+      generated: true,
+      quality: null
+    },
+    {
+      id: "cults-of-the-dark-gods-chaos-space-marines",
+      name: "Cults of the Dark Gods",
+      sections: [],
+      phases: [],
+      text: "If your Army Faction is CHAOS SPACE MARINES, you can use this ability:\n  - Your army can include friendly units with the KHORNE BERZERKERS, NOISE MARINES, PLAGUE MARINES or RUBRIC MARINES keyword.\n  - Friendly units with the KHORNE BERZERKERS, NOISE MARINES, PLAGUE MARINES or RUBRIC MARINES keyword gain the HERETIC ASTARTES keyword, replacing their WORLD EATERS, THOUSAND SONS, DEATH GUARD and EMPEROR'S CHILDREN keywords.\n  - Your army can include at most 250/500/750 (Incursion/Strike Force/Onslaught) points of friendly units with the KHORNE BERZERKERS, NOISE MARINES, PLAGUE MARINES or RUBRIC MARINES keyword.",
+      generated: true,
+      quality: null
+    }
+  ],
+  keywordLimits: [],
+  choiceGroups: [
+    { id: "daemonic-allegiance", name: "Daemonic Allegiance", detachmentId: null, mandatory: true, minUnits: null, maxUnits: null },
+    {
+      id: "mark-of-chaos-pactbound-zealots",
+      name: "Mark of Chaos",
+      detachmentId: "pactbound-zealots",
+      mandatory: true,
+      minUnits: null,
+      maxUnits: null
+    }
+  ],
+  units: [
+    {
+      id: "abaddon-the-despoiler",
+      name: "Abaddon the Despoiler",
+      aliases: [],
+      bsdata: ["76b4-a2c4-208e-ceb9"],
+      itemRefs: { "a1e4-93a9-b9be-46b1": "drachnyen", "eb0e-1039-2896-9824": "talon-of-horus" },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Abaddon The Despoiler", "Character", "Epic Hero", "Terminator", "Chaos Undivided", "Chaos"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: [
+        "Infantry",
+        "Abaddon The Despoiler",
+        "Character",
+        "Epic Hero",
+        "Terminator",
+        "Chaos Undivided",
+        "Chaos",
+        "Heretic Astartes",
+        "Abaddon the Despoiler"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 300, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "dark-destiny-chaos-space-marines",
+        "leader",
+        "supreme-commander-chaos-space-marines",
+        "warmaster-chaos-space-marines",
+        "deep-strike",
+        "dark-pacts-chaos-space-marines"
+      ],
+      profiles: [{ name: "Abaddon the Despoiler", stats: { M: "5\"", T: "6", SV: "2+", W: "9", LD: "5+", OC: "4", INV: "4+" }, notes: "" }],
+      base: "60mm",
+      weapons: [
+        {
+          id: "drachnyen",
+          name: "Drach\u2019nyen",
+          type: "melee",
+          profiles: [
+            { name: "Drach\u2019nyen", range: "Melee", a: "8", skill: "2+", s: "14", ap: "-4", d: "3", abilities: ["Devastating Wounds"] }
+          ]
+        },
+        {
+          id: "talon-of-horus",
+          name: "Talon of Horus",
+          type: "ranged",
+          profiles: [
+            { name: "Ranged", range: "24\"", a: "4", skill: "2+", s: "5", ap: "-1", d: "2", abilities: ["Sustained Hits 1"] },
+            { name: "Melee", range: "Melee", a: "14", skill: "2+", s: "7", ap: "-3", d: "1", abilities: ["Devastating Wounds"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "dark-destiny-chaos-space-marines",
+          name: "Dark Destiny",
+          label: "Dark Destiny",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "You gain 1 CP.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "supreme-commander-chaos-space-marines",
+          name: "Supreme Commander",
+          label: "Supreme Commander",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is friendly, this unit must be your Warlord.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "warmaster-chaos-space-marines",
+          name: "Warmaster",
+          label: "Warmaster",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "shooting", "fight"],
+          text: "During your Command phase, until the start of your next Command phase:\n  Choose one of the following (Warmaster Ability):\n    - While a friendly HERETIC ASTARTES unit (excluding DAMNED units) is within 6\" of this model, you can re-roll Hit rolls for attacks made by that unit.\n    - While a friendly HERETIC ASTARTES unit with the INFANTRY or MOUNTED keyword (excluding DAMNED units) is within 6\" of this model, that unit has a 4+ invulnerable save.\n    - While a friendly HERETIC ASTARTES unit (excluding DAMNED units) is within 6\" of this model, you can re-roll the Leadership roll for that unit; you can re-roll the Battle-shock roll for that unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Abaddon the Despoiler",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: true,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { drachnyen: "Drach\u2019nyen", "talon-of-horus": "Talon of Horus" },
+      loadout: {
+        rows: [
+          {
+            name: "Abaddon the Despoiler",
+            label: "Abaddon the Despoiler",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["drachnyen", 1], ["talon-of-horus", 1]]] }],
+            alternate: [],
+            template: [["drachnyen", 1], ["talon-of-horus", 1]],
+            bare: 0,
+            caps: [["drachnyen", 1], ["talon-of-horus", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: [],
+        groups: [
+          {
+            role: "leader",
+            ids: ["chaos-terminator-squad", "chosen"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: null,
+            excludedDetachment: "pactbound-zealots",
+            sharedKeyword: null
+          },
+          {
+            role: "leader",
+            ids: ["chaos-terminator-squad", "chosen"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Chaos Undivided"
+          },
+          {
+            role: "leader",
+            ids: ["chaos-terminator-squad", "chosen"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Nurgle"
+          },
+          {
+            role: "leader",
+            ids: ["chaos-terminator-squad", "chosen"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Khorne"
+          },
+          {
+            role: "leader",
+            ids: ["chaos-terminator-squad", "chosen"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Tzeentch"
+          },
+          {
+            role: "leader",
+            ids: ["chaos-terminator-squad", "chosen"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Slaanesh"
+          }
+        ]
+      }
+    },
+    {
+      id: "accursed-cultists",
+      name: "Accursed Cultists",
+      aliases: [],
+      bsdata: ["23aa-b45a-6d5d-e92b"],
+      itemRefs: { "779-d4e1-14a4-d5a6": "blasphemous-appendages", "7984-88f9-5e0e-ccdc": "hideous-mutations-accursed-cultists" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Chaos", "Damned", "Accursed Cultists"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Infantry", "Chaos", "Damned", "Accursed Cultists", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: false,
+      points: [[8, null, 90, 1, 2], [9, 16, 185, 1, 2], [8, null, 110, 3, null], [9, 16, 205, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["howling-horde-chaos-space-marines", "feel-no-pain", "scouts", "dark-pacts-chaos-space-marines"],
+      profiles: [
+        { name: "Mutant", stats: { M: "6\"", T: "4", SV: "6+", W: "1", LD: "7+", OC: "1", INV: "-" }, notes: "" },
+        { name: "Torment", stats: { M: "6\"", T: "4", SV: "6+", W: "3", LD: "7+", OC: "1", INV: "-" }, notes: "" }
+      ],
+      base: "25mm",
+      weapons: [
+        {
+          id: "blasphemous-appendages",
+          name: "Blasphemous appendages",
+          type: "melee",
+          profiles: [{ name: "Blasphemous appendages", range: "Melee", a: "2", skill: "4+", s: "4", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "hideous-mutations-accursed-cultists",
+          name: "Hideous mutations",
+          type: "melee",
+          profiles: [{ name: "Hideous mutations", range: "Melee", a: "D6+2", skill: "4+", s: "5", ap: "-1", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "howling-horde-chaos-space-marines",
+          name: "Howling Horde",
+          label: "Howling Horde",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "After an enemy unit shoots, during your opponent's Shooting phase, if the triggering unit has destroyed one or more models with those attacks, this unit can make a Surge move of up to D6\".",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 6+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 6\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Torment",
+          min: 3,
+          max: 6,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Mutant",
+          min: 5,
+          max: 10,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "blasphemous-appendages": "Blasphemous appendages", "hideous-mutations-accursed-cultists": "Hideous mutations" },
+      loadout: {
+        rows: [
+          {
+            name: "Torment",
+            label: "Torment",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["hideous-mutations-accursed-cultists", 1]]] }],
+            alternate: [],
+            template: [["hideous-mutations-accursed-cultists", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          },
+          {
+            name: "Mutant",
+            label: "Mutant",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["blasphemous-appendages", 1]]] }],
+            alternate: [],
+            template: [["blasphemous-appendages", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [3, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [3, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [4, 5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [3, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [4, 6],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [5, 5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 11,
+          splits: [
+            {
+              rows: [3, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [5, 6],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [4, 7],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [6, 5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 12,
+          splits: [
+            {
+              rows: [3, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [6, 6],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [5, 7],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [4, 8],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 13,
+          splits: [
+            {
+              rows: [3, 10],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [6, 7],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [5, 8],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [4, 9],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 14,
+          splits: [
+            {
+              rows: [4, 10],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [6, 8],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [5, 9],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 15,
+          splits: [
+            {
+              rows: [5, 10],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            },
+            {
+              rows: [6, 9],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 16,
+          splits: [
+            {
+              rows: [6, 10],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "chaos-bikers",
+      name: "Chaos Bikers",
+      aliases: [],
+      bsdata: ["7373-47b7-11a3-2b48"],
+      itemRefs: {
+        "ecd7-1e10-bc63-c4c6": "accursed-weapon",
+        "ee07-1b83-5f90-4002": "accursed-weapon",
+        "3854-44a6-5746-d602": "close-combat-weapon-chaos-bikers",
+        "b12c-308b-9920-b09a": "close-combat-weapon-chaos-bikers",
+        "b95f-e352-4d05-937c": "combi-bolter",
+        "31fc-c03a-7a50-f8f2": "combi-weapon",
+        "8284-661f-8e4c-9e65": "combi-weapon",
+        "cc61-d9ed-f24-e511": "combi-weapon",
+        "28f7-c1cc-3438-cf4c": "flamer",
+        "a95-5c40-8acc-bbde": "flamer",
+        "aad4-5ec4-cc9e-115f": "flamer",
+        "d77d-7b5a-d160-93a": "flamer",
+        "f0ee-44c4-e1b1-42d": "meltagun",
+        "8154-2146-1197-90be": "power-fist",
+        "cb16-d239-4f7a-91be": "power-fist"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Grenades", "Chaos", "Chaos Bikers"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Mounted", "Grenades", "Chaos", "Chaos Bikers", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: false,
+      points: [[3, null, 80, null, null], [4, 6, 150, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["rapid-assault-chaos-space-marines", "chaos-icon-chaos-space-marines", "dark-pacts-chaos-space-marines"],
+      profiles: [{ name: "Chaos Biker", stats: { M: "12\"", T: "6", SV: "3+", W: "3", LD: "6+", OC: "2", INV: "-" }, notes: "" }],
+      base: "75 x 42mm",
+      weapons: [
+        {
+          id: "accursed-weapon",
+          name: "Accursed weapon",
+          type: "melee",
+          profiles: [{ name: "Accursed weapon", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "astartes-chainsword",
+          name: "Astartes chainsword",
+          type: "melee",
+          profiles: [{ name: "Astartes chainsword", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "bolt-pistol-chaos-bikers",
+          name: "Bolt pistol",
+          type: "ranged",
+          profiles: [{ name: "Bolt pistol", range: "12\"", a: "1", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "close-combat-weapon-chaos-bikers",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close Combat Weapon", range: "Melee", a: "3", skill: "3+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "combi-bolter",
+          name: "Combi-bolter",
+          type: "ranged",
+          profiles: [{ name: "Combi-bolter", range: "24\"", a: "2", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Rapid Fire 2"] }]
+        },
+        {
+          id: "combi-weapon",
+          name: "Combi-weapon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Combi-weapon",
+              range: "24\"",
+              a: "1",
+              skill: "4+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Anti-Infantry 4+", "Devastating Wounds", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "flamer",
+          name: "Flamer",
+          type: "ranged",
+          profiles: [
+            { name: "Flamer", range: "12\"", a: "D6", skill: "N/A", s: "4", ap: "0", d: "1", abilities: ["Ignores Cover", "Torrent"] }
+          ]
+        },
+        {
+          id: "meltagun",
+          name: "Meltagun",
+          type: "ranged",
+          profiles: [{ name: "Meltagun", range: "12\"", a: "1", skill: "3+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2"] }]
+        },
+        {
+          id: "plasma-gun",
+          name: "Plasma gun",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "24\"", a: "1", skill: "3+", s: "7", ap: "-2", d: "1", abilities: ["Rapid Fire 1"] },
+            { name: "Supercharge", range: "24\"", a: "1", skill: "3+", s: "8", ap: "-3", d: "2", abilities: ["Hazardous", "Rapid Fire 1"] }
+          ]
+        },
+        {
+          id: "plasma-pistol",
+          name: "Plasma pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "12\"", a: "1", skill: "3+", s: "7", ap: "-2", d: "1", abilities: ["Pistol"] },
+            { name: "Supercharge", range: "12\"", a: "1", skill: "3+", s: "8", ap: "-3", d: "2", abilities: ["Hazardous", "Pistol"] }
+          ]
+        },
+        {
+          id: "power-fist",
+          name: "Power fist",
+          type: "melee",
+          profiles: [{ name: "Power fist", range: "Melee", a: "3", skill: "3+", s: "8", ap: "-2", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "rapid-assault-chaos-space-marines",
+          name: "Rapid Assault",
+          label: "Rapid Assault",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "charge", "fight"],
+          text: "While making melee attacks, if this unit charged this turn, improve this unit's Strength characteristic by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "chaos-icon-chaos-space-marines",
+          name: "Chaos Icon",
+          label: "Chaos Icon",
+          kind: "unit",
+          wargear: "chaos-icon",
+          phases: ["shooting", "fight"],
+          text: "Each time this unit makes a Dark Pact, you can use this ability, until the end of the phase, you can re-roll a failed Battle-shock roll.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Biker Champion",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Chaos Biker",
+          min: 2,
+          max: 5,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "accursed-weapon": "Accursed weapon",
+        "astartes-chainsword": "Astartes chainsword",
+        "bolt-pistol-chaos-bikers": "Bolt pistol",
+        "close-combat-weapon-chaos-bikers": "Close combat weapon",
+        "combi-bolter": "Combi-bolter",
+        "combi-weapon": "Combi-weapon",
+        flamer: "Flamer",
+        meltagun: "Meltagun",
+        "plasma-gun": "Plasma gun",
+        "plasma-pistol": "Plasma pistol",
+        "power-fist": "Power fist",
+        "chaos-icon": "Chaos icon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Biker Champion",
+            label: "Biker Champion",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["chaos-icon", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["accursed-weapon", 1]],
+                  [["astartes-chainsword", 1]],
+                  [["bolt-pistol-chaos-bikers", 1]],
+                  [["plasma-pistol", 1]],
+                  [["power-fist", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon-chaos-bikers", 1], ["combi-bolter", 1]]] }
+            ],
+            alternate: [],
+            template: [["bolt-pistol-chaos-bikers", 1], ["close-combat-weapon-chaos-bikers", 1], ["combi-bolter", 1]],
+            bare: 0,
+            caps: [
+              ["accursed-weapon", 1],
+              ["astartes-chainsword", 1],
+              ["bolt-pistol-chaos-bikers", 1],
+              ["chaos-icon", 1],
+              ["close-combat-weapon-chaos-bikers", 1],
+              ["combi-bolter", 1],
+              ["plasma-pistol", 1],
+              ["power-fist", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Chaos Biker",
+            label: "Chaos Biker",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["chaos-icon", 1]]] },
+              { picks: 1, repeats: false, choices: [[["astartes-chainsword", 1]], [["bolt-pistol-chaos-bikers", 1]]] },
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon-chaos-bikers", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["combi-bolter", 1], ["flamer", 1]],
+                  [["combi-bolter", 1], ["meltagun", 1]],
+                  [["combi-bolter", 1], ["plasma-gun", 1]],
+                  [["combi-bolter", 1]],
+                  [["combi-weapon", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["bolt-pistol-chaos-bikers", 1], ["close-combat-weapon-chaos-bikers", 1], ["combi-bolter", 1]],
+            bare: 0,
+            caps: [["chaos-icon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: null, points: [[0, 1, null]], choices: [[["chaos-icon", 1]]] },
+          {
+            row: "Chaos Biker",
+            points: [[0, 2, null]],
+            choices: [[["combi-weapon", 1]], [["flamer", 1]], [["meltagun", 1]], [["plasma-gun", 1]]]
+          }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [1, 2],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [2], [0]] }],
+                  [{ mode: "regular", picks: [[0], [1], [0], [3]] }, { mode: "regular", picks: [[0], [1], [0], [3]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [1, 3],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [2], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [1], [0], [3]] },
+                    { mode: "regular", picks: [[0], [1], [0], [3]] },
+                    { mode: "regular", picks: [[0], [1], [0], [3]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [2], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [1], [0], [3]] },
+                    { mode: "regular", picks: [[0], [1], [0], [3]] },
+                    { mode: "regular", picks: [[0], [1], [0], [3]] },
+                    { mode: "regular", picks: [[0], [1], [0], [3]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [2], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [1], [0], [3]] },
+                    { mode: "regular", picks: [[0], [1], [0], [3]] },
+                    { mode: "regular", picks: [[0], [1], [0], [3]] },
+                    { mode: "regular", picks: [[0], [1], [0], [3]] },
+                    { mode: "regular", picks: [[0], [1], [0], [3]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "chaos-land-raider",
+      name: "Chaos Land Raider",
+      aliases: [],
+      bsdata: ["6de7-36d5-6015-7a51"],
+      itemRefs: {
+        "4a90-eb21-262c-6e12": "armoured-tracks",
+        "b95f-e352-4d05-937c": "combi-bolter",
+        "31fc-c03a-7a50-f8f2": "combi-weapon-chaos-land-raider",
+        "8284-661f-8e4c-9e65": "combi-weapon-chaos-land-raider",
+        "cc61-d9ed-f24-e511": "combi-weapon-chaos-land-raider",
+        "4bfd-ad0f-5e78-ccf9": "havoc-launcher",
+        "b171-4e01-337f-c749": "soulshatter-lascannon",
+        "b79-64e7-e1c5-491": "twin-heavy-bolter"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Transport", "Smoke", "Chaos", "Land Raider", "Frame", "Chaos Land Raider"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Vehicle", "Transport", "Smoke", "Chaos", "Land Raider", "Frame", "Chaos Land Raider", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: false,
+      points: [[1, null, 220, 1, 2], [1, null, 240, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["assault-ramp-chaos-space-marines", "deadly-demise", "damaged", "dark-pacts-chaos-space-marines"],
+      profiles: [{ name: "Chaos Land Raider", stats: { M: "10\"", T: "12", SV: "2+", W: "16", LD: "6+", OC: "5", INV: "-" }, notes: "" }],
+      base: "Hull",
+      weapons: [
+        {
+          id: "armoured-tracks",
+          name: "Armoured tracks",
+          type: "melee",
+          profiles: [{ name: "Armoured tracks", range: "Melee", a: "6", skill: "4+", s: "8", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "combi-bolter",
+          name: "Combi-bolter",
+          type: "ranged",
+          profiles: [{ name: "Combi-bolter", range: "24\"", a: "2", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Rapid Fire 2"] }]
+        },
+        {
+          id: "combi-weapon-chaos-land-raider",
+          name: "Combi-weapon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Combi-weapon",
+              range: "24\"",
+              a: "1",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Infantry 4+", "Devastating Wounds", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "havoc-launcher",
+          name: "Havoc launcher",
+          type: "ranged",
+          profiles: [{ name: "Havoc launcher", range: "48\"", a: "D6", skill: "3+", s: "5", ap: "0", d: "1", abilities: ["Blast"] }]
+        },
+        {
+          id: "soulshatter-lascannon",
+          name: "Soulshatter lascannon",
+          type: "ranged",
+          profiles: [{ name: "Soulshatter lascannon", range: "48\"", a: "2", skill: "3+", s: "12", ap: "-3", d: "D6+1", abilities: [] }]
+        },
+        {
+          id: "twin-heavy-bolter",
+          name: "Twin heavy bolter",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin heavy bolter",
+              range: "36\"",
+              a: "3",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "2",
+              abilities: ["Sustained Hits 1", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "assault-ramp-chaos-space-marines",
+          name: "Assault Ramp",
+          label: "Assault Ramp",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "charge"],
+          text: "When a unit disembarks from this Transport, if this model made a Normal move this turn, the triggering unit is eligible to declare a charge even if it disembarked this turn.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-5 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 12, excluded: [] },
+      rows: [
+        {
+          name: "Chaos Land Raider",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-tracks": "Armoured tracks",
+        "combi-bolter": "Combi-bolter",
+        "combi-weapon-chaos-land-raider": "Combi-weapon",
+        "havoc-launcher": "Havoc launcher",
+        "soulshatter-lascannon": "Soulshatter lascannon",
+        "twin-heavy-bolter": "Twin heavy bolter"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Chaos Land Raider",
+            label: "Chaos Land Raider",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["combi-bolter", 1]], [["combi-weapon-chaos-land-raider", 1]]] },
+              { picks: 1, repeats: false, choices: [[], [["havoc-launcher", 1]]] },
+              { picks: 1, repeats: false, choices: [[["armoured-tracks", 1], ["soulshatter-lascannon", 2], ["twin-heavy-bolter", 1]]] }
+            ],
+            alternate: [],
+            template: [["armoured-tracks", 1], ["soulshatter-lascannon", 2], ["twin-heavy-bolter", 1]],
+            bare: 0,
+            caps: [
+              ["armoured-tracks", 1],
+              ["combi-bolter", 1],
+              ["combi-weapon-chaos-land-raider", 1],
+              ["havoc-launcher", 1],
+              ["twin-heavy-bolter", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "chaos-lord",
+      name: "Chaos Lord",
+      aliases: [],
+      bsdata: ["e496-5a54-4cb2-4fc1"],
+      itemRefs: {
+        "bd23-e0cd-2789-de6a": "accursed-weapon-chaos-lord",
+        "dcae-7a06-f705-f459": "daemon-hammer",
+        "244-694c-22c-74fb": "plasma-pistol-chaos-lord",
+        "d3f9-838e-2a13-fd27": "power-fist-chaos-lord"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Grenades", "Chaos", "Chaos Lord"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Infantry", "Character", "Grenades", "Chaos", "Chaos Lord", "Heretic Astartes"],
+      detachmentKeywords: [["Shadow Legion", "shadow-legion"]],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: true,
+      points: [[1, null, 95, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["chance-for-glory-chaos-space-marines", "leader", "lord-of-chaos-chaos-space-marines", "dark-pacts-chaos-space-marines"],
+      profiles: [{ name: "Chaos Lord", stats: { M: "6\"", T: "5", SV: "3+", W: "5", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "accursed-weapon-chaos-lord",
+          name: "Accursed weapon",
+          type: "melee",
+          profiles: [{ name: "Accursed weapon", range: "Melee", a: "6", skill: "2+", s: "5", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "astartes-chainsword-chaos-lord",
+          name: "Astartes chainsword",
+          type: "melee",
+          profiles: [{ name: "Astartes chainsword", range: "Melee", a: "7", skill: "2+", s: "5", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "daemon-hammer",
+          name: "Daemon hammer",
+          type: "melee",
+          profiles: [
+            { name: "Daemon hammer", range: "Melee", a: "5", skill: "3+", s: "8", ap: "-2", d: "2", abilities: ["Devastating Wounds"] }
+          ]
+        },
+        {
+          id: "plasma-pistol-chaos-lord",
+          name: "Plasma pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "12\"", a: "1", skill: "2+", s: "7", ap: "-2", d: "1", abilities: ["Pistol"] },
+            { name: "Supercharge", range: "12\"", a: "1", skill: "2+", s: "8", ap: "-3", d: "2", abilities: ["Hazardous", "Pistol"] }
+          ]
+        },
+        {
+          id: "power-fist-chaos-lord",
+          name: "Power fist",
+          type: "melee",
+          profiles: [{ name: "Power fist", range: "Melee", a: "5", skill: "2+", s: "8", ap: "-2", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "chance-for-glory-chaos-space-marines",
+          name: "Chance for Glory",
+          label: "Chance for Glory",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "At the start of the Fight phase, you can use this ability, once per battle per unit, until the end of the phase:\n  - Improve the Attacks characteristic of melee weapons equipped by this model by 1.\n  - Improve the Strength characteristic of melee weapons equipped by this model by 1.\n  - Improve the Armour Penetration characteristic of melee weapons equipped by this model by 1.\n  - Improve the Damage characteristic of melee weapons equipped by this model by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "lord-of-chaos-chaos-space-marines",
+          name: "Lord of Chaos",
+          label: "Lord of Chaos",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this model's unit is targeted with a Stratagem, you can use this ability, once per battle round per army, while this unit has the Lord of Chaos ability, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Chaos Lord",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "accursed-weapon-chaos-lord": "Accursed weapon",
+        "astartes-chainsword-chaos-lord": "Astartes chainsword",
+        "daemon-hammer": "Daemon hammer",
+        "plasma-pistol-chaos-lord": "Plasma pistol",
+        "power-fist-chaos-lord": "Power fist"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Chaos Lord",
+            label: "Chaos Lord",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["accursed-weapon-chaos-lord", 1]], [["astartes-chainsword-chaos-lord", 1]], [["daemon-hammer", 1]]]
+              },
+              { picks: 1, repeats: false, choices: [[["plasma-pistol-chaos-lord", 1]], [["power-fist-chaos-lord", 1]]] }
+            ],
+            alternate: [],
+            template: [["daemon-hammer", 1], ["plasma-pistol-chaos-lord", 1]],
+            bare: 0,
+            caps: [
+              ["accursed-weapon-chaos-lord", 1],
+              ["astartes-chainsword-chaos-lord", 1],
+              ["daemon-hammer", 1],
+              ["plasma-pistol-chaos-lord", 1],
+              ["power-fist-chaos-lord", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[2], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: [],
+        groups: [
+          {
+            role: "leader",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: null,
+            excludedDetachment: "pactbound-zealots",
+            sharedKeyword: null
+          },
+          {
+            role: "leader",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Chaos Undivided"
+          },
+          {
+            role: "leader",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Nurgle"
+          },
+          {
+            role: "leader",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Khorne"
+          },
+          {
+            role: "leader",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Tzeentch"
+          },
+          {
+            role: "leader",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Slaanesh"
+          }
+        ]
+      }
+    },
+    {
+      id: "chaos-lord-in-terminator-armour",
+      name: "Chaos Lord in Terminator Armour",
+      aliases: [],
+      bsdata: ["b206-250d-84aa-fc42"],
+      itemRefs: {
+        "d4-cbcd-e3a-435e": "chainfist-chaos-lord-in-terminator-armour",
+        "488c-24e2-c4-2596": "combi-bolter-chaos-lord-in-terminator-armour",
+        "5fd9-3549-17d6-f6b7": "combi-weapon-chaos-lord-in-terminator-armour",
+        "79c4-ff92-973e-c47a": "exalted-weapon",
+        "c2f4-be4-de2b-515f": "paired-accursed-weapons-chaos-lord-in-terminator-armour",
+        "9539-45b0-e5cc-38ad": "power-fist-chaos-lord-in-terminator-armour"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Chaos", "Terminator", "Chaos Lord", "Chaos Lord in Terminator Armour"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Infantry", "Character", "Chaos", "Terminator", "Chaos Lord", "Chaos Lord in Terminator Armour", "Heretic Astartes"],
+      detachmentKeywords: [["Shadow Legion", "shadow-legion"]],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: true,
+      points: [[1, null, 90, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "formidably-resilient-chaos-space-marines",
+        "leader",
+        "deep-strike",
+        "lord-of-chaos-chaos-space-marines",
+        "dark-pacts-chaos-space-marines"
+      ],
+      profiles: [
+        { name: "Chaos Lord in Terminator Armour", stats: { M: "5\"", T: "6", SV: "2+", W: "6", LD: "6+", OC: "1", INV: "4+" }, notes: "" }
+      ],
+      base: "40mm",
+      weapons: [
+        {
+          id: "chainfist-chaos-lord-in-terminator-armour",
+          name: "Chainfist",
+          type: "melee",
+          profiles: [{ name: "Chainfist", range: "Melee", a: "5", skill: "3+", s: "8", ap: "-2", d: "2", abilities: ["Anti-Vehicle 3+"] }]
+        },
+        {
+          id: "combi-bolter-chaos-lord-in-terminator-armour",
+          name: "Combi-bolter",
+          type: "ranged",
+          profiles: [{ name: "Combi-bolter", range: "24\"", a: "2", skill: "2+", s: "5", ap: "-1", d: "1", abilities: ["Rapid Fire 2"] }]
+        },
+        {
+          id: "combi-weapon-chaos-lord-in-terminator-armour",
+          name: "Combi-weapon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Combi-weapon",
+              range: "24\"",
+              a: "1",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Infantry 4+", "Devastating Wounds", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "exalted-weapon",
+          name: "Exalted weapon",
+          type: "melee",
+          profiles: [{ name: "Exalted weapon", range: "Melee", a: "6", skill: "2+", s: "5", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "paired-accursed-weapons-chaos-lord-in-terminator-armour",
+          name: "Paired accursed weapons",
+          type: "melee",
+          profiles: [
+            { name: "Paired accursed weapons", range: "Melee", a: "7", skill: "2+", s: "5", ap: "-2", d: "1", abilities: ["Twin-linked"] }
+          ]
+        },
+        {
+          id: "power-fist-chaos-lord-in-terminator-armour",
+          name: "Power fist",
+          type: "melee",
+          profiles: [{ name: "Power fist", range: "Melee", a: "5", skill: "2+", s: "8", ap: "-2", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "formidably-resilient-chaos-space-marines",
+          name: "Formidably Resilient",
+          label: "Formidably Resilient",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Each time an attack is allocated to this model, halve the Damage of that attack.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "lord-of-chaos-chaos-space-marines",
+          name: "Lord of Chaos",
+          label: "Lord of Chaos",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this model's unit is targeted with a Stratagem, you can use this ability, once per battle round per army, while this unit has the Lord of Chaos ability, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Chaos Lord in Terminator Armour",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "chainfist-chaos-lord-in-terminator-armour": "Chainfist",
+        "combi-bolter-chaos-lord-in-terminator-armour": "Combi-bolter",
+        "combi-weapon-chaos-lord-in-terminator-armour": "Combi-weapon",
+        "exalted-weapon": "Exalted weapon",
+        "paired-accursed-weapons-chaos-lord-in-terminator-armour": "Paired accursed weapons",
+        "power-fist-chaos-lord-in-terminator-armour": "Power fist"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Chaos Lord in Terminator Armour",
+            label: "Chaos Lord in Terminator Armour",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["chainfist-chaos-lord-in-terminator-armour", 1], ["combi-bolter-chaos-lord-in-terminator-armour", 1]],
+                  [["chainfist-chaos-lord-in-terminator-armour", 1], ["combi-weapon-chaos-lord-in-terminator-armour", 1]],
+                  [["combi-bolter-chaos-lord-in-terminator-armour", 1], ["exalted-weapon", 1]],
+                  [["combi-bolter-chaos-lord-in-terminator-armour", 1], ["power-fist-chaos-lord-in-terminator-armour", 1]],
+                  [["combi-weapon-chaos-lord-in-terminator-armour", 1], ["exalted-weapon", 1]],
+                  [["combi-weapon-chaos-lord-in-terminator-armour", 1], ["power-fist-chaos-lord-in-terminator-armour", 1]],
+                  [["paired-accursed-weapons-chaos-lord-in-terminator-armour", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [],
+            bare: 0,
+            caps: [
+              ["chainfist-chaos-lord-in-terminator-armour", 1],
+              ["combi-bolter-chaos-lord-in-terminator-armour", 1],
+              ["combi-weapon-chaos-lord-in-terminator-armour", 1],
+              ["exalted-weapon", 1],
+              ["paired-accursed-weapons-chaos-lord-in-terminator-armour", 1],
+              ["power-fist-chaos-lord-in-terminator-armour", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[2]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: [],
+        groups: [
+          {
+            role: "leader",
+            ids: ["chaos-terminator-squad"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: null,
+            excludedDetachment: "pactbound-zealots",
+            sharedKeyword: null
+          },
+          {
+            role: "leader",
+            ids: ["chaos-terminator-squad"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Chaos Undivided"
+          },
+          {
+            role: "leader",
+            ids: ["chaos-terminator-squad"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Nurgle"
+          },
+          {
+            role: "leader",
+            ids: ["chaos-terminator-squad"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Khorne"
+          },
+          {
+            role: "leader",
+            ids: ["chaos-terminator-squad"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Tzeentch"
+          },
+          {
+            role: "leader",
+            ids: ["chaos-terminator-squad"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Slaanesh"
+          }
+        ]
+      }
+    },
+    {
+      id: "chaos-lord-with-jump-pack",
+      name: "Chaos Lord with Jump Pack",
+      aliases: [],
+      bsdata: ["d880-9968-2ed9-5a21"],
+      itemRefs: {
+        "983e-62bd-f8ce-8035": "accursed-weapon-chaos-lord-with-jump-pack",
+        "a12a-4a92-aef-2ccc": "bolt-pistol-chaos-lord-with-jump-pack",
+        "244-694c-22c-74fb": "plasma-pistol-chaos-lord-with-jump-pack",
+        "26a8-7384-ad0f-21b6": "power-fist-chaos-lord-with-jump-pack",
+        "2e9e-c1f7-c274-b3ce": "twin-lightning-claws"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Jump Pack", "Fly", "Grenades", "Chaos", "Chaos Lord", "Chaos Lord with Jump Pack"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: [
+        "Infantry",
+        "Character",
+        "Jump Pack",
+        "Fly",
+        "Grenades",
+        "Chaos",
+        "Chaos Lord",
+        "Chaos Lord with Jump Pack",
+        "Heretic Astartes"
+      ],
+      detachmentKeywords: [["Shadow Legion", "shadow-legion"]],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: true,
+      points: [[1, null, 85, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "cruel-hunter-chaos-space-marines",
+        "leader",
+        "deep-strike",
+        "lord-of-chaos-chaos-space-marines",
+        "dark-pacts-chaos-space-marines"
+      ],
+      profiles: [
+        { name: "Chaos Lord with Jump Pack", stats: { M: "12\"", T: "5", SV: "3+", W: "5", LD: "6+", OC: "1", INV: "4+" }, notes: "" }
+      ],
+      base: "40mm",
+      weapons: [
+        {
+          id: "accursed-weapon-chaos-lord-with-jump-pack",
+          name: "Accursed weapon",
+          type: "melee",
+          profiles: [{ name: "Accursed weapon", range: "Melee", a: "6", skill: "2+", s: "5", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "bolt-pistol-chaos-lord-with-jump-pack",
+          name: "Bolt Pistol",
+          type: "ranged",
+          profiles: [{ name: "Bolt Pistol", range: "12\"", a: "1", skill: "2+", s: "5", ap: "-1", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "plasma-pistol-chaos-lord-with-jump-pack",
+          name: "Plasma pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "12\"", a: "1", skill: "2+", s: "7", ap: "-2", d: "1", abilities: ["Pistol"] },
+            { name: "Supercharge", range: "12\"", a: "1", skill: "2+", s: "8", ap: "-3", d: "2", abilities: ["Hazardous", "Pistol"] }
+          ]
+        },
+        {
+          id: "power-fist-chaos-lord-with-jump-pack",
+          name: "Power fist",
+          type: "melee",
+          profiles: [{ name: "Power fist", range: "Melee", a: "5", skill: "2+", s: "8", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "twin-lightning-claws",
+          name: "Twin lightning claws",
+          type: "melee",
+          profiles: [
+            { name: "Twin lightning claws", range: "Melee", a: "6", skill: "2+", s: "5", ap: "-2", d: "1", abilities: ["Twin-linked"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "cruel-hunter-chaos-space-marines",
+          name: "Cruel Hunter",
+          label: "Cruel Hunter",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this unit starts a Pile-in or Consolidation move, while this model is leading a unit, this unit can move up to 6\", during its Pile-in and Consolidation moves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "lord-of-chaos-chaos-space-marines",
+          name: "Lord of Chaos",
+          label: "Lord of Chaos",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this model's unit is targeted with a Stratagem, you can use this ability, once per battle round per army, while this unit has the Lord of Chaos ability, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Chaos Lord with Jump Pack",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "accursed-weapon-chaos-lord-with-jump-pack": "Accursed weapon",
+        "bolt-pistol-chaos-lord-with-jump-pack": "Bolt Pistol",
+        "plasma-pistol-chaos-lord-with-jump-pack": "Plasma pistol",
+        "power-fist-chaos-lord-with-jump-pack": "Power fist",
+        "twin-lightning-claws": "Twin lightning claws"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Chaos Lord with Jump Pack",
+            label: "Chaos Lord with Jump Pack",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["accursed-weapon-chaos-lord-with-jump-pack", 1], ["bolt-pistol-chaos-lord-with-jump-pack", 1]],
+                  [["accursed-weapon-chaos-lord-with-jump-pack", 1], ["plasma-pistol-chaos-lord-with-jump-pack", 1]],
+                  [["bolt-pistol-chaos-lord-with-jump-pack", 1], ["power-fist-chaos-lord-with-jump-pack", 1]],
+                  [["plasma-pistol-chaos-lord-with-jump-pack", 1], ["power-fist-chaos-lord-with-jump-pack", 1]],
+                  [["twin-lightning-claws", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["accursed-weapon-chaos-lord-with-jump-pack", 1], ["bolt-pistol-chaos-lord-with-jump-pack", 1]],
+            bare: 0,
+            caps: [
+              ["accursed-weapon-chaos-lord-with-jump-pack", 1],
+              ["bolt-pistol-chaos-lord-with-jump-pack", 1],
+              ["plasma-pistol-chaos-lord-with-jump-pack", 1],
+              ["power-fist-chaos-lord-with-jump-pack", 1],
+              ["twin-lightning-claws", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: [],
+        groups: [
+          {
+            role: "leader",
+            ids: ["raptors"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: null,
+            excludedDetachment: "pactbound-zealots",
+            sharedKeyword: null
+          },
+          {
+            role: "leader",
+            ids: ["raptors"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Chaos Undivided"
+          },
+          {
+            role: "leader",
+            ids: ["raptors"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Nurgle"
+          },
+          {
+            role: "leader",
+            ids: ["raptors"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Khorne"
+          },
+          {
+            role: "leader",
+            ids: ["raptors"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Tzeentch"
+          },
+          {
+            role: "leader",
+            ids: ["raptors"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Slaanesh"
+          }
+        ]
+      }
+    },
+    {
+      id: "chaos-predator-annihilator",
+      name: "Chaos Predator Annihilator",
+      aliases: [],
+      bsdata: ["279e-62d4-bff1-141"],
+      itemRefs: {
+        "aaaa-9466-3887-3cdd": "armoured-tracks-chaos-predator-annihilator",
+        "b95f-e352-4d05-937c": "combi-bolter",
+        "31fc-c03a-7a50-f8f2": "combi-weapon-chaos-predator-annihilator",
+        "8284-661f-8e4c-9e65": "combi-weapon-chaos-predator-annihilator",
+        "cc61-d9ed-f24-e511": "combi-weapon-chaos-predator-annihilator",
+        "4bfd-ad0f-5e78-ccf9": "havoc-launcher",
+        "5474-b6fb-2b8c-ec67": "heavy-bolter-chaos-predator-annihilator",
+        "7c36-bbb0-278-5c42": "lascannon",
+        "1e2b-bdd2-116e-1f83": "predator-twin-lascannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Smoke", "Chaos", "Predator Annihilator", "Frame", "Chaos Predator Annihilator"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Vehicle", "Smoke", "Chaos", "Predator Annihilator", "Frame", "Chaos Predator Annihilator", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: false,
+      points: [[1, null, 140, 1, 2], [1, null, 150, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["annihilator-chaos-space-marines", "deadly-demise", "damaged", "dark-pacts-chaos-space-marines"],
+      profiles: [
+        { name: "Chaos Predator Annihilator", stats: { M: "10\"", T: "10", SV: "3+", W: "11", LD: "6+", OC: "3", INV: "-" }, notes: "" }
+      ],
+      base: "Hull",
+      weapons: [
+        {
+          id: "armoured-tracks-chaos-predator-annihilator",
+          name: "Armoured tracks",
+          type: "melee",
+          profiles: [{ name: "Armoured tracks", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "combi-bolter",
+          name: "Combi-bolter",
+          type: "ranged",
+          profiles: [{ name: "Combi-bolter", range: "24\"", a: "2", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Rapid Fire 2"] }]
+        },
+        {
+          id: "combi-weapon-chaos-predator-annihilator",
+          name: "Combi-weapon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Combi-weapon",
+              range: "24\"",
+              a: "1",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Infantry 4+", "Devastating Wounds", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "havoc-launcher",
+          name: "Havoc launcher",
+          type: "ranged",
+          profiles: [{ name: "Havoc launcher", range: "48\"", a: "D6", skill: "3+", s: "5", ap: "0", d: "1", abilities: ["Blast"] }]
+        },
+        {
+          id: "heavy-bolter-chaos-predator-annihilator",
+          name: "Heavy bolter",
+          type: "ranged",
+          profiles: [
+            { name: "Heavy bolter", range: "36\"", a: "3", skill: "3+", s: "5", ap: "-1", d: "2", abilities: ["Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "lascannon",
+          name: "Lascannon",
+          type: "ranged",
+          profiles: [{ name: "Lascannon", range: "48\"", a: "1", skill: "3+", s: "12", ap: "-3", d: "D6+1", abilities: [] }]
+        },
+        {
+          id: "predator-twin-lascannon",
+          name: "Predator twin lascannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Predator twin lascannon",
+              range: "48\"",
+              a: "1",
+              skill: "3+",
+              s: "14",
+              ap: "-3",
+              d: "D6+1",
+              abilities: ["Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "annihilator-chaos-space-marines",
+          name: "Annihilator",
+          label: "Annihilator",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "When damage is allocated to an enemy model with the MONSTER or VEHICLE keyword, you can use this ability, while making ranged attacks, you can re-roll Damage rolls for attacks made by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Chaos Predator Annihilator",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-tracks-chaos-predator-annihilator": "Armoured tracks",
+        "combi-bolter": "Combi-bolter",
+        "combi-weapon-chaos-predator-annihilator": "Combi-weapon",
+        "havoc-launcher": "Havoc launcher",
+        "heavy-bolter-chaos-predator-annihilator": "Heavy bolter",
+        lascannon: "Lascannon",
+        "predator-twin-lascannon": "Predator twin lascannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Chaos Predator Annihilator",
+            label: "Chaos Predator Annihilator",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["combi-bolter", 1]], [["combi-weapon-chaos-predator-annihilator", 1]]] },
+              { picks: 1, repeats: false, choices: [[], [["havoc-launcher", 1]]] },
+              { picks: 1, repeats: false, choices: [[], [["heavy-bolter-chaos-predator-annihilator", 2]], [["lascannon", 2]]] },
+              { picks: 1, repeats: false, choices: [[["armoured-tracks-chaos-predator-annihilator", 1], ["predator-twin-lascannon", 1]]] }
+            ],
+            alternate: [],
+            template: [["armoured-tracks-chaos-predator-annihilator", 1], ["predator-twin-lascannon", 1]],
+            bare: 0,
+            caps: [
+              ["armoured-tracks-chaos-predator-annihilator", 1],
+              ["combi-bolter", 1],
+              ["combi-weapon-chaos-predator-annihilator", 1],
+              ["havoc-launcher", 1],
+              ["predator-twin-lascannon", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "chaos-predator-destructor",
+      name: "Chaos Predator Destructor",
+      aliases: [],
+      bsdata: ["3dfb-3b2a-94b-2fbe"],
+      itemRefs: {
+        "aaaa-9466-3887-3cdd": "armoured-tracks-chaos-predator-destructor",
+        "b95f-e352-4d05-937c": "combi-bolter",
+        "31fc-c03a-7a50-f8f2": "combi-weapon-chaos-predator-destructor",
+        "8284-661f-8e4c-9e65": "combi-weapon-chaos-predator-destructor",
+        "cc61-d9ed-f24-e511": "combi-weapon-chaos-predator-destructor",
+        "4bfd-ad0f-5e78-ccf9": "havoc-launcher",
+        "5474-b6fb-2b8c-ec67": "heavy-bolter-chaos-predator-destructor",
+        "7c36-bbb0-278-5c42": "lascannon",
+        "b08d-6108-969a-9a95": "predator-autocannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Smoke", "Chaos", "Predator Destructor", "Frame", "Chaos Predator Destructor"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Vehicle", "Smoke", "Chaos", "Predator Destructor", "Frame", "Chaos Predator Destructor", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: false,
+      points: [[1, null, 145, 1, 2], [1, null, 155, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["destructor-chaos-space-marines", "deadly-demise", "damaged", "dark-pacts-chaos-space-marines"],
+      profiles: [
+        { name: "Chaos Predator Destructor", stats: { M: "10\"", T: "10", SV: "3+", W: "11", LD: "6+", OC: "3", INV: "-" }, notes: "" }
+      ],
+      base: "Hull",
+      weapons: [
+        {
+          id: "armoured-tracks-chaos-predator-destructor",
+          name: "Armoured tracks",
+          type: "melee",
+          profiles: [{ name: "Armoured tracks", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "combi-bolter",
+          name: "Combi-bolter",
+          type: "ranged",
+          profiles: [{ name: "Combi-bolter", range: "24\"", a: "2", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Rapid Fire 2"] }]
+        },
+        {
+          id: "combi-weapon-chaos-predator-destructor",
+          name: "Combi-weapon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Combi-weapon",
+              range: "24\"",
+              a: "1",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Infantry 4+", "Devastating Wounds", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "havoc-launcher",
+          name: "Havoc launcher",
+          type: "ranged",
+          profiles: [{ name: "Havoc launcher", range: "48\"", a: "D6", skill: "3+", s: "5", ap: "0", d: "1", abilities: ["Blast"] }]
+        },
+        {
+          id: "heavy-bolter-chaos-predator-destructor",
+          name: "Heavy bolter",
+          type: "ranged",
+          profiles: [
+            { name: "Heavy bolter", range: "36\"", a: "3", skill: "3+", s: "5", ap: "-1", d: "2", abilities: ["Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "lascannon",
+          name: "Lascannon",
+          type: "ranged",
+          profiles: [{ name: "Lascannon", range: "48\"", a: "1", skill: "3+", s: "12", ap: "-3", d: "D6+1", abilities: [] }]
+        },
+        {
+          id: "predator-autocannon",
+          name: "Predator autocannon",
+          type: "ranged",
+          profiles: [
+            { name: "Predator autocannon", range: "48\"", a: "4", skill: "3+", s: "9", ap: "-1", d: "3", abilities: ["Rapid Fire 2"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "destructor-chaos-space-marines",
+          name: "Destructor",
+          label: "Destructor",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While making ranged attacks against an enemy INFANTRY unit, improve this model's Armour Penetration characteristic by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Chaos Predator Destructor",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-tracks-chaos-predator-destructor": "Armoured tracks",
+        "combi-bolter": "Combi-bolter",
+        "combi-weapon-chaos-predator-destructor": "Combi-weapon",
+        "havoc-launcher": "Havoc launcher",
+        "heavy-bolter-chaos-predator-destructor": "Heavy bolter",
+        lascannon: "Lascannon",
+        "predator-autocannon": "Predator autocannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Chaos Predator Destructor",
+            label: "Chaos Predator Destructor",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["combi-bolter", 1]], [["combi-weapon-chaos-predator-destructor", 1]]] },
+              { picks: 1, repeats: false, choices: [[], [["havoc-launcher", 1]]] },
+              { picks: 1, repeats: false, choices: [[], [["heavy-bolter-chaos-predator-destructor", 2]], [["lascannon", 2]]] },
+              { picks: 1, repeats: false, choices: [[["armoured-tracks-chaos-predator-destructor", 1], ["predator-autocannon", 1]]] }
+            ],
+            alternate: [],
+            template: [["armoured-tracks-chaos-predator-destructor", 1], ["predator-autocannon", 1]],
+            bare: 0,
+            caps: [
+              ["armoured-tracks-chaos-predator-destructor", 1],
+              ["combi-bolter", 1],
+              ["combi-weapon-chaos-predator-destructor", 1],
+              ["havoc-launcher", 1],
+              ["predator-autocannon", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "chaos-rhino",
+      name: "Chaos Rhino",
+      aliases: [],
+      bsdata: ["e981-27ae-112f-aa9a"],
+      itemRefs: {
+        "aaaa-9466-3887-3cdd": "armoured-tracks-chaos-rhino",
+        "b95f-e352-4d05-937c": "combi-bolter",
+        "31fc-c03a-7a50-f8f2": "combi-weapon-chaos-rhino",
+        "8284-661f-8e4c-9e65": "combi-weapon-chaos-rhino",
+        "cc61-d9ed-f24-e511": "combi-weapon-chaos-rhino",
+        "4bfd-ad0f-5e78-ccf9": "havoc-launcher"
+      },
+      role: "dedicated-transport",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Transport", "Dedicated Transport", "Smoke", "Chaos", "Rhino", "Frame", "Chaos Rhino"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Vehicle", "Transport", "Dedicated Transport", "Smoke", "Chaos", "Rhino", "Frame", "Chaos Rhino", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: false,
+      points: [[1, null, 65, 1, 3], [1, null, 75, 4, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["firing-deck", "self-repair-chaos-space-marines", "deadly-demise", "dark-pacts-chaos-space-marines"],
+      profiles: [{ name: "Chaos Rhino", stats: { M: "12\"", T: "9", SV: "3+", W: "10", LD: "6+", OC: "2", INV: "-" }, notes: "" }],
+      base: "Hull",
+      weapons: [
+        {
+          id: "armoured-tracks-chaos-rhino",
+          name: "Armoured tracks",
+          type: "melee",
+          profiles: [{ name: "Armoured tracks", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "combi-bolter",
+          name: "Combi-bolter",
+          type: "ranged",
+          profiles: [{ name: "Combi-bolter", range: "24\"", a: "2", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Rapid Fire 2"] }]
+        },
+        {
+          id: "combi-weapon-chaos-rhino",
+          name: "Combi-weapon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Combi-weapon",
+              range: "24\"",
+              a: "1",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Infantry 4+", "Devastating Wounds", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "havoc-launcher",
+          name: "Havoc launcher",
+          type: "ranged",
+          profiles: [{ name: "Havoc launcher", range: "48\"", a: "D6", skill: "3+", s: "5", ap: "0", d: "1", abilities: ["Blast"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "firing-deck",
+          name: "Firing Deck",
+          label: "Firing Deck 2",
+          kind: "core",
+          wargear: null,
+          phases: ["movement", "shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "self-repair-chaos-space-marines",
+          name: "Self Repair",
+          label: "Self Repair",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "At the start of your Command phase, this model regains up to 1 lost wound.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 12, excluded: ["Jump Pack"] },
+      rows: [
+        {
+          name: "Chaos Rhino",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-tracks-chaos-rhino": "Armoured tracks",
+        "combi-bolter": "Combi-bolter",
+        "combi-weapon-chaos-rhino": "Combi-weapon",
+        "havoc-launcher": "Havoc launcher"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Chaos Rhino",
+            label: "Chaos Rhino",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["armoured-tracks-chaos-rhino", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["combi-bolter", 1], ["combi-weapon-chaos-rhino", 1], ["havoc-launcher", 1]],
+                  [["combi-bolter", 1], ["combi-weapon-chaos-rhino", 1]],
+                  [["combi-bolter", 1], ["havoc-launcher", 1]],
+                  [["combi-bolter", 1]],
+                  [["combi-bolter", 2], ["havoc-launcher", 1]],
+                  [["combi-bolter", 2]],
+                  [["combi-weapon-chaos-rhino", 1], ["havoc-launcher", 1]],
+                  [["havoc-launcher", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["armoured-tracks-chaos-rhino", 1], ["combi-bolter", 1]],
+            bare: 0,
+            caps: [["armoured-tracks-chaos-rhino", 1], ["combi-bolter", 2], ["combi-weapon-chaos-rhino", 1], ["havoc-launcher", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [3]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "chaos-spawn",
+      name: "Chaos Spawn",
+      aliases: [],
+      bsdata: ["7263-70e5-b424-61eb", "d9b4-bbf-fdcf-19a6"],
+      itemRefs: { "9d48-eb4f-d62-209f": "hideous-mutations-chaos-spawn" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Beast", "Chaos", "Chaos Spawn"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Beast", "Chaos", "Chaos Spawn", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: false,
+      points: [[2, null, 60, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["feel-no-pain", "mind-breaking-mutations-chaos-space-marines", "dark-pacts-chaos-space-marines"],
+      profiles: [{ name: "Chaos Spawn", stats: { M: "8\"", T: "5", SV: "4+", W: "4", LD: "7+", OC: "0", INV: "-" }, notes: "" }],
+      base: "50mm",
+      weapons: [
+        {
+          id: "hideous-mutations-chaos-spawn",
+          name: "Hideous mutations",
+          type: "melee",
+          profiles: [{ name: "Hideous mutations", range: "Melee", a: "D6+2", skill: "4+", s: "5", ap: "-1", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 5+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "mind-breaking-mutations-chaos-space-marines",
+          name: "Mind-breaking Mutations (Aura)",
+          label: "Mind-breaking Mutations (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "While an enemy unit (excluding VEHICLE units) is within 3\" of this unit, subtract 1 from that unit's Objective Control characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Chaos Spawn",
+          min: 2,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "hideous-mutations-chaos-spawn": "Hideous mutations" },
+      loadout: {
+        rows: [
+          {
+            name: "Chaos Spawn",
+            label: "Chaos Spawn",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["hideous-mutations-chaos-spawn", 1]]] }],
+            alternate: [],
+            template: [["hideous-mutations-chaos-spawn", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 2,
+          splits: [{ rows: [2], loadout: { rows: [[{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]], unit: [] } }]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "chaos-terminator-squad",
+      name: "Chaos Terminator Squad",
+      aliases: [],
+      bsdata: ["203d-c50f-a438-4982"],
+      itemRefs: {
+        "ecd7-1e10-bc63-c4c6": "accursed-weapon",
+        "ee07-1b83-5f90-4002": "accursed-weapon",
+        "b95f-e352-4d05-937c": "combi-bolter",
+        "31fc-c03a-7a50-f8f2": "combi-weapon-chaos-terminator-squad",
+        "8284-661f-8e4c-9e65": "combi-weapon-chaos-terminator-squad",
+        "cc61-d9ed-f24-e511": "combi-weapon-chaos-terminator-squad",
+        "5e1d-a28b-dd42-9ff6": "heavy-flamer",
+        "6c85-e1c-a806-70c": "heavy-flamer",
+        "9d6f-4785-aaf0-5076": "paired-accursed-weapons-chaos-terminator-squad",
+        "8154-2146-1197-90be": "power-fist",
+        "cb16-d239-4f7a-91be": "power-fist",
+        "b246-7205-e04e-4386": "reaper-autocannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Chaos", "Terminator", "Chaos Terminator Squad"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Infantry", "Chaos", "Terminator", "Chaos Terminator Squad", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: false,
+      points: [[5, null, 185, 1, 2], [6, 10, 370, 1, 2], [5, null, 215, 3, null], [6, 10, 400, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["despoilers-chaos-space-marines", "deep-strike", "dark-pacts-chaos-space-marines"],
+      profiles: [{ name: "Chaos Terminator", stats: { M: "5\"", T: "6", SV: "2+", W: "3", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "accursed-weapon",
+          name: "Accursed weapon",
+          type: "melee",
+          profiles: [{ name: "Accursed weapon", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "chainfist",
+          name: "Chainfist",
+          type: "melee",
+          profiles: [{ name: "Chainfist", range: "Melee", a: "3", skill: "4+", s: "8", ap: "-2", d: "2", abilities: ["Anti-Vehicle 3+"] }]
+        },
+        {
+          id: "combi-bolter",
+          name: "Combi-bolter",
+          type: "ranged",
+          profiles: [{ name: "Combi-bolter", range: "24\"", a: "2", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Rapid Fire 2"] }]
+        },
+        {
+          id: "combi-weapon-chaos-terminator-squad",
+          name: "Combi-weapon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Combi-weapon",
+              range: "24\"",
+              a: "1",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Infantry 4+", "Devastating Wounds", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "heavy-flamer",
+          name: "Heavy flamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Heavy flamer",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "paired-accursed-weapons-chaos-terminator-squad",
+          name: "Paired accursed weapons",
+          type: "melee",
+          profiles: [
+            { name: "Paired accursed weapons", range: "Melee", a: "5", skill: "3+", s: "5", ap: "-2", d: "1", abilities: ["Twin-linked"] }
+          ]
+        },
+        {
+          id: "power-fist",
+          name: "Power fist",
+          type: "melee",
+          profiles: [{ name: "Power fist", range: "Melee", a: "3", skill: "3+", s: "8", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "reaper-autocannon",
+          name: "Reaper autocannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Reaper autocannon",
+              range: "36\"",
+              a: "4",
+              skill: "3+",
+              s: "7",
+              ap: "-1",
+              d: "1",
+              abilities: ["Devastating Wounds", "Sustained Hits 1"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "despoilers-chaos-space-marines",
+          name: "Despoilers",
+          label: "Despoilers",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "Each time this unit makes a Dark Pact, until the end of the phase, you can re-roll Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Terminator Champion",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Chaos Terminator",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "accursed-weapon": "Accursed weapon",
+        chainfist: "Chainfist",
+        "combi-bolter": "Combi-bolter",
+        "combi-weapon-chaos-terminator-squad": "Combi-weapon",
+        "heavy-flamer": "Heavy flamer",
+        "paired-accursed-weapons-chaos-terminator-squad": "Paired accursed weapons",
+        "power-fist": "Power fist",
+        "reaper-autocannon": "Reaper autocannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Terminator Champion",
+            label: "Terminator Champion",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["accursed-weapon", 1]], [["chainfist", 1]], [["power-fist", 1]]] },
+              { picks: 1, repeats: false, choices: [[["combi-bolter", 1]], [["combi-weapon-chaos-terminator-squad", 1]]] }
+            ],
+            alternate: [{ picks: 1, repeats: false, choices: [[["paired-accursed-weapons-chaos-terminator-squad", 1]]] }],
+            template: [["accursed-weapon", 1], ["combi-bolter", 1]],
+            bare: 0,
+            caps: [
+              ["accursed-weapon", 1],
+              ["chainfist", 1],
+              ["combi-bolter", 1],
+              ["combi-weapon-chaos-terminator-squad", 1],
+              ["paired-accursed-weapons-chaos-terminator-squad", 1],
+              ["power-fist", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Chaos Terminator",
+            label: "Chaos Terminator",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["accursed-weapon", 1]], [["chainfist", 1]], [["power-fist", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["combi-bolter", 1]],
+                  [["combi-weapon-chaos-terminator-squad", 1]],
+                  [["heavy-flamer", 1]],
+                  [["reaper-autocannon", 1]]
+                ]
+              }
+            ],
+            alternate: [{ picks: 1, repeats: false, choices: [[["paired-accursed-weapons-chaos-terminator-squad", 1]]] }],
+            template: [["accursed-weapon", 1], ["combi-bolter", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: null, points: [[0, 1, null], [10, 2, null]], choices: [[["chainfist", 1]]] },
+          { row: null, points: [[0, 1, null], [10, 2, null]], choices: [[["paired-accursed-weapons-chaos-terminator-squad", 1]]] },
+          { row: null, points: [[0, 3, null], [10, 6, null]], choices: [[["power-fist", 1]]] },
+          { row: "Chaos Terminator", points: [[0, 1, null], [10, 2, null]], choices: [[["heavy-flamer", 1]], [["reaper-autocannon", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "chaos-vindicator",
+      name: "Chaos Vindicator",
+      aliases: [],
+      bsdata: ["e687-6d7a-bb28-dcaa"],
+      itemRefs: {
+        "aaaa-9466-3887-3cdd": "armoured-tracks-chaos-vindicator",
+        "b95f-e352-4d05-937c": "combi-bolter",
+        "31fc-c03a-7a50-f8f2": "combi-weapon-chaos-vindicator",
+        "8284-661f-8e4c-9e65": "combi-weapon-chaos-vindicator",
+        "cc61-d9ed-f24-e511": "combi-weapon-chaos-vindicator",
+        "7f72-9cd7-e0a6-39fa": "demolisher-cannon",
+        "4bfd-ad0f-5e78-ccf9": "havoc-launcher"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Smoke", "Chaos", "Vindicator", "Frame", "Chaos Vindicator"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Vehicle", "Smoke", "Chaos", "Vindicator", "Frame", "Chaos Vindicator", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: false,
+      points: [[1, null, 180, 1, 2], [1, null, 190, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["deadly-demise", "siege-shield-chaos-space-marines", "damaged", "dark-pacts-chaos-space-marines"],
+      profiles: [{ name: "Chaos Vindicator", stats: { M: "9\"", T: "11", SV: "2+", W: "11", LD: "6+", OC: "3", INV: "-" }, notes: "" }],
+      base: "Hull",
+      weapons: [
+        {
+          id: "armoured-tracks-chaos-vindicator",
+          name: "Armoured tracks",
+          type: "melee",
+          profiles: [{ name: "Armoured tracks", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "combi-bolter",
+          name: "Combi-bolter",
+          type: "ranged",
+          profiles: [{ name: "Combi-bolter", range: "24\"", a: "2", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Rapid Fire 2"] }]
+        },
+        {
+          id: "combi-weapon-chaos-vindicator",
+          name: "Combi-weapon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Combi-weapon",
+              range: "24\"",
+              a: "1",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Infantry 4+", "Devastating Wounds", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "demolisher-cannon",
+          name: "Demolisher cannon",
+          type: "ranged",
+          profiles: [{ name: "Demolisher cannon", range: "24\"", a: "D6+3", skill: "3+", s: "14", ap: "-3", d: "D6", abilities: ["Blast"] }]
+        },
+        {
+          id: "havoc-launcher",
+          name: "Havoc launcher",
+          type: "ranged",
+          profiles: [{ name: "Havoc launcher", range: "48\"", a: "D6", skill: "3+", s: "5", ap: "0", d: "1", abilities: ["Blast"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "siege-shield-chaos-space-marines",
+          name: "Siege Shield",
+          label: "Siege Shield",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While making ranged attacks, while making attacks made with demolisher cannon, while the target is within Engagement Range of this model and a friendly unit other than this unit is not within Engagement Range of the target unit, units can target this model with ranged weapons.\nWhile making ranged attacks, this model ignores any negative modifiers to its Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Chaos Vindicator",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-tracks-chaos-vindicator": "Armoured tracks",
+        "combi-bolter": "Combi-bolter",
+        "combi-weapon-chaos-vindicator": "Combi-weapon",
+        "demolisher-cannon": "Demolisher cannon",
+        "havoc-launcher": "Havoc launcher"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Chaos Vindicator",
+            label: "Chaos Vindicator",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["combi-bolter", 1]], [["combi-weapon-chaos-vindicator", 1]]] },
+              { picks: 1, repeats: false, choices: [[], [["havoc-launcher", 1]]] },
+              { picks: 1, repeats: false, choices: [[["armoured-tracks-chaos-vindicator", 1], ["demolisher-cannon", 1]]] }
+            ],
+            alternate: [],
+            template: [["armoured-tracks-chaos-vindicator", 1], ["demolisher-cannon", 1]],
+            bare: 0,
+            caps: [
+              ["armoured-tracks-chaos-vindicator", 1],
+              ["combi-bolter", 1],
+              ["combi-weapon-chaos-vindicator", 1],
+              ["demolisher-cannon", 1],
+              ["havoc-launcher", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "chosen",
+      name: "Chosen",
+      aliases: [],
+      bsdata: ["4e85-615b-5d49-dfa4"],
+      itemRefs: {
+        "ecd7-1e10-bc63-c4c6": "accursed-weapon",
+        "ee07-1b83-5f90-4002": "accursed-weapon",
+        "31fc-c03a-7a50-f8f2": "combi-weapon-chosen",
+        "8284-661f-8e4c-9e65": "combi-weapon-chosen",
+        "cc61-d9ed-f24-e511": "combi-weapon-chosen",
+        "9d6f-4785-aaf0-5076": "paired-accursed-weapons-chosen",
+        "b48d-da72-19df-6e7b": "power-fist-chosen"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Grenades", "Chaos", "Chosen"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Infantry", "Grenades", "Chaos", "Chosen", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: false,
+      points: [[5, null, 140, 1, 2], [6, 10, 280, 1, 2], [5, null, 150, 3, null], [6, 10, 290, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["chosen-marauders-chaos-space-marines", "chaos-icon-chaos-space-marines", "dark-pacts-chaos-space-marines"],
+      profiles: [{ name: "Chosen", stats: { M: "6\"", T: "5", SV: "3+", W: "3", LD: "6+", OC: "1", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "accursed-weapon",
+          name: "Accursed weapon",
+          type: "melee",
+          profiles: [{ name: "Accursed weapon", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "bolt-pistol-chosen",
+          name: "Bolt pistol",
+          type: "ranged",
+          profiles: [{ name: "Bolt pistol", range: "12\"", a: "1", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "boltgun-chosen",
+          name: "Boltgun",
+          type: "ranged",
+          profiles: [{ name: "Boltgun", range: "24\"", a: "2", skill: "3+", s: "5", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "combi-weapon-chosen",
+          name: "Combi-weapon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Combi-weapon",
+              range: "24\"",
+              a: "1",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Infantry 4+", "Devastating Wounds", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "paired-accursed-weapons-chosen",
+          name: "Paired accursed weapons",
+          type: "melee",
+          profiles: [
+            { name: "Paired accursed weapons", range: "Melee", a: "5", skill: "3+", s: "5", ap: "-2", d: "1", abilities: ["Twin-linked"] }
+          ]
+        },
+        {
+          id: "plasma-pistol",
+          name: "Plasma pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "12\"", a: "1", skill: "3+", s: "7", ap: "-2", d: "1", abilities: ["Pistol"] },
+            { name: "Supercharge", range: "12\"", a: "1", skill: "3+", s: "8", ap: "-3", d: "2", abilities: ["Hazardous", "Pistol"] }
+          ]
+        },
+        {
+          id: "power-fist-chosen",
+          name: "Power fist",
+          type: "melee",
+          profiles: [{ name: "Power fist", range: "Melee", a: "4", skill: "3+", s: "8", ap: "-2", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "chosen-marauders-chaos-space-marines",
+          name: "Chosen Marauders",
+          label: "Chosen Marauders",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "shooting", "charge"],
+          text: "Ranged weapons equipped by models in this unit gain [ASSAULT].\nThis unit is eligible to declare a charge in a turn in which it Advanced.\nThis unit is eligible to shoot in a turn in which it Fell Back.\nThis unit is eligible to declare a charge in a turn in which it Fell Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "chaos-icon-chaos-space-marines",
+          name: "Chaos Icon",
+          label: "Chaos Icon",
+          kind: "unit",
+          wargear: "chaos-icon",
+          phases: ["shooting", "fight"],
+          text: "Each time this unit makes a Dark Pact, you can use this ability, until the end of the phase, you can re-roll a failed Battle-shock roll.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Chosen Champion",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Chosen",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "accursed-weapon": "Accursed weapon",
+        "bolt-pistol-chosen": "Bolt pistol",
+        "boltgun-chosen": "Boltgun",
+        "combi-weapon-chosen": "Combi-weapon",
+        "paired-accursed-weapons-chosen": "Paired accursed weapons",
+        "plasma-pistol": "Plasma pistol",
+        "power-fist-chosen": "Power fist",
+        "chaos-icon": "Chaos icon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Chosen Champion",
+            label: "Chosen Champion",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["chaos-icon", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["accursed-weapon", 1], ["bolt-pistol-chosen", 1], ["boltgun-chosen", 1]],
+                  [["accursed-weapon", 1], ["bolt-pistol-chosen", 1], ["combi-weapon-chosen", 1]],
+                  [["accursed-weapon", 1], ["boltgun-chosen", 1], ["plasma-pistol", 1]],
+                  [["accursed-weapon", 1], ["combi-weapon-chosen", 1], ["plasma-pistol", 1]],
+                  [["bolt-pistol-chosen", 1], ["boltgun-chosen", 1], ["power-fist-chosen", 1]],
+                  [["bolt-pistol-chosen", 1], ["paired-accursed-weapons-chosen", 1]],
+                  [["boltgun-chosen", 1], ["plasma-pistol", 1], ["power-fist-chosen", 1]],
+                  [["paired-accursed-weapons-chosen", 1], ["plasma-pistol", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["accursed-weapon", 1], ["bolt-pistol-chosen", 1], ["boltgun-chosen", 1]],
+            bare: 0,
+            caps: [
+              ["accursed-weapon", 1],
+              ["bolt-pistol-chosen", 1],
+              ["boltgun-chosen", 1],
+              ["chaos-icon", 1],
+              ["combi-weapon-chosen", 1],
+              ["paired-accursed-weapons-chosen", 1],
+              ["plasma-pistol", 1],
+              ["power-fist-chosen", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Chosen",
+            label: "Chosen",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["chaos-icon", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["accursed-weapon", 1], ["bolt-pistol-chosen", 1], ["boltgun-chosen", 1]],
+                  [["accursed-weapon", 1], ["bolt-pistol-chosen", 1], ["combi-weapon-chosen", 1]],
+                  [["accursed-weapon", 1], ["boltgun-chosen", 1], ["plasma-pistol", 1]],
+                  [["accursed-weapon", 1], ["combi-weapon-chosen", 1], ["plasma-pistol", 1]],
+                  [["bolt-pistol-chosen", 1], ["boltgun-chosen", 1], ["power-fist-chosen", 1]],
+                  [["bolt-pistol-chosen", 1], ["paired-accursed-weapons-chosen", 1]],
+                  [["boltgun-chosen", 1], ["plasma-pistol", 1], ["power-fist-chosen", 1]],
+                  [["paired-accursed-weapons-chosen", 1], ["plasma-pistol", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["accursed-weapon", 1], ["bolt-pistol-chosen", 1], ["boltgun-chosen", 1]],
+            bare: 0,
+            caps: [["chaos-icon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: null, points: [[0, 1, null], [10, 2, null]], choices: [[["paired-accursed-weapons-chosen", 1]]] },
+          { row: null, points: [[0, 1, null], [10, 2, null]], choices: [[["power-fist-chosen", 1]]] },
+          { row: null, points: [[0, 1, null]], choices: [[["chaos-icon", 1]]] },
+          { row: null, points: [[5, 2, null], [10, 4, null]], choices: [[["combi-weapon-chosen", 1]]] },
+          { row: null, points: [[5, 2, null], [10, 4, null]], choices: [[["plasma-pistol", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "cultist-firebrand",
+      name: "Cultist Firebrand",
+      aliases: [],
+      bsdata: ["cb66-af7-2cca-1c85"],
+      itemRefs: { "9493-89c6-b94a-e43e": "balefire-pike", "bfc4-7ad5-5a59-105": "close-combat-weapon-cultist-firebrand" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Grenades", "Chaos", "Damned", "Cultist Firebrand"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Infantry", "Character", "Grenades", "Chaos", "Damned", "Cultist Firebrand", "Heretic Astartes"],
+      detachmentKeywords: [["Shadow Legion", "shadow-legion"]],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: true,
+      points: [[1, null, 45, 1, 2], [1, null, 50, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["cursed-flames-chaos-space-marines", "fiery-faith-chaos-space-marines", "leader", "dark-pacts-chaos-space-marines"],
+      profiles: [{ name: "Cultist Firebrand", stats: { M: "6\"", T: "4", SV: "4+", W: "4", LD: "6+", OC: "1", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "balefire-pike",
+          name: "Balefire pike",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Balefire pike",
+              range: "12\"",
+              a: "D6+3",
+              skill: "N/A",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "close-combat-weapon-cultist-firebrand",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "4", skill: "4+", s: "4", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "cursed-flames-chaos-space-marines",
+          name: "Cursed Flames",
+          label: "Cursed Flames",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "After this unit resolves its attacks, during your Shooting phase:\n  - Select one enemy INFANTRY unit that was hit by an attack made by the triggering unit during that shooting sequence. That unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "fiery-faith-chaos-space-marines",
+          name: "Fiery Faith",
+          label: "Fiery Faith",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "While this model is leading a unit, you can re-roll the Leadership roll.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Cultist Firebrand",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "balefire-pike": "Balefire pike", "close-combat-weapon-cultist-firebrand": "Close combat weapon" },
+      loadout: {
+        rows: [
+          {
+            name: "Cultist Firebrand",
+            label: "Cultist Firebrand",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["balefire-pike", 1], ["close-combat-weapon-cultist-firebrand", 1]]] }],
+            alternate: [],
+            template: [["balefire-pike", 1], ["close-combat-weapon-cultist-firebrand", 1]],
+            bare: 0,
+            caps: [["balefire-pike", 1], ["close-combat-weapon-cultist-firebrand", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: [],
+        groups: [
+          {
+            role: "leader",
+            ids: ["accursed-cultists", "cultist-mob"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Chaos Undivided"
+          },
+          {
+            role: "leader",
+            ids: ["accursed-cultists", "cultist-mob"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Nurgle"
+          },
+          {
+            role: "leader",
+            ids: ["accursed-cultists", "cultist-mob"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Khorne"
+          },
+          {
+            role: "leader",
+            ids: ["accursed-cultists", "cultist-mob"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Tzeentch"
+          },
+          {
+            role: "leader",
+            ids: ["accursed-cultists", "cultist-mob"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Slaanesh"
+          },
+          {
+            role: "leader",
+            ids: ["accursed-cultists", "cultist-mob"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: null,
+            excludedDetachment: "pactbound-zealots",
+            sharedKeyword: null
+          }
+        ]
+      }
+    },
+    {
+      id: "cultist-mob",
+      name: "Cultist Mob",
+      aliases: [],
+      bsdata: ["1267-78f1-7774-859"],
+      itemRefs: {
+        "4128-d8b4-4f3b-ae20": "autopistol",
+        "5103-4dd1-a06a-fff": "autopistol",
+        "5c28-6755-4396-1124": "autopistol",
+        "7947-709d-87d2-28ac": "autopistol",
+        "b57d-c0ee-ea4f-bbb8": "autopistol",
+        "c42f-7ec3-2301-d273": "autopistol",
+        "ec60-b06e-6ba8-8c83": "autopistol",
+        "3add-49b6-5cd3-586f": "bolt-pistol-cultist-mob"
+      },
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Battleline", "Grenades", "Chaos", "Damned", "Cultist Mob"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Infantry", "Battleline", "Grenades", "Chaos", "Damned", "Cultist Mob", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: false,
+      points: [[10, null, 50, null, null], [11, 20, 90, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["for-the-dark-gods-chaos-space-marines", "dark-pacts-chaos-space-marines"],
+      profiles: [{ name: "Chaos Cultist", stats: { M: "6\"", T: "3", SV: "6+", W: "1", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "25mm",
+      weapons: [
+        {
+          id: "autopistol",
+          name: "Autopistol",
+          type: "ranged",
+          profiles: [{ name: "Autopistol", range: "12\"", a: "1", skill: "4+", s: "3", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "bolt-pistol-cultist-mob",
+          name: "Bolt pistol",
+          type: "ranged",
+          profiles: [{ name: "Bolt pistol", range: "12\"", a: "1", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "brutal-assault-weapon",
+          name: "Brutal assault weapon",
+          type: "melee",
+          profiles: [{ name: "Brutal assault weapon", range: "Melee", a: "2", skill: "4+", s: "3", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "for-the-dark-gods-chaos-space-marines",
+          name: "For the Dark Gods",
+          label: "For the Dark Gods",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "At the end of your Command phase, while this unit is within range of an objective marker you control, objective markers this unit controls remain under your control until your opponent's Level of Control over them is greater than yours at the end of a phase.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Cultist Champion",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Chaos Cultist",
+          min: 9,
+          max: 19,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { autopistol: "Autopistol", "bolt-pistol-cultist-mob": "Bolt pistol", "brutal-assault-weapon": "Brutal assault weapon" },
+      loadout: {
+        rows: [
+          {
+            name: "Cultist Champion",
+            label: "Cultist Champion",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["autopistol", 1], ["brutal-assault-weapon", 1]], [["bolt-pistol-cultist-mob", 1], ["brutal-assault-weapon", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["autopistol", 1], ["brutal-assault-weapon", 1]],
+            bare: 0,
+            caps: [["autopistol", 1], ["bolt-pistol-cultist-mob", 1], ["brutal-assault-weapon", 1]],
+            individual: false
+          },
+          {
+            name: "Chaos Cultist",
+            label: "Chaos Cultist",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["autopistol", 1], ["brutal-assault-weapon", 1]]] }],
+            alternate: [],
+            template: [["autopistol", 1], ["brutal-assault-weapon", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 11,
+          splits: [
+            {
+              rows: [1, 10],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 12,
+          splits: [
+            {
+              rows: [1, 11],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 13,
+          splits: [
+            {
+              rows: [1, 12],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 14,
+          splits: [
+            {
+              rows: [1, 13],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 15,
+          splits: [
+            {
+              rows: [1, 14],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 16,
+          splits: [
+            {
+              rows: [1, 15],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 17,
+          splits: [
+            {
+              rows: [1, 16],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 18,
+          splits: [
+            {
+              rows: [1, 17],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 19,
+          splits: [
+            {
+              rows: [1, 18],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 20,
+          splits: [
+            {
+              rows: [1, 19],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "cypher",
+      name: "Cypher",
+      aliases: [],
+      bsdata: ["f399-fe33-375b-d1a2"],
+      itemRefs: { "658d-a5b2-d8ba-dc5a": "cyphers-bolt-pistol", "c112-8a0b-6722-2014": "cyphers-plasma-pistol" },
+      role: "epic-hero",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Chaos", "Fallen", "Cypher"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Infantry", "Character", "Epic Hero", "Chaos", "Fallen", "Cypher", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 95, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "agent-of-discord-chaos-space-marines",
+        "guns-blazing-chaos-space-marines",
+        "lone-operative",
+        "dark-pacts-chaos-space-marines"
+      ],
+      profiles: [{ name: "Cypher", stats: { M: "6\"", T: "5", SV: "3+", W: "5", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "cyphers-bolt-pistol",
+          name: "Cypher\u2019s bolt pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Ranged",
+              range: "12\"",
+              a: "6",
+              skill: "2+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Assault", "Pistol", "Sustained Hits 1"]
+            },
+            { name: "Melee", range: "Melee", a: "6", skill: "2+", s: "5", ap: "-1", d: "1", abilities: ["Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "cyphers-plasma-pistol",
+          name: "Cypher\u2019s plasma pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Ranged",
+              range: "12\"",
+              a: "3",
+              skill: "2+",
+              s: "8",
+              ap: "-3",
+              d: "2",
+              abilities: ["Assault", "Pistol", "Sustained Hits 1"]
+            },
+            { name: "Melee", range: "Melee", a: "3", skill: "2+", s: "8", ap: "-3", d: "2", abilities: ["Extra Attacks"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "agent-of-discord-chaos-space-marines",
+          name: "Agent of Discord (Aura)",
+          label: "Agent of Discord (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "When an enemy unit within 12\" of this model is targeted with a Stratagem, you can use this ability, once per turn per model, increase the CP cost of that use of the Stratagem by 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "guns-blazing-chaos-space-marines",
+          name: "Guns Blazing",
+          label: "Guns Blazing",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "After an enemy unit shoots, once per turn per unit, during your opponent's Shooting phase, if the triggering unit has selected a friendly HERETIC ASTARTES unit within 3\" of this model as a target of its ranged attacks, until the end of the phase:\n  - If this unit is eligible to shoot, this model is eligible to shoot as if it were your Shooting phase.\n  - If this unit is eligible to shoot, this model must target the triggering unit with ranged attacks.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "lone-operative",
+          name: "Lone Operative",
+          label: "Lone Operative",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Cypher",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "cyphers-bolt-pistol": "Cypher\u2019s bolt pistol", "cyphers-plasma-pistol": "Cypher\u2019s plasma pistol" },
+      loadout: {
+        rows: [
+          {
+            name: "Cypher",
+            label: "Cypher",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["cyphers-bolt-pistol", 1], ["cyphers-plasma-pistol", 1]]] }],
+            alternate: [],
+            template: [["cyphers-bolt-pistol", 1], ["cyphers-plasma-pistol", 1]],
+            bare: 0,
+            caps: [["cyphers-bolt-pistol", 1], ["cyphers-plasma-pistol", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "dark-apostle",
+      name: "Dark Apostle",
+      aliases: [],
+      bsdata: ["43e-3bc2-f47f-f614", "d2b8-454a-d061-b592"],
+      itemRefs: { "952c-7df4-87e1-6303": "accursed-crozius", "38c3-d575-5d7b-6ba9": "close-combat-weapon-dark-apostle" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Grenades", "Chaos", "Character", "Dark Apostle"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Infantry", "Grenades", "Chaos", "Character", "Dark Apostle", "Heretic Astartes"],
+      detachmentKeywords: [["Shadow Legion", "shadow-legion"]],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: true,
+      points: [[3, null, 70, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "dark-zealotry-chaos-space-marines",
+        "demagogue-chaos-space-marines",
+        "leader",
+        "malign-sacrifice-chaos-space-marines",
+        "dark-pacts-chaos-space-marines"
+      ],
+      profiles: [
+        { name: "Dark Apostle", stats: { M: "6\"", T: "5", SV: "3+", W: "4", LD: "5+", OC: "1", INV: "4+" }, notes: "" },
+        { name: "Dark Disciple", stats: { M: "6\"", T: "5", SV: "6+", W: "1", LD: "7+", OC: "1", INV: "4+" }, notes: "" }
+      ],
+      base: "25mm",
+      weapons: [
+        {
+          id: "accursed-crozius",
+          name: "Accursed crozius",
+          type: "melee",
+          profiles: [{ name: "Accursed crozius", range: "Melee", a: "5", skill: "2+", s: "6", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "bolt-pistol-dark-apostle",
+          name: "Bolt pistol",
+          type: "ranged",
+          profiles: [{ name: "Bolt pistol", range: "12\"", a: "1", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "close-combat-weapon-dark-apostle",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "1", skill: "4+", s: "3", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "dark-zealotry-chaos-space-marines",
+          name: "Dark Zealotry",
+          label: "Dark Zealotry",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "While this model is leading a unit, if this unit contains one or more DARK APOSTLE models, while making melee attacks, add 1 to this unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "demagogue-chaos-space-marines",
+          name: "Demagogue",
+          label: "Demagogue",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "At the start of each phase, you can use this ability, once per battle per unit, select one friendly HERETIC ASTARTES unit that is Battle-shocked and within 12\" of this model. That unit is no longer Battle-shocked.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "malign-sacrifice-chaos-space-marines",
+          name: "Malign Sacrifice",
+          label: "Malign Sacrifice",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "At the start of the Fight phase, you can use this ability, if this unit contains one or more DARK DISCIPLE models:\n  - Select one enemy unit that is within Engagement Range of this unit:\n    - Roll one D6:\n      - On 1: Nothing happens.\n      - On 2-5: That unit suffers 1 mortal wound.\n      - On 6: That unit suffers D3 mortal wounds.\n    - Destroy 1 of the DARK DISCIPLE models in this unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Dark Apostle",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Dark Disciple",
+          min: 2,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "accursed-crozius": "Accursed crozius",
+        "bolt-pistol-dark-apostle": "Bolt pistol",
+        "close-combat-weapon-dark-apostle": "Close combat weapon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Dark Apostle",
+            label: "Dark Apostle",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["accursed-crozius", 1], ["bolt-pistol-dark-apostle", 1]]] }],
+            alternate: [],
+            template: [["accursed-crozius", 1], ["bolt-pistol-dark-apostle", 1]],
+            bare: 0,
+            caps: [["accursed-crozius", 1], ["bolt-pistol-dark-apostle", 1]],
+            individual: false
+          },
+          {
+            name: "Dark Disciple",
+            label: "Dark Disciple",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["close-combat-weapon-dark-apostle", 1]]] }],
+            alternate: [],
+            template: [["close-combat-weapon-dark-apostle", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [1, 2],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[0]] }], [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: {
+        ids: [],
+        groups: [
+          {
+            role: "leader",
+            ids: ["accursed-cultists", "chosen", "cultist-mob", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: null,
+            excludedDetachment: "pactbound-zealots",
+            sharedKeyword: null
+          },
+          {
+            role: "leader",
+            ids: ["accursed-cultists", "chosen", "cultist-mob", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Chaos Undivided"
+          },
+          {
+            role: "leader",
+            ids: ["accursed-cultists", "chosen", "cultist-mob", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Nurgle"
+          },
+          {
+            role: "leader",
+            ids: ["accursed-cultists", "chosen", "cultist-mob", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Khorne"
+          },
+          {
+            role: "leader",
+            ids: ["accursed-cultists", "chosen", "cultist-mob", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Tzeentch"
+          },
+          {
+            role: "leader",
+            ids: ["accursed-cultists", "chosen", "cultist-mob", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Slaanesh"
+          }
+        ]
+      }
+    },
+    {
+      id: "dark-commune",
+      name: "Dark Commune",
+      aliases: [],
+      bsdata: ["1780-25b8-ce0b-898d"],
+      itemRefs: {
+        "4128-d8b4-4f3b-ae20": "autopistol",
+        "5103-4dd1-a06a-fff": "autopistol",
+        "5c28-6755-4396-1124": "autopistol",
+        "7947-709d-87d2-28ac": "autopistol",
+        "b57d-c0ee-ea4f-bbb8": "autopistol",
+        "c42f-7ec3-2301-d273": "autopistol",
+        "ec60-b06e-6ba8-8c83": "autopistol",
+        "9a1d-4814-24fc-7fc7": "close-combat-weapon-dark-commune",
+        "f782-e44c-293-7c2c": "close-combat-weapon-dark-commune",
+        "2feb-4328-b1c4-af3d": "commune-blade",
+        "3fe6-3232-9e06-6b0e": "commune-stave",
+        "e9d5-22a1-4f42-a51": "warp-curse"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Grenades", "Chaos", "Damned", "Dark Commune", "Character", "Cult Demagogue", "Psyker"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Infantry", "Grenades", "Chaos", "Damned", "Dark Commune", "Character", "Cult Demagogue", "Psyker", "Heretic Astartes"],
+      detachmentKeywords: [["Shadow Legion", "shadow-legion"]],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: true,
+      points: [[5, null, 90, 1, 2], [5, null, 100, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "chaos-icon-chaos-space-marines",
+        "dark-ritual-chaos-space-marines",
+        "faithful-flock-chaos-space-marines",
+        "leader",
+        "dark-pacts-chaos-space-marines"
+      ],
+      profiles: [
+        { name: "Cult Demagogue", stats: { M: "6\"", T: "3", SV: "6+", W: "4", LD: "6+", OC: "1", INV: "-" }, notes: "" },
+        { name: "Blessed Blade", stats: { M: "6\"", T: "3", SV: "6+", W: "1", LD: "7+", OC: "1", INV: "-" }, notes: "" }
+      ],
+      base: "32mm",
+      weapons: [
+        {
+          id: "autopistol",
+          name: "Autopistol",
+          type: "ranged",
+          profiles: [{ name: "Autopistol", range: "12\"", a: "1", skill: "4+", s: "3", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "close-combat-weapon-dark-commune",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "1", skill: "4+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "commune-blade",
+          name: "Commune blade",
+          type: "melee",
+          profiles: [{ name: "Commune blade", range: "Melee", a: "2", skill: "4+", s: "4", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "commune-stave",
+          name: "Commune stave",
+          type: "melee",
+          profiles: [
+            { name: "Commune stave", range: "Melee", a: "2", skill: "4+", s: "3", ap: "0", d: "D3", abilities: ["Devastating Wounds"] }
+          ]
+        },
+        {
+          id: "warp-curse",
+          name: "Warp Curse",
+          type: "ranged",
+          profiles: [
+            { name: "Witchfire", range: "18\"", a: "3", skill: "3+", s: "4", ap: "-1", d: "2", abilities: ["Psychic"] },
+            {
+              name: "Focused witchfire",
+              range: "18\"",
+              a: "3",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "2",
+              abilities: ["Hazardous", "Psychic", "Sustained Hits 2"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "chaos-icon-chaos-space-marines",
+          name: "Chaos Icon",
+          label: "Chaos Icon",
+          kind: "unit",
+          wargear: "chaos-icon",
+          phases: ["shooting", "fight"],
+          text: "Each time this unit makes a Dark Pact, you can use this ability, until the end of the phase, you can re-roll a failed Battle-shock roll.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "dark-ritual-chaos-space-marines",
+          name: "Dark Ritual",
+          label: "Dark Ritual",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "Once per battle per unit, during your Command phase, if this unit contains one or more CULT DEMAGOGUE models, until the end of the turn, you can use this ability:\n  - This unit is eligible to declare a charge even if it Advanced this turn.\n  - Add 1 to this unit's Hit rolls.\n  - Add 1 to this unit's Wound rolls.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "faithful-flock-chaos-space-marines",
+          name: "Faithful Flock",
+          label: "Faithful Flock",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is leading a unit, if this unit contains one or more CULT DEMAGOGUE models, this unit has a 5+ invulnerable save.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Cult Demagogue",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Mindwitch",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Iconarch",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Blessed Blade",
+          min: 2,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        autopistol: "Autopistol",
+        "close-combat-weapon-dark-commune": "Close combat weapon",
+        "commune-blade": "Commune blade",
+        "commune-stave": "Commune stave",
+        "warp-curse": "Warp Curse",
+        "chaos-icon": "Chaos icon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Cult Demagogue",
+            label: "Cult Demagogue",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["autopistol", 1], ["commune-stave", 1]]] }],
+            alternate: [],
+            template: [["autopistol", 1], ["commune-stave", 1]],
+            bare: 0,
+            caps: [["autopistol", 1], ["commune-stave", 1]],
+            individual: false
+          },
+          {
+            name: "Mindwitch",
+            label: "Mindwitch",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["close-combat-weapon-dark-commune", 1], ["warp-curse", 1]]] }],
+            alternate: [],
+            template: [["close-combat-weapon-dark-commune", 1], ["warp-curse", 1]],
+            bare: 0,
+            caps: [["close-combat-weapon-dark-commune", 1], ["warp-curse", 1]],
+            individual: false
+          },
+          {
+            name: "Iconarch",
+            label: "Iconarch",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["autopistol", 1], ["chaos-icon", 1], ["close-combat-weapon-dark-commune", 1]]] }
+            ],
+            alternate: [],
+            template: [["autopistol", 1], ["chaos-icon", 1], ["close-combat-weapon-dark-commune", 1]],
+            bare: 0,
+            caps: [["autopistol", 1], ["chaos-icon", 1], ["close-combat-weapon-dark-commune", 1]],
+            individual: false
+          },
+          {
+            name: "Blessed Blade",
+            label: "Blessed Blade",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["commune-blade", 1]]] }],
+            alternate: [],
+            template: [["commune-blade", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 1, 1, 2],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: {
+        ids: [],
+        groups: [
+          {
+            role: "leader",
+            ids: ["accursed-cultists", "cultist-mob"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: null,
+            excludedDetachment: "pactbound-zealots",
+            sharedKeyword: null
+          },
+          {
+            role: "leader",
+            ids: ["accursed-cultists", "cultist-mob"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Chaos Undivided"
+          },
+          {
+            role: "leader",
+            ids: ["accursed-cultists", "cultist-mob"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Nurgle"
+          },
+          {
+            role: "leader",
+            ids: ["accursed-cultists", "cultist-mob"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Khorne"
+          },
+          {
+            role: "leader",
+            ids: ["accursed-cultists", "cultist-mob"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Tzeentch"
+          },
+          {
+            role: "leader",
+            ids: ["accursed-cultists", "cultist-mob"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Slaanesh"
+          }
+        ]
+      }
+    },
+    {
+      id: "defiler",
+      name: "Defiler",
+      aliases: [],
+      bsdata: ["29f9-fc47-787e-d9d3"],
+      itemRefs: {
+        "8e96-e07-fc46-2e71": "excruciator-cannon",
+        "e6d2-afb0-55ba-84d7": "excruciator-cannon",
+        "db71-036c-d005-6634": "heavy-missile-launcher",
+        "de9a-ea6d-9d30-a60f": "heavy-baleflamer",
+        "120a-e254-8840-b075": "heavy-reaper-autocannon",
+        "2fb7-ce9a-84c8-d398": "hades-lascannon",
+        "ed7d-a957-2d33-1d2d": "electroscourge",
+        "6b1a-2c96-ea28-db94": "ectoplasma-destructor"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Chaos", "Daemon", "Defiler"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Vehicle", "Walker", "Chaos", "Daemon", "Defiler", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: false,
+      points: [[1, null, 300, 1, 1], [1, null, 350, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [["hades-lascannon", 15], ["heavy-reaper-autocannon", 15]],
+      abilityIds: [
+        "daemonforge-chaos-space-marines",
+        "deadly-demise",
+        "scuttling-walker-chaos-space-marines",
+        "damaged",
+        "dark-pacts-chaos-space-marines"
+      ],
+      profiles: [{ name: "Defiler", stats: { M: "12\"", T: "11", SV: "3+", W: "18", LD: "6+", OC: "5", INV: "5+" }, notes: "" }],
+      base: "160mm",
+      weapons: [
+        {
+          id: "defiler-claws",
+          name: "Defiler claws",
+          type: "melee",
+          profiles: [{ name: "Defiler claws", range: "Melee", a: "5", skill: "3+", s: "16", ap: "-3", d: "D6+1", abilities: [] }]
+        },
+        {
+          id: "defiler-cannon",
+          name: "Defiler cannon",
+          type: "ranged",
+          profiles: [{ name: "Defiler cannon", range: "48\"", a: "D6+3", skill: "3+", s: "10", ap: "-1", d: "3", abilities: ["Blast"] }]
+        },
+        {
+          id: "excruciator-cannon",
+          name: "Excruciator cannon",
+          type: "ranged",
+          profiles: [{ name: "Excruciator cannon", range: "36\"", a: "6", skill: "3+", s: "6", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "heavy-missile-launcher",
+          name: "Heavy missile launcher",
+          type: "ranged",
+          profiles: [
+            { name: "krak", range: "48\"", a: "2", skill: "3+", s: "10", ap: "-2", d: "D6+1", abilities: [] },
+            { name: "frag", range: "48\"", a: "2D6", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Blast"] }
+          ]
+        },
+        {
+          id: "heavy-baleflamer",
+          name: "Heavy baleflamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Heavy baleflamer",
+              range: "12\"",
+              a: "D6+3",
+              skill: "N/A",
+              s: "7",
+              ap: "-2",
+              d: "2",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "heavy-reaper-autocannon",
+          name: "Heavy reaper autocannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Heavy reaper autocannon",
+              range: "48\"",
+              a: "4",
+              skill: "3+",
+              s: "9",
+              ap: "-1",
+              d: "3",
+              abilities: ["Sustained Hits 1", "Devastating Wounds"]
+            }
+          ]
+        },
+        {
+          id: "hades-lascannon",
+          name: "Hades lascannon",
+          type: "ranged",
+          profiles: [{ name: "Hades lascannon", range: "48\"", a: "2", skill: "3+", s: "12", ap: "-3", d: "D6+1", abilities: [] }]
+        },
+        {
+          id: "electroscourge",
+          name: "Electroscourge",
+          type: "melee",
+          profiles: [
+            {
+              name: "Electroscourge",
+              range: "Melee",
+              a: "5",
+              skill: "3+",
+              s: "12",
+              ap: "-2",
+              d: "2",
+              abilities: ["Sustained Hits 2", "Extra Attacks"]
+            }
+          ]
+        },
+        {
+          id: "ectoplasma-destructor",
+          name: "Ectoplasma destructor",
+          type: "ranged",
+          profiles: [
+            { name: "Ectoplasma destructor", range: "36\"", a: "D6", skill: "3+", s: "12", ap: "-3", d: "3", abilities: ["Blast"] }
+          ]
+        },
+        {
+          id: "magma-cutters-defiler",
+          name: "Magma cutters",
+          type: "ranged",
+          profiles: [{ name: "Magma cutters", range: "12\"", a: "2", skill: "3+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "daemonforge-chaos-space-marines",
+          name: "Daemonforge",
+          label: "Daemonforge",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "Each time this unit makes a Dark Pact, until the end of the phase, you can re-roll Wound rolls of 1 for attacks made by this model.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "scuttling-walker-chaos-space-marines",
+          name: "Scuttling Walker",
+          label: "Scuttling Walker",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "When this unit ends a Normal, Advance or Fall Back move:\n  - This unit can move over non-Titanic models as though they were not there.\n  - This unit can move over terrain features as though they were not there.\n  - The triggering unit is eligible to move even if it is within Engagement Range of enemy units.\n  - The triggering unit cannot end a move within Engagement Range of any enemy unit, during its Normal, Advance and Fall Back moves.\n  - This unit automatically passes Desperate Escape tests.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-6 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Defiler",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "defiler-claws": "Defiler claws",
+        "defiler-cannon": "Defiler cannon",
+        "excruciator-cannon": "Excruciator cannon",
+        "heavy-missile-launcher": "Heavy missile launcher",
+        "heavy-baleflamer": "Heavy baleflamer",
+        "heavy-reaper-autocannon": "Heavy reaper autocannon",
+        "hades-lascannon": "Hades lascannon",
+        electroscourge: "Electroscourge",
+        "ectoplasma-destructor": "Ectoplasma destructor",
+        "magma-cutters-defiler": "Magma cutters"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Defiler",
+            label: "Defiler",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["defiler-cannon", 1]], [["ectoplasma-destructor", 1]]] },
+              { picks: 1, repeats: false, choices: [[["defiler-claws", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["electroscourge", 1], ["hades-lascannon", 1]],
+                  [["electroscourge", 1], ["heavy-baleflamer", 1]],
+                  [["electroscourge", 1], ["heavy-missile-launcher", 1]],
+                  [["electroscourge", 1], ["heavy-reaper-autocannon", 1]],
+                  [["hades-lascannon", 1], ["heavy-baleflamer", 1]],
+                  [["hades-lascannon", 1], ["heavy-missile-launcher", 1]],
+                  [["hades-lascannon", 1], ["heavy-reaper-autocannon", 1]],
+                  [["hades-lascannon", 2]],
+                  [["heavy-baleflamer", 1], ["heavy-missile-launcher", 1]],
+                  [["heavy-baleflamer", 1], ["heavy-reaper-autocannon", 1]],
+                  [["heavy-missile-launcher", 1], ["heavy-reaper-autocannon", 1]],
+                  [["heavy-reaper-autocannon", 2]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["excruciator-cannon", 2]], [["magma-cutters-defiler", 2]]] }
+            ],
+            alternate: [],
+            template: [
+              ["defiler-cannon", 1],
+              ["defiler-claws", 1],
+              ["excruciator-cannon", 2],
+              ["heavy-baleflamer", 1],
+              ["heavy-missile-launcher", 1]
+            ],
+            bare: 0,
+            caps: [
+              ["defiler-cannon", 1],
+              ["defiler-claws", 1],
+              ["ectoplasma-destructor", 1],
+              ["electroscourge", 2],
+              ["hades-lascannon", 2],
+              ["heavy-baleflamer", 1],
+              ["heavy-missile-launcher", 1],
+              ["heavy-reaper-autocannon", 2]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [8], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "fabius-bile",
+      name: "Fabius Bile",
+      aliases: [],
+      bsdata: ["9ddb-d7c2-e120-9b1d", "cd9c-96e7-6dcb-bedf"],
+      itemRefs: {
+        "65bc-26a9-f871-275f": "rod-of-torment",
+        "fb3-52af-539d-8d31": "surgeon-acolytes-tools",
+        "2d9f-a6b2-3e22-6ccc": "xyclos-needler"
+      },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Chaos", "Chaos Undivided", "Character", "Epic Hero", "Fabius Bile"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Infantry", "Chaos", "Chaos Undivided", "Character", "Epic Hero", "Fabius Bile", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[2, null, 110, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "chirurgeon-chaos-space-marines",
+        "enhanced-warriors-chaos-space-marines",
+        "leader",
+        "surgeon-acolyte-chaos-space-marines",
+        "feel-no-pain",
+        "dark-pacts-chaos-space-marines"
+      ],
+      profiles: [
+        { name: "Fabius Bile", stats: { M: "6\"", T: "5", SV: "3+", W: "5", LD: "6+", OC: "1", INV: "-" }, notes: "" },
+        { name: "Surgeon Acolyte", stats: { M: "6\"", T: "5", SV: "6+", W: "1", LD: "7+", OC: "1", INV: "-" }, notes: "" }
+      ],
+      base: "40mm",
+      weapons: [
+        {
+          id: "chirurgeon",
+          name: "Chirurgeon",
+          type: "melee",
+          profiles: [{ name: "Chirurgeon", range: "Melee", a: "2", skill: "2+", s: "4", ap: "0", d: "1", abilities: ["Extra Attacks"] }]
+        },
+        {
+          id: "rod-of-torment",
+          name: "Rod of Torment",
+          type: "melee",
+          profiles: [{ name: "Rod of Torment", range: "Melee", a: "6", skill: "2+", s: "5", ap: "-1", d: "3", abilities: [] }]
+        },
+        {
+          id: "surgeon-acolytes-tools",
+          name: "Surgeon Acolyte\u2019s tools",
+          type: "melee",
+          profiles: [{ name: "Surgeon Acolyte\u2019s tools", range: "Melee", a: "1", skill: "5+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "xyclos-needler",
+          name: "Xyclos Needler",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Xyclos Needler",
+              range: "18\"",
+              a: "3",
+              skill: "2+",
+              s: "2",
+              ap: "-1",
+              d: "2",
+              abilities: ["Anti-Infantry 2+", "Pistol"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "chirurgeon-chaos-space-marines",
+          name: "Chirurgeon",
+          label: "Chirurgeon",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "At the end of each phase, if this model was destroyed this phase (one or more times), the first time this battle per model, roll one D6: on a 2+, this model can be set up on the battlefield as close as possible to where it was destroyed more than 1\" away from all enemy models; this model regains all its lost wounds.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "enhanced-warriors-chaos-space-marines",
+          name: "Enhanced Warriors",
+          label: "Enhanced Warriors",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "At the start of the battle, if this unit is an attached unit, for the rest of the battle:\n  For each friendly Bodyguard model in this unit:\n    - Add 1 to the Strength characteristic of melee weapons equipped by that model.\n    - Add 1 to that model's Toughness characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "surgeon-acolyte-chaos-space-marines",
+          name: "Surgeon Acolyte",
+          label: "Surgeon Acolyte",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "You can use this ability: Once per turn per unit, if this unit has the FABIUS BILE keyword, each time an attack is allocated to this unit, change the Damage of that attack to 0.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 5+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Fabius Bile",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Surgeon Acolyte",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        chirurgeon: "Chirurgeon",
+        "rod-of-torment": "Rod of Torment",
+        "surgeon-acolytes-tools": "Surgeon Acolyte\u2019s tools",
+        "xyclos-needler": "Xyclos Needler"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Fabius Bile",
+            label: "Fabius Bile",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["chirurgeon", 1], ["rod-of-torment", 1], ["xyclos-needler", 1]]] }],
+            alternate: [],
+            template: [["chirurgeon", 1], ["rod-of-torment", 1], ["xyclos-needler", 1]],
+            bare: 0,
+            caps: [["chirurgeon", 1], ["rod-of-torment", 1], ["xyclos-needler", 1]],
+            individual: false
+          },
+          {
+            name: "Surgeon Acolyte",
+            label: "Surgeon Acolyte",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["surgeon-acolytes-tools", 1]]] }],
+            alternate: [],
+            template: [["surgeon-acolytes-tools", 1]],
+            bare: 0,
+            caps: [["surgeon-acolytes-tools", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 2,
+          splits: [
+            { rows: [1, 1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }], [{ mode: "regular", picks: [[0]] }]], unit: [] } }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: {
+        ids: [],
+        groups: [
+          {
+            role: "leader",
+            ids: ["accursed-cultists", "chosen", "cultist-mob", "legionaries", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: null,
+            excludedDetachment: "pactbound-zealots",
+            sharedKeyword: null
+          },
+          {
+            role: "leader",
+            ids: ["accursed-cultists", "chosen", "cultist-mob", "legionaries", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Chaos Undivided"
+          },
+          {
+            role: "leader",
+            ids: ["accursed-cultists", "chosen", "cultist-mob", "legionaries", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Nurgle"
+          },
+          {
+            role: "leader",
+            ids: ["accursed-cultists", "chosen", "cultist-mob", "legionaries", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Khorne"
+          },
+          {
+            role: "leader",
+            ids: ["accursed-cultists", "chosen", "cultist-mob", "legionaries", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Tzeentch"
+          },
+          {
+            role: "leader",
+            ids: ["accursed-cultists", "chosen", "cultist-mob", "legionaries", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Slaanesh"
+          }
+        ]
+      }
+    },
+    {
+      id: "fellgor-beastmen",
+      name: "Fellgor Beastmen",
+      aliases: [],
+      bsdata: ["6bf7-888c-7aa6-6831"],
+      itemRefs: {
+        "4128-d8b4-4f3b-ae20": "autopistol",
+        "5103-4dd1-a06a-fff": "autopistol",
+        "5c28-6755-4396-1124": "autopistol",
+        "7947-709d-87d2-28ac": "autopistol",
+        "b57d-c0ee-ea4f-bbb8": "autopistol",
+        "c42f-7ec3-2301-d273": "autopistol",
+        "ec60-b06e-6ba8-8c83": "autopistol",
+        "23dd-a133-e9bc-9152": "bolt-pistol-fellgor-beastmen",
+        "f31b-bbcb-c769-4c69": "chainsword-fellgor-beastmen",
+        "bc2-a3ae-9655-9868": "close-combat-weapon-fellgor-beastmen",
+        "13f4-fc2b-2c18-8ec3": "corrupted-stave",
+        "724d-d899-9082-d10a": "great-weapon",
+        "cabb-38a7-b9c6-edf8": "plasma-pistol-fellgor-beastmen"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Grenades", "Chaos", "Damned", "Fellgor Beastmen"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Infantry", "Grenades", "Chaos", "Damned", "Fellgor Beastmen", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: false,
+      points: [[10, null, 60, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["bestial-raiders-chaos-space-marines", "dark-pacts-chaos-space-marines"],
+      profiles: [{ name: "Fellgor Beastmen", stats: { M: "6\"", T: "4", SV: "5+", W: "1", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "autopistol",
+          name: "Autopistol",
+          type: "ranged",
+          profiles: [{ name: "Autopistol", range: "12\"", a: "1", skill: "4+", s: "3", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "bolt-pistol-fellgor-beastmen",
+          name: "Bolt pistol",
+          type: "ranged",
+          profiles: [{ name: "Bolt pistol", range: "12\"", a: "1", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "chainsword-fellgor-beastmen",
+          name: "Chainsword",
+          type: "melee",
+          profiles: [{ name: "Chainsword", range: "Melee", a: "3", skill: "4+", s: "4", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "close-combat-weapon-fellgor-beastmen",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "4+", s: "4", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "corrupted-stave",
+          name: "Corrupted stave",
+          type: "ranged",
+          profiles: [
+            { name: "Ranged", range: "18\"", a: "D3", skill: "4+", s: "5", ap: "-1", d: "1", abilities: ["Devastating Wounds", "Psychic"] },
+            { name: "Melee", range: "Melee", a: "2", skill: "4+", s: "4", ap: "-1", d: "D3", abilities: ["Devastating Wounds", "Psychic"] }
+          ]
+        },
+        {
+          id: "great-weapon",
+          name: "Great weapon",
+          type: "melee",
+          profiles: [{ name: "Great weapon", range: "Melee", a: "2", skill: "5+", s: "8", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "plasma-pistol-fellgor-beastmen",
+          name: "Plasma pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "12\"", a: "1", skill: "4+", s: "7", ap: "-2", d: "1", abilities: ["Pistol"] },
+            { name: "Supercharge", range: "12\"", a: "1", skill: "4+", s: "8", ap: "-3", d: "2", abilities: ["Hazardous", "Pistol"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "bestial-raiders-chaos-space-marines",
+          name: "Bestial Raiders",
+          label: "Bestial Raiders",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "For the rest of the battle:\n  - At the start of the battle, if this unit is in Strategic Reserves, this unit can be set up on the battlefield from Strategic Reserves in the Reinforcements step of your first, second or third Movement phase, ignoring any limits on units in Strategic Reserves.\n  - While this model is not on the battlefield, this unit can be set up on the battlefield from Strategic Reserves, treating the battle round as 1 higher than it is.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Fellgor Champion",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Fellgor Beastmen",
+          min: 9,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        autopistol: "Autopistol",
+        "bolt-pistol-fellgor-beastmen": "Bolt pistol",
+        "chainsword-fellgor-beastmen": "Chainsword",
+        "close-combat-weapon-fellgor-beastmen": "Close combat weapon",
+        "corrupted-stave": "Corrupted stave",
+        "great-weapon": "Great weapon",
+        "plasma-pistol-fellgor-beastmen": "Plasma pistol"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Fellgor Champion",
+            label: "Fellgor Champion",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["bolt-pistol-fellgor-beastmen", 1]], [["plasma-pistol-fellgor-beastmen", 1]]] },
+              { picks: 1, repeats: false, choices: [[["chainsword-fellgor-beastmen", 1]]] }
+            ],
+            alternate: [],
+            template: [["bolt-pistol-fellgor-beastmen", 1], ["chainsword-fellgor-beastmen", 1]],
+            bare: 0,
+            caps: [["bolt-pistol-fellgor-beastmen", 1], ["chainsword-fellgor-beastmen", 1], ["plasma-pistol-fellgor-beastmen", 1]],
+            individual: false
+          },
+          {
+            name: "Fellgor Beastmen",
+            label: "Fellgor Beastmen",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["autopistol", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["close-combat-weapon-fellgor-beastmen", 1]], [["corrupted-stave", 1]], [["great-weapon", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["autopistol", 1], ["close-combat-weapon-fellgor-beastmen", 1]],
+            bare: 0,
+            caps: [["corrupted-stave", 1], ["great-weapon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: "Fellgor Beastmen", points: [[0, 1, null]], choices: [[["corrupted-stave", 1]]] },
+          { row: "Fellgor Beastmen", points: [[0, 1, null]], choices: [[["great-weapon", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "forgefiend",
+      name: "Forgefiend",
+      aliases: [],
+      bsdata: ["45b-19f6-38d2-703f"],
+      itemRefs: {
+        "5f0c-f31c-26ba-4f2a": "armoured-limbs",
+        "a1e-5683-1daf-e7aa": "ectoplasma-cannon",
+        "210d-cf96-a5c3-89d7": "forgefiend-jaws",
+        "1e75-3d88-8676-7c5b": "hades-autocannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Chaos", "Daemon", "Forgefiend"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Vehicle", "Walker", "Chaos", "Daemon", "Forgefiend", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: false,
+      points: [[1, null, 155, 1, 2], [1, null, 165, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [["ectoplasma-cannon", 5]],
+      abilityIds: ["daemonic-ordnance-chaos-space-marines", "deadly-demise", "damaged", "dark-pacts-chaos-space-marines"],
+      profiles: [{ name: "Forgefiend", stats: { M: "8\"", T: "10", SV: "3+", W: "12", LD: "6+", OC: "3", INV: "5+" }, notes: "" }],
+      base: "120 x 92mm",
+      weapons: [
+        {
+          id: "armoured-limbs",
+          name: "Armoured limbs",
+          type: "melee",
+          profiles: [{ name: "Armoured limbs", range: "Melee", a: "2", skill: "3+", s: "6", ap: "0", d: "2", abilities: [] }]
+        },
+        {
+          id: "ectoplasma-cannon",
+          name: "Ectoplasma cannon",
+          type: "ranged",
+          profiles: [{ name: "Ectoplasma cannon", range: "36\"", a: "D3", skill: "3+", s: "10", ap: "-3", d: "3", abilities: ["Blast"] }]
+        },
+        {
+          id: "forgefiend-jaws",
+          name: "Forgefiend jaws",
+          type: "melee",
+          profiles: [{ name: "Forgefiend jaws", range: "Melee", a: "5", skill: "3+", s: "7", ap: "0", d: "2", abilities: [] }]
+        },
+        {
+          id: "hades-autocannon",
+          name: "Hades autocannon",
+          type: "ranged",
+          profiles: [{ name: "Hades autocannon", range: "36\"", a: "6", skill: "3+", s: "8", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "hades-autocannon",
+          name: "Hades autocannon",
+          type: "ranged",
+          profiles: [{ name: "Hades autocannon", range: "36\"", a: "6", skill: "3+", s: "8", ap: "-1", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "daemonic-ordnance-chaos-space-marines",
+          name: "Daemonic Ordnance",
+          label: "Daemonic Ordnance",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "When this model is selected to shoot, you can use this ability, until the end of the phase, ranged weapons equipped by this model gain [DEVASTATING WOUNDS] and [HAZARDOUS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Forgefiend",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-limbs": "Armoured limbs",
+        "ectoplasma-cannon": "Ectoplasma cannon",
+        "forgefiend-jaws": "Forgefiend jaws",
+        "hades-autocannon": "Hades autocannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Forgefiend",
+            label: "Forgefiend",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["armoured-limbs", 1], ["ectoplasma-cannon", 1]], [["forgefiend-jaws", 1]]] },
+              { picks: 1, repeats: false, choices: [[["ectoplasma-cannon", 2]], [["hades-autocannon", 2]]] }
+            ],
+            alternate: [],
+            template: [["forgefiend-jaws", 1], ["hades-autocannon", 2]],
+            bare: 0,
+            caps: [["armoured-limbs", 1], ["forgefiend-jaws", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1], [1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "haarken-worldclaimer",
+      name: "Haarken Worldclaimer",
+      aliases: [],
+      bsdata: ["d93f-6d73-1792-cb18"],
+      itemRefs: { "2c71-f941-5829-efa1": "heralds-talon" },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Fly", "Jump Pack", "Chaos", "Chaos Undivided", "Haarken Worldclaimer"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: [
+        "Infantry",
+        "Character",
+        "Epic Hero",
+        "Fly",
+        "Jump Pack",
+        "Chaos",
+        "Chaos Undivided",
+        "Haarken Worldclaimer",
+        "Heretic Astartes"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 95, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "head-taker-chaos-space-marines",
+        "herald-of-the-apocalypse-chaos-space-marines",
+        "leader",
+        "deep-strike",
+        "dark-pacts-chaos-space-marines"
+      ],
+      profiles: [{ name: "Haarken Worldclaimer", stats: { M: "12\"", T: "5", SV: "3+", W: "5", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "helspear",
+          name: "Helspear",
+          type: "ranged",
+          profiles: [
+            { name: "Ranged", range: "12\"", a: "1", skill: "2+", s: "8", ap: "-3", d: "3", abilities: ["Assault", "Sustained Hits D3"] },
+            {
+              name: "Melee",
+              range: "Melee",
+              a: "1",
+              skill: "2+",
+              s: "8",
+              ap: "-3",
+              d: "3",
+              abilities: ["Extra Attacks", "Lance", "Sustained Hits D3"]
+            }
+          ]
+        },
+        {
+          id: "heralds-talon",
+          name: "Herald\u2019s Talon",
+          type: "melee",
+          profiles: [
+            { name: "Herald\u2019s Talon", range: "Melee", a: "6", skill: "2+", s: "5", ap: "-2", d: "2", abilities: ["Precision"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "head-taker-chaos-space-marines",
+          name: "Head Taker",
+          label: "Head Taker",
+          kind: "unit",
+          wargear: null,
+          phases: ["charge"],
+          text: "When this unit ends a Charge move, while this model is leading a unit:\n  - Select one enemy unit that is within Engagement Range of this unit. Roll one D6 for each friendly model in this unit that is within Engagement Range of the selected unit: for each 4+, that unit suffers 1 mortal wound.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "herald-of-the-apocalypse-chaos-space-marines",
+          name: "Herald of the Apocalypse (Aura)",
+          label: "Herald of the Apocalypse (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "While this unit is below its Starting Strength, enemy units within 6\" must take a Battle-shock test.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Haarken Worldclaimer",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { helspear: "Helspear", "heralds-talon": "Herald\u2019s Talon" },
+      loadout: {
+        rows: [
+          {
+            name: "Haarken Worldclaimer",
+            label: "Haarken Worldclaimer",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["helspear", 1], ["heralds-talon", 1]]] }],
+            alternate: [],
+            template: [["helspear", 1], ["heralds-talon", 1]],
+            bare: 0,
+            caps: [["helspear", 1], ["heralds-talon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: [],
+        groups: [
+          {
+            role: "leader",
+            ids: ["raptors"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: null,
+            excludedDetachment: "pactbound-zealots",
+            sharedKeyword: null
+          },
+          {
+            role: "leader",
+            ids: ["raptors"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Chaos Undivided"
+          },
+          {
+            role: "leader",
+            ids: ["raptors"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Nurgle"
+          },
+          {
+            role: "leader",
+            ids: ["raptors"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Khorne"
+          },
+          {
+            role: "leader",
+            ids: ["raptors"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Tzeentch"
+          },
+          {
+            role: "leader",
+            ids: ["raptors"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Slaanesh"
+          }
+        ]
+      }
+    },
+    {
+      id: "havocs",
+      name: "Havocs",
+      aliases: [],
+      bsdata: ["946c-d784-c8be-f21"],
+      itemRefs: {
+        "ecd7-1e10-bc63-c4c6": "accursed-weapon",
+        "ee07-1b83-5f90-4002": "accursed-weapon",
+        "3854-44a6-5746-d602": "close-combat-weapon-havocs",
+        "b12c-308b-9920-b09a": "close-combat-weapon-havocs",
+        "28f7-c1cc-3438-cf4c": "flamer",
+        "a95-5c40-8acc-bbde": "flamer",
+        "aad4-5ec4-cc9e-115f": "flamer",
+        "d77d-7b5a-d160-93a": "flamer",
+        "bd0f-39a7-958d-bea9": "havoc-autocannon",
+        "8907-ac40-5297-7829": "havoc-heavy-bolter",
+        "72b0-d52e-422e-1a82": "havoc-lascannon",
+        "618e-6d90-ad25-15c1": "havoc-missile-launcher",
+        "39f6-7640-57b5-804a": "havoc-reaper-chaincannon",
+        "f0ee-44c4-e1b1-42d": "meltagun",
+        "8154-2146-1197-90be": "power-fist",
+        "cb16-d239-4f7a-91be": "power-fist"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Chaos", "Havocs"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Infantry", "Chaos", "Havocs", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: false,
+      points: [[5, null, 135, 1, 2], [5, null, 145, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["stabilisation-talons-chaos-space-marines", "dark-pacts-chaos-space-marines"],
+      profiles: [{ name: "Havoc", stats: { M: "5\"", T: "5", SV: "3+", W: "3", LD: "6+", OC: "1", INV: "-" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "accursed-weapon",
+          name: "Accursed weapon",
+          type: "melee",
+          profiles: [{ name: "Accursed weapon", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "astartes-chainsword-havocs",
+          name: "Astartes chainsword",
+          type: "melee",
+          profiles: [{ name: "Astartes chainsword", range: "Melee", a: "5", skill: "3+", s: "5", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "boltgun-havocs",
+          name: "Boltgun",
+          type: "ranged",
+          profiles: [{ name: "Boltgun", range: "24\"", a: "2", skill: "3+", s: "5", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "close-combat-weapon-havocs",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close Combat Weapon", range: "Melee", a: "3", skill: "3+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "flamer",
+          name: "Flamer",
+          type: "ranged",
+          profiles: [
+            { name: "Flamer", range: "12\"", a: "D6", skill: "N/A", s: "4", ap: "0", d: "1", abilities: ["Ignores Cover", "Torrent"] }
+          ]
+        },
+        {
+          id: "havoc-autocannon",
+          name: "Havoc autocannon",
+          type: "ranged",
+          profiles: [{ name: "Havoc autocannon", range: "48\"", a: "2", skill: "3+", s: "9", ap: "-1", d: "3", abilities: [] }]
+        },
+        {
+          id: "havoc-heavy-bolter",
+          name: "Havoc heavy bolter",
+          type: "ranged",
+          profiles: [
+            { name: "Havoc heavy bolter", range: "36\"", a: "3", skill: "3+", s: "5", ap: "-1", d: "2", abilities: ["Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "havoc-lascannon",
+          name: "Havoc lascannon",
+          type: "ranged",
+          profiles: [{ name: "Havoc lascannon", range: "48\"", a: "1", skill: "3+", s: "12", ap: "-3", d: "D6+1", abilities: [] }]
+        },
+        {
+          id: "havoc-missile-launcher",
+          name: "Havoc missile launcher",
+          type: "ranged",
+          profiles: [
+            { name: "Krak", range: "48\"", a: "1", skill: "3+", s: "9", ap: "-2", d: "D6", abilities: [] },
+            { name: "Frag", range: "48\"", a: "D6", skill: "3+", s: "4", ap: "0", d: "1", abilities: ["Blast"] }
+          ]
+        },
+        {
+          id: "havoc-reaper-chaincannon",
+          name: "Havoc reaper chaincannon",
+          type: "ranged",
+          profiles: [{ name: "Havoc reaper chaincannon", range: "24\"", a: "8", skill: "3+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "meltagun",
+          name: "Meltagun",
+          type: "ranged",
+          profiles: [{ name: "Meltagun", range: "12\"", a: "1", skill: "3+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2"] }]
+        },
+        {
+          id: "plasma-gun",
+          name: "Plasma gun",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "24\"", a: "1", skill: "3+", s: "7", ap: "-2", d: "1", abilities: ["Rapid Fire 1"] },
+            { name: "Supercharge", range: "24\"", a: "1", skill: "3+", s: "8", ap: "-3", d: "2", abilities: ["Hazardous", "Rapid Fire 1"] }
+          ]
+        },
+        {
+          id: "plasma-pistol",
+          name: "Plasma pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "12\"", a: "1", skill: "3+", s: "7", ap: "-2", d: "1", abilities: ["Pistol"] },
+            { name: "Supercharge", range: "12\"", a: "1", skill: "3+", s: "8", ap: "-3", d: "2", abilities: ["Hazardous", "Pistol"] }
+          ]
+        },
+        {
+          id: "power-fist",
+          name: "Power fist",
+          type: "melee",
+          profiles: [{ name: "Power fist", range: "Melee", a: "3", skill: "3+", s: "8", ap: "-2", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "stabilisation-talons-chaos-space-marines",
+          name: "Stabilisation Talons",
+          label: "Stabilisation Talons",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While making ranged attacks, you can use this ability:\n  - This unit ignores any modifiers to its Ballistic Skill characteristics with ranged weapons.\n  - This unit ignores any modifiers to its Hit rolls with ranged weapons.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Havoc Champion",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Havoc",
+          min: 4,
+          max: 4,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "accursed-weapon": "Accursed weapon",
+        "astartes-chainsword-havocs": "Astartes chainsword",
+        "boltgun-havocs": "Boltgun",
+        "close-combat-weapon-havocs": "Close combat weapon",
+        flamer: "Flamer",
+        "havoc-autocannon": "Havoc autocannon",
+        "havoc-heavy-bolter": "Havoc heavy bolter",
+        "havoc-lascannon": "Havoc lascannon",
+        "havoc-missile-launcher": "Havoc missile launcher",
+        "havoc-reaper-chaincannon": "Havoc reaper chaincannon",
+        meltagun: "Meltagun",
+        "plasma-gun": "Plasma gun",
+        "plasma-pistol": "Plasma pistol",
+        "power-fist": "Power fist"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Havoc Champion",
+            label: "Havoc Champion",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["accursed-weapon", 1]], [["astartes-chainsword-havocs", 1]], [["power-fist", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["accursed-weapon", 1]],
+                  [["boltgun-havocs", 1]],
+                  [["flamer", 1]],
+                  [["meltagun", 1]],
+                  [["plasma-gun", 1]],
+                  [["plasma-pistol", 1]],
+                  [["power-fist", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["astartes-chainsword-havocs", 1], ["flamer", 1]],
+            bare: 0,
+            caps: [
+              ["accursed-weapon", 2],
+              ["astartes-chainsword-havocs", 1],
+              ["boltgun-havocs", 1],
+              ["flamer", 1],
+              ["meltagun", 1],
+              ["plasma-gun", 1],
+              ["plasma-pistol", 1],
+              ["power-fist", 2]
+            ],
+            individual: false
+          },
+          {
+            name: "Havoc",
+            label: "Havoc",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon-havocs", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["havoc-autocannon", 1]],
+                  [["havoc-heavy-bolter", 1]],
+                  [["havoc-lascannon", 1]],
+                  [["havoc-missile-launcher", 1]],
+                  [["havoc-reaper-chaincannon", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon-havocs", 1], ["havoc-autocannon", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1], [2]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [2]] },
+                    { mode: "regular", picks: [[0], [2]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "helbrute",
+      name: "Helbrute",
+      aliases: [],
+      bsdata: ["9ff2-45e0-fe97-65f8"],
+      itemRefs: {
+        "da4f-e317-2582-a402": "close-combat-weapon-helbrute",
+        "b95f-e352-4d05-937c": "combi-bolter",
+        "5e1d-a28b-dd42-9ff6": "heavy-flamer",
+        "6c85-e1c-a806-70c": "heavy-flamer",
+        "d40c-ab8a-3a87-d358": "helbrute-fist",
+        "809e-1365-93d9-1ae1": "helbrute-hammer",
+        "6d34-f63e-b95e-9eb9": "helbrute-plasma-cannon",
+        "ff0c-eb31-b101-f2f2": "missile-launcher-helbrute",
+        "fbdb-f6a3-ec48-b697": "multi-melta",
+        "7f50-164f-5a9b-2817": "power-scourge",
+        "8150-a83e-7663-e0a1": "twin-autocannon",
+        "b79-64e7-e1c5-491": "twin-heavy-bolter",
+        "2d38-2ad5-8e3a-3c43": "twin-lascannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Chaos", "Helbrute"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Vehicle", "Walker", "Chaos", "Helbrute", "Heretic Astartes"],
+      detachmentKeywords: [["Contagion Engines", "contagion-engines"]],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: false,
+      points: [[1, null, 125, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "dark-ascension-chaos-space-marines",
+        "deadly-demise",
+        "devoted-to-destruction-chaos-space-marines",
+        "dark-pacts-chaos-space-marines"
+      ],
+      profiles: [{ name: "Helbrute", stats: { M: "6\"", T: "9", SV: "2+", W: "8", LD: "6+", OC: "3", INV: "-" }, notes: "" }],
+      base: "60mm",
+      weapons: [
+        {
+          id: "close-combat-weapon-helbrute",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "5", skill: "3+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "combi-bolter",
+          name: "Combi-bolter",
+          type: "ranged",
+          profiles: [{ name: "Combi-bolter", range: "24\"", a: "2", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Rapid Fire 2"] }]
+        },
+        {
+          id: "heavy-flamer",
+          name: "Heavy flamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Heavy flamer",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "helbrute-fist",
+          name: "Helbrute fist",
+          type: "melee",
+          profiles: [{ name: "Helbrute fist", range: "Melee", a: "5", skill: "3+", s: "12", ap: "-2", d: "3", abilities: [] }]
+        },
+        {
+          id: "helbrute-hammer",
+          name: "Helbrute hammer",
+          type: "melee",
+          profiles: [{ name: "Helbrute hammer", range: "Melee", a: "5", skill: "4+", s: "14", ap: "-3", d: "D6+1", abilities: [] }]
+        },
+        {
+          id: "helbrute-plasma-cannon",
+          name: "Helbrute plasma cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Helbrute plasma cannon",
+              range: "36\"",
+              a: "D3",
+              skill: "3+",
+              s: "8",
+              ap: "-3",
+              d: "3",
+              abilities: ["Blast", "Hazardous"]
+            }
+          ]
+        },
+        {
+          id: "missile-launcher-helbrute",
+          name: "Missile launcher",
+          type: "ranged",
+          profiles: [
+            { name: "Krak", range: "48\"", a: "1", skill: "3+", s: "9", ap: "-2", d: "D6", abilities: [] },
+            { name: "Frag", range: "48\"", a: "D6", skill: "3+", s: "4", ap: "0", d: "1", abilities: ["Blast"] }
+          ]
+        },
+        {
+          id: "multi-melta",
+          name: "Multi-melta",
+          type: "ranged",
+          profiles: [{ name: "Multi-melta", range: "18\"", a: "2", skill: "3+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2"] }]
+        },
+        {
+          id: "power-scourge",
+          name: "Power scourge",
+          type: "melee",
+          profiles: [{ name: "Power scourge", range: "Melee", a: "8", skill: "3+", s: "7", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "twin-autocannon",
+          name: "Twin autocannon",
+          type: "ranged",
+          profiles: [{ name: "Twin autocannon", range: "48\"", a: "2", skill: "3+", s: "9", ap: "-1", d: "3", abilities: ["Twin-linked"] }]
+        },
+        {
+          id: "twin-heavy-bolter",
+          name: "Twin heavy bolter",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin heavy bolter",
+              range: "36\"",
+              a: "3",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "2",
+              abilities: ["Sustained Hits 1", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "twin-lascannon",
+          name: "Twin lascannon",
+          type: "ranged",
+          profiles: [
+            { name: "Twin lascannon", range: "48\"", a: "1", skill: "3+", s: "12", ap: "-3", d: "D6+1", abilities: ["Twin-linked"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "dark-ascension-chaos-space-marines",
+          name: "Dark Ascension (Aura)",
+          label: "Dark Ascension (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "Each time a friendly HERETIC ASTARTES unit makes a Dark Pact within 6\" of this model, until the end of the phase, the number of selections of that unit's Dark Pacts ability is 2.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 1",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "devoted-to-destruction-chaos-space-marines",
+          name: "Devoted to Destruction",
+          label: "Devoted to Destruction",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "If this model is equipped with one weapon named \"Close combat weapon\" and this model is equipped with exactly 2 melee weapons other than \"Close combat weapon\", improve the Attacks characteristic of melee weapons other than \"Close combat weapon\" equipped by this model by 2.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Helbrute",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "close-combat-weapon-helbrute": "Close combat weapon",
+        "combi-bolter": "Combi-bolter",
+        "heavy-flamer": "Heavy flamer",
+        "helbrute-fist": "Helbrute fist",
+        "helbrute-hammer": "Helbrute hammer",
+        "helbrute-plasma-cannon": "Helbrute plasma cannon",
+        "missile-launcher-helbrute": "Missile launcher",
+        "multi-melta": "Multi-melta",
+        "power-scourge": "Power scourge",
+        "twin-autocannon": "Twin autocannon",
+        "twin-heavy-bolter": "Twin heavy bolter",
+        "twin-lascannon": "Twin lascannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Helbrute",
+            label: "Helbrute",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon-helbrute", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["combi-bolter", 1], ["heavy-flamer", 1], ["helbrute-fist", 2]],
+                  [["combi-bolter", 1], ["helbrute-fist", 1], ["helbrute-hammer", 1]],
+                  [["combi-bolter", 1], ["helbrute-fist", 1], ["helbrute-plasma-cannon", 1]],
+                  [["combi-bolter", 1], ["helbrute-fist", 1], ["missile-launcher-helbrute", 1]],
+                  [["combi-bolter", 1], ["helbrute-fist", 1], ["multi-melta", 1]],
+                  [["combi-bolter", 1], ["helbrute-fist", 1], ["power-scourge", 1]],
+                  [["combi-bolter", 1], ["helbrute-fist", 1], ["twin-autocannon", 1]],
+                  [["combi-bolter", 1], ["helbrute-fist", 1], ["twin-heavy-bolter", 1]],
+                  [["combi-bolter", 1], ["helbrute-fist", 1], ["twin-lascannon", 1]],
+                  [["combi-bolter", 1], ["helbrute-fist", 2]],
+                  [["combi-bolter", 2], ["helbrute-fist", 2]],
+                  [["heavy-flamer", 1], ["helbrute-fist", 1], ["helbrute-hammer", 1]],
+                  [["heavy-flamer", 1], ["helbrute-fist", 1], ["helbrute-plasma-cannon", 1]],
+                  [["heavy-flamer", 1], ["helbrute-fist", 1], ["missile-launcher-helbrute", 1]],
+                  [["heavy-flamer", 1], ["helbrute-fist", 1], ["multi-melta", 1]],
+                  [["heavy-flamer", 1], ["helbrute-fist", 1], ["power-scourge", 1]],
+                  [["heavy-flamer", 1], ["helbrute-fist", 1], ["twin-autocannon", 1]],
+                  [["heavy-flamer", 1], ["helbrute-fist", 1], ["twin-heavy-bolter", 1]],
+                  [["heavy-flamer", 1], ["helbrute-fist", 1], ["twin-lascannon", 1]],
+                  [["heavy-flamer", 1], ["helbrute-fist", 2]],
+                  [["heavy-flamer", 2], ["helbrute-fist", 2]],
+                  [["helbrute-fist", 1], ["helbrute-hammer", 1]],
+                  [["helbrute-fist", 1], ["helbrute-plasma-cannon", 1]],
+                  [["helbrute-fist", 1], ["missile-launcher-helbrute", 1]],
+                  [["helbrute-fist", 1], ["multi-melta", 1]],
+                  [["helbrute-fist", 1], ["power-scourge", 1]],
+                  [["helbrute-fist", 1], ["twin-autocannon", 1]],
+                  [["helbrute-fist", 1], ["twin-heavy-bolter", 1]],
+                  [["helbrute-fist", 1], ["twin-lascannon", 1]],
+                  [["helbrute-fist", 2]],
+                  [["helbrute-hammer", 1], ["helbrute-plasma-cannon", 1]],
+                  [["helbrute-hammer", 1], ["multi-melta", 1]],
+                  [["helbrute-hammer", 1], ["twin-autocannon", 1]],
+                  [["helbrute-hammer", 1], ["twin-heavy-bolter", 1]],
+                  [["helbrute-hammer", 1], ["twin-lascannon", 1]],
+                  [["helbrute-plasma-cannon", 1], ["missile-launcher-helbrute", 1]],
+                  [["helbrute-plasma-cannon", 1], ["power-scourge", 1]],
+                  [["missile-launcher-helbrute", 1], ["multi-melta", 1]],
+                  [["missile-launcher-helbrute", 1], ["twin-autocannon", 1]],
+                  [["missile-launcher-helbrute", 1], ["twin-heavy-bolter", 1]],
+                  [["missile-launcher-helbrute", 1], ["twin-lascannon", 1]],
+                  [["multi-melta", 1], ["power-scourge", 1]],
+                  [["power-scourge", 1], ["twin-autocannon", 1]],
+                  [["power-scourge", 1], ["twin-heavy-bolter", 1]],
+                  [["power-scourge", 1], ["twin-lascannon", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon-helbrute", 1], ["missile-launcher-helbrute", 1], ["multi-melta", 1]],
+            bare: 0,
+            caps: [
+              ["close-combat-weapon-helbrute", 1],
+              ["helbrute-fist", 2],
+              ["helbrute-hammer", 1],
+              ["helbrute-plasma-cannon", 1],
+              ["missile-launcher-helbrute", 1],
+              ["multi-melta", 1],
+              ["power-scourge", 1],
+              ["twin-autocannon", 1],
+              ["twin-heavy-bolter", 1],
+              ["twin-lascannon", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [37]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "heldrake",
+      name: "Heldrake",
+      aliases: [],
+      bsdata: ["79e5-a673-cca5-91a4"],
+      itemRefs: {
+        "a7b6-2710-fbb1-a5e5": "baleflamer",
+        "d6a0-28c1-8216-d678": "baleflamer",
+        "efe4-e927-efcf-409f": "baleflamer",
+        "1e75-3d88-8676-7c5b": "hades-autocannon",
+        "b3a0-991d-74b8-7900": "heldrake-claws"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Fly", "Chaos", "Daemon", "Heldrake"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Vehicle", "Fly", "Chaos", "Daemon", "Heldrake", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: false,
+      points: [[1, null, 175, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["airborne-predator-chaos-space-marines", "hover", "deadly-demise", "damaged", "dark-pacts-chaos-space-marines"],
+      profiles: [{ name: "Heldrake", stats: { M: "12\"", T: "9", SV: "3+", W: "12", LD: "6+", OC: "0", INV: "5+" }, notes: "" }],
+      base: "120 x 92mm",
+      weapons: [
+        {
+          id: "baleflamer",
+          name: "Baleflamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Baleflamer",
+              range: "12\"",
+              a: "D6+3",
+              skill: "N/A",
+              s: "6",
+              ap: "-1",
+              d: "2",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "hades-autocannon",
+          name: "Hades autocannon",
+          type: "ranged",
+          profiles: [{ name: "Hades autocannon", range: "36\"", a: "6", skill: "3+", s: "8", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "heldrake-claws",
+          name: "Heldrake claws",
+          type: "melee",
+          profiles: [
+            {
+              name: "Heldrake claws",
+              range: "Melee",
+              a: "5",
+              skill: "3+",
+              s: "7",
+              ap: "-1",
+              d: "2",
+              abilities: ["Anti-Fly 2+", "Devastating Wounds"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "airborne-predator-chaos-space-marines",
+          name: "Airborne Predator",
+          label: "Airborne Predator",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "Against FLY targets, add 1 to this model's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "hover",
+          name: "Hover",
+          label: "Hover",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Heldrake",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { baleflamer: "Baleflamer", "hades-autocannon": "Hades autocannon", "heldrake-claws": "Heldrake claws" },
+      loadout: {
+        rows: [
+          {
+            name: "Heldrake",
+            label: "Heldrake",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["baleflamer", 1]], [["hades-autocannon", 1]]] },
+              { picks: 1, repeats: false, choices: [[["heldrake-claws", 1]]] }
+            ],
+            alternate: [],
+            template: [["hades-autocannon", 1], ["heldrake-claws", 1]],
+            bare: 0,
+            caps: [["baleflamer", 1], ["hades-autocannon", 1], ["heldrake-claws", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "heretic-astartes-daemon-prince",
+      name: "Heretic Astartes Daemon Prince",
+      aliases: [],
+      bsdata: ["9bbd-a535-a4ef-9680"],
+      itemRefs: {
+        "df05-b43d-dfa2-4825": "hellforged-weapons",
+        "ef4b-6e16-b2e2-9edc": "hellforged-weapons",
+        "2e65-5343-236d-ceb1": "infernal-cannon",
+        "35f-9c55-e9e0-d082": "infernal-cannon"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Character", "Chaos", "Daemon", "Daemon Prince", "Heretic Astartes Daemon Prince"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Monster", "Character", "Chaos", "Daemon", "Daemon Prince", "Heretic Astartes Daemon Prince", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Khorne", "daemonic-allegiance"],
+        ["Nurgle", "daemonic-allegiance"],
+        ["Slaanesh", "daemonic-allegiance"],
+        ["Tzeentch", "daemonic-allegiance"]
+      ],
+      characterBase: true,
+      points: [[1, null, 155, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "ascended-daemon-chaos-space-marines",
+        "daemonic-allegiance-chaos-space-marines",
+        "dark-blessing-chaos-space-marines",
+        "deadly-demise",
+        "lord-of-chaos-heretic-astartes-daemon-prince-chaos-space-marines",
+        "dark-pacts-chaos-space-marines"
+      ],
+      profiles: [
+        { name: "Heretic Astartes Daemon Prince", stats: { M: "8\"", T: "10", SV: "2+", W: "10", LD: "6+", OC: "3", INV: "4+" }, notes: "" }
+      ],
+      base: "60mm",
+      weapons: [
+        {
+          id: "hellforged-weapons",
+          name: "Hellforged weapons",
+          type: "melee",
+          profiles: [
+            { name: "Strike", range: "Melee", a: "6", skill: "2+", s: "8", ap: "-2", d: "3", abilities: [] },
+            { name: "Sweep", range: "Melee", a: "14", skill: "2+", s: "6", ap: "0", d: "1", abilities: [] }
+          ]
+        },
+        {
+          id: "infernal-cannon",
+          name: "Infernal cannon",
+          type: "ranged",
+          profiles: [{ name: "Infernal cannon", range: "24\"", a: "3", skill: "2+", s: "5", ap: "-1", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "ascended-daemon-chaos-space-marines",
+          name: "Ascended Daemon",
+          label: "Ascended Daemon",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "When this model is selected to shoot, you can use this ability or when this model is selected to fight, you can use this ability, until the end of the phase:\n  - You can re-roll one Hit roll.\n  - You can re-roll one Wound roll.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "daemonic-allegiance-chaos-space-marines",
+          name: "Daemonic Allegiance",
+          label: "Daemonic Allegiance",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "fight"],
+          text: "Add 3 to this unit's Attacks characteristic.\nAdd 2 to this unit's Strength characteristic.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "dark-blessing-chaos-space-marines",
+          name: "Dark Blessing (Aura)",
+          label: "Dark Blessing (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "When damage is allocated, while a friendly HERETIC ASTARTES INFANTRY unit is within 6\" of this model, that unit has the Benefit of Cover.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "lord-of-chaos-heretic-astartes-daemon-prince-chaos-space-marines",
+          name: "Lord of Chaos",
+          label: "Lord of Chaos",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "While this model is within 3\" of a friendly HERETIC ASTARTES INFANTRY unit, this model gains the Lone Operative ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Heretic Astartes Daemon Prince",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "hellforged-weapons": "Hellforged weapons", "infernal-cannon": "Infernal cannon" },
+      loadout: {
+        rows: [
+          {
+            name: "Heretic Astartes Daemon Prince",
+            label: "Heretic Astartes Daemon Prince",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["hellforged-weapons", 1], ["infernal-cannon", 1]]] }],
+            alternate: [],
+            template: [["hellforged-weapons", 1], ["infernal-cannon", 1]],
+            bare: 0,
+            caps: [["hellforged-weapons", 1], ["infernal-cannon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "heretic-astartes-daemon-prince-with-wings",
+      name: "Heretic Astartes Daemon Prince with Wings",
+      aliases: [],
+      bsdata: ["2a1d-2757-347c-58f2"],
+      itemRefs: {
+        "df05-b43d-dfa2-4825": "hellforged-weapons",
+        "ef4b-6e16-b2e2-9edc": "hellforged-weapons",
+        "2e65-5343-236d-ceb1": "infernal-cannon",
+        "35f-9c55-e9e0-d082": "infernal-cannon"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Fly", "Character", "Chaos", "Daemon", "Daemon Prince with Wings", "Heretic Astartes Daemon Prince with Wings"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: [
+        "Monster",
+        "Fly",
+        "Character",
+        "Chaos",
+        "Daemon",
+        "Daemon Prince with Wings",
+        "Heretic Astartes Daemon Prince with Wings",
+        "Heretic Astartes"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Khorne", "daemonic-allegiance"],
+        ["Nurgle", "daemonic-allegiance"],
+        ["Slaanesh", "daemonic-allegiance"],
+        ["Tzeentch", "daemonic-allegiance"]
+      ],
+      characterBase: true,
+      points: [[1, null, 170, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "daemonic-destruction-chaos-space-marines",
+        "deep-strike",
+        "flying-horror-chaos-space-marines",
+        "deadly-demise",
+        "daemonic-allegiance-chaos-space-marines",
+        "dark-pacts-chaos-space-marines"
+      ],
+      profiles: [
+        {
+          name: "Heretic Astartes Daemon Prince with Wings",
+          stats: { M: "12\"", T: "9", SV: "2+", W: "10", LD: "6+", OC: "3", INV: "4+" },
+          notes: ""
+        }
+      ],
+      base: "60mm",
+      weapons: [
+        {
+          id: "hellforged-weapons",
+          name: "Hellforged weapons",
+          type: "melee",
+          profiles: [
+            { name: "Strike", range: "Melee", a: "6", skill: "2+", s: "8", ap: "-2", d: "3", abilities: [] },
+            { name: "Sweep", range: "Melee", a: "14", skill: "2+", s: "6", ap: "0", d: "1", abilities: [] }
+          ]
+        },
+        {
+          id: "infernal-cannon",
+          name: "Infernal cannon",
+          type: "ranged",
+          profiles: [{ name: "Infernal cannon", range: "24\"", a: "3", skill: "2+", s: "5", ap: "-1", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "daemonic-destruction-chaos-space-marines",
+          name: "Daemonic Destruction",
+          label: "Daemonic Destruction",
+          kind: "unit",
+          wargear: null,
+          phases: ["charge"],
+          text: "When this unit ends a Charge move:\n  - Select one enemy unit that is within Engagement Range of this model:\n    - Roll D6, then:\n      - If the result of that roll is a 4+, that unit suffers 1 mortal wound, to a maximum of 6 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "flying-horror-chaos-space-marines",
+          name: "Flying Horror",
+          label: "Flying Horror",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "When this unit ends a Normal or Advance move, select one enemy unit that was moved over by this model during that move. That unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "daemonic-allegiance-chaos-space-marines",
+          name: "Daemonic Allegiance",
+          label: "Daemonic Allegiance",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "fight"],
+          text: "Add 3 to this unit's Attacks characteristic.\nAdd 2 to this unit's Strength characteristic.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Heretic Astartes Daemon Prince with Wings",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "hellforged-weapons": "Hellforged weapons", "infernal-cannon": "Infernal cannon" },
+      loadout: {
+        rows: [
+          {
+            name: "Heretic Astartes Daemon Prince with Wings",
+            label: "Heretic Astartes Daemon Prince with Wings",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["hellforged-weapons", 1], ["infernal-cannon", 1]]] }],
+            alternate: [],
+            template: [["hellforged-weapons", 1], ["infernal-cannon", 1]],
+            bare: 0,
+            caps: [["hellforged-weapons", 1], ["infernal-cannon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "huron-blackheart",
+      name: "Huron Blackheart",
+      aliases: [],
+      bsdata: ["d9e3-8baf-128f-6389"],
+      itemRefs: { "eb9e-5ae1-8c9c-2879": "tyrants-claw-and-exalted-power-weapon", "d0f5-2397-c6f6-aad2": "tyrants-claw-heavy-flamer" },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Chaos", "Chaos Undivided", "Huron Blackheart"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Infantry", "Character", "Epic Hero", "Chaos", "Chaos Undivided", "Huron Blackheart", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 135, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "hamadryas-knowledge-chaos-space-marines",
+        "leader",
+        "lord-of-badab-chaos-space-marines",
+        "deep-strike",
+        "feel-no-pain",
+        "dark-pacts-chaos-space-marines"
+      ],
+      profiles: [{ name: "Huron Blackheart", stats: { M: "6\"", T: "6", SV: "3+", W: "5", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "50mm",
+      weapons: [
+        {
+          id: "tyrants-claw-and-exalted-power-weapon",
+          name: "Tyrant\u2019s Claw and exalted power weapon",
+          type: "melee",
+          profiles: [
+            {
+              name: "Tyrant\u2019s Claw and exalted power weapon",
+              range: "Melee",
+              a: "6",
+              skill: "2+",
+              s: "8",
+              ap: "-3",
+              d: "3",
+              abilities: []
+            }
+          ]
+        },
+        {
+          id: "tyrants-claw-heavy-flamer",
+          name: "Tyrant\u2019s Claw heavy flamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Tyrant\u2019s Claw heavy flamer",
+              range: "12\"",
+              a: "D6+2",
+              skill: "N/A",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent", "Pistol"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "hamadryas-knowledge-chaos-space-marines",
+          name: "Hamadrya\u2019s Knowledge (Psychic)",
+          label: "Hamadrya\u2019s Knowledge (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Each time an enemy unit ends a Normal, Advance or Fall Back move, once per battle round per unit, while the triggering unit is within 8\" of this unit and this unit is unengaged, this unit can make a Normal move of up to D3+3\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "lord-of-badab-chaos-space-marines",
+          name: "Lord of Badab (Aura)",
+          label: "Lord of Badab (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "While a friendly HERETIC ASTARTES INFANTRY unit (excluding DAMNED units) that is not Battle-shocked is within 6\" of this model, add 1 to that unit's Objective Control characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 5+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Huron Blackheart",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "tyrants-claw-and-exalted-power-weapon": "Tyrant\u2019s Claw and exalted power weapon",
+        "tyrants-claw-heavy-flamer": "Tyrant\u2019s Claw heavy flamer"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Huron Blackheart",
+            label: "Huron Blackheart",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["tyrants-claw-and-exalted-power-weapon", 1], ["tyrants-claw-heavy-flamer", 1]]] }
+            ],
+            alternate: [],
+            template: [["tyrants-claw-and-exalted-power-weapon", 1], ["tyrants-claw-heavy-flamer", 1]],
+            bare: 0,
+            caps: [["tyrants-claw-and-exalted-power-weapon", 1], ["tyrants-claw-heavy-flamer", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: [],
+        groups: [
+          {
+            role: "leader",
+            ids: ["chaos-terminator-squad", "chosen", "legionaries", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: null,
+            excludedDetachment: "pactbound-zealots",
+            sharedKeyword: null
+          },
+          {
+            role: "leader",
+            ids: ["chaos-terminator-squad", "chosen", "legionaries", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Chaos Undivided"
+          },
+          {
+            role: "leader",
+            ids: ["chaos-terminator-squad", "chosen", "legionaries", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Nurgle"
+          },
+          {
+            role: "leader",
+            ids: ["chaos-terminator-squad", "chosen", "legionaries", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Khorne"
+          },
+          {
+            role: "leader",
+            ids: ["chaos-terminator-squad", "chosen", "legionaries", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Tzeentch"
+          },
+          {
+            role: "leader",
+            ids: ["chaos-terminator-squad", "chosen", "legionaries", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Slaanesh"
+          }
+        ]
+      }
+    },
+    {
+      id: "khorne-lord-of-skulls",
+      name: "Khorne Lord of Skulls",
+      aliases: [],
+      bsdata: ["b27f-1c85-5e7f-4e7d"],
+      itemRefs: {
+        "5081-3e79-7631-2eb5": "daemongore-cannon",
+        "7ca-230f-cc21-275a": "gorestorm-cannon",
+        "3f99-c99a-f07d-1eb2": "great-cleaver-of-khorne",
+        "2a98-e2c8-f280-983c": "hades-gatling-cannon",
+        "2f9-55fe-ac10-f50c": "ichor-cannon",
+        "398e-59bb-6ac8-a5a5": "skullhurler"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Titanic", "Towering", "Chaos", "Khorne", "Daemon", "Lord of Skulls", "Frame", "Khorne Lord of Skulls"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: [
+        "Vehicle",
+        "Titanic",
+        "Towering",
+        "Chaos",
+        "Khorne",
+        "Daemon",
+        "Lord of Skulls",
+        "Frame",
+        "Khorne Lord of Skulls",
+        "Heretic Astartes"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 450, 1, 1], [1, null, 475, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deadly-demise",
+        "plough-through-the-enemy-chaos-space-marines",
+        "damaged",
+        "damaged-objective-control",
+        "dark-pacts-chaos-space-marines"
+      ],
+      profiles: [
+        { name: "Khorne Lord of Skulls", stats: { M: "8\"", T: "13", SV: "3+", W: "24", LD: "6+", OC: "8", INV: "5+" }, notes: "" }
+      ],
+      base: "Hull",
+      weapons: [
+        {
+          id: "daemongore-cannon",
+          name: "Daemongore cannon",
+          type: "ranged",
+          profiles: [{ name: "Daemongore cannon", range: "18\"", a: "D6", skill: "3+", s: "14", ap: "-4", d: "D6+2", abilities: ["Blast"] }]
+        },
+        {
+          id: "gorestorm-cannon",
+          name: "Gorestorm cannon",
+          type: "ranged",
+          profiles: [{ name: "Gorestorm cannon", range: "24\"", a: "D6+3", skill: "3+", s: "10", ap: "-2", d: "3", abilities: ["Blast"] }]
+        },
+        {
+          id: "great-cleaver-of-khorne",
+          name: "Great cleaver of Khorne",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "15", skill: "3+", s: "8", ap: "-2", d: "2", abilities: [] },
+            { name: "Strike", range: "Melee", a: "5", skill: "3+", s: "16", ap: "-4", d: "8", abilities: [] }
+          ]
+        },
+        {
+          id: "hades-gatling-cannon",
+          name: "Hades gatling cannon",
+          type: "ranged",
+          profiles: [
+            { name: "Hades gatling cannon", range: "48\"", a: "12", skill: "3+", s: "8", ap: "-2", d: "2", abilities: ["Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "ichor-cannon",
+          name: "Ichor cannon",
+          type: "ranged",
+          profiles: [{ name: "Ichor cannon", range: "48\"", a: "2D6", skill: "3+", s: "7", ap: "-2", d: "2", abilities: ["Blast"] }]
+        },
+        {
+          id: "skullhurler",
+          name: "Skullhurler",
+          type: "ranged",
+          profiles: [{ name: "Skullhurler", range: "60\"", a: "2D6", skill: "3+", s: "14", ap: "-3", d: "3", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6+2",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "plough-through-the-enemy-chaos-space-marines",
+          name: "Plough Through the Enemy",
+          label: "Plough Through the Enemy",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "After this model resolves its attacks, during the Fight phase, if this model has destroyed one or more enemy units this phase:\n  For each enemy unit within 6\" of this model: That unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-8 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -4 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Khorne Lord of Skulls",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "daemongore-cannon": "Daemongore cannon",
+        "gorestorm-cannon": "Gorestorm cannon",
+        "great-cleaver-of-khorne": "Great cleaver of Khorne",
+        "hades-gatling-cannon": "Hades gatling cannon",
+        "ichor-cannon": "Ichor cannon",
+        skullhurler: "Skullhurler"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Khorne Lord of Skulls",
+            label: "Khorne Lord of Skulls",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["daemongore-cannon", 1]], [["gorestorm-cannon", 1]], [["ichor-cannon", 1]]] },
+              { picks: 1, repeats: false, choices: [[["great-cleaver-of-khorne", 1]]] },
+              { picks: 1, repeats: false, choices: [[["hades-gatling-cannon", 1]], [["skullhurler", 1]]] }
+            ],
+            alternate: [],
+            template: [["gorestorm-cannon", 1], ["great-cleaver-of-khorne", 1], ["hades-gatling-cannon", 1]],
+            bare: 0,
+            caps: [
+              ["daemongore-cannon", 1],
+              ["gorestorm-cannon", 1],
+              ["great-cleaver-of-khorne", 1],
+              ["hades-gatling-cannon", 1],
+              ["ichor-cannon", 1],
+              ["skullhurler", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1], [0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "kravek-morne",
+      name: "Kravek Morne",
+      aliases: [],
+      bsdata: ["eec8-c21f-c284-a682"],
+      itemRefs: {
+        "a7b6-2710-fbb1-a5e5": "baleflamer",
+        "d6a0-28c1-8216-d678": "baleflamer",
+        "efe4-e927-efcf-409f": "baleflamer",
+        "4833-dfd9-5909-77e7": "combi-bolter-kravek-morne",
+        "4548-eca4-9416-0bdf": "last-argument-and-power-fist",
+        "a51f-93de-8d90-141d": "servo-harness"
+      },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Chaos", "Chaos Undivided", "Terminator", "Kravek Morne"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Infantry", "Character", "Epic Hero", "Chaos", "Chaos Undivided", "Terminator", "Kravek Morne", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 130, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "architect-of-ruin-chaos-space-marines",
+        "deep-strike",
+        "headlong-destruction-chaos-space-marines",
+        "leader",
+        "dark-pacts-chaos-space-marines"
+      ],
+      profiles: [{ name: "Kravek Morne", stats: { M: "5\"", T: "6", SV: "2+", W: "6", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "50mm",
+      weapons: [
+        {
+          id: "baleflamer",
+          name: "Baleflamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Baleflamer",
+              range: "12\"",
+              a: "D6+3",
+              skill: "N/A",
+              s: "6",
+              ap: "-1",
+              d: "2",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "combi-bolter-kravek-morne",
+          name: "Combi-bolter",
+          type: "ranged",
+          profiles: [{ name: "Combi-bolter", range: "24\"", a: "2", skill: "2+", s: "5", ap: "-1", d: "1", abilities: ["Rapid Fire 2"] }]
+        },
+        {
+          id: "last-argument-and-power-fist",
+          name: "Last Argument and power fist",
+          type: "melee",
+          profiles: [
+            {
+              name: "Last Argument and power fist",
+              range: "Melee",
+              a: "7",
+              skill: "2+",
+              s: "10",
+              ap: "-2",
+              d: "2",
+              abilities: ["Devastating Wounds"]
+            }
+          ]
+        },
+        {
+          id: "servo-harness",
+          name: "Servo-harness",
+          type: "melee",
+          profiles: [
+            {
+              name: "Servo-harness",
+              range: "Melee",
+              a: "3",
+              skill: "2+",
+              s: "6",
+              ap: "-2",
+              d: "2",
+              abilities: ["Extra Attacks", "Anti-Vehicle 2+"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "architect-of-ruin-chaos-space-marines",
+          name: "Architect of Ruin",
+          label: "Architect of Ruin",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "At the start of the first battle round:\n  - Select one enemy unit (referred to below as the hated foe selection) (your Hated Foe target). When your Hated Foe target is destroyed, you may select one enemy unit (referred to below as the hated foe selection) to replace it. Only one such designation can be active for this unit. For the rest of the battle, each time this model makes an attack against it, while this unit is designated as Hated Foe, you can re-roll Wound rolls for attacks made by this model.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "headlong-destruction-chaos-space-marines",
+          name: "Headlong Destruction",
+          label: "Headlong Destruction",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "If the target is the closest eligible target, improve this unit's Armour Penetration characteristic by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Kravek Morne",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        baleflamer: "Baleflamer",
+        "combi-bolter-kravek-morne": "Combi-bolter",
+        "last-argument-and-power-fist": "Last Argument and power fist",
+        "servo-harness": "Servo-harness"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Kravek Morne",
+            label: "Kravek Morne",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["baleflamer", 1], ["combi-bolter-kravek-morne", 1], ["last-argument-and-power-fist", 1], ["servo-harness", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["baleflamer", 1], ["combi-bolter-kravek-morne", 1], ["last-argument-and-power-fist", 1], ["servo-harness", 1]],
+            bare: 0,
+            caps: [["baleflamer", 1], ["combi-bolter-kravek-morne", 1], ["last-argument-and-power-fist", 1], ["servo-harness", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: [],
+        groups: [
+          {
+            role: "leader",
+            ids: ["chaos-terminator-squad", "mutilators", "obliterators"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: null,
+            excludedDetachment: "pactbound-zealots",
+            sharedKeyword: null
+          },
+          {
+            role: "leader",
+            ids: ["chaos-terminator-squad", "mutilators", "obliterators"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Chaos Undivided"
+          },
+          {
+            role: "leader",
+            ids: ["chaos-terminator-squad", "mutilators", "obliterators"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Nurgle"
+          },
+          {
+            role: "leader",
+            ids: ["chaos-terminator-squad", "mutilators", "obliterators"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Khorne"
+          },
+          {
+            role: "leader",
+            ids: ["chaos-terminator-squad", "mutilators", "obliterators"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Tzeentch"
+          },
+          {
+            role: "leader",
+            ids: ["chaos-terminator-squad", "mutilators", "obliterators"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Slaanesh"
+          }
+        ]
+      }
+    },
+    {
+      id: "legionaries",
+      name: "Legionaries",
+      aliases: [],
+      bsdata: ["615-e6bf-cfd2-9384"],
+      itemRefs: {
+        "ecd7-1e10-bc63-c4c6": "accursed-weapon",
+        "ee07-1b83-5f90-4002": "accursed-weapon",
+        "7297-9514-81bc-c415": "balefire-tome",
+        "3854-44a6-5746-d602": "close-combat-weapon-legionaries",
+        "b12c-308b-9920-b09a": "close-combat-weapon-legionaries",
+        "28f7-c1cc-3438-cf4c": "flamer",
+        "a95-5c40-8acc-bbde": "flamer",
+        "aad4-5ec4-cc9e-115f": "flamer",
+        "d77d-7b5a-d160-93a": "flamer",
+        "e9cb-69af-41c7-3e59": "havoc-autocannon-legionaries",
+        "2a05-4952-e811-64c3": "heavy-bolter",
+        "50ec-46b4-194a-a3ed": "heavy-bolter",
+        "45d1-cad9-e49e-4388": "heavy-melee-weapon",
+        "94b3-f0dc-1691-4dca": "lascannon-legionaries",
+        "f0ee-44c4-e1b1-42d": "meltagun",
+        "6f4b-6cd0-b7db-56c0": "missile-launcher",
+        "a015-477e-cd3b-6280": "missile-launcher",
+        "fbc0-6bf0-7d69-ee67": "reaper-chaincannon"
+      },
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Battleline", "Chaos", "Grenades", "Legionaries"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Infantry", "Battleline", "Chaos", "Grenades", "Legionaries", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: false,
+      points: [[5, null, 95, null, null], [6, 10, 180, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["veterans-of-the-long-war-chaos-space-marines", "chaos-icon-chaos-space-marines", "dark-pacts-chaos-space-marines"],
+      profiles: [{ name: "Legionary", stats: { M: "6\"", T: "5", SV: "3+", W: "2", LD: "6+", OC: "2", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "accursed-weapon",
+          name: "Accursed weapon",
+          type: "melee",
+          profiles: [{ name: "Accursed weapon", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "astartes-chainsword",
+          name: "Astartes chainsword",
+          type: "melee",
+          profiles: [{ name: "Astartes chainsword", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "balefire-tome",
+          name: "Balefire tome",
+          type: "ranged",
+          profiles: [{ name: "Balefire tome", range: "18\"", a: "2", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Psychic"] }]
+        },
+        {
+          id: "bolt-pistol-legionaries",
+          name: "Bolt pistol",
+          type: "ranged",
+          profiles: [{ name: "Bolt pistol", range: "12\"", a: "1", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "boltgun-legionaries",
+          name: "Boltgun",
+          type: "ranged",
+          profiles: [{ name: "Boltgun", range: "24\"", a: "2", skill: "3+", s: "5", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "close-combat-weapon-legionaries",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close Combat Weapon", range: "Melee", a: "3", skill: "3+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "flamer",
+          name: "Flamer",
+          type: "ranged",
+          profiles: [
+            { name: "Flamer", range: "12\"", a: "D6", skill: "N/A", s: "4", ap: "0", d: "1", abilities: ["Ignores Cover", "Torrent"] }
+          ]
+        },
+        {
+          id: "havoc-autocannon-legionaries",
+          name: "Havoc autocannon",
+          type: "ranged",
+          profiles: [{ name: "Havoc autocannon", range: "48\"", a: "2", skill: "4+", s: "9", ap: "-1", d: "3", abilities: [] }]
+        },
+        {
+          id: "heavy-bolter",
+          name: "Heavy bolter",
+          type: "ranged",
+          profiles: [
+            { name: "Heavy bolter", range: "36\"", a: "3", skill: "4+", s: "5", ap: "-1", d: "2", abilities: ["Heavy", "Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "heavy-melee-weapon",
+          name: "Heavy melee weapon",
+          type: "melee",
+          profiles: [{ name: "Heavy melee weapon", range: "Melee", a: "3", skill: "3+", s: "8", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "lascannon-legionaries",
+          name: "Lascannon",
+          type: "ranged",
+          profiles: [{ name: "Lascannon", range: "48\"", a: "1", skill: "4+", s: "12", ap: "-3", d: "D6+1", abilities: ["Heavy"] }]
+        },
+        {
+          id: "meltagun",
+          name: "Meltagun",
+          type: "ranged",
+          profiles: [{ name: "Meltagun", range: "12\"", a: "1", skill: "3+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2"] }]
+        },
+        {
+          id: "missile-launcher",
+          name: "Missile launcher",
+          type: "ranged",
+          profiles: [
+            { name: "Krak", range: "48\"", a: "1", skill: "4+", s: "9", ap: "-2", d: "D6", abilities: ["Heavy"] },
+            { name: "Frag", range: "48\"", a: "D6", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Blast", "Heavy"] }
+          ]
+        },
+        {
+          id: "plasma-gun",
+          name: "Plasma gun",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "24\"", a: "1", skill: "3+", s: "7", ap: "-2", d: "1", abilities: ["Rapid Fire 1"] },
+            { name: "Supercharge", range: "24\"", a: "1", skill: "3+", s: "8", ap: "-3", d: "2", abilities: ["Hazardous", "Rapid Fire 1"] }
+          ]
+        },
+        {
+          id: "plasma-pistol",
+          name: "Plasma pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "12\"", a: "1", skill: "3+", s: "7", ap: "-2", d: "1", abilities: ["Pistol"] },
+            { name: "Supercharge", range: "12\"", a: "1", skill: "3+", s: "8", ap: "-3", d: "2", abilities: ["Hazardous", "Pistol"] }
+          ]
+        },
+        {
+          id: "reaper-chaincannon",
+          name: "Reaper chaincannon",
+          type: "ranged",
+          profiles: [{ name: "Reaper chaincannon", range: "24\"", a: "8", skill: "4+", s: "5", ap: "0", d: "1", abilities: ["Heavy"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "veterans-of-the-long-war-chaos-space-marines",
+          name: "Veterans of the Long War",
+          label: "Veterans of the Long War",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "While making melee attacks:\n  - While the target is not within range of an objective marker, you can re-roll Wound rolls of 1.\n  - While the target is within range of an objective marker, you can re-roll Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "chaos-icon-chaos-space-marines",
+          name: "Chaos Icon",
+          label: "Chaos Icon",
+          kind: "unit",
+          wargear: "chaos-icon",
+          phases: ["shooting", "fight"],
+          text: "Each time this unit makes a Dark Pact, you can use this ability, until the end of the phase, you can re-roll a failed Battle-shock roll.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Aspiring Champion",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Legionary",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "accursed-weapon": "Accursed weapon",
+        "astartes-chainsword": "Astartes chainsword",
+        "balefire-tome": "Balefire tome",
+        "bolt-pistol-legionaries": "Bolt pistol",
+        "boltgun-legionaries": "Boltgun",
+        "close-combat-weapon-legionaries": "Close combat weapon",
+        flamer: "Flamer",
+        "havoc-autocannon-legionaries": "Havoc autocannon",
+        "heavy-bolter": "Heavy bolter",
+        "heavy-melee-weapon": "Heavy melee weapon",
+        "lascannon-legionaries": "Lascannon",
+        meltagun: "Meltagun",
+        "missile-launcher": "Missile launcher",
+        "plasma-gun": "Plasma gun",
+        "plasma-pistol": "Plasma pistol",
+        "reaper-chaincannon": "Reaper chaincannon",
+        "chaos-icon": "Chaos icon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Aspiring Champion",
+            label: "Aspiring Champion",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["chaos-icon", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["accursed-weapon", 1], ["astartes-chainsword", 1]],
+                  [["accursed-weapon", 1], ["bolt-pistol-legionaries", 1]],
+                  [["accursed-weapon", 1], ["boltgun-legionaries", 1]],
+                  [["accursed-weapon", 1], ["heavy-melee-weapon", 1]],
+                  [["accursed-weapon", 1], ["plasma-pistol", 1]],
+                  [["accursed-weapon", 2]],
+                  [["astartes-chainsword", 1], ["bolt-pistol-legionaries", 1]],
+                  [["astartes-chainsword", 1], ["boltgun-legionaries", 1]],
+                  [["astartes-chainsword", 1], ["heavy-melee-weapon", 1], ["plasma-pistol", 1]],
+                  [["astartes-chainsword", 1], ["heavy-melee-weapon", 1]],
+                  [["astartes-chainsword", 1], ["plasma-pistol", 1]],
+                  [["astartes-chainsword", 2]],
+                  [["bolt-pistol-legionaries", 1], ["boltgun-legionaries", 1]],
+                  [["bolt-pistol-legionaries", 1], ["heavy-melee-weapon", 1]],
+                  [["bolt-pistol-legionaries", 1], ["plasma-pistol", 1]],
+                  [["boltgun-legionaries", 1], ["heavy-melee-weapon", 1]],
+                  [["boltgun-legionaries", 1], ["plasma-pistol", 1]],
+                  [["heavy-melee-weapon", 1], ["plasma-pistol", 1]],
+                  [["heavy-melee-weapon", 2]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon-legionaries", 1]]] }
+            ],
+            alternate: [],
+            template: [["bolt-pistol-legionaries", 1], ["boltgun-legionaries", 1], ["close-combat-weapon-legionaries", 1]],
+            bare: 0,
+            caps: [
+              ["accursed-weapon", 2],
+              ["astartes-chainsword", 2],
+              ["bolt-pistol-legionaries", 1],
+              ["boltgun-legionaries", 1],
+              ["chaos-icon", 1],
+              ["close-combat-weapon-legionaries", 1],
+              ["heavy-melee-weapon", 2],
+              ["plasma-pistol", 2]
+            ],
+            individual: false
+          },
+          {
+            name: "Legionary",
+            label: "Legionary",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["chaos-icon", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["astartes-chainsword", 1], ["plasma-pistol", 1]],
+                  [["astartes-chainsword", 1]],
+                  [["balefire-tome", 1]],
+                  [["boltgun-legionaries", 1]],
+                  [["flamer", 1]],
+                  [["havoc-autocannon-legionaries", 1]],
+                  [["heavy-bolter", 1]],
+                  [["heavy-melee-weapon", 1]],
+                  [["lascannon-legionaries", 1]],
+                  [["meltagun", 1]],
+                  [["missile-launcher", 1]],
+                  [["plasma-gun", 1]],
+                  [["reaper-chaincannon", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["bolt-pistol-legionaries", 1], ["close-combat-weapon-legionaries", 1]]] }
+            ],
+            alternate: [],
+            template: [["bolt-pistol-legionaries", 1], ["boltgun-legionaries", 1], ["close-combat-weapon-legionaries", 1]],
+            bare: 0,
+            caps: [
+              ["balefire-tome", 1],
+              ["chaos-icon", 1],
+              ["flamer", 1],
+              ["havoc-autocannon-legionaries", 1],
+              ["heavy-bolter", 1],
+              ["heavy-melee-weapon", 1],
+              ["lascannon-legionaries", 1],
+              ["meltagun", 1],
+              ["missile-launcher", 1],
+              ["plasma-gun", 1],
+              ["plasma-pistol", 1],
+              ["reaper-chaincannon", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: null, points: [[0, 1, null]], choices: [[["chaos-icon", 1]]] },
+          {
+            row: "Legionary",
+            points: [[0, 1, null], [10, 2, null]],
+            choices: [
+              [["flamer", 1]],
+              [["havoc-autocannon-legionaries", 1]],
+              [["heavy-bolter", 1]],
+              [["lascannon-legionaries", 1]],
+              [["meltagun", 1]],
+              [["missile-launcher", 1]],
+              [["plasma-gun", 1]],
+              [["plasma-pistol", 1]],
+              [["reaper-chaincannon", 1]]
+            ]
+          },
+          { row: "Legionary", points: [[0, 1, null]], choices: [[["balefire-tome", 1]]] },
+          { row: "Legionary", points: [[0, 1, null]], choices: [[["heavy-melee-weapon", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [12], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [3], [0]] },
+                    { mode: "regular", picks: [[0], [3], [0]] },
+                    { mode: "regular", picks: [[0], [3], [0]] },
+                    { mode: "regular", picks: [[0], [3], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [12], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [3], [0]] },
+                    { mode: "regular", picks: [[0], [3], [0]] },
+                    { mode: "regular", picks: [[0], [3], [0]] },
+                    { mode: "regular", picks: [[0], [3], [0]] },
+                    { mode: "regular", picks: [[0], [3], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [12], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [3], [0]] },
+                    { mode: "regular", picks: [[0], [3], [0]] },
+                    { mode: "regular", picks: [[0], [3], [0]] },
+                    { mode: "regular", picks: [[0], [3], [0]] },
+                    { mode: "regular", picks: [[0], [3], [0]] },
+                    { mode: "regular", picks: [[0], [3], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [12], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [3], [0]] },
+                    { mode: "regular", picks: [[0], [3], [0]] },
+                    { mode: "regular", picks: [[0], [3], [0]] },
+                    { mode: "regular", picks: [[0], [3], [0]] },
+                    { mode: "regular", picks: [[0], [3], [0]] },
+                    { mode: "regular", picks: [[0], [3], [0]] },
+                    { mode: "regular", picks: [[0], [3], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [12], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [3], [0]] },
+                    { mode: "regular", picks: [[0], [3], [0]] },
+                    { mode: "regular", picks: [[0], [3], [0]] },
+                    { mode: "regular", picks: [[0], [3], [0]] },
+                    { mode: "regular", picks: [[0], [3], [0]] },
+                    { mode: "regular", picks: [[0], [3], [0]] },
+                    { mode: "regular", picks: [[0], [3], [0]] },
+                    { mode: "regular", picks: [[0], [3], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [12], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [3], [0]] },
+                    { mode: "regular", picks: [[0], [3], [0]] },
+                    { mode: "regular", picks: [[0], [3], [0]] },
+                    { mode: "regular", picks: [[0], [3], [0]] },
+                    { mode: "regular", picks: [[0], [3], [0]] },
+                    { mode: "regular", picks: [[0], [3], [0]] },
+                    { mode: "regular", picks: [[0], [3], [0]] },
+                    { mode: "regular", picks: [[0], [3], [0]] },
+                    { mode: "regular", picks: [[0], [3], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "lord-discordant-on-helstalker",
+      name: "Lord Discordant on Helstalker",
+      aliases: [],
+      bsdata: ["46e1-2159-7c26-9105"],
+      itemRefs: {
+        "a7b6-2710-fbb1-a5e5": "baleflamer",
+        "d6a0-28c1-8216-d678": "baleflamer",
+        "efe4-e927-efcf-409f": "baleflamer",
+        "7793-9fa8-84f7-3454": "bladed-limbs",
+        "a12a-4a92-aef-2ccc": "bolt-pistol-lord-discordant-on-helstalker",
+        "2c61-621f-9a2e-f681": "helstalker-autocannon",
+        "9c89-2141-493-1a45": "impaler-chainglaive",
+        "1f81-f4f5-24bb-812c": "magma-cutter",
+        "6272-39e1-57b1-487a": "magma-cutter",
+        "afc2-4722-d347-dce1": "magma-cutter",
+        "62ab-b83f-26b-b699": "techno-virus-injector"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Character", "Chaos", "Daemon", "Lord Discordant", "Lord Discordant on Helstalker"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Mounted", "Character", "Chaos", "Daemon", "Lord Discordant", "Lord Discordant on Helstalker", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: true,
+      points: [[1, null, 155, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["corrupt-machine-spirits-chaos-space-marines", "spirit-thief-chaos-space-marines", "dark-pacts-chaos-space-marines"],
+      profiles: [
+        { name: "Lord Discordant on Helstalker", stats: { M: "14\"", T: "9", SV: "2+", W: "10", LD: "6+", OC: "4", INV: "4+" }, notes: "" }
+      ],
+      base: "120 x 92mm",
+      weapons: [
+        {
+          id: "baleflamer",
+          name: "Baleflamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Baleflamer",
+              range: "12\"",
+              a: "D6+3",
+              skill: "N/A",
+              s: "6",
+              ap: "-1",
+              d: "2",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "bladed-limbs",
+          name: "Bladed limbs",
+          type: "melee",
+          profiles: [{ name: "Bladed limbs", range: "Melee", a: "4", skill: "3+", s: "6", ap: "-1", d: "2", abilities: ["Extra Attacks"] }]
+        },
+        {
+          id: "bolt-pistol-lord-discordant-on-helstalker",
+          name: "Bolt Pistol",
+          type: "ranged",
+          profiles: [{ name: "Bolt Pistol", range: "12\"", a: "1", skill: "2+", s: "5", ap: "-1", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "helstalker-autocannon",
+          name: "Helstalker autocannon",
+          type: "ranged",
+          profiles: [{ name: "Helstalker autocannon", range: "48\"", a: "3", skill: "2+", s: "9", ap: "-1", d: "3", abilities: [] }]
+        },
+        {
+          id: "impaler-chainglaive",
+          name: "Impaler chainglaive",
+          type: "melee",
+          profiles: [{ name: "Impaler chainglaive", range: "Melee", a: "5", skill: "2+", s: "8", ap: "-3", d: "3", abilities: ["Lance"] }]
+        },
+        {
+          id: "magma-cutter",
+          name: "Magma cutter",
+          type: "ranged",
+          profiles: [{ name: "Magma cutter", range: "6\"", a: "2", skill: "3+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2"] }]
+        },
+        {
+          id: "techno-virus-injector",
+          name: "Techno-virus injector",
+          type: "melee",
+          profiles: [
+            {
+              name: "Techno-virus injector",
+              range: "Melee",
+              a: "1",
+              skill: "3+",
+              s: "3",
+              ap: "-3",
+              d: "2",
+              abilities: ["Anti-Vehicle 2+", "Extra Attacks"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "corrupt-machine-spirits-chaos-space-marines",
+          name: "Corrupt Machine Spirits",
+          label: "Corrupt Machine Spirits",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "At the start of your Shooting phase:\n  - Select one enemy VEHICLE unit within 12\" of this model visible to this model:\n    - Roll one D6:\n      - On 1: Nothing happens.\n      - On 2-3: That unit suffers D3 mortal wounds.\n      - On 4-5: That unit suffers 3 mortal wounds.\n      - On 6: That unit suffers D3+3 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "spirit-thief-chaos-space-marines",
+          name: "Spirit Thief",
+          label: "Spirit Thief",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "At the start of your Shooting phase:\n  - Select one enemy VEHICLE unit visible to this model (your Spirit Thief Target). Until the end of the phase, each time a friendly unit makes an attack against it, you can re-roll Wound rolls of 1 for attacks made by friendly HERETIC ASTARTES models.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Lord Discordant on Helstalker",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        baleflamer: "Baleflamer",
+        "bladed-limbs": "Bladed limbs",
+        "bolt-pistol-lord-discordant-on-helstalker": "Bolt Pistol",
+        "helstalker-autocannon": "Helstalker autocannon",
+        "impaler-chainglaive": "Impaler chainglaive",
+        "magma-cutter": "Magma cutter",
+        "techno-virus-injector": "Techno-virus injector"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Lord Discordant on Helstalker",
+            label: "Lord Discordant on Helstalker",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["baleflamer", 1]], [["helstalker-autocannon", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["bladed-limbs", 1], ["bolt-pistol-lord-discordant-on-helstalker", 1], ["impaler-chainglaive", 1]]]
+              },
+              { picks: 1, repeats: false, choices: [[["magma-cutter", 1]], [["techno-virus-injector", 1]]] }
+            ],
+            alternate: [],
+            template: [
+              ["bladed-limbs", 1],
+              ["bolt-pistol-lord-discordant-on-helstalker", 1],
+              ["helstalker-autocannon", 1],
+              ["impaler-chainglaive", 1],
+              ["techno-virus-injector", 1]
+            ],
+            bare: 0,
+            caps: [
+              ["baleflamer", 1],
+              ["bladed-limbs", 1],
+              ["bolt-pistol-lord-discordant-on-helstalker", 1],
+              ["helstalker-autocannon", 1],
+              ["impaler-chainglaive", 1],
+              ["magma-cutter", 1],
+              ["techno-virus-injector", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1], [0], [1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "master-of-executions",
+      name: "Master of Executions",
+      aliases: [],
+      bsdata: ["da34-7071-8658-a453"],
+      itemRefs: { "233b-1a09-2b02-7c73": "axe-of-dismemberment" },
+      role: "character",
+      attachmentRole: "support",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Grenades", "Chaos", "Master of Executions"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Infantry", "Character", "Grenades", "Chaos", "Master of Executions", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: true,
+      points: [[1, null, 75, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "trophy-taker-chaos-space-marines",
+        "warp-sighted-butcher-chaos-space-marines",
+        "support",
+        "dark-pacts-chaos-space-marines"
+      ],
+      profiles: [{ name: "Master of Executions", stats: { M: "6\"", T: "5", SV: "3+", W: "4", LD: "6+", OC: "1", INV: "-" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "axe-of-dismemberment",
+          name: "Axe of dismemberment",
+          type: "melee",
+          profiles: [
+            {
+              name: "Axe of dismemberment",
+              range: "Melee",
+              a: "5",
+              skill: "2+",
+              s: "7",
+              ap: "-2",
+              d: "2",
+              abilities: ["Devastating Wounds", "Precision"]
+            }
+          ]
+        },
+        {
+          id: "bolt-pistol-master-of-executions",
+          name: "Bolt pistol",
+          type: "ranged",
+          profiles: [{ name: "Bolt pistol", range: "12\"", a: "1", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Pistol"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "trophy-taker-chaos-space-marines",
+          name: "Trophy Taker",
+          label: "Trophy Taker",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "Each time this model destroys an enemy CHARACTER model, you gain 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "warp-sighted-butcher-chaos-space-marines",
+          name: "Warp-sighted Butcher",
+          label: "Warp-sighted Butcher",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "While this model is leading a unit, while making melee attacks, while the target unit is below its Starting Strength:\n  - You can re-roll Hit rolls.\n  - While this model is Below Half-strength, you can re-roll Wound rolls.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "support",
+          name: "Support",
+          label: "Support",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Master of Executions",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "axe-of-dismemberment": "Axe of dismemberment", "bolt-pistol-master-of-executions": "Bolt pistol" },
+      loadout: {
+        rows: [
+          {
+            name: "Master of Executions",
+            label: "Master of Executions",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["axe-of-dismemberment", 1], ["bolt-pistol-master-of-executions", 1]]] }],
+            alternate: [],
+            template: [["axe-of-dismemberment", 1], ["bolt-pistol-master-of-executions", 1]],
+            bare: 0,
+            caps: [["axe-of-dismemberment", 1], ["bolt-pistol-master-of-executions", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: [],
+        groups: [
+          {
+            role: "support",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: null,
+            excludedDetachment: "pactbound-zealots",
+            sharedKeyword: null
+          },
+          {
+            role: "support",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Chaos Undivided"
+          },
+          {
+            role: "support",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Nurgle"
+          },
+          {
+            role: "support",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Khorne"
+          },
+          {
+            role: "support",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Tzeentch"
+          },
+          {
+            role: "support",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Slaanesh"
+          }
+        ]
+      }
+    },
+    {
+      id: "master-of-possession",
+      name: "Master of Possession",
+      aliases: [],
+      bsdata: ["287f-7d48-59cf-dc1e"],
+      itemRefs: { "1d4-7e6b-efa1-e660": "rite-of-possession", "74b9-5381-f972-7992": "staff-of-possession" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Psyker", "Chaos", "Master of Possession"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Infantry", "Character", "Psyker", "Chaos", "Master of Possession", "Heretic Astartes"],
+      detachmentKeywords: [["Shadow Legion", "shadow-legion"]],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: true,
+      points: [[1, null, 65, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["daemonkin-chaos-space-marines", "leader", "sacrificial-dagger-chaos-space-marines", "dark-pacts-chaos-space-marines"],
+      profiles: [{ name: "Master of Possession", stats: { M: "8\"", T: "5", SV: "3+", W: "4", LD: "6+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "bolt-pistol-master-of-possession",
+          name: "Bolt pistol",
+          type: "ranged",
+          profiles: [{ name: "Bolt pistol", range: "12\"", a: "1", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "rite-of-possession",
+          name: "Rite of Possession",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Witchfire",
+              range: "18\"",
+              a: "2",
+              skill: "3+",
+              s: "4",
+              ap: "-3",
+              d: "2",
+              abilities: ["Anti-Psyker 2+", "Pistol", "Precision", "Psychic"]
+            },
+            {
+              name: "Focused witchfire",
+              range: "18\"",
+              a: "2",
+              skill: "3+",
+              s: "6",
+              ap: "-3",
+              d: "3",
+              abilities: ["Anti-Psyker 2+", "Hazardous", "Pistol", "Precision", "Psychic"]
+            }
+          ]
+        },
+        {
+          id: "staff-of-possession",
+          name: "Staff of possession",
+          type: "melee",
+          profiles: [
+            {
+              name: "Staff of possession",
+              range: "Melee",
+              a: "4",
+              skill: "3+",
+              s: "6",
+              ap: "-1",
+              d: "D3",
+              abilities: ["Anti-Psyker 2+", "Psychic"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "daemonkin-chaos-space-marines",
+          name: "Daemonkin (Psychic)",
+          label: "Daemonkin (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "charge"],
+          text: "While this model is leading a unit:\n  - Add 1 to this unit's Advance rolls.\n  - Add 1 to this unit's Charge rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "sacrificial-dagger-chaos-space-marines",
+          name: "Sacrificial Dagger",
+          label: "Sacrificial Dagger",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "When this unit is selected to shoot, you can use this ability or when this unit is selected to fight, you can use this ability, once per phase per unit, until the end of the phase:\n  - This unit suffers 1 mortal wound.\n  - While making psychic attacks, add 1 to this model's Hit rolls.\n  - Add 1 to this model's Wound rolls.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Master of Possession",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "bolt-pistol-master-of-possession": "Bolt pistol",
+        "rite-of-possession": "Rite of Possession",
+        "staff-of-possession": "Staff of possession"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Master of Possession",
+            label: "Master of Possession",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["bolt-pistol-master-of-possession", 1], ["rite-of-possession", 1], ["staff-of-possession", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["bolt-pistol-master-of-possession", 1], ["rite-of-possession", 1], ["staff-of-possession", 1]],
+            bare: 0,
+            caps: [["bolt-pistol-master-of-possession", 1], ["rite-of-possession", 1], ["staff-of-possession", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: [],
+        groups: [
+          {
+            role: "leader",
+            ids: ["chosen", "legionaries", "nemesis-claw", "possessed", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: null,
+            excludedDetachment: "pactbound-zealots",
+            sharedKeyword: null
+          },
+          {
+            role: "leader",
+            ids: ["chosen", "legionaries", "nemesis-claw", "possessed", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Chaos Undivided"
+          },
+          {
+            role: "leader",
+            ids: ["chosen", "legionaries", "nemesis-claw", "possessed", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Nurgle"
+          },
+          {
+            role: "leader",
+            ids: ["chosen", "legionaries", "nemesis-claw", "possessed", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Khorne"
+          },
+          {
+            role: "leader",
+            ids: ["chosen", "legionaries", "nemesis-claw", "possessed", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Tzeentch"
+          },
+          {
+            role: "leader",
+            ids: ["chosen", "legionaries", "nemesis-claw", "possessed", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Slaanesh"
+          }
+        ]
+      }
+    },
+    {
+      id: "masters-of-the-maelstrom",
+      name: "Masters of the Maelstrom",
+      aliases: [],
+      bsdata: ["a998-9dce-fbab-8d32"],
+      itemRefs: {
+        "39f4-e0f6-87ad-8d91": "axe-of-ending",
+        "809e-891d-e370-30b1": "bionic-gauntlet",
+        "1e89-8159-1d9b-10b0": "bolt-pistol-masters-of-the-maelstrom",
+        "9e01-1f6c-fc74-3f29": "force-stave",
+        "b347-6f05-688e-c99c": "laspistol",
+        "b0e5-b0b1-3f9f-50d3": "londaxi-maimer",
+        "d2e9-f40a-6dd0-a80a": "mind-wrench",
+        "c9cd-d493-f259-10c4": "power-sabre",
+        "a962-9172-404c-d8df": "reductor-array"
+      },
+      role: "epic-hero",
+      attachmentRole: "support",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Epic Hero", "Grenades", "Chaos", "Chaos Undivided", "Masters of the Maelstrom", "Psyker"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Infantry", "Epic Hero", "Grenades", "Chaos", "Chaos Undivided", "Masters of the Maelstrom", "Psyker", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[5, null, 150, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "choice-samples-chaos-space-marines",
+        "fleet-command-chaos-space-marines",
+        "plunder-chaos-space-marines",
+        "support",
+        "dark-pacts-chaos-space-marines"
+      ],
+      profiles: [
+        { name: "Katar Garrix", stats: { M: "6\"", T: "5", SV: "3+", W: "4", LD: "6+", OC: "1", INV: "-" }, notes: "" },
+        { name: "The Enforcer", stats: { M: "6\"", T: "3", SV: "4+", W: "3", LD: "6+", OC: "1", INV: "-" }, notes: "" }
+      ],
+      base: "40mm",
+      weapons: [
+        {
+          id: "absolvor-bolt-pistol",
+          name: "Absolvor bolt pistol",
+          type: "ranged",
+          profiles: [{ name: "Absolvor bolt pistol", range: "18\"", a: "1", skill: "3+", s: "5", ap: "-1", d: "2", abilities: ["Pistol"] }]
+        },
+        {
+          id: "axe-of-ending",
+          name: "Axe of Ending",
+          type: "melee",
+          profiles: [
+            {
+              name: "Axe of Ending",
+              range: "Melee",
+              a: "6",
+              skill: "2+",
+              s: "6",
+              ap: "-2",
+              d: "2",
+              abilities: ["Anti-Character 2+", "Precision"]
+            }
+          ]
+        },
+        {
+          id: "bionic-gauntlet",
+          name: "Bionic gauntlet",
+          type: "melee",
+          profiles: [{ name: "Bionic gauntlet", range: "Melee", a: "1", skill: "2+", s: "6", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "bolt-pistol-masters-of-the-maelstrom",
+          name: "Bolt pistol",
+          type: "ranged",
+          profiles: [{ name: "Bolt pistol", range: "12\"", a: "1", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "force-stave",
+          name: "Force stave",
+          type: "melee",
+          profiles: [{ name: "Force stave", range: "Melee", a: "4", skill: "2+", s: "6", ap: "-2", d: "2", abilities: ["Psychic"] }]
+        },
+        {
+          id: "laspistol",
+          name: "Laspistol",
+          type: "ranged",
+          profiles: [{ name: "Laspistol", range: "12\"", a: "1", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "londaxi-maimer",
+          name: "Londaxi maimer",
+          type: "ranged",
+          profiles: [{ name: "Londaxi maimer", range: "18\"", a: "3", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Assault"] }]
+        },
+        {
+          id: "mind-wrench",
+          name: "Mind Wrench",
+          type: "ranged",
+          profiles: [
+            { name: "Mind Wrench", range: "12\"", a: "1", skill: "2+", s: "6", ap: "-2", d: "D6+1", abilities: ["Precision", "Psychic"] }
+          ]
+        },
+        {
+          id: "power-sabre",
+          name: "Power sabre",
+          type: "melee",
+          profiles: [{ name: "Power sabre", range: "Melee", a: "4", skill: "3+", s: "4", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "reductor-array",
+          name: "Reductor array",
+          type: "melee",
+          profiles: [{ name: "Reductor array", range: "Melee", a: "6", skill: "3+", s: "4", ap: "-2", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "choice-samples-chaos-space-marines",
+          name: "Choice Samples",
+          label: "Choice Samples",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "While this unit is below its Starting Strength, return 1 destroyed model to this unit, each with its full wounds remaining.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "fleet-command-chaos-space-marines",
+          name: "Fleet Command",
+          label: "Fleet Command",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "After deployment, you can use this ability, while this unit is on the battlefield or while the Transport this unit is embarked within is on the battlefield:\n  - Select up to 3 friendly HERETIC ASTARTES units:\n    - For each selected unit:\n      Choose one of the following:\n        - That unit can be set up on the battlefield.\n        - That unit can be placed into Strategic Reserves, ignoring any limits on units in Strategic Reserves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "plunder-chaos-space-marines",
+          name: "Plunder",
+          label: "Plunder",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "When this unit ends a Normal move, you can use this ability, once per battle per unit:\n  - Select one enemy unit visible to this model that is within 12\" of this unit:\n    - Roll one D6: on a 2+, that unit suffers D3+1 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "support",
+          name: "Support",
+          label: "Support",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Garreon the Corpsemaster",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Garlon Souleater",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Katar Garrix",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Captain Sargotta",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "The Enforcer",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "absolvor-bolt-pistol": "Absolvor bolt pistol",
+        "axe-of-ending": "Axe of Ending",
+        "bionic-gauntlet": "Bionic gauntlet",
+        "bolt-pistol-masters-of-the-maelstrom": "Bolt pistol",
+        "force-stave": "Force stave",
+        laspistol: "Laspistol",
+        "londaxi-maimer": "Londaxi maimer",
+        "mind-wrench": "Mind Wrench",
+        "power-sabre": "Power sabre",
+        "reductor-array": "Reductor array"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Garreon the Corpsemaster",
+            label: "Garreon the Corpsemaster",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["absolvor-bolt-pistol", 1], ["reductor-array", 1]]] }],
+            alternate: [],
+            template: [["absolvor-bolt-pistol", 1], ["reductor-array", 1]],
+            bare: 0,
+            caps: [["absolvor-bolt-pistol", 1], ["reductor-array", 1]],
+            individual: false
+          },
+          {
+            name: "Garlon Souleater",
+            label: "Garlon Souleater",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["force-stave", 1], ["mind-wrench", 1]]] }],
+            alternate: [],
+            template: [["force-stave", 1], ["mind-wrench", 1]],
+            bare: 0,
+            caps: [["force-stave", 1], ["mind-wrench", 1]],
+            individual: false
+          },
+          {
+            name: "Katar Garrix",
+            label: "Katar Garrix",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["axe-of-ending", 1], ["bolt-pistol-masters-of-the-maelstrom", 1]]] }],
+            alternate: [],
+            template: [["axe-of-ending", 1], ["bolt-pistol-masters-of-the-maelstrom", 1]],
+            bare: 0,
+            caps: [["axe-of-ending", 1], ["bolt-pistol-masters-of-the-maelstrom", 1]],
+            individual: false
+          },
+          {
+            name: "Captain Sargotta",
+            label: "Captain Sargotta",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["laspistol", 1], ["power-sabre", 1]]] }],
+            alternate: [],
+            template: [["laspistol", 1], ["power-sabre", 1]],
+            bare: 0,
+            caps: [["laspistol", 1], ["power-sabre", 1]],
+            individual: false
+          },
+          {
+            name: "The Enforcer",
+            label: "The Enforcer",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["bionic-gauntlet", 1], ["londaxi-maimer", 1]]] }],
+            alternate: [],
+            template: [["bionic-gauntlet", 1], ["londaxi-maimer", 1]],
+            bare: 0,
+            caps: [["bionic-gauntlet", 1], ["londaxi-maimer", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 1, 1, 1, 1],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: {
+        ids: [],
+        groups: [
+          {
+            role: "support",
+            ids: ["chosen", "legionaries", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: null,
+            excludedDetachment: "pactbound-zealots",
+            sharedKeyword: null
+          },
+          {
+            role: "support",
+            ids: ["chosen", "legionaries", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Chaos Undivided"
+          },
+          {
+            role: "support",
+            ids: ["chosen", "legionaries", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Nurgle"
+          },
+          {
+            role: "support",
+            ids: ["chosen", "legionaries", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Khorne"
+          },
+          {
+            role: "support",
+            ids: ["chosen", "legionaries", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Tzeentch"
+          },
+          {
+            role: "support",
+            ids: ["chosen", "legionaries", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Slaanesh"
+          }
+        ]
+      }
+    },
+    {
+      id: "maulerfiend",
+      name: "Maulerfiend",
+      aliases: [],
+      bsdata: ["d37d-7e8f-341b-c67c"],
+      itemRefs: { "762a-30ef-ed85-945e": "lasher-tendrils", "c282-992e-9d74-f62a": "maulerfiend-fists" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Chaos", "Daemon", "Maulerfiend"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Vehicle", "Walker", "Chaos", "Daemon", "Maulerfiend", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: false,
+      points: [[1, null, 125, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["siege-crawler-chaos-space-marines", "deadly-demise", "damaged", "dark-pacts-chaos-space-marines"],
+      profiles: [{ name: "Maulerfiend", stats: { M: "10\"", T: "10", SV: "3+", W: "12", LD: "6+", OC: "3", INV: "5+" }, notes: "" }],
+      base: "120 x 92mm",
+      weapons: [
+        {
+          id: "lasher-tendrils",
+          name: "Lasher tendrils",
+          type: "melee",
+          profiles: [
+            { name: "Lasher tendrils", range: "Melee", a: "6", skill: "3+", s: "7", ap: "-1", d: "1", abilities: ["Extra Attacks"] }
+          ]
+        },
+        {
+          id: "magma-cutters",
+          name: "Magma cutters",
+          type: "ranged",
+          profiles: [{ name: "Magma cutters", range: "6\"", a: "2", skill: "3+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2"] }]
+        },
+        {
+          id: "maulerfiend-fists",
+          name: "Maulerfiend fists",
+          type: "melee",
+          profiles: [{ name: "Maulerfiend fists", range: "Melee", a: "6", skill: "3+", s: "14", ap: "-2", d: "D6+1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "siege-crawler-chaos-space-marines",
+          name: "Siege Crawler",
+          label: "Siege Crawler",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "charge"],
+          text: "You can use this ability: This model ignores any modifiers to its Move characteristics.\nThis model ignores any modifiers to its Charge and Advance rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Maulerfiend",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "lasher-tendrils": "Lasher tendrils", "magma-cutters": "Magma cutters", "maulerfiend-fists": "Maulerfiend fists" },
+      loadout: {
+        rows: [
+          {
+            name: "Maulerfiend",
+            label: "Maulerfiend",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["lasher-tendrils", 1]], [["magma-cutters", 2]]] },
+              { picks: 1, repeats: false, choices: [[["maulerfiend-fists", 1]]] }
+            ],
+            alternate: [],
+            template: [["lasher-tendrils", 1], ["maulerfiend-fists", 1]],
+            bare: 0,
+            caps: [["lasher-tendrils", 1], ["maulerfiend-fists", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "mutilators",
+      name: "Mutilators",
+      aliases: [],
+      bsdata: ["7299-5b5-2b56-ef50"],
+      itemRefs: { "b850-4247-d1d9-9295": "fleshmetal-weapons" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Chaos", "Daemon", "Infantry", "Mutilators"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Chaos", "Daemon", "Infantry", "Mutilators", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: false,
+      points: [[3, null, 165, 1, 2], [3, null, 185, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["deep-strike", "crushing-charge-chaos-space-marines", "dark-pacts-chaos-space-marines"],
+      profiles: [{ name: "Mutilators", stats: { M: "5\"", T: "7", SV: "2+", W: "5", LD: "6+", OC: "2", INV: "5+" }, notes: "" }],
+      base: "50mm",
+      weapons: [
+        {
+          id: "fleshmetal-weapons",
+          name: "Fleshmetal weapons",
+          type: "melee",
+          profiles: [
+            { name: "clawed sweeps", range: "Melee", a: "6", skill: "3+", s: "6", ap: "-2", d: "1", abilities: [] },
+            { name: "rending strikes", range: "Melee", a: "4", skill: "3+", s: "9", ap: "-3", d: "3", abilities: [] },
+            { name: "thunderous blows", range: "Melee", a: "2", skill: "3+", s: "12", ap: "-4", d: "D6+2", abilities: [] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "crushing-charge-chaos-space-marines",
+          name: "Crushing Charge",
+          label: "Crushing Charge",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "You can re-roll the Charge roll.\nEach time a friendly unit ends a Charge move:\n  - Select one enemy unit. Roll one D6 for each friendly model in this unit that is within Engagement Range of the selected unit: for each 4+, that unit suffers D3 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Mutilator",
+          min: 3,
+          max: 3,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "fleshmetal-weapons": "Fleshmetal weapons" },
+      loadout: {
+        rows: [
+          {
+            name: "Mutilator",
+            label: "Mutilator",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["fleshmetal-weapons", 1]]] }],
+            alternate: [],
+            template: [["fleshmetal-weapons", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "nemesis-claw",
+      name: "Nemesis Claw",
+      aliases: [],
+      bsdata: ["f666-1f5d-0c20-06c1"],
+      itemRefs: {
+        "ecd7-1e10-bc63-c4c6": "accursed-weapon",
+        "ee07-1b83-5f90-4002": "accursed-weapon",
+        "3854-44a6-5746-d602": "close-combat-weapon",
+        "b12c-308b-9920-b09a": "close-combat-weapon",
+        "28f7-c1cc-3438-cf4c": "flamer",
+        "a95-5c40-8acc-bbde": "flamer",
+        "aad4-5ec4-cc9e-115f": "flamer",
+        "d77d-7b5a-d160-93a": "flamer",
+        "2a05-4952-e811-64c3": "heavy-bolter",
+        "50ec-46b4-194a-a3ed": "heavy-bolter",
+        "f0ee-44c4-e1b1-42d": "meltagun",
+        "6f4b-6cd0-b7db-56c0": "missile-launcher",
+        "a015-477e-cd3b-6280": "missile-launcher",
+        "ecbb-dff6-492a-16f6": "nostraman-chainblade",
+        "db97-9aa4-717e-6766": "nostraman-chainglaive",
+        "9d6f-4785-aaf0-5076": "paired-accursed-weapons",
+        "8154-2146-1197-90be": "power-fist",
+        "cb16-d239-4f7a-91be": "power-fist"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Psyker", "Chaos", "Grenades", "Nemesis Claw"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Infantry", "Psyker", "Chaos", "Grenades", "Nemesis Claw", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: false,
+      points: [[5, null, 105, null, null], [6, 10, 190, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "attached-unit-chaos-space-marines",
+        "stealth",
+        "visions-of-suffering-chaos-space-marines",
+        "voice-eater-chaos-space-marines",
+        "dark-pacts-chaos-space-marines"
+      ],
+      profiles: [{ name: "Legionary", stats: { M: "6\"", T: "5", SV: "3+", W: "2", LD: "6+", OC: "1", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "accursed-weapon",
+          name: "Accursed weapon",
+          type: "melee",
+          profiles: [{ name: "Accursed weapon", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "astartes-chainsword",
+          name: "Astartes chainsword",
+          type: "melee",
+          profiles: [{ name: "Astartes chainsword", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "bolt-pistol-nemesis-claw",
+          name: "Bolt pistol",
+          type: "ranged",
+          profiles: [{ name: "Bolt pistol", range: "12\"", a: "1", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "boltgun-nemesis-claw",
+          name: "Boltgun",
+          type: "ranged",
+          profiles: [{ name: "Boltgun", range: "24\"", a: "2", skill: "3+", s: "5", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "close-combat-weapon",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "3", skill: "3+", s: "4", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "flamer",
+          name: "Flamer",
+          type: "ranged",
+          profiles: [
+            { name: "Flamer", range: "12\"", a: "D6", skill: "N/A", s: "4", ap: "0", d: "1", abilities: ["Ignores Cover", "Torrent"] }
+          ]
+        },
+        {
+          id: "heavy-bolter",
+          name: "Heavy bolter",
+          type: "ranged",
+          profiles: [
+            { name: "Heavy bolter", range: "36\"", a: "3", skill: "4+", s: "5", ap: "-1", d: "2", abilities: ["Heavy", "Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "meltagun",
+          name: "Meltagun",
+          type: "ranged",
+          profiles: [{ name: "Meltagun", range: "12\"", a: "1", skill: "3+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2"] }]
+        },
+        {
+          id: "missile-launcher",
+          name: "Missile launcher",
+          type: "ranged",
+          profiles: [
+            { name: "Krak", range: "48\"", a: "1", skill: "4+", s: "9", ap: "-2", d: "D6", abilities: ["Heavy"] },
+            { name: "Frag", range: "48\"", a: "D6", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Blast", "Heavy"] }
+          ]
+        },
+        {
+          id: "nostraman-chainblade",
+          name: "Nostraman chainblade",
+          type: "melee",
+          profiles: [
+            { name: "Nostraman chainblade", range: "Melee", a: "5", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "nostraman-chainglaive",
+          name: "Nostraman chainglaive",
+          type: "melee",
+          profiles: [
+            {
+              name: "Nostraman chainglaive",
+              range: "Melee",
+              a: "4",
+              skill: "3+",
+              s: "8",
+              ap: "-2",
+              d: "1",
+              abilities: ["Sustained Hits 1"]
+            }
+          ]
+        },
+        {
+          id: "paired-accursed-weapons",
+          name: "Paired accursed weapons",
+          type: "melee",
+          profiles: [
+            { name: "Paired accursed weapons", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-2", d: "1", abilities: ["Twin-linked"] }
+          ]
+        },
+        {
+          id: "plasma-gun",
+          name: "Plasma gun",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "24\"", a: "1", skill: "3+", s: "7", ap: "-2", d: "1", abilities: ["Rapid Fire 1"] },
+            { name: "Supercharge", range: "24\"", a: "1", skill: "3+", s: "8", ap: "-3", d: "2", abilities: ["Hazardous", "Rapid Fire 1"] }
+          ]
+        },
+        {
+          id: "plasma-pistol",
+          name: "Plasma pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "12\"", a: "1", skill: "3+", s: "7", ap: "-2", d: "1", abilities: ["Pistol"] },
+            { name: "Supercharge", range: "12\"", a: "1", skill: "3+", s: "8", ap: "-3", d: "2", abilities: ["Hazardous", "Pistol"] }
+          ]
+        },
+        {
+          id: "power-fist",
+          name: "Power fist",
+          type: "melee",
+          profiles: [{ name: "Power fist", range: "Melee", a: "3", skill: "3+", s: "8", ap: "-2", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "attached-unit-chaos-space-marines",
+          name: "Attached Unit",
+          label: "Attached Unit",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "A friendly CHARACTER unit (excluding EPIC HERO units) with the Leader ability that can be attached to friendly LEGIONARIES units can also be attached to this unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "visions-of-suffering-chaos-space-marines",
+          name: "Visions of Suffering (Psychic)",
+          label: "Visions of Suffering (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While the target unit is below its Starting Strength:\n  - Add 1 to this unit's Hit rolls.\n  - While this unit is Below Half-strength, add 1 to this unit's Wound rolls.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "voice-eater-chaos-space-marines",
+          name: "Voice Eater",
+          label: "Voice Eater",
+          kind: "unit",
+          wargear: "voice-eater",
+          phases: ["command"],
+          text: "While an enemy unit (excluding MONSTER or VEHICLE units) is within Engagement Range of this unit, enemy units (excluding MONSTER or VEHICLE units) cannot be targeted with Stratagems.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Visionary",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Legionary",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "accursed-weapon": "Accursed weapon",
+        "astartes-chainsword": "Astartes chainsword",
+        "bolt-pistol-nemesis-claw": "Bolt pistol",
+        "boltgun-nemesis-claw": "Boltgun",
+        "close-combat-weapon": "Close combat weapon",
+        flamer: "Flamer",
+        "heavy-bolter": "Heavy bolter",
+        meltagun: "Meltagun",
+        "missile-launcher": "Missile launcher",
+        "nostraman-chainblade": "Nostraman chainblade",
+        "nostraman-chainglaive": "Nostraman chainglaive",
+        "paired-accursed-weapons": "Paired accursed weapons",
+        "plasma-gun": "Plasma gun",
+        "plasma-pistol": "Plasma pistol",
+        "power-fist": "Power fist",
+        "voice-eater": "Voice Eater"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Visionary",
+            label: "Visionary",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["accursed-weapon", 1]], [["nostraman-chainblade", 1]], [["power-fist", 1]]] },
+              { picks: 1, repeats: false, choices: [[["bolt-pistol-nemesis-claw", 1]], [["plasma-pistol", 1]]] }
+            ],
+            alternate: [],
+            template: [["bolt-pistol-nemesis-claw", 1], ["nostraman-chainblade", 1]],
+            bare: 0,
+            caps: [
+              ["accursed-weapon", 1],
+              ["bolt-pistol-nemesis-claw", 1],
+              ["nostraman-chainblade", 1],
+              ["plasma-pistol", 1],
+              ["power-fist", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Legionary",
+            label: "Legionary",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["accursed-weapon", 1]],
+                  [["astartes-chainsword", 1], ["voice-eater", 1]],
+                  [["astartes-chainsword", 1]],
+                  [["boltgun-nemesis-claw", 1]],
+                  [["boltgun-nemesis-claw", 1]],
+                  [["flamer", 1]],
+                  [["heavy-bolter", 1]],
+                  [["meltagun", 1]],
+                  [["missile-launcher", 1]],
+                  [["nostraman-chainglaive", 1]],
+                  [["paired-accursed-weapons", 1]],
+                  [["plasma-gun", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["bolt-pistol-nemesis-claw", 1], ["close-combat-weapon", 1]]] }
+            ],
+            alternate: [],
+            template: [["bolt-pistol-nemesis-claw", 1], ["boltgun-nemesis-claw", 1], ["close-combat-weapon", 1]],
+            bare: 0,
+            caps: [
+              ["accursed-weapon", 1],
+              ["flamer", 1],
+              ["heavy-bolter", 1],
+              ["meltagun", 1],
+              ["missile-launcher", 1],
+              ["nostraman-chainglaive", 1],
+              ["paired-accursed-weapons", 1],
+              ["plasma-gun", 1],
+              ["voice-eater", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: "Legionary", points: [[0, 1, null]], choices: [[["flamer", 1]], [["meltagun", 1]], [["plasma-gun", 1]]] },
+          {
+            row: "Legionary",
+            points: [[0, 4, 1]],
+            choices: [[["accursed-weapon", 1]], [["nostraman-chainglaive", 1]], [["paired-accursed-weapons", 1]], [["voice-eater", 1]]]
+          },
+          { row: "Legionary", points: [[10, 1, null]], choices: [[["heavy-bolter", 1]], [["missile-launcher", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1], [0]] }],
+                  [
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1], [0]] }],
+                  [
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1], [0]] }],
+                  [
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1], [0]] }],
+                  [
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1], [0]] }],
+                  [
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1], [0]] }],
+                  [
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "noctilith-crown",
+      name: "Noctilith Crown",
+      aliases: [],
+      bsdata: ["a3ab-ed12-fa70-2042"],
+      itemRefs: { "f0db-a826-36a5-99ea": "lashing-warp-energies" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Fortification", "Chaos", "Noctilith Crown", "Frame"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Fortification", "Chaos", "Noctilith Crown", "Frame", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: false,
+      points: [[1, null, 125, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "fortification-chaos-space-marines",
+        "malevolent-locus-chaos-space-marines",
+        "malign-cover-chaos-space-marines",
+        "deadly-demise",
+        "dark-pacts-chaos-space-marines"
+      ],
+      profiles: [{ name: "Noctilith Crown", stats: { M: "-", T: "11", SV: "3+", W: "14", LD: "6+", OC: "0", INV: "-" }, notes: "" }],
+      base: "Hull",
+      weapons: [
+        {
+          id: "lashing-warp-energies",
+          name: "Lashing warp energies",
+          type: "ranged",
+          profiles: [{ name: "Lashing warp energies", range: "6\"", a: "8", skill: "4+", s: "8", ap: "-1", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "fortification-chaos-space-marines",
+          name: "Fortification",
+          label: "Fortification",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "During the Shooting phase, subtract 1 from the attacking unit's Hit rolls.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "malevolent-locus-chaos-space-marines",
+          name: "Malevolent Locus (Aura)",
+          label: "Malevolent Locus (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "While a friendly HERETIC ASTARTES unit is within 9\" of this model, improve that unit's Leadership characteristic by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "malign-cover-chaos-space-marines",
+          name: "Malign Cover",
+          label: "Malign Cover",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "When a ranged attack is allocated, unless the target is not fully visible to the attacking model because of this model, that unit has the Benefit of Cover.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Noctilith Crown",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "lashing-warp-energies": "Lashing warp energies" },
+      loadout: {
+        rows: [
+          {
+            name: "Noctilith Crown",
+            label: "Noctilith Crown",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["lashing-warp-energies", 1]]] }],
+            alternate: [],
+            template: [["lashing-warp-energies", 1]],
+            bare: 0,
+            caps: [["lashing-warp-energies", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "obliterators",
+      name: "Obliterators",
+      aliases: [],
+      bsdata: ["2311-fa63-364-22a3"],
+      itemRefs: { "649f-d2b6-c43b-f9be": "crushing-fists", "2e47-9a3-ad3e-ae4c": "fleshmetal-guns" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Chaos", "Daemon", "Obliterators"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Infantry", "Chaos", "Daemon", "Obliterators", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: false,
+      points: [[2, null, 160, 1, 2], [2, null, 170, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["warp-rift-firepower-chaos-space-marines", "deep-strike", "dark-pacts-chaos-space-marines"],
+      profiles: [{ name: "Obliterators", stats: { M: "4\"", T: "7", SV: "2+", W: "5", LD: "6+", OC: "2", INV: "5+" }, notes: "" }],
+      base: "50mm",
+      weapons: [
+        {
+          id: "crushing-fists",
+          name: "Crushing fists",
+          type: "melee",
+          profiles: [{ name: "Crushing fists", range: "Melee", a: "4", skill: "3+", s: "9", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "fleshmetal-guns",
+          name: "Fleshmetal guns",
+          type: "ranged",
+          profiles: [
+            { name: "Warp hail", range: "24\"", a: "D6+3", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Sustained Hits 1"] },
+            { name: "Ruinous salvo", range: "24\"", a: "D6", skill: "3+", s: "8", ap: "-2", d: "2", abilities: ["Blast"] },
+            { name: "Focused malice", range: "18\"", a: "D3", skill: "3+", s: "12", ap: "-3", d: "4", abilities: ["Melta 2"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "warp-rift-firepower-chaos-space-marines",
+          name: "Warp Rift Firepower",
+          label: "Warp Rift Firepower",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "You can use this ability: Once per battle per unit, during the Shooting phase, until the end of the phase, ranged weapons equipped by models in this unit gain [INDIRECT FIRE].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Obliterator",
+          min: 2,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "crushing-fists": "Crushing fists", "fleshmetal-guns": "Fleshmetal guns" },
+      loadout: {
+        rows: [
+          {
+            name: "Obliterator",
+            label: "Obliterator",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["crushing-fists", 1], ["fleshmetal-guns", 1]]] }],
+            alternate: [],
+            template: [["crushing-fists", 1], ["fleshmetal-guns", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 2,
+          splits: [{ rows: [2], loadout: { rows: [[{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]], unit: [] } }]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "possessed",
+      name: "Possessed",
+      aliases: [],
+      bsdata: ["7781-f95e-9e42-3690", "cb1-5bcf-9e36-8136"],
+      itemRefs: { "f1e7-9862-8735-1bc4": "hideous-mutations-possessed" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Chaos", "Daemon", "Possessed"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Infantry", "Chaos", "Daemon", "Possessed", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: false,
+      points: [[5, null, 130, 1, 2], [6, 10, 260, 1, 2], [5, null, 150, 3, null], [6, 10, 280, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["unholy-bloodshed-chaos-space-marines", "chaos-icon-chaos-space-marines", "dark-pacts-chaos-space-marines"],
+      profiles: [{ name: "Possessed", stats: { M: "9\"", T: "6", SV: "3+", W: "3", LD: "6+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "hideous-mutations-possessed",
+          name: "Hideous mutations",
+          type: "melee",
+          profiles: [{ name: "Hideous mutations", range: "Melee", a: "4", skill: "3+", s: "6", ap: "-1", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "unholy-bloodshed-chaos-space-marines",
+          name: "Unholy Bloodshed",
+          label: "Unholy Bloodshed",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "Each time this unit makes a Dark Pact, once per battle per unit, until the end of the phase, this unit's weapons gain [DEVASTATING WOUNDS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "chaos-icon-chaos-space-marines",
+          name: "Chaos Icon",
+          label: "Chaos Icon",
+          kind: "unit",
+          wargear: "chaos-icon",
+          phases: ["shooting", "fight"],
+          text: "Each time this unit makes a Dark Pact, you can use this ability, until the end of the phase, you can re-roll a failed Battle-shock roll.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Possessed Champion",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Possessed",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "hideous-mutations-possessed": "Hideous mutations", "chaos-icon": "Chaos icon" },
+      loadout: {
+        rows: [
+          {
+            name: "Possessed Champion",
+            label: "Possessed Champion",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["chaos-icon", 1]]] },
+              { picks: 1, repeats: false, choices: [[["hideous-mutations-possessed", 1]]] }
+            ],
+            alternate: [],
+            template: [["hideous-mutations-possessed", 1]],
+            bare: 0,
+            caps: [["chaos-icon", 1], ["hideous-mutations-possessed", 1]],
+            individual: false
+          },
+          {
+            name: "Possessed",
+            label: "Possessed",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["chaos-icon", 1]]] },
+              { picks: 1, repeats: false, choices: [[["hideous-mutations-possessed", 1]]] }
+            ],
+            alternate: [],
+            template: [["hideous-mutations-possessed", 1]],
+            bare: 0,
+            caps: [["chaos-icon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [{ row: null, points: [[0, 1, null]], choices: [[["chaos-icon", 1]]] }],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "raptors",
+      name: "Raptors",
+      aliases: [],
+      bsdata: ["acb5-dbf2-e3a6-ad94"],
+      itemRefs: {
+        "ecd7-1e10-bc63-c4c6": "accursed-weapon",
+        "ee07-1b83-5f90-4002": "accursed-weapon",
+        "3854-44a6-5746-d602": "close-combat-weapon-raptors",
+        "b12c-308b-9920-b09a": "close-combat-weapon-raptors",
+        "28f7-c1cc-3438-cf4c": "flamer",
+        "a95-5c40-8acc-bbde": "flamer",
+        "aad4-5ec4-cc9e-115f": "flamer",
+        "d77d-7b5a-d160-93a": "flamer",
+        "45d1-cad9-e49e-4388": "heavy-melee-weapon",
+        "f0ee-44c4-e1b1-42d": "meltagun",
+        "d8ed-526e-470a-8c53": "mutations"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Fly", "Jump Pack", "Grenades", "Chaos", "Raptors"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Infantry", "Fly", "Jump Pack", "Grenades", "Chaos", "Raptors", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: false,
+      points: [[5, null, 115, 1, 2], [6, 10, 225, 1, 2], [5, null, 125, 3, null], [6, 10, 235, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "fearsome-chaos-space-marines",
+        "terrifying-assault-chaos-space-marines",
+        "deep-strike",
+        "dark-pacts-chaos-space-marines"
+      ],
+      profiles: [{ name: "Raptor", stats: { M: "12\"", T: "5", SV: "3+", W: "2", LD: "6+", OC: "1", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "accursed-weapon",
+          name: "Accursed weapon",
+          type: "melee",
+          profiles: [{ name: "Accursed weapon", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "astartes-chainsword",
+          name: "Astartes chainsword",
+          type: "melee",
+          profiles: [{ name: "Astartes chainsword", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "bolt-pistol-raptors",
+          name: "Bolt pistol",
+          type: "ranged",
+          profiles: [{ name: "Bolt pistol", range: "12\"", a: "1", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "close-combat-weapon-raptors",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close Combat Weapon", range: "Melee", a: "3", skill: "3+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "flamer",
+          name: "Flamer",
+          type: "ranged",
+          profiles: [
+            { name: "Flamer", range: "12\"", a: "D6", skill: "N/A", s: "4", ap: "0", d: "1", abilities: ["Ignores Cover", "Torrent"] }
+          ]
+        },
+        {
+          id: "heavy-melee-weapon",
+          name: "Heavy melee weapon",
+          type: "melee",
+          profiles: [{ name: "Heavy melee weapon", range: "Melee", a: "3", skill: "3+", s: "8", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "meltagun",
+          name: "Meltagun",
+          type: "ranged",
+          profiles: [{ name: "Meltagun", range: "12\"", a: "1", skill: "3+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2"] }]
+        },
+        {
+          id: "mutations",
+          name: "Mutations",
+          type: "melee",
+          profiles: [{ name: "Mutations", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "plasma-gun",
+          name: "Plasma gun",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "24\"", a: "1", skill: "3+", s: "7", ap: "-2", d: "1", abilities: ["Rapid Fire 1"] },
+            { name: "Supercharge", range: "24\"", a: "1", skill: "3+", s: "8", ap: "-3", d: "2", abilities: ["Hazardous", "Rapid Fire 1"] }
+          ]
+        },
+        {
+          id: "plasma-pistol",
+          name: "Plasma pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "12\"", a: "1", skill: "3+", s: "7", ap: "-2", d: "1", abilities: ["Pistol"] },
+            { name: "Supercharge", range: "12\"", a: "1", skill: "3+", s: "8", ap: "-3", d: "2", abilities: ["Hazardous", "Pistol"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "fearsome-chaos-space-marines",
+          name: "Fearsome (Aura)",
+          label: "Fearsome (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "When this unit takes a Battle-shock test or when this unit takes a Leadership test, while an enemy unit is within 6\" of this unit, subtract 1 from that unit's Battle-shock rolls; subtract 1 from that unit's Leadership rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "terrifying-assault-chaos-space-marines",
+          name: "Terrifying Assault",
+          label: "Terrifying Assault",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "At the start of the Fight phase, once per phase per army:\n  For each enemy unit: While this unit is within Engagement Range of a friendly unit with the Terrifying Assault ability, that unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Raptor Champion",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Raptor",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "accursed-weapon": "Accursed weapon",
+        "astartes-chainsword": "Astartes chainsword",
+        "bolt-pistol-raptors": "Bolt pistol",
+        "close-combat-weapon-raptors": "Close combat weapon",
+        flamer: "Flamer",
+        "heavy-melee-weapon": "Heavy melee weapon",
+        meltagun: "Meltagun",
+        mutations: "Mutations",
+        "plasma-gun": "Plasma gun",
+        "plasma-pistol": "Plasma pistol"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Raptor Champion",
+            label: "Raptor Champion",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["accursed-weapon", 1]], [["astartes-chainsword", 1]], [["heavy-melee-weapon", 1]]] },
+              { picks: 1, repeats: false, choices: [[["bolt-pistol-raptors", 1]], [["plasma-pistol", 1]]] }
+            ],
+            alternate: [],
+            template: [["astartes-chainsword", 1], ["bolt-pistol-raptors", 1]],
+            bare: 0,
+            caps: [
+              ["accursed-weapon", 1],
+              ["astartes-chainsword", 1],
+              ["bolt-pistol-raptors", 1],
+              ["heavy-melee-weapon", 1],
+              ["plasma-pistol", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Raptor",
+            label: "Raptor",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["astartes-chainsword", 1], ["bolt-pistol-raptors", 1]],
+                  [["astartes-chainsword", 1], ["plasma-pistol", 1]],
+                  [["bolt-pistol-raptors", 1], ["close-combat-weapon-raptors", 1], ["flamer", 1]],
+                  [["bolt-pistol-raptors", 1], ["close-combat-weapon-raptors", 1], ["meltagun", 1]],
+                  [["bolt-pistol-raptors", 1], ["close-combat-weapon-raptors", 1], ["plasma-gun", 1]],
+                  [["bolt-pistol-raptors", 1], ["heavy-melee-weapon", 1]],
+                  [["bolt-pistol-raptors", 1], ["mutations", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["astartes-chainsword", 1], ["bolt-pistol-raptors", 1]],
+            bare: 0,
+            caps: [["flamer", 2], ["meltagun", 2], ["plasma-gun", 2]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: "Raptor", points: [[0, 2, null], [10, 4, null]], choices: [[["flamer", 1]], [["meltagun", 1]], [["plasma-gun", 1]]] },
+          { row: "Raptor", points: [[5, 1, null], [10, 2, null]], choices: [[["mutations", 1]]] },
+          { row: "Raptor", points: [[5, 2, null], [10, 4, null]], choices: [[["heavy-melee-weapon", 1]]] },
+          { row: "Raptor", points: [[5, 2, null], [10, 4, null]], choices: [[["plasma-pistol", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "red-corsairs-raiders",
+      name: "Red Corsairs Raiders",
+      aliases: [],
+      bsdata: ["2078-97ce-8793-3382"],
+      itemRefs: {
+        "8830-94a7-9488-17e9": "hand-flamer",
+        "f0ee-44c4-e1b1-42d": "meltagun",
+        "8154-2146-1197-90be": "power-fist",
+        "cb16-d239-4f7a-91be": "power-fist",
+        "70f0-ee26-33de-7dd0": "reavers-blade"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Grenades", "Chaos", "Red Corsairs Raiders"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Infantry", "Grenades", "Chaos", "Red Corsairs Raiders", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: false,
+      points: [[5, null, 120, 1, 2], [6, 10, 220, 1, 2], [5, null, 130, 3, null], [6, 10, 230, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["infiltrators", "trophy-takers-chaos-space-marines", "dark-pacts-chaos-space-marines"],
+      profiles: [{ name: "Red Corsairs Raider", stats: { M: "6\"", T: "5", SV: "3+", W: "3", LD: "6+", OC: "2", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "bolt-pistol-red-corsairs-raiders",
+          name: "Bolt pistol",
+          type: "ranged",
+          profiles: [{ name: "Bolt pistol", range: "12\"", a: "1", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "boltgun-red-corsairs-raiders",
+          name: "Boltgun",
+          type: "ranged",
+          profiles: [{ name: "Boltgun", range: "24\"", a: "2", skill: "3+", s: "5", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "hand-flamer",
+          name: "Hand flamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Hand flamer",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "3",
+              ap: "0",
+              d: "1",
+              abilities: ["Ignores Cover", "Pistol", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "meltagun",
+          name: "Meltagun",
+          type: "ranged",
+          profiles: [{ name: "Meltagun", range: "12\"", a: "1", skill: "3+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2"] }]
+        },
+        {
+          id: "power-fist",
+          name: "Power fist",
+          type: "melee",
+          profiles: [{ name: "Power fist", range: "Melee", a: "3", skill: "3+", s: "8", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "reavers-blade",
+          name: "Reaver\u2019s blade",
+          type: "melee",
+          profiles: [{ name: "Reaver\u2019s blade", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-1", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "infiltrators",
+          name: "Infiltrators",
+          label: "Infiltrators",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "trophy-takers-chaos-space-marines",
+          name: "Trophy Takers",
+          label: "Trophy Takers",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "shooting", "fight"],
+          text: "Each time this unit destroys an enemy unit, the first time this battle per unit, while this unit is not Battle-shocked, for the rest of the battle, add 1 to this unit's Objective Control characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Red Corsairs Raider Champion",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Red Corsairs Raider",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "bolt-pistol-red-corsairs-raiders": "Bolt pistol",
+        "boltgun-red-corsairs-raiders": "Boltgun",
+        "hand-flamer": "Hand flamer",
+        meltagun: "Meltagun",
+        "power-fist": "Power fist",
+        "reavers-blade": "Reaver\u2019s blade"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Red Corsairs Raider Champion",
+            label: "Red Corsairs Raider Champion",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["bolt-pistol-red-corsairs-raiders", 1], ["boltgun-red-corsairs-raiders", 1], ["reavers-blade", 1]],
+                  [["boltgun-red-corsairs-raiders", 1], ["hand-flamer", 1], ["reavers-blade", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["bolt-pistol-red-corsairs-raiders", 1], ["boltgun-red-corsairs-raiders", 1], ["reavers-blade", 1]],
+            bare: 0,
+            caps: [["bolt-pistol-red-corsairs-raiders", 1], ["boltgun-red-corsairs-raiders", 1], ["hand-flamer", 1], ["reavers-blade", 1]],
+            individual: false
+          },
+          {
+            name: "Red Corsairs Raider",
+            label: "Red Corsairs Raider",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["bolt-pistol-red-corsairs-raiders", 1], ["boltgun-red-corsairs-raiders", 1], ["power-fist", 1]],
+                  [["bolt-pistol-red-corsairs-raiders", 1], ["boltgun-red-corsairs-raiders", 1], ["reavers-blade", 1]],
+                  [["bolt-pistol-red-corsairs-raiders", 1], ["meltagun", 1], ["reavers-blade", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["bolt-pistol-red-corsairs-raiders", 1], ["boltgun-red-corsairs-raiders", 1], ["reavers-blade", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: "Red Corsairs Raider", points: [[5, 1, null], [10, 2, null]], choices: [[["meltagun", 1]]] },
+          { row: "Red Corsairs Raider", points: [[5, 1, null], [10, 2, null]], choices: [[["power-fist", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "red-corsairs-reave-captain",
+      name: "Red Corsairs Reave-Captain",
+      aliases: [],
+      bsdata: ["beed-356b-2fec-2c2a"],
+      itemRefs: {
+        "a12a-4a92-aef-2ccc": "bolt-pistol-red-corsairs-reave-captain",
+        "244-694c-22c-74fb": "plasma-pistol-red-corsairs-reave-captain",
+        "2d8e-ebca-0f2a-788a": "power-maul",
+        "6f91-a792-548d-8298": "power-sword"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Chaos", "Red Corsairs Reave-Captain"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Infantry", "Character", "Chaos", "Red Corsairs Reave-Captain", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: true,
+      points: [[1, null, 65, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "brutal-raider-chaos-space-marines",
+        "leader",
+        "raiders-due-chaos-space-marines",
+        "infiltrators",
+        "dark-pacts-chaos-space-marines"
+      ],
+      profiles: [
+        { name: "Red Corsairs Reave-Captain", stats: { M: "6\"", T: "5", SV: "3+", W: "5", LD: "6+", OC: "1", INV: "4+" }, notes: "" }
+      ],
+      base: "40mm",
+      weapons: [
+        {
+          id: "bolt-pistol-red-corsairs-reave-captain",
+          name: "Bolt Pistol",
+          type: "ranged",
+          profiles: [{ name: "Bolt Pistol", range: "12\"", a: "1", skill: "2+", s: "5", ap: "-1", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "plasma-pistol-red-corsairs-reave-captain",
+          name: "Plasma pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "12\"", a: "1", skill: "2+", s: "7", ap: "-2", d: "1", abilities: ["Pistol"] },
+            { name: "Supercharge", range: "12\"", a: "1", skill: "2+", s: "8", ap: "-3", d: "2", abilities: ["Hazardous", "Pistol"] }
+          ]
+        },
+        {
+          id: "power-maul",
+          name: "Power maul",
+          type: "melee",
+          profiles: [{ name: "Power maul", range: "Melee", a: "5", skill: "2+", s: "5", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "power-sword",
+          name: "Power sword",
+          type: "melee",
+          profiles: [
+            { name: "Power sword", range: "Melee", a: "7", skill: "2+", s: "5", ap: "-2", d: "1", abilities: ["Sustained Hits 1"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "brutal-raider-chaos-space-marines",
+          name: "Brutal Raider",
+          label: "Brutal Raider",
+          kind: "unit",
+          wargear: null,
+          phases: ["charge", "fight"],
+          text: "When this unit ends a Charge move, until the end of the turn:\n  - Add 1 to the Strength characteristic of melee weapons equipped by this model.\n  - Improve the Armour Penetration characteristic of melee weapons equipped by this model by 1.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "raiders-due-chaos-space-marines",
+          name: "Raider\u2019s Due",
+          label: "Raider\u2019s Due",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "You can re-roll a failed Charge roll.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "infiltrators",
+          name: "Infiltrators",
+          label: "Infiltrators",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Red Corsairs Reave-Captain",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "bolt-pistol-red-corsairs-reave-captain": "Bolt Pistol",
+        "plasma-pistol-red-corsairs-reave-captain": "Plasma pistol",
+        "power-maul": "Power maul",
+        "power-sword": "Power sword"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Red Corsairs Reave-Captain",
+            label: "Red Corsairs Reave-Captain",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["plasma-pistol-red-corsairs-reave-captain", 1]]] },
+              { picks: 1, repeats: false, choices: [[["bolt-pistol-red-corsairs-reave-captain", 1]]] },
+              { picks: 1, repeats: false, choices: [[["power-maul", 1]], [["power-sword", 1]]] }
+            ],
+            alternate: [],
+            template: [["bolt-pistol-red-corsairs-reave-captain", 1], ["power-sword", 1]],
+            bare: 0,
+            caps: [
+              ["bolt-pistol-red-corsairs-reave-captain", 1],
+              ["plasma-pistol-red-corsairs-reave-captain", 1],
+              ["power-maul", 1],
+              ["power-sword", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: [],
+        groups: [
+          {
+            role: "leader",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: null,
+            excludedDetachment: "pactbound-zealots",
+            sharedKeyword: null
+          },
+          {
+            role: "leader",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Chaos Undivided"
+          },
+          {
+            role: "leader",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Nurgle"
+          },
+          {
+            role: "leader",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Khorne"
+          },
+          {
+            role: "leader",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Tzeentch"
+          },
+          {
+            role: "leader",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Slaanesh"
+          }
+        ]
+      }
+    },
+    {
+      id: "sorcerer",
+      name: "Sorcerer",
+      aliases: [],
+      bsdata: ["980d-c80a-19b2-f641"],
+      itemRefs: { "f9e1-0d72-a04a-dc6f": "force-weapon", "6834-1608-e8bc-f243": "infernal-gaze" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Psyker", "Grenades", "Chaos", "Sorcerer"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Infantry", "Character", "Psyker", "Grenades", "Chaos", "Sorcerer", "Heretic Astartes"],
+      detachmentKeywords: [["Shadow Legion", "shadow-legion"]],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: true,
+      points: [[1, null, 65, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["gift-of-chaos-chaos-space-marines", "leader", "prescience-chaos-space-marines", "dark-pacts-chaos-space-marines"],
+      profiles: [{ name: "Sorcerer", stats: { M: "6\"", T: "5", SV: "3+", W: "4", LD: "6+", OC: "1", INV: "-" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "bolt-pistol-sorcerer",
+          name: "Bolt pistol",
+          type: "ranged",
+          profiles: [{ name: "Bolt pistol", range: "12\"", a: "1", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "force-weapon",
+          name: "Force weapon",
+          type: "melee",
+          profiles: [{ name: "Force weapon", range: "Melee", a: "4", skill: "3+", s: "6", ap: "-1", d: "D3", abilities: ["Psychic"] }]
+        },
+        {
+          id: "infernal-gaze",
+          name: "Infernal Gaze",
+          type: "ranged",
+          profiles: [
+            { name: "Witchfire", range: "24\"", a: "D6", skill: "3+", s: "5", ap: "-1", d: "D3", abilities: ["Psychic"] },
+            {
+              name: "Focused witchfire",
+              range: "24\"",
+              a: "D6",
+              skill: "3+",
+              s: "6",
+              ap: "-2",
+              d: "D3",
+              abilities: ["Devastating Wounds", "Hazardous", "Psychic"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "gift-of-chaos-chaos-space-marines",
+          name: "Gift of Chaos (Psychic)",
+          label: "Gift of Chaos (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "After this model resolves its attacks or after this model resolves its attacks in a fight:\n  - Select one enemy unit that was hit by an attack made by the triggering unit made with a [PSYCHIC] weapon during that shooting sequence:\n    - That unit must take a Leadership test.\n    - If the triggering leadership roll was a failure, that unit suffers D3 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "prescience-chaos-space-marines",
+          name: "Prescience (Psychic)",
+          label: "Prescience (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is leading a unit, subtract 1 from the attacking unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Sorcerer",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "bolt-pistol-sorcerer": "Bolt pistol", "force-weapon": "Force weapon", "infernal-gaze": "Infernal Gaze" },
+      loadout: {
+        rows: [
+          {
+            name: "Sorcerer",
+            label: "Sorcerer",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["bolt-pistol-sorcerer", 1], ["force-weapon", 1], ["infernal-gaze", 1]]] }],
+            alternate: [],
+            template: [],
+            bare: 0,
+            caps: [["bolt-pistol-sorcerer", 1], ["force-weapon", 1], ["infernal-gaze", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: [],
+        groups: [
+          {
+            role: "leader",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: null,
+            excludedDetachment: "pactbound-zealots",
+            sharedKeyword: null
+          },
+          {
+            role: "leader",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Chaos Undivided"
+          },
+          {
+            role: "leader",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Nurgle"
+          },
+          {
+            role: "leader",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Khorne"
+          },
+          {
+            role: "leader",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Tzeentch"
+          },
+          {
+            role: "leader",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Slaanesh"
+          }
+        ]
+      }
+    },
+    {
+      id: "sorcerer-in-terminator-armour",
+      name: "Sorcerer in Terminator Armour",
+      aliases: [],
+      bsdata: ["683f-bfb2-f8d0-c39e"],
+      itemRefs: {
+        "b95f-e352-4d05-937c": "combi-bolter",
+        "31fc-c03a-7a50-f8f2": "combi-weapon-sorcerer-in-terminator-armour",
+        "8284-661f-8e4c-9e65": "combi-weapon-sorcerer-in-terminator-armour",
+        "cc61-d9ed-f24-e511": "combi-weapon-sorcerer-in-terminator-armour",
+        "f9e1-0d72-a04a-dc6f": "force-weapon",
+        "6834-1608-e8bc-f243": "infernal-gaze"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Psyker", "Chaos", "Terminator", "Sorcerer in Terminator Armour"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Infantry", "Character", "Psyker", "Chaos", "Terminator", "Sorcerer in Terminator Armour", "Heretic Astartes"],
+      detachmentKeywords: [["Shadow Legion", "shadow-legion"]],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: true,
+      points: [[1, null, 85, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "chaos-familiar-chaos-space-marines",
+        "death-hex-chaos-space-marines",
+        "leader",
+        "warptime-chaos-space-marines",
+        "deep-strike",
+        "dark-pacts-chaos-space-marines"
+      ],
+      profiles: [
+        { name: "Sorcerer in Terminator Armour", stats: { M: "5\"", T: "6", SV: "2+", W: "5", LD: "6+", OC: "1", INV: "4+" }, notes: "" }
+      ],
+      base: "40mm",
+      weapons: [
+        {
+          id: "combi-bolter",
+          name: "Combi-bolter",
+          type: "ranged",
+          profiles: [{ name: "Combi-bolter", range: "24\"", a: "2", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Rapid Fire 2"] }]
+        },
+        {
+          id: "combi-weapon-sorcerer-in-terminator-armour",
+          name: "Combi-weapon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Combi-weapon",
+              range: "24\"",
+              a: "1",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Infantry 4+", "Devastating Wounds", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "force-weapon",
+          name: "Force weapon",
+          type: "melee",
+          profiles: [{ name: "Force weapon", range: "Melee", a: "4", skill: "3+", s: "6", ap: "-1", d: "D3", abilities: ["Psychic"] }]
+        },
+        {
+          id: "infernal-gaze",
+          name: "Infernal Gaze",
+          type: "ranged",
+          profiles: [
+            { name: "Witchfire", range: "24\"", a: "D6", skill: "3+", s: "5", ap: "-1", d: "D3", abilities: ["Psychic"] },
+            {
+              name: "Focused witchfire",
+              range: "24\"",
+              a: "D6",
+              skill: "3+",
+              s: "6",
+              ap: "-2",
+              d: "D3",
+              abilities: ["Devastating Wounds", "Hazardous", "Psychic"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "chaos-familiar-chaos-space-marines",
+          name: "Chaos Familiar",
+          label: "Chaos Familiar",
+          kind: "unit",
+          wargear: "chaos-familiar",
+          phases: ["shooting", "fight"],
+          text: "When damage is allocated to this model, you can use this ability, once per battle per unit, change the Damage of that attack to 0.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "death-hex-chaos-space-marines",
+          name: "Death Hex (Psychic)",
+          label: "Death Hex (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "At the start of your Shooting phase, you can use this ability, once per phase per army, until the start of your next Movement phase:\n  - Roll one D6:\n    - On 1: This unit suffers D3 mortal wounds.\n    - On 2-6: Select one enemy unit that is within 12\" of this model and visible to this model (your Death Hex Target); until the start of your next Movement phase, each time a friendly unit attacks it, improve the Armour Penetration characteristic of that attack by 1.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "warptime-chaos-space-marines",
+          name: "Warptime (Psychic)",
+          label: "Warptime (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "charge"],
+          text: "While this model is leading a unit, you can use this ability:\n  Choose one of the following:\n    - You can re-roll the Charge roll.\n    - You can re-roll the Advance roll.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Sorcerer in Terminator Armour",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "combi-bolter": "Combi-bolter",
+        "combi-weapon-sorcerer-in-terminator-armour": "Combi-weapon",
+        "force-weapon": "Force weapon",
+        "infernal-gaze": "Infernal Gaze",
+        "chaos-familiar": "Chaos familiar"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Sorcerer in Terminator Armour",
+            label: "Sorcerer in Terminator Armour",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["chaos-familiar", 1]]] },
+              { picks: 1, repeats: false, choices: [[["combi-bolter", 1]], [["combi-weapon-sorcerer-in-terminator-armour", 1]]] },
+              { picks: 1, repeats: false, choices: [[["force-weapon", 1], ["infernal-gaze", 1]]] }
+            ],
+            alternate: [],
+            template: [["combi-bolter", 1], ["force-weapon", 1], ["infernal-gaze", 1]],
+            bare: 0,
+            caps: [
+              ["chaos-familiar", 1],
+              ["combi-bolter", 1],
+              ["combi-weapon-sorcerer-in-terminator-armour", 1],
+              ["force-weapon", 1],
+              ["infernal-gaze", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: [],
+        groups: [
+          {
+            role: "leader",
+            ids: ["chaos-terminator-squad"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: null,
+            excludedDetachment: "pactbound-zealots",
+            sharedKeyword: null
+          },
+          {
+            role: "leader",
+            ids: ["chaos-terminator-squad"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Chaos Undivided"
+          },
+          {
+            role: "leader",
+            ids: ["chaos-terminator-squad"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Nurgle"
+          },
+          {
+            role: "leader",
+            ids: ["chaos-terminator-squad"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Khorne"
+          },
+          {
+            role: "leader",
+            ids: ["chaos-terminator-squad"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Tzeentch"
+          },
+          {
+            role: "leader",
+            ids: ["chaos-terminator-squad"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Slaanesh"
+          }
+        ]
+      }
+    },
+    {
+      id: "traitor-enforcer",
+      name: "Traitor Enforcer",
+      aliases: [],
+      bsdata: ["8a02-ece-4789-716d", "f69d-2171-5f95-9c88"],
+      itemRefs: { "18cb-dc31-7689-8cf": "ogryn-weapons", "9481-646-5495-3a92": "power-fist-traitor-enforcer" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Grenades", "Chaos", "Damned", "Character", "Traitor Enforcer"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Infantry", "Grenades", "Chaos", "Damned", "Character", "Traitor Enforcer", "Heretic Astartes"],
+      detachmentKeywords: [["Shadow Legion", "shadow-legion"]],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: true,
+      points: [[2, null, 70, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "brutal-example-chaos-space-marines",
+        "leader",
+        "mutated-bodyguard-chaos-space-marines",
+        "dark-pacts-chaos-space-marines"
+      ],
+      profiles: [
+        { name: "Traitor Enforcer", stats: { M: "6\"", T: "3", SV: "5+", W: "3", LD: "6+", OC: "1", INV: "5+" }, notes: "" },
+        { name: "Traitor Ogryn", stats: { M: "6\"", T: "6", SV: "5+", W: "4", LD: "7+", OC: "1", INV: "5+" }, notes: "" }
+      ],
+      base: "40mm",
+      weapons: [
+        {
+          id: "bolt-pistol",
+          name: "Bolt pistol",
+          type: "ranged",
+          profiles: [{ name: "Bolt pistol", range: "12\"", a: "1", skill: "3+", s: "4", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "ogryn-weapons",
+          name: "Ogryn weapons",
+          type: "melee",
+          profiles: [{ name: "Ogryn weapons", range: "Melee", a: "5", skill: "3+", s: "7", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "power-fist-traitor-enforcer",
+          name: "Power fist",
+          type: "melee",
+          profiles: [{ name: "Power fist", range: "Melee", a: "3", skill: "3+", s: "6", ap: "-2", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "brutal-example-chaos-space-marines",
+          name: "Brutal Example",
+          label: "Brutal Example",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "Once per turn, while this model is leading a unit:\n  Choose one of the following:\n    - The Fire Overwatch Stratagem that targets this model costs 0 CP.\n    - The Heroic Intervention Stratagem that targets this model costs 0 CP.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "mutated-bodyguard-chaos-space-marines",
+          name: "Mutated Bodyguard",
+          label: "Mutated Bodyguard",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "If this unit contains one or more TRAITOR OGRYN models, CHARACTER models in this unit have Feel No Pain 4+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Traitor Enforcer",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Traitor Ogryn",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "bolt-pistol": "Bolt pistol", "ogryn-weapons": "Ogryn weapons", "power-fist-traitor-enforcer": "Power fist" },
+      loadout: {
+        rows: [
+          {
+            name: "Traitor Enforcer",
+            label: "Traitor Enforcer",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["bolt-pistol", 1], ["power-fist-traitor-enforcer", 1]]] }],
+            alternate: [],
+            template: [["bolt-pistol", 1], ["power-fist-traitor-enforcer", 1]],
+            bare: 0,
+            caps: [["bolt-pistol", 1], ["power-fist-traitor-enforcer", 1]],
+            individual: false
+          },
+          {
+            name: "Traitor Ogryn",
+            label: "Traitor Ogryn",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["ogryn-weapons", 1]]] }],
+            alternate: [],
+            template: [["ogryn-weapons", 1]],
+            bare: 0,
+            caps: [["ogryn-weapons", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 2,
+          splits: [
+            { rows: [1, 1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }], [{ mode: "regular", picks: [[0]] }]], unit: [] } }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: {
+        ids: [],
+        groups: [
+          {
+            role: "leader",
+            ids: ["traitor-guardsmen-squad"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: null,
+            excludedDetachment: "pactbound-zealots",
+            sharedKeyword: null
+          },
+          {
+            role: "leader",
+            ids: ["traitor-guardsmen-squad"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Chaos Undivided"
+          },
+          {
+            role: "leader",
+            ids: ["traitor-guardsmen-squad"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Nurgle"
+          },
+          {
+            role: "leader",
+            ids: ["traitor-guardsmen-squad"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Khorne"
+          },
+          {
+            role: "leader",
+            ids: ["traitor-guardsmen-squad"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Tzeentch"
+          },
+          {
+            role: "leader",
+            ids: ["traitor-guardsmen-squad"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Slaanesh"
+          }
+        ]
+      }
+    },
+    {
+      id: "traitor-guardsmen-squad",
+      name: "Traitor Guardsmen Squad",
+      aliases: [],
+      bsdata: ["8dc5-4dcb-d77f-7d23"],
+      itemRefs: {
+        "6b84-c8c4-f6f8-34bd": "boltgun-traitor-guardsmen-squad",
+        "6611-780f-c29d-77ec": "chainsword",
+        "ed2-6aaa-375-788b": "close-combat-weapon-traitor-guardsmen-squad",
+        "a751-b4be-5dd4-f1f3": "corrupted-pistol",
+        "b10e-4aad-977f-5ee6": "cultist-grenade-launcher",
+        "3f6e-80fd-e950-9df7": "cultist-sniper-rifle",
+        "28f7-c1cc-3438-cf4c": "flamer",
+        "a95-5c40-8acc-bbde": "flamer",
+        "aad4-5ec4-cc9e-115f": "flamer",
+        "d77d-7b5a-d160-93a": "flamer",
+        "8875-ecba-6dff-a7b5": "lasgun",
+        "12f8-29e5-fb90-68bf": "meltagun-traitor-guardsmen-squad",
+        "817c-6262-229d-80e0": "plasma-gun-traitor-guardsmen-squad",
+        "a0d7-7c80-fdf4-a7fb": "power-weapon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Grenades", "Chaos", "Damned", "Traitor Guardsmen Squad"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Infantry", "Grenades", "Chaos", "Damned", "Traitor Guardsmen Squad", "Heretic Astartes"],
+      detachmentKeywords: [["Battleline", "chaos-cult"]],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: false,
+      points: [[10, null, 65, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["twisted-defence-force-chaos-space-marines", "dark-pacts-chaos-space-marines"],
+      profiles: [{ name: "Traitor Guardsmen", stats: { M: "6\"", T: "3", SV: "5+", W: "1", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "25mm",
+      weapons: [
+        {
+          id: "boltgun-traitor-guardsmen-squad",
+          name: "Boltgun",
+          type: "ranged",
+          profiles: [{ name: "Boltgun", range: "24\"", a: "1", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Rapid Fire 1"] }]
+        },
+        {
+          id: "chainsword",
+          name: "Chainsword",
+          type: "melee",
+          profiles: [{ name: "Chainsword", range: "Melee", a: "3", skill: "4+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "close-combat-weapon-traitor-guardsmen-squad",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "1", skill: "4+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "corrupted-pistol",
+          name: "Corrupted pistol",
+          type: "ranged",
+          profiles: [{ name: "Corrupted pistol", range: "12\"", a: "1", skill: "4+", s: "4", ap: "-1", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "cultist-grenade-launcher",
+          name: "Cultist grenade launcher",
+          type: "ranged",
+          profiles: [
+            { name: "Krak", range: "24\"", a: "1", skill: "4+", s: "9", ap: "-2", d: "D3", abilities: [] },
+            { name: "Frag", range: "24\"", a: "D3", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Blast"] }
+          ]
+        },
+        {
+          id: "cultist-sniper-rifle",
+          name: "Cultist sniper rifle",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Cultist sniper rifle",
+              range: "36\"",
+              a: "1",
+              skill: "4+",
+              s: "4",
+              ap: "-2",
+              d: "2",
+              abilities: ["Heavy", "Precision"]
+            }
+          ]
+        },
+        {
+          id: "flamer",
+          name: "Flamer",
+          type: "ranged",
+          profiles: [
+            { name: "Flamer", range: "12\"", a: "D6", skill: "N/A", s: "4", ap: "0", d: "1", abilities: ["Ignores Cover", "Torrent"] }
+          ]
+        },
+        {
+          id: "lasgun",
+          name: "Lasgun",
+          type: "ranged",
+          profiles: [{ name: "Lasgun", range: "24\"", a: "1", skill: "4+", s: "3", ap: "0", d: "1", abilities: ["Rapid Fire 1"] }]
+        },
+        {
+          id: "meltagun-traitor-guardsmen-squad",
+          name: "Meltagun",
+          type: "ranged",
+          profiles: [{ name: "Meltagun", range: "12\"", a: "1", skill: "4+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2"] }]
+        },
+        {
+          id: "plasma-gun-traitor-guardsmen-squad",
+          name: "Plasma gun",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "24\"", a: "1", skill: "4+", s: "7", ap: "-2", d: "1", abilities: ["Rapid Fire 1"] },
+            { name: "Supercharge", range: "24\"", a: "1", skill: "4+", s: "8", ap: "-3", d: "2", abilities: ["Hazardous", "Rapid Fire 1"] }
+          ]
+        },
+        {
+          id: "power-weapon",
+          name: "Power weapon",
+          type: "melee",
+          profiles: [{ name: "Power weapon", range: "Melee", a: "2", skill: "4+", s: "4", ap: "-2", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "twisted-defence-force-chaos-space-marines",
+          name: "Twisted Defence Force",
+          label: "Twisted Defence Force",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While this unit is within range of an objective marker, against ranged attacks, improve this unit's Save characteristic by 1.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Traitor Sergeant",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Traitor Guardsmen",
+          min: 9,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "boltgun-traitor-guardsmen-squad": "Boltgun",
+        chainsword: "Chainsword",
+        "close-combat-weapon-traitor-guardsmen-squad": "Close combat weapon",
+        "corrupted-pistol": "Corrupted pistol",
+        "cultist-grenade-launcher": "Cultist grenade launcher",
+        "cultist-sniper-rifle": "Cultist sniper rifle",
+        flamer: "Flamer",
+        lasgun: "Lasgun",
+        "meltagun-traitor-guardsmen-squad": "Meltagun",
+        "plasma-gun-traitor-guardsmen-squad": "Plasma gun",
+        "power-weapon": "Power weapon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Traitor Sergeant",
+            label: "Traitor Sergeant",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["boltgun-traitor-guardsmen-squad", 1]], [["corrupted-pistol", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["chainsword", 1]], [["close-combat-weapon-traitor-guardsmen-squad", 1]], [["power-weapon", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon-traitor-guardsmen-squad", 1], ["corrupted-pistol", 1]],
+            bare: 0,
+            caps: [
+              ["boltgun-traitor-guardsmen-squad", 1],
+              ["chainsword", 1],
+              ["close-combat-weapon-traitor-guardsmen-squad", 1],
+              ["corrupted-pistol", 1],
+              ["power-weapon", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Traitor Guardsmen",
+            label: "Traitor Guardsmen",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon-traitor-guardsmen-squad", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["cultist-grenade-launcher", 1]],
+                  [["cultist-sniper-rifle", 1]],
+                  [["flamer", 1]],
+                  [["lasgun", 1]],
+                  [["meltagun-traitor-guardsmen-squad", 1]],
+                  [["plasma-gun-traitor-guardsmen-squad", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon-traitor-guardsmen-squad", 1], ["lasgun", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          {
+            row: "Traitor Guardsmen",
+            points: [[0, 3, 1]],
+            choices: [
+              [["cultist-grenade-launcher", 1]],
+              [["cultist-sniper-rifle", 1]],
+              [["flamer", 1]],
+              [["meltagun-traitor-guardsmen-squad", 1]],
+              [["plasma-gun-traitor-guardsmen-squad", 1]]
+            ]
+          }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1], [1]] }],
+                  [
+                    { mode: "regular", picks: [[0], [3]] },
+                    { mode: "regular", picks: [[0], [3]] },
+                    { mode: "regular", picks: [[0], [3]] },
+                    { mode: "regular", picks: [[0], [3]] },
+                    { mode: "regular", picks: [[0], [3]] },
+                    { mode: "regular", picks: [[0], [3]] },
+                    { mode: "regular", picks: [[0], [3]] },
+                    { mode: "regular", picks: [[0], [3]] },
+                    { mode: "regular", picks: [[0], [3]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "vashtorr-the-arkifane",
+      name: "Vashtorr the Arkifane",
+      aliases: [],
+      bsdata: ["dcc0-b70c-9779-e6c9"],
+      itemRefs: { "e02b-6f8f-cbee-fa79": "vashtorrs-claw", "3667-92c8-a7e5-1ccd": "vashtorrs-hammer" },
+      role: "epic-hero",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Character", "Epic Hero", "Fly", "Chaos", "Daemon", "Vashtorr the Arkifane"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Monster", "Character", "Epic Hero", "Fly", "Chaos", "Daemon", "Vashtorr the Arkifane", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 220, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "indentured-daemon-engines-chaos-space-marines",
+        "reorder-reality-chaos-space-marines",
+        "unholy-mechanisms-chaos-space-marines",
+        "deep-strike",
+        "deadly-demise",
+        "damaged",
+        "dark-pacts-chaos-space-marines"
+      ],
+      profiles: [
+        { name: "Vashtorr the Arkifane", stats: { M: "12\"", T: "10", SV: "2+", W: "14", LD: "6+", OC: "3", INV: "4+" }, notes: "" }
+      ],
+      base: "80mm",
+      weapons: [
+        {
+          id: "vashtorrs-claw",
+          name: "Vashtorr\u2019s claw",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Vashtorr\u2019s claw",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "5",
+              ap: "-2",
+              d: "1",
+              abilities: ["Anti-Vehicle 4+", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "vashtorrs-hammer",
+          name: "Vashtorr\u2019s hammer",
+          type: "melee",
+          profiles: [
+            {
+              name: "Sweep",
+              range: "Melee",
+              a: "12",
+              skill: "2+",
+              s: "8",
+              ap: "-1",
+              d: "2",
+              abilities: ["Anti-Vehicle 4+", "Devastating Wounds"]
+            },
+            {
+              name: "Strike",
+              range: "Melee",
+              a: "6",
+              skill: "2+",
+              s: "14",
+              ap: "-3",
+              d: "3",
+              abilities: ["Anti-Vehicle 4+", "Devastating Wounds"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "indentured-daemon-engines-chaos-space-marines",
+          name: "Indentured Daemon Engines",
+          label: "Indentured Daemon Engines",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is within 3\" of a friendly DAEMON VEHICLE unit, this model gains the Lone Operative ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "reorder-reality-chaos-space-marines",
+          name: "Reorder Reality",
+          label: "Reorder Reality",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "When an enemy unit targets this unit, while the triggering unit is within 18\" of this model, until the end of the phase:\n  - Subtract 1 from the triggering unit's Hit rolls.\n  - Ranged weapons equipped by the triggering unit gain [HAZARDOUS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "unholy-mechanisms-chaos-space-marines",
+          name: "Unholy Mechanisms (Aura)",
+          label: "Unholy Mechanisms (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While a friendly DAEMON VEHICLE unit is within 6\" of this model, add 2 to that unit's Strength characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Vashtorr the Arkifane",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "vashtorrs-claw": "Vashtorr\u2019s claw", "vashtorrs-hammer": "Vashtorr\u2019s hammer" },
+      loadout: {
+        rows: [
+          {
+            name: "Vashtorr the Arkifane",
+            label: "Vashtorr the Arkifane",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["vashtorrs-claw", 1], ["vashtorrs-hammer", 1]]] }],
+            alternate: [],
+            template: [["vashtorrs-claw", 1], ["vashtorrs-hammer", 1]],
+            bare: 0,
+            caps: [["vashtorrs-claw", 1], ["vashtorrs-hammer", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "venomcrawler",
+      name: "Venomcrawler",
+      aliases: [],
+      bsdata: ["3e98-7689-8bf0-96e0"],
+      itemRefs: {
+        "8e96-e07-fc46-2e71": "excruciator-cannon",
+        "e6d2-afb0-55ba-84d7": "excruciator-cannon",
+        "72d4-f15e-35c-c4d7": "soulflayer-tendrils-and-claws"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Chaos", "Daemon", "Venomcrawler"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Vehicle", "Walker", "Chaos", "Daemon", "Venomcrawler", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: false,
+      points: [[1, null, 120, 1, 2], [1, null, 130, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["soul-eater-chaos-space-marines", "deadly-demise", "dark-pacts-chaos-space-marines"],
+      profiles: [{ name: "Venomcrawler", stats: { M: "12\"", T: "9", SV: "3+", W: "9", LD: "6+", OC: "3", INV: "5+" }, notes: "" }],
+      base: "100mm",
+      weapons: [
+        {
+          id: "excruciator-cannon",
+          name: "Excruciator cannon",
+          type: "ranged",
+          profiles: [{ name: "Excruciator cannon", range: "36\"", a: "6", skill: "3+", s: "6", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "soulflayer-tendrils-and-claws",
+          name: "Soulflayer tendrils and claws",
+          type: "melee",
+          profiles: [
+            { name: "Soulflayer tendrils and claws", range: "Melee", a: "6", skill: "3+", s: "6", ap: "-1", d: "2", abilities: [] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "soul-eater-chaos-space-marines",
+          name: "Soul Eater",
+          label: "Soul Eater",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "At the end of the Fight phase, if this model has destroyed one or more enemy units this phase, for the rest of the battle, add 1 to this model's Attacks characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Venomcrawler",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "excruciator-cannon": "Excruciator cannon", "soulflayer-tendrils-and-claws": "Soulflayer tendrils and claws" },
+      loadout: {
+        rows: [
+          {
+            name: "Venomcrawler",
+            label: "Venomcrawler",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["excruciator-cannon", 2], ["soulflayer-tendrils-and-claws", 1]]] }],
+            alternate: [],
+            template: [["excruciator-cannon", 2], ["soulflayer-tendrils-and-claws", 1]],
+            bare: 0,
+            caps: [["soulflayer-tendrils-and-claws", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "warp-talons",
+      name: "Warp Talons",
+      aliases: [],
+      bsdata: ["9f33-ff4a-d948-4636"],
+      itemRefs: { "e19e-9836-dee8-a214": "warp-claws", "f79e-91d5-237c-6eb8": "warp-claws" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Fly", "Jump Pack", "Grenades", "Chaos", "Daemon", "Warp Talons"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Infantry", "Fly", "Jump Pack", "Grenades", "Chaos", "Daemon", "Warp Talons", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: false,
+      points: [[5, null, 130, 1, 2], [6, 10, 290, 1, 2], [5, null, 140, 3, null], [6, 10, 300, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["warp-strike-chaos-space-marines", "deep-strike", "dark-pacts-chaos-space-marines"],
+      profiles: [{ name: "Warp Talon", stats: { M: "12\"", T: "5", SV: "3+", W: "2", LD: "6+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "warp-claws",
+          name: "Warp claws",
+          type: "melee",
+          profiles: [{ name: "Warp claws", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-2", d: "1", abilities: ["Twin-linked"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "warp-strike-chaos-space-marines",
+          name: "Warp Strike",
+          label: "Warp Strike",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "fight"],
+          text: "At the end of the Fight phase, you can use this ability, if this unit has destroyed one or more enemy units this phase, while this unit is unengaged, this unit can be placed into Strategic Reserves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Warp Talon Champion",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Warp Talon",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "warp-claws": "Warp claws" },
+      loadout: {
+        rows: [
+          {
+            name: "Warp Talon Champion",
+            label: "Warp Talon Champion",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["warp-claws", 1]]] }],
+            alternate: [],
+            template: [["warp-claws", 1]],
+            bare: 0,
+            caps: [["warp-claws", 1]],
+            individual: false
+          },
+          {
+            name: "Warp Talon",
+            label: "Warp Talon",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["warp-claws", 1]]] }],
+            alternate: [],
+            template: [["warp-claws", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "warpsmith",
+      name: "Warpsmith",
+      aliases: [],
+      bsdata: ["440-a22a-eac1-b107"],
+      itemRefs: {
+        "e806-3c87-d3d5-e71d": "flamer-tendril",
+        "9e5d-6700-e6d9-5719": "forge-weapon",
+        "5762-3c1f-658e-368": "melta-tendril",
+        "244-694c-22c-74fb": "plasma-pistol-warpsmith"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Grenades", "Chaos", "Warpsmith"],
+      factionKeywords: ["Heretic Astartes"],
+      owned: ["Infantry", "Character", "Grenades", "Chaos", "Warpsmith", "Heretic Astartes"],
+      detachmentKeywords: [],
+      choiceKeywords: [
+        ["Chaos Undivided", "mark-of-chaos-pactbound-zealots"],
+        ["Khorne", "mark-of-chaos-pactbound-zealots"],
+        ["Nurgle", "mark-of-chaos-pactbound-zealots"],
+        ["Slaanesh", "mark-of-chaos-pactbound-zealots"],
+        ["Tzeentch", "mark-of-chaos-pactbound-zealots"]
+      ],
+      characterBase: true,
+      points: [[1, null, 65, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "enrage-machine-spirits-chaos-space-marines",
+        "leader",
+        "master-of-mechanisms-chaos-space-marines",
+        "warpsmith-chaos-space-marines",
+        "dark-pacts-chaos-space-marines"
+      ],
+      profiles: [{ name: "Warpsmith", stats: { M: "6\"", T: "5", SV: "2+", W: "4", LD: "6+", OC: "1", INV: "-" }, notes: "" }],
+      base: "60 x 35.5mm",
+      weapons: [
+        {
+          id: "flamer-tendril",
+          name: "Flamer tendril",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Flamer tendril",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "3",
+              ap: "0",
+              d: "1",
+              abilities: ["Ignores Cover", "Pistol", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "forge-weapon",
+          name: "Forge weapon",
+          type: "melee",
+          profiles: [
+            { name: "Forge weapon", range: "Melee", a: "4", skill: "3+", s: "6", ap: "-2", d: "2", abilities: ["Anti-Vehicle 4+"] }
+          ]
+        },
+        {
+          id: "melta-tendril",
+          name: "Melta tendril",
+          type: "ranged",
+          profiles: [
+            { name: "Melta tendril", range: "6\"", a: "1", skill: "2+", s: "8", ap: "-4", d: "D3", abilities: ["Melta 2", "Pistol"] }
+          ]
+        },
+        {
+          id: "plasma-pistol-warpsmith",
+          name: "Plasma pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "12\"", a: "1", skill: "2+", s: "7", ap: "-2", d: "1", abilities: ["Pistol"] },
+            { name: "Supercharge", range: "12\"", a: "1", skill: "2+", s: "8", ap: "-3", d: "2", abilities: ["Hazardous", "Pistol"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "enrage-machine-spirits-chaos-space-marines",
+          name: "Enrage Machine Spirits",
+          label: "Enrage Machine Spirits",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "At the end of your Movement phase, select one enemy VEHICLE unit that is within 12\" of this model. That unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "master-of-mechanisms-chaos-space-marines",
+          name: "Master of Mechanisms",
+          label: "Master of Mechanisms",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "shooting", "fight"],
+          text: "During your Command phase, until the start of your next Command phase:\n  - Select one friendly HERETIC ASTARTES VEHICLE model that is within 3\" of this model (each model can be selected for this ability at most once per phase across your army):\n    - That model regains up to D3 lost wounds.\n    - Add 1 to that model's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "warpsmith-chaos-space-marines",
+          name: "Warpsmith",
+          label: "Warpsmith",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is within 3\" of a friendly HERETIC ASTARTES VEHICLE unit, this model gains the Lone Operative ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dark-pacts-chaos-space-marines",
+          name: "Dark Pacts",
+          label: "Dark Pacts",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Warpsmith",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "flamer-tendril": "Flamer tendril",
+        "forge-weapon": "Forge weapon",
+        "melta-tendril": "Melta tendril",
+        "plasma-pistol-warpsmith": "Plasma pistol"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Warpsmith",
+            label: "Warpsmith",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["flamer-tendril", 1], ["forge-weapon", 1], ["melta-tendril", 1], ["plasma-pistol-warpsmith", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["flamer-tendril", 1], ["forge-weapon", 1], ["melta-tendril", 1], ["plasma-pistol-warpsmith", 1]],
+            bare: 0,
+            caps: [["flamer-tendril", 1], ["forge-weapon", 1], ["melta-tendril", 1], ["plasma-pistol-warpsmith", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: [],
+        groups: [
+          {
+            role: "leader",
+            ids: ["chosen", "havocs", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: null,
+            excludedDetachment: "pactbound-zealots",
+            sharedKeyword: null
+          },
+          {
+            role: "leader",
+            ids: ["chosen", "havocs", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Chaos Undivided"
+          },
+          {
+            role: "leader",
+            ids: ["chosen", "havocs", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Nurgle"
+          },
+          {
+            role: "leader",
+            ids: ["chosen", "havocs", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Khorne"
+          },
+          {
+            role: "leader",
+            ids: ["chosen", "havocs", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Tzeentch"
+          },
+          {
+            role: "leader",
+            ids: ["chosen", "havocs", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Slaanesh"
+          }
+        ]
+      }
+    }
+  ],
+  detachments: [
+    {
+      id: "cabal-of-chaos",
+      name: "Cabal of Chaos",
+      dp: 1,
+      forceDispositions: ["Disruption"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "empyric-wellspring-chaos-space-marines",
+          name: "Empyric Wellspring",
+          phases: ["shooting", "fight"],
+          text: "While this unit is performing a Dark Pact, until the end of the phase:\n  - When a friendly HERETIC ASTARTES PSYKER unit (excluding DAEMON units) is selected to shoot, during your Shooting phase, improve the Strength characteristic of ranged weapons equipped by the triggering unit by 1.\n  - When a friendly HERETIC ASTARTES unit with the DAEMON PRINCE or DAEMON PRINCE WITH WINGS keyword (excluding KHORNE units) is selected to fight, if this unit is performing a Dark Pact:\n    - During the Fight phase, improve the Strength characteristic of melee weapons equipped by the triggering unit by 2.\n    - Improve the Armour Penetration characteristic of melee weapons equipped by the triggering unit by 1.\nApplies to: HERETIC ASTARTES units (excluding KHORNE units).",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "touched-by-the-warp-cabal-of-chaos-chaos-space-marines",
+          name: "Touched by the Warp",
+          cost: 10,
+          detachmentId: "cabal-of-chaos",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes"]],
+          datasheetGroups: [],
+          excluded: ["Khorne"],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This model gains the PSYKER keyword.\nThis model's weapons gain [PSYCHIC].\nApplies to: HERETIC ASTARTES units (excluding KHORNE units).",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "conduit-of-chaos-cabal-of-chaos-chaos-space-marines",
+          name: "Conduit of Chaos",
+          cost: 20,
+          detachmentId: "cabal-of-chaos",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Daemon", "Heretic Astartes"]],
+          datasheetGroups: [],
+          excluded: ["Khorne"],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Melee weapons equipped by this model gain [LANCE].\nApplies to: HERETIC ASTARTES DAEMON units (excluding KHORNE units).",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "fleshy-curse-cabal-of-chaos-chaos-space-marines",
+          name: "FLESHY CURSE",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes", "Psyker"],
+          text: "At the start of your Shooting phase:\n  - Select one enemy unit visible to this model that is within 12\" of this unit:\n    - Roll one D6:\n      - On 1: That unit suffers 1 mortal wound (Psychic Attack).\n      - On 2-4: That unit suffers D3 mortal wounds (Psychic Attack).\n      - On 5-6: That unit suffers 2D3 mortal wounds (Psychic Attack).\nApplies to: HERETIC ASTARTES PSYKER units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "infernal-vigour-cabal-of-chaos-chaos-space-marines",
+          name: "INFERNAL VIGOUR",
+          cp: 1,
+          type: null,
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "This unit regains up to D3+1 lost wounds.\nApplies to: HERETIC ASTARTES units (excluding KHORNE units).",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "wreathed-in-warpflame-cabal-of-chaos-chaos-space-marines",
+          name: "WREATHED IN WARPFLAME",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes", "Psyker"],
+          text: "When a friendly HERETIC ASTARTES PSYKER unit is selected to shoot, until the end of the phase, ranged weapons equipped by models in that unit gain [IGNORES COVER].\nApplies to: HERETIC ASTARTES PSYKER units.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "chaos-cult",
+      name: "Chaos Cult",
+      dp: 2,
+      forceDispositions: ["Priority Assets"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "desperate-devotion-chaos-space-marines",
+          name: "Desperate Devotion",
+          phases: ["movement", "shooting", "charge", "fight"],
+          text: "If this unit has the DAMNED keyword and this unit has the DAMNED keyword, until the end of the phase:\n  - Add 2\" to this unit's Move characteristic.\n  - Add 2 to this unit's Charge rolls.",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "cultists-brand-chaos-cult-chaos-space-marines",
+          name: "Cultist\u2019s Brand",
+          cost: 30,
+          detachmentId: "chaos-cult",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Dark Apostle"], ["Damned"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "amulet-of-tainted-vigour-chaos-cult-chaos-space-marines",
+          name: "Amulet of Tainted Vigour",
+          cost: 20,
+          detachmentId: "chaos-cult",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Dark Apostle"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "During your Command phase, you can return D3 destroyed DAMNED models (excluding CHARACTER models) to this unit, each with its full wounds remaining.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "incendiary-goad-chaos-cult-chaos-space-marines",
+          name: "Incendiary Goad",
+          cost: 25,
+          detachmentId: "chaos-cult",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Dark Apostle"], ["Damned"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this unit is below its Starting Strength:\n  - Add 1 to the Strength characteristic of melee weapons equipped by DAMNED models in this unit.\n  - While this unit is Below Half-strength, add 1 to the Attacks characteristic of melee weapons equipped by DAMNED models in this unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "warped-foresight-chaos-cult-chaos-space-marines",
+          name: "Warped Foresight",
+          cost: 10,
+          detachmentId: "chaos-cult",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Damned"], ["Dark Apostle"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this model is leading a unit and this unit has the Scouts ability, this unit gains the Scouts 6\" ability.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "chosen-for-glory-chaos-cult-chaos-space-marines",
+          name: "CHOSEN FOR GLORY",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Damned"],
+          text: "Until the end of the phase:\n  - You can re-roll Hit rolls.\n  - Unless the triggering leadership roll was a failure, you can re-roll Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "selfless-demise-chaos-cult-chaos-space-marines",
+          name: "SELFLESS DEMISE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Damned"],
+          text: "When an enemy unit targets this unit, until the attacking unit finishes resolving its attacks:\n  - When a model in this unit is destroyed:\n    - Roll one D6: on a 6+, after the attacking unit resolves its attacks, the triggering unit suffers 1 mortal wound.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "infernal-sacrifice-chaos-cult-chaos-space-marines",
+          name: "INFERNAL SACRIFICE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Damned"],
+          text: "Until the end of the phase:\n  - This unit suffers D3 mortal wounds.\n  - Add 1 to the Attacks characteristic of melee weapons equipped by models in this unit.\n  - Unless the triggering leadership roll was a failure, improve the Strength characteristic of melee weapons equipped by models in this unit by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "crazed-focus-chaos-cult-chaos-space-marines",
+          name: "CRAZED FOCUS",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Damned"],
+          text: "Until the end of the phase:\n  - Improve this unit's Armour Penetration characteristic by 1.\n  - Unless the triggering leadership roll was a failure, improve this unit's Strength characteristic by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "reckless-haste-chaos-cult-chaos-space-marines",
+          name: "RECKLESS HASTE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["charge"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Damned"],
+          text: "Until the end of the turn, this unit is eligible to declare a charge in a turn in which it Advanced.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "mortal-thralls-chaos-cult-chaos-space-marines",
+          name: "MORTAL THRALLS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "creations-of-bile",
+      name: "Creations of Bile",
+      dp: 3,
+      forceDispositions: ["Take and Hold", "Purge the Foe"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "experimental-augmentations-chaos-space-marines",
+          name: "Experimental Augmentations",
+          phases: ["command", "movement", "shooting", "fight"],
+          text: "At the start of the battle, for the rest of the battle:\n  - Select one:\n    - Cholinergic Accelerants: Add 1 to the Attacks characteristic of melee weapons equipped by friendly HERETIC ASTARTES INFANTRY models (excluding DAMNED models).\n    - Hyperadrenal Infusion: Add 2\" to friendly HERETIC ASTARTES INFANTRY models (excluding DAMNED models)'s Move characteristic.\n    - Paraneural Reactions: Improve the Weapon Skill characteristic of melee weapons equipped by friendly HERETIC ASTARTES INFANTRY models (excluding DAMNED models) by 1.\n    - Supracutaneous Chitination: Improve friendly HERETIC ASTARTES INFANTRY models (excluding DAMNED models)'s Toughness characteristic by 1.\n    - Macrotensile Sinews: Add 1 to the Strength characteristic of melee weapons equipped by friendly HERETIC ASTARTES INFANTRY models (excluding DAMNED models).\n    - Ophthalmic Enhancement: Improve the Ballistic Skill characteristic of ranged weapons equipped by friendly HERETIC ASTARTES INFANTRY models (excluding DAMNED models) by 1.\n  - Or, instead of selecting, roll two D6: each result applies the option it numbers (1 Cholinergic Accelerants, 2 Hyperadrenal Infusion, 3 Paraneural Reactions, 4 Supracutaneous Chitination, 5 Macrotensile Sinews, 6 Ophthalmic Enhancement); a result already active has no additional effect.\nWhen you use Experimental Augmentations, you can use this ability: if your army includes a FABIUS BILE model that is the Warlord, you can re-roll the Experimental Augmentations roll.",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "surgical-precision-creations-of-bile-chaos-space-marines",
+          name: "Surgical Precision",
+          cost: 10,
+          detachmentId: "creations-of-bile",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes"]],
+          datasheetGroups: [],
+          excluded: ["Damned"],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Melee weapons equipped by this model gain [PRECISION].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "living-carapace-creations-of-bile-chaos-space-marines",
+          name: "Living Carapace",
+          cost: 15,
+          detachmentId: "creations-of-bile",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Chaos Lord"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 1 to this model's Wounds characteristic.\nThis model has Feel No Pain 5+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "helm-of-all-seeing-creations-of-bile-chaos-space-marines",
+          name: "Helm of All-Seeing",
+          cost: 25,
+          detachmentId: "creations-of-bile",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes", "Infantry"]],
+          datasheetGroups: [],
+          excluded: ["Damned"],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Enemy units cannot be set up on the battlefield from Strategic Reserves within 12\" of this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "prime-test-subject-creations-of-bile-chaos-space-marines",
+          name: "Prime Test Subject",
+          cost: 35,
+          detachmentId: "creations-of-bile",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes", "Infantry"]],
+          datasheetGroups: [],
+          excluded: ["Damned"],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 1 to the Damage characteristic of melee weapons equipped by this model.\nWhile making melee attacks, you can re-roll Hit rolls for attacks made by this model.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "monstrous-visages-creations-of-bile-chaos-space-marines",
+          name: "MONSTROUS VISAGES",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes", "Infantry"],
+          text: "When an enemy unit targets this unit, until the end of the phase, subtract 1 from the attacking unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "masters-are-watching-creations-of-bile-chaos-space-marines",
+          name: "MASTERS ARE WATCHING",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes", "Infantry"],
+          text: "When an enemy unit targets this unit, until the end of the phase:\n  - When a model in this unit is destroyed:\n    - Unless the triggering unit has fought this phase, if the triggering unit has the DAMNED keyword, roll one D6. On a 5+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.\n    - Unless the triggering unit has fought this phase, unless the triggering unit has the DAMNED keyword, roll one D6. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "specimens-for-the-spider-creations-of-bile-chaos-space-marines",
+          name: "SPECIMENS FOR THE SPIDER",
+          cp: 2,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes", "Infantry"],
+          text: "Until the end of the phase, while making melee attacks against CHARACTER targets, you can re-roll Wound rolls.\nAfter this unit resolves its attacks in a fight, until the end of the phase:\n  - Select one enemy unit that is within 6\" of this unit:\n    - If this unit has destroyed one or more enemy CHARACTER models with those attacks, unless this unit has destroyed the enemy Warlord with those attacks, that unit must take a Battle-shock test.\n    - If this unit has destroyed the enemy Warlord with those attacks, while an enemy unit is within 6\" of this unit, that unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "delayed-mutations-creations-of-bile-chaos-space-marines",
+          name: "DELAYED MUTATIONS",
+          cp: 2,
+          type: "strategic-ploy",
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes", "Infantry"],
+          text: "Until the start of your next Command phase:\n  - This unit suffers D3 mortal wounds.\n  - Select one option of Experimental Augmentations for this unit, in addition to any already active.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "diabolic-regeneration-creations-of-bile-chaos-space-marines",
+          name: "DIABOLIC REGENERATION",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes", "Infantry"],
+          text: "Unless this unit has the BATTLELINE keyword, return 1 destroyed model (excluding CHARACTER models) to this unit, each with its full wounds remaining.\nIf this unit has the BATTLELINE keyword, return D3 destroyed models (excluding CHARACTER models) to this unit, each with its full wounds remaining.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "autostimulants-creations-of-bile-chaos-space-marines",
+          name: "AUTOSTIMULANTS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["charge"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes", "Infantry"],
+          text: "At the start of your Charge phase, until the end of the turn, this unit is eligible to declare a charge in a turn in which it Advanced.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "cult-of-the-arkifane",
+      name: "Cult of the Arkifane",
+      dp: 2,
+      forceDispositions: ["Priority Assets"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "soul-forge-boons-chaos-space-marines",
+          name: "Soul Forge Boons",
+          phases: ["movement", "shooting", "fight"],
+          text: "Friendly HERETIC ASTARTES VEHICLE units gain the DAEMON keyword.\nFriendly HERETIC ASTARTES VEHICLE, LORD DISCORDANT or VASHTORR THE ARKIFANE units gain the SOUL FORGE keyword.\nFriendly SOUL FORGE units have a 5+ invulnerable save.\nApplies to: HERETIC ASTARTES units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "wyredjinn-cult-of-the-arkifane-chaos-space-marines",
+          name: "Wyredjinn",
+          cost: 25,
+          detachmentId: "cult-of-the-arkifane",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes"]],
+          datasheetGroups: [],
+          excluded: ["Damned"],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the start of your Command phase, while this model is on the battlefield:\n  - While this model is within range of an objective marker you control:\n    - Roll one D6+1: on a 4+, you gain 1 CP.\n  - While this model is not within range of an objective marker you control:\n    - Roll one D6: on a 4+, you gain 1 CP.\nApplies to: HERETIC ASTARTES units (excluding DAMNED units).",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "cybinfernal-font-cult-of-the-arkifane-chaos-space-marines",
+          name: "Cybinfernal Font",
+          cost: 20,
+          detachmentId: "cult-of-the-arkifane",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes"]],
+          datasheetGroups: [],
+          excluded: ["Damned"],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit gains the SOUL FORGE keyword.\nApplies to: HERETIC ASTARTES units (excluding DAMNED units).",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "mark-of-the-soul-forges-cult-of-the-arkifane-chaos-space-marines",
+          name: "Mark of the Soul Forges",
+          cost: 20,
+          detachmentId: "cult-of-the-arkifane",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes"]],
+          datasheetGroups: [],
+          excluded: ["Damned"],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This model scores Critical Hits on Hit rolls of 5+.\nApplies to: HERETIC ASTARTES units (excluding DAMNED units).",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "crown-of-worms-cult-of-the-arkifane-chaos-space-marines",
+          name: "Crown of Worms",
+          cost: 15,
+          detachmentId: "cult-of-the-arkifane",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Warpsmith"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Increase the range of this model's Warpsmith ability by 3\".\nIncrease the range of this model's Master of Mechanisms ability by 3\".\nIncrease the range of this model's Enrage Machine Spirits ability by 3\".\nApplies to: WARPSMITH units.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      stratagems: [
+        {
+          id: "touch-of-the-arkifane-cult-of-the-arkifane-chaos-space-marines",
+          name: "TOUCH OF THE ARKIFANE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase, the number of selections of this unit's Dark Pacts ability is 2.\nApplies to: HERETIC ASTARTES units (excluding DAMNED units).",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "balefire-boon-cult-of-the-arkifane-chaos-space-marines",
+          name: "BALEFIRE BOON",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["SOUL FORGE"],
+          text: "Until the end of the phase, improve this unit's Armour Penetration characteristic by 1.\nApplies to: Soul Forge units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "soul-tally-offerings-cult-of-the-arkifane-chaos-space-marines",
+          name: "Soul-Tally Offerings",
+          cp: 2,
+          type: "battle-tactic",
+          phases: ["shooting", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["SOUL FORGE"],
+          text: "Against CHARACTER, MONSTER or VEHICLE targets, until the end of the phase, you can re-roll Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "biomechanoid-regeneration-cult-of-the-arkifane-chaos-space-marines",
+          name: "BIOMECHANOID REGENERATION",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "Unless this unit has the SOUL FORGE keyword, one model in this unit regains up to D3 lost wounds.\nIf this unit has the SOUL FORGE keyword, one model in this unit regains up to 3 lost wounds.\nApplies to: HERETIC ASTARTES units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "forge-fire-surge-cult-of-the-arkifane-chaos-space-marines",
+          name: "FORGE-FIRE SURGE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "Each time a friendly HERETIC ASTARTES unit ends an Advance move, until the end of the turn:\n  - Unless this unit has the SOUL FORGE keyword, ranged weapons equipped by models in that unit gain [ASSAULT].\n  - If this unit has the SOUL FORGE keyword:\n    - Ranged weapons equipped by models in that unit gain [ASSAULT].\n    - That unit is eligible to declare a charge in a turn in which it Advanced.\nApplies to: HERETIC ASTARTES units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "unholy-fortitude-cult-of-the-arkifane-chaos-space-marines",
+          name: "UNHOLY FORTITUDE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["SOUL FORGE"],
+          text: "When an enemy unit targets this unit, until the end of the phase, add 1 to this unit's Toughness characteristic.\nApplies to: Soul Forge units.",
+          generated: true,
+          quality: "provisional"
+        }
+      ]
+    },
+    {
+      id: "deceptors",
+      name: "Deceptors",
+      dp: 2,
+      forceDispositions: ["Disruption"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "masters-of-misdirection-chaos-space-marines",
+          name: "Masters of Misdirection",
+          phases: ["command"],
+          text: "For the rest of the battle:\n  - If this unit has the LEGIONARIES or CULTIST MOB keywords, this unit gains the Infiltrators ability.\n  - While this model is leading a unit, unless this unit has the EPIC HEROES keyword, this unit gains the Infiltrators ability.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      enhancements: [
+        {
+          id: "falsehood-deceptors-chaos-space-marines",
+          name: "Falsehood",
+          cost: 10,
+          detachmentId: "deceptors",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Chaos Lord"]],
+          datasheetGroups: [],
+          excluded: ["Jump Pack", "Terminator"],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "cursed-fang-deceptors-chaos-space-marines",
+          name: "Cursed Fang",
+          cost: 10,
+          detachmentId: "deceptors",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes", "Infantry"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Improve the Armour Penetration characteristic of melee weapons equipped by this model by 1.\nMelee weapons equipped by this model gain [PRECISION].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "shroud-of-obfuscation-deceptors-chaos-space-marines",
+          name: "Shroud of Obfuscation",
+          cost: 15,
+          detachmentId: "deceptors",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes", "Infantry"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This model gains the Stealth ability.\nThis model gains the Lone Operative ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "soul-link-deceptors-chaos-space-marines",
+          name: "Soul Link",
+          cost: 5,
+          detachmentId: "deceptors",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes", "Infantry"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "detonator-deceptors-chaos-space-marines",
+          name: "DETONATOR",
+          cp: 1,
+          type: "wargear",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Character", "Heretic Astartes"],
+          text: "When an enemy model (excluding TITANIC models) with the Deadly Demise ability is destroyed, until the end of the phase, this unit's Deadly Demise rolls automatically succeed.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "from-all-sides-deceptors-chaos-space-marines",
+          name: "FROM ALL SIDES",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["charge"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "pick-them-off-deceptors-chaos-space-marines",
+          name: "PICK THEM OFF",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "While the target unit is below its Starting Strength, until the end of the phase:\n  - You can re-roll Hit rolls.\n  - While the target unit is Below Half-strength, you can re-roll Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "coils-of-deception-deceptors-chaos-space-marines",
+          name: "COILS OF DECEPTION",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "Each time a friendly HERETIC ASTARTES unit Falls Back, until the end of the turn, that unit is eligible to shoot in a turn in which it Fell Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "relentless-pursuit-deceptors-chaos-space-marines",
+          name: "RELENTLESS PURSUIT",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "Each time an enemy unit ends a Normal, Advance or Fall Back move, this unit can make a Normal move of up to 6\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "scrambled-coordinates-deceptors-chaos-space-marines",
+          name: "SCRAMBLED COORDINATES",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "At the start of the Reinforcements step in your opponent's turn, until the end of the phase, enemy units cannot be set up on the battlefield from Strategic Reserves within 12\" of this unit.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "devotees-of-destruction",
+      name: "Devotees of Destruction",
+      dp: 1,
+      forceDispositions: ["Priority Assets"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "rain-of-ruin-chaos-space-marines",
+          name: "Rain of Ruin",
+          phases: ["shooting"],
+          text: "Ranged weapons equipped by friendly units with the HAVOCS or OBLITERATORS keyword gain [HEAVY].\nApplies to: HERETIC ASTARTES units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "pact-of-destruction-devotees-of-destruction-chaos-space-marines",
+          name: "Pact of Destruction",
+          cost: 15,
+          detachmentId: "devotees-of-destruction",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Warpsmith"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Each time this unit makes a Dark Pact, you can use this ability: you can re-roll the Leadership roll.\nAfter this unit resolves its attacks, during your Shooting phase, while the Dark Pacts is active, if the triggering unit has destroyed one or more enemy models with those attacks, this unit regains up to 3 lost wounds.\nApplies to: WARPSMITH units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "eye-of-oblivion-devotees-of-destruction-chaos-space-marines",
+          name: "Eye of Oblivion",
+          cost: 20,
+          detachmentId: "devotees-of-destruction",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Warpsmith"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When this unit is selected to shoot, until this unit has resolved its ranged attacks, select one enemy unit that is within 24\" of this unit. Add 6\" to that unit's detection range.\nApplies to: WARPSMITH units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "ruinations-bounty-devotees-of-destruction-chaos-space-marines",
+          name: "RUINATION'S BOUNTY",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When a friendly HAVOCS or OBLITERATORS unit is selected to shoot, until the end of the phase:\n  - Each time this unit uses ability, ranged weapons equipped by models in that unit gain [LETHAL HITS] and [SUSTAINED HITS 1].\nApplies to: HERETIC ASTARTES units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "snare-of-fire-devotees-of-destruction-chaos-space-marines",
+          name: "SNARE OF FIRE",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Havocs"],
+          text: "Each time an enemy unit ends a move, while the triggering unit is within 8\" of a friendly HAVOCS unit that is unengaged, this unit can make a Normal move of up to D3+3\".\nApplies to: HAVOCS units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "undying-hatred-devotees-of-destruction-chaos-space-marines",
+          name: "UNDYING HATRED",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When an enemy unit targets a friendly unit with the HAVOCS or OBLITERATORS keyword, when the attack's S is more than the target's T, until the end of the phase, subtract 1 from the attacking unit's Wound rolls.\nApplies to: HERETIC ASTARTES units.",
+          generated: true,
+          quality: "provisional"
+        }
+      ]
+    },
+    {
+      id: "dread-talons",
+      name: "Dread Talons",
+      dp: 2,
+      forceDispositions: ["Disruption"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "terror-descends-chaos-space-marines",
+          name: "Terror Descends (Aura)",
+          phases: ["command"],
+          text: "At the start of the Battle Shock step in your opponent's turn:\n  For each enemy unit: While this unit is below its Starting Strength and this unit is within 12\" of a friendly HERETIC ASTARTES unit, that unit must take a Battle-shock test.\nWhen an enemy unit takes a Battle-shock test, while the triggering unit is within 12\" of a friendly HERETIC ASTARTES unit, subtract 1 from the triggering unit's Battle-shock rolls; the triggering unit does not need to take any further Battle-shock tests this phase.",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "nights-shroud-dread-talons-chaos-space-marines",
+          name: "Night\u2019s Shroud",
+          cost: 10,
+          detachmentId: "dread-talons",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Chaos Lord"]],
+          datasheetGroups: [],
+          excluded: ["Terminator"],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit gains the Stealth ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "willbreaker-dread-talons-chaos-space-marines",
+          name: "Willbreaker",
+          cost: 10,
+          detachmentId: "dread-talons",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "After this unit resolves its attacks, during the Fight phase:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence. That unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "warp-fuelled-thrusters-dread-talons-chaos-space-marines",
+          name: "Warp-Fuelled Thrusters",
+          cost: 20,
+          detachmentId: "dread-talons",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Chaos Lord", "Jump Pack"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the end of your opponent's turn, you can use this ability, while this unit is unengaged, this unit can be placed into Strategic Reserves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "eater-of-dread-dread-talons-chaos-space-marines",
+          name: "Eater of Dread",
+          cost: 15,
+          detachmentId: "dread-talons",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "depthless-cruelty-dread-talons-chaos-space-marines",
+          name: "DEPTHLESS CRUELTY",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes", "Infantry"],
+          text: "While the target is Battle-shocked or while the target unit is Below Half-strength, until the end of the phase, improve this unit's Armour Penetration characteristic by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "bloody-example-dread-talons-chaos-space-marines",
+          name: "BLOODY EXAMPLE",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "Each time a friendly HERETIC ASTARTES unit destroys an enemy CHARACTER unit:\n  For each enemy unit: While this unit is within 12\" of this unit and this unit is visible to this unit, that unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "pitiless-hunters-dread-talons-chaos-space-marines",
+          name: "PITILESS HUNTERS",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes", "Infantry"],
+          text: "While the target is Battle-shocked or while the target unit is Below Half-strength, until the end of the phase:\n  - You can re-roll Hit rolls.\n  - You can re-roll Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "relentless-terror-dread-talons-chaos-space-marines",
+          name: "RELENTLESS TERROR",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes", "Infantry"],
+          text: "Each time a friendly HERETIC ASTARTES INFANTRY unit Falls Back, until the end of the turn, that unit is eligible to declare a charge in a turn in which it Fell Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "screaming-descent-dread-talons-chaos-space-marines",
+          name: "SCREAMING DESCENT",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes", "Jump Pack"],
+          text: "From the second battle round onward, until the end of the turn:\n  - This unit can be set up on the battlefield more than 6\" away from all enemy models.\n  - This unit cannot declare a charge.\n  - Select one enemy unit with the INFANTRY or MOUNTED keyword that is within 9\" of this unit and visible to this unit. That unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "merciless-pursuit-dread-talons-chaos-space-marines",
+          name: "MERCILESS PURSUIT",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes", "Infantry"],
+          text: "At the end of your opponent's Movement phase, until the end of the phase:\n  - Select one enemy unit that fell back this turn and is within 6\" of this unit:\n    - This unit is eligible to declare a charge as if it were your Charge phase.\n    - This unit must target that unit with a charge.\n    - If the triggering charge roll succeeded, this unit does not receive the Charge bonus.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "fellhammer-siege-host",
+      name: "Fellhammer Siege-host",
+      dp: 2,
+      forceDispositions: ["Take and Hold"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "iron-fortitude-chaos-space-marines",
+          name: "Iron Fortitude",
+          phases: ["shooting"],
+          text: "When this unit targets a friendly HERETIC ASTARTES unit (excluding DAMNED units), when the attack's S is more than the target's T, subtract 1 from this unit's Wound rolls.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "bastion-plate-fellhammer-siege-host-chaos-space-marines",
+          name: "Bastion Plate",
+          cost: 10,
+          detachmentId: "fellhammer-siege-host",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Chaos Lord"]],
+          datasheetGroups: [],
+          excluded: ["Jump Pack"],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "After a saving throw is failed, you can use this ability, once per battle round per model, each time an attack is allocated to this unit, change the Damage of that attack to 0.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "warp-tracer-fellhammer-siege-host-chaos-space-marines",
+          name: "Warp Tracer",
+          cost: 20,
+          detachmentId: "fellhammer-siege-host",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the end of the phase:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence. That unit cannot benefit from Cover.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "ironbound-enmity-fellhammer-siege-host-chaos-space-marines",
+          name: "Ironbound Enmity",
+          cost: 15,
+          detachmentId: "fellhammer-siege-host",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this model is within range of an objective marker, add 1 to this model's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "iron-artifice-fellhammer-siege-host-chaos-space-marines",
+          name: "Iron Artifice",
+          cost: 10,
+          detachmentId: "fellhammer-siege-host",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes", "Infantry"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This model's weapons gain [ANTI-VEHICLE 4+] and [ANTI-FORTIFICATION 4+].",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "persistent-assailants-fellhammer-siege-host-chaos-space-marines",
+          name: "PERSISTENT ASSAILANTS",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "Until the end of the phase:\n  - You can re-roll Hit rolls.\n  - While this unit is Below Half-strength, you can re-roll Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "brutal-attrition-fellhammer-siege-host-chaos-space-marines",
+          name: "BRUTAL ATTRITION",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes", "Infantry"],
+          text: "When an enemy unit targets this unit, until the end of the phase:\n  - After that unit fights, roll one D6 for each melee attack allocated to a model in this unit (to a maximum of 6 D6): for each 4+, the triggering unit suffers 1 mortal wound.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "pitiless-cannonade-fellhammer-siege-host-chaos-space-marines",
+          name: "PITILESS CANNONADE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "While the target unit is Below Half-strength, until the end of the phase, this unit scores Critical Hits on Hit rolls of 5+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "point-blank-destruction-fellhammer-siege-host-chaos-space-marines",
+          name: "POINT-BLANK DESTRUCTION",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "Until the end of the phase, ranged weapons (excluding weapons with [BLAST]) equipped by models in this unit gain [PISTOL].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "steadfast-determination-fellhammer-siege-host-chaos-space-marines",
+          name: "STEADFAST DETERMINATION",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "When an enemy unit targets this unit, until the end of the phase, this unit has Feel No Pain 5+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "siegecraft-fellhammer-siege-host-chaos-space-marines",
+          name: "SIEGECRAFT",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["charge"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "At the start of your opponent's Charge phase, until the end of the phase:\n  - When an enemy unit selects this unit as a charge target, subtract 2 from the triggering unit's Charge rolls (this is not cumulative with any other negative modifiers to that roll).",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "hurons-marauders",
+      name: "Huron\u2019s Marauders",
+      dp: 3,
+      forceDispositions: ["Disruption", "Purge the Foe"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "tyrannical-motivation-chaos-space-marines",
+          name: "Tyrannical Motivation",
+          phases: ["command", "shooting", "charge", "fight"],
+          text: "During your Command phase:\n  - Until the start of your next Command phase:\n    Choose one of the following:\n      - Add 1 to friendly HERETIC ASTARTES INFANTRY units' Hit rolls.\n      - Friendly HERETIC ASTARTES INFANTRY units are eligible to shoot in a turn in which they Fell Back; friendly HERETIC ASTARTES INFANTRY units are eligible to declare a charge in a turn in which they Fell Back.\nAt the start of each phase:\n  For each friendly HERETIC ASTARTES INFANTRY unit: While this unit is visible to a friendly HURON BLACKHEART model, until the end of the phase, add 1 to that unit's Hit rolls; that unit is eligible to shoot in a turn in which it Fell Back; that unit is eligible to declare a charge in a turn in which it Fell Back.",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "voice-of-the-tyrant-hurons-marauders-chaos-space-marines",
+          name: "Voice of the Tyrant",
+          cost: 25,
+          detachmentId: "hurons-marauders",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes"]],
+          datasheetGroups: [],
+          excluded: ["Damned"],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Every option of Tyrannical Motivation is active for this unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "raid-leader-hurons-marauders-chaos-space-marines",
+          name: "Raid Leader",
+          cost: 20,
+          detachmentId: "hurons-marauders",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes"]],
+          datasheetGroups: [],
+          excluded: ["Damned"],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When this unit disembarks from a Transport, if the Transport this unit is embarked within made a Normal move this turn, this unit is eligible to declare a charge even if it disembarked this turn.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dread-reputation-hurons-marauders-chaos-space-marines",
+          name: "Dread Reputation",
+          cost: 25,
+          detachmentId: "hurons-marauders",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes"]],
+          datasheetGroups: [],
+          excluded: ["Damned"],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "eager-for-bloodshed-hurons-marauders-chaos-space-marines",
+          name: "Eager for Bloodshed",
+          cost: 30,
+          detachmentId: "hurons-marauders",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This model gains the Infiltrators ability.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "hardened-killers-hurons-marauders-chaos-space-marines",
+          name: "HARDENED KILLERS",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "at-the-tyrants-command-hurons-marauders-chaos-space-marines",
+          name: "AT THE TYRANT\u2019S COMMAND",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "Until the end of the turn:\n  - Ranged weapons equipped by models in this unit gain [ASSAULT].\n  - This unit is eligible to declare a charge in a turn in which it Advanced.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "seize-the-prize-hurons-marauders-chaos-space-marines",
+          name: "SEIZE THE PRIZE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "When a friendly HERETIC ASTARTES unit (excluding MONSTER or VEHICLE units) is selected to make an Advance move, until the end of the phase, that unit does not make an Advance roll; add 6\" to its Move characteristic instead.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "reavers-flurry-hurons-marauders-chaos-space-marines",
+          name: "REAVERS\u2019 FLURRY",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "Until the end of the phase, add 1 to the Attacks characteristic of melee weapons equipped by models in this unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "to-the-favoured-the-spoils-hurons-marauders-chaos-space-marines",
+          name: "TO THE FAVOURED THE SPOILS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "After an enemy unit shoots, this unit can make a Surge move of up to D6\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "encircling-surge-hurons-marauders-chaos-space-marines",
+          name: "ENCIRCLING SURGE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "At the end of your opponent's Fight phase, this unit can be placed into Strategic Reserves.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "murdertalon-raiders",
+      name: "Murdertalon Raiders",
+      dp: 1,
+      forceDispositions: ["Reconnaissance"],
+      tags: ["nightmare"],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "prey-on-the-weak-chaos-space-marines",
+          name: "Prey on the Weak",
+          phases: ["shooting", "fight"],
+          text: "For the rest of the battle:\n  - While the target is Battle-shocked or while the target unit is Below Half-strength, you can re-roll Hit rolls of 1 for attacks made by friendly units.\n  - While the attacking unit is Battle-shocked or while the attacking unit is Below Half-strength, each time an attack targets this unit, subtract 1 from the Hit roll.\nApplies to: HERETIC ASTARTES INFANTRY FLY units.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      enhancements: [
+        {
+          id: "shadowcowl-talisman-murdertalon-raiders-chaos-space-marines",
+          name: "Shadowcowl Talisman",
+          cost: 20,
+          detachmentId: "murdertalon-raiders",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["chaos-lord-with-jump-pack", ["Heretic Astartes"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit has a 5+ invulnerable save.\nApplies to: Chaos Lord with Jump Pack units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "pact-of-cursed-pinions-murdertalon-raiders-chaos-space-marines",
+          name: "Pact of Cursed Pinions",
+          cost: 20,
+          detachmentId: "murdertalon-raiders",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["chaos-lord-with-jump-pack", ["Heretic Astartes"]]],
+          excluded: [],
+          bodyguards: ["warp-talons"],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This model gains the DAEMON keyword.\nAdd 1 to the Attacks characteristic of melee weapons equipped by this model.\nApplies to: Chaos Lord with Jump Pack units.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      stratagems: [
+        {
+          id: "plunging-talons-murdertalon-raiders-chaos-space-marines",
+          name: "PLUNGING TALONS",
+          cp: 1,
+          type: null,
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Fly", "Heretic Astartes", "Infantry"],
+          text: "When a friendly FLY HERETIC ASTARTES INFANTRY unit is selected to fight, if this unit charged this turn, until the end of the phase, melee weapons equipped by models in that unit gain [LANCE].\nApplies to: HERETIC ASTARTES INFANTRY FLY units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "raking-pass-murdertalon-raiders-chaos-space-marines",
+          name: "RAKING PASS",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Fly", "Heretic Astartes", "Infantry"],
+          text: "When a friendly FLY HERETIC ASTARTES INFANTRY unit is selected to make a Fall Back move, until the end of the phase, that unit is eligible to declare a charge.\nApplies to: HERETIC ASTARTES INFANTRY FLY units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "warp-twisted-terrors-murdertalon-raiders-chaos-space-marines",
+          name: "WARP-TWISTED TERRORS",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Warp Talons"],
+          text: "Each time a friendly WARP TALONS unit ends a move, select one enemy unit (excluding MONSTER or VEHICLE units) visible to this model that is within 9\" of this unit. That unit must take a Battle-shock test, applying -1 to that test.\nApplies to: WARP TALONS units.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "nightmare-hunt",
+      name: "Nightmare Hunt",
+      dp: 2,
+      forceDispositions: ["Disruption"],
+      tags: ["nightmare"],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "terror-made-manifest-chaos-space-marines",
+          name: "Terror Made Manifest",
+          phases: ["shooting", "fight"],
+          text: "At the start of the Battle Shock step in your opponent's turn:\n  For each enemy unit: While this unit is below its Starting Strength and this unit is within 12\" of a friendly HERETIC ASTARTES unit, that unit must take a Battle-shock test, applying -1 to that test; that unit does not need to take any further Battle-shock tests this phase.\nWhile the target unit is Below Half-strength, add 1 to friendly HERETIC ASTARTES models' Hit rolls.\nAgainst HERETIC ASTARTES targets, while the attacking unit is Battle-shocked, subtract 1 from the attacking unit's Hit rolls.\nWhile the target is Battle-shocked, add 1 to friendly HERETIC ASTARTES models' Wound rolls.",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "greyveil-hex-nightmare-hunt-chaos-space-marines",
+          name: "Greyveil Hex",
+          cost: 25,
+          detachmentId: "nightmare-hunt",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Chaos Lord"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit gains the Stealth ability.\nWhile this unit is within range of an objective marker you control and the attacking unit is within 18\" of this unit, enemy units can target this unit with ranged weapons.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "warp-fuelled-thrusters-nightmare-hunt-chaos-space-marines",
+          name: "Warp-fuelled Thrusters",
+          cost: 20,
+          detachmentId: "nightmare-hunt",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Chaos Lord", "Jump Pack"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: ["movement"],
+          text: "At the end of your opponent's Fight phase, you can use this ability, while this unit is unengaged, this unit can be placed into Strategic Reserves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "terrorglut-parasite-nightmare-hunt-chaos-space-marines",
+          name: "Terrorglut Parasite",
+          cost: 20,
+          detachmentId: "nightmare-hunt",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the start of the Fight phase:\n  For each enemy unit within Engagement Range of this model: That unit must take a Battle-shock test, applying -1 to that test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "sorrowscent-vulture-nightmare-hunt-chaos-space-marines",
+          name: "Sorrowscent Vulture",
+          cost: 35,
+          detachmentId: "nightmare-hunt",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Chaos Lord", "Jump Pack"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: ["warp-talons"],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit gains the Scouts 6\" ability.\nThis model can also be attached to friendly WARP TALONS units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "talons-sunk-deep-nightmare-hunt-chaos-space-marines",
+          name: "TALONS SUNK DEEP",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes", "Infantry"],
+          text: "While the target is Battle-shocked or while the target unit is Below Half-strength, until the end of the phase, improve this unit's Armour Penetration characteristic by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "prey-on-the-weak-nightmare-hunt-chaos-space-marines",
+          name: "PREY ON THE WEAK",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes", "Infantry"],
+          text: "While the target is Battle-shocked or while the target unit is Below Half-strength, until the end of the phase, you can re-roll Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "sadistic-display-nightmare-hunt-chaos-space-marines",
+          name: "SADISTIC DISPLAY",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "Each time a friendly HERETIC ASTARTES unit destroys an enemy unit:\n  For each enemy unit: While this unit is within 6\" of this unit and this unit is visible to this unit (excluding Monster or Vehicle units), that unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "malicious-surge-nightmare-hunt-chaos-space-marines",
+          name: "MALICIOUS SURGE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["charge"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes", "Infantry"],
+          text: "Until the end of the phase, this unit is eligible to declare a charge in a turn in which it Advanced.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "relentless-terror-nightmare-hunt-chaos-space-marines",
+          name: "RELENTLESS TERROR",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "Each time a friendly HERETIC ASTARTES INFANTRY unit Falls Back, until the end of the turn:\n  - That unit is eligible to shoot in a turn in which it Fell Back.\n  - That unit is eligible to declare a charge in a turn in which it Fell Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "horrific-incursion-nightmare-hunt-chaos-space-marines",
+          name: "HORRIFIC INCURSION",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "Select one enemy unit (excluding MONSTER or VEHICLE units) that is within 12\" of this unit and visible to this unit. That unit must take a Battle-shock test, applying -1 to that test.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "pactbound-zealots",
+      name: "Pactbound Zealots",
+      dp: 3,
+      forceDispositions: ["Disruption", "Priority Assets"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "marks-of-chaos-chaos-space-marines",
+          name: "Marks of Chaos",
+          phases: ["shooting", "fight"],
+          text: "Each time this unit makes a Dark Pact, until the end of the phase:\n  - If this unit has the KHORNE keyword and a dark pact roll was a success this phase, while making attacks made with [LETHAL HITS] weapons, this unit scores Critical Hits on Hit rolls of 5+ with melee weapons.\n  - If this unit has the TZEENTCH keyword and a dark pact roll was a success this phase, while making attacks made with [LETHAL HITS] weapons, this unit scores Critical Hits on Hit rolls of 5+ with ranged weapons.\n  - If this unit has the NURGLE keyword and a dark pact roll was a success this phase, while making attacks made with [SUSTAINED HITS 1] weapons, this unit scores Critical Hits on Hit rolls of 5+ with ranged weapons.\n  - If this unit has the SLAANESH keyword and a dark pact roll was a success this phase, while making attacks made with [SUSTAINED HITS 1] weapons, this unit scores Critical Hits on Hit rolls of 5+ with melee weapons.\n  - If this unit has the CHAOS UNDIVIDED keyword and a dark pact roll was a success this phase, while making attacks made with [LETHAL HITS] weapons or if a dark pact roll was a success this phase, while making attacks made with [SUSTAINED HITS 1] weapons, you can re-roll Hit rolls of 1.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      enhancements: [
+        {
+          id: "talisman-of-burning-blood-pactbound-zealots-chaos-space-marines",
+          name: "Talisman of Burning Blood",
+          cost: 15,
+          detachmentId: "pactbound-zealots",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes", "Khorne"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "eye-of-tzeentch-pactbound-zealots-chaos-space-marines",
+          name: "Eye of Tzeentch",
+          cost: 15,
+          detachmentId: "pactbound-zealots",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes", "Tzeentch"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Each time the unit makes a Dark Pact and passes its Leadership test, if the Dark Pact test result is 8+, you gain 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "orbs-of-unlife-pactbound-zealots-chaos-space-marines",
+          name: "Orbs of Unlife",
+          cost: 15,
+          detachmentId: "pactbound-zealots",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes", "Nurgle"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the end of the Fight phase:\n  For each enemy unit within 3\" of this model:\n    - If this unit made a Dark Pact and passed its Leadership test this phase:\n      - Roll one D6+1: on a 4+, that unit suffers D3 mortal wounds.\n    - Unless this unit made a Dark Pact and passed its Leadership test this phase:\n      - Roll one D6: on a 4+, that unit suffers D3 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "intoxicating-elixir-pactbound-zealots-chaos-space-marines",
+          name: "Intoxicating Elixir",
+          cost: 15,
+          detachmentId: "pactbound-zealots",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes", "Slaanesh"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This model has Feel No Pain 5+.\nAfter this model resolves its attacks, if this unit used a dark pact this phase, unless the triggering leadership roll was a failure, select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence; that unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "eye-of-the-gods-pactbound-zealots-chaos-space-marines",
+          name: "EYE OF THE GODS",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Character", "Heretic Astartes"],
+          text: "Each time a friendly CHARACTER HERETIC ASTARTES unit (excluding DAEMON, DAMNED or EPIC HERO units) destroys an enemy unit, for the rest of the battle:\n  - Add 1\" to this model's Move characteristic.\n  - Add 1 to this model's Toughness characteristic.\n  - Add 1 to this model's Wounds characteristic.\n  - Add 1 to the Attacks characteristic of melee weapons equipped by this model.\n  - Add 1 to the Strength characteristic of melee weapons equipped by this model.\n  - Add 1 to the Damage characteristic of melee weapons equipped by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "eternal-hate-pactbound-zealots-chaos-space-marines",
+          name: "ETERNAL HATE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "When an enemy unit targets this unit, until the end of the phase:\n  - When a model in this unit is destroyed:\n    - Unless the triggering unit has fought this phase, if the triggering unit has the KHORNE keyword, roll one D6+1. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.\n    - Unless the triggering unit has fought this phase, unless the triggering unit has the KHORNE keyword, roll one D6. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "profane-zeal-pactbound-zealots-chaos-space-marines",
+          name: "PROFANE ZEAL",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Chaos Undivided", "Heretic Astartes"],
+          text: "Until the end of the phase, you can re-roll Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "skinshift-pactbound-zealots-chaos-space-marines",
+          name: "SKINSHIFT",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "One model in this unit regains up to 3 lost wounds.\nIf this unit has the TZEENTCH keyword, while this unit is below its Starting Strength, return 1 destroyed model (excluding CHARACTER models) to this unit, each with its full wounds remaining.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "torpefying-refrain-pactbound-zealots-chaos-space-marines",
+          name: "TORPEFYING REFRAIN",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "Until the end of the turn:\n  - This unit is eligible to declare a charge in a turn in which it Fell Back.\n  - If this unit has the SLAANESH keyword:\n    - Ranged weapons equipped by models in this unit gain [ASSAULT].\n    - This unit is eligible to declare a charge in a turn in which it Advanced.\n    - This unit is eligible to shoot in a turn in which it Fell Back.\n    - This unit is eligible to declare a charge in a turn in which it Fell Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "festering-miasma-pactbound-zealots-chaos-space-marines",
+          name: "FESTERING MIASMA",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "When an enemy unit targets this unit, until the end of the phase:\n  - This unit gains the Stealth ability.\n  - If this unit has the NURGLE keyword, while the attacking unit is within 18\" of this unit, enemy units can target this unit with ranged weapons.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "renegade-raiders",
+      name: "Renegade Raiders",
+      dp: 3,
+      forceDispositions: ["Priority Assets", "Reconnaissance"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "raiders-and-reavers-chaos-space-marines",
+          name: "Raiders and Reavers",
+          phases: ["shooting", "fight"],
+          text: "Ranged weapons equipped by friendly HERETIC ASTARTES models gain [ASSAULT].\nWhile the target is within range of an objective marker, improve friendly HERETIC ASTARTES models' Armour Penetration characteristic by 1.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "despots-claim-renegade-raiders-chaos-space-marines",
+          name: "Despot\u2019s Claim",
+          cost: 15,
+          detachmentId: "renegade-raiders",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the start of your Command phase, while this model is on the battlefield:\n  - While this model is wholly within 12\" of a unit:\n    - Roll one D6+1: on a 5+, you gain 1 CP.\n  - While this model is not wholly within 12\" of a unit:\n    - Roll one D6: on a 5+, you gain 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dread-reaver-renegade-raiders-chaos-space-marines",
+          name: "Dread Reaver",
+          cost: 15,
+          detachmentId: "renegade-raiders",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While making melee attacks, while this model is wholly within 12\" of a unit:\n  - You can re-roll Hit rolls for attacks made by this model.\n  - You can re-roll Wound rolls for attacks made by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "mark-of-the-hound-renegade-raiders-chaos-space-marines",
+          name: "Mark of the Hound",
+          cost: 25,
+          detachmentId: "renegade-raiders",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit gains the Scouts 6\" ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "tyrants-lash-renegade-raiders-chaos-space-marines",
+          name: "Tyrant\u2019s Lash",
+          cost: 20,
+          detachmentId: "renegade-raiders",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "You can re-roll the Advance roll.\nThis unit is eligible to shoot in a turn in which it Fell Back.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "unfailingly-obdurate-renegade-raiders-chaos-space-marines",
+          name: "UNFAILINGLY OBDURATE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "When an enemy unit targets this unit, until the attacking unit finishes resolving its attacks, worsen the Armour Penetration characteristic of the attacking unit's attacks by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "scour-and-seize-renegade-raiders-chaos-space-marines",
+          name: "SCOUR AND SEIZE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "While the target is within range of an objective marker, until the end of the phase, this unit's weapons gain [PRECISION].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "opportunistic-raiders-renegade-raiders-chaos-space-marines",
+          name: "OPPORTUNISTIC RAIDERS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "At the end of the Fight phase, until the end of the phase:\n  - While this unit is unengaged, unless this unit is unengaged and this unit has the MOUNTED keyword, this unit can make a Normal move of up to 6\".\n  - While this unit is unengaged, if this unit has the MOUNTED keyword, this unit can make a Normal move of up to 12\".\n  - While this unit is engaged, this unit can Fall Back.\n  - If this unit disembarked from a Transport this turn, this unit cannot embark.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "warpcharged-engines-renegade-raiders-chaos-space-marines",
+          name: "WARPCHARGED ENGINES",
+          cp: 1,
+          type: "wargear",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "When this unit starts an Advance move, until the end of the phase, this unit does not make an Advance roll; add 6\" to its Move characteristic instead.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "ruinous-raid-renegade-raiders-chaos-space-marines",
+          name: "RUINOUS RAID",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "While the target is within range of an objective marker, until the end of the phase:\n  - You can re-roll Hit rolls.\n  - You can re-roll Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "reavers-haste-renegade-raiders-chaos-space-marines",
+          name: "REAVER\u2019S HASTE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["charge"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "Until the end of the phase:\n  - This unit is eligible to declare a charge in a turn in which it Advanced.\n  - When a Charge is declared, while the target is within range of an objective marker, add 1 to this unit's Charge rolls.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "renegade-warband",
+      name: "Renegade Warband",
+      dp: 2,
+      forceDispositions: ["Priority Assets"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "slaves-to-none-chaos-space-marines",
+          name: "Slaves to None",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "If this unit has the HERETIC ASTARTES keyword:\n  - This unit loses the Dark Pacts ability.\n  - Ranged weapons equipped by friendly units gain [ASSAULT].",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "weaponised-hatred-renegade-warband-chaos-space-marines",
+          name: "Weaponised Hatred",
+          cost: 35,
+          detachmentId: "renegade-warband",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "eyes-of-the-hunter-renegade-warband-chaos-space-marines",
+          name: "Eyes of the Hunter",
+          cost: 15,
+          detachmentId: "renegade-warband",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Ranged weapons equipped by models in this unit gain [IGNORES COVER].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "fratricidal-trophies-renegade-warband-chaos-space-marines",
+          name: "Fratricidal Trophies",
+          cost: 5,
+          detachmentId: "renegade-warband",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes", "Terminator"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "empyric-symbiote-renegade-warband-chaos-space-marines",
+          name: "Empyric Symbiote",
+          cost: 15,
+          detachmentId: "renegade-warband",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 1 to this unit's Advance rolls.\nAdd 1 to this unit's Charge rolls.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "never-outgunned-renegade-warband-chaos-space-marines",
+          name: "NEVER OUTGUNNED",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "Until the end of the phase:\n  Choose one of the following:\n    - This unit's weapons gain [LETHAL HITS].\n    - This unit's weapons gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "vengeful-destruction-renegade-warband-chaos-space-marines",
+          name: "VENGEFUL DESTRUCTION",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "While the target is a Vendetta target, until the end of the phase, add 1 to this unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "undying-hatred-renegade-warband-chaos-space-marines",
+          name: "UNDYING HATRED",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "When an enemy unit targets this unit, until the end of the phase:\n  - When a model in this unit is destroyed, unless the triggering unit has fought this phase, roll one D6. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "renegade-claim-renegade-warband-chaos-space-marines",
+          name: "RENEGADE CLAIM",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "Objective markers this unit controls remain under your control until your opponent's Level of Control over them is greater than yours at the end of a phase.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "corrupted-munitions-renegade-warband-chaos-space-marines",
+          name: "CORRUPTED MUNITIONS",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "While making ranged attacks, until the end of the phase, improve this unit's Armour Penetration characteristic by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "reavers-reaction-renegade-warband-chaos-space-marines",
+          name: "REAVERS\u2019 REACTION",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "After an enemy unit shoots, this unit can make a Normal move of up to D6\".",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "soulforged-warpack",
+      name: "Soulforged Warpack",
+      dp: 2,
+      forceDispositions: ["Take and Hold"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "debt-to-the-soul-forge-chaos-space-marines",
+          name: "Debt to the Soul Forge",
+          phases: ["shooting", "fight"],
+          text: "Each time a friendly DAEMON HERETIC ASTARTES VEHICLE unit makes a Dark Pact, you can use this ability, until the end of the phase:\n  - Subtract 1 from that unit's Leadership rolls.\n  - While making ranged attacks, add 1 to that unit's Wound rolls.\n  - Add 2 to the Attacks characteristic of melee weapons equipped by that unit.",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "invigorated-mechatendrils-soulforged-warpack-chaos-space-marines",
+          name: "Invigorated Mechatendrils",
+          cost: 15,
+          detachmentId: "soulforged-warpack",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Warpsmith"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 4\" to this model's Move characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "tempting-addendum-soulforged-warpack-chaos-space-marines",
+          name: "Tempting Addendum",
+          cost: 40,
+          detachmentId: "soulforged-warpack",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Each time a friendly DAEMON HERETIC ASTARTES VEHICLE unit invokes its contract, while the triggering unit is within 3\" of this model, until the end of the phase:\n  - If that ability inflicts one or more mortal wounds on that unit, add 1 to the number of mortal wounds it suffers.\n  - You can re-roll Hit rolls for attacks made by that unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "forges-blessing-soulforged-warpack-chaos-space-marines",
+          name: "Forge\u2019s Blessing",
+          cost: 20,
+          detachmentId: "soulforged-warpack",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "During your Command phase, until the start of your next Command phase:\n  - Select one friendly HERETIC ASTARTES VEHICLE unit that is within 12\" of this model. That unit has Feel No Pain 6+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "soul-harvester-soulforged-warpack-chaos-space-marines",
+          name: "Soul Harvester",
+          cost: 15,
+          detachmentId: "soulforged-warpack",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Each time an enemy unit is destroyed, while this model is on the battlefield and that unit is within 12\" of this model:\n  - Roll one D6: on a 5+, you gain 1 CP.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "desperate-pledge-soulforged-warpack-chaos-space-marines",
+          name: "DESPERATE PLEDGE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Daemon", "Heretic Astartes", "Vehicle"],
+          text: "If this unit used a contract this phase, until the end of the phase, improve this unit's Armour Penetration characteristic by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "glut-of-souls-soulforged-warpack-chaos-space-marines",
+          name: "GLUT OF SOULS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "daemonic-possession-soulforged-warpack-chaos-space-marines",
+          name: "DAEMONIC POSSESSION",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes", "Vehicle"],
+          text: "For the rest of the battle, this unit gains the DAEMON keyword.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "unstoppable-rampage-soulforged-warpack-chaos-space-marines",
+          name: "UNSTOPPABLE RAMPAGE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["charge", "movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When this unit ends a Normal, Advance or Charge move, until the end of the phase, this unit can move over terrain features as though they were not there, during its Normal, Advance and Charge moves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "predatory-pursuit-soulforged-warpack-chaos-space-marines",
+          name: "PREDATORY PURSUIT",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Each time an enemy unit ends a Normal, Advance or Fall Back move, this unit can make a Normal move of up to 6\"; it must end that move as close as possible to that enemy unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "feeding-frenzy-soulforged-warpack-chaos-space-marines",
+          name: "FEEDING FRENZY",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When an enemy unit (excluding MONSTER or VEHICLE units) is selected to make a Fall Back move, until the end of the phase:\n  - Each time an enemy unit (excluding MONSTER or VEHICLE units) starts a Fall Back move, while the triggering unit is within Engagement Range of this unit, while the triggering unit is Battle-shocked, the triggering unit must take a Desperate Escape test, applying -1 to that test; while the triggering unit is not Battle-shocked, the triggering unit must take a Desperate Escape test.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "veterans-of-the-long-war",
+      name: "Veterans of the Long War",
+      dp: 2,
+      forceDispositions: ["Take and Hold"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "focus-of-hatred-chaos-space-marines",
+          name: "Focus of Hatred",
+          phases: ["command", "shooting", "fight"],
+          text: "At the start of your Command phase, until the start of your next Command phase:\n  - Select one enemy unit:\n    - That unit is designated as Focus of Hatred.\n    - While this unit is designated as Focus of Hatred, you can re-roll Hit rolls for attacks made by friendly HERETIC ASTARTES models (excluding DAMNED models).",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "warmasters-gift-veterans-of-the-long-war-chaos-space-marines",
+          name: "Warmaster\u2019s Gift",
+          cost: 15,
+          detachmentId: "veterans-of-the-long-war",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Chaos Lord"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this unit is designated as Focus of Hatred, this model scores Critical Wounds on Wound rolls of 5+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "eager-for-vengeance-veterans-of-the-long-war-chaos-space-marines",
+          name: "Eager for Vengeance",
+          cost: 20,
+          detachmentId: "veterans-of-the-long-war",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes"]],
+          datasheetGroups: [],
+          excluded: ["Damned"],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit is eligible to shoot in a turn in which it Fell Back.\nThis unit is eligible to declare a charge in a turn in which it Fell Back.\nWhile this unit is designated as Focus of Hatred, if this unit fell back this turn:\n  - Add 1 to this unit's Hit rolls.\n  - When a Charge is declared, add 1 to this unit's Charge rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "eye-of-abaddon-veterans-of-the-long-war-chaos-space-marines",
+          name: "Eye of Abaddon",
+          cost: 15,
+          detachmentId: "veterans-of-the-long-war",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes"]],
+          datasheetGroups: [],
+          excluded: ["Damned"],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Each time a unit that is designated as Focus of Hatred is destroyed, while this model is on the battlefield:\n  - Roll one D6: on a 4+, you gain 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "mark-of-legend-veterans-of-the-long-war-chaos-space-marines",
+          name: "Mark of Legend",
+          cost: 10,
+          detachmentId: "veterans-of-the-long-war",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes"]],
+          datasheetGroups: [],
+          excluded: ["Damned"],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Once per turn per model, you can use this ability:\n  Choose one of the following:\n    - You can re-roll one Hit roll for attacks made by this model.\n    - You can re-roll one Wound roll for attacks made by this model.\n    - You can re-roll one saving throw roll for this model.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "endless-ire-veterans-of-the-long-war-chaos-space-marines",
+          name: "ENDLESS IRE",
+          cp: 2,
+          type: "epic-deed",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Character", "Heretic Astartes"],
+          text: "Each time a unit that is designated as Focus of Hatred is destroyed, until the start of your next Command phase, select one enemy unit that is within 12\" of this unit and visible to this unit. That unit is designated as Focus of Hatred.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "contemptuous-disregard-veterans-of-the-long-war-chaos-space-marines",
+          name: "CONTEMPTUOUS DISREGARD",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "When an enemy unit targets this unit, until the attacking unit finishes resolving its attacks, worsen the Armour Penetration characteristic of the attacking unit's attacks by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "bringers-of-despair-veterans-of-the-long-war-chaos-space-marines",
+          name: "BRINGERS OF DESPAIR",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "Until the end of the phase, this unit gains the Fights First ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "black-crusade-veterans-of-the-long-war-chaos-space-marines",
+          name: "BLACK CRUSADE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "let-the-galaxy-burn-veterans-of-the-long-war-chaos-space-marines",
+          name: "LET THE GALAXY BURN",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "Until the end of the phase:\n  - Ranged weapons equipped by models in this unit gain [IGNORES COVER].\n  - Set the Attacks characteristic of weapons with [TORRENT] equipped by models in this unit to 6.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "millennia-of-experience-veterans-of-the-long-war-chaos-space-marines",
+          name: "MILLENNIA OF EXPERIENCE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "Each time an enemy unit ends a Normal, Advance or Fall Back move, this unit can make a Normal move of up to 6\".",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "warpstrike-champions",
+      name: "Warpstrike Champions",
+      dp: 2,
+      forceDispositions: ["Disruption"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "warp-portals-chaos-space-marines",
+          name: "Warp Portals",
+          phases: ["movement"],
+          text: "At the end of your opponent's turn, you can use this ability, select up to 1/2/3 friendly HERETIC ASTARTES units with the MUTILATORS, OBLITERATORS or TERMINATOR keyword (Incursion/Strike Force/Onslaught) that is unengaged. Those units can be placed into Strategic Reserves.\nApplies to: HERETIC ASTARTES units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "infernal-fulgurite-warpstrike-champions-chaos-space-marines",
+          name: "Infernal Fulgurite",
+          cost: 20,
+          detachmentId: "warpstrike-champions",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Heretic Astartes"]],
+          datasheetGroups: [],
+          excluded: ["Damned"],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Once per battle per model, you can use this ability:\n  - The Rapid Ingress Stratagem that targets this unit costs 0 CP.\n  - This unit is eligible to be targeted with the Rapid Ingress Stratagem even if it has already been targeted with that Stratagem this phase.\nApplies to: HERETIC ASTARTES units (excluding DAMNED units).",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "eye-of-the-warp-warpstrike-champions-chaos-space-marines",
+          name: "Eye of the Warp",
+          cost: 15,
+          detachmentId: "warpstrike-champions",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: ["deep-strike"],
+          keywordGroups: [["Heretic Astartes"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When this unit is set up, until the end of the turn, you can re-roll the Charge roll.\nApplies to: HERETIC ASTARTES units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "akshurs-binding-runes-warpstrike-champions-chaos-space-marines",
+          name: "Akshur\u2019s Binding Runes",
+          cost: 20,
+          detachmentId: "warpstrike-champions",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: ["deep-strike"],
+          keywordGroups: [["Heretic Astartes"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit can be set up on the battlefield using the Deep Strike rules in the Reinforcements step of your next Movement phase (even in the first battle round).\nApplies to: HERETIC ASTARTES units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "tzagulla-warpstrike-champions-chaos-space-marines",
+          name: "Tzagulla",
+          cost: 25,
+          detachmentId: "warpstrike-champions",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: ["deep-strike"],
+          keywordGroups: [["Heretic Astartes"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Improve this model's Attacks characteristic by 1.\nImprove this model's Strength characteristic by 1.\nImprove this model's Armour Penetration characteristic by 1.\nWhen this unit ends an Ingress move, until the end of the turn, improve this model's Damage characteristic by 1.\nApplies to: HERETIC ASTARTES units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "empyric-dislocation-warpstrike-champions-chaos-space-marines",
+          name: "EMPYRIC DISLOCATION",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When an enemy unit targets this unit, if (during the Shooting phase and in your opponent's turn) or during the Fight phase, you can use this ability, until the end of the phase, each time an attack targets this unit, worsen the Armour Penetration characteristic of that attack by 1.\nApplies to: HERETIC ASTARTES units (excluding DAMNED units).",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "armour-of-corruption-warpstrike-champions-chaos-space-marines",
+          name: "ARMOUR OF CORRUPTION",
+          cp: 2,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When an enemy unit targets this unit during the Fight phase, you can use this ability, until the end of the turn, each time an attack is allocated to this unit, subtract 1 from the Damage characteristic of that attack.\nApplies to: HERETIC ASTARTES units.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "warp-flicker-warpstrike-champions-chaos-space-marines",
+          name: "WARP FLICKER",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "Until the end of the turn:\n  - Ranged weapons equipped by models in this unit gain [ASSAULT].\n  - This unit is eligible to declare a charge in a turn in which it Advanced.\nApplies to: HERETIC ASTARTES units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "warp-tainted-warpstrike-champions-chaos-space-marines",
+          name: "WARP-TAINTED",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "Objective markers this unit controls remain under your control until your opponent's Level of Control over them is greater than yours at the end of a phase.\nApplies to: HERETIC ASTARTES units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "siegebreaker-strike-warpstrike-champions-chaos-space-marines",
+          name: "SIEGEBREAKER STRIKE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "Until the end of the phase, ranged weapons equipped by models in this unit gain [IGNORES COVER].\nApplies to: HERETIC ASTARTES units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "portal-of-spite-warpstrike-champions-chaos-space-marines",
+          name: "PORTAL OF SPITE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["charge"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Heretic Astartes"],
+          text: "Until the end of the phase, add 2 to this unit's Charge rolls.\nApplies to: HERETIC ASTARTES units.",
+          generated: true,
+          quality: null
+        }
+      ]
+    }
+  ]
+});

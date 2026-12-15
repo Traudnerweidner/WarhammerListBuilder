@@ -1,0 +1,729 @@
+Stählerne Bastion der Martyrin
+Adepta Sororitas · Einsatzverband · 1995 / 2000 Pkt.
+Detachments: Champions of Faith (2 DP), Sanctified Orators (1 DP)
+Force Disposition: Disruption
+Detachment-Punkte: 3 / 3 · Verbesserungen: 1 / 4
+Kriegsherr: Eintrag #1 · Morvenn Vahl
+Listenprüfung: 0 Fehler, 0 Hinweise
+Quellen: @alpaca-software/40kdc-data v1.5.3 (Stand 2026-10-14). Powered by 40kdc-data (https://40kdc.alpacasoft.dev). Regeltexte: Dakkapedia – Adepta Sororitas (https://dakkapedia.com/faction/adepta-sororitas/); Englische Regeltexte nach Dakkapedia; laut Quelle keine offiziellen Games-Workshop-Inhalte. Regeltexte auf Englisch; als „generierte Beschreibung“ markierte Texte sind automatisch erzeugt und kein offizieller Wortlaut.
+
+==================================================
+EINHEITEN
+==================================================
+
+Für alle Einheiten: Fraktionsregel Acts of Faith, Detachment-Regel Righteous Purpose (laut Regeltext), Stratagem Shield of Denial (1 CP), Stratagem Suffer Not the Unfaithful (1 CP), Stratagem To the Heart of Heresy (1 CP), Stratagem Path of the Righteous (1 CP), Stratagem Indefatigable Dedication (1 CP), Detachment-Regel Hymns of Battle (laut Regeltext)
+
+[1] Eintrag #1 · Morvenn Vahl · 1 Modell · 215 Pkt.
+  KRIEGSHERR · Leader von Eintrag #2 · Paragon Warsuits
+  Ausrüstung:
+    1× Morvenn Vahl: Fidelis, Lance of Illumination, Paragon missile launcher
+  Profil:
+    Modell        M   T  SV  W  LD  OC  INV
+    Morvenn Vahl  8"  7  2+  8  6+  3   4+
+  Fernkampfwaffen:
+    Waffe                                 Anz.  Range  A    BS  S  AP  D   Abilities
+    Fidelis                               1     36"    3    2+  6  -1  2   Sustained Hits 1
+    Paragon missile launcher - Prioris    1     36"    2    2+  9  -2  D6  -
+    Paragon missile launcher - Sanctorum  1     36"    2D6  2+  4  0   1   Blast
+  Nahkampfwaffen:
+    Waffe                           Anz.  Range  A   WS  S  AP  D  Abilities
+    Lance of Illumination - Sweep   1     Melee  10  2+  5  -1  1  Devastating Wounds
+    Lance of Illumination - Strike  1     Melee  5   2+  8  -2  3  Devastating Wounds
+  Fähigkeiten:
+    - Abbess Sanctorum: While this model is leading a unit, each time a model in that unit makes an attack, you can re-roll the Hit roll and the Wound roll.
+    - Righteous Repugnance: When this model is selected to shoot or fight, you can discard one Miracle die. If you do, until the end of the phase, add 3 to the Attacks characteristics of Fidelis and the Lance of Illumination. Each time this model destroys an enemy unit, you gain 1 Miracle die.
+    - Supreme Commander: If your army includes this model, it must be your Warlord.
+  Sonderregeln: Leader, Deadly Demise 1, Acts of Faith
+  Keywords: Vehicle, Walker, Character, Epic Hero, Imperium, Morvenn Vahl, Adepta Sororitas
+  Passende Regeln: Core-Stratagem Epic Challenge (1 CP), Core-Stratagem Crushing Impact (1 CP)
+  Im Regeltext genannt (automatisch erkannt): Detachment-Regel Hymns of Battle
+
+[2] Eintrag #2 · Paragon Warsuits · 3 Modelle · 195 Pkt.
+  Angeschlossen: Eintrag #1 · Morvenn Vahl
+  Ausrüstung:
+    1× Paragon Superior: Bolt pistol, Multi-melta, Paragon storm bolters, Paragon war blade
+    2× Paragon: Bolt pistol, Multi-melta, Paragon storm bolters, Paragon war blade
+  Profil:
+    Modell   M   T  SV  W  LD  OC  INV
+    Paragon  8"  7  2+  4  7+  2   4+
+  Fernkampfwaffen:
+    Waffe                  Anz.  Range  A  BS  S  AP  D   Abilities
+    Bolt pistol            3     12"    1  3+  4  0   1   Pistol
+    Multi-melta            3     18"    2  3+  9  -4  D6  Melta 2
+    Paragon storm bolters  3     24"    2  3+  4  0   1   Rapid Fire 2, Twin-linked
+  Nahkampfwaffen:
+    Waffe              Anz.  Range  A  WS  S  AP  D  Abilities
+    Paragon war blade  3     Melee  4  3+  8  -2  2  -
+  Fähigkeiten:
+    - Righteous Paragons: Each time a model in this unit makes an attack that targets a Monster or Vehicle unit, add 1 to the Hit roll and the Wound roll.
+  Sonderregeln: Acts of Faith
+  Keywords: Vehicle, Walker, Grenades, Imperium, Paragon Warsuits, Adepta Sororitas
+  Passende Regeln: Core-Stratagem Explosives (1 CP), Core-Stratagem Crushing Impact (1 CP)
+  Im Regeltext genannt (automatisch erkannt): Detachment-Regel Righteous Purpose
+
+[3] Eintrag #3 · Paragon Warsuits · 3 Modelle · 195 Pkt.
+  Ausrüstung:
+    1× Paragon Superior: Bolt pistol, Multi-melta, Paragon storm bolters, Paragon war blade
+    2× Paragon: Bolt pistol, Multi-melta, Paragon storm bolters, Paragon war blade
+  Profil:
+    Modell   M   T  SV  W  LD  OC  INV
+    Paragon  8"  7  2+  4  7+  2   4+
+  Fernkampfwaffen:
+    Waffe                  Anz.  Range  A  BS  S  AP  D   Abilities
+    Bolt pistol            3     12"    1  3+  4  0   1   Pistol
+    Multi-melta            3     18"    2  3+  9  -4  D6  Melta 2
+    Paragon storm bolters  3     24"    2  3+  4  0   1   Rapid Fire 2, Twin-linked
+  Nahkampfwaffen:
+    Waffe              Anz.  Range  A  WS  S  AP  D  Abilities
+    Paragon war blade  3     Melee  4  3+  8  -2  2  -
+  Fähigkeiten:
+    - Righteous Paragons: Each time a model in this unit makes an attack that targets a Monster or Vehicle unit, add 1 to the Hit roll and the Wound roll.
+  Sonderregeln: Acts of Faith
+  Keywords: Vehicle, Walker, Grenades, Imperium, Paragon Warsuits, Adepta Sororitas
+  Passende Regeln: Core-Stratagem Explosives (1 CP), Core-Stratagem Crushing Impact (1 CP)
+  Im Regeltext genannt (automatisch erkannt): Detachment-Regel Righteous Purpose
+
+[4] Eintrag #4 · Repentia Squad · 5 Modelle · 70 Pkt.
+  Ausrüstung:
+    1× Repentia Superior: Bolt pistol, Neural whips
+    4× Sister Repentia: Penitent eviscerator
+  Profil:
+    Modell             M   T  SV  W  LD  OC  INV
+    Repentia Superior  7"  3  3+  1  7+  1   6+
+    Sister Repentia    7"  3  7+  1  8+  1   6+
+  Fernkampfwaffen:
+    Waffe        Anz.  Range  A  BS  S  AP  D  Abilities
+    Bolt pistol  1     12"    1  3+  4  0   1  Pistol
+  Nahkampfwaffen:
+    Waffe                 Anz.  Range  A  WS  S  AP  D  Abilities
+    Neural whips          1     Melee  4  3+  3  -1  1  Anti-Infantry 4+
+    Penitent eviscerator  4     Melee  2  4+  6  -2  2  Sustained Hits 1
+  Fähigkeiten:
+    - Overseer of Redemption: While this unit contains a Repentia Superior, each time a Sister Repentia in this unit makes a melee attack, you can re-roll the Hit roll and the Wound roll.
+  Sonderregeln: Feel No Pain 5+, Acts of Faith
+  Keywords: Infantry, Grenades, Imperium, Penitent, Repentia Squad, Adepta Sororitas
+  Passende Regeln: Core-Stratagem Explosives (1 CP)
+
+[5] Eintrag #5 · Canoness · 1 Modell · 75 Pkt.
+  Verbesserung: Triptych of Judgement (15 Pkt.) · Leader von Eintrag #9 · Battle Sisters Squad
+  Ausrüstung:
+    1× Canoness: Bolt Pistol, Hallowed chainsword
+  Profil:
+    Modell    M   T  SV  W  LD  OC  INV
+    Canoness  6"  3  3+  4  7+  1   4+
+  Fernkampfwaffen:
+    Waffe        Anz.  Range  A  BS  S  AP  D  Abilities
+    Bolt Pistol  1     12"    1  2+  4  0   1  Pistol
+  Nahkampfwaffen:
+    Waffe                Anz.  Range  A  WS  S  AP  D  Abilities
+    Hallowed chainsword  1     Melee  5  2+  3  -1  1  -
+  Fähigkeiten:
+    - The Emperor’s Grace: Once per battle, at the start of any phase, this model can use this ability to gain a 2+ invulnerable save until the end of that phase.
+    - Sacred Command: Once per battle round, when one unit from your army with this ability is targeted with a Stratagem, reduce the CP cost of that use of the Stratagem by 1CP.
+    - Verbesserung Triptych of Judgement: Adepta Sororitas model only. The bearer's unit can ignore any or all modifiers to Ballistic Skill, Weapon Skill and Hit rolls.
+  Sonderregeln: Leader, Acts of Faith
+  Keywords: Infantry, Character, Grenades, Imperium, Canoness, Adepta Sororitas
+  Passende Regeln: Core-Stratagem Epic Challenge (1 CP), Core-Stratagem Explosives (1 CP)
+  Im Regeltext genannt (automatisch erkannt): Detachment-Regel Hymns of Battle
+
+[6] Eintrag #6 · Palatine · 1 Modell · 75 Pkt.
+  Verbesserung: Hagiomnifex (Upgrade) (25 Pkt.) · Leader von Eintrag #10 · Battle Sisters Squad
+  Ausrüstung:
+    1× Palatine: Bolt Pistol, Palatine blade
+  Profil:
+    Modell    M   T  SV  W  LD  OC  INV
+    Palatine  6"  3  3+  4  7+  1   4+
+  Fernkampfwaffen:
+    Waffe        Anz.  Range  A  BS  S  AP  D  Abilities
+    Bolt Pistol  1     12"    1  2+  4  0   1  Pistol
+  Nahkampfwaffen:
+    Waffe           Anz.  Range  A  WS  S  AP  D  Abilities
+    Palatine blade  1     Melee  4  2+  4  -2  2  -
+  Fähigkeiten:
+    - Fury of the Righteous: While this model is leading a unit, weapons equipped by models in that unit have Lethal Hits.
+    - Rapturous Blows: When this model is selected to fight, you can discard one Miracle die. If you do, until the end of the phase, each time this model makes a melee attack that successfully wounds, the target suffers 1 mortal wound in addition to any normal damage.
+    - Verbesserung Hagiomnifex (Upgrade): Adepta Sororitas Character only; excludes Penitent models. At the start of a phase, choose one rite for the bearer's unit, once per turn per unit: Rite of Revelation increases enemy detection range by 6 inches while the unit shoots; Sermon of Intolerance automatically passes Battle-shock tests; Catechism of Raging Fervour adds 1 inch to Move; Psalm of Righteous Smiting adds 1 to attacks' Strength; Chorus of Repudiation subtracts 1 from incoming Wound rolls when the attack's Strength exceeds the target's Toughness.
+  Sonderregeln: Leader, Acts of Faith
+  Keywords: Infantry, Character, Grenades, Imperium, Palatine, Adepta Sororitas
+  Passende Regeln: Core-Stratagem Epic Challenge (1 CP), Core-Stratagem Explosives (1 CP)
+  Im Regeltext genannt (automatisch erkannt): Detachment-Regel Hymns of Battle
+
+[7] Eintrag #7 · Dialogus · 1 Modell · 40 Pkt.
+  Support von Eintrag #9 · Battle Sisters Squad
+  Ausrüstung:
+    1× Dialogus: Bolt pistol, Dialogus staff
+  Profil:
+    Modell    M   T  SV  W  LD  OC  INV
+    Dialogus  6"  3  3+  3  6+  1   4+
+  Fernkampfwaffen:
+    Waffe        Anz.  Range  A  BS  S  AP  D  Abilities
+    Bolt pistol  1     12"    1  3+  4  0   1  Pistol
+  Nahkampfwaffen:
+    Waffe           Anz.  Range  A  WS  S  AP  D  Abilities
+    Dialogus staff  1     Melee  3  4+  4  0   1  -
+  Fähigkeiten:
+    - Laud Hailer: Once per battle, at the start of any phase, this model can use this ability. Each friendly Adepta Sororitas unit within 12 inches of this model that is Battle-shocked is no longer Battle-shocked.
+    - Stirring Rhetoric: While this model is leading a unit, each time that unit performs an Act of Faith, first change the value of one Miracle die used for that Act of Faith to 6.
+  Sonderregeln: Support, Acts of Faith
+  Keywords: Infantry, Character, Imperium, Dialogus, Adepta Sororitas
+  Passende Regeln: Core-Stratagem Epic Challenge (1 CP)
+  Im Regeltext genannt (automatisch erkannt): Detachment-Regel Hymns of Battle
+
+[8] Eintrag #8 · Imagifier · 1 Modell · 55 Pkt.
+  Support von Eintrag #11 · Celestian Sacresants
+  Ausrüstung:
+    1× Imagifier: Bolt pistol, Boltgun, Close combat weapon
+  Profil:
+    Modell     M   T  SV  W  LD  OC  INV
+    Imagifier  6"  3  3+  3  6+  1   4+
+  Fernkampfwaffen:
+    Waffe        Anz.  Range  A  BS  S  AP  D  Abilities
+    Bolt pistol  1     12"    1  3+  4  0   1  Pistol
+    Boltgun      1     24"    1  3+  4  0   1  Rapid Fire 1
+  Nahkampfwaffen:
+    Waffe                Anz.  Range  A  WS  S  AP  D  Abilities
+    Close combat weapon  1     Melee  3  4+  3  0   1  -
+  Fähigkeiten:
+    - Litany of Deeds: Each time you gain a Miracle die because an Adepta Sororitas unit or model from your army is destroyed within 12 inches of this model, you can re-roll that die before adding it to your Miracle dice pool.
+    - Stanchion of Holy Martyrs: While this model is leading a unit, models in that unit have a Save characteristic of 2+ and a 4+ invulnerable save.
+  Sonderregeln: Support, Acts of Faith
+  Keywords: Infantry, Grenades, Character, Imperium, Imagifier, Adepta Sororitas
+  Passende Regeln: Core-Stratagem Epic Challenge (1 CP), Core-Stratagem Explosives (1 CP)
+  Im Regeltext genannt (automatisch erkannt): Detachment-Regel Hymns of Battle
+
+[9] Eintrag #9 · Battle Sisters Squad · 10 Modelle · 100 Pkt.
+  Angeschlossen: Eintrag #5 · Canoness, Eintrag #7 · Dialogus
+  Ausrüstung:
+    1× Sister Superior: Bolt pistol, Boltgun, Close combat weapon
+    1× Battle Sister: Meltagun, Bolt pistol, Close combat weapon
+    1× Battle Sister: Multi-melta, Bolt pistol, Close combat weapon
+    7× Battle Sister: Boltgun, Bolt pistol, Close combat weapon
+  Profil:
+    Modell         M   T  SV  W  LD  OC  INV
+    Battle Sister  6"  3  3+  1  7+  2   6+
+  Fernkampfwaffen:
+    Waffe        Anz.  Range  A  BS  S  AP  D   Abilities
+    Bolt pistol  10    12"    1  3+  4  0   1   Pistol
+    Boltgun      8     24"    1  3+  4  0   1   Rapid Fire 1
+    Meltagun     1     12"    1  3+  9  -4  D6  Melta 2
+    Multi-melta  1     18"    2  4+  9  -4  D6  Heavy, Melta 2
+  Nahkampfwaffen:
+    Waffe                Anz.  Range  A  WS  S  AP  D  Abilities
+    Close combat weapon  10    Melee  1  4+  3  0   1  -
+  Fähigkeiten:
+    - Defenders of the Faith: At the end of your Command phase, an objective marker within range of this unit that you control remains under your control until your opponent controls it at the start or end of any turn.
+    - Cherub: Once per battle, after this unit performs an Act of Faith, you gain 1 Miracle die.
+  Sonderregeln: Acts of Faith
+  Keywords: Infantry, Grenades, Battleline, Imperium, Battle Sisters Squad, Adepta Sororitas
+  Passende Regeln: Core-Stratagem Explosives (1 CP)
+  Im Regeltext genannt (automatisch erkannt): Detachment-Regel Righteous Purpose
+
+[10] Eintrag #10 · Battle Sisters Squad · 10 Modelle · 100 Pkt.
+  Angeschlossen: Eintrag #6 · Palatine
+  Ausrüstung:
+    1× Sister Superior: Bolt pistol, Boltgun, Close combat weapon
+    1× Battle Sister: Meltagun, Bolt pistol, Close combat weapon
+    1× Battle Sister: Multi-melta, Bolt pistol, Close combat weapon
+    7× Battle Sister: Boltgun, Bolt pistol, Close combat weapon
+  Profil:
+    Modell         M   T  SV  W  LD  OC  INV
+    Battle Sister  6"  3  3+  1  7+  2   6+
+  Fernkampfwaffen:
+    Waffe        Anz.  Range  A  BS  S  AP  D   Abilities
+    Bolt pistol  10    12"    1  3+  4  0   1   Pistol
+    Boltgun      8     24"    1  3+  4  0   1   Rapid Fire 1
+    Meltagun     1     12"    1  3+  9  -4  D6  Melta 2
+    Multi-melta  1     18"    2  4+  9  -4  D6  Heavy, Melta 2
+  Nahkampfwaffen:
+    Waffe                Anz.  Range  A  WS  S  AP  D  Abilities
+    Close combat weapon  10    Melee  1  4+  3  0   1  -
+  Fähigkeiten:
+    - Defenders of the Faith: At the end of your Command phase, an objective marker within range of this unit that you control remains under your control until your opponent controls it at the start or end of any turn.
+    - Cherub: Once per battle, after this unit performs an Act of Faith, you gain 1 Miracle die.
+  Sonderregeln: Acts of Faith
+  Keywords: Infantry, Grenades, Battleline, Imperium, Battle Sisters Squad, Adepta Sororitas
+  Passende Regeln: Core-Stratagem Explosives (1 CP)
+  Im Regeltext genannt (automatisch erkannt): Detachment-Regel Righteous Purpose
+
+[11] Eintrag #11 · Celestian Sacresants · 5 Modelle · 75 Pkt.
+  Angeschlossen: Eintrag #8 · Imagifier
+  Ausrüstung:
+    1× Sacresant Superior: Hallowed mace, Bolt pistol
+    4× Celestian Sacresant: Hallowed mace, Bolt pistol
+  Profil:
+    Modell               M   T  SV  W  LD  OC  INV
+    Celestian Sacresant  6"  3  3+  1  7+  1   4+
+  Fernkampfwaffen:
+    Waffe        Anz.  Range  A  BS  S  AP  D  Abilities
+    Bolt pistol  5     12"    1  3+  4  0   1  Pistol
+  Nahkampfwaffen:
+    Waffe          Anz.  Range  A  WS  S  AP  D  Abilities
+    Hallowed mace  5     Melee  3  3+  4  -1  2  Lethal Hits
+  Fähigkeiten:
+    - Sworn Protectors: While an Adepta Sororitas Character is leading this unit, each time an attack targets this unit, subtract 1 from the Wound roll.
+  Sonderregeln: Acts of Faith
+  Keywords: Infantry, Grenades, Imperium, Celestian Sacresants, Celestian, Adepta Sororitas
+  Passende Regeln: Stratagem Bastion of Faith (1 CP), Core-Stratagem Explosives (1 CP)
+  Im Regeltext genannt (automatisch erkannt): Detachment-Regel Righteous Purpose
+
+[12] Eintrag #12 · Retributor Squad · 5 Modelle · 125 Pkt.
+  Ausrüstung:
+    1× Retributor Superior: Bolt pistol, Boltgun, Close combat weapon
+    4× Retributor: Bolt pistol, Close combat weapon, Multi-melta
+  Profil:
+    Modell      M   T  SV  W  LD  OC  INV
+    Retributor  6"  3  3+  1  7+  1   6+
+  Fernkampfwaffen:
+    Waffe        Anz.  Range  A  BS  S  AP  D   Abilities
+    Bolt pistol  5     12"    1  3+  4  0   1   Pistol
+    Boltgun      1     24"    1  3+  4  0   1   Rapid Fire 1
+    Multi-melta  4     18"    2  4+  9  -4  D6  Heavy, Melta 2
+  Nahkampfwaffen:
+    Waffe                Anz.  Range  A  WS  S  AP  D  Abilities
+    Close combat weapon  5     Melee  1  4+  3  0   1  -
+  Fähigkeiten:
+    - Cherubs: Twice per battle, after this unit performs an Act of Faith, you gain 1 Miracle die. This unit has two cherub tokens; remove one each time this ability is used.
+    - Storm of Retribution: Each time a model in this unit makes a ranged attack, re-roll a Hit roll of 1 and re-roll a Wound roll of 1. If the target of that attack has destroyed one or more Adepta Sororitas units from your army this battle, add 1 to the Hit roll and add 1 to the Wound roll as well.
+  Sonderregeln: Acts of Faith
+  Keywords: Infantry, Grenades, Imperium, Retributor Squad, Adepta Sororitas
+  Passende Regeln: Core-Stratagem Explosives (1 CP)
+
+[13] Eintrag #13 · Sororitas Rhino · 1 Modell · 65 Pkt.
+  Ausrüstung:
+    1× Sororitas Rhino: Armoured tracks, Storm bolter
+  Profil:
+    Modell           M    T  SV  W   LD  OC  INV
+    Sororitas Rhino  12"  9  3+  10  7+  2   6+
+  Fernkampfwaffen:
+    Waffe         Anz.  Range  A  BS  S  AP  D  Abilities
+    Storm bolter  1     24"    2  3+  4  0   1  Rapid Fire 2
+  Nahkampfwaffen:
+    Waffe            Anz.  Range  A  WS  S  AP  D  Abilities
+    Armoured tracks  1     Melee  3  4+  6  0   1  -
+  Fähigkeiten:
+    - Self Repair: At the start of your Command phase, this model regains 1 lost wound.
+  Sonderregeln: Firing Deck 2, Deadly Demise D3, Acts of Faith
+  Keywords: Vehicle, Transport, Dedicated Transport, Smoke, Imperium, Sororitas Rhino, Frame, Adepta Sororitas
+  Passende Regeln: Core-Stratagem Crushing Impact (1 CP), Core-Stratagem Smokescreen (1 CP)
+
+[14] Eintrag #14 · Exorcist · 1 Modell · 175 Pkt.
+  Ausrüstung:
+    1× Exorcist: Armoured tracks, Heavy bolter, Exorcist missile launcher
+  Profil:
+    Modell    M    T   SV  W   LD  OC  INV
+    Exorcist  10"  10  3+  11  7+  3   6+
+  Fernkampfwaffen:
+    Waffe                      Anz.  Range  A     BS  S   AP  D   Abilities
+    Exorcist missile launcher  1     36"    D6+2  3+  10  -3  D6  Indirect Fire
+    Heavy bolter               1     36"    3     3+  5   -1  2   Sustained Hits 1
+  Nahkampfwaffen:
+    Waffe            Anz.  Range  A  WS  S  AP  D  Abilities
+    Armoured tracks  1     Melee  3  4+  6  0   1  -
+  Fähigkeiten:
+    - Devastating Refrain: In your Shooting phase, after this model has shot, each enemy unit hit by one or more of its attacks with an Indirect Fire weapon must take a Battle-shock test. Each time an attack made by this model destroys an enemy model with Deadly Demise, that ability triggers on a roll of 5+ instead of 6.
+  Sonderregeln: Deadly Demise D3, Damaged: 1-4 Wounds Remaining, Acts of Faith
+  Keywords: Vehicle, Smoke, Imperium, Exorcist, Frame, Adepta Sororitas
+  Passende Regeln: Core-Stratagem Crushing Impact (1 CP), Core-Stratagem Smokescreen (1 CP)
+
+[15] Eintrag #15 · Castigator · 1 Modell · 165 Pkt.
+  Ausrüstung:
+    1× Castigator: Armoured tracks, 3× Heavy bolter, Castigator autocannons
+  Profil:
+    Modell      M    T   SV  W   LD  OC  INV
+    Castigator  10"  10  3+  11  7+  3   6+
+  Fernkampfwaffen:
+    Waffe                   Anz.  Range  A  BS  S  AP  D  Abilities
+    Castigator autocannons  1     48"    4  3+  9  -1  3  Rapid Fire 4, Twin-linked
+    Heavy bolter            3     36"    3  3+  5  -1  2  Sustained Hits 1
+  Nahkampfwaffen:
+    Waffe            Anz.  Range  A  WS  S  AP  D  Abilities
+    Armoured tracks  1     Melee  3  4+  6  0   1  -
+  Fähigkeiten:
+    - Rites of Castigation: In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. Until the end of the turn, each time a friendly Adepta Sororitas model makes a ranged attack that targets that enemy unit, improve the Armour Penetration characteristic of that attack by 1. The same enemy unit can only be affected by this ability once per turn.
+  Sonderregeln: Deadly Demise D3, Damaged: 1-4 Wounds Remaining, Acts of Faith
+  Keywords: Vehicle, Smoke, Imperium, Castigator, Frame, Adepta Sororitas
+  Passende Regeln: Core-Stratagem Crushing Impact (1 CP), Core-Stratagem Smokescreen (1 CP)
+
+[16] Eintrag #16 · Penitent Engines · 2 Modelle · 140 Pkt.
+  Ausrüstung:
+    2× Penitent Engine: Twin penitent buzz-blades, Penitent flamers
+  Profil:
+    Modell            M   T  SV  W  LD  OC  INV
+    Penitent Engines  8"  6  4+  5  7+  2   6+
+  Fernkampfwaffen:
+    Waffe             Anz.  Range  A    BS   S  AP  D  Abilities
+    Penitent flamers  2     12"    2D6  N/A  5  0   1  Assault, Ignores Cover, Torrent, Twin-linked
+  Nahkampfwaffen:
+    Waffe                      Anz.  Range  A  WS  S   AP  D  Abilities
+    Twin penitent buzz-blades  2     Melee  4  4+  10  -3  2  Sustained Hits 1, Twin-linked
+  Fähigkeiten:
+    - Endless Suffering: This unit is eligible to declare a charge in a turn in which it Advanced.
+  Sonderregeln: Deadly Demise 1, Feel No Pain 5+, Acts of Faith
+  Keywords: Vehicle, Walker, Imperium, Penitent, Penitent Engines, Adepta Sororitas
+  Passende Regeln: Core-Stratagem Crushing Impact (1 CP)
+
+[17] Eintrag #17 · Mortifiers · 2 Modelle · 130 Pkt.
+  Ausrüstung:
+    2× Mortifier: 2× Heavy bolter, Twin penitent buzz-blades
+  Profil:
+    Modell      M   T  SV  W  LD  OC  INV
+    Mortifiers  8"  6  4+  5  7+  2   6+
+  Fernkampfwaffen:
+    Waffe         Anz.  Range  A  BS  S  AP  D  Abilities
+    Heavy bolter  4     36"    3  3+  5  -1  2  Sustained Hits 1
+  Nahkampfwaffen:
+    Waffe                      Anz.  Range  A  WS  S   AP  D  Abilities
+    Twin penitent buzz-blades  2     Melee  4  3+  10  -3  2  Sustained Hits 1, Twin-linked
+  Fähigkeiten:
+    - Anguish of the Unredeemed: Each time a model in this unit is destroyed by a melee attack, if it has not fought this phase, roll one D6. On a 2+, do not remove it yet. After the attacking unit has finished making its attacks, the destroyed model can fight, then is removed from play.
+  Sonderregeln: Deadly Demise 1, Feel No Pain 5+, Acts of Faith
+  Keywords: Vehicle, Walker, Imperium, Penitent, Mortifiers, Adepta Sororitas
+  Passende Regeln: Core-Stratagem Crushing Impact (1 CP)
+
+==================================================
+DETACHMENTS
+==================================================
+
+Champions of Faith · 2 DP · Disruption
+  Regel: Righteous Purpose: In your Command phase, select up to 3 Adepta Sororitas units, including embarked units, to be Righteous until your next Command phase. Righteous units add 1 inch to Move and improve Leadership by 1; Battle Sisters, Celestian Insidiants, Celestian Sacresants and Paragon units also improve Ballistic Skill and Weapon Skill by 1. Celestian Sacresants models gain +1 Objective Control while their unit is not Battle-shocked.
+  Stratagems:
+    - Shield of Denial (1 CP): In any phase, when a mortal wound is allocated to an Adepta Sororitas model, its unit gains Feel No Pain 6+ against mortal wounds for that phase, or 5+ if Righteous.
+    - Suffer Not the Unfaithful (1 CP): In your Shooting phase or the Fight phase, select a Righteous Adepta Sororitas unit that has not yet shot or fought in that phase; choose Lethal Hits or Sustained Hits 1 for its attacks for that phase.
+    - To the Heart of Heresy (1 CP): In the Fight phase, select an Adepta Sororitas unit that has not yet fought; add 1 to its melee weapons' Strength for the turn. If Righteous, also improve their Armour Penetration by 1 for the phase.
+    - Path of the Righteous (1 CP): In the Fight phase, select an Adepta Sororitas unit that has not yet fought; its Pile-in and Consolidation moves can be up to 6 inches for the turn. If Righteous, models need not finish closer to the closest enemy model but must finish as close as possible to the closest enemy unit.
+    - Bastion of Faith (1 CP): In the Fight phase, when a Celestian Sacresants unit is targeted, subtract 1 from incoming Hit rolls against it for the phase. If Righteous, also apply this to another non-Battle-shocked Celestian Sacresants unit within 6 inches.
+    - Indefatigable Dedication (1 CP): In your Movement phase, after an Adepta Sororitas unit Falls Back, it can shoot that turn; if Righteous, it can both shoot and charge that turn.
+
+Sanctified Orators · 1 DP · Disruption
+  Regel: Hymns of Battle: Improve Adepta Sororitas Character models' Leadership characteristic by 1. This detachment's enhancements do not count towards the army's enhancement total.
+
+==================================================
+FRAKTIONSREGEL: Acts of Faith
+==================================================
+
+If your Army Faction is Adepta Sororitas, each unit from your army with this ability can perform one Act of Faith per phase. This is done using Miracle dice.
+
+Gaining Miracle Dice
+If your Army Faction is Adepta Sororitas, you gain 1 Miracle die:
+  - At the start of each turn.
+  - Each time an Adepta Sororitas unit from your army is destroyed.
+Each time you gain a Miracle die, roll one D6. The number you roll is the value of that Miracle die. This value cannot be changed or re-rolled, unless a rule specifically states otherwise. Keep your Miracle dice to one side - this is your Miracle dice pool.
+
+Performing an Act of Faith
+Before making a dice roll for a model or unit from your army with the Acts of Faith ability, if you have one or more dice in your Miracle dice pool, that unit can perform an Act of Faith. If it does, select one of the dice from your Miracle dice pool to substitute that dice roll (if a roll involves more than one dice, e.g. a Charge roll or Battle-shock test, only a single dice can be substituted). The dice that is being substituted is not rolled; instead, the value of the selected Miracle die is used as if it had been rolled (this counts as an unmodified dice roll of that value for all rules purposes). Each Miracle die can only be selected for substitution once. Once all Miracle dice substitutions have been made, remove the chosen Miracle dice from your Miracle dice pool, and roll all remaining, unsubstituted dice that are part of the dice roll. You can use Miracle dice when a unit performs an Act of Faith for any of the following types of dice roll:
+  - Advance roll
+  - Battle-shock test
+  - Charge roll
+  - Damage roll
+  - Hit roll
+  - Saving throw
+  - Wound roll
+Example: Instead of rolling 2D6 to take a Battle-shock test for a unit, you could use one dice from your Miracle dice pool. If the value of that dice was 4, the unit's Battle-shock test would be determined by rolling one D6 and adding 4 to it (i.e. it would be D6+4).
+
+==================================================
+SPICKZETTEL NACH PHASE
+==================================================
+
+--- Kommandophase ---
+  - [Detachment-Regel] Righteous Purpose – Champions of Faith
+      Im Regeltext genannt: #2 Paragon Warsuits, #3 Paragon Warsuits, #9 Battle Sisters Squad, #10 Battle Sisters Squad, #11 Celestian Sacresants; allgemein (Adepta Sororitas): alle Einheiten (automatisch erkannt, Regeltext prüfen)
+      In your Command phase, select up to 3 Adepta Sororitas units, including embarked units, to be Righteous until your next Command phase. Righteous units add 1 inch to Move and improve Leadership by 1; Battle Sisters, Celestian Insidiants, Celestian Sacresants and Paragon units also improve Ballistic Skill and Weapon Skill by 1. Celestian Sacresants models gain +1 Objective Control while their unit is not Battle-shocked.
+  - [Detachment-Regel] Hymns of Battle – Sanctified Orators
+      Im Regeltext genannt: #1 Morvenn Vahl, #5 Canoness, #6 Palatine, #7 Dialogus, #8 Imagifier; allgemein (Adepta Sororitas): alle Einheiten (automatisch erkannt, Regeltext prüfen)
+      Improve Adepta Sororitas Character models' Leadership characteristic by 1. This detachment's enhancements do not count towards the army's enhancement total.
+  - [Stratagem 1 CP] Shield of Denial – Champions of Faith
+      Ziel (Adepta Sororitas): alle Einheiten
+      In any phase, when a mortal wound is allocated to an Adepta Sororitas model, its unit gains Feel No Pain 6+ against mortal wounds for that phase, or 5+ if Righteous.
+  - [Stratagem 1 CP] Insane Bravery – Core-Stratagem (Mein Zug)
+      Core Stratagem. WHEN: Battle-shock step of your Command phase, just before you make a battle-shock roll for a friendly unit. TARGET: That unit. EFFECT: That battle-shock roll is automatically successful. RESTRICTIONS: You cannot use this stratagem more than once per battle.
+  - [Fähigkeit] Righteous Repugnance – Morvenn Vahl (#1)
+      When this model is selected to shoot or fight, you can discard one Miracle die. If you do, until the end of the phase, add 3 to the Attacks characteristics of Fidelis and the Lance of Illumination. Each time this model destroys an enemy unit, you gain 1 Miracle die.
+  - [Fähigkeit] Sacred Command – Canoness (#5)
+      Once per battle round, when one unit from your army with this ability is targeted with a Stratagem, reduce the CP cost of that use of the Stratagem by 1CP.
+  - [Fähigkeit] Rapturous Blows – Palatine (#6)
+      When this model is selected to fight, you can discard one Miracle die. If you do, until the end of the phase, each time this model makes a melee attack that successfully wounds, the target suffers 1 mortal wound in addition to any normal damage.
+  - [Fähigkeit] Laud Hailer – Dialogus (#7)
+      Once per battle, at the start of any phase, this model can use this ability. Each friendly Adepta Sororitas unit within 12 inches of this model that is Battle-shocked is no longer Battle-shocked.
+  - [Fähigkeit] Stirring Rhetoric – Dialogus (#7)
+      While this model is leading a unit, each time that unit performs an Act of Faith, first change the value of one Miracle die used for that Act of Faith to 6.
+  - [Fähigkeit] Litany of Deeds – Imagifier (#8)
+      Each time you gain a Miracle die because an Adepta Sororitas unit or model from your army is destroyed within 12 inches of this model, you can re-roll that die before adding it to your Miracle dice pool.
+  - [Fähigkeit] Defenders of the Faith – Battle Sisters Squad (#9, #10)
+      At the end of your Command phase, an objective marker within range of this unit that you control remains under your control until your opponent controls it at the start or end of any turn.
+  - [Fähigkeit] Cherub – Battle Sisters Squad (#9, #10)
+      Once per battle, after this unit performs an Act of Faith, you gain 1 Miracle die.
+  - [Fähigkeit] Cherubs – Retributor Squad (#12)
+      Twice per battle, after this unit performs an Act of Faith, you gain 1 Miracle die. This unit has two cherub tokens; remove one each time this ability is used.
+  - [Fähigkeit] Self Repair – Sororitas Rhino (#13)
+      At the start of your Command phase, this model regains 1 lost wound.
+
+--- Bewegungsphase ---
+  - [Detachment-Regel] Righteous Purpose – Champions of Faith
+      Im Regeltext genannt: #2 Paragon Warsuits, #3 Paragon Warsuits, #9 Battle Sisters Squad, #10 Battle Sisters Squad, #11 Celestian Sacresants; allgemein (Adepta Sororitas): alle Einheiten (automatisch erkannt, Regeltext prüfen)
+      In your Command phase, select up to 3 Adepta Sororitas units, including embarked units, to be Righteous until your next Command phase. Righteous units add 1 inch to Move and improve Leadership by 1; Battle Sisters, Celestian Insidiants, Celestian Sacresants and Paragon units also improve Ballistic Skill and Weapon Skill by 1. Celestian Sacresants models gain +1 Objective Control while their unit is not Battle-shocked.
+  - [Stratagem 1 CP] Shield of Denial – Champions of Faith
+      Ziel (Adepta Sororitas): alle Einheiten
+      In any phase, when a mortal wound is allocated to an Adepta Sororitas model, its unit gains Feel No Pain 6+ against mortal wounds for that phase, or 5+ if Righteous.
+  - [Stratagem 1 CP] Indefatigable Dedication – Champions of Faith (Mein Zug)
+      Ziel (Adepta Sororitas): alle Einheiten
+      In your Movement phase, after an Adepta Sororitas unit Falls Back, it can shoot that turn; if Righteous, it can both shoot and charge that turn.
+  - [Stratagem 1 CP] Rapid Ingress – Core-Stratagem (Gegnerischer Zug)
+      Core Stratagem. WHEN: End of your opponent's Movement phase. TARGET: One friendly unit that is in strategic reserves (excluding AIRCRAFT). EFFECT: Your unit makes an ingress move. RESTRICTIONS: You cannot use this stratagem during the first battle round.
+  - [Stratagem 1 CP] Fire Overwatch – Core-Stratagem (Gegnerischer Zug)
+      Core Stratagem. WHEN: End of your opponent's Movement phase. TARGET: One friendly unengaged unit (excluding TITANIC units). EFFECT: Your unit shoots using snap shooting: you can only target one visible enemy unit within 24" of your unit (and only if it is an eligible target); each attack only hits on an unmodified hit roll of 6 (irrespective of BS or any modifiers), and those hits are not critical hits; you cannot re-roll hit rolls. Afterwards, until the end of the phase, your unit is not eligible to start an action.
+  - [Fähigkeit] Righteous Repugnance – Morvenn Vahl (#1)
+      When this model is selected to shoot or fight, you can discard one Miracle die. If you do, until the end of the phase, add 3 to the Attacks characteristics of Fidelis and the Lance of Illumination. Each time this model destroys an enemy unit, you gain 1 Miracle die.
+  - [Fähigkeit] Rapturous Blows – Palatine (#6)
+      When this model is selected to fight, you can discard one Miracle die. If you do, until the end of the phase, each time this model makes a melee attack that successfully wounds, the target suffers 1 mortal wound in addition to any normal damage.
+  - [Fähigkeit] Laud Hailer – Dialogus (#7)
+      Once per battle, at the start of any phase, this model can use this ability. Each friendly Adepta Sororitas unit within 12 inches of this model that is Battle-shocked is no longer Battle-shocked.
+  - [Fähigkeit] Stirring Rhetoric – Dialogus (#7)
+      While this model is leading a unit, each time that unit performs an Act of Faith, first change the value of one Miracle die used for that Act of Faith to 6.
+  - [Fähigkeit] Litany of Deeds – Imagifier (#8)
+      Each time you gain a Miracle die because an Adepta Sororitas unit or model from your army is destroyed within 12 inches of this model, you can re-roll that die before adding it to your Miracle dice pool.
+  - [Fähigkeit] Cherub – Battle Sisters Squad (#9, #10)
+      Once per battle, after this unit performs an Act of Faith, you gain 1 Miracle die.
+  - [Fähigkeit] Cherubs – Retributor Squad (#12)
+      Twice per battle, after this unit performs an Act of Faith, you gain 1 Miracle die. This unit has two cherub tokens; remove one each time this ability is used.
+  - [Fähigkeit] Endless Suffering – Penitent Engines (#16)
+      This unit is eligible to declare a charge in a turn in which it Advanced.
+
+--- Fernkampfphase ---
+  - [Stratagem 1 CP] Shield of Denial – Champions of Faith
+      Ziel (Adepta Sororitas): alle Einheiten
+      In any phase, when a mortal wound is allocated to an Adepta Sororitas model, its unit gains Feel No Pain 6+ against mortal wounds for that phase, or 5+ if Righteous.
+  - [Stratagem 1 CP] Suffer Not the Unfaithful – Champions of Faith
+      Ziel (Adepta Sororitas): alle Einheiten
+      In your Shooting phase or the Fight phase, select a Righteous Adepta Sororitas unit that has not yet shot or fought in that phase; choose Lethal Hits or Sustained Hits 1 for its attacks for that phase.
+  - [Stratagem 1 CP] Explosives – Core-Stratagem (#2, #3, #4, #5, #6, #8, #9, #10, #11, #12) (Mein Zug)
+      Core Stratagem. WHEN: Your Shooting phase. TARGET: One friendly unengaged EXPLOSIVES/GRENADES unit that is eligible to shoot and did not make an advance move this turn. EFFECT: Select one EXPLOSIVES/GRENADES model in your unit, then select one unengaged enemy unit within 8" of and visible to that model, then roll six D6: for each 4+, that enemy unit suffers 1 mortal wound.
+  - [Stratagem 1 CP] Smokescreen – Core-Stratagem (#13, #14, #15) (Gegnerischer Zug)
+      Core Stratagem. WHEN: Start of your opponent's Shooting phase. TARGET: One friendly SMOKE unit. EFFECT: Until the end of the phase, each time an attack targets either your SMOKE unit, or a unit that is not fully visible to the attacking model because of one or more models in your SMOKE unit, the target has the benefit of cover against that attack.
+  - [Fähigkeit] Abbess Sanctorum – Morvenn Vahl (#1)
+      While this model is leading a unit, each time a model in that unit makes an attack, you can re-roll the Hit roll and the Wound roll.
+  - [Fähigkeit] Righteous Repugnance – Morvenn Vahl (#1)
+      When this model is selected to shoot or fight, you can discard one Miracle die. If you do, until the end of the phase, add 3 to the Attacks characteristics of Fidelis and the Lance of Illumination. Each time this model destroys an enemy unit, you gain 1 Miracle die.
+  - [Fähigkeit] Righteous Paragons – Paragon Warsuits (#2, #3)
+      Each time a model in this unit makes an attack that targets a Monster or Vehicle unit, add 1 to the Hit roll and the Wound roll.
+  - [Fähigkeit] Fury of the Righteous – Palatine (#6)
+      While this model is leading a unit, weapons equipped by models in that unit have Lethal Hits.
+  - [Fähigkeit] Rapturous Blows – Palatine (#6)
+      When this model is selected to fight, you can discard one Miracle die. If you do, until the end of the phase, each time this model makes a melee attack that successfully wounds, the target suffers 1 mortal wound in addition to any normal damage.
+  - [Fähigkeit] Laud Hailer – Dialogus (#7)
+      Once per battle, at the start of any phase, this model can use this ability. Each friendly Adepta Sororitas unit within 12 inches of this model that is Battle-shocked is no longer Battle-shocked.
+  - [Fähigkeit] Stirring Rhetoric – Dialogus (#7)
+      While this model is leading a unit, each time that unit performs an Act of Faith, first change the value of one Miracle die used for that Act of Faith to 6.
+  - [Fähigkeit] Litany of Deeds – Imagifier (#8)
+      Each time you gain a Miracle die because an Adepta Sororitas unit or model from your army is destroyed within 12 inches of this model, you can re-roll that die before adding it to your Miracle dice pool.
+  - [Fähigkeit] Cherub – Battle Sisters Squad (#9, #10)
+      Once per battle, after this unit performs an Act of Faith, you gain 1 Miracle die.
+  - [Fähigkeit] Sworn Protectors – Celestian Sacresants (#11)
+      While an Adepta Sororitas Character is leading this unit, each time an attack targets this unit, subtract 1 from the Wound roll.
+  - [Fähigkeit] Cherubs – Retributor Squad (#12)
+      Twice per battle, after this unit performs an Act of Faith, you gain 1 Miracle die. This unit has two cherub tokens; remove one each time this ability is used.
+  - [Fähigkeit] Storm of Retribution – Retributor Squad (#12)
+      Each time a model in this unit makes a ranged attack, re-roll a Hit roll of 1 and re-roll a Wound roll of 1. If the target of that attack has destroyed one or more Adepta Sororitas units from your army this battle, add 1 to the Hit roll and add 1 to the Wound roll as well.
+  - [Kernregel] Firing Deck 2 – #13 Sororitas Rhino
+      This ability always takes the form Firing Deck X. In your Shooting phase, each time this TRANSPORT is selected to shoot, if one or more units are embarked within it: select up to X models embarked within it (excluding models whose units have already been selected to shoot this phase); for each selected model, select one of its ranged weapons (excluding [ONE SHOT] weapons); until this TRANSPORT has resolved all of its attacks, it has all of those selected weapons in addition to its other weapons; until the end of the turn, units embarked within this TRANSPORT are not eligible to shoot.
+  - [Fähigkeit] Devastating Refrain – Exorcist (#14)
+      In your Shooting phase, after this model has shot, each enemy unit hit by one or more of its attacks with an Indirect Fire weapon must take a Battle-shock test. Each time an attack made by this model destroys an enemy model with Deadly Demise, that ability triggers on a roll of 5+ instead of 6.
+  - [Fähigkeit] Rites of Castigation – Castigator (#15)
+      In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. Until the end of the turn, each time a friendly Adepta Sororitas model makes a ranged attack that targets that enemy unit, improve the Armour Penetration characteristic of that attack by 1. The same enemy unit can only be affected by this ability once per turn.
+
+--- Angriffsphase ---
+  - [Stratagem 1 CP] Shield of Denial – Champions of Faith
+      Ziel (Adepta Sororitas): alle Einheiten
+      In any phase, when a mortal wound is allocated to an Adepta Sororitas model, its unit gains Feel No Pain 6+ against mortal wounds for that phase, or 5+ if Righteous.
+  - [Stratagem 1 CP] Crushing Impact – Core-Stratagem (#1, #2, #3, #13, #14, #15, #16, #17) (Mein Zug)
+      Core Stratagem. WHEN: Your Charge phase, just after a friendly MONSTER/VEHICLE unit ends a charge move. TARGET: That MONSTER/VEHICLE unit. EFFECT: Select one enemy unit engaged with your unit, then one model in your unit engaged with that enemy unit. Roll a number of D6 equal to the T characteristic of that model: for each 1, your unit suffers 1 mortal wound; for each 5+, that enemy unit suffers 1 mortal wound (to a maximum of 6 mortal wounds per unit).
+  - [Stratagem 1 CP] Heroic Intervention – Core-Stratagem (Gegnerischer Zug)
+      Core Stratagem. WHEN: End of your opponent's Charge phase. TARGET: One friendly unengaged unit within 12" of one or more enemy units. You can only select a VEHICLE unit if it is a CHARACTER/WALKER unit. EFFECT: Resolve a charge with your unit. Before making the charge roll, select one mode: Leap to Defend - when selecting charge targets, you can only select enemy units that made a charge move this phase and are within the maximum distance; or Into the Fray (+1CP) - if the charge roll is greater than 6 (after modifiers), change it to 6, and you can select any enemy units within 6" of your unit and within the maximum distance as charge targets.
+  - [Fähigkeit] Righteous Repugnance – Morvenn Vahl (#1)
+      When this model is selected to shoot or fight, you can discard one Miracle die. If you do, until the end of the phase, add 3 to the Attacks characteristics of Fidelis and the Lance of Illumination. Each time this model destroys an enemy unit, you gain 1 Miracle die.
+  - [Fähigkeit] Rapturous Blows – Palatine (#6)
+      When this model is selected to fight, you can discard one Miracle die. If you do, until the end of the phase, each time this model makes a melee attack that successfully wounds, the target suffers 1 mortal wound in addition to any normal damage.
+  - [Fähigkeit] Laud Hailer – Dialogus (#7)
+      Once per battle, at the start of any phase, this model can use this ability. Each friendly Adepta Sororitas unit within 12 inches of this model that is Battle-shocked is no longer Battle-shocked.
+  - [Fähigkeit] Stirring Rhetoric – Dialogus (#7)
+      While this model is leading a unit, each time that unit performs an Act of Faith, first change the value of one Miracle die used for that Act of Faith to 6.
+  - [Fähigkeit] Litany of Deeds – Imagifier (#8)
+      Each time you gain a Miracle die because an Adepta Sororitas unit or model from your army is destroyed within 12 inches of this model, you can re-roll that die before adding it to your Miracle dice pool.
+  - [Fähigkeit] Cherub – Battle Sisters Squad (#9, #10)
+      Once per battle, after this unit performs an Act of Faith, you gain 1 Miracle die.
+  - [Fähigkeit] Cherubs – Retributor Squad (#12)
+      Twice per battle, after this unit performs an Act of Faith, you gain 1 Miracle die. This unit has two cherub tokens; remove one each time this ability is used.
+  - [Fähigkeit] Endless Suffering – Penitent Engines (#16)
+      This unit is eligible to declare a charge in a turn in which it Advanced.
+
+--- Nahkampfphase ---
+  - [Stratagem 1 CP] Shield of Denial – Champions of Faith
+      Ziel (Adepta Sororitas): alle Einheiten
+      In any phase, when a mortal wound is allocated to an Adepta Sororitas model, its unit gains Feel No Pain 6+ against mortal wounds for that phase, or 5+ if Righteous.
+  - [Stratagem 1 CP] Suffer Not the Unfaithful – Champions of Faith
+      Ziel (Adepta Sororitas): alle Einheiten
+      In your Shooting phase or the Fight phase, select a Righteous Adepta Sororitas unit that has not yet shot or fought in that phase; choose Lethal Hits or Sustained Hits 1 for its attacks for that phase.
+  - [Stratagem 1 CP] To the Heart of Heresy – Champions of Faith
+      Ziel (Adepta Sororitas): alle Einheiten
+      In the Fight phase, select an Adepta Sororitas unit that has not yet fought; add 1 to its melee weapons' Strength for the turn. If Righteous, also improve their Armour Penetration by 1 for the phase.
+  - [Stratagem 1 CP] Path of the Righteous – Champions of Faith
+      Ziel (Adepta Sororitas): alle Einheiten
+      In the Fight phase, select an Adepta Sororitas unit that has not yet fought; its Pile-in and Consolidation moves can be up to 6 inches for the turn. If Righteous, models need not finish closer to the closest enemy model but must finish as close as possible to the closest enemy unit.
+  - [Stratagem 1 CP] Bastion of Faith – Champions of Faith
+      Ziel (Celestian Sacresants): #11 Celestian Sacresants
+      In the Fight phase, when a Celestian Sacresants unit is targeted, subtract 1 from incoming Hit rolls against it for the phase. If Righteous, also apply this to another non-Battle-shocked Celestian Sacresants unit within 6 inches.
+  - [Stratagem 1 CP] Epic Challenge – Core-Stratagem (#1, #5, #6, #7, #8)
+      Core Stratagem. WHEN: Fight phase, just after a friendly CHARACTER unit is selected to fight. TARGET: That CHARACTER unit. EFFECT: Select one CHARACTER model in your unit. Until the end of the phase, that model's melee weapons have the [PRECISION] ability.
+  - [Stratagem 2 CP] Counteroffensive – Core-Stratagem (Gegnerischer Zug)
+      Core Stratagem. WHEN: Fight step of your opponent's Fight phase, just after an enemy unit has resolved its attacks. TARGET: One friendly unit that is eligible to fight. EFFECT: Until the end of the phase, your unit has the Fights First ability and it must be the next unit you select to fight.
+  - [Fähigkeit] Abbess Sanctorum – Morvenn Vahl (#1)
+      While this model is leading a unit, each time a model in that unit makes an attack, you can re-roll the Hit roll and the Wound roll.
+  - [Fähigkeit] Righteous Repugnance – Morvenn Vahl (#1)
+      When this model is selected to shoot or fight, you can discard one Miracle die. If you do, until the end of the phase, add 3 to the Attacks characteristics of Fidelis and the Lance of Illumination. Each time this model destroys an enemy unit, you gain 1 Miracle die.
+  - [Fähigkeit] Righteous Paragons – Paragon Warsuits (#2, #3)
+      Each time a model in this unit makes an attack that targets a Monster or Vehicle unit, add 1 to the Hit roll and the Wound roll.
+  - [Fähigkeit] Overseer of Redemption – Repentia Squad (#4)
+      While this unit contains a Repentia Superior, each time a Sister Repentia in this unit makes a melee attack, you can re-roll the Hit roll and the Wound roll.
+  - [Fähigkeit] Fury of the Righteous – Palatine (#6)
+      While this model is leading a unit, weapons equipped by models in that unit have Lethal Hits.
+  - [Fähigkeit] Rapturous Blows – Palatine (#6)
+      When this model is selected to fight, you can discard one Miracle die. If you do, until the end of the phase, each time this model makes a melee attack that successfully wounds, the target suffers 1 mortal wound in addition to any normal damage.
+  - [Fähigkeit] Laud Hailer – Dialogus (#7)
+      Once per battle, at the start of any phase, this model can use this ability. Each friendly Adepta Sororitas unit within 12 inches of this model that is Battle-shocked is no longer Battle-shocked.
+  - [Fähigkeit] Stirring Rhetoric – Dialogus (#7)
+      While this model is leading a unit, each time that unit performs an Act of Faith, first change the value of one Miracle die used for that Act of Faith to 6.
+  - [Fähigkeit] Litany of Deeds – Imagifier (#8)
+      Each time you gain a Miracle die because an Adepta Sororitas unit or model from your army is destroyed within 12 inches of this model, you can re-roll that die before adding it to your Miracle dice pool.
+  - [Fähigkeit] Cherub – Battle Sisters Squad (#9, #10)
+      Once per battle, after this unit performs an Act of Faith, you gain 1 Miracle die.
+  - [Fähigkeit] Sworn Protectors – Celestian Sacresants (#11)
+      While an Adepta Sororitas Character is leading this unit, each time an attack targets this unit, subtract 1 from the Wound roll.
+  - [Fähigkeit] Cherubs – Retributor Squad (#12)
+      Twice per battle, after this unit performs an Act of Faith, you gain 1 Miracle die. This unit has two cherub tokens; remove one each time this ability is used.
+  - [Fähigkeit] Devastating Refrain – Exorcist (#14)
+      In your Shooting phase, after this model has shot, each enemy unit hit by one or more of its attacks with an Indirect Fire weapon must take a Battle-shock test. Each time an attack made by this model destroys an enemy model with Deadly Demise, that ability triggers on a roll of 5+ instead of 6.
+  - [Fähigkeit] Anguish of the Unredeemed – Mortifiers (#17)
+      Each time a model in this unit is destroyed by a melee attack, if it has not fought this phase, roll one D6. On a 2+, do not remove it yet. After the attacking unit has finished making its attacks, the destroyed model can fight, then is removed from play.
+
+--- Jede Phase ---
+  - [Fraktionsregel] Acts of Faith
+      Einheiten mit dieser Regel: alle Einheiten
+      If your Army Faction is Adepta Sororitas, each unit from your army with this ability can perform one Act of Faith per phase. This is done using Miracle dice. Gaining Miracle Dice: If your Army Faction is Adepta Sororitas, you gain 1 Miracle die: At the start of each turn.; Each time an Adepta Sororitas unit from your army is destroyed. Each time you gain a Miracle die, roll one D6. The number you roll is the value of that Miracle die. This value cannot be changed or re-rolled, unless a rule specifically states otherwise. Keep your Miracle dice to one side - this is your Miracle dice pool. Performing an Act of Faith: Before making a dice roll for a model or unit from your army with the Acts of Faith ability, if you have one or more dice in your Miracle dice pool, that unit can perform an Act of Faith. If it does, select one of the dice from your Miracle dice pool to substitute that dice roll (if a roll involves more than one dice, e.g. a Charge roll or Battle-shock test, only a single dice can be substituted). The dice that is being substituted is not rolled; instead, the value of the selected Miracle die is used as if it had been rolled (this counts as an unmodified dice roll of that value for all rules purposes). Each Miracle die can only be selected for substitution once. Once all Miracle dice substitutions have been made, remove the chosen Miracle dice from your Miracle dice pool, and roll all remaining, unsubstituted dice that are part of the dice roll. You can use Miracle dice when a unit performs an Act of Faith for any of the following types of dice roll: Advance roll; Battle-shock test; Charge roll; Damage roll; Hit roll; Saving throw; Wound roll Example: Instead of rolling 2D6 to take a Battle-shock test for a unit, you could use one dice from your Miracle dice pool. If the value of that dice was 4, the unit's Battle-shock test would be determined by rolling one D6 and adding 4 to it (i.e. it would be D6+4).
+  - [Stratagem 1 CP] Command Re-roll – Core-Stratagem
+      Core Stratagem. WHEN: Any phase, just after you make one of the following rolls for a friendly unit or model: advance roll, charge roll, damage roll, hazard roll, hit roll, save roll, wound roll, or a roll to determine the number of attacks generated with a weapon. TARGET: That unit or model. EFFECT: You re-roll that roll. If you are rolling more than one dice together, select one of those dice to re-roll (excluding charge rolls, which you must re-roll in full).
+  - [Fähigkeit] The Emperor’s Grace – Canoness (#5)
+      Once per battle, at the start of any phase, this model can use this ability to gain a 2+ invulnerable save until the end of that phase.
+
+--- Dauerhaft / situativ ---
+  - [Verbesserung] Triptych of Judgement – Canoness (#5)
+      Adepta Sororitas model only. The bearer's unit can ignore any or all modifiers to Ballistic Skill, Weapon Skill and Hit rolls.
+  - [Verbesserung] Hagiomnifex (Upgrade) – Palatine (#6)
+      Adepta Sororitas Character only; excludes Penitent models. At the start of a phase, choose one rite for the bearer's unit, once per turn per unit: Rite of Revelation increases enemy detection range by 6 inches while the unit shoots; Sermon of Intolerance automatically passes Battle-shock tests; Catechism of Raging Fervour adds 1 inch to Move; Psalm of Righteous Smiting adds 1 to attacks' Strength; Chorus of Repudiation subtracts 1 from incoming Wound rolls when the attack's Strength exceeds the target's Toughness.
+  - [Fähigkeit] Supreme Commander – Morvenn Vahl (#1)
+      If your army includes this model, it must be your Warlord.
+  - [Fähigkeit] Stanchion of Holy Martyrs – Imagifier (#8)
+      While this model is leading a unit, models in that unit have a Save characteristic of 2+ and a 4+ invulnerable save.
+
+==================================================
+BEGRIFFE (Core Rules 11. Edition)
+==================================================
+
+Sustained Hits
+  - Core Rules 24.36 / [SUSTAINED HITS]: This ability always takes the form [SUSTAINED HITS X]. Each time an attack made with a [SUSTAINED HITS] weapon results in a critical hit, that attack results in a number of additional hits on the target as denoted by X.
+
+Devastating Wounds
+  - Core Rules 24.10 / [DEVASTATING WOUNDS]: Each time an attack made with a [DEVASTATING WOUNDS] weapon results in a critical wound, the attack sequence for that attack ends and the target unit suffers a number of mortal wounds equal to the D characteristic of that weapon. These are inflicted after resolving any normal damage inflicted by those attacks. Mortal wounds inflicted by [DEVASTATING WOUNDS] weapons can damage a maximum of one model for each critical wound; any remaining mortal wounds inflicted by that attack are lost.
+  - Core Rules 06.02 / Mortal wounds: Each time a unit suffers mortal wounds, resolve each one until all are inflicted or the unit is destroyed: select a non-CHARACTER model that has lost wounds if possible, otherwise any non-CHARACTER model, otherwise a wounded CHARACTER model, otherwise any CHARACTER model; that model loses 1 wound. When attacks inflict both mortal wounds and normal damage, resolve all of the normal damage first, then the mortal wounds.
+
+Blast
+  - Core Rules 24.05 / [BLAST]: Each time you gather attack dice for a [BLAST] weapon, add one additional attack dice for every five models that were in the target unit in the Select Targets step (rounding down). If this ability takes the form [BLAST X], add X additional attack dice for every five models instead. [BLAST] weapons cannot target engaged MONSTER/VEHICLE units (17.03), and a MONSTER/VEHICLE using close-quarters shooting still cannot target a unit it is engaged with using a [BLAST] weapon (10.06).
+
+Leader
+  - Core Rules 24.22 / 24.34 / 19 / 25.04 / Leader / Support: Before the battle, in the Muster Armies step, for each leader and support unit in your army, you can select one friendly bodyguard unit that unit can lead; it leads that bodyguard unit for the battle and forms an attached unit with it. Unless otherwise stated, each bodyguard unit can only have one leader unit and one support unit attached to it. Each support unit in your roster must be attached to a bodyguard unit. Attacks against an attached unit use the highest T characteristic of its bodyguard models. Abilities of a leader/support unit apply to the attached unit until the last model of that leader/support unit is destroyed, so leader/support units keep their own "while this model is leading a unit" abilities even after their bodyguard unit is destroyed.
+
+Deadly Demise
+  - Core Rules 24.08 / Deadly Demise: This ability always takes the form Deadly Demise X. Each time a model with this ability is destroyed, after the units embarked within it (if any) have made their emergency disembark moves, roll one D6. On a 6, that model suffers a deadly demise; each unit within 6" of that model suffers a number of mortal wounds denoted by X (if this is a random number, roll separately for each unit within 6").
+  - Kurzreferenz / Transports / Destroyed transport [11th-ed change]: When a Transport is destroyed the passengers first make an Emergency Disembark move - set up wholly within 6", as close as possible, and any model that can't be placed is destroyed - with a hazard roll for each model, leaving the unit Battle-shocked. Only then does any Deadly Demise explosion resolve, so 11th can catch the freshly-disembarked models in the blast.
+
+Vehicle
+  - Core Rules 17.01 / 17.03 / 10.06 / Monsters and Vehicles: Each time you make a normal or advance move, MONSTER/VEHICLE models can be moved through friendly and enemy models (excluding other MONSTER/VEHICLE models). Engaged enemy MONSTER/VEHICLE units can be targeted by ranged attacks (excluding [BLAST] weapons), with -1 to the hit roll (excluding [CLOSE-QUARTERS] attacks by models engaged with the target). MONSTER/VEHICLE units can use close-quarters shooting while engaged, with -1 to hit unless the attack is made with a [CLOSE-QUARTERS] weapon at a unit they are engaged with.
+
+Walker
+  - Core Rules 15.11 / Walker: In the supplied Core Rules, the WALKER keyword matters for the Heroic Intervention stratagem: you can only select a VEHICLE unit as its target if it is a CHARACTER/WALKER unit.
+
+Character
+  - Core Rules 05.03 / 25.04 / Character: When allocating attacks, each CHARACTER model forms its own group, and no CHARACTER group can be earlier in the allocation order than a non-CHARACTER group (unless [PRECISION] applies). Your Warlord must be a CHARACTER model. Unless otherwise stated, only CHARACTER units can be given enhancements; if such a unit contains more than one model, select one CHARACTER model in it to have that enhancement.
+
+Epic Hero
+  - Core Rules 25.03 / 25.04 / Epic Hero: Every EPIC HERO has a unit limit of 1, regardless of the battle size. EPIC HERO models cannot be given enhancements.
+
+Pistol
+  - Core Rules 24.07 / 24.27 / 10.06 / [CLOSE-QUARTERS] / [PISTOL]: Units containing one or more models with a [CLOSE-QUARTERS] weapon can shoot using close-quarters shooting: if the unit is engaged and did not make an advance move this turn, non-MONSTER/VEHICLE models can only select [CLOSE-QUARTERS] weapons and can only target enemy units engaged with their unit. When using another shooting type, each model (excluding MONSTER/VEHICLE models) can only select one or more of its [CLOSE-QUARTERS] weapons, or one or more of its other ranged weapons. [PISTOL] and [CLOSE-QUARTERS] are identical for all rules purposes; [PISTOL] will be superseded by [CLOSE-QUARTERS] during this edition.
+
+Melta
+  - Core Rules 24.25 / [MELTA]: This ability always takes the form [MELTA X]. Each time a model makes an attack with a [MELTA] weapon, if the target unit was within half range of that weapon in the Select Targets step, until the attacking unit's attacks have been resolved, add X to that weapon's D characteristic.
+
+Rapid Fire
+  - Core Rules 24.30 / [RAPID FIRE]: This ability always takes the form [RAPID FIRE X]. Each time you gather attack dice for a [RAPID FIRE] weapon, add X additional attack dice if the target unit was within half range of that weapon in the Select Targets step.
+
+Twin-linked
+  - Core Rules 24.38 / [TWIN-LINKED]: Each time an attack is made with a [TWIN-LINKED] weapon, you can re-roll the wound roll.
+
+Grenades
+  - Core Rules 15.05 / Grenades: EXPLOSIVES/GRENADES units can use the Explosives core stratagem in your Shooting phase: select one EXPLOSIVES/GRENADES model in the unit and one unengaged enemy unit within 8" of and visible to it, then roll six D6; for each 4+, that enemy unit suffers 1 mortal wound.
+
+Anti
+  - Core Rules 24.03 / [ANTI]: This ability always takes the form [ANTI-X Y+]. Each time an attack is made with an [ANTI] weapon, if the target unit has the keyword denoted by X, an unmodified wound roll of Y+ is a critical wound.
+  - Core Rules 24.02 / Duplicated abilities: Multiple instances of the same core ability or weapon ability are not cumulative, regardless of any numbers or keywords included in them; the controlling player selects which instance applies. Weapon abilities followed by one or more keywords (e.g. [LETHAL HITS: VEHICLE]) only apply if the target unit has one or more of those keywords (24.01).
+
+Feel No Pain
+  - Core Rules 24.12 / Feel No Pain: This ability always takes the form Feel No Pain X+. Each time a model with this ability would lose a wound, roll one D6: on an X+, that wound is not lost.
+
+Infantry
+  - Core Rules 13.06 / 13.08 / 13.09 / Infantry and terrain: INFANTRY/BEASTS/SWARM models can move horizontally and vertically through dense terrain features. They get the benefit of cover while within a terrain area, and are hidden (only visible within their 15" detection range) while within a terrain area containing light or dense terrain features, if their unit did not make ranged attacks this turn or the previous turn.
+
+Support
+  - Core Rules 24.22 / 24.34 / 19 / 25.04 / Leader / Support: Before the battle, in the Muster Armies step, for each leader and support unit in your army, you can select one friendly bodyguard unit that unit can lead; it leads that bodyguard unit for the battle and forms an attached unit with it. Unless otherwise stated, each bodyguard unit can only have one leader unit and one support unit attached to it. Each support unit in your roster must be attached to a bodyguard unit. Attacks against an attached unit use the highest T characteristic of its bodyguard models. Abilities of a leader/support unit apply to the attached unit until the last model of that leader/support unit is destroyed, so leader/support units keep their own "while this model is leading a unit" abilities even after their bodyguard unit is destroyed.
+
+Heavy
+  - Core Rules 24.16 / [HEAVY]: In your Shooting phase, each time an attack is made with a [HEAVY] weapon, add 1 to the hit roll if all of the following apply to the attacking unit: that unit is unengaged; that unit was not set up on the battlefield this turn; no model in that unit has moved more than 3" this turn.
+
+Battleline
+  - Core Rules 25.03 / Battle size and unit limits: Incursion: 1000 points, 2 Detachment Points, enhancement limit 2, unit limit 2. Strike Force: 2000 points, 3 Detachment Points, enhancement limit 4, unit limit 3. The unit limit for BATTLELINE and DEDICATED TRANSPORT units is double the relevant amount, and every EPIC HERO has a unit limit of 1. In an Incursion battle, you can select a 3DP detachment as your only detachment.
+
+Lethal Hits
+  - Core Rules 24.23 / [LETHAL HITS]: Each time an attack made with a [LETHAL HITS] weapon results in a critical hit, you can choose for that attack to automatically wound the target. Designer's Note: Choosing to automatically wound the target means that no wound roll is made for that attack. You may decide against this, as it means that attack cannot result in a critical wound and so cannot trigger other abilities such as [DEVASTATING WOUNDS].
+
+Firing Deck
+  - Core Rules 24.14 / Firing Deck: This ability always takes the form Firing Deck X. In your Shooting phase, each time this TRANSPORT is selected to shoot, if one or more units are embarked within it: select up to X models embarked within it (excluding models whose units have already been selected to shoot this phase); for each selected model, select one of its ranged weapons (excluding [ONE SHOT] weapons); until this TRANSPORT has resolved all of its attacks, it has all of those selected weapons in addition to its other weapons; until the end of the turn, units embarked within this TRANSPORT are not eligible to shoot.
+
+Transport
+  - Core Rules 18.01 - 18.05 / Transports: TRANSPORT models have a transport capacity listed on their datasheet; more than one unit can be embarked within the same TRANSPORT if it has sufficient capacity. In the Declare Battle Formations step, units can start embarked. A unit can embark after a normal, advance or fall-back move if every model is within 3" of the TRANSPORT and it was not set up this turn. In the Movement phase, embarked units can make a disembark move: Rapid (3", if the TRANSPORT made a normal or ingress move; cannot declare a charge), Tactical (3", if it remained stationary or has not moved; then make a normal or advance move) or Combat (6", hazard roll per model; battle-shocked and cannot declare a charge). If a TRANSPORT is destroyed, each embarked unit makes an emergency disembark move (6", hazard roll per model; battle-shocked and cannot declare a charge).
+
+Dedicated Transport
+  - Core Rules 18.01 / Dedicated Transport: A friendly unit must be embarked within each friendly DEDICATED TRANSPORT model. At the end of the Declare Battle Formations step, each friendly DEDICATED TRANSPORT model without an embarked unit is destroyed, but it does not trigger rules that are triggered when a model is destroyed. The unit limit for DEDICATED TRANSPORT units is double the normal amount (25.03).
+  - Core Rules 18.01 - 18.05 / Transports: TRANSPORT models have a transport capacity listed on their datasheet; more than one unit can be embarked within the same TRANSPORT if it has sufficient capacity. In the Declare Battle Formations step, units can start embarked. A unit can embark after a normal, advance or fall-back move if every model is within 3" of the TRANSPORT and it was not set up this turn. In the Movement phase, embarked units can make a disembark move: Rapid (3", if the TRANSPORT made a normal or ingress move; cannot declare a charge), Tactical (3", if it remained stationary or has not moved; then make a normal or advance move) or Combat (6", hazard roll per model; battle-shocked and cannot declare a charge). If a TRANSPORT is destroyed, each embarked unit makes an emergency disembark move (6", hazard roll per model; battle-shocked and cannot declare a charge).
+
+Smoke
+  - Core Rules 15.10 / Smoke: SMOKE units can use the Smokescreen core stratagem at the start of your opponent's Shooting phase: until the end of the phase, each time an attack targets your SMOKE unit, or a unit that is not fully visible to the attacking model because of models in your SMOKE unit, the target has the benefit of cover against that attack.
+
+Frame
+  - Core Rules 17.02 / Frame: Some models do not have a base; many of these are MONSTER/VEHICLE models. Such models have the FRAME keyword, as do some other large models. Whenever a rule refers to a model's position in relation to anything else on the battlefield (e.g. when measuring distances), if that model has the FRAME keyword, unless otherwise stated, measure to and from the closest point on that model (so not necessarily from its base, if it has one). When rotating a FRAME model without a base, turn it around its central axis, keeping it upright.
+
+Indirect Fire
+  - Core Rules 24.19 / 10.07 / [INDIRECT FIRE]: Units containing one or more models with an [INDIRECT FIRE] weapon can shoot using indirect shooting (if unengaged and the unit did not make an advance move this turn). [INDIRECT FIRE] weapons can then target units that are not visible to the attacking model. Each time an [INDIRECT FIRE] weapon makes an attack: the target has the benefit of cover against that attack; you cannot re-roll hit rolls; an unmodified hit roll of 1-5 fails, unless your unit remained stationary this turn and the target is visible to one or more friendly units, in which case an unmodified hit roll of 1-3 fails instead.
+
+Damaged
+  - Core Rules 24.39 / Damaged: This ability always takes the form Damaged X. While a model's remaining wounds are equal to or less than X, that model is damaged: while damaged, that model's attacks have -1 to hit rolls.
+
+Assault
+  - Core Rules 24.04 / 10.05 / [ASSAULT]: Units containing one or more models with an [ASSAULT] weapon can shoot using assault shooting: if the unit is unengaged and made an advance move this turn, it can shoot, but you can only select [ASSAULT] weapons to make attacks with. Until the end of the phase, the unit is then not eligible to start an action.
+
+Ignores Cover
+  - Core Rules 24.18 / [IGNORES COVER]: Each time an attack is made with an [IGNORES COVER] weapon, the target cannot have the benefit of cover against that attack, including from rules that give a model or unit the benefit of cover (e.g. Stealth).
+  - Core Rules 13.08 / Benefit of cover: Each time a ranged attack targets a unit, if every model in that unit has the INFANTRY/BEASTS/SWARM keyword and is within a terrain area, or is not fully visible to the attacking model due to intervening terrain features and/or obscuring terrain areas, that unit has the benefit of cover against that attack. Each time a ranged attack targets a unit that has the benefit of cover against it, worsen the BS characteristic of that attack by 1.
+
+Torrent
+  - Core Rules 24.37 / [TORRENT]: Each time an attack is made with a [TORRENT] weapon, that attack automatically hits the target. [TORRENT] weapons cannot have [INDIRECT FIRE] or [PRECISION].
+
+=== ARMEEWERKSTATT-DATEN (für den Import, bitte nicht verändern) ===
+{"version":3,"factionId":"adepta-sororitas","name":"Stählerne Bastion der Martyrin","battleSize":"strike-force","budget":2000,"detachments":["champions-of-faith","sanctified-orators"],"forceDisposition":"Disruption","warlordId":"entry-1","entries":[{"id":"entry-1","unitId":"morvenn-vahl","models":1,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]},"enhancementId":null,"attachedTo":"entry-2","keywords":[]},{"id":"entry-2","unitId":"paragon-warsuits","models":3,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0],[2],[1],[0]]}],[{"mode":"regular","picks":[[0],[2],[1],[0]]},{"mode":"regular","picks":[[0],[2],[1],[0]]}]],"unit":[]},"enhancementId":null,"attachedTo":null,"keywords":[]},{"id":"entry-3","unitId":"paragon-warsuits","models":3,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0],[2],[1],[0]]}],[{"mode":"regular","picks":[[0],[2],[1],[0]]},{"mode":"regular","picks":[[0],[2],[1],[0]]}]],"unit":[]},"enhancementId":null,"attachedTo":null,"keywords":[]},{"id":"entry-4","unitId":"repentia-squad","models":5,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]},"enhancementId":null,"attachedTo":null,"keywords":[]},{"id":"entry-5","unitId":"canoness","models":1,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[6]]}]],"unit":[]},"enhancementId":"triptych-of-judgement-champions-of-faith-adepta-sororitas","attachedTo":"entry-9","keywords":[]},{"id":"entry-6","unitId":"palatine","models":1,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]},"enhancementId":"hagiomnifex-upgrade-sanctified-orators-adepta-sororitas","attachedTo":"entry-10","keywords":[]},{"id":"entry-7","unitId":"dialogus","models":1,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]},"enhancementId":null,"attachedTo":"entry-9","keywords":[]},{"id":"entry-8","unitId":"imagifier","models":1,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]},"enhancementId":null,"attachedTo":"entry-11","keywords":[]},{"id":"entry-9","unitId":"battle-sisters-squad","models":10,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[4],[0]]},{"mode":"regular","picks":[[7],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]}]],"unit":[]},"enhancementId":null,"attachedTo":null,"keywords":[]},{"id":"entry-10","unitId":"battle-sisters-squad","models":10,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[4],[0]]},{"mode":"regular","picks":[[7],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]}]],"unit":[]},"enhancementId":null,"attachedTo":null,"keywords":[]},{"id":"entry-11","unitId":"celestian-sacresants","models":5,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0]]}],[{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]}]],"unit":[]},"enhancementId":null,"attachedTo":null,"keywords":[]},{"id":"entry-12","unitId":"retributor-squad","models":5,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[2]]},{"mode":"regular","picks":[[0],[2]]},{"mode":"regular","picks":[[0],[2]]},{"mode":"regular","picks":[[0],[2]]}]],"unit":[]},"enhancementId":null,"attachedTo":null,"keywords":[]},{"id":"entry-13","unitId":"sororitas-rhino","models":1,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]},"enhancementId":null,"attachedTo":null,"keywords":[]},{"id":"entry-14","unitId":"exorcist","models":1,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[1]]}]],"unit":[]},"enhancementId":null,"attachedTo":null,"keywords":[]},{"id":"entry-15","unitId":"castigator","models":1,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0],[0]]}]],"unit":[]},"enhancementId":null,"attachedTo":null,"keywords":[]},{"id":"entry-16","unitId":"penitent-engines","models":2,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]}]],"unit":[]},"enhancementId":null,"attachedTo":null,"keywords":[]},{"id":"entry-17","unitId":"mortifiers","models":2,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1],[1]]},{"mode":"regular","picks":[[0],[1],[1]]}]],"unit":[]},"enhancementId":null,"attachedTo":null,"keywords":[]}]}

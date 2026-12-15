@@ -1,0 +1,750 @@
+Gladius-Kampfgruppe Aquila
+Adeptus Astartes · Einsatzverband · 1990 / 2000 Pkt.
+Detachments: Gladius Task Force (3 DP)
+Force Disposition: Take and Hold
+Detachment-Punkte: 3 / 3 · Verbesserungen: 4 / 4
+Kriegsherr: Eintrag #1 · Captain
+Listenprüfung: 0 Fehler, 0 Hinweise
+Quellen: @alpaca-software/40kdc-data v1.5.3 (Stand 2026-10-14). Powered by 40kdc-data (https://40kdc.alpacasoft.dev). Regeltexte auf Englisch; als „generierte Beschreibung“ markierte Texte sind automatisch erzeugt und kein offizieller Wortlaut.
+
+==================================================
+EINHEITEN
+==================================================
+
+Für alle Einheiten: Fraktionsregel Combat Doctrines, Stratagem Armour of Contempt (1 CP), Stratagem ADAPTIVE STRATEGY (1 CP), Stratagem A Worthy Death (1 CP), Stratagem Responsive Tactics (1 CP), Stratagem Storm of devastation (1 CP), Stratagem Might of angels (1 CP)
+
+[1] Eintrag #1 · Captain · 1 Modell · 110 Pkt.
+  KRIEGSHERR · Verbesserung: Adept of the Codex (20 Pkt.) · Leader von Eintrag #6 · Intercessor Squad
+  Ausrüstung:
+    1× Captain: Heavy Bolt Pistol, Master-crafted bolter, Master-crafted power weapon
+  Profil:
+    Modell   M   T  SV  W  LD  OC  INV
+    Captain  6"  5  3+  5  6+  1   4+
+  Fernkampfwaffen:
+    Waffe                  Anz.  Range  A  BS  S  AP  D  Abilities
+    Heavy Bolt Pistol      1     18"    1  2+  5  -1  1  Close-quarters
+    Master-crafted bolter  1     24"    2  2+  5  -1  2  Assault, Rapid Fire 1
+  Nahkampfwaffen:
+    Waffe                        Anz.  Range  A  WS  S  AP  D  Abilities
+    Master-crafted power weapon  1     Melee  6  2+  6  -2  2  -
+  Fähigkeiten:
+    - Finest Hour [generierte Beschreibung]: When this unit is selected to fight, you can use this ability, during the Fight phase, until the end of the phase:
+        - Improve the Attacks characteristic of melee weapons equipped by this model by 3.
+        - Melee weapons equipped by this model gain [DEVASTATING WOUNDS].
+    - Strategic Acumen [generierte Beschreibung]: You can use this ability: During your Command phase, until the start of your next Command phase, select one option of Combat Doctrines for this unit, in place of any already active.
+    - Verbesserung Adept of the Codex [generierte Beschreibung]: This unit gains Tactical Doctrine (Combat Doctrines).
+      Applies to: CAPTAIN units.
+  Sonderregeln: Leader, Combat Doctrines, Transhuman Strategist
+  Keywords: Infantry, Character, Explosives, Imperium, Tacticus, Captain, Adeptus Astartes
+  Passende Regeln: Fraktionsregel Transhuman Strategist, Core-Stratagem Epic Challenge (1 CP), Core-Stratagem Explosives (1 CP)
+
+[2] Eintrag #2 · Lieutenant · 1 Modell · 65 Pkt.
+  Verbesserung: Artificer Armour (15 Pkt.) · Support von Eintrag #7 · Intercessor Squad
+  Ausrüstung:
+    1× Lieutenant: Bolt Pistol, Ceramite Fists, Master-crafted bolter
+  Profil:
+    Modell      M   T  SV  W  LD  OC  INV
+    Lieutenant  6"  5  3+  4  6+  1   -
+  Fernkampfwaffen:
+    Waffe                  Anz.  Range  A  BS  S  AP  D  Abilities
+    Bolt Pistol            1     12"    1  2+  5  -1  1  Close-quarters
+    Master-crafted bolter  1     24"    2  2+  5  -1  2  -
+  Nahkampfwaffen:
+    Waffe           Anz.  Range  A  WS  S  AP  D  Abilities
+    Ceramite Fists  1     Melee  5  2+  5  0   1  -
+  Fähigkeiten:
+    - Tactical Precision [generierte Beschreibung]: Against a unit that is not a MONSTER or VEHICLE, this unit's weapons gain [LETHAL HITS].
+    - Demi-company Commander (Once per turn, per unit) [generierte Beschreibung]: Each time a friendly CAPTAIN unit uses Strategic Acumen, you can use this ability, until the start of your next Command phase, the Combat Doctrines option the triggering use selected is active for that unit (and no other option is).
+    - Verbesserung Artificer Armour [generierte Beschreibung, vorläufig (10. Edition)]: Set this model's Save characteristic to 2+.
+      This model has Feel No Pain 5+.
+      Applies to: ADEPTUS ASTARTES units.
+  Sonderregeln: Support, Combat Doctrines
+  Keywords: Infantry, Character, Imperium, Tacticus, Lieutenant, Explosives, Adeptus Astartes
+  Passende Regeln: Core-Stratagem Epic Challenge (1 CP), Core-Stratagem Explosives (1 CP)
+
+[3] Eintrag #3 · Chaplain · 1 Modell · 80 Pkt.
+  Verbesserung: Laurels of Triumph (20 Pkt.) · Leader von Eintrag #8 · Assault Intercessor Squad
+  Ausrüstung:
+    1× Chaplain: Absolvor Bolt Pistol, Crozius Arcanum
+  Profil:
+    Modell    M   T  SV  W  LD  OC  INV
+    Chaplain  6"  5  3+  4  5+  1   4+
+  Fernkampfwaffen:
+    Waffe                 Anz.  Range  A  BS  S  AP  D  Abilities
+    Absolvor Bolt Pistol  1     18"    1  3+  5  -2  2  Close-quarters
+  Nahkampfwaffen:
+    Waffe            Anz.  Range  A  WS  S  AP  D  Abilities
+    Crozius Arcanum  1     Melee  5  2+  6  -1  2  Cleave 1
+  Fähigkeiten:
+    - Spiritual Leader [generierte Beschreibung]: At the start of each phase, you can use this ability, select one friendly ADEPTUS ASTARTES unit that is Battle-shocked and within 6" of this model. That unit is no longer Battle-shocked.
+    - Litany of Hate [generierte Beschreibung]: Melee weapons equipped by models in this unit gain [LANCE].
+    - Verbesserung Laurels of Triumph [generierte Beschreibung]: Choose one of the following:
+        - Add 1 to the Strength characteristic of melee weapons equipped by this model; improve the Armour Penetration characteristic of melee weapons equipped by this model by 1.
+        - While the Assault Doctrine option of Combat Doctrines is active, add 2 to the Strength characteristic of melee weapons equipped by this model; improve the Armour Penetration characteristic of melee weapons equipped by this model by 2.
+  Sonderregeln: Leader, Combat Doctrines
+  Keywords: Infantry, Character, Explosives, Imperium, Tacticus, Chaplain, Adeptus Astartes
+  Passende Regeln: Core-Stratagem Epic Challenge (1 CP), Core-Stratagem Explosives (1 CP)
+
+[4] Eintrag #4 · Librarian · 1 Modell · 75 Pkt.
+  Leader von Eintrag #9 · Hellblaster Squad
+  Ausrüstung:
+    1× Librarian: Bolt Pistol, Force weapon, Smite
+  Profil:
+    Modell     M   T  SV  W  LD  OC  INV
+    Librarian  6"  5  3+  4  6+  1   -
+  Fernkampfwaffen:
+    Waffe                              Anz.  Range  A     BS  S  AP  D  Abilities
+    Bolt Pistol                        1     12"    1     3+  5  -1  1  Close-quarters
+    Smite - Smite - Focused Witchfire  1     24"    D3+3  3+  6  -2  2  Devastating Wounds, Hazardous, Psychic
+    Smite - Smite - Witchfire          1     24"    D6    3+  6  -1  2  Psychic
+  Nahkampfwaffen:
+    Waffe         Anz.  Range  A  WS  S  AP  D  Abilities
+    Force weapon  1     Melee  4  3+  6  -2  2  Psychic
+  Fähigkeiten:
+    - Psychic Hood [generierte Beschreibung]: This unit has Feel No Pain 4+ against Psychic Attacks.
+    - Librarian (psyker level 1) [generierte Beschreibung]: Set this model's Psyker Level characteristic to 1.
+      When this unit is selected to make an Advance move, you can use this ability, by paying this cost (spend 1 Psychic Level), while this unit is not Battle-shocked, roll D6; then roll one D6: on 1, this unit is Battle-shocked; on 2-6, nothing happens; this unit's Advance rolls count as 6.
+      You can:
+        - Until the start of your next turn, by paying this cost (spend 1 Psychic Level), during your Movement phase, while this unit is not Battle-shocked, roll D6; then roll one D6: on 1, this unit is Battle-shocked; on 2-6, nothing happens; this unit has a 4+ invulnerable save.
+  Sonderregeln: Leader, Combat Doctrines, Librarius
+  Keywords: Infantry, Character, Explosives, Imperium, Psyker, Tacticus, Librarian, Adeptus Astartes
+  Passende Regeln: Fraktionsregel Librarius, Core-Stratagem Epic Challenge (1 CP), Core-Stratagem Explosives (1 CP)
+
+[5] Eintrag #5 · Ancient · 1 Modell · 65 Pkt.
+  Verbesserung: Standard of the Emperor Ascendant (25 Pkt.) · Support von Eintrag #9 · Hellblaster Squad
+  Ausrüstung:
+    1× Ancient: Bolt Pistol, Ceramite Fists, Bolt Rifle
+  Profil:
+    Modell   M   T  SV  W  LD  OC  INV
+    Ancient  6"  5  3+  4  6+  2   -
+  Fernkampfwaffen:
+    Waffe                                   Anz.  Range  A  BS  S  AP  D  Abilities
+    Bolt Pistol                             1     12"    1  3+  5  -1  1  Close-quarters
+    Bolt Rifle - Bolt Rifle - Focused Fire  1     24"    1  3+  6  -1  2  Heavy, Rapid Fire 1
+    Bolt Rifle - Bolt Rifle - Saturation    1     24"    2  3+  5  -1  1  Assault, Rapid Fire 1
+  Nahkampfwaffen:
+    Waffe           Anz.  Range  A  WS  S  AP  D  Abilities
+    Ceramite Fists  1     Melee  4  3+  5  0   1  -
+  Fähigkeiten:
+    - Honour of the Company [generierte Beschreibung]: Add 1 to this unit's Objective Control characteristic.
+    - Raise the Banner [generierte Beschreibung]: At the end of your Movement phase, while this unit is within range of an objective marker you control, objective markers this unit controls remain under your control until your opponent's Level of Control over them is greater than yours at the end of a phase.
+    - Verbesserung Standard of the Emperor Ascendant [generierte Beschreibung]: Add 1 to this model's Leadership characteristic.
+      Add 1 to this model's Objective Control characteristic.
+      This model has Feel No Pain 5+.
+      When this unit is selected to fight, you can use this ability, once per battle per army, until the end of the phase, use Ancient Exhortation: add 1 to the Attacks characteristic of melee weapons equipped by models in this unit.
+  Sonderregeln: Support, Combat Doctrines
+  Keywords: Infantry, Character, Explosives, Imperium, Tacticus, Ancient, Adeptus Astartes
+  Passende Regeln: Core-Stratagem Epic Challenge (1 CP), Core-Stratagem Explosives (1 CP)
+
+[6] Eintrag #6 · Intercessor Squad · 10 Modelle · 170 Pkt.
+  Angeschlossen: Eintrag #1 · Captain
+  Ausrüstung:
+    1× Intercessor Sergeant: Bolt Pistol, Bolt Rifle, Knives and Fists
+    9× Intercessor: Bolt Pistol, Knives and Fists, Bolt Rifle
+  Profil:
+    Modell       M   T  SV  W  LD  OC  INV
+    Intercessor  6"  5  3+  2  6+  2   -
+  Fernkampfwaffen:
+    Waffe                      Anz.  Range  A  BS  S  AP  D  Abilities
+    Bolt Pistol                10    12"    1  3+  5  -1  1  Close-quarters
+    Bolt Rifle - Focused Fire  10    24"    1  3+  6  -1  2  Heavy, Rapid Fire 1
+    Bolt Rifle - Saturation    10    24"    2  3+  5  -1  1  Assault, Rapid Fire 1
+  Nahkampfwaffen:
+    Waffe             Anz.  Range  A  WS  S  AP  D  Abilities
+    Knives and Fists  10    Melee  3  3+  5  0   1  -
+  Fähigkeiten:
+    - Bolter Discipline [generierte Beschreibung]: During your Shooting phase, while this unit is within range of an objective marker or while the target is within range of an objective marker, add 1 to this unit's Hit rolls with ranged weapons.
+    - Tactical Mainstay [generierte Beschreibung]: This unit is eligible to start an Action even if it is within Engagement Range of enemy units or it is Battle-shocked.
+      Each time this unit uses action, this unit is eligible to shoot even if it is performing an Action.
+  Sonderregeln: Combat Doctrines
+  Keywords: Infantry, Battleline, Explosives, Imperium, Tacticus, Intercessor Squad, Adeptus Astartes
+  Passende Regeln: Core-Stratagem Explosives (1 CP)
+
+[7] Eintrag #7 · Intercessor Squad · 5 Modelle · 85 Pkt.
+  Angeschlossen: Eintrag #2 · Lieutenant
+  Ausrüstung:
+    1× Intercessor Sergeant: Bolt Pistol, Bolt Rifle, Knives and Fists
+    4× Intercessor: Bolt Pistol, Knives and Fists, Bolt Rifle
+  Profil:
+    Modell       M   T  SV  W  LD  OC  INV
+    Intercessor  6"  5  3+  2  6+  2   -
+  Fernkampfwaffen:
+    Waffe                      Anz.  Range  A  BS  S  AP  D  Abilities
+    Bolt Pistol                5     12"    1  3+  5  -1  1  Close-quarters
+    Bolt Rifle - Focused Fire  5     24"    1  3+  6  -1  2  Heavy, Rapid Fire 1
+    Bolt Rifle - Saturation    5     24"    2  3+  5  -1  1  Assault, Rapid Fire 1
+  Nahkampfwaffen:
+    Waffe             Anz.  Range  A  WS  S  AP  D  Abilities
+    Knives and Fists  5     Melee  3  3+  5  0   1  -
+  Fähigkeiten:
+    - Bolter Discipline [generierte Beschreibung]: During your Shooting phase, while this unit is within range of an objective marker or while the target is within range of an objective marker, add 1 to this unit's Hit rolls with ranged weapons.
+    - Tactical Mainstay [generierte Beschreibung]: This unit is eligible to start an Action even if it is within Engagement Range of enemy units or it is Battle-shocked.
+      Each time this unit uses action, this unit is eligible to shoot even if it is performing an Action.
+  Sonderregeln: Combat Doctrines
+  Keywords: Infantry, Battleline, Explosives, Imperium, Tacticus, Intercessor Squad, Adeptus Astartes
+  Passende Regeln: Core-Stratagem Explosives (1 CP)
+
+[8] Eintrag #8 · Assault Intercessor Squad · 10 Modelle · 170 Pkt.
+  Angeschlossen: Eintrag #3 · Chaplain
+  Ausrüstung:
+    1× Assault Intercessor Sergeant: Chainsword, Heavy Bolt Pistol
+    9× Assault Intercessor: Chainsword, Heavy Bolt Pistol
+  Profil:
+    Modell               M   T  SV  W  LD  OC  INV
+    Assault Intercessor  6"  5  3+  2  6+  2   -
+  Fernkampfwaffen:
+    Waffe              Anz.  Range  A  BS  S  AP  D  Abilities
+    Heavy Bolt Pistol  10    18"    1  3+  5  -1  1  Close-quarters
+  Nahkampfwaffen:
+    Waffe       Anz.  Range  A  WS  S  AP  D  Abilities
+    Chainsword  10    Melee  4  3+  5  -1  1  -
+  Fähigkeiten:
+    - Targeted Intercession [generierte Beschreibung]: If this unit charged this turn:
+        - Improve the Strength characteristic of melee weapons equipped by models in this unit by 1.
+        - Improve the Armour Penetration characteristic of melee weapons equipped by models in this unit by 1.
+  Sonderregeln: Combat Doctrines
+  Keywords: Infantry, Battleline, Explosives, Imperium, Tacticus, Assault Intercessor Squad, Adeptus Astartes
+  Passende Regeln: Core-Stratagem Explosives (1 CP)
+
+[9] Eintrag #9 · Hellblaster Squad · 5 Modelle · 115 Pkt.
+  Angeschlossen: Eintrag #4 · Librarian, Eintrag #5 · Ancient
+  Ausrüstung:
+    1× Hellblaster Sergeant: Bolt Pistol, Ceramite Fists, Plasma Incinerator
+    4× Hellblaster: Bolt Pistol, Ceramite Fists, Plasma Incinerator
+  Profil:
+    Modell             M   T  SV  W  LD  OC  INV
+    Hellblaster Squad  6"  5  3+  2  6+  1   -
+  Fernkampfwaffen:
+    Waffe                                                  Anz.  Range  A  BS  S  AP  D  Abilities
+    Bolt Pistol                                            5     12"    1  3+  5  -1  1  Close-quarters
+    Plasma Incinerator - Plasma Incinerator - Standard     5     24"    2  3+  7  -2  2  Assault, Rapid Fire 1
+    Plasma Incinerator - Plasma Incinerator - Supercharge  5     24"    2  3+  8  -3  2  Assault, Hazardous, Rapid Fire 1
+  Nahkampfwaffen:
+    Waffe           Anz.  Range  A  WS  S  AP  D  Abilities
+    Ceramite Fists  5     Melee  3  3+  5  0   1  -
+  Fähigkeiten:
+    - Rites of Thermal Appeasement [generierte Beschreibung]: Add 1 to this unit's Hazard rolls with Plasma Incinerator weapons.
+      Add 1 to this unit's Hazard rolls with Plasma pistol weapons.
+  Sonderregeln: Combat Doctrines
+  Keywords: Infantry, Explosives, Imperium, Tacticus, Hellblaster Squad, Adeptus Astartes
+  Passende Regeln: Core-Stratagem Explosives (1 CP)
+
+[10] Eintrag #10 · Redemptor Dreadnought · 1 Modell · 170 Pkt.
+  Ausrüstung:
+    1× Redemptor Dreadnought: Fragstorm Grenade Launchers, Heavy Flamer, Heavy onslaught gatling cannon, Redemptor fist
+  Profil:
+    Modell                 M   T   SV  W   LD  OC  INV
+    Redemptor Dreadnought  8"  10  2+  12  6+  4   4+
+  Fernkampfwaffen:
+    Waffe                           Anz.  Range  A   BS   S  AP  D  Abilities
+    Heavy Flamer                    1     12"    3   N/A  5  -1  1  Blast 2, Torrent
+    Heavy onslaught gatling cannon  1     24"    12  3+   6  -1  1  Devastating Wounds (not vs Monster / Vehicle), Sustained Hits 2 (not vs Monster / Vehicle)
+    Fragstorm Grenade Launchers     1     18"    6   3+   4  -1  1  Blast 2
+  Nahkampfwaffen:
+    Waffe           Anz.  Range  A  WS  S   AP  D     Abilities
+    Redemptor fist  1     Melee  5  3+  12  -3  D3+3  -
+  Fähigkeiten:
+    - Duty Eternal [generierte Beschreibung]: When the attack's S is more than the target's T, subtract 1 from the attacking unit's Wound rolls.
+  Sonderregeln: Deadly Demise D3, Damaged: 1-4 Wounds Remaining, Combat Doctrines
+  Keywords: Vehicle, Dreadnought, Imperium, Walker, Redemptor Dreadnought, Adeptus Astartes
+  Passende Regeln: Core-Stratagem Crushing Impact (1 CP)
+
+[11] Eintrag #11 · Ballistus Dreadnought · 1 Modell · 150 Pkt.
+  Ausrüstung:
+    1× Ballistus Dreadnought: Armoured feet, Ballistus lascannon, Ballistus missile launcher, Storm Bolters
+  Profil:
+    Modell                 M   T   SV  W   LD  OC  INV
+    Ballistus Dreadnought  8"  10  2+  12  6+  4   4+
+  Fernkampfwaffen:
+    Waffe                              Anz.  Range  A     BS  S   AP  D     Abilities
+    Ballistus lascannon                1     48"    2     3+  12  -3  D3+3  -
+    Ballistus missile launcher - Frag  1     48"    D6+6  3+  5   -1  1     Blast 2
+    Ballistus missile launcher - Krak  1     48"    2     3+  10  -2  D3+3  -
+    Storm Bolters                      1     24"    4     3+  5   -1  1     Rapid Fire 4
+  Nahkampfwaffen:
+    Waffe          Anz.  Range  A  WS  S  AP  D  Abilities
+    Armoured feet  1     Melee  5  3+  7  0   1  -
+  Fähigkeiten:
+    - Ballistus Strike [generierte Beschreibung]: While the target is within 24" of this unit, ranged weapons equipped by models in this unit gain [SUSTAINED HITS 1].
+  Sonderregeln: Deadly Demise D3, Damaged: 1-4 Wounds Remaining, Combat Doctrines
+  Keywords: Vehicle, Dreadnought, Imperium, Walker, Ballistus Dreadnought, Adeptus Astartes
+  Passende Regeln: Core-Stratagem Crushing Impact (1 CP)
+
+[12] Eintrag #12 · Gladiator Lancer · 1 Modell · 160 Pkt.
+  Ausrüstung:
+    1× Gladiator Lancer: Armoured Hull, Defensive Array, Laser Destroyer
+  Profil:
+    Modell            M    T   SV  W   LD  OC  INV
+    Gladiator Lancer  10"  10  3+  12  6+  3   -
+  Fernkampfwaffen:
+    Waffe            Anz.  Range  A  BS  S   AP  D     Abilities
+    Defensive Array  1     24"    6  3+  5   -1  1     Rapid Fire 6
+    Laser Destroyer  1     72"    2  3+  14  -3  D6+3  Heavy
+  Nahkampfwaffen:
+    Waffe          Anz.  Range  A  WS  S  AP  D  Abilities
+    Armoured Hull  1     Melee  3  4+  6  0   1  -
+  Fähigkeiten:
+    - Aquilon Optics [generierte Beschreibung]: While making ranged attacks against an enemy unit with the MONSTER or VEHICLE keyword:
+        - You can re-roll one Hit roll.
+        - You can re-roll one Wound roll.
+        - You can re-roll one Damage roll.
+  Sonderregeln: Deadly Demise D3, Damaged: 1-4 Wounds Remaining, Combat Doctrines
+  Keywords: Vehicle, Frame, Imperium, Smoke, Gladiator Lancer, Adeptus Astartes
+  Passende Regeln: Core-Stratagem Crushing Impact (1 CP), Core-Stratagem Smokescreen (1 CP)
+
+[13] Eintrag #13 · Repulsor · 1 Modell · 190 Pkt.
+  Ausrüstung:
+    1× Repulsor: Armoured hull, Defensive Array, Hunter-slayer missile, Heavy onslaught gatling cannon, Twin Heavy Bolter
+  Profil:
+    Modell    M    T   SV  W   LD  OC  INV
+    Repulsor  10"  12  3+  16  6+  5   -
+  Fernkampfwaffen:
+    Waffe                           Anz.  Range  A   BS  S   AP  D     Abilities
+    Heavy onslaught gatling cannon  1     24"    12  3+  6   -1  1     Devastating Wounds (not vs Monster / Vehicle), Sustained Hits 2 (not vs Monster / Vehicle)
+    Hunter-slayer missile           1     48"    1   2+  14  -3  D3+3  Indirect Fire, One Shot
+    Twin Heavy Bolter               1     36"    3   3+  5   -1  2     Rapid Fire 2, Sustained Hits 1, Twin-linked
+    Defensive Array                 1     24"    18  3+  5   -1  1     -
+  Nahkampfwaffen:
+    Waffe          Anz.  Range  A  WS  S  AP  D  Abilities
+    Armoured hull  1     Melee  6  4+  8  0   1  -
+  Fähigkeiten:
+    - Combat Embarkation [generierte Beschreibung]: After an enemy unit selects targets for its charge but before it makes a Charge move, you can use this ability, during your opponent's Charge phase, until the end of the phase:
+        - Select one friendly ADEPTUS ASTARTES unit that is unengaged if the triggering unit has selected the selected unit as a target and the selected unit is able to embark within this unit and every model in the selected unit is within 3" of this unit:
+          - That unit is eligible to embark into this unit.
+          - The triggering unit can select new targets for that charge.
+  Sonderregeln: Deadly Demise D6, Damaged: 1-6 Wounds Remaining, Combat Doctrines
+  Keywords: Vehicle, Frame, Imperium, Smoke, Transport, Repulsor, Adeptus Astartes
+  Passende Regeln: Core-Stratagem Crushing Impact (1 CP), Core-Stratagem Smokescreen (1 CP)
+
+[14] Eintrag #14 · Sternguard Veteran Squad · 5 Modelle · 105 Pkt.
+  Ausrüstung:
+    1× Sternguard Veteran Sergeant: Artificer Firearm, Bolt pistol, Chainsword
+    4× Sternguard Veteran: Artificer Firearm, Bolt pistol, Ceramite Fists
+  Profil:
+    Modell              M   T  SV  W  LD  OC  INV
+    Sternguard Veteran  6"  5  3+  2  6+  1   -
+  Fernkampfwaffen:
+    Waffe                         Anz.  Range  A  BS  S  AP  D     Abilities
+    Artificer Firearm - Damnatus  5     12"    1  3+  9  -3  D3+2  Assault, Melta 2
+    Artificer Firearm - Infernus  5     24"    2  3+  5  -1  1     Assault, Rapid Fire 2
+    Artificer Firearm - Purgatus  5     24"    1  3+  7  -2  2     Assault, Rapid Fire 1
+    Bolt pistol                   5     12"    1  3+  5  -1  1     Close-quarters
+  Nahkampfwaffen:
+    Waffe           Anz.  Range  A  WS  S  AP  D  Abilities
+    Ceramite Fists  4     Melee  4  3+  5  0   1  -
+    Chainsword      1     Melee  6  3+  5  -1  1  -
+  Fähigkeiten:
+    - Veteran Marksmen [generierte Beschreibung]: You can re-roll Hit rolls of 1 with ranged weapons.
+  Sonderregeln: Combat Doctrines
+  Keywords: Infantry, Imperium, Tacticus, Sternguard Veteran Squad, Explosives, Adeptus Astartes
+  Passende Regeln: Core-Stratagem Explosives (1 CP)
+
+[15] Eintrag #15 · Infiltrator Squad · 5 Modelle · 85 Pkt.
+  Ausrüstung:
+    1× Infiltrator Sergeant: Bolt Pistol, Ceramite Fists, Marksman bolt carbine
+    4× Infiltrator: Bolt Pistol, Ceramite Fists, Marksman bolt carbine
+  Profil:
+    Modell       M   T  SV  W  LD  OC  INV
+    Infiltrator  8"  4  3+  2  6+  1   -
+  Fernkampfwaffen:
+    Waffe                  Anz.  Range  A  BS  S  AP  D  Abilities
+    Bolt Pistol            5     12"    1  3+  5  -1  1  Close-quarters
+    Marksman bolt carbine  5     24"    2  3+  5  -1  1  Precision, Rapid Fire 1
+  Nahkampfwaffen:
+    Waffe           Anz.  Range  A  WS  S  AP  D  Abilities
+    Ceramite Fists  5     Melee  3  3+  5  0   1  -
+  Fähigkeiten:
+    - Omni-scramblers [generierte Beschreibung]: During your Shooting phase, until the end of the phase, you can use this ability:
+        - Select one enemy unit within 18" of this unit visible to this model:
+          - That unit is detected.
+          - While the selected unit is detected, add 3" to that unit's detection range.
+  Sonderregeln: Infiltrators, Combat Doctrines
+  Keywords: Infantry, Smoke, Imperium, Phobos, Infiltrator Squad, Explosives, Adeptus Astartes
+  Passende Regeln: Core-Stratagem Explosives (1 CP), Core-Stratagem Smokescreen (1 CP)
+
+[16] Eintrag #16 · Inceptor Squad · 3 Modelle · 130 Pkt.
+  Ausrüstung:
+    1× Inceptor Sergeant: Assault Bolters, Ceramite Fists
+    2× Inceptor: Assault Bolters, Ceramite Fists
+  Profil:
+    Modell    M    T  SV  W  LD  OC  INV
+    Inceptor  10"  6  3+  3  6+  1   -
+  Fernkampfwaffen:
+    Waffe            Anz.  Range  A  BS  S  AP  D  Abilities
+    Assault Bolters  3     18"    3  3+  5  -1  2  Assault, Close-quarters, Sustained Hits 2, Twin-linked
+  Nahkampfwaffen:
+    Waffe           Anz.  Range  A  WS  S  AP  D  Abilities
+    Ceramite Fists  3     Melee  3  3+  5  0   1  -
+  Fähigkeiten:
+    - Meteoric Descent [generierte Beschreibung]: If this unit made an Ingress move this turn, add 1 to this unit's Hit rolls with ranged weapons.
+    - Parabolic Jetleap [generierte Beschreibung]: At the end of your opponent's Fight phase, you can use this ability, while this unit is unengaged, this unit can be placed into Strategic Reserves.
+  Sonderregeln: Deep Strike, Combat Doctrines
+  Keywords: Infantry, Fly, Gravis, Imperium, Jump Pack, Inceptor Squad, Adeptus Astartes
+
+[17] Eintrag #17 · Scout Squad · 5 Modelle · 65 Pkt.
+  Ausrüstung:
+    1× Scout Sergeant: Bolt Pistol, Boltgun, Combat knife
+    4× Scout: Bolt Pistol, Combat knife, Boltgun
+  Profil:
+    Modell  M   T  SV  W  LD  OC  INV
+    Scout   6"  4  4+  2  6+  1   -
+  Fernkampfwaffen:
+    Waffe        Anz.  Range  A  BS  S  AP  D  Abilities
+    Bolt Pistol  5     12"    1  3+  5  -1  1  Close-quarters
+    Boltgun      5     24"    1  3+  5  -1  1  Rapid Fire 1
+  Nahkampfwaffen:
+    Waffe         Anz.  Range  A  WS  S  AP  D  Abilities
+    Combat knife  5     Melee  3  3+  4  -1  1  -
+  Fähigkeiten:
+    - Flexible Asset [generierte Beschreibung]: When this unit is selected to make an Advance or Fall Back move, this unit is eligible to start an Action even if it Advanced this turn or it Fell Back this turn.
+  Sonderregeln: Infiltrators, Scouts 6", Combat Doctrines
+  Keywords: Infantry, Explosives, Imperium, Smoke, Scout Squad, Adeptus Astartes
+  Passende Regeln: Core-Stratagem Explosives (1 CP), Core-Stratagem Smokescreen (1 CP)
+
+==================================================
+DETACHMENTS
+==================================================
+
+Gladius Task Force · 3 DP · Priority Assets / Take and Hold
+  Regel: Codex Discipline [generierte Beschreibung, vorläufig (10. Edition)]: Until the end of the phase:
+      - You can re-roll Hit rolls of 1.
+      - While the target is designated as Auspex Scanned, you can re-roll Wound rolls of 1.
+  Stratagems:
+    - Armour of Contempt (1 CP) [generierte Beschreibung]: When an enemy unit targets a friendly ADEPTUS ASTARTES unit, until the attacking unit finishes resolving its attacks, worsen the Armour Penetration characteristic of the attacking unit's attacks by 1.
+    - ADAPTIVE STRATEGY (1 CP) [generierte Beschreibung]: Until the start of your next Command phase, select one option of Combat Doctrines for this unit, in place of any already active.
+    - A Worthy Death (1 CP) [generierte Beschreibung]: When an enemy unit targets a friendly ADEPTUS ASTARTES unit, until the end of the phase:
+        - When a friendly model is destroyed, unless this unit has fought this phase, roll one D6. On a 4+, leave that model on the battlefield; when its unit is selected to fight, it can fight. Remove it after this unit has fought or at the end of the phase, whichever comes first.
+    - Responsive Tactics (1 CP) [generierte Beschreibung]: Each time an enemy unit ends a move, while the triggering unit is within 8" of a friendly ADEPTUS ASTARTES unit with the INFANTRY or MOUNTED keyword that is unengaged, this unit can make a Normal move of up to D6".
+    - Storm of devastation (1 CP) [generierte Beschreibung]: When a friendly ADEPTUS ASTARTES unit is selected to shoot, until the end of the phase, ranged weapons equipped by models in that unit gain [IGNORES COVER].
+    - Might of angels (1 CP) [generierte Beschreibung]: When a friendly ADEPTUS ASTARTES unit is selected to fight, until the end of the phase, melee weapons equipped by models in that unit gain [LANCE].
+
+==================================================
+FRAKTIONSREGEL: Combat Doctrines
+==================================================
+
+[generierte Beschreibung] At the start of your Command phase, you can use this ability, until the start of your next Command phase:
+  - Select one (each can be chosen once per battle):
+    - Assault Doctrine: When this unit is selected to make an Advance move, this unit is eligible to declare a charge even if it Advanced this turn.
+    - Devastator Doctrine: Ranged weapons equipped by models in this unit gain [ASSAULT].
+    - Tactical Doctrine: When this unit is selected to make a Fall Back move, this unit is eligible to shoot even if it Fell Back this turn; this unit is eligible to declare a charge even if it Fell Back this turn.
+
+==================================================
+FRAKTIONSREGEL: Transhuman Strategist
+==================================================
+
+[generierte Beschreibung] At the start of the battle round, while this model has the Transhuman Strategist ability and this model is the Warlord, you gain 1 CP.
+
+==================================================
+FRAKTIONSREGEL: Librarius
+==================================================
+
+[generierte Beschreibung] At the start of the battle round, friendly ADEPTUS ASTARTES PSYKER units' psychic level becomes their Psyker Level characteristic.
+
+==================================================
+FRAKTIONSREGEL: Special Move Types
+==================================================
+
+[generierte Beschreibung] Shock Disembark Move (the Shock mode of a Disembark move):
+  - A unit can make this move only if this unit is embarked and the Transport this unit is embarked within is on the battlefield and this unit did not embark this phase.
+  - After it moves, until the end of the turn, this unit cannot declare a charge.
+Assault Disembark move (the Assault mode of a Disembark move):
+  - Each model is set up wholly within 3" of that Transport.
+  - A unit can make this move only if this unit is embarked and the Transport this unit is embarked within is on the battlefield and this unit did not embark this phase and not (the Transport this unit is embarked within advanced this phase or the Transport this unit is embarked within fell back this phase).
+
+==================================================
+SPICKZETTEL NACH PHASE
+==================================================
+
+--- Vor der Schlacht ---
+  - [Kernregel] Infiltrators – #15 Infiltrator Squad, #17 Scout Squad
+      During deployment, if every model in a unit has this ability, it can be set up anywhere on the battlefield that is more than 8" horizontally from your opponent's deployment zone and all enemy units.
+  - [Kernregel] Deep Strike – #16 Inceptor Squad
+      Each time this unit makes an ingress move, if every model in this unit has this ability, it can be set up anywhere on the battlefield that is more than 8" horizontally from all enemy units, even if that is within your opponent's deployment zone. Units arrive from strategic reserves from the second battle round onwards, unless otherwise stated. After an ingress move, unless otherwise stated, the unit is not eligible to make any other type of move until the start of the next Charge phase.
+  - [Kernregel] Scouts 6" – #17 Scout Squad
+      This ability always takes the form Scouts X". In the Resolve Pre-battle Abilities step, if every model in a unit has this ability, you can do one of the following: if that unit is in strategic reserves, set it up anywhere wholly within your deployment zone; if that unit is wholly within your deployment zone, it can make a scout move (up to X"; after moving, it must be more than 8" horizontally from all enemy units); if that unit is embarked within a DEDICATED TRANSPORT that is wholly within your deployment zone, and every model embarked within it has the Scouts ability, that DEDICATED TRANSPORT can make a scout move.
+
+--- Kommandophase ---
+  - [Detachment-Regel] Codex Discipline – Gladius Task Force
+      [generierte Beschreibung, vorläufig (10. Edition)] Until the end of the phase:
+        - You can re-roll Hit rolls of 1.
+        - While the target is designated as Auspex Scanned, you can re-roll Wound rolls of 1.
+  - [Stratagem 1 CP] ADAPTIVE STRATEGY – Gladius Task Force (Mein Zug)
+      Ziel (Adeptus Astartes): alle Einheiten
+      [generierte Beschreibung] Until the start of your next Command phase, select one option of Combat Doctrines for this unit, in place of any already active.
+  - [Stratagem 1 CP] Insane Bravery – Core-Stratagem (Mein Zug)
+      Core Stratagem. WHEN: Battle-shock step of your Command phase, just before you make a battle-shock roll for a friendly unit. TARGET: That unit. EFFECT: That battle-shock roll is automatically successful. RESTRICTIONS: You cannot use this stratagem more than once per battle.
+  - [Fähigkeit] Strategic Acumen – Captain (#1) (Mein Zug)
+      [generierte Beschreibung] You can use this ability: During your Command phase, until the start of your next Command phase, select one option of Combat Doctrines for this unit, in place of any already active.
+  - [Fähigkeit] Demi-company Commander (Once per turn, per unit) – Lieutenant (#2) (Mein Zug)
+      [generierte Beschreibung] Each time a friendly CAPTAIN unit uses Strategic Acumen, you can use this ability, until the start of your next Command phase, the Combat Doctrines option the triggering use selected is active for that unit (and no other option is).
+  - [Fähigkeit] Spiritual Leader – Chaplain (#3)
+      [generierte Beschreibung] At the start of each phase, you can use this ability, select one friendly ADEPTUS ASTARTES unit that is Battle-shocked and within 6" of this model. That unit is no longer Battle-shocked.
+
+--- Bewegungsphase ---
+  - [Stratagem 1 CP] Responsive Tactics – Gladius Task Force (Gegnerischer Zug)
+      Ziel (Adeptus Astartes): alle Einheiten
+      [generierte Beschreibung] Each time an enemy unit ends a move, while the triggering unit is within 8" of a friendly ADEPTUS ASTARTES unit with the INFANTRY or MOUNTED keyword that is unengaged, this unit can make a Normal move of up to D6".
+  - [Stratagem 1 CP] Rapid Ingress – Core-Stratagem (Gegnerischer Zug)
+      Core Stratagem. WHEN: End of your opponent's Movement phase. TARGET: One friendly unit that is in strategic reserves (excluding AIRCRAFT). EFFECT: Your unit makes an ingress move. RESTRICTIONS: You cannot use this stratagem during the first battle round.
+  - [Stratagem 1 CP] Fire Overwatch – Core-Stratagem (Gegnerischer Zug)
+      Core Stratagem. WHEN: End of your opponent's Movement phase. TARGET: One friendly unengaged unit (excluding TITANIC units). EFFECT: Your unit shoots using snap shooting: you can only target one visible enemy unit within 24" of your unit (and only if it is an eligible target); each attack only hits on an unmodified hit roll of 6 (irrespective of BS or any modifiers), and those hits are not critical hits; you cannot re-roll hit rolls. Afterwards, until the end of the phase, your unit is not eligible to start an action.
+  - [Fähigkeit] Spiritual Leader – Chaplain (#3)
+      [generierte Beschreibung] At the start of each phase, you can use this ability, select one friendly ADEPTUS ASTARTES unit that is Battle-shocked and within 6" of this model. That unit is no longer Battle-shocked.
+  - [Fähigkeit] Librarian (psyker level 1) – Librarian (#4) (Mein Zug)
+      [generierte Beschreibung] Set this model's Psyker Level characteristic to 1.
+      When this unit is selected to make an Advance move, you can use this ability, by paying this cost (spend 1 Psychic Level), while this unit is not Battle-shocked, roll D6; then roll one D6: on 1, this unit is Battle-shocked; on 2-6, nothing happens; this unit's Advance rolls count as 6.
+      You can:
+        - Until the start of your next turn, by paying this cost (spend 1 Psychic Level), during your Movement phase, while this unit is not Battle-shocked, roll D6; then roll one D6: on 1, this unit is Battle-shocked; on 2-6, nothing happens; this unit has a 4+ invulnerable save.
+  - [Fähigkeit] Raise the Banner – Ancient (#5) (Mein Zug)
+      [generierte Beschreibung] At the end of your Movement phase, while this unit is within range of an objective marker you control, objective markers this unit controls remain under your control until your opponent's Level of Control over them is greater than yours at the end of a phase.
+  - [Fähigkeit] Omni-scramblers – Infiltrator Squad (#15)
+      [generierte Beschreibung] During your Shooting phase, until the end of the phase, you can use this ability:
+        - Select one enemy unit within 18" of this unit visible to this model:
+          - That unit is detected.
+          - While the selected unit is detected, add 3" to that unit's detection range.
+  - [Fähigkeit] Meteoric Descent – Inceptor Squad (#16)
+      [generierte Beschreibung] If this unit made an Ingress move this turn, add 1 to this unit's Hit rolls with ranged weapons.
+
+--- Fernkampfphase ---
+  - [Stratagem 1 CP] Armour of Contempt – Gladius Task Force
+      Ziel (Adeptus Astartes): alle Einheiten
+      [generierte Beschreibung] When an enemy unit targets a friendly ADEPTUS ASTARTES unit, until the attacking unit finishes resolving its attacks, worsen the Armour Penetration characteristic of the attacking unit's attacks by 1.
+  - [Stratagem 1 CP] Storm of devastation – Gladius Task Force (Mein Zug)
+      Ziel (Adeptus Astartes): alle Einheiten
+      [generierte Beschreibung] When a friendly ADEPTUS ASTARTES unit is selected to shoot, until the end of the phase, ranged weapons equipped by models in that unit gain [IGNORES COVER].
+  - [Stratagem 1 CP] Explosives – Core-Stratagem (#1, #2, #3, #4, #5, #6, #7, #8, #9, #14, #15, #17) (Mein Zug)
+      Core Stratagem. WHEN: Your Shooting phase. TARGET: One friendly unengaged EXPLOSIVES/GRENADES unit that is eligible to shoot and did not make an advance move this turn. EFFECT: Select one EXPLOSIVES/GRENADES model in your unit, then select one unengaged enemy unit within 8" of and visible to that model, then roll six D6: for each 4+, that enemy unit suffers 1 mortal wound.
+  - [Stratagem 1 CP] Smokescreen – Core-Stratagem (#12, #13, #15, #17) (Gegnerischer Zug)
+      Core Stratagem. WHEN: Start of your opponent's Shooting phase. TARGET: One friendly SMOKE unit. EFFECT: Until the end of the phase, each time an attack targets either your SMOKE unit, or a unit that is not fully visible to the attacking model because of one or more models in your SMOKE unit, the target has the benefit of cover against that attack.
+  - [Fähigkeit] Tactical Precision – Lieutenant (#2)
+      [generierte Beschreibung] Against a unit that is not a MONSTER or VEHICLE, this unit's weapons gain [LETHAL HITS].
+  - [Fähigkeit] Spiritual Leader – Chaplain (#3)
+      [generierte Beschreibung] At the start of each phase, you can use this ability, select one friendly ADEPTUS ASTARTES unit that is Battle-shocked and within 6" of this model. That unit is no longer Battle-shocked.
+  - [Fähigkeit] Bolter Discipline – Intercessor Squad (#6, #7) (Mein Zug)
+      [generierte Beschreibung] During your Shooting phase, while this unit is within range of an objective marker or while the target is within range of an objective marker, add 1 to this unit's Hit rolls with ranged weapons.
+  - [Fähigkeit] Ballistus Strike – Ballistus Dreadnought (#11)
+      [generierte Beschreibung] While the target is within 24" of this unit, ranged weapons equipped by models in this unit gain [SUSTAINED HITS 1].
+  - [Fähigkeit] Aquilon Optics – Gladiator Lancer (#12)
+      [generierte Beschreibung] While making ranged attacks against an enemy unit with the MONSTER or VEHICLE keyword:
+        - You can re-roll one Hit roll.
+        - You can re-roll one Wound roll.
+        - You can re-roll one Damage roll.
+  - [Fähigkeit] Veteran Marksmen – Sternguard Veteran Squad (#14)
+      [generierte Beschreibung] You can re-roll Hit rolls of 1 with ranged weapons.
+
+--- Angriffsphase ---
+  - [Stratagem 1 CP] Crushing Impact – Core-Stratagem (#10, #11, #12, #13) (Mein Zug)
+      Core Stratagem. WHEN: Your Charge phase, just after a friendly MONSTER/VEHICLE unit ends a charge move. TARGET: That MONSTER/VEHICLE unit. EFFECT: Select one enemy unit engaged with your unit, then one model in your unit engaged with that enemy unit. Roll a number of D6 equal to the T characteristic of that model: for each 1, your unit suffers 1 mortal wound; for each 5+, that enemy unit suffers 1 mortal wound (to a maximum of 6 mortal wounds per unit).
+  - [Stratagem 1 CP] Heroic Intervention – Core-Stratagem (Gegnerischer Zug)
+      Core Stratagem. WHEN: End of your opponent's Charge phase. TARGET: One friendly unengaged unit within 12" of one or more enemy units. You can only select a VEHICLE unit if it is a CHARACTER/WALKER unit. EFFECT: Resolve a charge with your unit. Before making the charge roll, select one mode: Leap to Defend - when selecting charge targets, you can only select enemy units that made a charge move this phase and are within the maximum distance; or Into the Fray (+1CP) - if the charge roll is greater than 6 (after modifiers), change it to 6, and you can select any enemy units within 6" of your unit and within the maximum distance as charge targets.
+  - [Fähigkeit] Spiritual Leader – Chaplain (#3)
+      [generierte Beschreibung] At the start of each phase, you can use this ability, select one friendly ADEPTUS ASTARTES unit that is Battle-shocked and within 6" of this model. That unit is no longer Battle-shocked.
+  - [Fähigkeit] Combat Embarkation – Repulsor (#13) (Gegnerischer Zug)
+      [generierte Beschreibung] After an enemy unit selects targets for its charge but before it makes a Charge move, you can use this ability, during your opponent's Charge phase, until the end of the phase:
+        - Select one friendly ADEPTUS ASTARTES unit that is unengaged if the triggering unit has selected the selected unit as a target and the selected unit is able to embark within this unit and every model in the selected unit is within 3" of this unit:
+          - That unit is eligible to embark into this unit.
+          - The triggering unit can select new targets for that charge.
+  - [Fähigkeit] Meteoric Descent – Inceptor Squad (#16)
+      [generierte Beschreibung] If this unit made an Ingress move this turn, add 1 to this unit's Hit rolls with ranged weapons.
+
+--- Nahkampfphase ---
+  - [Stratagem 1 CP] Armour of Contempt – Gladius Task Force
+      Ziel (Adeptus Astartes): alle Einheiten
+      [generierte Beschreibung] When an enemy unit targets a friendly ADEPTUS ASTARTES unit, until the attacking unit finishes resolving its attacks, worsen the Armour Penetration characteristic of the attacking unit's attacks by 1.
+  - [Stratagem 1 CP] A Worthy Death – Gladius Task Force
+      Ziel (Adeptus Astartes): alle Einheiten
+      [generierte Beschreibung] When an enemy unit targets a friendly ADEPTUS ASTARTES unit, until the end of the phase:
+        - When a friendly model is destroyed, unless this unit has fought this phase, roll one D6. On a 4+, leave that model on the battlefield; when its unit is selected to fight, it can fight. Remove it after this unit has fought or at the end of the phase, whichever comes first.
+  - [Stratagem 1 CP] Might of angels – Gladius Task Force
+      Ziel (Adeptus Astartes): alle Einheiten
+      [generierte Beschreibung] When a friendly ADEPTUS ASTARTES unit is selected to fight, until the end of the phase, melee weapons equipped by models in that unit gain [LANCE].
+  - [Stratagem 1 CP] Epic Challenge – Core-Stratagem (#1, #2, #3, #4, #5)
+      Core Stratagem. WHEN: Fight phase, just after a friendly CHARACTER unit is selected to fight. TARGET: That CHARACTER unit. EFFECT: Select one CHARACTER model in your unit. Until the end of the phase, that model's melee weapons have the [PRECISION] ability.
+  - [Stratagem 2 CP] Counteroffensive – Core-Stratagem (Gegnerischer Zug)
+      Core Stratagem. WHEN: Fight step of your opponent's Fight phase, just after an enemy unit has resolved its attacks. TARGET: One friendly unit that is eligible to fight. EFFECT: Until the end of the phase, your unit has the Fights First ability and it must be the next unit you select to fight.
+  - [Verbesserung] Laurels of Triumph – Chaplain (#3)
+      [generierte Beschreibung] Choose one of the following:
+        - Add 1 to the Strength characteristic of melee weapons equipped by this model; improve the Armour Penetration characteristic of melee weapons equipped by this model by 1.
+        - While the Assault Doctrine option of Combat Doctrines is active, add 2 to the Strength characteristic of melee weapons equipped by this model; improve the Armour Penetration characteristic of melee weapons equipped by this model by 2.
+  - [Verbesserung] Standard of the Emperor Ascendant – Ancient (#5)
+      [generierte Beschreibung] Add 1 to this model's Leadership characteristic.
+      Add 1 to this model's Objective Control characteristic.
+      This model has Feel No Pain 5+.
+      When this unit is selected to fight, you can use this ability, once per battle per army, until the end of the phase, use Ancient Exhortation: add 1 to the Attacks characteristic of melee weapons equipped by models in this unit.
+  - [Fähigkeit] Finest Hour – Captain (#1)
+      [generierte Beschreibung] When this unit is selected to fight, you can use this ability, during the Fight phase, until the end of the phase:
+        - Improve the Attacks characteristic of melee weapons equipped by this model by 3.
+        - Melee weapons equipped by this model gain [DEVASTATING WOUNDS].
+  - [Fähigkeit] Spiritual Leader – Chaplain (#3)
+      [generierte Beschreibung] At the start of each phase, you can use this ability, select one friendly ADEPTUS ASTARTES unit that is Battle-shocked and within 6" of this model. That unit is no longer Battle-shocked.
+  - [Fähigkeit] Litany of Hate – Chaplain (#3)
+      [generierte Beschreibung] Melee weapons equipped by models in this unit gain [LANCE].
+  - [Fähigkeit] Targeted Intercession – Assault Intercessor Squad (#8)
+      [generierte Beschreibung] If this unit charged this turn:
+        - Improve the Strength characteristic of melee weapons equipped by models in this unit by 1.
+        - Improve the Armour Penetration characteristic of melee weapons equipped by models in this unit by 1.
+  - [Fähigkeit] Aquilon Optics – Gladiator Lancer (#12)
+      [generierte Beschreibung] While making ranged attacks against an enemy unit with the MONSTER or VEHICLE keyword:
+        - You can re-roll one Hit roll.
+        - You can re-roll one Wound roll.
+        - You can re-roll one Damage roll.
+  - [Fähigkeit] Parabolic Jetleap – Inceptor Squad (#16) (Gegnerischer Zug)
+      [generierte Beschreibung] At the end of your opponent's Fight phase, you can use this ability, while this unit is unengaged, this unit can be placed into Strategic Reserves.
+
+--- Jede Phase ---
+  - [Fraktionsregel] Combat Doctrines
+      Einheiten mit dieser Regel: alle Einheiten
+      [generierte Beschreibung] At the start of your Command phase, you can use this ability, until the start of your next Command phase:
+        - Select one (each can be chosen once per battle):
+          - Assault Doctrine: When this unit is selected to make an Advance move, this unit is eligible to declare a charge even if it Advanced this turn.
+          - Devastator Doctrine: Ranged weapons equipped by models in this unit gain [ASSAULT].
+          - Tactical Doctrine: When this unit is selected to make a Fall Back move, this unit is eligible to shoot even if it Fell Back this turn; this unit is eligible to declare a charge even if it Fell Back this turn.
+  - [Fraktionsregel] Transhuman Strategist
+      Einheiten mit dieser Regel: #1 Captain
+      [generierte Beschreibung] At the start of the battle round, while this model has the Transhuman Strategist ability and this model is the Warlord, you gain 1 CP.
+  - [Fraktionsregel] Librarius
+      Einheiten mit dieser Regel: #4 Librarian
+      [generierte Beschreibung] At the start of the battle round, friendly ADEPTUS ASTARTES PSYKER units' psychic level becomes their Psyker Level characteristic.
+  - [Fraktionsregel] Special Move Types
+      [generierte Beschreibung] Shock Disembark Move (the Shock mode of a Disembark move):
+        - A unit can make this move only if this unit is embarked and the Transport this unit is embarked within is on the battlefield and this unit did not embark this phase.
+        - After it moves, until the end of the turn, this unit cannot declare a charge.
+      Assault Disembark move (the Assault mode of a Disembark move):
+        - Each model is set up wholly within 3" of that Transport.
+        - A unit can make this move only if this unit is embarked and the Transport this unit is embarked within is on the battlefield and this unit did not embark this phase and not (the Transport this unit is embarked within advanced this phase or the Transport this unit is embarked within fell back this phase).
+  - [Stratagem 1 CP] Command Re-roll – Core-Stratagem
+      Core Stratagem. WHEN: Any phase, just after you make one of the following rolls for a friendly unit or model: advance roll, charge roll, damage roll, hazard roll, hit roll, save roll, wound roll, or a roll to determine the number of attacks generated with a weapon. TARGET: That unit or model. EFFECT: You re-roll that roll. If you are rolling more than one dice together, select one of those dice to re-roll (excluding charge rolls, which you must re-roll in full).
+
+--- Dauerhaft / situativ ---
+  - [Verbesserung] Adept of the Codex – Captain (#1)
+      [generierte Beschreibung] This unit gains Tactical Doctrine (Combat Doctrines).
+      Applies to: CAPTAIN units.
+  - [Verbesserung] Artificer Armour – Lieutenant (#2)
+      [generierte Beschreibung, vorläufig (10. Edition)] Set this model's Save characteristic to 2+.
+      This model has Feel No Pain 5+.
+      Applies to: ADEPTUS ASTARTES units.
+  - [Fähigkeit] Psychic Hood – Librarian (#4)
+      [generierte Beschreibung] This unit has Feel No Pain 4+ against Psychic Attacks.
+  - [Fähigkeit] Honour of the Company – Ancient (#5)
+      [generierte Beschreibung] Add 1 to this unit's Objective Control characteristic.
+  - [Fähigkeit] Tactical Mainstay – Intercessor Squad (#6, #7)
+      [generierte Beschreibung] This unit is eligible to start an Action even if it is within Engagement Range of enemy units or it is Battle-shocked.
+      Each time this unit uses action, this unit is eligible to shoot even if it is performing an Action.
+  - [Fähigkeit] Rites of Thermal Appeasement – Hellblaster Squad (#9)
+      [generierte Beschreibung] Add 1 to this unit's Hazard rolls with Plasma Incinerator weapons.
+      Add 1 to this unit's Hazard rolls with Plasma pistol weapons.
+  - [Fähigkeit] Duty Eternal – Redemptor Dreadnought (#10)
+      [generierte Beschreibung] When the attack's S is more than the target's T, subtract 1 from the attacking unit's Wound rolls.
+  - [Fähigkeit] Flexible Asset – Scout Squad (#17)
+      [generierte Beschreibung] When this unit is selected to make an Advance or Fall Back move, this unit is eligible to start an Action even if it Advanced this turn or it Fell Back this turn.
+
+==================================================
+BEGRIFFE (Core Rules 11. Edition)
+==================================================
+
+Close-Quarters
+  - Core Rules 24.07 / 24.27 / 10.06 / [CLOSE-QUARTERS] / [PISTOL]: Units containing one or more models with a [CLOSE-QUARTERS] weapon can shoot using close-quarters shooting: if the unit is engaged and did not make an advance move this turn, non-MONSTER/VEHICLE models can only select [CLOSE-QUARTERS] weapons and can only target enemy units engaged with their unit. When using another shooting type, each model (excluding MONSTER/VEHICLE models) can only select one or more of its [CLOSE-QUARTERS] weapons, or one or more of its other ranged weapons. [PISTOL] and [CLOSE-QUARTERS] are identical for all rules purposes; [PISTOL] will be superseded by [CLOSE-QUARTERS] during this edition.
+
+Assault
+  - Core Rules 24.04 / 10.05 / [ASSAULT]: Units containing one or more models with an [ASSAULT] weapon can shoot using assault shooting: if the unit is unengaged and made an advance move this turn, it can shoot, but you can only select [ASSAULT] weapons to make attacks with. Until the end of the phase, the unit is then not eligible to start an action.
+
+Rapid Fire
+  - Core Rules 24.30 / [RAPID FIRE]: This ability always takes the form [RAPID FIRE X]. Each time you gather attack dice for a [RAPID FIRE] weapon, add X additional attack dice if the target unit was within half range of that weapon in the Select Targets step.
+
+Leader
+  - Core Rules 24.22 / 24.34 / 19 / 25.04 / Leader / Support: Before the battle, in the Muster Armies step, for each leader and support unit in your army, you can select one friendly bodyguard unit that unit can lead; it leads that bodyguard unit for the battle and forms an attached unit with it. Unless otherwise stated, each bodyguard unit can only have one leader unit and one support unit attached to it. Each support unit in your roster must be attached to a bodyguard unit. Attacks against an attached unit use the highest T characteristic of its bodyguard models. Abilities of a leader/support unit apply to the attached unit until the last model of that leader/support unit is destroyed, so leader/support units keep their own "while this model is leading a unit" abilities even after their bodyguard unit is destroyed.
+
+Infantry
+  - Core Rules 13.06 / 13.08 / 13.09 / Infantry and terrain: INFANTRY/BEASTS/SWARM models can move horizontally and vertically through dense terrain features. They get the benefit of cover while within a terrain area, and are hidden (only visible within their 15" detection range) while within a terrain area containing light or dense terrain features, if their unit did not make ranged attacks this turn or the previous turn.
+
+Character
+  - Core Rules 05.03 / 25.04 / Character: When allocating attacks, each CHARACTER model forms its own group, and no CHARACTER group can be earlier in the allocation order than a non-CHARACTER group (unless [PRECISION] applies). Your Warlord must be a CHARACTER model. Unless otherwise stated, only CHARACTER units can be given enhancements; if such a unit contains more than one model, select one CHARACTER model in it to have that enhancement.
+
+Explosives
+  - Core Rules 15.05 / Grenades: EXPLOSIVES/GRENADES units can use the Explosives core stratagem in your Shooting phase: select one EXPLOSIVES/GRENADES model in the unit and one unengaged enemy unit within 8" of and visible to it, then roll six D6; for each 4+, that enemy unit suffers 1 mortal wound.
+
+Support
+  - Core Rules 24.22 / 24.34 / 19 / 25.04 / Leader / Support: Before the battle, in the Muster Armies step, for each leader and support unit in your army, you can select one friendly bodyguard unit that unit can lead; it leads that bodyguard unit for the battle and forms an attached unit with it. Unless otherwise stated, each bodyguard unit can only have one leader unit and one support unit attached to it. Each support unit in your roster must be attached to a bodyguard unit. Attacks against an attached unit use the highest T characteristic of its bodyguard models. Abilities of a leader/support unit apply to the attached unit until the last model of that leader/support unit is destroyed, so leader/support units keep their own "while this model is leading a unit" abilities even after their bodyguard unit is destroyed.
+
+Cleave
+  - Core Rules 24.06 / [CLEAVE]: This ability always takes the form [CLEAVE X]. Each time you gather attack dice for a [CLEAVE] weapon, if you only selected one target for all of that weapon's attacks, add X additional attack dice for every five models that were in the target unit in the Select Targets step (rounding down).
+
+Psychic
+  - Core Rules 24.29 / 22.03 / [PSYCHIC]: Each time an attack is made with a [PSYCHIC] weapon, you can ignore any or all modifiers to that attack's BS or WS characteristic and any or all modifiers to the hit roll. Attacks made with [PSYCHIC] weapons are psychic attacks. Abilities tagged with the word Psychic are psychic abilities; wounds they cause are also inflicted by a psychic attack.
+
+Devastating Wounds
+  - Core Rules 24.10 / [DEVASTATING WOUNDS]: Each time an attack made with a [DEVASTATING WOUNDS] weapon results in a critical wound, the attack sequence for that attack ends and the target unit suffers a number of mortal wounds equal to the D characteristic of that weapon. These are inflicted after resolving any normal damage inflicted by those attacks. Mortal wounds inflicted by [DEVASTATING WOUNDS] weapons can damage a maximum of one model for each critical wound; any remaining mortal wounds inflicted by that attack are lost.
+  - Core Rules 06.02 / Mortal wounds: Each time a unit suffers mortal wounds, resolve each one until all are inflicted or the unit is destroyed: select a non-CHARACTER model that has lost wounds if possible, otherwise any non-CHARACTER model, otherwise a wounded CHARACTER model, otherwise any CHARACTER model; that model loses 1 wound. When attacks inflict both mortal wounds and normal damage, resolve all of the normal damage first, then the mortal wounds.
+
+Hazardous
+  - Core Rules 24.15 / 06.03 / [HAZARDOUS]: Each time a unit is selected to shoot or selected to fight, after that unit has resolved all of its attacks, make a number of hazard rolls for that unit equal to the number of [HAZARDOUS] weapons you selected in the Select Weapons step. Hazard roll: roll one D6; on a 1-2, that roll fails and that unit suffers 1 mortal wound, or 3 mortal wounds instead if each model in that unit is a MONSTER/VEHICLE model.
+
+Psyker
+  - Core Rules 24.29 / 22.03 / [PSYCHIC]: Each time an attack is made with a [PSYCHIC] weapon, you can ignore any or all modifiers to that attack's BS or WS characteristic and any or all modifiers to the hit roll. Attacks made with [PSYCHIC] weapons are psychic attacks. Abilities tagged with the word Psychic are psychic abilities; wounds they cause are also inflicted by a psychic attack.
+
+Heavy
+  - Core Rules 24.16 / [HEAVY]: In your Shooting phase, each time an attack is made with a [HEAVY] weapon, add 1 to the hit roll if all of the following apply to the attacking unit: that unit is unengaged; that unit was not set up on the battlefield this turn; no model in that unit has moved more than 3" this turn.
+
+Battleline
+  - Core Rules 25.03 / Battle size and unit limits: Incursion: 1000 points, 2 Detachment Points, enhancement limit 2, unit limit 2. Strike Force: 2000 points, 3 Detachment Points, enhancement limit 4, unit limit 3. The unit limit for BATTLELINE and DEDICATED TRANSPORT units is double the relevant amount, and every EPIC HERO has a unit limit of 1. In an Incursion battle, you can select a 3DP detachment as your only detachment.
+
+Blast
+  - Core Rules 24.05 / [BLAST]: Each time you gather attack dice for a [BLAST] weapon, add one additional attack dice for every five models that were in the target unit in the Select Targets step (rounding down). If this ability takes the form [BLAST X], add X additional attack dice for every five models instead. [BLAST] weapons cannot target engaged MONSTER/VEHICLE units (17.03), and a MONSTER/VEHICLE using close-quarters shooting still cannot target a unit it is engaged with using a [BLAST] weapon (10.06).
+
+Torrent
+  - Core Rules 24.37 / [TORRENT]: Each time an attack is made with a [TORRENT] weapon, that attack automatically hits the target. [TORRENT] weapons cannot have [INDIRECT FIRE] or [PRECISION].
+
+Sustained Hits
+  - Core Rules 24.36 / [SUSTAINED HITS]: This ability always takes the form [SUSTAINED HITS X]. Each time an attack made with a [SUSTAINED HITS] weapon results in a critical hit, that attack results in a number of additional hits on the target as denoted by X.
+
+Deadly Demise
+  - Core Rules 24.08 / Deadly Demise: This ability always takes the form Deadly Demise X. Each time a model with this ability is destroyed, after the units embarked within it (if any) have made their emergency disembark moves, roll one D6. On a 6, that model suffers a deadly demise; each unit within 6" of that model suffers a number of mortal wounds denoted by X (if this is a random number, roll separately for each unit within 6").
+  - Kurzreferenz / Transports / Destroyed transport [11th-ed change]: When a Transport is destroyed the passengers first make an Emergency Disembark move - set up wholly within 6", as close as possible, and any model that can't be placed is destroyed - with a hazard roll for each model, leaving the unit Battle-shocked. Only then does any Deadly Demise explosion resolve, so 11th can catch the freshly-disembarked models in the blast.
+
+Damaged
+  - Core Rules 24.39 / Damaged: This ability always takes the form Damaged X. While a model's remaining wounds are equal to or less than X, that model is damaged: while damaged, that model's attacks have -1 to hit rolls.
+
+Vehicle
+  - Core Rules 17.01 / 17.03 / 10.06 / Monsters and Vehicles: Each time you make a normal or advance move, MONSTER/VEHICLE models can be moved through friendly and enemy models (excluding other MONSTER/VEHICLE models). Engaged enemy MONSTER/VEHICLE units can be targeted by ranged attacks (excluding [BLAST] weapons), with -1 to the hit roll (excluding [CLOSE-QUARTERS] attacks by models engaged with the target). MONSTER/VEHICLE units can use close-quarters shooting while engaged, with -1 to hit unless the attack is made with a [CLOSE-QUARTERS] weapon at a unit they are engaged with.
+
+Walker
+  - Core Rules 15.11 / Walker: In the supplied Core Rules, the WALKER keyword matters for the Heroic Intervention stratagem: you can only select a VEHICLE unit as its target if it is a CHARACTER/WALKER unit.
+
+Frame
+  - Core Rules 17.02 / Frame: Some models do not have a base; many of these are MONSTER/VEHICLE models. Such models have the FRAME keyword, as do some other large models. Whenever a rule refers to a model's position in relation to anything else on the battlefield (e.g. when measuring distances), if that model has the FRAME keyword, unless otherwise stated, measure to and from the closest point on that model (so not necessarily from its base, if it has one). When rotating a FRAME model without a base, turn it around its central axis, keeping it upright.
+
+Smoke
+  - Core Rules 15.10 / Smoke: SMOKE units can use the Smokescreen core stratagem at the start of your opponent's Shooting phase: until the end of the phase, each time an attack targets your SMOKE unit, or a unit that is not fully visible to the attacking model because of models in your SMOKE unit, the target has the benefit of cover against that attack.
+
+Indirect Fire
+  - Core Rules 24.19 / 10.07 / [INDIRECT FIRE]: Units containing one or more models with an [INDIRECT FIRE] weapon can shoot using indirect shooting (if unengaged and the unit did not make an advance move this turn). [INDIRECT FIRE] weapons can then target units that are not visible to the attacking model. Each time an [INDIRECT FIRE] weapon makes an attack: the target has the benefit of cover against that attack; you cannot re-roll hit rolls; an unmodified hit roll of 1-5 fails, unless your unit remained stationary this turn and the target is visible to one or more friendly units, in which case an unmodified hit roll of 1-3 fails instead.
+
+One Shot
+  - Core Rules 24.26 / [ONE SHOT]: Each weapon with this ability can only be selected to make attacks with once per battle. If a destroyed model is returned to a unit, all of its [ONE SHOT] weapons that have already been selected to make attacks with during the battle cannot be selected again.
+
+Twin-linked
+  - Core Rules 24.38 / [TWIN-LINKED]: Each time an attack is made with a [TWIN-LINKED] weapon, you can re-roll the wound roll.
+
+Transport
+  - Core Rules 18.01 - 18.05 / Transports: TRANSPORT models have a transport capacity listed on their datasheet; more than one unit can be embarked within the same TRANSPORT if it has sufficient capacity. In the Declare Battle Formations step, units can start embarked. A unit can embark after a normal, advance or fall-back move if every model is within 3" of the TRANSPORT and it was not set up this turn. In the Movement phase, embarked units can make a disembark move: Rapid (3", if the TRANSPORT made a normal or ingress move; cannot declare a charge), Tactical (3", if it remained stationary or has not moved; then make a normal or advance move) or Combat (6", hazard roll per model; battle-shocked and cannot declare a charge). If a TRANSPORT is destroyed, each embarked unit makes an emergency disembark move (6", hazard roll per model; battle-shocked and cannot declare a charge).
+
+Melta
+  - Core Rules 24.25 / [MELTA]: This ability always takes the form [MELTA X]. Each time a model makes an attack with a [MELTA] weapon, if the target unit was within half range of that weapon in the Select Targets step, until the attacking unit's attacks have been resolved, add X to that weapon's D characteristic.
+
+Precision
+  - Core Rules 24.28 / [PRECISION]: While resolving attacks made with one or more [PRECISION] weapons, at the start of the Allocation Order step, if the target unit contains one or more CHARACTER models visible to one or more of the attacking models, the active player can select one allocation group that contains one of those visible CHARACTER models. If they do, until those attacks are resolved, or until that CHARACTER group is destroyed (whichever happens first), that CHARACTER group is the current allocation group. Mortal wounds from a [PRECISION] attack with [DEVASTATING WOUNDS] are first applied to that CHARACTER group.
+
+Infiltrators
+  - Core Rules 24.20 / Infiltrators: During deployment, if every model in a unit has this ability, it can be set up anywhere on the battlefield that is more than 8" horizontally from your opponent's deployment zone and all enemy units.
+
+Deep Strike
+  - Core Rules 24.09 / 20.03 / 20.04 / Deep Strike: Each time this unit makes an ingress move, if every model in this unit has this ability, it can be set up anywhere on the battlefield that is more than 8" horizontally from all enemy units, even if that is within your opponent's deployment zone. Units arrive from strategic reserves from the second battle round onwards, unless otherwise stated. After an ingress move, unless otherwise stated, the unit is not eligible to make any other type of move until the start of the next Charge phase.
+
+Fly
+  - Core Rules 21.03 / Flying models: Models with the FLY keyword, and units such models are part of, can FLY. Each time a FLYING unit is selected to make a normal, advance, fall-back or charge move, it can declare that it will take to the skies: subtract 2" from the maximum distance; each time a FLYING model moves, ignore all vertical distance, it can move through all types of model (including enemy and MONSTER/VEHICLE models) and horizontally and vertically through all categories of terrain feature.
+
+Scouts
+  - Core Rules 24.31 / 24.32 / Scouts: This ability always takes the form Scouts X". In the Resolve Pre-battle Abilities step, if every model in a unit has this ability, you can do one of the following: if that unit is in strategic reserves, set it up anywhere wholly within your deployment zone; if that unit is wholly within your deployment zone, it can make a scout move (up to X"; after moving, it must be more than 8" horizontally from all enemy units); if that unit is embarked within a DEDICATED TRANSPORT that is wholly within your deployment zone, and every model embarked within it has the Scouts ability, that DEDICATED TRANSPORT can make a scout move.
+
+=== ARMEEWERKSTATT-DATEN (für den Import, bitte nicht verändern) ===
+{"version":3,"factionId":"adeptus-astartes","name":"Gladius-Kampfgruppe Aquila","battleSize":"strike-force","budget":2000,"detachments":["gladius-task-force"],"forceDisposition":"Take and Hold","warlordId":"entry-1","entries":[{"id":"entry-1","unitId":"captain","models":1,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]},"enhancementId":"adept-of-the-codex-gladius-task-force-adeptus-astartes","attachedTo":"entry-6","keywords":[]},{"id":"entry-2","unitId":"lieutenant","models":1,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]},"enhancementId":"artificer-armour-gladius-task-force-adeptus-astartes","attachedTo":"entry-7","keywords":[]},{"id":"entry-3","unitId":"chaplain","models":1,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]},"enhancementId":"laurels-of-triumph-gladius-task-force-adeptus-astartes","attachedTo":"entry-8","keywords":[]},{"id":"entry-4","unitId":"librarian","models":1,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]},"enhancementId":null,"attachedTo":"entry-9","keywords":[]},{"id":"entry-5","unitId":"ancient","models":1,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]},"enhancementId":"standard-of-the-emperor-ascendant-gladius-task-force-adeptus-astartes","attachedTo":"entry-9","keywords":[]},{"id":"entry-6","unitId":"intercessor-squad","models":10,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]}]],"unit":[]},"enhancementId":null,"attachedTo":null,"keywords":[]},{"id":"entry-7","unitId":"intercessor-squad","models":5,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]}]],"unit":[]},"enhancementId":null,"attachedTo":null,"keywords":[]},{"id":"entry-8","unitId":"assault-intercessor-squad","models":10,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]},"enhancementId":null,"attachedTo":null,"keywords":[]},{"id":"entry-9","unitId":"hellblaster-squad","models":5,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]},"enhancementId":null,"attachedTo":null,"keywords":[]},{"id":"entry-10","unitId":"redemptor-dreadnought","models":1,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0],[0],[0]]}]],"unit":[]},"enhancementId":null,"attachedTo":null,"keywords":[]},{"id":"entry-11","unitId":"ballistus-dreadnought","models":1,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]},"enhancementId":null,"attachedTo":null,"keywords":[]},{"id":"entry-12","unitId":"gladiator-lancer","models":1,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]},"enhancementId":null,"attachedTo":null,"keywords":[]},{"id":"entry-13","unitId":"repulsor","models":1,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]},"enhancementId":null,"attachedTo":null,"keywords":[]},{"id":"entry-14","unitId":"sternguard-veteran-squad","models":5,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]},"enhancementId":null,"attachedTo":null,"keywords":[]},{"id":"entry-15","unitId":"infiltrator-squad","models":5,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]},"enhancementId":null,"attachedTo":null,"keywords":[]},{"id":"entry-16","unitId":"inceptor-squad","models":3,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]},"enhancementId":null,"attachedTo":null,"keywords":[]},{"id":"entry-17","unitId":"scout-squad","models":5,"split":0,"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[1]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]},"enhancementId":null,"attachedTo":null,"keywords":[]}]}

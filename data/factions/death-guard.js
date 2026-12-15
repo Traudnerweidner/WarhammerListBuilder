@@ -1,1 +1,7647 @@
-FACTION_LIBRARY.register({"id":"death-guard","name":"Death Guard","parentId":null,"keywords":["Chaos","Nurgle","Death Guard"],"alliance":"Chaos","armyRules":[{"id":"nurgles-gift-death-guard","name":"Nurgle\u2019s Gift (Aura)","text":"","sections":[],"phases":[]},{"id":"pact-of-decay-death-guard","name":"Pact of Decay","text":"","sections":[],"phases":[]}],"keywordLimits":[],"choiceGroups":[],"units":[{"id":"biologus-putrifier","name":"Biologus Putrifier","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Grenades","Chaos","Nurgle","Biologus Putrifier"],"factionKeywords":["Death Guard"],"owned":["Infantry","Character","Grenades","Chaos","Nurgle","Biologus Putrifier","Death Guard"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,60,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["extraction-of-fresh-disease-death-guard","foul-infusion-death-guard","leader","deadly-demise","nurgles-gift-death-guard"],"profiles":[{"name":"Biologus Putrifier","stats":{"M":"5\"","T":"6","SV":"3+","W":"4","LD":"6+","OC":"1","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"hyper-blight-grenades","name":"Hyper blight grenades","type":"ranged","profiles":[{"name":"Hyper blight grenades","range":"12\"","a":"D6","skill":"3+","s":"7","ap":"-1","d":"2","abilities":["Assault","Blast","Lethal Hits"]}]},{"id":"injector-pistol","name":"Injector pistol","type":"ranged","profiles":[{"name":"Injector pistol","range":"3\"","a":"1","skill":"3+","s":"4","ap":"-1","d":"3","abilities":["Anti-Infantry 2+","Pistol","Precision"]}]},{"id":"plague-knives","name":"Plague knives","type":"melee","profiles":[{"name":"Plague knives","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Lethal Hits"]}]}],"abilities":[{"id":"extraction-of-fresh-disease-death-guard","name":"Extraction of Fresh Disease","label":"Extraction of Fresh Disease","kind":"unit","wargear":null,"phases":["command","shooting","fight"],"text":""},{"id":"foul-infusion-death-guard","name":"Foul Infusion","label":"Foul Infusion","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 1","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"nurgles-gift-death-guard","name":"Nurgle\u2019s Gift (Aura)","label":"Nurgle\u2019s Gift (Aura)","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Biologus Putrifier","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"hyper-blight-grenades":"Hyper blight grenades","injector-pistol":"Injector pistol","plague-knives":"Plague knives"},"loadout":{"rows":[{"name":"Biologus Putrifier","label":"Biologus Putrifier","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["hyper-blight-grenades",1],["injector-pistol",1],["plague-knives",1]]]}],"alternate":[],"template":[["hyper-blight-grenades",1],["injector-pistol",1],["plague-knives",1]],"bare":0,"caps":[["hyper-blight-grenades",1],["injector-pistol",1],["plague-knives",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["plague-marines"],"groups":[]}},{"id":"blightlord-terminators","name":"Blightlord Terminators","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Chaos","Nurgle","Terminator","Blightlord Terminators"],"factionKeywords":["Death Guard"],"owned":["Infantry","Chaos","Nurgle","Terminator","Blightlord Terminators","Death Guard"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,115,1,2],[4,5,185,1,2],[6,10,370,1,2],[3,null,145,3,null],[4,5,215,3,null],[6,10,400,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["blistering-fusillade-death-guard","deep-strike","nurgles-gift-death-guard"],"profiles":[{"name":"Blightlord Terminator","stats":{"M":"5\"","T":"7","SV":"2+","W":"3","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"blight-launcher","name":"Blight launcher","type":"ranged","profiles":[{"name":"Blight launcher","range":"24\"","a":"D3","skill":"3+","s":"6","ap":"-1","d":"2","abilities":["Blast","Lethal Hits"]}]},{"id":"bubotic-blade","name":"Bubotic blade","type":"melee","profiles":[{"name":"Bubotic blade","range":"Melee","a":"3","skill":"3+","s":"5","ap":"-2","d":"2","abilities":["Lethal Hits"]}]},{"id":"close-combat-weapon-blightlord-terminators","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close Combat Weapon","range":"Melee","a":"3","skill":"3+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"combi-bolter","name":"Combi-bolter","type":"ranged","profiles":[{"name":"Combi-bolter","range":"24\"","a":"2","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Lethal Hits","Rapid Fire 2"]}]},{"id":"combi-weapon","name":"Combi-weapon","type":"ranged","profiles":[{"name":"Combi-weapon","range":"24\"","a":"1","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Anti-Infantry 4+","Devastating Wounds","Rapid Fire 1"]}]},{"id":"flail-of-corruption","name":"Flail of corruption","type":"melee","profiles":[{"name":"Flail of corruption","range":"Melee","a":"6","skill":"3+","s":"5","ap":"-1","d":"2","abilities":["Lethal Hits"]}]},{"id":"plague-spewer","name":"Plague spewer","type":"ranged","profiles":[{"name":"Plague spewer","range":"12\"","a":"D6","skill":"N/A","s":"5","ap":"-1","d":"1","abilities":["Anti-Infantry 2+","Ignores Cover","Torrent"]}]},{"id":"reaper-autocannon","name":"Reaper autocannon","type":"ranged","profiles":[{"name":"Reaper autocannon","range":"36\"","a":"4","skill":"3+","s":"7","ap":"-1","d":"1","abilities":["Devastating Wounds","Sustained Hits 1"]}]}],"abilities":[{"id":"blistering-fusillade-death-guard","name":"Blistering Fusillade","label":"Blistering Fusillade","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"nurgles-gift-death-guard","name":"Nurgle\u2019s Gift (Aura)","label":"Nurgle\u2019s Gift (Aura)","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Blightlord Champion","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Blightlord Terminator","min":2,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"blight-launcher":"Blight launcher","bubotic-blade":"Bubotic blade","close-combat-weapon-blightlord-terminators":"Close combat weapon","combi-bolter":"Combi-bolter","combi-weapon":"Combi-weapon","flail-of-corruption":"Flail of corruption","plague-spewer":"Plague spewer","reaper-autocannon":"Reaper autocannon"},"loadout":{"rows":[{"name":"Blightlord Champion","label":"Blightlord Champion","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bubotic-blade",1]]]},{"picks":1,"repeats":false,"choices":[[["combi-bolter",1]],[["combi-weapon",1]]]}],"alternate":[],"template":[["bubotic-blade",1],["combi-bolter",1]],"bare":0,"caps":[["bubotic-blade",1],["combi-bolter",1],["combi-weapon",1]],"individual":false},{"name":"Blightlord Terminator","label":"Blightlord Terminator","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["blight-launcher",1],["bubotic-blade",1]],[["bubotic-blade",1],["combi-bolter",1]],[["bubotic-blade",1],["combi-weapon",1]],[["bubotic-blade",1],["plague-spewer",1]],[["bubotic-blade",1],["reaper-autocannon",1]],[["close-combat-weapon-blightlord-terminators",1],["plague-spewer",1]],[["flail-of-corruption",1]]]}],"alternate":[],"template":[["bubotic-blade",1],["combi-bolter",1]],"bare":0,"caps":[["close-combat-weapon-blightlord-terminators",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":null,"points":[[5,3,null],[10,6,null]],"choices":[[["combi-weapon",1]]]},{"row":"Blightlord Terminator","points":[[0,0,null],[3,1,null],[4,0,null]],"choices":[[["close-combat-weapon-blightlord-terminators",1],["plague-spewer",1]]]},{"row":"Blightlord Terminator","points":[[5,1,null],[10,2,null]],"choices":[[["blight-launcher",1]]]},{"row":"Blightlord Terminator","points":[[5,1,null],[10,2,null]],"choices":[[["flail-of-corruption",1]]]},{"row":"Blightlord Terminator","points":[[5,1,null],[10,2,null]],"choices":[[["plague-spewer",1]]]},{"row":"Blightlord Terminator","points":[[5,1,null],[10,2,null]],"choices":[[["reaper-autocannon",1]]]}],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[1,2],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[1,3],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"chaos-land-raider","name":"Chaos Land Raider","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Transport","Smoke","Chaos","Nurgle","Land Raider","Frame","Chaos Land Raider"],"factionKeywords":["Death Guard"],"owned":["Vehicle","Transport","Smoke","Chaos","Nurgle","Land Raider","Frame","Chaos Land Raider","Death Guard"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,220,1,2],[1,null,240,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["assault-ramp-death-guard","deadly-demise","damaged","nurgles-gift-death-guard"],"profiles":[{"name":"Chaos Land Raider","stats":{"M":"10\"","T":"12","SV":"2+","W":"16","LD":"6+","OC":"5","INV":"-"},"notes":""}],"base":"Hull","weapons":[{"id":"armoured-tracks-chaos-land-raider","name":"Armoured tracks","type":"melee","profiles":[{"name":"Armoured tracks","range":"Melee","a":"6","skill":"4+","s":"8","ap":"0","d":"1","abilities":[]}]},{"id":"combi-bolter","name":"Combi-bolter","type":"ranged","profiles":[{"name":"Combi-bolter","range":"24\"","a":"2","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Lethal Hits","Rapid Fire 2"]}]},{"id":"combi-weapon-chaos-land-raider","name":"Combi-weapon","type":"ranged","profiles":[{"name":"Combi-weapon","range":"24\"","a":"1","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Anti-Infantry 4+","Devastating Wounds","Rapid Fire 1"]}]},{"id":"havoc-launcher","name":"Havoc launcher","type":"ranged","profiles":[{"name":"Havoc launcher","range":"48\"","a":"D6","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Blast"]}]},{"id":"soulshatter-lascannon","name":"Soulshatter lascannon","type":"ranged","profiles":[{"name":"Soulshatter lascannon","range":"48\"","a":"2","skill":"3+","s":"12","ap":"-3","d":"D6+1","abilities":[]}]},{"id":"twin-heavy-bolter","name":"Twin heavy bolter","type":"ranged","profiles":[{"name":"Twin heavy bolter","range":"36\"","a":"3","skill":"3+","s":"5","ap":"-1","d":"2","abilities":["Lethal Hits","Sustained Hits 1","Twin-linked"]}]}],"abilities":[{"id":"assault-ramp-death-guard","name":"Assault Ramp","label":"Assault Ramp","kind":"unit","wargear":null,"phases":["movement","charge"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-5 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"nurgles-gift-death-guard","name":"Nurgle\u2019s Gift (Aura)","label":"Nurgle\u2019s Gift (Aura)","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":{"capacity":14,"excluded":[]},"rows":[{"name":"Chaos Land Raider","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-tracks-chaos-land-raider":"Armoured tracks","combi-bolter":"Combi-bolter","combi-weapon-chaos-land-raider":"Combi-weapon","havoc-launcher":"Havoc launcher","soulshatter-lascannon":"Soulshatter lascannon","twin-heavy-bolter":"Twin heavy bolter"},"loadout":{"rows":[{"name":"Chaos Land Raider","label":"Chaos Land Raider","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["combi-bolter",1]],[["combi-weapon-chaos-land-raider",1]]]},{"picks":1,"repeats":false,"choices":[[],[["havoc-launcher",1]]]},{"picks":1,"repeats":false,"choices":[[["armoured-tracks-chaos-land-raider",1],["soulshatter-lascannon",2],["twin-heavy-bolter",1]]]}],"alternate":[],"template":[["armoured-tracks-chaos-land-raider",1],["soulshatter-lascannon",2],["twin-heavy-bolter",1]],"bare":0,"caps":[["armoured-tracks-chaos-land-raider",1],["combi-bolter",1],["combi-weapon-chaos-land-raider",1],["havoc-launcher",1],["twin-heavy-bolter",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"chaos-predator-annihilator","name":"Chaos Predator Annihilator","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Smoke","Chaos","Nurgle","Predator Annihilator","Frame","Chaos Predator Annihilator"],"factionKeywords":["Death Guard"],"owned":["Vehicle","Smoke","Chaos","Nurgle","Predator Annihilator","Frame","Chaos Predator Annihilator","Death Guard"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,130,1,2],[1,null,140,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["metalophagic-infection-death-guard","deadly-demise","damaged","nurgles-gift-death-guard"],"profiles":[{"name":"Chaos Predator Annihilator","stats":{"M":"10\"","T":"10","SV":"3+","W":"11","LD":"6+","OC":"3","INV":"-"},"notes":""}],"base":"Hull","weapons":[{"id":"armoured-tracks","name":"Armoured tracks","type":"melee","profiles":[{"name":"Armoured tracks","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"combi-bolter","name":"Combi-bolter","type":"ranged","profiles":[{"name":"Combi-bolter","range":"24\"","a":"2","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Lethal Hits","Rapid Fire 2"]}]},{"id":"combi-weapon-chaos-predator-annihilator","name":"Combi-weapon","type":"ranged","profiles":[{"name":"Combi-weapon","range":"24\"","a":"1","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Anti-Infantry 4+","Devastating Wounds","Rapid Fire 1"]}]},{"id":"havoc-launcher","name":"Havoc launcher","type":"ranged","profiles":[{"name":"Havoc launcher","range":"48\"","a":"D6","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Blast"]}]},{"id":"heavy-bolter","name":"Heavy bolter","type":"ranged","profiles":[{"name":"Heavy bolter","range":"36\"","a":"3","skill":"3+","s":"5","ap":"-1","d":"2","abilities":["Lethal Hits","Sustained Hits 1"]}]},{"id":"lascannon","name":"Lascannon","type":"ranged","profiles":[{"name":"Lascannon","range":"48\"","a":"1","skill":"3+","s":"12","ap":"-3","d":"D6+1","abilities":[]}]},{"id":"predator-twin-lascannon","name":"Predator twin lascannon","type":"ranged","profiles":[{"name":"Predator twin lascannon","range":"48\"","a":"1","skill":"3+","s":"14","ap":"-3","d":"D6+1","abilities":["Twin-linked"]}]}],"abilities":[{"id":"metalophagic-infection-death-guard","name":"Metalophagic Infection","label":"Metalophagic Infection","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"nurgles-gift-death-guard","name":"Nurgle\u2019s Gift (Aura)","label":"Nurgle\u2019s Gift (Aura)","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Chaos Predator Annihilator","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-tracks":"Armoured tracks","combi-bolter":"Combi-bolter","combi-weapon-chaos-predator-annihilator":"Combi-weapon","havoc-launcher":"Havoc launcher","heavy-bolter":"Heavy bolter","lascannon":"Lascannon","predator-twin-lascannon":"Predator twin lascannon"},"loadout":{"rows":[{"name":"Chaos Predator Annihilator","label":"Chaos Predator Annihilator","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["combi-bolter",1]],[["combi-weapon-chaos-predator-annihilator",1]]]},{"picks":1,"repeats":false,"choices":[[],[["havoc-launcher",1]]]},{"picks":1,"repeats":false,"choices":[[],[["heavy-bolter",2]],[["lascannon",2]]]},{"picks":1,"repeats":false,"choices":[[["armoured-tracks",1],["predator-twin-lascannon",1]]]}],"alternate":[],"template":[["armoured-tracks",1],["predator-twin-lascannon",1]],"bare":0,"caps":[["armoured-tracks",1],["combi-bolter",1],["combi-weapon-chaos-predator-annihilator",1],["havoc-launcher",1],["predator-twin-lascannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"chaos-predator-destructor","name":"Chaos Predator Destructor","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Smoke","Chaos","Nurgle","Predator Destructor","Frame","Chaos Predator Destructor"],"factionKeywords":["Death Guard"],"owned":["Vehicle","Smoke","Chaos","Nurgle","Predator Destructor","Frame","Chaos Predator Destructor","Death Guard"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,140,1,2],[1,null,150,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["hail-of-corrosive-disease-death-guard","deadly-demise","damaged","nurgles-gift-death-guard"],"profiles":[{"name":"Chaos Predator Destructor","stats":{"M":"10\"","T":"10","SV":"3+","W":"11","LD":"6+","OC":"3","INV":"-"},"notes":""}],"base":"Hull","weapons":[{"id":"armoured-tracks","name":"Armoured tracks","type":"melee","profiles":[{"name":"Armoured tracks","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"combi-bolter","name":"Combi-bolter","type":"ranged","profiles":[{"name":"Combi-bolter","range":"24\"","a":"2","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Lethal Hits","Rapid Fire 2"]}]},{"id":"combi-weapon-chaos-predator-destructor","name":"Combi-weapon","type":"ranged","profiles":[{"name":"Combi-weapon","range":"24\"","a":"1","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Anti-Infantry 4+","Devastating Wounds","Rapid Fire 1"]}]},{"id":"havoc-launcher","name":"Havoc launcher","type":"ranged","profiles":[{"name":"Havoc launcher","range":"48\"","a":"D6","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Blast"]}]},{"id":"heavy-bolter","name":"Heavy bolter","type":"ranged","profiles":[{"name":"Heavy bolter","range":"36\"","a":"3","skill":"3+","s":"5","ap":"-1","d":"2","abilities":["Lethal Hits","Sustained Hits 1"]}]},{"id":"lascannon","name":"Lascannon","type":"ranged","profiles":[{"name":"Lascannon","range":"48\"","a":"1","skill":"3+","s":"12","ap":"-3","d":"D6+1","abilities":[]}]},{"id":"predator-autocannon","name":"Predator autocannon","type":"ranged","profiles":[{"name":"Predator autocannon","range":"48\"","a":"4","skill":"3+","s":"9","ap":"-1","d":"3","abilities":["Lethal Hits","Rapid Fire 2"]}]}],"abilities":[{"id":"hail-of-corrosive-disease-death-guard","name":"Hail of Corrosive Disease","label":"Hail of Corrosive Disease","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"nurgles-gift-death-guard","name":"Nurgle\u2019s Gift (Aura)","label":"Nurgle\u2019s Gift (Aura)","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Chaos Predator Destructor","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-tracks":"Armoured tracks","combi-bolter":"Combi-bolter","combi-weapon-chaos-predator-destructor":"Combi-weapon","havoc-launcher":"Havoc launcher","heavy-bolter":"Heavy bolter","lascannon":"Lascannon","predator-autocannon":"Predator autocannon"},"loadout":{"rows":[{"name":"Chaos Predator Destructor","label":"Chaos Predator Destructor","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["combi-bolter",1]],[["combi-weapon-chaos-predator-destructor",1]]]},{"picks":1,"repeats":false,"choices":[[],[["havoc-launcher",1]]]},{"picks":1,"repeats":false,"choices":[[],[["heavy-bolter",2]],[["lascannon",2]]]},{"picks":1,"repeats":false,"choices":[[["armoured-tracks",1],["predator-autocannon",1]]]}],"alternate":[],"template":[["armoured-tracks",1],["predator-autocannon",1]],"bare":0,"caps":[["armoured-tracks",1],["combi-bolter",1],["combi-weapon-chaos-predator-destructor",1],["havoc-launcher",1],["predator-autocannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"chaos-rhino","name":"Chaos Rhino","role":"dedicated-transport","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Smoke","Chaos","Nurgle","Transport","Dedicated Transport","Rhino","Frame","Chaos Rhino"],"factionKeywords":["Death Guard"],"owned":["Vehicle","Smoke","Chaos","Nurgle","Transport","Dedicated Transport","Rhino","Frame","Chaos Rhino","Death Guard"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,75,1,3],[1,null,85,4,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["fire-support-death-guard","firing-deck","deadly-demise","nurgles-gift-death-guard"],"profiles":[{"name":"Chaos Rhino","stats":{"M":"12\"","T":"9","SV":"3+","W":"10","LD":"6+","OC":"2","INV":"-"},"notes":""}],"base":"Hull","weapons":[{"id":"armoured-tracks","name":"Armoured tracks","type":"melee","profiles":[{"name":"Armoured tracks","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"combi-bolter","name":"Combi-bolter","type":"ranged","profiles":[{"name":"Combi-bolter","range":"24\"","a":"2","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Lethal Hits","Rapid Fire 2"]}]},{"id":"combi-weapon-chaos-rhino","name":"Combi-weapon","type":"ranged","profiles":[{"name":"Combi-weapon","range":"24\"","a":"1","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Anti-Infantry 4+","Devastating Wounds","Rapid Fire 1"]}]},{"id":"havoc-launcher","name":"Havoc launcher","type":"ranged","profiles":[{"name":"Havoc launcher","range":"48\"","a":"D6","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Blast"]}]}],"abilities":[{"id":"fire-support-death-guard","name":"Fire Support","label":"Fire Support","kind":"unit","wargear":null,"phases":["movement","shooting"],"text":""},{"id":"firing-deck","name":"Firing Deck","label":"Firing Deck 2","kind":"core","wargear":null,"phases":["movement","shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"nurgles-gift-death-guard","name":"Nurgle\u2019s Gift (Aura)","label":"Nurgle\u2019s Gift (Aura)","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":{"capacity":12,"excluded":[]},"rows":[{"name":"Chaos Rhino","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-tracks":"Armoured tracks","combi-bolter":"Combi-bolter","combi-weapon-chaos-rhino":"Combi-weapon","havoc-launcher":"Havoc launcher"},"loadout":{"rows":[{"name":"Chaos Rhino","label":"Chaos Rhino","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-tracks",1]]]},{"picks":1,"repeats":false,"choices":[[["combi-bolter",1],["combi-weapon-chaos-rhino",1],["havoc-launcher",1]],[["combi-bolter",1],["combi-weapon-chaos-rhino",1]],[["combi-bolter",1],["havoc-launcher",1]],[["combi-bolter",1]],[["combi-bolter",2],["havoc-launcher",1]],[["combi-bolter",2]],[["combi-weapon-chaos-rhino",1],["havoc-launcher",1]],[["havoc-launcher",1]]]}],"alternate":[],"template":[["armoured-tracks",1],["combi-bolter",1]],"bare":0,"caps":[["armoured-tracks",1],["combi-bolter",2],["combi-weapon-chaos-rhino",1],["havoc-launcher",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[3]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"chaos-spawn","name":"Chaos Spawn","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Beast","Chaos","Nurgle","Spawn","Chaos Spawn"],"factionKeywords":["Death Guard"],"owned":["Beast","Chaos","Nurgle","Spawn","Chaos Spawn","Death Guard"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[2,null,80,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","feel-no-pain","lethal-ichor-death-guard","scouts","nurgles-gift-death-guard"],"profiles":[{"name":"Chaos Spawn","stats":{"M":"8\"","T":"7","SV":"4+","W":"4","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"50mm","weapons":[{"id":"hideous-mutations","name":"Hideous mutations","type":"melee","profiles":[{"name":"Hideous mutations","range":"Melee","a":"D6+2","skill":"4+","s":"5","ap":"-1","d":"2","abilities":[]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 1","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 5+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"lethal-ichor-death-guard","name":"Lethal Ichor","label":"Lethal Ichor","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 6\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"nurgles-gift-death-guard","name":"Nurgle\u2019s Gift (Aura)","label":"Nurgle\u2019s Gift (Aura)","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Chaos Spawn","min":2,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"hideous-mutations":"Hideous mutations"},"loadout":{"rows":[{"name":"Chaos Spawn","label":"Chaos Spawn","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["hideous-mutations",1]]]}],"alternate":[],"template":[["hideous-mutations",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"daemon-prince-of-nurgle","name":"Daemon Prince of Nurgle","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Character","Chaos","Nurgle","Daemon","Daemon Prince","Daemon Prince of Nurgle"],"factionKeywords":["Death Guard"],"owned":["Monster","Character","Chaos","Nurgle","Daemon","Daemon Prince","Daemon Prince of Nurgle","Death Guard"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,185,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["death-guard-defenders-death-guard","fevered-strategist-death-guard","miasma-of-pestilence-death-guard","deadly-demise","nurgles-gift-death-guard"],"profiles":[{"name":"Daemon Prince of Nurgle","stats":{"M":"8\"","T":"12","SV":"2+","W":"10","LD":"6+","OC":"3","INV":"4+"},"notes":""}],"base":"60mm","weapons":[{"id":"hellforged-weapons","name":"Hellforged weapons","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"14","skill":"2+","s":"6","ap":"-1","d":"1","abilities":["Lethal Hits"]},{"name":"Strike","range":"Melee","a":"7","skill":"2+","s":"8","ap":"-2","d":"3","abilities":["Lethal Hits"]}]},{"id":"infernal-cannon","name":"Infernal cannon","type":"ranged","profiles":[{"name":"Infernal cannon","range":"24\"","a":"3","skill":"2+","s":"5","ap":"-1","d":"2","abilities":["Lethal Hits"]}]}],"abilities":[{"id":"death-guard-defenders-death-guard","name":"Death Guard Defenders","label":"Death Guard Defenders","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"fevered-strategist-death-guard","name":"Fevered Strategist","label":"Fevered Strategist","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"miasma-of-pestilence-death-guard","name":"Miasma of Pestilence (Aura)","label":"Miasma of Pestilence (Aura)","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"nurgles-gift-death-guard","name":"Nurgle\u2019s Gift (Aura)","label":"Nurgle\u2019s Gift (Aura)","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Daemon Prince of Nurgle","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"hellforged-weapons":"Hellforged weapons","infernal-cannon":"Infernal cannon"},"loadout":{"rows":[{"name":"Daemon Prince of Nurgle","label":"Daemon Prince of Nurgle","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["hellforged-weapons",1],["infernal-cannon",1]]]}],"alternate":[],"template":[["hellforged-weapons",1],["infernal-cannon",1]],"bare":0,"caps":[["hellforged-weapons",1],["infernal-cannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"daemon-prince-of-nurgle-with-wings","name":"Daemon Prince of Nurgle with Wings","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Character","Fly","Chaos","Nurgle","Daemon","Daemon Prince with Wings","Daemon Prince of Nurgle with Wings"],"factionKeywords":["Death Guard"],"owned":["Monster","Character","Fly","Chaos","Nurgle","Daemon","Daemon Prince with Wings","Daemon Prince of Nurgle with Wings","Death Guard"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,160,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["enfeebling-miasma-death-guard","horrifying-visage-death-guard","deep-strike","deadly-demise","nurgles-gift-death-guard"],"profiles":[{"name":"Daemon Prince of Nurgle with Wings","stats":{"M":"12\"","T":"11","SV":"2+","W":"10","LD":"6+","OC":"3","INV":"4+"},"notes":""}],"base":"60mm","weapons":[{"id":"hellforged-weapons","name":"Hellforged weapons","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"14","skill":"2+","s":"6","ap":"-1","d":"1","abilities":["Lethal Hits"]},{"name":"Strike","range":"Melee","a":"7","skill":"2+","s":"8","ap":"-2","d":"3","abilities":["Lethal Hits"]}]},{"id":"infernal-cannon-daemon-prince-of-nurgle-with-wings","name":"Infernal cannon","type":"ranged","profiles":[{"name":"Infernal cannon","range":"24\"","a":"3","skill":"2+","s":"7","ap":"-1","d":"2","abilities":["Lethal Hits"]}]}],"abilities":[{"id":"enfeebling-miasma-death-guard","name":"Enfeebling Miasma","label":"Enfeebling Miasma","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"horrifying-visage-death-guard","name":"Horrifying Visage","label":"Horrifying Visage","kind":"unit","wargear":null,"phases":["charge"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"nurgles-gift-death-guard","name":"Nurgle\u2019s Gift (Aura)","label":"Nurgle\u2019s Gift (Aura)","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Daemon Prince of Nurgle with Wings","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"hellforged-weapons":"Hellforged weapons","infernal-cannon-daemon-prince-of-nurgle-with-wings":"Infernal cannon"},"loadout":{"rows":[{"name":"Daemon Prince of Nurgle with Wings","label":"Daemon Prince of Nurgle with Wings","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["hellforged-weapons",1],["infernal-cannon-daemon-prince-of-nurgle-with-wings",1]]]}],"alternate":[],"template":[["hellforged-weapons",1],["infernal-cannon-daemon-prince-of-nurgle-with-wings",1]],"bare":0,"caps":[["hellforged-weapons",1],["infernal-cannon-daemon-prince-of-nurgle-with-wings",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"deathshroud-terminators","name":"Deathshroud Terminators","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Chaos","Nurgle","Terminator","Deathshroud Terminators"],"factionKeywords":["Death Guard"],"owned":["Infantry","Chaos","Nurgle","Terminator","Deathshroud Terminators","Death Guard"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,150,1,2],[4,6,305,1,2],[3,null,160,3,null],[4,6,315,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["death-approaches-death-guard","silent-bodyguard-death-guard","deep-strike","icon-of-despair-death-guard","nurgles-gift-death-guard"],"profiles":[{"name":"Deathshroud Terminator","stats":{"M":"5\"","T":"7","SV":"2+","W":"4","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"manreaper-deathshroud-terminators","name":"Manreaper","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"8","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Lethal Hits"]},{"name":"Strike","range":"Melee","a":"4","skill":"2+","s":"8","ap":"-2","d":"2","abilities":["Lethal Hits"]}]},{"id":"plaguespurt-gauntlet","name":"Plaguespurt gauntlet","type":"ranged","profiles":[{"name":"Plaguespurt gauntlet","range":"12\"","a":"D6","skill":"N/A","s":"3","ap":"0","d":"1","abilities":["Anti-Infantry 4+","Ignores Cover","Pistol","Torrent"]}]}],"abilities":[{"id":"death-approaches-death-guard","name":"Death Approaches","label":"Death Approaches","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"silent-bodyguard-death-guard","name":"Silent Bodyguard","label":"Silent Bodyguard","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"icon-of-despair-death-guard","name":"Icon of Despair (Aura)","label":"Icon of Despair (Aura)","kind":"unit","wargear":"icon-of-despair-aura","phases":["command"],"text":""},{"id":"nurgles-gift-death-guard","name":"Nurgle\u2019s Gift (Aura)","label":"Nurgle\u2019s Gift (Aura)","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Deathshroud Champion","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Deathshroud Terminator","min":2,"max":5,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"manreaper-deathshroud-terminators":"Manreaper","plaguespurt-gauntlet":"Plaguespurt gauntlet","icon-of-despair-aura":"Icon of Despair (Aura)"},"loadout":{"rows":[{"name":"Deathshroud Champion","label":"Deathshroud Champion","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["icon-of-despair-aura",1]]]},{"picks":1,"repeats":false,"choices":[[["manreaper-deathshroud-terminators",1],["plaguespurt-gauntlet",1]],[["manreaper-deathshroud-terminators",1],["plaguespurt-gauntlet",2]]]}],"alternate":[],"template":[["manreaper-deathshroud-terminators",1],["plaguespurt-gauntlet",1]],"bare":0,"caps":[["icon-of-despair-aura",1],["manreaper-deathshroud-terminators",1],["plaguespurt-gauntlet",2]],"individual":false},{"name":"Deathshroud Terminator","label":"Deathshroud Terminator","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["manreaper-deathshroud-terminators",1],["plaguespurt-gauntlet",1]]]}],"alternate":[],"template":[["manreaper-deathshroud-terminators",1],["plaguespurt-gauntlet",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[1,2],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[1,3],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"defiler","name":"Defiler","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Chaos","Nurgle","Daemon","Defiler"],"factionKeywords":["Death Guard"],"owned":["Vehicle","Walker","Chaos","Nurgle","Daemon","Defiler","Death Guard"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,300,1,1],[1,null,350,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[["hades-lascannon",15],["heavy-reaper-autocannon",15]],"abilityIds":["barrage-of-filth-death-guard","deadly-demise","scuttling-walker-death-guard","damaged","nurgles-gift-death-guard"],"profiles":[{"name":"Defiler","stats":{"M":"12\"","T":"11","SV":"3+","W":"18","LD":"6+","OC":"5","INV":"5+"},"notes":""}],"base":"160mm","weapons":[{"id":"shearing-claws","name":"Shearing claws","type":"melee","profiles":[{"name":"strike","range":"Melee","a":"5","skill":"3+","s":"16","ap":"-3","d":"D6+1","abilities":["Lethal Hits"]},{"name":"sweep","range":"Melee","a":"10","skill":"3+","s":"6","ap":"-2","d":"1","abilities":["Lethal Hits"]}]},{"id":"hades-battle-cannon","name":"Hades battle cannon","type":"ranged","profiles":[{"name":"Hades battle cannon","range":"48\"","a":"D6+3","skill":"3+","s":"10","ap":"-1","d":"3","abilities":["Lethal Hits","Blast"]}]},{"id":"excruciator-cannon","name":"Excruciator cannon","type":"ranged","profiles":[{"name":"Excruciator cannon","range":"36\"","a":"6","skill":"3+","s":"6","ap":"-1","d":"2","abilities":["Lethal Hits"]}]},{"id":"heavy-missile-launcher","name":"Heavy missile launcher","type":"ranged","profiles":[{"name":"krak","range":"48\"","a":"2","skill":"3+","s":"10","ap":"-2","d":"D6+1","abilities":["Lethal Hits"]},{"name":"frag","range":"48\"","a":"2D6","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Blast","Lethal Hits"]}]},{"id":"heavy-baleflamer","name":"Heavy baleflamer","type":"ranged","profiles":[{"name":"Heavy baleflamer","range":"12\"","a":"D6+3","skill":"N/A","s":"7","ap":"-2","d":"2","abilities":["Ignores Cover","Torrent"]}]},{"id":"ectoplasma-destructor","name":"Ectoplasma destructor","type":"ranged","profiles":[{"name":"Ectoplasma destructor","range":"36\"","a":"D6","skill":"3+","s":"12","ap":"-3","d":"3","abilities":["Blast","Lethal Hits"]}]},{"id":"magma-cutters","name":"Magma cutters","type":"ranged","profiles":[{"name":"Magma cutters","range":"12\"","a":"2","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Lethal Hits","Melta 2"]}]},{"id":"heavy-reaper-autocannon","name":"Heavy reaper autocannon","type":"ranged","profiles":[{"name":"Heavy reaper autocannon","range":"48\"","a":"4","skill":"3+","s":"9","ap":"-1","d":"3","abilities":["Devastating Wounds","Lethal Hits","Sustained Hits 1"]}]},{"id":"hades-lascannon","name":"Hades lascannon","type":"ranged","profiles":[{"name":"Hades lascannon","range":"48\"","a":"2","skill":"3+","s":"12","ap":"-3","d":"D6+1","abilities":["Lethal Hits"]}]},{"id":"electroscourge","name":"Electroscourge","type":"melee","profiles":[{"name":"Electroscourge","range":"Melee","a":"5","skill":"3+","s":"12","ap":"-2","d":"2","abilities":["Sustained Hits 2","Extra Attacks"]}]}],"abilities":[{"id":"barrage-of-filth-death-guard","name":"Barrage of Filth","label":"Barrage of Filth","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"scuttling-walker-death-guard","name":"Scuttling Walker","label":"Scuttling Walker","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-6 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"nurgles-gift-death-guard","name":"Nurgle\u2019s Gift (Aura)","label":"Nurgle\u2019s Gift (Aura)","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Defiler","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"shearing-claws":"Shearing claws","hades-battle-cannon":"Hades battle cannon","excruciator-cannon":"Excruciator cannon","heavy-missile-launcher":"Heavy missile launcher","heavy-baleflamer":"Heavy baleflamer","ectoplasma-destructor":"Ectoplasma destructor","magma-cutters":"Magma cutters","heavy-reaper-autocannon":"Heavy reaper autocannon","hades-lascannon":"Hades lascannon","electroscourge":"Electroscourge"},"loadout":{"rows":[{"name":"Defiler","label":"Defiler","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["ectoplasma-destructor",1]],[["hades-battle-cannon",1]]]},{"picks":1,"repeats":false,"choices":[[["electroscourge",1],["hades-lascannon",1]],[["electroscourge",1],["heavy-baleflamer",1]],[["electroscourge",1],["heavy-missile-launcher",1]],[["electroscourge",1],["heavy-reaper-autocannon",1]],[["hades-lascannon",1],["heavy-baleflamer",1]],[["hades-lascannon",1],["heavy-missile-launcher",1]],[["hades-lascannon",1],["heavy-reaper-autocannon",1]],[["hades-lascannon",2]],[["heavy-baleflamer",1],["heavy-missile-launcher",1]],[["heavy-baleflamer",1],["heavy-reaper-autocannon",1]],[["heavy-missile-launcher",1],["heavy-reaper-autocannon",1]],[["heavy-reaper-autocannon",2]]]},{"picks":1,"repeats":false,"choices":[[["excruciator-cannon",2]],[["magma-cutters",2]]]},{"picks":1,"repeats":false,"choices":[[["shearing-claws",1]]]}],"alternate":[],"template":[["excruciator-cannon",2],["hades-battle-cannon",1],["heavy-baleflamer",1],["heavy-missile-launcher",1],["shearing-claws",1]],"bare":0,"caps":[["ectoplasma-destructor",1],["electroscourge",2],["hades-battle-cannon",1],["hades-lascannon",2],["heavy-baleflamer",1],["heavy-missile-launcher",1],["heavy-reaper-autocannon",2],["shearing-claws",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[8],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"foetid-bloat-drone","name":"Foetid Bloat-Drone","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Fly","Chaos","Nurgle","Daemon","Foetid Bloat-Drone"],"factionKeywords":["Death Guard"],"owned":["Vehicle","Fly","Chaos","Nurgle","Daemon","Foetid Bloat-Drone","Death Guard"],"detachmentKeywords":[["Contagion Engines","contagion-engines"]],"choiceKeywords":[],"characterBase":false,"points":[[1,null,100,1,2],[1,null,110,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["hovering-death-death-guard","deadly-demise","nurgles-gift-death-guard"],"profiles":[{"name":"Foetid Bloat-Drone","stats":{"M":"10\"","T":"9","SV":"3+","W":"10","LD":"6+","OC":"3","INV":"5+"},"notes":""}],"base":"60mm","weapons":[{"id":"fleshmower","name":"Fleshmower","type":"melee","profiles":[{"name":"Fleshmower","range":"Melee","a":"10","skill":"3+","s":"7","ap":"-1","d":"2","abilities":["Lethal Hits"]}]},{"id":"plague-probe","name":"Plague probe","type":"melee","profiles":[{"name":"Plague probe","range":"Melee","a":"3","skill":"3+","s":"6","ap":"-1","d":"1","abilities":["Lethal Hits"]}]},{"id":"plaguespitter","name":"Plaguespitter","type":"ranged","profiles":[{"name":"Plaguespitter","range":"12\"","a":"D6","skill":"N/A","s":"6","ap":"-1","d":"1","abilities":["Anti-Infantry 2+","Ignores Cover","Torrent"]}]}],"abilities":[{"id":"hovering-death-death-guard","name":"Hovering Death","label":"Hovering Death","kind":"unit","wargear":null,"phases":["shooting","charge"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"nurgles-gift-death-guard","name":"Nurgle\u2019s Gift (Aura)","label":"Nurgle\u2019s Gift (Aura)","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Foetid Bloat-drone","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"fleshmower":"Fleshmower","plague-probe":"Plague probe","plaguespitter":"Plaguespitter"},"loadout":{"rows":[{"name":"Foetid Bloat-drone","label":"Foetid Bloat-drone","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["fleshmower",1]],[["plaguespitter",2]]]},{"picks":1,"repeats":false,"choices":[[["plague-probe",1]]]}],"alternate":[],"template":[["fleshmower",1],["plague-probe",1]],"bare":0,"caps":[["fleshmower",1],["plague-probe",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"foetid-bloat-drone-with-heavy-blight-launcher","name":"Foetid Bloat-Drone with Heavy Blight Launcher","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Fly","Chaos","Nurgle","Daemon","Foetid Bloat-drone with Heavy Blight Launcher"],"factionKeywords":["Death Guard"],"owned":["Vehicle","Fly","Chaos","Nurgle","Daemon","Foetid Bloat-drone with Heavy Blight Launcher","Death Guard","Foetid Bloat-Drone with Heavy Blight Launcher"],"detachmentKeywords":[["Contagion Engines","contagion-engines"]],"choiceKeywords":[],"characterBase":false,"points":[[1,null,125,1,2],[1,null,135,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["explosive-blight-death-guard","deadly-demise","nurgles-gift-death-guard"],"profiles":[{"name":"Foetid Bloat-Drone with Heavy Blight Launcher","stats":{"M":"10\"","T":"9","SV":"3+","W":"10","LD":"6+","OC":"3","INV":"5+"},"notes":""}],"base":"60mm","weapons":[{"id":"heavy-blight-launcher","name":"Heavy blight launcher","type":"ranged","profiles":[{"name":"Heavy blight launcher","range":"36\"","a":"D6+2","skill":"3+","s":"10","ap":"-2","d":"3","abilities":["Blast","Lethal Hits"]}]},{"id":"plague-probe","name":"Plague probe","type":"melee","profiles":[{"name":"Plague probe","range":"Melee","a":"3","skill":"3+","s":"6","ap":"-1","d":"1","abilities":["Lethal Hits"]}]}],"abilities":[{"id":"explosive-blight-death-guard","name":"Explosive Blight","label":"Explosive Blight","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"nurgles-gift-death-guard","name":"Nurgle\u2019s Gift (Aura)","label":"Nurgle\u2019s Gift (Aura)","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Foetid Bloat-drone","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"heavy-blight-launcher":"Heavy blight launcher","plague-probe":"Plague probe"},"loadout":{"rows":[{"name":"Foetid Bloat-drone","label":"Foetid Bloat-drone","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["heavy-blight-launcher",1]]]},{"picks":1,"repeats":false,"choices":[[["plague-probe",1]]]}],"alternate":[],"template":[["heavy-blight-launcher",1],["plague-probe",1]],"bare":0,"caps":[["heavy-blight-launcher",1],["plague-probe",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"foul-blightspawn","name":"Foul Blightspawn","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Grenades","Chaos","Nurgle","Foul Blightspawn"],"factionKeywords":["Death Guard"],"owned":["Infantry","Character","Grenades","Chaos","Nurgle","Foul Blightspawn","Death Guard"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,60,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["blinding-spray-death-guard","leader","putrefying-stink-death-guard","nurgles-gift-death-guard"],"profiles":[{"name":"Foul Blightspawn","stats":{"M":"5\"","T":"6","SV":"3+","W":"4","LD":"6+","OC":"1","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"close-combat-weapon","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"4","skill":"3+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"plague-sprayer","name":"Plague sprayer","type":"ranged","profiles":[{"name":"Plague sprayer","range":"12\"","a":"D6","skill":"N/A","s":"7","ap":"-2","d":"2","abilities":["Anti-Infantry 2+","Ignores Cover","Torrent"]}]}],"abilities":[{"id":"blinding-spray-death-guard","name":"Blinding Spray","label":"Blinding Spray","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"putrefying-stink-death-guard","name":"Putrefying Stink","label":"Putrefying Stink","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"nurgles-gift-death-guard","name":"Nurgle\u2019s Gift (Aura)","label":"Nurgle\u2019s Gift (Aura)","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Foul Blightspawn","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon":"Close combat weapon","plague-sprayer":"Plague sprayer"},"loadout":{"rows":[{"name":"Foul Blightspawn","label":"Foul Blightspawn","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1],["plague-sprayer",1]]]}],"alternate":[],"template":[["close-combat-weapon",1],["plague-sprayer",1]],"bare":0,"caps":[["close-combat-weapon",1],["plague-sprayer",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["plague-marines"],"groups":[]}},{"id":"helbrute","name":"Helbrute","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Chaos","Nurgle","Helbrute"],"factionKeywords":["Death Guard"],"owned":["Vehicle","Walker","Chaos","Nurgle","Helbrute","Death Guard"],"detachmentKeywords":[["Contagion Engines","contagion-engines"]],"choiceKeywords":[],"characterBase":false,"points":[[1,null,105,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","diseased-malice-death-guard","froth-spattered-frenzy-death-guard","nurgles-gift-death-guard"],"profiles":[{"name":"Helbrute","stats":{"M":"7\"","T":"9","SV":"2+","W":"8","LD":"6+","OC":"3","INV":"-"},"notes":""}],"base":"60mm","weapons":[{"id":"close-combat-weapon-helbrute","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"5","skill":"3+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"combi-bolter","name":"Combi-bolter","type":"ranged","profiles":[{"name":"Combi-bolter","range":"24\"","a":"2","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Lethal Hits","Rapid Fire 2"]}]},{"id":"heavy-flamer","name":"Heavy flamer","type":"ranged","profiles":[{"name":"Heavy flamer","range":"12\"","a":"D6","skill":"N/A","s":"5","ap":"-1","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"helbrute-fist","name":"Helbrute fist","type":"melee","profiles":[{"name":"Helbrute fist","range":"Melee","a":"5","skill":"3+","s":"12","ap":"-2","d":"3","abilities":[]}]},{"id":"helbrute-hammer","name":"Helbrute hammer","type":"melee","profiles":[{"name":"Helbrute hammer","range":"Melee","a":"4","skill":"3+","s":"14","ap":"-3","d":"D6+1","abilities":[]}]},{"id":"missile-launcher","name":"Missile launcher","type":"ranged","profiles":[{"name":"Krak","range":"48\"","a":"1","skill":"3+","s":"9","ap":"-2","d":"D6","abilities":[]},{"name":"Frag","range":"48\"","a":"D6","skill":"3+","s":"4","ap":"0","d":"1","abilities":["Blast"]}]},{"id":"multi-melta","name":"Multi-melta","type":"ranged","profiles":[{"name":"Multi-melta","range":"18\"","a":"2","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Lethal Hits","Melta 2"]}]},{"id":"plasma-cannon","name":"Plasma cannon","type":"ranged","profiles":[{"name":"Plasma cannon","range":"36\"","a":"D3","skill":"3+","s":"8","ap":"-3","d":"3","abilities":["Blast","Hazardous","Lethal Hits"]}]},{"id":"power-scourge","name":"Power scourge","type":"melee","profiles":[{"name":"Power scourge","range":"Melee","a":"8","skill":"3+","s":"7","ap":"-1","d":"2","abilities":[]}]},{"id":"twin-autocannon","name":"Twin autocannon","type":"ranged","profiles":[{"name":"Twin autocannon","range":"48\"","a":"2","skill":"3+","s":"10","ap":"-1","d":"3","abilities":["Lethal Hits","Twin-linked"]}]},{"id":"twin-heavy-bolter","name":"Twin heavy bolter","type":"ranged","profiles":[{"name":"Twin heavy bolter","range":"36\"","a":"3","skill":"3+","s":"5","ap":"-1","d":"2","abilities":["Lethal Hits","Sustained Hits 1","Twin-linked"]}]},{"id":"twin-lascannon","name":"Twin lascannon","type":"ranged","profiles":[{"name":"Twin lascannon","range":"48\"","a":"1","skill":"3+","s":"12","ap":"-3","d":"D6+1","abilities":["Twin-linked"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 1","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"diseased-malice-death-guard","name":"Diseased Malice","label":"Diseased Malice","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"froth-spattered-frenzy-death-guard","name":"Froth-spattered Frenzy","label":"Froth-spattered Frenzy","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"nurgles-gift-death-guard","name":"Nurgle\u2019s Gift (Aura)","label":"Nurgle\u2019s Gift (Aura)","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Death Guard Helbrute","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon-helbrute":"Close combat weapon","combi-bolter":"Combi-bolter","heavy-flamer":"Heavy flamer","helbrute-fist":"Helbrute fist","helbrute-hammer":"Helbrute hammer","missile-launcher":"Missile launcher","multi-melta":"Multi-melta","plasma-cannon":"Plasma cannon","power-scourge":"Power scourge","twin-autocannon":"Twin autocannon","twin-heavy-bolter":"Twin heavy bolter","twin-lascannon":"Twin lascannon"},"loadout":{"rows":[{"name":"Death Guard Helbrute","label":"Death Guard Helbrute","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-helbrute",1]]]},{"picks":1,"repeats":false,"choices":[[["combi-bolter",1],["heavy-flamer",1],["helbrute-fist",2]],[["combi-bolter",1],["helbrute-fist",1],["helbrute-hammer",1]],[["combi-bolter",1],["helbrute-fist",1],["missile-launcher",1]],[["combi-bolter",1],["helbrute-fist",1],["multi-melta",1]],[["combi-bolter",1],["helbrute-fist",1],["plasma-cannon",1]],[["combi-bolter",1],["helbrute-fist",1],["power-scourge",1]],[["combi-bolter",1],["helbrute-fist",1],["twin-autocannon",1]],[["combi-bolter",1],["helbrute-fist",1],["twin-heavy-bolter",1]],[["combi-bolter",1],["helbrute-fist",1],["twin-lascannon",1]],[["combi-bolter",1],["helbrute-fist",2]],[["combi-bolter",2],["helbrute-fist",2]],[["heavy-flamer",1],["helbrute-fist",1],["helbrute-hammer",1]],[["heavy-flamer",1],["helbrute-fist",1],["missile-launcher",1]],[["heavy-flamer",1],["helbrute-fist",1],["multi-melta",1]],[["heavy-flamer",1],["helbrute-fist",1],["plasma-cannon",1]],[["heavy-flamer",1],["helbrute-fist",1],["power-scourge",1]],[["heavy-flamer",1],["helbrute-fist",1],["twin-autocannon",1]],[["heavy-flamer",1],["helbrute-fist",1],["twin-heavy-bolter",1]],[["heavy-flamer",1],["helbrute-fist",1],["twin-lascannon",1]],[["heavy-flamer",1],["helbrute-fist",2]],[["heavy-flamer",2],["helbrute-fist",2]],[["helbrute-fist",1],["helbrute-hammer",1]],[["helbrute-fist",1],["missile-launcher",1]],[["helbrute-fist",1],["multi-melta",1]],[["helbrute-fist",1],["plasma-cannon",1]],[["helbrute-fist",1],["power-scourge",1]],[["helbrute-fist",1],["twin-autocannon",1]],[["helbrute-fist",1],["twin-heavy-bolter",1]],[["helbrute-fist",1],["twin-lascannon",1]],[["helbrute-fist",2]],[["helbrute-hammer",1],["missile-launcher",1]],[["helbrute-hammer",1],["multi-melta",1]],[["helbrute-hammer",1],["plasma-cannon",1]],[["helbrute-hammer",1],["twin-autocannon",1]],[["helbrute-hammer",1],["twin-heavy-bolter",1]],[["helbrute-hammer",1],["twin-lascannon",1]],[["missile-launcher",1],["multi-melta",1]],[["missile-launcher",1],["plasma-cannon",1]],[["missile-launcher",1],["power-scourge",1]],[["missile-launcher",1],["twin-autocannon",1]],[["missile-launcher",1],["twin-heavy-bolter",1]],[["missile-launcher",1],["twin-lascannon",1]],[["multi-melta",1],["power-scourge",1]],[["plasma-cannon",1],["power-scourge",1]],[["power-scourge",1],["twin-autocannon",1]],[["power-scourge",1],["twin-heavy-bolter",1]],[["power-scourge",1],["twin-lascannon",1]]]}],"alternate":[],"template":[["close-combat-weapon-helbrute",1],["helbrute-fist",1],["multi-melta",1]],"bare":0,"caps":[["close-combat-weapon-helbrute",1],["helbrute-fist",2],["helbrute-hammer",1],["missile-launcher",1],["multi-melta",1],["plasma-cannon",1],["power-scourge",1],["twin-autocannon",1],["twin-heavy-bolter",1],["twin-lascannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[23]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"icon-bearer","name":"Icon Bearer","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Grenades","Chaos","Nurgle","Icon Bearer"],"factionKeywords":["Death Guard"],"owned":["Infantry","Character","Grenades","Chaos","Nurgle","Icon Bearer","Death Guard"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,45,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["blessed-icon-of-disease-death-guard","leader","unclean-icon-death-guard","nurgles-gift-death-guard"],"profiles":[{"name":"Icon Bearer","stats":{"M":"5\"","T":"6","SV":"3+","W":"4","LD":"5+","OC":"1","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"boltgun-icon-bearer","name":"Boltgun","type":"ranged","profiles":[{"name":"Boltgun","range":"24\"","a":"2","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Lethal Hits"]}]},{"id":"plague-knife","name":"Plague knife","type":"melee","profiles":[{"name":"Plague knife","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Lethal Hits"]}]}],"abilities":[{"id":"blessed-icon-of-disease-death-guard","name":"Blessed Icon of Disease","label":"Blessed Icon of Disease","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"unclean-icon-death-guard","name":"Unclean Icon","label":"Unclean Icon","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"nurgles-gift-death-guard","name":"Nurgle\u2019s Gift (Aura)","label":"Nurgle\u2019s Gift (Aura)","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Icon Bearer","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"boltgun-icon-bearer":"Boltgun","plague-knife":"Plague knife"},"loadout":{"rows":[{"name":"Icon Bearer","label":"Icon Bearer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["boltgun-icon-bearer",1],["plague-knife",1]]]}],"alternate":[],"template":[["boltgun-icon-bearer",1],["plague-knife",1]],"bare":0,"caps":[["boltgun-icon-bearer",1],["plague-knife",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["plague-marines"],"groups":[]}},{"id":"lord-of-contagion","name":"Lord of Contagion","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Grenades","Chaos","Nurgle","Terminator","Lord of Contagion"],"factionKeywords":["Death Guard"],"owned":["Infantry","Character","Grenades","Chaos","Nurgle","Terminator","Lord of Contagion","Death Guard"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,110,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deep-strike","leader","unholy-resilience-death-guard","vector-of-disease-death-guard","nurgles-gift-death-guard"],"profiles":[{"name":"Lord of Contagion","stats":{"M":"5\"","T":"7","SV":"2+","W":"6","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"manreaper","name":"Manreaper","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"10","skill":"2+","s":"6","ap":"-1","d":"1","abilities":["Lethal Hits"]},{"name":"Strike","range":"Melee","a":"5","skill":"2+","s":"9","ap":"-2","d":"3","abilities":["Lethal Hits"]}]}],"abilities":[{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"unholy-resilience-death-guard","name":"Unholy Resilience","label":"Unholy Resilience","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"vector-of-disease-death-guard","name":"Vector of Disease","label":"Vector of Disease","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"nurgles-gift-death-guard","name":"Nurgle\u2019s Gift (Aura)","label":"Nurgle\u2019s Gift (Aura)","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Lord of Contagion","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"manreaper":"Manreaper"},"loadout":{"rows":[{"name":"Lord of Contagion","label":"Lord of Contagion","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["manreaper",1]]]}],"alternate":[],"template":[["manreaper",1]],"bare":0,"caps":[["manreaper",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["blightlord-terminators","deathshroud-terminators"],"groups":[]}},{"id":"lord-of-poxes","name":"Lord of Poxes","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Grenades","Chaos","Nurgle","Lord of Poxes"],"factionKeywords":["Death Guard"],"owned":["Infantry","Character","Grenades","Chaos","Nurgle","Lord of Poxes","Death Guard"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,65,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["gift-of-poxes-death-guard","leader","shroud-of-disease-death-guard","nurgles-gift-death-guard"],"profiles":[{"name":"Lord of Poxes","stats":{"M":"5\"","T":"6","SV":"3+","W":"5","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"great-plague-blade","name":"Great plague blade","type":"melee","profiles":[{"name":"Great plague blade","range":"Melee","a":"6","skill":"2+","s":"8","ap":"-2","d":"2","abilities":["Devastating Wounds","Lethal Hits"]}]},{"id":"plasma-pistol","name":"Plasma pistol","type":"ranged","profiles":[{"name":"Standard","range":"12\"","a":"1","skill":"2+","s":"7","ap":"-2","d":"1","abilities":["Pistol"]},{"name":"Supercharge","range":"12\"","a":"1","skill":"2+","s":"8","ap":"-3","d":"2","abilities":["Hazardous","Pistol"]}]}],"abilities":[{"id":"gift-of-poxes-death-guard","name":"Gift of Poxes","label":"Gift of Poxes","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"shroud-of-disease-death-guard","name":"Shroud of Disease","label":"Shroud of Disease","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"nurgles-gift-death-guard","name":"Nurgle\u2019s Gift (Aura)","label":"Nurgle\u2019s Gift (Aura)","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Lord of Poxes","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"great-plague-blade":"Great plague blade","plasma-pistol":"Plasma pistol"},"loadout":{"rows":[{"name":"Lord of Poxes","label":"Lord of Poxes","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["great-plague-blade",1],["plasma-pistol",1]]]}],"alternate":[],"template":[["great-plague-blade",1],["plasma-pistol",1]],"bare":0,"caps":[["great-plague-blade",1],["plasma-pistol",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["plague-marines"],"groups":[]}},{"id":"lord-of-virulence","name":"Lord of Virulence","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Chaos","Nurgle","Terminator","Lord of Virulence"],"factionKeywords":["Death Guard"],"owned":["Infantry","Character","Chaos","Nurgle","Terminator","Lord of Virulence","Death Guard"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,90,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["blight-bombardment-death-guard","leader","virulent-aura-death-guard","deep-strike","nurgles-gift-death-guard"],"profiles":[{"name":"Lord of Virulence","stats":{"M":"5\"","T":"7","SV":"2+","W":"6","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"50mm","weapons":[{"id":"power-fist-lord-of-virulence","name":"Power fist","type":"melee","profiles":[{"name":"Power fist","range":"Melee","a":"5","skill":"2+","s":"8","ap":"-2","d":"2","abilities":["Lethal Hits"]}]},{"id":"twin-plague-spewer","name":"Twin plague spewer","type":"ranged","profiles":[{"name":"Twin plague spewer","range":"12\"","a":"D6","skill":"N/A","s":"5","ap":"-1","d":"1","abilities":["Anti-Infantry 2+","Ignores Cover","Torrent","Twin-linked"]}]}],"abilities":[{"id":"blight-bombardment-death-guard","name":"Blight Bombardment","label":"Blight Bombardment","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"virulent-aura-death-guard","name":"Virulent Aura","label":"Virulent Aura","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"nurgles-gift-death-guard","name":"Nurgle\u2019s Gift (Aura)","label":"Nurgle\u2019s Gift (Aura)","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Lord of Virulence","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"power-fist-lord-of-virulence":"Power fist","twin-plague-spewer":"Twin plague spewer"},"loadout":{"rows":[{"name":"Lord of Virulence","label":"Lord of Virulence","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["power-fist-lord-of-virulence",1],["twin-plague-spewer",1]]]}],"alternate":[],"template":[["power-fist-lord-of-virulence",1],["twin-plague-spewer",1]],"bare":0,"caps":[["power-fist-lord-of-virulence",1],["twin-plague-spewer",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["blightlord-terminators","deathshroud-terminators"],"groups":[]}},{"id":"malignant-plaguecaster","name":"Malignant Plaguecaster","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Psyker","Chaos","Nurgle","Malignant Plaguecaster"],"factionKeywords":["Death Guard"],"owned":["Infantry","Character","Psyker","Chaos","Nurgle","Malignant Plaguecaster","Death Guard"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,60,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["gift-of-contagion-death-guard","leader","pestilent-fallout-death-guard","nurgles-gift-death-guard"],"profiles":[{"name":"Malignant Plaguecaster","stats":{"M":"5\"","T":"6","SV":"3+","W":"4","LD":"6+","OC":"1","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"bolt-pistol","name":"Bolt pistol","type":"ranged","profiles":[{"name":"Bolt pistol","range":"12\"","a":"1","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Lethal Hits","Pistol"]}]},{"id":"corrupted-staff","name":"Corrupted staff","type":"melee","profiles":[{"name":"Corrupted staff","range":"Melee","a":"4","skill":"3+","s":"6","ap":"-1","d":"D3","abilities":["Lethal Hits","Psychic"]}]},{"id":"plague-wind","name":"Plague Wind","type":"ranged","profiles":[{"name":"Witchfire","range":"12\"","a":"D6","skill":"N/A","s":"4","ap":"-1","d":"D3","abilities":["Psychic","Torrent"]},{"name":"Focused witchfire","range":"12\"","a":"D6+3","skill":"N/A","s":"6","ap":"-2","d":"D3","abilities":["Hazardous","Psychic","Torrent"]}]}],"abilities":[{"id":"gift-of-contagion-death-guard","name":"Gift of Contagion (Psychic)","label":"Gift of Contagion (Psychic)","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"pestilent-fallout-death-guard","name":"Pestilent Fallout (Psychic)","label":"Pestilent Fallout (Psychic)","kind":"unit","wargear":null,"phases":["movement","shooting"],"text":""},{"id":"nurgles-gift-death-guard","name":"Nurgle\u2019s Gift (Aura)","label":"Nurgle\u2019s Gift (Aura)","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Malignant Plaguecaster","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"bolt-pistol":"Bolt pistol","corrupted-staff":"Corrupted staff","plague-wind":"Plague Wind"},"loadout":{"rows":[{"name":"Malignant Plaguecaster","label":"Malignant Plaguecaster","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bolt-pistol",1],["corrupted-staff",1],["plague-wind",1]]]}],"alternate":[],"template":[["bolt-pistol",1],["corrupted-staff",1],["plague-wind",1]],"bare":0,"caps":[["bolt-pistol",1],["corrupted-staff",1],["plague-wind",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["plague-marines","poxwalkers"],"groups":[]}},{"id":"miasmic-malignifier","name":"Miasmic Malignifier","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Fortification","Chaos","Nurgle","Miasmic Malignifier","Frame"],"factionKeywords":["Death Guard"],"owned":["Fortification","Chaos","Nurgle","Miasmic Malignifier","Frame","Death Guard"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,105,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["diseased-cover-death-guard","fortification-death-guard","putrescent-fog-death-guard","deadly-demise","nurgles-gift-death-guard"],"profiles":[{"name":"Miasmic Malignifier","stats":{"M":"-","T":"10","SV":"3+","W":"12","LD":"6+","OC":"0","INV":"-"},"notes":""}],"base":"Hull","weapons":[{"id":"miasmic-gouts","name":"Miasmic gouts","type":"ranged","profiles":[{"name":"Miasmic gouts","range":"9\"","a":"2D6","skill":"N/A","s":"3","ap":"0","d":"1","abilities":["Ignores Cover","Torrent"]}]}],"abilities":[{"id":"diseased-cover-death-guard","name":"Diseased Cover","label":"Diseased Cover","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"fortification-death-guard","name":"Fortification","label":"Fortification","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"putrescent-fog-death-guard","name":"Putrescent Fog","label":"Putrescent Fog","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"nurgles-gift-death-guard","name":"Nurgle\u2019s Gift (Aura)","label":"Nurgle\u2019s Gift (Aura)","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Miasmic Malignifier","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"miasmic-gouts":"Miasmic gouts"},"loadout":{"rows":[{"name":"Miasmic Malignifier","label":"Miasmic Malignifier","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["miasmic-gouts",1]]]}],"alternate":[],"template":[["miasmic-gouts",1]],"bare":0,"caps":[["miasmic-gouts",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"mortarion","name":"Mortarion","role":"epic-hero","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Primarch","Mortarion","Character","Psyker","Fly","Epic Hero","Grenades","Chaos","Nurgle","Daemon"],"factionKeywords":["Death Guard"],"owned":["Monster","Primarch","Mortarion","Character","Psyker","Fly","Epic Hero","Grenades","Chaos","Nurgle","Daemon","Death Guard"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,375,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","host-of-plagues-death-guard","lord-of-the-death-guard","supreme-commander-death-guard","deep-strike","feel-no-pain","damaged","nurgles-gift-death-guard"],"profiles":[{"name":"Mortarion","stats":{"M":"10\"","T":"12","SV":"2+","W":"16","LD":"5+","OC":"6","INV":"4+"},"notes":""}],"base":"100mm","weapons":[{"id":"lantern","name":"Lantern","type":"ranged","profiles":[{"name":"Lantern","range":"24\"","a":"1","skill":"2+","s":"10","ap":"-3","d":"3","abilities":["Pistol","Sustained Hits D3"]}]},{"id":"rotwind","name":"Rotwind","type":"ranged","profiles":[{"name":"Rotwind","range":"24\"","a":"D6+3","skill":"2+","s":"7","ap":"-2","d":"1","abilities":["Blast","Devastating Wounds","Lethal Hits","Psychic"]}]},{"id":"silence","name":"Silence","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"15","skill":"2+","s":"8","ap":"-2","d":"2","abilities":["Lethal Hits","Sustained Hits 1"]},{"name":"Strike","range":"Melee","a":"5","skill":"2+","s":"14","ap":"-3","d":"D6+1","abilities":["Devastating Wounds","Lethal Hits"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"host-of-plagues-death-guard","name":"Host of Plagues","label":"Host of Plagues","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"lord-of-the-death-guard","name":"Lord of the Death Guard","label":"Lord of the Death Guard","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"supreme-commander-death-guard","name":"Supreme Commander","label":"Supreme Commander","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 5+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-6 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"nurgles-gift-death-guard","name":"Nurgle\u2019s Gift (Aura)","label":"Nurgle\u2019s Gift (Aura)","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Mortarion","min":1,"max":1,"leader":false,"supreme":true,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"lantern":"Lantern","rotwind":"Rotwind","silence":"Silence"},"loadout":{"rows":[{"name":"Mortarion","label":"Mortarion","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["lantern",1],["rotwind",1],["silence",1]]]}],"alternate":[],"template":[["lantern",1],["rotwind",1],["silence",1]],"bare":0,"caps":[["lantern",1],["rotwind",1],["silence",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"myphitic-blight-haulers","name":"Myphitic Blight-haulers","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Smoke","Chaos","Nurgle","Daemon","Myphitic Blight-Hauler","Myphitic Blight-haulers"],"factionKeywords":["Death Guard"],"owned":["Vehicle","Smoke","Chaos","Nurgle","Daemon","Myphitic Blight-Hauler","Myphitic Blight-haulers","Death Guard"],"detachmentKeywords":[["Contagion Engines","contagion-engines"]],"choiceKeywords":[],"characterBase":false,"points":[[1,null,95,null,null],[2,null,190,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["tank-hunters-death-guard","deadly-demise","nurgles-gift-death-guard"],"profiles":[{"name":"Myphitic Blight-haulers","stats":{"M":"10\"","T":"9","SV":"3+","W":"10","LD":"6+","OC":"3","INV":"5+"},"notes":""}],"base":"80mm","weapons":[{"id":"bile-spurt","name":"Bile spurt","type":"ranged","profiles":[{"name":"Bile spurt","range":"12\"","a":"3","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Lethal Hits"]}]},{"id":"gnashing-maw","name":"Gnashing maw","type":"melee","profiles":[{"name":"Gnashing maw","range":"Melee","a":"4","skill":"3+","s":"6","ap":"-1","d":"1","abilities":["Lethal Hits"]}]},{"id":"missile-launcher","name":"Missile launcher","type":"ranged","profiles":[{"name":"Krak","range":"48\"","a":"1","skill":"3+","s":"9","ap":"-2","d":"D6","abilities":[]},{"name":"Frag","range":"48\"","a":"D6","skill":"3+","s":"4","ap":"0","d":"1","abilities":["Blast"]}]},{"id":"multi-melta","name":"Multi-melta","type":"ranged","profiles":[{"name":"Multi-melta","range":"18\"","a":"2","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Lethal Hits","Melta 2"]}]}],"abilities":[{"id":"tank-hunters-death-guard","name":"Tank Hunters","label":"Tank Hunters","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"nurgles-gift-death-guard","name":"Nurgle\u2019s Gift (Aura)","label":"Nurgle\u2019s Gift (Aura)","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Myphitic Blight-hauler","min":1,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"bile-spurt":"Bile spurt","gnashing-maw":"Gnashing maw","missile-launcher":"Missile launcher","multi-melta":"Multi-melta"},"loadout":{"rows":[{"name":"Myphitic Blight-hauler","label":"Myphitic Blight-hauler","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bile-spurt",1],["gnashing-maw",1],["missile-launcher",1],["multi-melta",1]]]}],"alternate":[],"template":[["bile-spurt",1],["gnashing-maw",1],["missile-launcher",1],["multi-melta",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"noxious-blightbringer","name":"Noxious Blightbringer","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Chaos","Nurgle","Noxious Blightbringer"],"factionKeywords":["Death Guard"],"owned":["Infantry","Character","Chaos","Nurgle","Noxious Blightbringer","Death Guard"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,50,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["leader","sickening-vitality-death-guard","tocsin-of-misery-death-guard","nurgles-gift-death-guard"],"profiles":[{"name":"Noxious Blightbringer","stats":{"M":"5\"","T":"6","SV":"3+","W":"4","LD":"6+","OC":"1","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"cursed-plague-bell","name":"Cursed plague bell","type":"melee","profiles":[{"name":"Cursed plague bell","range":"Melee","a":"5","skill":"3+","s":"4","ap":"0","d":"2","abilities":["Anti-Psyker 2+","Lethal Hits"]}]},{"id":"plasma-pistol-noxious-blightbringer","name":"Plasma pistol","type":"ranged","profiles":[{"name":"Standard","range":"12\"","a":"1","skill":"3+","s":"7","ap":"-2","d":"1","abilities":["Pistol"]},{"name":"Supercharge","range":"12\"","a":"1","skill":"3+","s":"8","ap":"-3","d":"2","abilities":["Hazardous","Pistol"]}]}],"abilities":[{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"sickening-vitality-death-guard","name":"Sickening Vitality","label":"Sickening Vitality","kind":"unit","wargear":null,"phases":["movement","charge"],"text":""},{"id":"tocsin-of-misery-death-guard","name":"Tocsin of Misery (Aura)","label":"Tocsin of Misery (Aura)","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"nurgles-gift-death-guard","name":"Nurgle\u2019s Gift (Aura)","label":"Nurgle\u2019s Gift (Aura)","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Noxious Blightbringer","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"cursed-plague-bell":"Cursed plague bell","plasma-pistol-noxious-blightbringer":"Plasma pistol"},"loadout":{"rows":[{"name":"Noxious Blightbringer","label":"Noxious Blightbringer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["cursed-plague-bell",1],["plasma-pistol-noxious-blightbringer",1]]]}],"alternate":[],"template":[["cursed-plague-bell",1],["plasma-pistol-noxious-blightbringer",1]],"bare":0,"caps":[["cursed-plague-bell",1],["plasma-pistol-noxious-blightbringer",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["plague-marines","poxwalkers"],"groups":[]}},{"id":"plague-marines","name":"Plague Marines","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Battleline","Grenades","Chaos","Nurgle","Plague Marines"],"factionKeywords":["Death Guard"],"owned":["Infantry","Battleline","Grenades","Chaos","Nurgle","Plague Marines","Death Guard"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,90,null,null],[6,7,125,null,null],[8,10,175,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["icon-of-despair-death-guard","infused-with-the-blessings-of-nurgle-death-guard","nurgles-gift-death-guard"],"profiles":[{"name":"Plague Marine","stats":{"M":"5\"","T":"6","SV":"3+","W":"2","LD":"6+","OC":"2","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"blight-launcher","name":"Blight launcher","type":"ranged","profiles":[{"name":"Blight launcher","range":"24\"","a":"D3","skill":"3+","s":"6","ap":"-1","d":"2","abilities":["Blast","Lethal Hits"]}]},{"id":"bolt-pistol","name":"Bolt pistol","type":"ranged","profiles":[{"name":"Bolt pistol","range":"12\"","a":"1","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Lethal Hits","Pistol"]}]},{"id":"boltgun-plague-marines","name":"Boltgun","type":"ranged","profiles":[{"name":"Boltgun","range":"24\"","a":"2","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Lethal Hits"]}]},{"id":"bubotic-weapons","name":"Bubotic weapons","type":"melee","profiles":[{"name":"Bubotic weapons","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"1","abilities":["Lethal Hits"]}]},{"id":"heavy-plague-weapon","name":"Heavy plague weapon","type":"melee","profiles":[{"name":"Heavy plague weapon","range":"Melee","a":"3","skill":"4+","s":"8","ap":"-2","d":"2","abilities":["Lethal Hits"]}]},{"id":"meltagun","name":"Meltagun","type":"ranged","profiles":[{"name":"Meltagun","range":"12\"","a":"1","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2"]}]},{"id":"plague-belcher","name":"Plague belcher","type":"ranged","profiles":[{"name":"Plague belcher","range":"12\"","a":"D6","skill":"N/A","s":"4","ap":"0","d":"1","abilities":["Anti-Infantry 4+","Ignores Cover","Torrent"]}]},{"id":"plague-knives-plague-marines","name":"Plague knives","type":"melee","profiles":[{"name":"Plague knives","range":"Melee","a":"3","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Lethal Hits"]}]},{"id":"plague-spewer","name":"Plague spewer","type":"ranged","profiles":[{"name":"Plague spewer","range":"12\"","a":"D6","skill":"N/A","s":"5","ap":"-1","d":"1","abilities":["Anti-Infantry 2+","Ignores Cover","Torrent"]}]},{"id":"plasma-gun","name":"Plasma gun","type":"ranged","profiles":[{"name":"Standard","range":"24\"","a":"1","skill":"3+","s":"7","ap":"-2","d":"1","abilities":["Rapid Fire 1"]},{"name":"Supercharge","range":"24\"","a":"1","skill":"3+","s":"8","ap":"-3","d":"2","abilities":["Hazardous","Rapid Fire 1"]}]},{"id":"plasma-pistol-plague-marines","name":"Plasma pistol","type":"ranged","profiles":[{"name":"Standard","range":"12\"","a":"1","skill":"3+","s":"7","ap":"-2","d":"1","abilities":["Pistol"]},{"name":"Supercharge","range":"12\"","a":"1","skill":"3+","s":"8","ap":"-3","d":"2","abilities":["Hazardous","Pistol"]}]},{"id":"power-fist","name":"Power fist","type":"melee","profiles":[{"name":"Power fist","range":"Melee","a":"3","skill":"3+","s":"8","ap":"-2","d":"2","abilities":["Lethal Hits"]}]}],"abilities":[{"id":"icon-of-despair-death-guard","name":"Icon of Despair (Aura)","label":"Icon of Despair (Aura)","kind":"unit","wargear":"icon-of-despair-aura","phases":["command"],"text":""},{"id":"infused-with-the-blessings-of-nurgle-death-guard","name":"Infused with the Blessings of Nurgle","label":"Infused with the Blessings of Nurgle","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"nurgles-gift-death-guard","name":"Nurgle\u2019s Gift (Aura)","label":"Nurgle\u2019s Gift (Aura)","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Plague Champion","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Plague Marine","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"blight-launcher":"Blight launcher","bolt-pistol":"Bolt pistol","boltgun-plague-marines":"Boltgun","bubotic-weapons":"Bubotic weapons","heavy-plague-weapon":"Heavy plague weapon","meltagun":"Meltagun","plague-belcher":"Plague belcher","plague-knives-plague-marines":"Plague knives","plague-spewer":"Plague spewer","plasma-gun":"Plasma gun","plasma-pistol-plague-marines":"Plasma pistol","power-fist":"Power fist","icon-of-despair-aura":"Icon of Despair (Aura)"},"loadout":{"rows":[{"name":"Plague Champion","label":"Plague Champion","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bolt-pistol",1]],[["boltgun-plague-marines",1]],[["plasma-gun",1]],[["plasma-pistol-plague-marines",1]]]},{"picks":1,"repeats":false,"choices":[[["bubotic-weapons",1]],[["plague-knives-plague-marines",1]],[["power-fist",1]]]}],"alternate":[],"template":[["boltgun-plague-marines",1],["plague-knives-plague-marines",1]],"bare":0,"caps":[["bolt-pistol",1],["boltgun-plague-marines",1],["bubotic-weapons",1],["plague-knives-plague-marines",1],["plasma-gun",1],["plasma-pistol-plague-marines",1],["power-fist",1]],"individual":false},{"name":"Plague Marine","label":"Plague Marine","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["blight-launcher",1]],[["boltgun-plague-marines",1],["icon-of-despair-aura",1]],[["boltgun-plague-marines",1]],[["bubotic-weapons",1]],[["heavy-plague-weapon",1]],[["meltagun",1]],[["plague-belcher",1]],[["plague-spewer",1]],[["plasma-gun",1]]]},{"picks":1,"repeats":false,"choices":[[["plague-knives-plague-marines",1]]]}],"alternate":[],"template":[["boltgun-plague-marines",1],["plague-knives-plague-marines",1]],"bare":0,"caps":[["icon-of-despair-aura",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Plague Marine","points":[[0,1,null]],"choices":[[["icon-of-despair-aura",1]]]},{"row":"Plague Marine","points":[[5,1,null],[10,2,null]],"choices":[[["blight-launcher",1]]]},{"row":"Plague Marine","points":[[5,1,null],[10,2,null]],"choices":[[["meltagun",1]],[["plague-belcher",1]],[["plasma-gun",1]]]},{"row":"Plague Marine","points":[[5,1,null],[10,2,null]],"choices":[[["plague-spewer",1]]]},{"row":"Plague Marine","points":[[5,2,null],[10,4,null]],"choices":[[["bubotic-weapons",1]]]},{"row":"Plague Marine","points":[[5,2,null],[10,4,null]],"choices":[[["heavy-plague-weapon",1]]]}],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[1]]}],[{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[1]]}],[{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[1]]}],[{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[1]]}],[{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[1]]}],[{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[1]]}],[{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"plague-surgeon","name":"Plague Surgeon","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Chaos","Nurgle","Plague Surgeon"],"factionKeywords":["Death Guard"],"owned":["Infantry","Character","Chaos","Nurgle","Plague Surgeon","Death Guard"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,50,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["inflamed-infections-death-guard","leader","tainted-narthecium-death-guard","nurgles-gift-death-guard"],"profiles":[{"name":"Plague Surgeon","stats":{"M":"5\"","T":"6","SV":"3+","W":"4","LD":"6+","OC":"1","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"balesword","name":"Balesword","type":"melee","profiles":[{"name":"Balesword","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"2","abilities":["Lethal Hits"]}]},{"id":"bolt-pistol","name":"Bolt pistol","type":"ranged","profiles":[{"name":"Bolt pistol","range":"12\"","a":"1","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Lethal Hits","Pistol"]}]}],"abilities":[{"id":"inflamed-infections-death-guard","name":"Inflamed Infections","label":"Inflamed Infections","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"tainted-narthecium-death-guard","name":"Tainted Narthecium","label":"Tainted Narthecium","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"nurgles-gift-death-guard","name":"Nurgle\u2019s Gift (Aura)","label":"Nurgle\u2019s Gift (Aura)","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Plague Surgeon","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"balesword":"Balesword","bolt-pistol":"Bolt pistol"},"loadout":{"rows":[{"name":"Plague Surgeon","label":"Plague Surgeon","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["balesword",1],["bolt-pistol",1]]]}],"alternate":[],"template":[["balesword",1],["bolt-pistol",1]],"bare":0,"caps":[["balesword",1],["bolt-pistol",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["plague-marines"],"groups":[]}},{"id":"plagueburst-crawler","name":"Plagueburst Crawler","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Chaos","Nurgle","Daemon","Plagueburst Crawler","Frame"],"factionKeywords":["Death Guard"],"owned":["Vehicle","Chaos","Nurgle","Daemon","Plagueburst Crawler","Frame","Death Guard"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,170,1,2],[1,null,200,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["spore-laced-shock-waves-death-guard","deadly-demise","damaged","nurgles-gift-death-guard"],"profiles":[{"name":"Plagueburst Crawler","stats":{"M":"10\"","T":"10","SV":"2+","W":"12","LD":"6+","OC":"3","INV":"5+"},"notes":""}],"base":"Hull","weapons":[{"id":"armoured-tracks","name":"Armoured tracks","type":"melee","profiles":[{"name":"Armoured tracks","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"entropy-cannon","name":"Entropy cannon","type":"ranged","profiles":[{"name":"Entropy cannon","range":"36\"","a":"1","skill":"3+","s":"10","ap":"-3","d":"D6+1","abilities":["Lethal Hits"]}]},{"id":"heavy-slugger","name":"Heavy slugger","type":"ranged","profiles":[{"name":"Heavy slugger","range":"36\"","a":"4","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Lethal Hits"]}]},{"id":"plagueburst-mortar","name":"Plagueburst mortar","type":"ranged","profiles":[{"name":"Plagueburst mortar","range":"48\"","a":"D6+3","skill":"3+","s":"8","ap":"-1","d":"2","abilities":["Blast","Indirect Fire","Lethal Hits"]}]},{"id":"plaguespitter","name":"Plaguespitter","type":"ranged","profiles":[{"name":"Plaguespitter","range":"12\"","a":"D6","skill":"N/A","s":"6","ap":"-1","d":"1","abilities":["Anti-Infantry 2+","Ignores Cover","Torrent"]}]},{"id":"rothail-volley-gun","name":"Rothail volley gun","type":"ranged","profiles":[{"name":"Rothail volley gun","range":"36\"","a":"3","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Lethal Hits","Rapid Fire 3"]}]}],"abilities":[{"id":"spore-laced-shock-waves-death-guard","name":"Spore-laced Shock Waves","label":"Spore-laced Shock Waves","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"nurgles-gift-death-guard","name":"Nurgle\u2019s Gift (Aura)","label":"Nurgle\u2019s Gift (Aura)","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Plagueburst Crawler","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-tracks":"Armoured tracks","entropy-cannon":"Entropy cannon","heavy-slugger":"Heavy slugger","plagueburst-mortar":"Plagueburst mortar","plaguespitter":"Plaguespitter","rothail-volley-gun":"Rothail volley gun"},"loadout":{"rows":[{"name":"Plagueburst Crawler","label":"Plagueburst Crawler","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-tracks",1],["plagueburst-mortar",1]]]},{"picks":1,"repeats":false,"choices":[[["entropy-cannon",2]],[["plaguespitter",2]]]},{"picks":1,"repeats":false,"choices":[[["heavy-slugger",1]],[["rothail-volley-gun",1]]]}],"alternate":[],"template":[["armoured-tracks",1],["entropy-cannon",2],["heavy-slugger",1],["plagueburst-mortar",1]],"bare":0,"caps":[["armoured-tracks",1],["heavy-slugger",1],["plagueburst-mortar",1],["rothail-volley-gun",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"poxwalkers","name":"Poxwalkers","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Chaos","Nurgle","Poxwalkers"],"factionKeywords":["Death Guard"],"owned":["Infantry","Chaos","Nurgle","Poxwalkers","Death Guard"],"detachmentKeywords":[["Battleline","shamblerot-vectorium"]],"choiceKeywords":[],"characterBase":false,"points":[[10,null,65,null,null],[11,20,130,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["curse-of-the-walking-pox-death-guard","infiltrators","feel-no-pain","nurgles-gift-death-guard"],"profiles":[{"name":"Poxwalkers","stats":{"M":"5\"","T":"4","SV":"7+","W":"1","LD":"8+","OC":"1","INV":"-"},"notes":""}],"base":"25mm","weapons":[{"id":"improvised-weapon","name":"Improvised weapon","type":"melee","profiles":[{"name":"Improvised weapon","range":"Melee","a":"2","skill":"5+","s":"3","ap":"0","d":"1","abilities":["Lethal Hits"]}]}],"abilities":[{"id":"curse-of-the-walking-pox-death-guard","name":"Curse of the Walking Pox","label":"Curse of the Walking Pox","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"infiltrators","name":"Infiltrators","label":"Infiltrators","kind":"core","wargear":null,"phases":[],"text":""},{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 5+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"nurgles-gift-death-guard","name":"Nurgle\u2019s Gift (Aura)","label":"Nurgle\u2019s Gift (Aura)","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Poxwalker","min":10,"max":20,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"improvised-weapon":"Improvised weapon"},"loadout":{"rows":[{"name":"Poxwalker","label":"Poxwalker","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["improvised-weapon",1]]]}],"alternate":[],"template":[["improvised-weapon",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":10,"splits":[{"rows":[10],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":11,"splits":[{"rows":[11],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":12,"splits":[{"rows":[12],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":13,"splits":[{"rows":[13],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":14,"splits":[{"rows":[14],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":15,"splits":[{"rows":[15],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":16,"splits":[{"rows":[16],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":17,"splits":[{"rows":[17],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":18,"splits":[{"rows":[18],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":19,"splits":[{"rows":[19],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":20,"splits":[{"rows":[20],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"tallyman","name":"Tallyman","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Chaos","Nurgle","Tallyman"],"factionKeywords":["Death Guard"],"owned":["Infantry","Character","Chaos","Nurgle","Tallyman","Death Guard"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,60,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["leader","malicious-calculations-death-guard","sevenfold-chant-death-guard","nurgles-gift-death-guard"],"profiles":[{"name":"Tallyman","stats":{"M":"5\"","T":"6","SV":"3+","W":"4","LD":"6+","OC":"1","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"close-combat-weapon","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"4","skill":"3+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"plasma-pistol-tallyman","name":"Plasma pistol","type":"ranged","profiles":[{"name":"Standard","range":"12\"","a":"1","skill":"3+","s":"7","ap":"-2","d":"1","abilities":["Pistol"]},{"name":"Supercharge","range":"12\"","a":"1","skill":"3+","s":"8","ap":"-3","d":"2","abilities":["Hazardous","Pistol"]}]}],"abilities":[{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"malicious-calculations-death-guard","name":"Malicious Calculations","label":"Malicious Calculations","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"sevenfold-chant-death-guard","name":"Sevenfold Chant","label":"Sevenfold Chant","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"nurgles-gift-death-guard","name":"Nurgle\u2019s Gift (Aura)","label":"Nurgle\u2019s Gift (Aura)","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Tallyman","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon":"Close combat weapon","plasma-pistol-tallyman":"Plasma pistol"},"loadout":{"rows":[{"name":"Tallyman","label":"Tallyman","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1],["plasma-pistol-tallyman",1]]]}],"alternate":[],"template":[],"bare":0,"caps":[["close-combat-weapon",1],["plasma-pistol-tallyman",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["plague-marines"],"groups":[]}},{"id":"typhus","name":"Typhus","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Psyker","Epic Hero","Chaos","Nurgle","Terminator","Typhus"],"factionKeywords":["Death Guard"],"owned":["Infantry","Character","Psyker","Epic Hero","Chaos","Nurgle","Terminator","Typhus","Death Guard"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,90,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["destroyer-hive-death-guard","eater-plague-death-guard","leader","deep-strike","nurgles-gift-death-guard"],"profiles":[{"name":"Typhus","stats":{"M":"5\"","T":"7","SV":"2+","W":"6","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"50mm","weapons":[{"id":"lakrimae","name":"Lakrimae","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"12","skill":"2+","s":"6","ap":"-1","d":"1","abilities":["Lethal Hits"]},{"name":"Strike","range":"Melee","a":"6","skill":"2+","s":"9","ap":"-2","d":"3","abilities":["Lethal Hits"]}]}],"abilities":[{"id":"destroyer-hive-death-guard","name":"Destroyer Hive","label":"Destroyer Hive","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"eater-plague-death-guard","name":"Eater Plague (Psychic)","label":"Eater Plague (Psychic)","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"nurgles-gift-death-guard","name":"Nurgle\u2019s Gift (Aura)","label":"Nurgle\u2019s Gift (Aura)","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Typhus","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"lakrimae":"Lakrimae"},"loadout":{"rows":[{"name":"Typhus","label":"Typhus","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["lakrimae",1]]]}],"alternate":[],"template":[["lakrimae",1]],"bare":0,"caps":[["lakrimae",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["blightlord-terminators","deathshroud-terminators","poxwalkers"],"groups":[]}}],"detachments":[{"id":"champions-of-contagion","name":"Champions of Contagion","dp":2,"forceDispositions":["Take and Hold"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"manifold-maladies-death-guard","name":"Manifold Maladies","text":"","phases":["command"]}],"enhancements":[{"id":"final-ingredient-champions-of-contagion-death-guard","name":"Final Ingredient","cost":20,"detachmentId":"champions-of-contagion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Biologus Putrifier"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"visions-of-virulence-champions-of-contagion-death-guard","name":"Visions of Virulence","cost":15,"detachmentId":"champions-of-contagion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Malignant Plaguecaster"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"needle-of-nurgle-champions-of-contagion-death-guard","name":"Needle of Nurgle","cost":25,"detachmentId":"champions-of-contagion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Plague Surgeon"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"cornucophagus-champions-of-contagion-death-guard","name":"Cornucophagus","cost":35,"detachmentId":"champions-of-contagion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Lord of Poxes"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"blessings-of-filth-champions-of-contagion-death-guard","name":"BLESSINGS OF FILTH","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Death Guard"],"text":""},{"id":"malignance-magnified-champions-of-contagion-death-guard","name":"MALIGNANCE MAGNIFIED","cp":2,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Death Guard"],"text":""},{"id":"grotesque-fortitude-champions-of-contagion-death-guard","name":"GROTESQUE FORTITUDE","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Death Guard"],"text":""},{"id":"rabid-infusion-champions-of-contagion-death-guard","name":"RABID INFUSION","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Death Guard"],"text":""},{"id":"mobile-vector-champions-of-contagion-death-guard","name":"MOBILE VECTOR","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"deaths-heads-champions-of-contagion-death-guard","name":"DEATH\u2019S HEADS","cp":1,"type":"wargear","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Biologus Putrifier"],"text":""}]},{"id":"contagion-engines","name":"Contagion Engines","dp":1,"forceDispositions":["Reconnaissance"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"warped-and-rusted-animus-death-guard","name":"Warped and Rusted Animus","text":"","phases":["shooting","fight"]}],"enhancements":[{"id":"parasitic-woe-reaper-upgrade-contagion-engines-death-guard","name":"Parasitic Woe\u2011reaper (Upgrade)","cost":15,"detachmentId":"contagion-engines","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Contagion Engines"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"lancet-of-the-worldsore-upgrade-contagion-engines-death-guard","name":"Lancet of the Worldsore (Upgrade)","cost":15,"detachmentId":"contagion-engines","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["helbrute",["Death Guard"]],["myphitic-blight-haulers",["Death Guard"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"soulrot-flux-contagion-engines-death-guard","name":"SOULROT FLUX","cp":1,"type":null,"phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Contagion Engines"],"text":""},{"id":"bloodrust-deluge-contagion-engines-death-guard","name":"BLOODRUST DELUGE","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Contagion Engines"],"text":""},{"id":"fresh-vectors-contagion-engines-death-guard","name":"FRESH VECTORS","cp":1,"type":null,"phases":["shooting","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"death-lords-chosen","name":"Death Lord\u2019s Chosen","dp":2,"forceDispositions":["Priority Assets"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"deadly-vectors-death-guard","name":"Deadly Vectors","text":"","phases":[]}],"enhancements":[{"id":"face-of-death-death-lords-chosen-death-guard","name":"Face of Death","cost":10,"detachmentId":"death-lords-chosen","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Terminator"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"vile-vigour-death-lords-chosen-death-guard","name":"Vile Vigour","cost":15,"detachmentId":"death-lords-chosen","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Terminator"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"warprot-talisman-death-lords-chosen-death-guard","name":"Warprot Talisman","cost":30,"detachmentId":"death-lords-chosen","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Terminator"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"helm-of-the-fly-king-death-lords-chosen-death-guard","name":"Helm of The Fly King","cost":20,"detachmentId":"death-lords-chosen","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Terminator"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"blooming-pestilence-death-lords-chosen-death-guard","name":"BLOOMING PESTILENCE","cp":1,"type":"epic-deed","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Terminator"],"text":""},{"id":"grim-reapers-death-lords-chosen-death-guard","name":"GRIM REAPERS","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Terminator"],"text":""},{"id":"undying-spite-death-lords-chosen-death-guard","name":"UNDYING SPITE","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Terminator"],"text":""},{"id":"signal-pox-death-lords-chosen-death-guard","name":"SIGNAL POX","cp":1,"type":"epic-deed","phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Lord of Virulence"],"text":""},{"id":"mortarions-teachings-death-lords-chosen-death-guard","name":"MORTARION\u2019S TEACHINGS","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Terminator"],"text":""},{"id":"sickening-impact-death-lords-chosen-death-guard","name":"SICKENING IMPACT","cp":1,"type":"strategic-ploy","phases":["charge"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Terminator"],"text":""}]},{"id":"flyblown-host","name":"Flyblown Host","dp":1,"forceDispositions":["Reconnaissance"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"verminous-haze-death-guard","name":"Verminous Haze","text":"","phases":["movement"]}],"enhancements":[{"id":"insectile-murmuration-upgrade-flyblown-host-death-guard","name":"Insectile Murmuration (Upgrade)","cost":15,"detachmentId":"flyblown-host","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["plague-marines",["Death Guard"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"plagueveil-upgrade-flyblown-host-death-guard","name":"Plagueveil (Upgrade)","cost":15,"detachmentId":"flyblown-host","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["plague-marines",["Death Guard"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"eye-of-the-swarm-flyblown-host-death-guard","name":"EYE OF THE SWARM","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Plague Marines"],"text":""},{"id":"droning-horror-flyblown-host-death-guard","name":"DRONING HORROR","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Plague Marines"],"text":""},{"id":"nauseating-paroxysms-flyblown-host-death-guard","name":"NAUSEATING PAROXYSMS","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Plague Marines"],"text":""}]},{"id":"mortarions-hammer","name":"Mortarion\u2019s Hammer","dp":2,"forceDispositions":["Purge the Foe"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"miasmic-bombardment-death-guard","name":"Miasmic Bombardment","text":"","phases":["command"]}],"enhancements":[{"id":"eye-of-affliction-mortarions-hammer-death-guard","name":"Eye of Affliction","cost":20,"detachmentId":"mortarions-hammer","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Death Guard"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"bilemaw-blight-mortarions-hammer-death-guard","name":"Bilemaw Blight","cost":10,"detachmentId":"mortarions-hammer","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Malignant Plaguecaster"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"shriekworm-familiar-mortarions-hammer-death-guard","name":"Shriekworm Familiar","cost":15,"detachmentId":"mortarions-hammer","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Death Guard"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"tendrilous-emissions-mortarions-hammer-death-guard","name":"Tendrilous Emissions","cost":30,"detachmentId":"mortarions-hammer","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Lord of Virulence"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"blighted-land-mortarions-hammer-death-guard","name":"BLIGHTED LAND","cp":2,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"relentless-grind-mortarions-hammer-death-guard","name":"RELENTLESS GRIND","cp":1,"type":"strategic-ploy","phases":["charge","movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Death Guard","Vehicle"],"text":""},{"id":"drawn-to-despair-mortarions-hammer-death-guard","name":"DRAWN TO DESPAIR","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Death Guard"],"text":""},{"id":"font-of-filth-mortarions-hammer-death-guard","name":"FONT OF FILTH","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Death Guard","Vehicle"],"text":""},{"id":"eyestinger-storm-mortarions-hammer-death-guard","name":"EYESTINGER STORM","cp":1,"type":"strategic-ploy","phases":["command"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Death Guard","Vehicle"],"text":""},{"id":"stinking-mire-mortarions-hammer-death-guard","name":"STINKING MIRE","cp":1,"type":"strategic-ploy","phases":["charge"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Death Guard","Vehicle"],"text":""}]},{"id":"paragons-of-putrescence","name":"Paragons of Putrescence","dp":1,"forceDispositions":["Priority Assets"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"hypervirulent-strains-death-guard","name":"Hypervirulent Strains","text":"","phases":["command","shooting","fight"]}],"enhancements":[{"id":"rejuvenating-swarm-paragons-of-putrescence-death-guard","name":"Rejuvenating Swarm","cost":20,"detachmentId":"paragons-of-putrescence","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Death Guard","Infantry"]],"datasheetGroups":[],"excluded":["Terminator"],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"host-of-the-hybridised-pox-paragons-of-putrescence-death-guard","name":"Host of the Hybridised Pox","cost":40,"detachmentId":"paragons-of-putrescence","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Death Guard","Infantry"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"territorial-infection-paragons-of-putrescence-death-guard","name":"TERRITORIAL INFECTION","cp":1,"type":null,"phases":["command"],"turn":"either","timing":"once-per-phase","targetKeywords":["Character","Death Guard"],"text":""},{"id":"simultaneous-contamination-paragons-of-putrescence-death-guard","name":"SIMULTANEOUS CONTAMINATION","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Character","Death Guard"],"text":""},{"id":"aggravus-spasms-paragons-of-putrescence-death-guard","name":"AGGRAVUS SPASMS","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Character","Death Guard"],"text":""}]},{"id":"shamblerot-vectorium","name":"Shamblerot Vectorium","dp":2,"forceDispositions":["Disruption"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"numberless-horde-death-guard","name":"Numberless Horde","text":"","phases":["command","movement"]}],"enhancements":[{"id":"witherbone-pipes-shamblerot-vectorium-death-guard","name":"Witherbone Pipes","cost":25,"detachmentId":"shamblerot-vectorium","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Noxious Blightbringer"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"lord-of-the-walking-pox-shamblerot-vectorium-death-guard","name":"Lord of the Walking Pox","cost":15,"detachmentId":"shamblerot-vectorium","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Death Guard"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"sorrowsyphon-shamblerot-vectorium-death-guard","name":"Sorrowsyphon","cost":10,"detachmentId":"shamblerot-vectorium","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Malignant Plaguecaster"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"talisman-of-burgeoning-shamblerot-vectorium-death-guard","name":"Talisman of Burgeoning","cost":25,"detachmentId":"shamblerot-vectorium","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Death Guard"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"grip-of-the-walking-pox-shamblerot-vectorium-death-guard","name":"GRIP OF THE WALKING POX","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"smeared-with-filth-shamblerot-vectorium-death-guard","name":"SMEARED WITH FILTH","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Poxwalkers"],"text":""},{"id":"gnawing-hunger-shamblerot-vectorium-death-guard","name":"GNAWING HUNGER","cp":1,"type":"battle-tactic","phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Poxwalkers"],"text":""},{"id":"hidden-amongst-the-dead-shamblerot-vectorium-death-guard","name":"HIDDEN AMONGST THE DEAD","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Poxwalkers"],"text":""},{"id":"shock-and-horror-shamblerot-vectorium-death-guard","name":"SHOCK AND HORROR","cp":1,"type":"strategic-ploy","phases":["charge"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Death Guard"],"text":""},{"id":"shambling-wall-shamblerot-vectorium-death-guard","name":"SHAMBLING WALL","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"tallyband-summoners","name":"Tallyband Summoners","dp":2,"forceDispositions":["Disruption"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"reverberant-rancidity-death-guard","name":"Reverberant Rancidity","text":"","phases":["shooting","fight"]}],"enhancements":[{"id":"beckoning-blight-tallyband-summoners-death-guard","name":"Beckoning Blight","cost":20,"detachmentId":"tallyband-summoners","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Death Guard"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"fell-harvester-tallyband-summoners-death-guard","name":"Fell Harvester","cost":10,"detachmentId":"tallyband-summoners","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Death Guard"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"entropic-knell-tallyband-summoners-death-guard","name":"Entropic Knell","cost":15,"detachmentId":"tallyband-summoners","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Great Unclean One"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"tome-of-bounteous-blessings-tallyband-summoners-death-guard","name":"Tome of Bounteous Blessings","cost":20,"detachmentId":"tallyband-summoners","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Malignant Plaguecaster"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"persistent-pests-tallyband-summoners-death-guard","name":"PERSISTENT PESTS","cp":1,"type":"strategic-ploy","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Nurglings"],"text":""},{"id":"clutching-corruption-tallyband-summoners-death-guard","name":"CLUTCHING CORRUPTION","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Death Guard"],"text":""},{"id":"all-is-rot-tallyband-summoners-death-guard","name":"ALL IS ROT","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Plague Legions"],"text":""},{"id":"fleshy-avalanche-tallyband-summoners-death-guard","name":"FLESHY AVALANCHE","cp":1,"type":"strategic-ploy","phases":["charge","movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Monster","Plague Legions"],"text":""},{"id":"avatars-of-decay-tallyband-summoners-death-guard","name":"AVATARS OF DECAY","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Plague Legions"],"text":""},{"id":"mireslick-tallyband-summoners-death-guard","name":"MIRESLICK","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Plague Legions"],"text":""}]},{"id":"virulent-vectorium","name":"Virulent Vectorium","dp":3,"forceDispositions":["Purge the Foe","Take and Hold"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"worldblight-death-guard","name":"Worldblight","text":"","phases":["command"]}],"enhancements":[{"id":"daemon-weapon-of-nurgle-virulent-vectorium-death-guard","name":"Daemon Weapon of Nurgle","cost":10,"detachmentId":"virulent-vectorium","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Death Guard"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"furnace-of-plagues-virulent-vectorium-death-guard","name":"Furnace of Plagues","cost":25,"detachmentId":"virulent-vectorium","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Death Guard"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"arch-contaminator-virulent-vectorium-death-guard","name":"Arch Contaminator","cost":25,"detachmentId":"virulent-vectorium","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Death Guard"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"revolting-regeneration-virulent-vectorium-death-guard","name":"Revolting Regeneration","cost":30,"detachmentId":"virulent-vectorium","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Death Guard"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"putrid-detonation-virulent-vectorium-death-guard","name":"PUTRID DETONATION","cp":1,"type":"strategic-ploy","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"disgustingly-resilient-virulent-vectorium-death-guard","name":"DISGUSTINGLY RESILIENT","cp":2,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Death Guard"],"text":""},{"id":"plaguesurge-virulent-vectorium-death-guard","name":"PLAGUESURGE","cp":2,"type":"epic-deed","phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Death Guard"],"text":""},{"id":"leechspore-eruption-virulent-vectorium-death-guard","name":"LEECHSPORE ERUPTION","cp":1,"type":"epic-deed","phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"overwhelming-generosity-virulent-vectorium-death-guard","name":"OVERWHELMING GENEROSITY","cp":1,"type":"wargear","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Character","Death Guard"],"text":""},{"id":"creeping-blight-virulent-vectorium-death-guard","name":"CREEPING BLIGHT","cp":1,"type":"wargear","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Death Guard","Infantry"],"text":""}]}]});
+// Generated by tools/build-data.mjs from @alpaca-software/40kdc-data@1.5.5. Do not edit by hand.
+// Compact tuples:
+//   points:           [models, modelsMax|null, cost, firstCopy|null, lastCopy|null]
+//   detachmentPoints: [detachmentId, models, modelsMax|null, cost, firstCopy|null, lastCopy|null]
+//   wargearCosts:     [itemId, cost per copy]
+//   loadout items:    [itemId, count]; limit points: [fromModels, maxChoices, maxPerChoice|null]; caps: [itemId, max]
+//   sizes[].splits[]: rows = models per loadout row; loadout.rows[r][m] = { mode, picks: [slot][pick] = choice index }
+
+FACTION_LIBRARY.register({
+  id: "death-guard",
+  name: "Death Guard",
+  parentId: null,
+  keywords: ["Chaos", "Nurgle", "Death Guard"],
+  alliance: "Chaos",
+  armyRules: [
+    {
+      id: "nurgles-gift-death-guard",
+      name: "Nurgle\u2019s Gift (Aura)",
+      sections: [],
+      phases: [],
+      text: "If your Army Faction is DEATH GUARD, while an enemy unit is within 3\", 6\", 9\" in battle rounds 1, 2, 3 respectively (using the final range in later battle rounds) (to a maximum of 12\", extensions included) of one or more friendly DEATH GUARD models, that unit is Afflicted.\nWhen declaring Battle Formations, for the rest of the battle, if your Army Faction is DEATH GUARD, choose one of the following (Plague): while making ranged attacks, while the attacking unit is an enemy unit that is Afflicted, the target has the Benefit of Cover; while making melee attacks, while the attacking unit is an enemy unit that is Afflicted, subtract 1 from the Hit rolls of enemy units that are Afflicted / worsen the Save characteristic of enemy units that are Afflicted by 1 / worsen the Move characteristic of enemy units that are Afflicted by 1; worsen the Leadership characteristic of enemy units that are Afflicted by 1; worsen the Objective Control characteristic of enemy units that are Afflicted by 1, to a minimum of 1; subtract 1 from the Toughness characteristic of enemy units that are Afflicted.",
+      generated: true,
+      quality: null
+    },
+    {
+      id: "pact-of-decay-death-guard",
+      name: "Pact of Decay",
+      sections: [],
+      phases: [],
+      text: "You cannot select Plague Legions as your Army Faction.",
+      generated: true,
+      quality: null
+    }
+  ],
+  keywordLimits: [],
+  choiceGroups: [],
+  units: [
+    {
+      id: "biologus-putrifier",
+      name: "Biologus Putrifier",
+      aliases: [],
+      bsdata: ["690b-a189-5935-f32e"],
+      itemRefs: {
+        "20c3-7fb0-9b72-5294": "hyper-blight-grenades",
+        "e151-aace-f9b9-c76": "injector-pistol",
+        "e0e0-965d-717-2705": "plague-knives"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Grenades", "Chaos", "Nurgle", "Biologus Putrifier"],
+      factionKeywords: ["Death Guard"],
+      owned: ["Infantry", "Character", "Grenades", "Chaos", "Nurgle", "Biologus Putrifier", "Death Guard"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 60, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "extraction-of-fresh-disease-death-guard",
+        "foul-infusion-death-guard",
+        "leader",
+        "deadly-demise",
+        "nurgles-gift-death-guard"
+      ],
+      profiles: [{ name: "Biologus Putrifier", stats: { M: "5\"", T: "6", SV: "3+", W: "4", LD: "6+", OC: "1", INV: "-" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "hyper-blight-grenades",
+          name: "Hyper blight grenades",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Hyper blight grenades",
+              range: "12\"",
+              a: "D6",
+              skill: "3+",
+              s: "7",
+              ap: "-1",
+              d: "2",
+              abilities: ["Assault", "Blast", "Lethal Hits"]
+            }
+          ]
+        },
+        {
+          id: "injector-pistol",
+          name: "Injector pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Injector pistol",
+              range: "3\"",
+              a: "1",
+              skill: "3+",
+              s: "4",
+              ap: "-1",
+              d: "3",
+              abilities: ["Anti-Infantry 2+", "Pistol", "Precision"]
+            }
+          ]
+        },
+        {
+          id: "plague-knives",
+          name: "Plague knives",
+          type: "melee",
+          profiles: [{ name: "Plague knives", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Lethal Hits"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "extraction-of-fresh-disease-death-guard",
+          name: "Extraction of Fresh Disease",
+          label: "Extraction of Fresh Disease",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "shooting", "fight"],
+          text: "Each time this unit destroys an enemy unit, the first time this battle per model, while making melee attacks, for the rest of the battle, add 6 to this model's Objective Control characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "foul-infusion-death-guard",
+          name: "Foul Infusion",
+          label: "Foul Infusion",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While this model is leading a unit:\n  - This unit's weapons gain [LETHAL HITS].\n  - This unit scores Critical Hits on Hit rolls of 5+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 1",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "nurgles-gift-death-guard",
+          name: "Nurgle\u2019s Gift (Aura)",
+          label: "Nurgle\u2019s Gift (Aura)",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Biologus Putrifier",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "hyper-blight-grenades": "Hyper blight grenades", "injector-pistol": "Injector pistol", "plague-knives": "Plague knives" },
+      loadout: {
+        rows: [
+          {
+            name: "Biologus Putrifier",
+            label: "Biologus Putrifier",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["hyper-blight-grenades", 1], ["injector-pistol", 1], ["plague-knives", 1]]] }],
+            alternate: [],
+            template: [["hyper-blight-grenades", 1], ["injector-pistol", 1], ["plague-knives", 1]],
+            bare: 0,
+            caps: [["hyper-blight-grenades", 1], ["injector-pistol", 1], ["plague-knives", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["plague-marines"], groups: [] }
+    },
+    {
+      id: "blightlord-terminators",
+      name: "Blightlord Terminators",
+      aliases: [],
+      bsdata: ["5b4e-dcf1-5c6f-4d35"],
+      itemRefs: {
+        "bc73-389d-4684-51f": "blight-launcher",
+        "254c-9031-c4df-2d87": "bubotic-blade",
+        "143e-34b8-38d6-2153": "close-combat-weapon-blightlord-terminators",
+        "1d33-3028-177b-a1b6": "combi-bolter",
+        "9f9b-2c4c-2144-2574": "combi-bolter",
+        "b9cd-ddc1-6561-6ce6": "combi-bolter",
+        "53bf-7a8c-8895-f39f": "combi-weapon",
+        "a4a1-10b-80d8-27f6": "combi-weapon",
+        "2bf2-5e19-80bc-34f0": "flail-of-corruption",
+        "11ee-cdcb-eee3-4db9": "plague-spewer",
+        "5940-bfb6-efca-aacf": "reaper-autocannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Chaos", "Nurgle", "Terminator", "Blightlord Terminators"],
+      factionKeywords: ["Death Guard"],
+      owned: ["Infantry", "Chaos", "Nurgle", "Terminator", "Blightlord Terminators", "Death Guard"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [
+        [3, null, 115, 1, 2],
+        [4, 5, 185, 1, 2],
+        [6, 10, 370, 1, 2],
+        [3, null, 145, 3, null],
+        [4, 5, 215, 3, null],
+        [6, 10, 400, 3, null]
+      ],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["blistering-fusillade-death-guard", "deep-strike", "nurgles-gift-death-guard"],
+      profiles: [{ name: "Blightlord Terminator", stats: { M: "5\"", T: "7", SV: "2+", W: "3", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "blight-launcher",
+          name: "Blight launcher",
+          type: "ranged",
+          profiles: [
+            { name: "Blight launcher", range: "24\"", a: "D3", skill: "3+", s: "6", ap: "-1", d: "2", abilities: ["Blast", "Lethal Hits"] }
+          ]
+        },
+        {
+          id: "bubotic-blade",
+          name: "Bubotic blade",
+          type: "melee",
+          profiles: [{ name: "Bubotic blade", range: "Melee", a: "3", skill: "3+", s: "5", ap: "-2", d: "2", abilities: ["Lethal Hits"] }]
+        },
+        {
+          id: "close-combat-weapon-blightlord-terminators",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close Combat Weapon", range: "Melee", a: "3", skill: "3+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "combi-bolter",
+          name: "Combi-bolter",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Combi-bolter",
+              range: "24\"",
+              a: "2",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Lethal Hits", "Rapid Fire 2"]
+            }
+          ]
+        },
+        {
+          id: "combi-weapon",
+          name: "Combi-weapon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Combi-weapon",
+              range: "24\"",
+              a: "1",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Infantry 4+", "Devastating Wounds", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "flail-of-corruption",
+          name: "Flail of corruption",
+          type: "melee",
+          profiles: [
+            { name: "Flail of corruption", range: "Melee", a: "6", skill: "3+", s: "5", ap: "-1", d: "2", abilities: ["Lethal Hits"] }
+          ]
+        },
+        {
+          id: "plague-spewer",
+          name: "Plague spewer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Plague spewer",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Infantry 2+", "Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "reaper-autocannon",
+          name: "Reaper autocannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Reaper autocannon",
+              range: "36\"",
+              a: "4",
+              skill: "3+",
+              s: "7",
+              ap: "-1",
+              d: "1",
+              abilities: ["Devastating Wounds", "Sustained Hits 1"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "blistering-fusillade-death-guard",
+          name: "Blistering Fusillade",
+          label: "Blistering Fusillade",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "During the Shooting phase, while this model is leading a unit against AFFLICTED targets, improve this unit's Armour Penetration characteristic by 1.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "nurgles-gift-death-guard",
+          name: "Nurgle\u2019s Gift (Aura)",
+          label: "Nurgle\u2019s Gift (Aura)",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Blightlord Champion",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Blightlord Terminator",
+          min: 2,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "blight-launcher": "Blight launcher",
+        "bubotic-blade": "Bubotic blade",
+        "close-combat-weapon-blightlord-terminators": "Close combat weapon",
+        "combi-bolter": "Combi-bolter",
+        "combi-weapon": "Combi-weapon",
+        "flail-of-corruption": "Flail of corruption",
+        "plague-spewer": "Plague spewer",
+        "reaper-autocannon": "Reaper autocannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Blightlord Champion",
+            label: "Blightlord Champion",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["bubotic-blade", 1]]] },
+              { picks: 1, repeats: false, choices: [[["combi-bolter", 1]], [["combi-weapon", 1]]] }
+            ],
+            alternate: [],
+            template: [["bubotic-blade", 1], ["combi-bolter", 1]],
+            bare: 0,
+            caps: [["bubotic-blade", 1], ["combi-bolter", 1], ["combi-weapon", 1]],
+            individual: false
+          },
+          {
+            name: "Blightlord Terminator",
+            label: "Blightlord Terminator",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["blight-launcher", 1], ["bubotic-blade", 1]],
+                  [["bubotic-blade", 1], ["combi-bolter", 1]],
+                  [["bubotic-blade", 1], ["combi-weapon", 1]],
+                  [["bubotic-blade", 1], ["plague-spewer", 1]],
+                  [["bubotic-blade", 1], ["reaper-autocannon", 1]],
+                  [["close-combat-weapon-blightlord-terminators", 1], ["plague-spewer", 1]],
+                  [["flail-of-corruption", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["bubotic-blade", 1], ["combi-bolter", 1]],
+            bare: 0,
+            caps: [["close-combat-weapon-blightlord-terminators", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: null, points: [[5, 3, null], [10, 6, null]], choices: [[["combi-weapon", 1]]] },
+          {
+            row: "Blightlord Terminator",
+            points: [[0, 0, null], [3, 1, null], [4, 0, null]],
+            choices: [[["close-combat-weapon-blightlord-terminators", 1], ["plague-spewer", 1]]]
+          },
+          { row: "Blightlord Terminator", points: [[5, 1, null], [10, 2, null]], choices: [[["blight-launcher", 1]]] },
+          { row: "Blightlord Terminator", points: [[5, 1, null], [10, 2, null]], choices: [[["flail-of-corruption", 1]]] },
+          { row: "Blightlord Terminator", points: [[5, 1, null], [10, 2, null]], choices: [[["plague-spewer", 1]]] },
+          { row: "Blightlord Terminator", points: [[5, 1, null], [10, 2, null]], choices: [[["reaper-autocannon", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [1, 2],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[0], [0]] }], [{ mode: "regular", picks: [[1]] }, { mode: "regular", picks: [[1]] }]],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [1, 3],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [{ mode: "regular", picks: [[1]] }, { mode: "regular", picks: [[1]] }, { mode: "regular", picks: [[1]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "chaos-land-raider",
+      name: "Chaos Land Raider",
+      aliases: [],
+      bsdata: ["89d-b0c0-6e19-f017"],
+      itemRefs: {
+        "ea94-7117-2e47-13db": "armoured-tracks-chaos-land-raider",
+        "1d33-3028-177b-a1b6": "combi-bolter",
+        "9f9b-2c4c-2144-2574": "combi-bolter",
+        "b9cd-ddc1-6561-6ce6": "combi-bolter",
+        "53bf-7a8c-8895-f39f": "combi-weapon-chaos-land-raider",
+        "a4a1-10b-80d8-27f6": "combi-weapon-chaos-land-raider",
+        "a226-a63a-597f-db94": "havoc-launcher",
+        "9fea-ad31-77f5-87ff": "soulshatter-lascannon",
+        "cffb-c7ec-17f8-7d3e": "twin-heavy-bolter"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Transport", "Smoke", "Chaos", "Nurgle", "Land Raider", "Frame", "Chaos Land Raider"],
+      factionKeywords: ["Death Guard"],
+      owned: ["Vehicle", "Transport", "Smoke", "Chaos", "Nurgle", "Land Raider", "Frame", "Chaos Land Raider", "Death Guard"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 220, 1, 2], [1, null, 240, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["assault-ramp-death-guard", "deadly-demise", "damaged", "nurgles-gift-death-guard"],
+      profiles: [{ name: "Chaos Land Raider", stats: { M: "10\"", T: "12", SV: "2+", W: "16", LD: "6+", OC: "5", INV: "-" }, notes: "" }],
+      base: "Hull",
+      weapons: [
+        {
+          id: "armoured-tracks-chaos-land-raider",
+          name: "Armoured tracks",
+          type: "melee",
+          profiles: [{ name: "Armoured tracks", range: "Melee", a: "6", skill: "4+", s: "8", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "combi-bolter",
+          name: "Combi-bolter",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Combi-bolter",
+              range: "24\"",
+              a: "2",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Lethal Hits", "Rapid Fire 2"]
+            }
+          ]
+        },
+        {
+          id: "combi-weapon-chaos-land-raider",
+          name: "Combi-weapon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Combi-weapon",
+              range: "24\"",
+              a: "1",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Infantry 4+", "Devastating Wounds", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "havoc-launcher",
+          name: "Havoc launcher",
+          type: "ranged",
+          profiles: [{ name: "Havoc launcher", range: "48\"", a: "D6", skill: "3+", s: "5", ap: "0", d: "1", abilities: ["Blast"] }]
+        },
+        {
+          id: "soulshatter-lascannon",
+          name: "Soulshatter lascannon",
+          type: "ranged",
+          profiles: [{ name: "Soulshatter lascannon", range: "48\"", a: "2", skill: "3+", s: "12", ap: "-3", d: "D6+1", abilities: [] }]
+        },
+        {
+          id: "twin-heavy-bolter",
+          name: "Twin heavy bolter",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin heavy bolter",
+              range: "36\"",
+              a: "3",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "2",
+              abilities: ["Lethal Hits", "Sustained Hits 1", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "assault-ramp-death-guard",
+          name: "Assault Ramp",
+          label: "Assault Ramp",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "charge"],
+          text: "When a unit disembarks from this Transport, if this model made a Normal move this turn, the triggering unit is eligible to declare a charge even if it disembarked this turn.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-5 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "nurgles-gift-death-guard",
+          name: "Nurgle\u2019s Gift (Aura)",
+          label: "Nurgle\u2019s Gift (Aura)",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 14, excluded: [] },
+      rows: [
+        {
+          name: "Chaos Land Raider",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-tracks-chaos-land-raider": "Armoured tracks",
+        "combi-bolter": "Combi-bolter",
+        "combi-weapon-chaos-land-raider": "Combi-weapon",
+        "havoc-launcher": "Havoc launcher",
+        "soulshatter-lascannon": "Soulshatter lascannon",
+        "twin-heavy-bolter": "Twin heavy bolter"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Chaos Land Raider",
+            label: "Chaos Land Raider",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["combi-bolter", 1]], [["combi-weapon-chaos-land-raider", 1]]] },
+              { picks: 1, repeats: false, choices: [[], [["havoc-launcher", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["armoured-tracks-chaos-land-raider", 1], ["soulshatter-lascannon", 2], ["twin-heavy-bolter", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["armoured-tracks-chaos-land-raider", 1], ["soulshatter-lascannon", 2], ["twin-heavy-bolter", 1]],
+            bare: 0,
+            caps: [
+              ["armoured-tracks-chaos-land-raider", 1],
+              ["combi-bolter", 1],
+              ["combi-weapon-chaos-land-raider", 1],
+              ["havoc-launcher", 1],
+              ["twin-heavy-bolter", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "chaos-predator-annihilator",
+      name: "Chaos Predator Annihilator",
+      aliases: [],
+      bsdata: ["9b58-210d-c12f-4d46"],
+      itemRefs: {
+        "a673-7927-12e3-b2e1": "armoured-tracks",
+        "1d33-3028-177b-a1b6": "combi-bolter",
+        "9f9b-2c4c-2144-2574": "combi-bolter",
+        "b9cd-ddc1-6561-6ce6": "combi-bolter",
+        "53bf-7a8c-8895-f39f": "combi-weapon-chaos-predator-annihilator",
+        "a4a1-10b-80d8-27f6": "combi-weapon-chaos-predator-annihilator",
+        "a226-a63a-597f-db94": "havoc-launcher",
+        "3448-bb5f-bb83-c488": "heavy-bolter",
+        "44ec-412e-8bcf-79a7": "lascannon",
+        "42ff-7f86-eae6-92ba": "predator-twin-lascannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Smoke", "Chaos", "Nurgle", "Predator Annihilator", "Frame", "Chaos Predator Annihilator"],
+      factionKeywords: ["Death Guard"],
+      owned: ["Vehicle", "Smoke", "Chaos", "Nurgle", "Predator Annihilator", "Frame", "Chaos Predator Annihilator", "Death Guard"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 130, 1, 2], [1, null, 140, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["metalophagic-infection-death-guard", "deadly-demise", "damaged", "nurgles-gift-death-guard"],
+      profiles: [
+        { name: "Chaos Predator Annihilator", stats: { M: "10\"", T: "10", SV: "3+", W: "11", LD: "6+", OC: "3", INV: "-" }, notes: "" }
+      ],
+      base: "Hull",
+      weapons: [
+        {
+          id: "armoured-tracks",
+          name: "Armoured tracks",
+          type: "melee",
+          profiles: [{ name: "Armoured tracks", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "combi-bolter",
+          name: "Combi-bolter",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Combi-bolter",
+              range: "24\"",
+              a: "2",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Lethal Hits", "Rapid Fire 2"]
+            }
+          ]
+        },
+        {
+          id: "combi-weapon-chaos-predator-annihilator",
+          name: "Combi-weapon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Combi-weapon",
+              range: "24\"",
+              a: "1",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Infantry 4+", "Devastating Wounds", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "havoc-launcher",
+          name: "Havoc launcher",
+          type: "ranged",
+          profiles: [{ name: "Havoc launcher", range: "48\"", a: "D6", skill: "3+", s: "5", ap: "0", d: "1", abilities: ["Blast"] }]
+        },
+        {
+          id: "heavy-bolter",
+          name: "Heavy bolter",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Heavy bolter",
+              range: "36\"",
+              a: "3",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "2",
+              abilities: ["Lethal Hits", "Sustained Hits 1"]
+            }
+          ]
+        },
+        {
+          id: "lascannon",
+          name: "Lascannon",
+          type: "ranged",
+          profiles: [{ name: "Lascannon", range: "48\"", a: "1", skill: "3+", s: "12", ap: "-3", d: "D6+1", abilities: [] }]
+        },
+        {
+          id: "predator-twin-lascannon",
+          name: "Predator twin lascannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Predator twin lascannon",
+              range: "48\"",
+              a: "1",
+              skill: "3+",
+              s: "14",
+              ap: "-3",
+              d: "D6+1",
+              abilities: ["Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "metalophagic-infection-death-guard",
+          name: "Metalophagic Infection",
+          label: "Metalophagic Infection",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "After this unit resolves its attacks, during your Shooting phase:\n  - Select one enemy unit with the MONSTER or VEHICLE keyword that was hit by an attack made by the triggering unit during that shooting sequence:\n    - While the selected unit is Afflicted:\n      - Roll one D6+1: on a 5+, that unit suffers D3 mortal wounds.\n    - While the selected unit is not Afflicted:\n      - Roll one D6: on a 5+, that unit suffers D3 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "nurgles-gift-death-guard",
+          name: "Nurgle\u2019s Gift (Aura)",
+          label: "Nurgle\u2019s Gift (Aura)",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Chaos Predator Annihilator",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-tracks": "Armoured tracks",
+        "combi-bolter": "Combi-bolter",
+        "combi-weapon-chaos-predator-annihilator": "Combi-weapon",
+        "havoc-launcher": "Havoc launcher",
+        "heavy-bolter": "Heavy bolter",
+        lascannon: "Lascannon",
+        "predator-twin-lascannon": "Predator twin lascannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Chaos Predator Annihilator",
+            label: "Chaos Predator Annihilator",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["combi-bolter", 1]], [["combi-weapon-chaos-predator-annihilator", 1]]] },
+              { picks: 1, repeats: false, choices: [[], [["havoc-launcher", 1]]] },
+              { picks: 1, repeats: false, choices: [[], [["heavy-bolter", 2]], [["lascannon", 2]]] },
+              { picks: 1, repeats: false, choices: [[["armoured-tracks", 1], ["predator-twin-lascannon", 1]]] }
+            ],
+            alternate: [],
+            template: [["armoured-tracks", 1], ["predator-twin-lascannon", 1]],
+            bare: 0,
+            caps: [
+              ["armoured-tracks", 1],
+              ["combi-bolter", 1],
+              ["combi-weapon-chaos-predator-annihilator", 1],
+              ["havoc-launcher", 1],
+              ["predator-twin-lascannon", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "chaos-predator-destructor",
+      name: "Chaos Predator Destructor",
+      aliases: [],
+      bsdata: ["ab4e-466d-e9e8-89d5"],
+      itemRefs: {
+        "a673-7927-12e3-b2e1": "armoured-tracks",
+        "1d33-3028-177b-a1b6": "combi-bolter",
+        "9f9b-2c4c-2144-2574": "combi-bolter",
+        "b9cd-ddc1-6561-6ce6": "combi-bolter",
+        "53bf-7a8c-8895-f39f": "combi-weapon-chaos-predator-destructor",
+        "a4a1-10b-80d8-27f6": "combi-weapon-chaos-predator-destructor",
+        "a226-a63a-597f-db94": "havoc-launcher",
+        "3448-bb5f-bb83-c488": "heavy-bolter",
+        "44ec-412e-8bcf-79a7": "lascannon",
+        "88e3-1b2e-b912-103e": "predator-autocannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Smoke", "Chaos", "Nurgle", "Predator Destructor", "Frame", "Chaos Predator Destructor"],
+      factionKeywords: ["Death Guard"],
+      owned: ["Vehicle", "Smoke", "Chaos", "Nurgle", "Predator Destructor", "Frame", "Chaos Predator Destructor", "Death Guard"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 140, 1, 2], [1, null, 150, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["hail-of-corrosive-disease-death-guard", "deadly-demise", "damaged", "nurgles-gift-death-guard"],
+      profiles: [
+        { name: "Chaos Predator Destructor", stats: { M: "10\"", T: "10", SV: "3+", W: "11", LD: "6+", OC: "3", INV: "-" }, notes: "" }
+      ],
+      base: "Hull",
+      weapons: [
+        {
+          id: "armoured-tracks",
+          name: "Armoured tracks",
+          type: "melee",
+          profiles: [{ name: "Armoured tracks", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "combi-bolter",
+          name: "Combi-bolter",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Combi-bolter",
+              range: "24\"",
+              a: "2",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Lethal Hits", "Rapid Fire 2"]
+            }
+          ]
+        },
+        {
+          id: "combi-weapon-chaos-predator-destructor",
+          name: "Combi-weapon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Combi-weapon",
+              range: "24\"",
+              a: "1",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Infantry 4+", "Devastating Wounds", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "havoc-launcher",
+          name: "Havoc launcher",
+          type: "ranged",
+          profiles: [{ name: "Havoc launcher", range: "48\"", a: "D6", skill: "3+", s: "5", ap: "0", d: "1", abilities: ["Blast"] }]
+        },
+        {
+          id: "heavy-bolter",
+          name: "Heavy bolter",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Heavy bolter",
+              range: "36\"",
+              a: "3",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "2",
+              abilities: ["Lethal Hits", "Sustained Hits 1"]
+            }
+          ]
+        },
+        {
+          id: "lascannon",
+          name: "Lascannon",
+          type: "ranged",
+          profiles: [{ name: "Lascannon", range: "48\"", a: "1", skill: "3+", s: "12", ap: "-3", d: "D6+1", abilities: [] }]
+        },
+        {
+          id: "predator-autocannon",
+          name: "Predator autocannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Predator autocannon",
+              range: "48\"",
+              a: "4",
+              skill: "3+",
+              s: "9",
+              ap: "-1",
+              d: "3",
+              abilities: ["Lethal Hits", "Rapid Fire 2"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "hail-of-corrosive-disease-death-guard",
+          name: "Hail of Corrosive Disease",
+          label: "Hail of Corrosive Disease",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the end of the phase:\n  - Select one enemy unit without the MONSTER or VEHICLE keyword and that was hit by an attack made by the triggering unit during that shooting sequence (each unit can be selected for this ability at most once per phase across your army) (your Hail of Corrosive Disease Target). Until the end of the phase, each time a friendly unit makes an attack against it, while making ranged attacks, improve the Armour Penetration characteristic of that attack by 1 if it is made by a friendly DEATH GUARD unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "nurgles-gift-death-guard",
+          name: "Nurgle\u2019s Gift (Aura)",
+          label: "Nurgle\u2019s Gift (Aura)",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Chaos Predator Destructor",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-tracks": "Armoured tracks",
+        "combi-bolter": "Combi-bolter",
+        "combi-weapon-chaos-predator-destructor": "Combi-weapon",
+        "havoc-launcher": "Havoc launcher",
+        "heavy-bolter": "Heavy bolter",
+        lascannon: "Lascannon",
+        "predator-autocannon": "Predator autocannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Chaos Predator Destructor",
+            label: "Chaos Predator Destructor",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["combi-bolter", 1]], [["combi-weapon-chaos-predator-destructor", 1]]] },
+              { picks: 1, repeats: false, choices: [[], [["havoc-launcher", 1]]] },
+              { picks: 1, repeats: false, choices: [[], [["heavy-bolter", 2]], [["lascannon", 2]]] },
+              { picks: 1, repeats: false, choices: [[["armoured-tracks", 1], ["predator-autocannon", 1]]] }
+            ],
+            alternate: [],
+            template: [["armoured-tracks", 1], ["predator-autocannon", 1]],
+            bare: 0,
+            caps: [
+              ["armoured-tracks", 1],
+              ["combi-bolter", 1],
+              ["combi-weapon-chaos-predator-destructor", 1],
+              ["havoc-launcher", 1],
+              ["predator-autocannon", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "chaos-rhino",
+      name: "Chaos Rhino",
+      aliases: [],
+      bsdata: ["b899-92e2-693a-975f"],
+      itemRefs: {
+        "a673-7927-12e3-b2e1": "armoured-tracks",
+        "1d33-3028-177b-a1b6": "combi-bolter",
+        "9f9b-2c4c-2144-2574": "combi-bolter",
+        "b9cd-ddc1-6561-6ce6": "combi-bolter",
+        "53bf-7a8c-8895-f39f": "combi-weapon-chaos-rhino",
+        "a4a1-10b-80d8-27f6": "combi-weapon-chaos-rhino",
+        "a226-a63a-597f-db94": "havoc-launcher"
+      },
+      role: "dedicated-transport",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Smoke", "Chaos", "Nurgle", "Transport", "Dedicated Transport", "Rhino", "Frame", "Chaos Rhino"],
+      factionKeywords: ["Death Guard"],
+      owned: ["Vehicle", "Smoke", "Chaos", "Nurgle", "Transport", "Dedicated Transport", "Rhino", "Frame", "Chaos Rhino", "Death Guard"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 75, 1, 3], [1, null, 85, 4, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["fire-support-death-guard", "firing-deck", "deadly-demise", "nurgles-gift-death-guard"],
+      profiles: [{ name: "Chaos Rhino", stats: { M: "12\"", T: "9", SV: "3+", W: "10", LD: "6+", OC: "2", INV: "-" }, notes: "" }],
+      base: "Hull",
+      weapons: [
+        {
+          id: "armoured-tracks",
+          name: "Armoured tracks",
+          type: "melee",
+          profiles: [{ name: "Armoured tracks", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "combi-bolter",
+          name: "Combi-bolter",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Combi-bolter",
+              range: "24\"",
+              a: "2",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Lethal Hits", "Rapid Fire 2"]
+            }
+          ]
+        },
+        {
+          id: "combi-weapon-chaos-rhino",
+          name: "Combi-weapon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Combi-weapon",
+              range: "24\"",
+              a: "1",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Infantry 4+", "Devastating Wounds", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "havoc-launcher",
+          name: "Havoc launcher",
+          type: "ranged",
+          profiles: [{ name: "Havoc launcher", range: "48\"", a: "D6", skill: "3+", s: "5", ap: "0", d: "1", abilities: ["Blast"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "fire-support-death-guard",
+          name: "Fire Support",
+          label: "Fire Support",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "shooting"],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the end of the phase:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence (your Fire Support Target). Until the end of the phase, each time a friendly unit makes an attack against it, if the attacking unit disembarked from this Transport this turn, you can re-roll Wound rolls for attacks made by friendly models.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "firing-deck",
+          name: "Firing Deck",
+          label: "Firing Deck 2",
+          kind: "core",
+          wargear: null,
+          phases: ["movement", "shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "nurgles-gift-death-guard",
+          name: "Nurgle\u2019s Gift (Aura)",
+          label: "Nurgle\u2019s Gift (Aura)",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 12, excluded: [] },
+      rows: [
+        {
+          name: "Chaos Rhino",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-tracks": "Armoured tracks",
+        "combi-bolter": "Combi-bolter",
+        "combi-weapon-chaos-rhino": "Combi-weapon",
+        "havoc-launcher": "Havoc launcher"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Chaos Rhino",
+            label: "Chaos Rhino",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["armoured-tracks", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["combi-bolter", 1], ["combi-weapon-chaos-rhino", 1], ["havoc-launcher", 1]],
+                  [["combi-bolter", 1], ["combi-weapon-chaos-rhino", 1]],
+                  [["combi-bolter", 1], ["havoc-launcher", 1]],
+                  [["combi-bolter", 1]],
+                  [["combi-bolter", 2], ["havoc-launcher", 1]],
+                  [["combi-bolter", 2]],
+                  [["combi-weapon-chaos-rhino", 1], ["havoc-launcher", 1]],
+                  [["havoc-launcher", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["armoured-tracks", 1], ["combi-bolter", 1]],
+            bare: 0,
+            caps: [["armoured-tracks", 1], ["combi-bolter", 2], ["combi-weapon-chaos-rhino", 1], ["havoc-launcher", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [3]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "chaos-spawn",
+      name: "Chaos Spawn",
+      aliases: [],
+      bsdata: ["1d85-475f-5ab-9823", "d994-7d76-c9da-baeb"],
+      itemRefs: { "d5a1-46da-e71a-8df9": "hideous-mutations" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Beast", "Chaos", "Nurgle", "Spawn", "Chaos Spawn"],
+      factionKeywords: ["Death Guard"],
+      owned: ["Beast", "Chaos", "Nurgle", "Spawn", "Chaos Spawn", "Death Guard"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[2, null, 80, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["deadly-demise", "feel-no-pain", "lethal-ichor-death-guard", "scouts", "nurgles-gift-death-guard"],
+      profiles: [{ name: "Chaos Spawn", stats: { M: "8\"", T: "7", SV: "4+", W: "4", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "50mm",
+      weapons: [
+        {
+          id: "hideous-mutations",
+          name: "Hideous mutations",
+          type: "melee",
+          profiles: [{ name: "Hideous mutations", range: "Melee", a: "D6+2", skill: "4+", s: "5", ap: "-1", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 1",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 5+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "lethal-ichor-death-guard",
+          name: "Lethal Ichor",
+          label: "Lethal Ichor",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "After an enemy unit fights, roll one D6 for each melee attack allocated to a model in this unit (to a maximum of 6 D6): for each 4+, the triggering unit suffers 1 mortal wound.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 6\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "nurgles-gift-death-guard",
+          name: "Nurgle\u2019s Gift (Aura)",
+          label: "Nurgle\u2019s Gift (Aura)",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Chaos Spawn",
+          min: 2,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "hideous-mutations": "Hideous mutations" },
+      loadout: {
+        rows: [
+          {
+            name: "Chaos Spawn",
+            label: "Chaos Spawn",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["hideous-mutations", 1]]] }],
+            alternate: [],
+            template: [["hideous-mutations", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 2,
+          splits: [{ rows: [2], loadout: { rows: [[{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]], unit: [] } }]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "daemon-prince-of-nurgle",
+      name: "Daemon Prince of Nurgle",
+      aliases: [],
+      bsdata: ["4cb3-e6b6-4e82-23bf"],
+      itemRefs: { "9530-7fc3-630c-f162": "hellforged-weapons", "6e29-4f6f-5f6b-6f4f": "infernal-cannon" },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Character", "Chaos", "Nurgle", "Daemon", "Daemon Prince", "Daemon Prince of Nurgle"],
+      factionKeywords: ["Death Guard"],
+      owned: ["Monster", "Character", "Chaos", "Nurgle", "Daemon", "Daemon Prince", "Daemon Prince of Nurgle", "Death Guard"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 185, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "death-guard-defenders-death-guard",
+        "fevered-strategist-death-guard",
+        "miasma-of-pestilence-death-guard",
+        "deadly-demise",
+        "nurgles-gift-death-guard"
+      ],
+      profiles: [
+        { name: "Daemon Prince of Nurgle", stats: { M: "8\"", T: "12", SV: "2+", W: "10", LD: "6+", OC: "3", INV: "4+" }, notes: "" }
+      ],
+      base: "60mm",
+      weapons: [
+        {
+          id: "hellforged-weapons",
+          name: "Hellforged weapons",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "14", skill: "2+", s: "6", ap: "-1", d: "1", abilities: ["Lethal Hits"] },
+            { name: "Strike", range: "Melee", a: "7", skill: "2+", s: "8", ap: "-2", d: "3", abilities: ["Lethal Hits"] }
+          ]
+        },
+        {
+          id: "infernal-cannon",
+          name: "Infernal cannon",
+          type: "ranged",
+          profiles: [{ name: "Infernal cannon", range: "24\"", a: "3", skill: "2+", s: "5", ap: "-1", d: "2", abilities: ["Lethal Hits"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "death-guard-defenders-death-guard",
+          name: "Death Guard Defenders",
+          label: "Death Guard Defenders",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is within 3\" of a friendly DEATH GUARD INFANTRY unit, this model gains the Lone Operative ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "fevered-strategist-death-guard",
+          name: "Fevered Strategist",
+          label: "Fevered Strategist",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "Each time you target a friendly DEATH GUARD unit within 12\" of this model with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "miasma-of-pestilence-death-guard",
+          name: "Miasma of Pestilence (Aura)",
+          label: "Miasma of Pestilence (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While making ranged attacks, while a friendly DEATH GUARD unit is within 6\" of this model, that unit has the Benefit of Cover.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "nurgles-gift-death-guard",
+          name: "Nurgle\u2019s Gift (Aura)",
+          label: "Nurgle\u2019s Gift (Aura)",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Daemon Prince of Nurgle",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "hellforged-weapons": "Hellforged weapons", "infernal-cannon": "Infernal cannon" },
+      loadout: {
+        rows: [
+          {
+            name: "Daemon Prince of Nurgle",
+            label: "Daemon Prince of Nurgle",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["hellforged-weapons", 1], ["infernal-cannon", 1]]] }],
+            alternate: [],
+            template: [["hellforged-weapons", 1], ["infernal-cannon", 1]],
+            bare: 0,
+            caps: [["hellforged-weapons", 1], ["infernal-cannon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "daemon-prince-of-nurgle-with-wings",
+      name: "Daemon Prince of Nurgle with Wings",
+      aliases: [],
+      bsdata: ["f4d7-244d-16c4-f2f3"],
+      itemRefs: { "9530-7fc3-630c-f162": "hellforged-weapons", "8474-4144-0af3-ac10": "infernal-cannon-daemon-prince-of-nurgle-with-wings" },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: [
+        "Monster",
+        "Character",
+        "Fly",
+        "Chaos",
+        "Nurgle",
+        "Daemon",
+        "Daemon Prince with Wings",
+        "Daemon Prince of Nurgle with Wings"
+      ],
+      factionKeywords: ["Death Guard"],
+      owned: [
+        "Monster",
+        "Character",
+        "Fly",
+        "Chaos",
+        "Nurgle",
+        "Daemon",
+        "Daemon Prince with Wings",
+        "Daemon Prince of Nurgle with Wings",
+        "Death Guard"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 160, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "enfeebling-miasma-death-guard",
+        "horrifying-visage-death-guard",
+        "deep-strike",
+        "deadly-demise",
+        "nurgles-gift-death-guard"
+      ],
+      profiles: [
+        {
+          name: "Daemon Prince of Nurgle with Wings",
+          stats: { M: "12\"", T: "11", SV: "2+", W: "10", LD: "6+", OC: "3", INV: "4+" },
+          notes: ""
+        }
+      ],
+      base: "60mm",
+      weapons: [
+        {
+          id: "hellforged-weapons",
+          name: "Hellforged weapons",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "14", skill: "2+", s: "6", ap: "-1", d: "1", abilities: ["Lethal Hits"] },
+            { name: "Strike", range: "Melee", a: "7", skill: "2+", s: "8", ap: "-2", d: "3", abilities: ["Lethal Hits"] }
+          ]
+        },
+        {
+          id: "infernal-cannon-daemon-prince-of-nurgle-with-wings",
+          name: "Infernal cannon",
+          type: "ranged",
+          profiles: [{ name: "Infernal cannon", range: "24\"", a: "3", skill: "2+", s: "7", ap: "-1", d: "2", abilities: ["Lethal Hits"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "enfeebling-miasma-death-guard",
+          name: "Enfeebling Miasma",
+          label: "Enfeebling Miasma",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "When an enemy unit is selected to make a Fall Back move, while an enemy unit (excluding MONSTER or VEHICLE units) is within 6\" of this model, while the triggering unit is Battle-shocked, that unit must take a Desperate Escape test, applying -1 to that test; while the triggering unit is not Battle-shocked, that unit must take a Desperate Escape test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "horrifying-visage-death-guard",
+          name: "Horrifying Visage",
+          label: "Horrifying Visage",
+          kind: "unit",
+          wargear: null,
+          phases: ["charge"],
+          text: "When this unit ends a Charge move, select one enemy unit that is within Engagement Range of this model. That unit must take a Battle-shock test, applying -1 to that test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "nurgles-gift-death-guard",
+          name: "Nurgle\u2019s Gift (Aura)",
+          label: "Nurgle\u2019s Gift (Aura)",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Daemon Prince of Nurgle with Wings",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "hellforged-weapons": "Hellforged weapons", "infernal-cannon-daemon-prince-of-nurgle-with-wings": "Infernal cannon" },
+      loadout: {
+        rows: [
+          {
+            name: "Daemon Prince of Nurgle with Wings",
+            label: "Daemon Prince of Nurgle with Wings",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["hellforged-weapons", 1], ["infernal-cannon-daemon-prince-of-nurgle-with-wings", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["hellforged-weapons", 1], ["infernal-cannon-daemon-prince-of-nurgle-with-wings", 1]],
+            bare: 0,
+            caps: [["hellforged-weapons", 1], ["infernal-cannon-daemon-prince-of-nurgle-with-wings", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "deathshroud-terminators",
+      name: "Deathshroud Terminators",
+      aliases: [],
+      bsdata: ["83e8-ebb7-785a-2115"],
+      itemRefs: { "dd42-d33f-d87d-c693": "manreaper-deathshroud-terminators", "9155-c2d5-ad8f-9a93": "plaguespurt-gauntlet" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Chaos", "Nurgle", "Terminator", "Deathshroud Terminators"],
+      factionKeywords: ["Death Guard"],
+      owned: ["Infantry", "Chaos", "Nurgle", "Terminator", "Deathshroud Terminators", "Death Guard"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 150, 1, 2], [4, 6, 305, 1, 2], [3, null, 160, 3, null], [4, 6, 315, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "death-approaches-death-guard",
+        "silent-bodyguard-death-guard",
+        "deep-strike",
+        "icon-of-despair-death-guard",
+        "nurgles-gift-death-guard"
+      ],
+      profiles: [{ name: "Deathshroud Terminator", stats: { M: "5\"", T: "7", SV: "2+", W: "4", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "manreaper-deathshroud-terminators",
+          name: "Manreaper",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "8", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Lethal Hits"] },
+            { name: "Strike", range: "Melee", a: "4", skill: "2+", s: "8", ap: "-2", d: "2", abilities: ["Lethal Hits"] }
+          ]
+        },
+        {
+          id: "plaguespurt-gauntlet",
+          name: "Plaguespurt gauntlet",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Plaguespurt gauntlet",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "3",
+              ap: "0",
+              d: "1",
+              abilities: ["Anti-Infantry 4+", "Ignores Cover", "Pistol", "Torrent"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "death-approaches-death-guard",
+          name: "Death Approaches",
+          label: "Death Approaches",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "When this unit is set up, if this unit is using Deep Strike, during your Movement phase, this unit can be set up on the battlefield more than 6\" away from enemy units that are Afflicted and 8\" away from enemy units that are not Afflicted.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "silent-bodyguard-death-guard",
+          name: "Silent Bodyguard",
+          label: "Silent Bodyguard",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "CHARACTER Leader models in this unit gain the following rules:\n  - While this model is leading a unit, this model has Feel No Pain 4+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "icon-of-despair-death-guard",
+          name: "Icon of Despair (Aura)",
+          label: "Icon of Despair (Aura)",
+          kind: "unit",
+          wargear: "icon-of-despair-aura",
+          phases: ["command"],
+          text: "While an enemy unit is within 6\" of this model, worsen that unit's Leadership characteristic by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "nurgles-gift-death-guard",
+          name: "Nurgle\u2019s Gift (Aura)",
+          label: "Nurgle\u2019s Gift (Aura)",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Deathshroud Champion",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Deathshroud Terminator",
+          min: 2,
+          max: 5,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "manreaper-deathshroud-terminators": "Manreaper",
+        "plaguespurt-gauntlet": "Plaguespurt gauntlet",
+        "icon-of-despair-aura": "Icon of Despair (Aura)"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Deathshroud Champion",
+            label: "Deathshroud Champion",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["icon-of-despair-aura", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["manreaper-deathshroud-terminators", 1], ["plaguespurt-gauntlet", 1]],
+                  [["manreaper-deathshroud-terminators", 1], ["plaguespurt-gauntlet", 2]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["manreaper-deathshroud-terminators", 1], ["plaguespurt-gauntlet", 1]],
+            bare: 0,
+            caps: [["icon-of-despair-aura", 1], ["manreaper-deathshroud-terminators", 1], ["plaguespurt-gauntlet", 2]],
+            individual: false
+          },
+          {
+            name: "Deathshroud Terminator",
+            label: "Deathshroud Terminator",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["manreaper-deathshroud-terminators", 1], ["plaguespurt-gauntlet", 1]]] }],
+            alternate: [],
+            template: [["manreaper-deathshroud-terminators", 1], ["plaguespurt-gauntlet", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [1, 2],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[0], [0]] }], [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [1, 3],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "defiler",
+      name: "Defiler",
+      aliases: [],
+      bsdata: ["bc88-0833-743e-0146"],
+      itemRefs: {
+        "a314-6cdd-8d03-a9a2": "shearing-claws",
+        "70b7-45e7-b09e-f02c": "hades-battle-cannon",
+        "0c71-ae80-9ca3-856d": "excruciator-cannon",
+        "e614-711a-eac2-6449": "heavy-missile-launcher",
+        "f13e-596b-9971-a34b": "heavy-baleflamer",
+        "e134-a235-4f20-e9ac": "ectoplasma-destructor",
+        "ade6-0a87-9a51-fb2e": "heavy-reaper-autocannon",
+        "2029-1d85-9d1b-307e": "hades-lascannon",
+        "476f-f40d-f78b-4aa1": "electroscourge"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Chaos", "Nurgle", "Daemon", "Defiler"],
+      factionKeywords: ["Death Guard"],
+      owned: ["Vehicle", "Walker", "Chaos", "Nurgle", "Daemon", "Defiler", "Death Guard"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 300, 1, 1], [1, null, 350, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [["hades-lascannon", 15], ["heavy-reaper-autocannon", 15]],
+      abilityIds: ["barrage-of-filth-death-guard", "deadly-demise", "scuttling-walker-death-guard", "damaged", "nurgles-gift-death-guard"],
+      profiles: [{ name: "Defiler", stats: { M: "12\"", T: "11", SV: "3+", W: "18", LD: "6+", OC: "5", INV: "5+" }, notes: "" }],
+      base: "160mm",
+      weapons: [
+        {
+          id: "shearing-claws",
+          name: "Shearing claws",
+          type: "melee",
+          profiles: [
+            { name: "strike", range: "Melee", a: "5", skill: "3+", s: "16", ap: "-3", d: "D6+1", abilities: ["Lethal Hits"] },
+            { name: "sweep", range: "Melee", a: "10", skill: "3+", s: "6", ap: "-2", d: "1", abilities: ["Lethal Hits"] }
+          ]
+        },
+        {
+          id: "hades-battle-cannon",
+          name: "Hades battle cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Hades battle cannon",
+              range: "48\"",
+              a: "D6+3",
+              skill: "3+",
+              s: "10",
+              ap: "-1",
+              d: "3",
+              abilities: ["Lethal Hits", "Blast"]
+            }
+          ]
+        },
+        {
+          id: "excruciator-cannon",
+          name: "Excruciator cannon",
+          type: "ranged",
+          profiles: [
+            { name: "Excruciator cannon", range: "36\"", a: "6", skill: "3+", s: "6", ap: "-1", d: "2", abilities: ["Lethal Hits"] }
+          ]
+        },
+        {
+          id: "heavy-missile-launcher",
+          name: "Heavy missile launcher",
+          type: "ranged",
+          profiles: [
+            { name: "krak", range: "48\"", a: "2", skill: "3+", s: "10", ap: "-2", d: "D6+1", abilities: ["Lethal Hits"] },
+            { name: "frag", range: "48\"", a: "2D6", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Blast", "Lethal Hits"] }
+          ]
+        },
+        {
+          id: "heavy-baleflamer",
+          name: "Heavy baleflamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Heavy baleflamer",
+              range: "12\"",
+              a: "D6+3",
+              skill: "N/A",
+              s: "7",
+              ap: "-2",
+              d: "2",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "ectoplasma-destructor",
+          name: "Ectoplasma destructor",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Ectoplasma destructor",
+              range: "36\"",
+              a: "D6",
+              skill: "3+",
+              s: "12",
+              ap: "-3",
+              d: "3",
+              abilities: ["Blast", "Lethal Hits"]
+            }
+          ]
+        },
+        {
+          id: "magma-cutters",
+          name: "Magma cutters",
+          type: "ranged",
+          profiles: [
+            { name: "Magma cutters", range: "12\"", a: "2", skill: "3+", s: "9", ap: "-4", d: "D6", abilities: ["Lethal Hits", "Melta 2"] }
+          ]
+        },
+        {
+          id: "heavy-reaper-autocannon",
+          name: "Heavy reaper autocannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Heavy reaper autocannon",
+              range: "48\"",
+              a: "4",
+              skill: "3+",
+              s: "9",
+              ap: "-1",
+              d: "3",
+              abilities: ["Devastating Wounds", "Lethal Hits", "Sustained Hits 1"]
+            }
+          ]
+        },
+        {
+          id: "hades-lascannon",
+          name: "Hades lascannon",
+          type: "ranged",
+          profiles: [
+            { name: "Hades lascannon", range: "48\"", a: "2", skill: "3+", s: "12", ap: "-3", d: "D6+1", abilities: ["Lethal Hits"] }
+          ]
+        },
+        {
+          id: "electroscourge",
+          name: "Electroscourge",
+          type: "melee",
+          profiles: [
+            {
+              name: "Electroscourge",
+              range: "Melee",
+              a: "5",
+              skill: "3+",
+              s: "12",
+              ap: "-2",
+              d: "2",
+              abilities: ["Sustained Hits 2", "Extra Attacks"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "barrage-of-filth-death-guard",
+          name: "Barrage of Filth",
+          label: "Barrage of Filth",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the end of the phase:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence. That unit cannot benefit from Cover.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "scuttling-walker-death-guard",
+          name: "Scuttling Walker",
+          label: "Scuttling Walker",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "When this unit ends a Normal, Advance or Fall Back move:\n  - This unit can move over non-Titanic models as though they were not there.\n  - This unit can move over terrain features as though they were not there.\n  - The triggering unit is eligible to move even if it is within Engagement Range of enemy units.\n  - The triggering unit cannot end a move within Engagement Range of any enemy unit, during its Normal, Advance and Fall Back moves.\n  - This unit automatically passes Desperate Escape tests.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-6 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "nurgles-gift-death-guard",
+          name: "Nurgle\u2019s Gift (Aura)",
+          label: "Nurgle\u2019s Gift (Aura)",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Defiler",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "shearing-claws": "Shearing claws",
+        "hades-battle-cannon": "Hades battle cannon",
+        "excruciator-cannon": "Excruciator cannon",
+        "heavy-missile-launcher": "Heavy missile launcher",
+        "heavy-baleflamer": "Heavy baleflamer",
+        "ectoplasma-destructor": "Ectoplasma destructor",
+        "magma-cutters": "Magma cutters",
+        "heavy-reaper-autocannon": "Heavy reaper autocannon",
+        "hades-lascannon": "Hades lascannon",
+        electroscourge: "Electroscourge"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Defiler",
+            label: "Defiler",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["ectoplasma-destructor", 1]], [["hades-battle-cannon", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["electroscourge", 1], ["hades-lascannon", 1]],
+                  [["electroscourge", 1], ["heavy-baleflamer", 1]],
+                  [["electroscourge", 1], ["heavy-missile-launcher", 1]],
+                  [["electroscourge", 1], ["heavy-reaper-autocannon", 1]],
+                  [["hades-lascannon", 1], ["heavy-baleflamer", 1]],
+                  [["hades-lascannon", 1], ["heavy-missile-launcher", 1]],
+                  [["hades-lascannon", 1], ["heavy-reaper-autocannon", 1]],
+                  [["hades-lascannon", 2]],
+                  [["heavy-baleflamer", 1], ["heavy-missile-launcher", 1]],
+                  [["heavy-baleflamer", 1], ["heavy-reaper-autocannon", 1]],
+                  [["heavy-missile-launcher", 1], ["heavy-reaper-autocannon", 1]],
+                  [["heavy-reaper-autocannon", 2]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["excruciator-cannon", 2]], [["magma-cutters", 2]]] },
+              { picks: 1, repeats: false, choices: [[["shearing-claws", 1]]] }
+            ],
+            alternate: [],
+            template: [
+              ["excruciator-cannon", 2],
+              ["hades-battle-cannon", 1],
+              ["heavy-baleflamer", 1],
+              ["heavy-missile-launcher", 1],
+              ["shearing-claws", 1]
+            ],
+            bare: 0,
+            caps: [
+              ["ectoplasma-destructor", 1],
+              ["electroscourge", 2],
+              ["hades-battle-cannon", 1],
+              ["hades-lascannon", 2],
+              ["heavy-baleflamer", 1],
+              ["heavy-missile-launcher", 1],
+              ["heavy-reaper-autocannon", 2],
+              ["shearing-claws", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1], [8], [0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "foetid-bloat-drone",
+      name: "Foetid Bloat-Drone",
+      aliases: [],
+      bsdata: ["26d5-ec73-3517-f3f"],
+      itemRefs: {
+        "73b7-49db-e378-6df1": "fleshmower",
+        "ab08-7b0a-4828-38da": "plague-probe",
+        "d241-2315-7e9d-9809": "plague-probe",
+        "444c-7978-2469-c072": "plaguespitter",
+        "7dad-d496-69d5-889a": "plaguespitter"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Fly", "Chaos", "Nurgle", "Daemon", "Foetid Bloat-Drone"],
+      factionKeywords: ["Death Guard"],
+      owned: ["Vehicle", "Fly", "Chaos", "Nurgle", "Daemon", "Foetid Bloat-Drone", "Death Guard"],
+      detachmentKeywords: [["Contagion Engines", "contagion-engines"]],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 100, 1, 2], [1, null, 110, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["hovering-death-death-guard", "deadly-demise", "nurgles-gift-death-guard"],
+      profiles: [{ name: "Foetid Bloat-Drone", stats: { M: "10\"", T: "9", SV: "3+", W: "10", LD: "6+", OC: "3", INV: "5+" }, notes: "" }],
+      base: "60mm",
+      weapons: [
+        {
+          id: "fleshmower",
+          name: "Fleshmower",
+          type: "melee",
+          profiles: [{ name: "Fleshmower", range: "Melee", a: "10", skill: "3+", s: "7", ap: "-1", d: "2", abilities: ["Lethal Hits"] }]
+        },
+        {
+          id: "plague-probe",
+          name: "Plague probe",
+          type: "melee",
+          profiles: [{ name: "Plague probe", range: "Melee", a: "3", skill: "3+", s: "6", ap: "-1", d: "1", abilities: ["Lethal Hits"] }]
+        },
+        {
+          id: "plaguespitter",
+          name: "Plaguespitter",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Plaguespitter",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Infantry 2+", "Ignores Cover", "Torrent"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "hovering-death-death-guard",
+          name: "Hovering Death",
+          label: "Hovering Death",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "charge"],
+          text: "This model is eligible to shoot in a turn in which it Fell Back.\nThis model is eligible to declare a charge in a turn in which it Fell Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "nurgles-gift-death-guard",
+          name: "Nurgle\u2019s Gift (Aura)",
+          label: "Nurgle\u2019s Gift (Aura)",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Foetid Bloat-drone",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { fleshmower: "Fleshmower", "plague-probe": "Plague probe", plaguespitter: "Plaguespitter" },
+      loadout: {
+        rows: [
+          {
+            name: "Foetid Bloat-drone",
+            label: "Foetid Bloat-drone",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["fleshmower", 1]], [["plaguespitter", 2]]] },
+              { picks: 1, repeats: false, choices: [[["plague-probe", 1]]] }
+            ],
+            alternate: [],
+            template: [["fleshmower", 1], ["plague-probe", 1]],
+            bare: 0,
+            caps: [["fleshmower", 1], ["plague-probe", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "foetid-bloat-drone-with-heavy-blight-launcher",
+      name: "Foetid Bloat-Drone with Heavy Blight Launcher",
+      aliases: [],
+      bsdata: ["d055-25eb-eb2b-7f6a"],
+      itemRefs: {
+        "4e39-5e1c-0ff4-7b2d": "heavy-blight-launcher",
+        "ab08-7b0a-4828-38da": "plague-probe",
+        "d241-2315-7e9d-9809": "plague-probe"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Fly", "Chaos", "Nurgle", "Daemon", "Foetid Bloat-drone with Heavy Blight Launcher"],
+      factionKeywords: ["Death Guard"],
+      owned: [
+        "Vehicle",
+        "Fly",
+        "Chaos",
+        "Nurgle",
+        "Daemon",
+        "Foetid Bloat-drone with Heavy Blight Launcher",
+        "Death Guard",
+        "Foetid Bloat-Drone with Heavy Blight Launcher"
+      ],
+      detachmentKeywords: [["Contagion Engines", "contagion-engines"]],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 125, 1, 2], [1, null, 135, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["explosive-blight-death-guard", "deadly-demise", "nurgles-gift-death-guard"],
+      profiles: [
+        {
+          name: "Foetid Bloat-Drone with Heavy Blight Launcher",
+          stats: { M: "10\"", T: "9", SV: "3+", W: "10", LD: "6+", OC: "3", INV: "5+" },
+          notes: ""
+        }
+      ],
+      base: "60mm",
+      weapons: [
+        {
+          id: "heavy-blight-launcher",
+          name: "Heavy blight launcher",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Heavy blight launcher",
+              range: "36\"",
+              a: "D6+2",
+              skill: "3+",
+              s: "10",
+              ap: "-2",
+              d: "3",
+              abilities: ["Blast", "Lethal Hits"]
+            }
+          ]
+        },
+        {
+          id: "plague-probe",
+          name: "Plague probe",
+          type: "melee",
+          profiles: [{ name: "Plague probe", range: "Melee", a: "3", skill: "3+", s: "6", ap: "-1", d: "1", abilities: ["Lethal Hits"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "explosive-blight-death-guard",
+          name: "Explosive Blight",
+          label: "Explosive Blight",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "Each time this model destroys an enemy unit during your Shooting phase, during the Shooting phase, when destroyed by a ranged attack, until the end of the turn:\n  - Against AFFLICTED targets:\n    - Roll one D6: on a 4+, enemy units within 6\" are Afflicted.\n  - While this unit is not AFFLICTED:\n    - Roll one D6: on a 5+, enemy units within 6\" are Afflicted.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "nurgles-gift-death-guard",
+          name: "Nurgle\u2019s Gift (Aura)",
+          label: "Nurgle\u2019s Gift (Aura)",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Foetid Bloat-drone",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "heavy-blight-launcher": "Heavy blight launcher", "plague-probe": "Plague probe" },
+      loadout: {
+        rows: [
+          {
+            name: "Foetid Bloat-drone",
+            label: "Foetid Bloat-drone",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["heavy-blight-launcher", 1]]] },
+              { picks: 1, repeats: false, choices: [[["plague-probe", 1]]] }
+            ],
+            alternate: [],
+            template: [["heavy-blight-launcher", 1], ["plague-probe", 1]],
+            bare: 0,
+            caps: [["heavy-blight-launcher", 1], ["plague-probe", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "foul-blightspawn",
+      name: "Foul Blightspawn",
+      aliases: [],
+      bsdata: ["c88f-d4dc-84b3-1b31"],
+      itemRefs: {
+        "5317-e8f5-1e1-40da": "close-combat-weapon",
+        "7b91-d766-758-fac1": "close-combat-weapon",
+        "5c02-771c-d69b-d0b9": "plague-sprayer"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Grenades", "Chaos", "Nurgle", "Foul Blightspawn"],
+      factionKeywords: ["Death Guard"],
+      owned: ["Infantry", "Character", "Grenades", "Chaos", "Nurgle", "Foul Blightspawn", "Death Guard"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 60, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["blinding-spray-death-guard", "leader", "putrefying-stink-death-guard", "nurgles-gift-death-guard"],
+      profiles: [{ name: "Foul Blightspawn", stats: { M: "5\"", T: "6", SV: "3+", W: "4", LD: "6+", OC: "1", INV: "-" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "close-combat-weapon",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "4", skill: "3+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "plague-sprayer",
+          name: "Plague sprayer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Plague sprayer",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "7",
+              ap: "-2",
+              d: "2",
+              abilities: ["Anti-Infantry 2+", "Ignores Cover", "Torrent"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "blinding-spray-death-guard",
+          name: "Blinding Spray",
+          label: "Blinding Spray",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "During the Fight phase, until the end of the phase, this unit gains the Fights First ability.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "putrefying-stink-death-guard",
+          name: "Putrefying Stink",
+          label: "Putrefying Stink",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Enemy units within 9\" cannot Advance.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "nurgles-gift-death-guard",
+          name: "Nurgle\u2019s Gift (Aura)",
+          label: "Nurgle\u2019s Gift (Aura)",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Foul Blightspawn",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "close-combat-weapon": "Close combat weapon", "plague-sprayer": "Plague sprayer" },
+      loadout: {
+        rows: [
+          {
+            name: "Foul Blightspawn",
+            label: "Foul Blightspawn",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["close-combat-weapon", 1], ["plague-sprayer", 1]]] }],
+            alternate: [],
+            template: [["close-combat-weapon", 1], ["plague-sprayer", 1]],
+            bare: 0,
+            caps: [["close-combat-weapon", 1], ["plague-sprayer", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["plague-marines"], groups: [] }
+    },
+    {
+      id: "helbrute",
+      name: "Helbrute",
+      aliases: [],
+      bsdata: ["2a2b-643e-860e-b524"],
+      itemRefs: {
+        "2928-476c-f395-727f": "close-combat-weapon-helbrute",
+        "1d33-3028-177b-a1b6": "combi-bolter",
+        "9f9b-2c4c-2144-2574": "combi-bolter",
+        "b9cd-ddc1-6561-6ce6": "combi-bolter",
+        "9475-9580-6daa-4f6a": "heavy-flamer",
+        "081b-f5d1-3eec-f58b": "helbrute-fist",
+        "60e9-b8aa-41cd-378a": "helbrute-fist",
+        "99c5-2563-3046-c5fa": "helbrute-fist",
+        "dbc3-ee8d-7e3a-e22a": "helbrute-fist",
+        "ab1e-fb5-7e06-4316": "helbrute-hammer",
+        "870c-2f6e-8359-70df": "missile-launcher",
+        "35bb-4c24-b82d-40ee": "multi-melta",
+        "a5f1-d0df-1492-19e9": "plasma-cannon",
+        "32f-787a-3da8-3ada": "power-scourge",
+        "5967-d746-5c06-ebf3": "twin-autocannon",
+        "cffb-c7ec-17f8-7d3e": "twin-heavy-bolter",
+        "e035-1bfa-6389-c0c5": "twin-lascannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Chaos", "Nurgle", "Helbrute"],
+      factionKeywords: ["Death Guard"],
+      owned: ["Vehicle", "Walker", "Chaos", "Nurgle", "Helbrute", "Death Guard"],
+      detachmentKeywords: [["Contagion Engines", "contagion-engines"]],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 105, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["deadly-demise", "diseased-malice-death-guard", "froth-spattered-frenzy-death-guard", "nurgles-gift-death-guard"],
+      profiles: [{ name: "Helbrute", stats: { M: "7\"", T: "9", SV: "2+", W: "8", LD: "6+", OC: "3", INV: "-" }, notes: "" }],
+      base: "60mm",
+      weapons: [
+        {
+          id: "close-combat-weapon-helbrute",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "5", skill: "3+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "combi-bolter",
+          name: "Combi-bolter",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Combi-bolter",
+              range: "24\"",
+              a: "2",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Lethal Hits", "Rapid Fire 2"]
+            }
+          ]
+        },
+        {
+          id: "heavy-flamer",
+          name: "Heavy flamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Heavy flamer",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "helbrute-fist",
+          name: "Helbrute fist",
+          type: "melee",
+          profiles: [{ name: "Helbrute fist", range: "Melee", a: "5", skill: "3+", s: "12", ap: "-2", d: "3", abilities: [] }]
+        },
+        {
+          id: "helbrute-hammer",
+          name: "Helbrute hammer",
+          type: "melee",
+          profiles: [{ name: "Helbrute hammer", range: "Melee", a: "4", skill: "3+", s: "14", ap: "-3", d: "D6+1", abilities: [] }]
+        },
+        {
+          id: "missile-launcher",
+          name: "Missile launcher",
+          type: "ranged",
+          profiles: [
+            { name: "Krak", range: "48\"", a: "1", skill: "3+", s: "9", ap: "-2", d: "D6", abilities: [] },
+            { name: "Frag", range: "48\"", a: "D6", skill: "3+", s: "4", ap: "0", d: "1", abilities: ["Blast"] }
+          ]
+        },
+        {
+          id: "multi-melta",
+          name: "Multi-melta",
+          type: "ranged",
+          profiles: [
+            { name: "Multi-melta", range: "18\"", a: "2", skill: "3+", s: "9", ap: "-4", d: "D6", abilities: ["Lethal Hits", "Melta 2"] }
+          ]
+        },
+        {
+          id: "plasma-cannon",
+          name: "Plasma cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Plasma cannon",
+              range: "36\"",
+              a: "D3",
+              skill: "3+",
+              s: "8",
+              ap: "-3",
+              d: "3",
+              abilities: ["Blast", "Hazardous", "Lethal Hits"]
+            }
+          ]
+        },
+        {
+          id: "power-scourge",
+          name: "Power scourge",
+          type: "melee",
+          profiles: [{ name: "Power scourge", range: "Melee", a: "8", skill: "3+", s: "7", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "twin-autocannon",
+          name: "Twin autocannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin autocannon",
+              range: "48\"",
+              a: "2",
+              skill: "3+",
+              s: "10",
+              ap: "-1",
+              d: "3",
+              abilities: ["Lethal Hits", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "twin-heavy-bolter",
+          name: "Twin heavy bolter",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin heavy bolter",
+              range: "36\"",
+              a: "3",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "2",
+              abilities: ["Lethal Hits", "Sustained Hits 1", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "twin-lascannon",
+          name: "Twin lascannon",
+          type: "ranged",
+          profiles: [
+            { name: "Twin lascannon", range: "48\"", a: "1", skill: "3+", s: "12", ap: "-3", d: "D6+1", abilities: ["Twin-linked"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 1",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "diseased-malice-death-guard",
+          name: "Diseased Malice",
+          label: "Diseased Malice",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "Against AFFLICTED targets, add 1 to this model's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "froth-spattered-frenzy-death-guard",
+          name: "Froth-spattered Frenzy",
+          label: "Froth-spattered Frenzy",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "If this model is equipped with one weapon named \"Close combat weapon\" and this model is equipped with exactly 2 melee weapons other than \"Close combat weapon\", improve the Attacks characteristic of melee weapons other than \"Close combat weapon\" equipped by this model by 2.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "nurgles-gift-death-guard",
+          name: "Nurgle\u2019s Gift (Aura)",
+          label: "Nurgle\u2019s Gift (Aura)",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Death Guard Helbrute",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "close-combat-weapon-helbrute": "Close combat weapon",
+        "combi-bolter": "Combi-bolter",
+        "heavy-flamer": "Heavy flamer",
+        "helbrute-fist": "Helbrute fist",
+        "helbrute-hammer": "Helbrute hammer",
+        "missile-launcher": "Missile launcher",
+        "multi-melta": "Multi-melta",
+        "plasma-cannon": "Plasma cannon",
+        "power-scourge": "Power scourge",
+        "twin-autocannon": "Twin autocannon",
+        "twin-heavy-bolter": "Twin heavy bolter",
+        "twin-lascannon": "Twin lascannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Death Guard Helbrute",
+            label: "Death Guard Helbrute",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon-helbrute", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["combi-bolter", 1], ["heavy-flamer", 1], ["helbrute-fist", 2]],
+                  [["combi-bolter", 1], ["helbrute-fist", 1], ["helbrute-hammer", 1]],
+                  [["combi-bolter", 1], ["helbrute-fist", 1], ["missile-launcher", 1]],
+                  [["combi-bolter", 1], ["helbrute-fist", 1], ["multi-melta", 1]],
+                  [["combi-bolter", 1], ["helbrute-fist", 1], ["plasma-cannon", 1]],
+                  [["combi-bolter", 1], ["helbrute-fist", 1], ["power-scourge", 1]],
+                  [["combi-bolter", 1], ["helbrute-fist", 1], ["twin-autocannon", 1]],
+                  [["combi-bolter", 1], ["helbrute-fist", 1], ["twin-heavy-bolter", 1]],
+                  [["combi-bolter", 1], ["helbrute-fist", 1], ["twin-lascannon", 1]],
+                  [["combi-bolter", 1], ["helbrute-fist", 2]],
+                  [["combi-bolter", 2], ["helbrute-fist", 2]],
+                  [["heavy-flamer", 1], ["helbrute-fist", 1], ["helbrute-hammer", 1]],
+                  [["heavy-flamer", 1], ["helbrute-fist", 1], ["missile-launcher", 1]],
+                  [["heavy-flamer", 1], ["helbrute-fist", 1], ["multi-melta", 1]],
+                  [["heavy-flamer", 1], ["helbrute-fist", 1], ["plasma-cannon", 1]],
+                  [["heavy-flamer", 1], ["helbrute-fist", 1], ["power-scourge", 1]],
+                  [["heavy-flamer", 1], ["helbrute-fist", 1], ["twin-autocannon", 1]],
+                  [["heavy-flamer", 1], ["helbrute-fist", 1], ["twin-heavy-bolter", 1]],
+                  [["heavy-flamer", 1], ["helbrute-fist", 1], ["twin-lascannon", 1]],
+                  [["heavy-flamer", 1], ["helbrute-fist", 2]],
+                  [["heavy-flamer", 2], ["helbrute-fist", 2]],
+                  [["helbrute-fist", 1], ["helbrute-hammer", 1]],
+                  [["helbrute-fist", 1], ["missile-launcher", 1]],
+                  [["helbrute-fist", 1], ["multi-melta", 1]],
+                  [["helbrute-fist", 1], ["plasma-cannon", 1]],
+                  [["helbrute-fist", 1], ["power-scourge", 1]],
+                  [["helbrute-fist", 1], ["twin-autocannon", 1]],
+                  [["helbrute-fist", 1], ["twin-heavy-bolter", 1]],
+                  [["helbrute-fist", 1], ["twin-lascannon", 1]],
+                  [["helbrute-fist", 2]],
+                  [["helbrute-hammer", 1], ["missile-launcher", 1]],
+                  [["helbrute-hammer", 1], ["multi-melta", 1]],
+                  [["helbrute-hammer", 1], ["plasma-cannon", 1]],
+                  [["helbrute-hammer", 1], ["twin-autocannon", 1]],
+                  [["helbrute-hammer", 1], ["twin-heavy-bolter", 1]],
+                  [["helbrute-hammer", 1], ["twin-lascannon", 1]],
+                  [["missile-launcher", 1], ["multi-melta", 1]],
+                  [["missile-launcher", 1], ["plasma-cannon", 1]],
+                  [["missile-launcher", 1], ["power-scourge", 1]],
+                  [["missile-launcher", 1], ["twin-autocannon", 1]],
+                  [["missile-launcher", 1], ["twin-heavy-bolter", 1]],
+                  [["missile-launcher", 1], ["twin-lascannon", 1]],
+                  [["multi-melta", 1], ["power-scourge", 1]],
+                  [["plasma-cannon", 1], ["power-scourge", 1]],
+                  [["power-scourge", 1], ["twin-autocannon", 1]],
+                  [["power-scourge", 1], ["twin-heavy-bolter", 1]],
+                  [["power-scourge", 1], ["twin-lascannon", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon-helbrute", 1], ["helbrute-fist", 1], ["multi-melta", 1]],
+            bare: 0,
+            caps: [
+              ["close-combat-weapon-helbrute", 1],
+              ["helbrute-fist", 2],
+              ["helbrute-hammer", 1],
+              ["missile-launcher", 1],
+              ["multi-melta", 1],
+              ["plasma-cannon", 1],
+              ["power-scourge", 1],
+              ["twin-autocannon", 1],
+              ["twin-heavy-bolter", 1],
+              ["twin-lascannon", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [23]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "icon-bearer",
+      name: "Icon Bearer",
+      aliases: [],
+      bsdata: ["3e5b-23db-4ccd-ea97"],
+      itemRefs: { "c812-9617-11b3-b804": "boltgun-icon-bearer", "a43a-3d7b-715e-62ce": "plague-knife" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Grenades", "Chaos", "Nurgle", "Icon Bearer"],
+      factionKeywords: ["Death Guard"],
+      owned: ["Infantry", "Character", "Grenades", "Chaos", "Nurgle", "Icon Bearer", "Death Guard"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 45, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["blessed-icon-of-disease-death-guard", "leader", "unclean-icon-death-guard", "nurgles-gift-death-guard"],
+      profiles: [{ name: "Icon Bearer", stats: { M: "5\"", T: "6", SV: "3+", W: "4", LD: "5+", OC: "1", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "boltgun-icon-bearer",
+          name: "Boltgun",
+          type: "ranged",
+          profiles: [{ name: "Boltgun", range: "24\"", a: "2", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Lethal Hits"] }]
+        },
+        {
+          id: "plague-knife",
+          name: "Plague knife",
+          type: "melee",
+          profiles: [{ name: "Plague knife", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Lethal Hits"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "blessed-icon-of-disease-death-guard",
+          name: "Blessed Icon of Disease",
+          label: "Blessed Icon of Disease",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "At the start of each phase, you can use this ability, once per battle per unit, select one friendly DEATH GUARD unit that is Battle-shocked and within 12\" of this model. That unit is no longer Battle-shocked.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "unclean-icon-death-guard",
+          name: "Unclean Icon",
+          label: "Unclean Icon",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "While this model is leading a unit, add 1 to this unit's Objective Control characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "nurgles-gift-death-guard",
+          name: "Nurgle\u2019s Gift (Aura)",
+          label: "Nurgle\u2019s Gift (Aura)",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Icon Bearer",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "boltgun-icon-bearer": "Boltgun", "plague-knife": "Plague knife" },
+      loadout: {
+        rows: [
+          {
+            name: "Icon Bearer",
+            label: "Icon Bearer",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["boltgun-icon-bearer", 1], ["plague-knife", 1]]] }],
+            alternate: [],
+            template: [["boltgun-icon-bearer", 1], ["plague-knife", 1]],
+            bare: 0,
+            caps: [["boltgun-icon-bearer", 1], ["plague-knife", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["plague-marines"], groups: [] }
+    },
+    {
+      id: "lord-of-contagion",
+      name: "Lord of Contagion",
+      aliases: [],
+      bsdata: ["8700-3d3-efbb-ef8d"],
+      itemRefs: { "9f5-6951-9996-f2a0": "manreaper" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Grenades", "Chaos", "Nurgle", "Terminator", "Lord of Contagion"],
+      factionKeywords: ["Death Guard"],
+      owned: ["Infantry", "Character", "Grenades", "Chaos", "Nurgle", "Terminator", "Lord of Contagion", "Death Guard"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 110, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["deep-strike", "leader", "unholy-resilience-death-guard", "vector-of-disease-death-guard", "nurgles-gift-death-guard"],
+      profiles: [{ name: "Lord of Contagion", stats: { M: "5\"", T: "7", SV: "2+", W: "6", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "manreaper",
+          name: "Manreaper",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "10", skill: "2+", s: "6", ap: "-1", d: "1", abilities: ["Lethal Hits"] },
+            { name: "Strike", range: "Melee", a: "5", skill: "2+", s: "9", ap: "-2", d: "3", abilities: ["Lethal Hits"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "unholy-resilience-death-guard",
+          name: "Unholy Resilience",
+          label: "Unholy Resilience",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When a model in this unit is destroyed, once per battle per model:\n  - At the end of the phase:\n    - Roll one D6: on a 2+, this model can be set up on the battlefield as close as possible to where it was destroyed more than 1\" away from all enemy models, with 3 wounds remaining.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "vector-of-disease-death-guard",
+          name: "Vector of Disease",
+          label: "Vector of Disease",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While this model is leading a unit, melee weapons equipped by models in this unit gain [SUSTAINED HITS 1] and [LANCE].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "nurgles-gift-death-guard",
+          name: "Nurgle\u2019s Gift (Aura)",
+          label: "Nurgle\u2019s Gift (Aura)",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Lord of Contagion",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { manreaper: "Manreaper" },
+      loadout: {
+        rows: [
+          {
+            name: "Lord of Contagion",
+            label: "Lord of Contagion",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["manreaper", 1]]] }],
+            alternate: [],
+            template: [["manreaper", 1]],
+            bare: 0,
+            caps: [["manreaper", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["blightlord-terminators", "deathshroud-terminators"], groups: [] }
+    },
+    {
+      id: "lord-of-poxes",
+      name: "Lord of Poxes",
+      aliases: [],
+      bsdata: ["c5a7-5f07-2b1a-8f98"],
+      itemRefs: { "fad4-447d-2c40-a484": "great-plague-blade", "18aa-edc7-646c-296": "plasma-pistol" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Grenades", "Chaos", "Nurgle", "Lord of Poxes"],
+      factionKeywords: ["Death Guard"],
+      owned: ["Infantry", "Character", "Grenades", "Chaos", "Nurgle", "Lord of Poxes", "Death Guard"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 65, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["gift-of-poxes-death-guard", "leader", "shroud-of-disease-death-guard", "nurgles-gift-death-guard"],
+      profiles: [{ name: "Lord of Poxes", stats: { M: "5\"", T: "6", SV: "3+", W: "5", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "great-plague-blade",
+          name: "Great plague blade",
+          type: "melee",
+          profiles: [
+            {
+              name: "Great plague blade",
+              range: "Melee",
+              a: "6",
+              skill: "2+",
+              s: "8",
+              ap: "-2",
+              d: "2",
+              abilities: ["Devastating Wounds", "Lethal Hits"]
+            }
+          ]
+        },
+        {
+          id: "plasma-pistol",
+          name: "Plasma pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "12\"", a: "1", skill: "2+", s: "7", ap: "-2", d: "1", abilities: ["Pistol"] },
+            { name: "Supercharge", range: "12\"", a: "1", skill: "2+", s: "8", ap: "-3", d: "2", abilities: ["Hazardous", "Pistol"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "gift-of-poxes-death-guard",
+          name: "Gift of Poxes",
+          label: "Gift of Poxes",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "Increase the range of this model's Nurgle's Gift (Aura) ability by 3\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "shroud-of-disease-death-guard",
+          name: "Shroud of Disease",
+          label: "Shroud of Disease",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While this model is leading a unit and the attacking unit is not within 18\" of this unit, this unit cannot be targeted with ranged weapons.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "nurgles-gift-death-guard",
+          name: "Nurgle\u2019s Gift (Aura)",
+          label: "Nurgle\u2019s Gift (Aura)",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Lord of Poxes",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "great-plague-blade": "Great plague blade", "plasma-pistol": "Plasma pistol" },
+      loadout: {
+        rows: [
+          {
+            name: "Lord of Poxes",
+            label: "Lord of Poxes",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["great-plague-blade", 1], ["plasma-pistol", 1]]] }],
+            alternate: [],
+            template: [["great-plague-blade", 1], ["plasma-pistol", 1]],
+            bare: 0,
+            caps: [["great-plague-blade", 1], ["plasma-pistol", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["plague-marines"], groups: [] }
+    },
+    {
+      id: "lord-of-virulence",
+      name: "Lord of Virulence",
+      aliases: [],
+      bsdata: ["c15c-2b5a-dcab-7627"],
+      itemRefs: { "23dd-803c-fb6a-7fe2": "power-fist-lord-of-virulence", "d556-23a0-fc88-bfe7": "twin-plague-spewer" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Chaos", "Nurgle", "Terminator", "Lord of Virulence"],
+      factionKeywords: ["Death Guard"],
+      owned: ["Infantry", "Character", "Chaos", "Nurgle", "Terminator", "Lord of Virulence", "Death Guard"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 90, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["blight-bombardment-death-guard", "leader", "virulent-aura-death-guard", "deep-strike", "nurgles-gift-death-guard"],
+      profiles: [{ name: "Lord of Virulence", stats: { M: "5\"", T: "7", SV: "2+", W: "6", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "50mm",
+      weapons: [
+        {
+          id: "power-fist-lord-of-virulence",
+          name: "Power fist",
+          type: "melee",
+          profiles: [{ name: "Power fist", range: "Melee", a: "5", skill: "2+", s: "8", ap: "-2", d: "2", abilities: ["Lethal Hits"] }]
+        },
+        {
+          id: "twin-plague-spewer",
+          name: "Twin plague spewer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin plague spewer",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Infantry 2+", "Ignores Cover", "Torrent", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "blight-bombardment-death-guard",
+          name: "Blight Bombardment",
+          label: "Blight Bombardment",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "At the start of your Shooting phase:\n  - Select one enemy unit that is within 30\" of this model and visible to this model (your Blight Bombardment Target). Until the end of the phase, each time a friendly unit makes an attack against it:\n    - While making ranged attacks, unless for ranged attacks and for attacks made with [BLAST] weapons, you can re-roll Hit rolls of 1 for attacks made by friendly DEATH GUARD models.\n    - While making ranged attacks, while making attacks made with [BLAST] weapons, you can re-roll Hit rolls for attacks made by friendly DEATH GUARD models.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "virulent-aura-death-guard",
+          name: "Virulent Aura",
+          label: "Virulent Aura",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While this model is leading a unit, while making ranged attacks, you can re-roll Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "nurgles-gift-death-guard",
+          name: "Nurgle\u2019s Gift (Aura)",
+          label: "Nurgle\u2019s Gift (Aura)",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Lord of Virulence",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "power-fist-lord-of-virulence": "Power fist", "twin-plague-spewer": "Twin plague spewer" },
+      loadout: {
+        rows: [
+          {
+            name: "Lord of Virulence",
+            label: "Lord of Virulence",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["power-fist-lord-of-virulence", 1], ["twin-plague-spewer", 1]]] }],
+            alternate: [],
+            template: [["power-fist-lord-of-virulence", 1], ["twin-plague-spewer", 1]],
+            bare: 0,
+            caps: [["power-fist-lord-of-virulence", 1], ["twin-plague-spewer", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["blightlord-terminators", "deathshroud-terminators"], groups: [] }
+    },
+    {
+      id: "malignant-plaguecaster",
+      name: "Malignant Plaguecaster",
+      aliases: [],
+      bsdata: ["9900-77d7-10e3-5c91"],
+      itemRefs: { "cb66-ea67-29a2-316d": "bolt-pistol", "1558-8b0f-dbed-3552": "corrupted-staff", "1275-f312-b4d0-9e2b": "plague-wind" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Psyker", "Chaos", "Nurgle", "Malignant Plaguecaster"],
+      factionKeywords: ["Death Guard"],
+      owned: ["Infantry", "Character", "Psyker", "Chaos", "Nurgle", "Malignant Plaguecaster", "Death Guard"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 60, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["gift-of-contagion-death-guard", "leader", "pestilent-fallout-death-guard", "nurgles-gift-death-guard"],
+      profiles: [{ name: "Malignant Plaguecaster", stats: { M: "5\"", T: "6", SV: "3+", W: "4", LD: "6+", OC: "1", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "bolt-pistol",
+          name: "Bolt pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Bolt pistol", range: "12\"", a: "1", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Lethal Hits", "Pistol"] }
+          ]
+        },
+        {
+          id: "corrupted-staff",
+          name: "Corrupted staff",
+          type: "melee",
+          profiles: [
+            {
+              name: "Corrupted staff",
+              range: "Melee",
+              a: "4",
+              skill: "3+",
+              s: "6",
+              ap: "-1",
+              d: "D3",
+              abilities: ["Lethal Hits", "Psychic"]
+            }
+          ]
+        },
+        {
+          id: "plague-wind",
+          name: "Plague Wind",
+          type: "ranged",
+          profiles: [
+            { name: "Witchfire", range: "12\"", a: "D6", skill: "N/A", s: "4", ap: "-1", d: "D3", abilities: ["Psychic", "Torrent"] },
+            {
+              name: "Focused witchfire",
+              range: "12\"",
+              a: "D6+3",
+              skill: "N/A",
+              s: "6",
+              ap: "-2",
+              d: "D3",
+              abilities: ["Hazardous", "Psychic", "Torrent"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "gift-of-contagion-death-guard",
+          name: "Gift of Contagion (Psychic)",
+          label: "Gift of Contagion (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While this model is leading a unit against AFFLICTED targets, this unit's weapons gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "pestilent-fallout-death-guard",
+          name: "Pestilent Fallout (Psychic)",
+          label: "Pestilent Fallout (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "shooting"],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the end of your opponent's next turn:\n  - Select one enemy INFANTRY unit that was hit by an attack made by the triggering unit by Plague Wind during that shooting sequence:\n    - That unit is enfeebled.\n    - While the selected unit is enfeebled, subtract 2\" from that unit's Move characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "nurgles-gift-death-guard",
+          name: "Nurgle\u2019s Gift (Aura)",
+          label: "Nurgle\u2019s Gift (Aura)",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Malignant Plaguecaster",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "bolt-pistol": "Bolt pistol", "corrupted-staff": "Corrupted staff", "plague-wind": "Plague Wind" },
+      loadout: {
+        rows: [
+          {
+            name: "Malignant Plaguecaster",
+            label: "Malignant Plaguecaster",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["bolt-pistol", 1], ["corrupted-staff", 1], ["plague-wind", 1]]] }],
+            alternate: [],
+            template: [["bolt-pistol", 1], ["corrupted-staff", 1], ["plague-wind", 1]],
+            bare: 0,
+            caps: [["bolt-pistol", 1], ["corrupted-staff", 1], ["plague-wind", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["plague-marines", "poxwalkers"], groups: [] }
+    },
+    {
+      id: "miasmic-malignifier",
+      name: "Miasmic Malignifier",
+      aliases: [],
+      bsdata: ["55c7-e5b8-9737-f58e"],
+      itemRefs: { "8662-f7ec-ee7a-e4f1": "miasmic-gouts" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Fortification", "Chaos", "Nurgle", "Miasmic Malignifier", "Frame"],
+      factionKeywords: ["Death Guard"],
+      owned: ["Fortification", "Chaos", "Nurgle", "Miasmic Malignifier", "Frame", "Death Guard"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 105, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "diseased-cover-death-guard",
+        "fortification-death-guard",
+        "putrescent-fog-death-guard",
+        "deadly-demise",
+        "nurgles-gift-death-guard"
+      ],
+      profiles: [{ name: "Miasmic Malignifier", stats: { M: "-", T: "10", SV: "3+", W: "12", LD: "6+", OC: "0", INV: "-" }, notes: "" }],
+      base: "Hull",
+      weapons: [
+        {
+          id: "miasmic-gouts",
+          name: "Miasmic gouts",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Miasmic gouts",
+              range: "9\"",
+              a: "2D6",
+              skill: "N/A",
+              s: "3",
+              ap: "0",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "diseased-cover-death-guard",
+          name: "Diseased Cover",
+          label: "Diseased Cover",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "When a ranged attack is allocated, unless the target is not fully visible to the attacking model because of this model, that unit has the Benefit of Cover.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "fortification-death-guard",
+          name: "Fortification",
+          label: "Fortification",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "During the Shooting phase, subtract 1 from the attacking unit's Hit rolls.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "putrescent-fog-death-guard",
+          name: "Putrescent Fog",
+          label: "Putrescent Fog",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Enemy units cannot be set up on the battlefield from Strategic Reserves within 12\" of this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "nurgles-gift-death-guard",
+          name: "Nurgle\u2019s Gift (Aura)",
+          label: "Nurgle\u2019s Gift (Aura)",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Miasmic Malignifier",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "miasmic-gouts": "Miasmic gouts" },
+      loadout: {
+        rows: [
+          {
+            name: "Miasmic Malignifier",
+            label: "Miasmic Malignifier",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["miasmic-gouts", 1]]] }],
+            alternate: [],
+            template: [["miasmic-gouts", 1]],
+            bare: 0,
+            caps: [["miasmic-gouts", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "mortarion",
+      name: "Mortarion",
+      aliases: [],
+      bsdata: ["f5ac-4f37-fe7b-36b6"],
+      itemRefs: { "f6e3-ffc-e5ac-8429": "lantern", "d128-8e94-6080-6e01": "rotwind", "dc1c-9a40-4bee-7f57": "silence" },
+      role: "epic-hero",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Primarch", "Mortarion", "Character", "Psyker", "Fly", "Epic Hero", "Grenades", "Chaos", "Nurgle", "Daemon"],
+      factionKeywords: ["Death Guard"],
+      owned: [
+        "Monster",
+        "Primarch",
+        "Mortarion",
+        "Character",
+        "Psyker",
+        "Fly",
+        "Epic Hero",
+        "Grenades",
+        "Chaos",
+        "Nurgle",
+        "Daemon",
+        "Death Guard"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 375, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deadly-demise",
+        "host-of-plagues-death-guard",
+        "lord-of-the-death-guard",
+        "supreme-commander-death-guard",
+        "deep-strike",
+        "feel-no-pain",
+        "damaged",
+        "nurgles-gift-death-guard"
+      ],
+      profiles: [{ name: "Mortarion", stats: { M: "10\"", T: "12", SV: "2+", W: "16", LD: "5+", OC: "6", INV: "4+" }, notes: "" }],
+      base: "100mm",
+      weapons: [
+        {
+          id: "lantern",
+          name: "Lantern",
+          type: "ranged",
+          profiles: [
+            { name: "Lantern", range: "24\"", a: "1", skill: "2+", s: "10", ap: "-3", d: "3", abilities: ["Pistol", "Sustained Hits D3"] }
+          ]
+        },
+        {
+          id: "rotwind",
+          name: "Rotwind",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Rotwind",
+              range: "24\"",
+              a: "D6+3",
+              skill: "2+",
+              s: "7",
+              ap: "-2",
+              d: "1",
+              abilities: ["Blast", "Devastating Wounds", "Lethal Hits", "Psychic"]
+            }
+          ]
+        },
+        {
+          id: "silence",
+          name: "Silence",
+          type: "melee",
+          profiles: [
+            {
+              name: "Sweep",
+              range: "Melee",
+              a: "15",
+              skill: "2+",
+              s: "8",
+              ap: "-2",
+              d: "2",
+              abilities: ["Lethal Hits", "Sustained Hits 1"]
+            },
+            {
+              name: "Strike",
+              range: "Melee",
+              a: "5",
+              skill: "2+",
+              s: "14",
+              ap: "-3",
+              d: "D6+1",
+              abilities: ["Devastating Wounds", "Lethal Hits"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "host-of-plagues-death-guard",
+          name: "Host of Plagues",
+          label: "Host of Plagues",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "At the end of your Movement phase:\n  For each enemy unit within 6\" of this model:\n    - While this unit is Afflicted:\n      - Roll one D6+1: on a 3+, that unit suffers D3 mortal wounds.\n    - While this unit is not Afflicted:\n      - Roll one D6: on a 3+, that unit suffers D3 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "lord-of-the-death-guard",
+          name: "Lord of the Death Guard",
+          label: "Lord of the Death Guard",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Once per turn per model:\n  - Each time an enemy unit ends a Normal, Advance or Fall Back move, you can use this ability, for this activation:\n    - Select one friendly DEATH GUARD unit that is within 8\" of the triggering unit, within 6\" of this model and unengaged. That unit can make a Normal move of up to 5\".\n  - When an enemy unit targets a friendly DEATH GUARD unit within 6\" of this model during the Fight phase, you can use this ability, for this activation:\n    - When a model in that unit is destroyed in melee, until the end of the phase, unless that model has fought this phase, roll one D6. On a 2+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.\n  - When an enemy unit targets a friendly DEATH GUARD unit within 6\" of this model during your opponent's Shooting phase, you can use this ability, for this activation:\n    - Select one enemy unit that is the same unit as the triggering unit (referred to below as the reaction enemy):\n      - After the chosen reaction-enemy shoots, for this activation:\n        - For this activation:\n          - That unit is eligible to shoot as if it were your Shooting phase.\n          - While making ranged attacks, worsen that unit's Ballistic Skill characteristic by 1.\n          - While making ranged attacks, that unit must target the triggering unit with ranged weapons.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "supreme-commander-death-guard",
+          name: "Supreme Commander",
+          label: "Supreme Commander",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is friendly, this unit must be your Warlord.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 5+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-6 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "nurgles-gift-death-guard",
+          name: "Nurgle\u2019s Gift (Aura)",
+          label: "Nurgle\u2019s Gift (Aura)",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Mortarion",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: true,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { lantern: "Lantern", rotwind: "Rotwind", silence: "Silence" },
+      loadout: {
+        rows: [
+          {
+            name: "Mortarion",
+            label: "Mortarion",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["lantern", 1], ["rotwind", 1], ["silence", 1]]] }],
+            alternate: [],
+            template: [["lantern", 1], ["rotwind", 1], ["silence", 1]],
+            bare: 0,
+            caps: [["lantern", 1], ["rotwind", 1], ["silence", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "myphitic-blight-haulers",
+      name: "Myphitic Blight-haulers",
+      aliases: [],
+      bsdata: [],
+      itemRefs: { "870c-2f6e-8359-70df": "missile-launcher", "35bb-4c24-b82d-40ee": "multi-melta" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Smoke", "Chaos", "Nurgle", "Daemon", "Myphitic Blight-Hauler", "Myphitic Blight-haulers"],
+      factionKeywords: ["Death Guard"],
+      owned: ["Vehicle", "Smoke", "Chaos", "Nurgle", "Daemon", "Myphitic Blight-Hauler", "Myphitic Blight-haulers", "Death Guard"],
+      detachmentKeywords: [["Contagion Engines", "contagion-engines"]],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 95, null, null], [2, null, 190, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["tank-hunters-death-guard", "deadly-demise", "nurgles-gift-death-guard"],
+      profiles: [
+        { name: "Myphitic Blight-haulers", stats: { M: "10\"", T: "9", SV: "3+", W: "10", LD: "6+", OC: "3", INV: "5+" }, notes: "" }
+      ],
+      base: "80mm",
+      weapons: [
+        {
+          id: "bile-spurt",
+          name: "Bile spurt",
+          type: "ranged",
+          profiles: [{ name: "Bile spurt", range: "12\"", a: "3", skill: "3+", s: "5", ap: "0", d: "1", abilities: ["Lethal Hits"] }]
+        },
+        {
+          id: "gnashing-maw",
+          name: "Gnashing maw",
+          type: "melee",
+          profiles: [{ name: "Gnashing maw", range: "Melee", a: "4", skill: "3+", s: "6", ap: "-1", d: "1", abilities: ["Lethal Hits"] }]
+        },
+        {
+          id: "missile-launcher",
+          name: "Missile launcher",
+          type: "ranged",
+          profiles: [
+            { name: "Krak", range: "48\"", a: "1", skill: "3+", s: "9", ap: "-2", d: "D6", abilities: [] },
+            { name: "Frag", range: "48\"", a: "D6", skill: "3+", s: "4", ap: "0", d: "1", abilities: ["Blast"] }
+          ]
+        },
+        {
+          id: "multi-melta",
+          name: "Multi-melta",
+          type: "ranged",
+          profiles: [
+            { name: "Multi-melta", range: "18\"", a: "2", skill: "3+", s: "9", ap: "-4", d: "D6", abilities: ["Lethal Hits", "Melta 2"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "tank-hunters-death-guard",
+          name: "Tank Hunters",
+          label: "Tank Hunters",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "During your Shooting phase against MONSTER or VEHICLE targets:\n  - Add 1 to this unit's Hit rolls.\n  - Add 1 to this unit's Wound rolls.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "nurgles-gift-death-guard",
+          name: "Nurgle\u2019s Gift (Aura)",
+          label: "Nurgle\u2019s Gift (Aura)",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Myphitic Blight-hauler",
+          min: 1,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "bile-spurt": "Bile spurt",
+        "gnashing-maw": "Gnashing maw",
+        "missile-launcher": "Missile launcher",
+        "multi-melta": "Multi-melta"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Myphitic Blight-hauler",
+            label: "Myphitic Blight-hauler",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["bile-spurt", 1], ["gnashing-maw", 1], ["missile-launcher", 1], ["multi-melta", 1]]] }
+            ],
+            alternate: [],
+            template: [["bile-spurt", 1], ["gnashing-maw", 1], ["missile-launcher", 1], ["multi-melta", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        { models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] },
+        {
+          models: 2,
+          splits: [{ rows: [2], loadout: { rows: [[{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]], unit: [] } }]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "noxious-blightbringer",
+      name: "Noxious Blightbringer",
+      aliases: [],
+      bsdata: ["1ffc-27de-8aea-e7bb"],
+      itemRefs: { "c5c6-f655-f2f-90b": "cursed-plague-bell", "18aa-edc7-646c-296": "plasma-pistol-noxious-blightbringer" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Chaos", "Nurgle", "Noxious Blightbringer"],
+      factionKeywords: ["Death Guard"],
+      owned: ["Infantry", "Character", "Chaos", "Nurgle", "Noxious Blightbringer", "Death Guard"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 50, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["leader", "sickening-vitality-death-guard", "tocsin-of-misery-death-guard", "nurgles-gift-death-guard"],
+      profiles: [{ name: "Noxious Blightbringer", stats: { M: "5\"", T: "6", SV: "3+", W: "4", LD: "6+", OC: "1", INV: "-" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "cursed-plague-bell",
+          name: "Cursed plague bell",
+          type: "melee",
+          profiles: [
+            {
+              name: "Cursed plague bell",
+              range: "Melee",
+              a: "5",
+              skill: "3+",
+              s: "4",
+              ap: "0",
+              d: "2",
+              abilities: ["Anti-Psyker 2+", "Lethal Hits"]
+            }
+          ]
+        },
+        {
+          id: "plasma-pistol-noxious-blightbringer",
+          name: "Plasma pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "12\"", a: "1", skill: "3+", s: "7", ap: "-2", d: "1", abilities: ["Pistol"] },
+            { name: "Supercharge", range: "12\"", a: "1", skill: "3+", s: "8", ap: "-3", d: "2", abilities: ["Hazardous", "Pistol"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "sickening-vitality-death-guard",
+          name: "Sickening Vitality",
+          label: "Sickening Vitality",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "charge"],
+          text: "While this model is leading a unit, you can use this ability:\n  - Add 1\" to this unit's Move characteristic.\n  Choose one of the following:\n    - You can re-roll the Charge roll.\n    - You can re-roll the Advance roll.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "tocsin-of-misery-death-guard",
+          name: "Tocsin of Misery (Aura)",
+          label: "Tocsin of Misery (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "At the start of the Battle Shock step in your opponent's turn:\n  - While an enemy unit is below its Starting Strength and that unit is within 9\" of this model and that unit is below its Starting Strength and that unit is within 9\" of this model, if that unit has the PSYKER keyword, that unit must take a Battle-shock test, applying -1 to that test.\n  - While an enemy unit is below its Starting Strength and that unit is within 9\" of this model, unless that unit is below Starting Strength and that unit is within 9\" of this model and that unit has the PSYKER keyword, that unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "nurgles-gift-death-guard",
+          name: "Nurgle\u2019s Gift (Aura)",
+          label: "Nurgle\u2019s Gift (Aura)",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Noxious Blightbringer",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "cursed-plague-bell": "Cursed plague bell", "plasma-pistol-noxious-blightbringer": "Plasma pistol" },
+      loadout: {
+        rows: [
+          {
+            name: "Noxious Blightbringer",
+            label: "Noxious Blightbringer",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["cursed-plague-bell", 1], ["plasma-pistol-noxious-blightbringer", 1]]] }],
+            alternate: [],
+            template: [["cursed-plague-bell", 1], ["plasma-pistol-noxious-blightbringer", 1]],
+            bare: 0,
+            caps: [["cursed-plague-bell", 1], ["plasma-pistol-noxious-blightbringer", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["plague-marines", "poxwalkers"], groups: [] }
+    },
+    {
+      id: "plague-marines",
+      name: "Plague Marines",
+      aliases: [],
+      bsdata: ["8467-b3a2-2597-de0d"],
+      itemRefs: {
+        "bc73-389d-4684-51f": "blight-launcher",
+        "cb66-ea67-29a2-316d": "bolt-pistol",
+        "c812-9617-11b3-b804": "boltgun-plague-marines",
+        "feef-df19-9c41-73b": "bubotic-weapons",
+        "c6b4-88b3-2d81-6eb8": "heavy-plague-weapon",
+        "cd41-e165-117d-79c1": "meltagun",
+        "7513-2b01-70d7-9779": "plague-belcher",
+        "b024-c778-fecb-d386": "plague-knives-plague-marines",
+        "11ee-cdcb-eee3-4db9": "plague-spewer",
+        "25d0-1f29-3f1f-230b": "plasma-gun",
+        "18aa-edc7-646c-296": "plasma-pistol-plague-marines",
+        "8916-89a2-12a-b2c": "power-fist"
+      },
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Battleline", "Grenades", "Chaos", "Nurgle", "Plague Marines"],
+      factionKeywords: ["Death Guard"],
+      owned: ["Infantry", "Battleline", "Grenades", "Chaos", "Nurgle", "Plague Marines", "Death Guard"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 90, null, null], [6, 7, 125, null, null], [8, 10, 175, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["icon-of-despair-death-guard", "infused-with-the-blessings-of-nurgle-death-guard", "nurgles-gift-death-guard"],
+      profiles: [{ name: "Plague Marine", stats: { M: "5\"", T: "6", SV: "3+", W: "2", LD: "6+", OC: "2", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "blight-launcher",
+          name: "Blight launcher",
+          type: "ranged",
+          profiles: [
+            { name: "Blight launcher", range: "24\"", a: "D3", skill: "3+", s: "6", ap: "-1", d: "2", abilities: ["Blast", "Lethal Hits"] }
+          ]
+        },
+        {
+          id: "bolt-pistol",
+          name: "Bolt pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Bolt pistol", range: "12\"", a: "1", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Lethal Hits", "Pistol"] }
+          ]
+        },
+        {
+          id: "boltgun-plague-marines",
+          name: "Boltgun",
+          type: "ranged",
+          profiles: [{ name: "Boltgun", range: "24\"", a: "2", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Lethal Hits"] }]
+        },
+        {
+          id: "bubotic-weapons",
+          name: "Bubotic weapons",
+          type: "melee",
+          profiles: [{ name: "Bubotic weapons", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-2", d: "1", abilities: ["Lethal Hits"] }]
+        },
+        {
+          id: "heavy-plague-weapon",
+          name: "Heavy plague weapon",
+          type: "melee",
+          profiles: [
+            { name: "Heavy plague weapon", range: "Melee", a: "3", skill: "4+", s: "8", ap: "-2", d: "2", abilities: ["Lethal Hits"] }
+          ]
+        },
+        {
+          id: "meltagun",
+          name: "Meltagun",
+          type: "ranged",
+          profiles: [{ name: "Meltagun", range: "12\"", a: "1", skill: "3+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2"] }]
+        },
+        {
+          id: "plague-belcher",
+          name: "Plague belcher",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Plague belcher",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Anti-Infantry 4+", "Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "plague-knives-plague-marines",
+          name: "Plague knives",
+          type: "melee",
+          profiles: [{ name: "Plague knives", range: "Melee", a: "3", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Lethal Hits"] }]
+        },
+        {
+          id: "plague-spewer",
+          name: "Plague spewer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Plague spewer",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Infantry 2+", "Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "plasma-gun",
+          name: "Plasma gun",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "24\"", a: "1", skill: "3+", s: "7", ap: "-2", d: "1", abilities: ["Rapid Fire 1"] },
+            { name: "Supercharge", range: "24\"", a: "1", skill: "3+", s: "8", ap: "-3", d: "2", abilities: ["Hazardous", "Rapid Fire 1"] }
+          ]
+        },
+        {
+          id: "plasma-pistol-plague-marines",
+          name: "Plasma pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "12\"", a: "1", skill: "3+", s: "7", ap: "-2", d: "1", abilities: ["Pistol"] },
+            { name: "Supercharge", range: "12\"", a: "1", skill: "3+", s: "8", ap: "-3", d: "2", abilities: ["Hazardous", "Pistol"] }
+          ]
+        },
+        {
+          id: "power-fist",
+          name: "Power fist",
+          type: "melee",
+          profiles: [{ name: "Power fist", range: "Melee", a: "3", skill: "3+", s: "8", ap: "-2", d: "2", abilities: ["Lethal Hits"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "icon-of-despair-death-guard",
+          name: "Icon of Despair (Aura)",
+          label: "Icon of Despair (Aura)",
+          kind: "unit",
+          wargear: "icon-of-despair-aura",
+          phases: ["command"],
+          text: "While an enemy unit is within 6\" of this model, worsen that unit's Leadership characteristic by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "infused-with-the-blessings-of-nurgle-death-guard",
+          name: "Infused with the Blessings of Nurgle",
+          label: "Infused with the Blessings of Nurgle",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "When this unit is selected to shoot or after this unit resolves its attacks, during your Shooting phase, until the start of your next turn:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence. That unit is Afflicted.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "nurgles-gift-death-guard",
+          name: "Nurgle\u2019s Gift (Aura)",
+          label: "Nurgle\u2019s Gift (Aura)",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Plague Champion",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Plague Marine",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "blight-launcher": "Blight launcher",
+        "bolt-pistol": "Bolt pistol",
+        "boltgun-plague-marines": "Boltgun",
+        "bubotic-weapons": "Bubotic weapons",
+        "heavy-plague-weapon": "Heavy plague weapon",
+        meltagun: "Meltagun",
+        "plague-belcher": "Plague belcher",
+        "plague-knives-plague-marines": "Plague knives",
+        "plague-spewer": "Plague spewer",
+        "plasma-gun": "Plasma gun",
+        "plasma-pistol-plague-marines": "Plasma pistol",
+        "power-fist": "Power fist",
+        "icon-of-despair-aura": "Icon of Despair (Aura)"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Plague Champion",
+            label: "Plague Champion",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["bolt-pistol", 1]], [["boltgun-plague-marines", 1]], [["plasma-gun", 1]], [["plasma-pistol-plague-marines", 1]]]
+              },
+              { picks: 1, repeats: false, choices: [[["bubotic-weapons", 1]], [["plague-knives-plague-marines", 1]], [["power-fist", 1]]] }
+            ],
+            alternate: [],
+            template: [["boltgun-plague-marines", 1], ["plague-knives-plague-marines", 1]],
+            bare: 0,
+            caps: [
+              ["bolt-pistol", 1],
+              ["boltgun-plague-marines", 1],
+              ["bubotic-weapons", 1],
+              ["plague-knives-plague-marines", 1],
+              ["plasma-gun", 1],
+              ["plasma-pistol-plague-marines", 1],
+              ["power-fist", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Plague Marine",
+            label: "Plague Marine",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["blight-launcher", 1]],
+                  [["boltgun-plague-marines", 1], ["icon-of-despair-aura", 1]],
+                  [["boltgun-plague-marines", 1]],
+                  [["bubotic-weapons", 1]],
+                  [["heavy-plague-weapon", 1]],
+                  [["meltagun", 1]],
+                  [["plague-belcher", 1]],
+                  [["plague-spewer", 1]],
+                  [["plasma-gun", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["plague-knives-plague-marines", 1]]] }
+            ],
+            alternate: [],
+            template: [["boltgun-plague-marines", 1], ["plague-knives-plague-marines", 1]],
+            bare: 0,
+            caps: [["icon-of-despair-aura", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: "Plague Marine", points: [[0, 1, null]], choices: [[["icon-of-despair-aura", 1]]] },
+          { row: "Plague Marine", points: [[5, 1, null], [10, 2, null]], choices: [[["blight-launcher", 1]]] },
+          {
+            row: "Plague Marine",
+            points: [[5, 1, null], [10, 2, null]],
+            choices: [[["meltagun", 1]], [["plague-belcher", 1]], [["plasma-gun", 1]]]
+          },
+          { row: "Plague Marine", points: [[5, 1, null], [10, 2, null]], choices: [[["plague-spewer", 1]]] },
+          { row: "Plague Marine", points: [[5, 2, null], [10, 4, null]], choices: [[["bubotic-weapons", 1]]] },
+          { row: "Plague Marine", points: [[5, 2, null], [10, 4, null]], choices: [[["heavy-plague-weapon", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1], [1]] }],
+                  [
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1], [1]] }],
+                  [
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1], [1]] }],
+                  [
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1], [1]] }],
+                  [
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1], [1]] }],
+                  [
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1], [1]] }],
+                  [
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "plague-surgeon",
+      name: "Plague Surgeon",
+      aliases: [],
+      bsdata: ["9a82-ea13-3511-6c08"],
+      itemRefs: { "22d1-d841-2059-435f": "balesword", "cb66-ea67-29a2-316d": "bolt-pistol" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Chaos", "Nurgle", "Plague Surgeon"],
+      factionKeywords: ["Death Guard"],
+      owned: ["Infantry", "Character", "Chaos", "Nurgle", "Plague Surgeon", "Death Guard"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 50, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["inflamed-infections-death-guard", "leader", "tainted-narthecium-death-guard", "nurgles-gift-death-guard"],
+      profiles: [{ name: "Plague Surgeon", stats: { M: "5\"", T: "6", SV: "3+", W: "4", LD: "6+", OC: "1", INV: "-" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "balesword",
+          name: "Balesword",
+          type: "melee",
+          profiles: [{ name: "Balesword", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-2", d: "2", abilities: ["Lethal Hits"] }]
+        },
+        {
+          id: "bolt-pistol",
+          name: "Bolt pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Bolt pistol", range: "12\"", a: "1", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Lethal Hits", "Pistol"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "inflamed-infections-death-guard",
+          name: "Inflamed Infections",
+          label: "Inflamed Infections",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "At the start of the Fight phase:\n  - Select one enemy unit that is within Engagement Range of this model (your Inflamed Infections Target). Until the end of the phase, each time this unit makes an attack against it:\n    - Unless the selected unit is Below Half-strength, this model scores Critical Hits on Hit rolls of 5+.\n    - While the selected unit is Below Half-strength, this model scores Critical Hits on Hit rolls of 4+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "tainted-narthecium-death-guard",
+          name: "Tainted Narthecium",
+          label: "Tainted Narthecium",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "While this model is leading a unit, during your Command phase, you can return 1 destroyed Bodyguard model to this unit, each with its full wounds remaining.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "nurgles-gift-death-guard",
+          name: "Nurgle\u2019s Gift (Aura)",
+          label: "Nurgle\u2019s Gift (Aura)",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Plague Surgeon",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { balesword: "Balesword", "bolt-pistol": "Bolt pistol" },
+      loadout: {
+        rows: [
+          {
+            name: "Plague Surgeon",
+            label: "Plague Surgeon",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["balesword", 1], ["bolt-pistol", 1]]] }],
+            alternate: [],
+            template: [["balesword", 1], ["bolt-pistol", 1]],
+            bare: 0,
+            caps: [["balesword", 1], ["bolt-pistol", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["plague-marines"], groups: [] }
+    },
+    {
+      id: "plagueburst-crawler",
+      name: "Plagueburst Crawler",
+      aliases: [],
+      bsdata: ["e58b-507a-937f-7abf"],
+      itemRefs: {
+        "a673-7927-12e3-b2e1": "armoured-tracks",
+        "8c35-9410-ad98-cc0": "entropy-cannon",
+        "6b46-c0ea-bc25-e940": "heavy-slugger",
+        "b552-28de-c7fd-203": "plagueburst-mortar",
+        "444c-7978-2469-c072": "plaguespitter",
+        "7dad-d496-69d5-889a": "plaguespitter",
+        "96ee-d0b0-2404-2326": "rothail-volley-gun"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Chaos", "Nurgle", "Daemon", "Plagueburst Crawler", "Frame"],
+      factionKeywords: ["Death Guard"],
+      owned: ["Vehicle", "Chaos", "Nurgle", "Daemon", "Plagueburst Crawler", "Frame", "Death Guard"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 170, 1, 2], [1, null, 200, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["spore-laced-shock-waves-death-guard", "deadly-demise", "damaged", "nurgles-gift-death-guard"],
+      profiles: [{ name: "Plagueburst Crawler", stats: { M: "10\"", T: "10", SV: "2+", W: "12", LD: "6+", OC: "3", INV: "5+" }, notes: "" }],
+      base: "Hull",
+      weapons: [
+        {
+          id: "armoured-tracks",
+          name: "Armoured tracks",
+          type: "melee",
+          profiles: [{ name: "Armoured tracks", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "entropy-cannon",
+          name: "Entropy cannon",
+          type: "ranged",
+          profiles: [
+            { name: "Entropy cannon", range: "36\"", a: "1", skill: "3+", s: "10", ap: "-3", d: "D6+1", abilities: ["Lethal Hits"] }
+          ]
+        },
+        {
+          id: "heavy-slugger",
+          name: "Heavy slugger",
+          type: "ranged",
+          profiles: [{ name: "Heavy slugger", range: "36\"", a: "4", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Lethal Hits"] }]
+        },
+        {
+          id: "plagueburst-mortar",
+          name: "Plagueburst mortar",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Plagueburst mortar",
+              range: "48\"",
+              a: "D6+3",
+              skill: "3+",
+              s: "8",
+              ap: "-1",
+              d: "2",
+              abilities: ["Blast", "Indirect Fire", "Lethal Hits"]
+            }
+          ]
+        },
+        {
+          id: "plaguespitter",
+          name: "Plaguespitter",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Plaguespitter",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Infantry 2+", "Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "rothail-volley-gun",
+          name: "Rothail volley gun",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Rothail volley gun",
+              range: "36\"",
+              a: "3",
+              skill: "3+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Lethal Hits", "Rapid Fire 3"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "spore-laced-shock-waves-death-guard",
+          name: "Spore-laced Shock Waves",
+          label: "Spore-laced Shock Waves",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "When this model selects its targets with Plagueburst mortar weapons, during your Shooting phase, for each enemy unit that is the same unit as the target unit or an enemy unit within 3\" of the target unit: while this unit is Afflicted, roll one D6+1: on a 6+, that unit is struck by spores until the end of the phase; while this unit is not Afflicted, roll one D6: on a 6+, that unit is struck by spores until the end of the phase.\nAfter this model resolves its attacks:\n  For each unit that is struck by spores: That unit suffers D3 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "nurgles-gift-death-guard",
+          name: "Nurgle\u2019s Gift (Aura)",
+          label: "Nurgle\u2019s Gift (Aura)",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Plagueburst Crawler",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-tracks": "Armoured tracks",
+        "entropy-cannon": "Entropy cannon",
+        "heavy-slugger": "Heavy slugger",
+        "plagueburst-mortar": "Plagueburst mortar",
+        plaguespitter: "Plaguespitter",
+        "rothail-volley-gun": "Rothail volley gun"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Plagueburst Crawler",
+            label: "Plagueburst Crawler",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["armoured-tracks", 1], ["plagueburst-mortar", 1]]] },
+              { picks: 1, repeats: false, choices: [[["entropy-cannon", 2]], [["plaguespitter", 2]]] },
+              { picks: 1, repeats: false, choices: [[["heavy-slugger", 1]], [["rothail-volley-gun", 1]]] }
+            ],
+            alternate: [],
+            template: [["armoured-tracks", 1], ["entropy-cannon", 2], ["heavy-slugger", 1], ["plagueburst-mortar", 1]],
+            bare: 0,
+            caps: [["armoured-tracks", 1], ["heavy-slugger", 1], ["plagueburst-mortar", 1], ["rothail-volley-gun", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "poxwalkers",
+      name: "Poxwalkers",
+      aliases: [],
+      bsdata: ["7c30-1e92-2faa-eb03"],
+      itemRefs: {},
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Chaos", "Nurgle", "Poxwalkers"],
+      factionKeywords: ["Death Guard"],
+      owned: ["Infantry", "Chaos", "Nurgle", "Poxwalkers", "Death Guard"],
+      detachmentKeywords: [["Battleline", "shamblerot-vectorium"]],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[10, null, 65, null, null], [11, 20, 130, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["curse-of-the-walking-pox-death-guard", "infiltrators", "feel-no-pain", "nurgles-gift-death-guard"],
+      profiles: [{ name: "Poxwalkers", stats: { M: "5\"", T: "4", SV: "7+", W: "1", LD: "8+", OC: "1", INV: "-" }, notes: "" }],
+      base: "25mm",
+      weapons: [
+        {
+          id: "improvised-weapon",
+          name: "Improvised weapon",
+          type: "melee",
+          profiles: [
+            { name: "Improvised weapon", range: "Melee", a: "2", skill: "5+", s: "3", ap: "0", d: "1", abilities: ["Lethal Hits"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "curse-of-the-walking-pox-death-guard",
+          name: "Curse of the Walking Pox",
+          label: "Curse of the Walking Pox",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "After this unit resolves its attacks, (excluding Monster or Vehicle units), when destroyed by a melee attack or if this unit has the TYPHUS keyword and a TYPHUS unit has destroyed one or more enemy models with those attacks, until the end of the phase, this model is set up again with its full wounds remaining.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "infiltrators",
+          name: "Infiltrators",
+          label: "Infiltrators",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 5+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "nurgles-gift-death-guard",
+          name: "Nurgle\u2019s Gift (Aura)",
+          label: "Nurgle\u2019s Gift (Aura)",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Poxwalker",
+          min: 10,
+          max: 20,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "improvised-weapon": "Improvised weapon" },
+      loadout: {
+        rows: [
+          {
+            name: "Poxwalker",
+            label: "Poxwalker",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["improvised-weapon", 1]]] }],
+            alternate: [],
+            template: [["improvised-weapon", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [10],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 11,
+          splits: [
+            {
+              rows: [11],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 12,
+          splits: [
+            {
+              rows: [12],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 13,
+          splits: [
+            {
+              rows: [13],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 14,
+          splits: [
+            {
+              rows: [14],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 15,
+          splits: [
+            {
+              rows: [15],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 16,
+          splits: [
+            {
+              rows: [16],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 17,
+          splits: [
+            {
+              rows: [17],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 18,
+          splits: [
+            {
+              rows: [18],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 19,
+          splits: [
+            {
+              rows: [19],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 20,
+          splits: [
+            {
+              rows: [20],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "tallyman",
+      name: "Tallyman",
+      aliases: [],
+      bsdata: ["506c-16a8-68f7-c08a"],
+      itemRefs: {
+        "5317-e8f5-1e1-40da": "close-combat-weapon",
+        "7b91-d766-758-fac1": "close-combat-weapon",
+        "18aa-edc7-646c-296": "plasma-pistol-tallyman"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Chaos", "Nurgle", "Tallyman"],
+      factionKeywords: ["Death Guard"],
+      owned: ["Infantry", "Character", "Chaos", "Nurgle", "Tallyman", "Death Guard"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 60, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["leader", "malicious-calculations-death-guard", "sevenfold-chant-death-guard", "nurgles-gift-death-guard"],
+      profiles: [{ name: "Tallyman", stats: { M: "5\"", T: "6", SV: "3+", W: "4", LD: "6+", OC: "1", INV: "-" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "close-combat-weapon",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "4", skill: "3+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "plasma-pistol-tallyman",
+          name: "Plasma pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "12\"", a: "1", skill: "3+", s: "7", ap: "-2", d: "1", abilities: ["Pistol"] },
+            { name: "Supercharge", range: "12\"", a: "1", skill: "3+", s: "8", ap: "-3", d: "2", abilities: ["Hazardous", "Pistol"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "malicious-calculations-death-guard",
+          name: "Malicious Calculations",
+          label: "Malicious Calculations",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While this model is leading a unit, you can use this ability:\n  - This unit ignores any modifiers to its Weapon Skill and Ballistic Skill characteristics.\n  - This unit ignores any modifiers to its Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "sevenfold-chant-death-guard",
+          name: "Sevenfold Chant",
+          label: "Sevenfold Chant",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "During your Command phase, while this model is on the battlefield:\n  - Roll 2D6: on a 7+, you gain 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "nurgles-gift-death-guard",
+          name: "Nurgle\u2019s Gift (Aura)",
+          label: "Nurgle\u2019s Gift (Aura)",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Tallyman",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "close-combat-weapon": "Close combat weapon", "plasma-pistol-tallyman": "Plasma pistol" },
+      loadout: {
+        rows: [
+          {
+            name: "Tallyman",
+            label: "Tallyman",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["close-combat-weapon", 1], ["plasma-pistol-tallyman", 1]]] }],
+            alternate: [],
+            template: [],
+            bare: 0,
+            caps: [["close-combat-weapon", 1], ["plasma-pistol-tallyman", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["plague-marines"], groups: [] }
+    },
+    {
+      id: "typhus",
+      name: "Typhus",
+      aliases: [],
+      bsdata: ["e6a4-7055-fd23-5123"],
+      itemRefs: { "5be0-b07e-bdf5-d4ba": "lakrimae" },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Psyker", "Epic Hero", "Chaos", "Nurgle", "Terminator", "Typhus"],
+      factionKeywords: ["Death Guard"],
+      owned: ["Infantry", "Character", "Psyker", "Epic Hero", "Chaos", "Nurgle", "Terminator", "Typhus", "Death Guard"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 90, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["destroyer-hive-death-guard", "eater-plague-death-guard", "leader", "deep-strike", "nurgles-gift-death-guard"],
+      profiles: [{ name: "Typhus", stats: { M: "5\"", T: "7", SV: "2+", W: "6", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "50mm",
+      weapons: [
+        {
+          id: "lakrimae",
+          name: "Lakrimae",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "12", skill: "2+", s: "6", ap: "-1", d: "1", abilities: ["Lethal Hits"] },
+            { name: "Strike", range: "Melee", a: "6", skill: "2+", s: "9", ap: "-2", d: "3", abilities: ["Lethal Hits"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "destroyer-hive-death-guard",
+          name: "Destroyer Hive",
+          label: "Destroyer Hive",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "While this model is leading a unit, against melee attacks, subtract 1 from the attacking unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "eater-plague-death-guard",
+          name: "Eater Plague (Psychic)",
+          label: "Eater Plague (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "During your Shooting phase, you can use this ability:\n  - Select one enemy unit that is within 18\" of this model and visible to this model and (without the Lone Operative ability or that is an attached unit or within 12\" of this model):\n    - Roll one D6:\n      - On 1: This unit suffers D3 mortal wounds.\n      - On 2-5: That unit suffers D6 mortal wounds.\n      - On 6: That unit suffers D3+3 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "nurgles-gift-death-guard",
+          name: "Nurgle\u2019s Gift (Aura)",
+          label: "Nurgle\u2019s Gift (Aura)",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Typhus",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { lakrimae: "Lakrimae" },
+      loadout: {
+        rows: [
+          {
+            name: "Typhus",
+            label: "Typhus",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["lakrimae", 1]]] }],
+            alternate: [],
+            template: [["lakrimae", 1]],
+            bare: 0,
+            caps: [["lakrimae", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["blightlord-terminators", "deathshroud-terminators", "poxwalkers"], groups: [] }
+    }
+  ],
+  detachments: [
+    {
+      id: "champions-of-contagion",
+      name: "Champions of Contagion",
+      dp: 2,
+      forceDispositions: ["Take and Hold"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "manifold-maladies-death-guard",
+          name: "Manifold Maladies",
+          phases: ["command"],
+          text: "At the start of the battle round, for the rest of the battle, the options of this unit's Nurgle's Gift (Aura) ability are reselect plague.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      enhancements: [
+        {
+          id: "final-ingredient-champions-of-contagion-death-guard",
+          name: "Final Ingredient",
+          cost: 20,
+          detachmentId: "champions-of-contagion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Biologus Putrifier"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "visions-of-virulence-champions-of-contagion-death-guard",
+          name: "Visions of Virulence",
+          cost: 15,
+          detachmentId: "champions-of-contagion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Malignant Plaguecaster"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While an enemy unit is enfeebled by this model, that unit is Afflicted.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "needle-of-nurgle-champions-of-contagion-death-guard",
+          name: "Needle of Nurgle",
+          cost: 25,
+          detachmentId: "champions-of-contagion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Plague Surgeon"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Each time this model uses Tainted Narthecium, you can use this ability, return D3 destroyed models to this unit, each with its full wounds remaining.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "cornucophagus-champions-of-contagion-death-guard",
+          name: "Cornucophagus",
+          cost: 35,
+          detachmentId: "champions-of-contagion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Lord of Poxes"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When declaring Battle Formations, for the rest of the battle, while an enemy unit is within Contagion Range of this model, select one option of Nurgle's Gift (Aura) (picked once and shared) for that unit, in addition to any already active.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "blessings-of-filth-champions-of-contagion-death-guard",
+          name: "BLESSINGS OF FILTH",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Death Guard"],
+          text: "Until the end of the phase, this unit scores Critical Hits on Hit rolls of 5+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "malignance-magnified-champions-of-contagion-death-guard",
+          name: "MALIGNANCE MAGNIFIED",
+          cp: 2,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Death Guard"],
+          text: "While the target unit is below its Starting Strength, until the end of the phase:\n  - You can re-roll Hit rolls.\n  - You can re-roll Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "grotesque-fortitude-champions-of-contagion-death-guard",
+          name: "GROTESQUE FORTITUDE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Death Guard"],
+          text: "When an enemy unit targets this unit, until the end of the phase, add 2 to this unit's Toughness characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "rabid-infusion-champions-of-contagion-death-guard",
+          name: "RABID INFUSION",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Death Guard"],
+          text: "At the start of the Fight phase, until the end of the phase, this unit gains the Fights First ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "mobile-vector-champions-of-contagion-death-guard",
+          name: "MOBILE VECTOR",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deaths-heads-champions-of-contagion-death-guard",
+          name: "DEATH\u2019S HEADS",
+          cp: 1,
+          type: "wargear",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Biologus Putrifier"],
+          text: "Until the start of your next turn, select one enemy unit (excluding VEHICLE units) that is within 8\" of this unit and visible to this unit. Every option of Nurgle's Gift (Aura) is active for that unit.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "contagion-engines",
+      name: "Contagion Engines",
+      dp: 1,
+      forceDispositions: ["Reconnaissance"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "warped-and-rusted-animus-death-guard",
+          name: "Warped and Rusted Animus",
+          phases: ["shooting", "fight"],
+          text: "Friendly units with the FOETID BLOAT-DRONE, FOETID BLOAT-DRONE WITH HEAVY BLIGHT LAUNCHER, HELBRUTE or MYPHITIC BLIGHT-HAULER keyword gain the CONTAGION ENGINES keyword.\nRanged weapons equipped by friendly CONTAGION ENGINES units gain [ASSAULT].\nYou cannot select this Detachment together with another ENGINES Detachment.\nApplies to: DEATH GUARD units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "parasitic-woe-reaper-upgrade-contagion-engines-death-guard",
+          name: "Parasitic Woe\u2011reaper (Upgrade)",
+          cost: 15,
+          detachmentId: "contagion-engines",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Contagion Engines"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "After this unit resolves its attacks, one model in this unit regains up to D3 lost wounds.\nApplies to: Contagion Engines units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "lancet-of-the-worldsore-upgrade-contagion-engines-death-guard",
+          name: "Lancet of the Worldsore (Upgrade)",
+          cost: 15,
+          detachmentId: "contagion-engines",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["helbrute", ["Death Guard"]], ["myphitic-blight-haulers", ["Death Guard"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit gains the MOBILE keyword.\nApplies to: HELBRUTE units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "soulrot-flux-contagion-engines-death-guard",
+          name: "SOULROT FLUX",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Contagion Engines"],
+          text: "When an enemy unit is selected to make a Fall Back move, while the triggering unit is within Engagement Range of a friendly CONTAGION ENGINES unit and the triggering unit is within Engagement Range of this unit:\n  - Roll one D6:\n    - On 1: The triggering unit suffers 1 mortal wound.\n    - On 2-5: The triggering unit suffers D3 mortal wounds.\n    - On 6: The triggering unit suffers 3 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "bloodrust-deluge-contagion-engines-death-guard",
+          name: "BLOODRUST DELUGE",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Contagion Engines"],
+          text: "When a friendly CONTAGION ENGINES unit is selected to shoot, until the attacking unit finishes resolving its attacks, select one enemy unit visible to this model. That unit is Afflicted.\nApplies to: Contagion Engines units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "fresh-vectors-contagion-engines-death-guard",
+          name: "FRESH VECTORS",
+          cp: 1,
+          type: null,
+          phases: ["shooting", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When a friendly CONTAGION ENGINES unit is selected to shoot or fight, until the end of the phase, you can re-roll Wound rolls of 1.\nApplies to: Contagion Engines units.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "death-lords-chosen",
+      name: "Death Lord\u2019s Chosen",
+      dp: 2,
+      forceDispositions: ["Priority Assets"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "deadly-vectors-death-guard",
+          name: "Deadly Vectors",
+          phases: [],
+          text: "During your opponent's Command phase:\n  For each enemy unit that is Afflicted:\n    - While this unit is Below Half-strength:\n      - Roll 2D6: on a 7 or less, that unit suffers D3 mortal wounds.\n    - Unless this unit is Below Half-strength:\n      - Roll 2D6: on a 6 or less, that unit suffers D3 mortal wounds.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "face-of-death-death-lords-chosen-death-guard",
+          name: "Face of Death",
+          cost: 10,
+          detachmentId: "death-lords-chosen",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Terminator"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the start of the Fight phase:\n  For each enemy unit within Engagement Range of this unit: That unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "vile-vigour-death-lords-chosen-death-guard",
+          name: "Vile Vigour",
+          cost: 15,
+          detachmentId: "death-lords-chosen",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Terminator"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this model is leading a unit, you can use this ability:\n  - Add 1\" to this unit's Move characteristic.\n  - You can re-roll the Advance roll.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "warprot-talisman-death-lords-chosen-death-guard",
+          name: "Warprot Talisman",
+          cost: 30,
+          detachmentId: "death-lords-chosen",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Terminator"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the end of your opponent's turn, you can use this ability, once per battle per model, while this unit is unengaged, this unit can be placed into Strategic Reserves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "helm-of-the-fly-king-death-lords-chosen-death-guard",
+          name: "Helm of The Fly King",
+          cost: 20,
+          detachmentId: "death-lords-chosen",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Terminator"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this model is leading a unit and the attacking unit is not within 18\" of this unit, this unit cannot be targeted with ranged weapons.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "blooming-pestilence-death-lords-chosen-death-guard",
+          name: "BLOOMING PESTILENCE",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Terminator"],
+          text: "At the start of each phase, until the end of the phase, increase the range of this unit's Nurgle's Gift (Aura) ability by 3\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "grim-reapers-death-lords-chosen-death-guard",
+          name: "GRIM REAPERS",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Terminator"],
+          text: "While the target does not have the MONSTER or VEHICLE keyword, until the end of the phase, you can re-roll Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "undying-spite-death-lords-chosen-death-guard",
+          name: "UNDYING SPITE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Terminator"],
+          text: "When an enemy unit targets this unit, until the end of the phase:\n  - When a model in this unit is destroyed, unless the triggering unit has fought this phase, roll one D6. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "signal-pox-death-lords-chosen-death-guard",
+          name: "SIGNAL POX",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Lord of Virulence"],
+          text: "Select one objective marker within 30\" of this model (referred to below as the objective marker):\n  - Until the start of your next turn, while an enemy unit is within range of that objective marker, that unit is Afflicted.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "mortarions-teachings-death-lords-chosen-death-guard",
+          name: "MORTARION\u2019S TEACHINGS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Terminator"],
+          text: "Until the end of the phase, ranged weapons equipped by models in this unit gain [ASSAULT] and [HEAVY].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "sickening-impact-death-lords-chosen-death-guard",
+          name: "SICKENING IMPACT",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["charge"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Terminator"],
+          text: "Each time a friendly TERMINATOR unit ends a Charge move, select one enemy unit that is within Engagement Range of this unit. Roll one D6 for each friendly model in this unit that is within Engagement Range of the selected unit: for each 2+, that unit suffers 1 mortal wound, to a maximum of 6 mortal wounds.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "flyblown-host",
+      name: "Flyblown Host",
+      dp: 1,
+      forceDispositions: ["Reconnaissance"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "verminous-haze-death-guard",
+          name: "Verminous Haze",
+          phases: ["movement"],
+          text: "For the rest of the battle, select up to 2 friendly PLAGUE MARINES units. Those units gain the Infiltrators ability.\nApplies to: DEATH GUARD PLAGUE MARINES units.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      enhancements: [
+        {
+          id: "insectile-murmuration-upgrade-flyblown-host-death-guard",
+          name: "Insectile Murmuration (Upgrade)",
+          cost: 15,
+          detachmentId: "flyblown-host",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["plague-marines", ["Death Guard"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While the target is within Contagion Range of a friendly unit, you can re-roll Wound rolls of 1.\nApplies to: PLAGUE MARINES units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "plagueveil-upgrade-flyblown-host-death-guard",
+          name: "Plagueveil (Upgrade)",
+          cost: 15,
+          detachmentId: "flyblown-host",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["plague-marines", ["Death Guard"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Subtract 3\" from this unit's detection range.\nApplies to: PLAGUE MARINES units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "eye-of-the-swarm-flyblown-host-death-guard",
+          name: "EYE OF THE SWARM",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Plague Marines"],
+          text: "When a friendly PLAGUE MARINES unit is selected to shoot, until the end of the phase, ranged weapons equipped by models in that unit gain [CLOSE QUARTERS].\nApplies to: PLAGUE MARINES units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "droning-horror-flyblown-host-death-guard",
+          name: "DRONING HORROR",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Plague Marines"],
+          text: "When a friendly PLAGUE MARINES unit is selected to shoot, while making ranged attacks, until the end of the phase:\n  - You can re-roll Hit rolls of 1.\n  - While the target is within half the attacking weapon's range, you can re-roll Wound rolls of 1.\nApplies to: PLAGUE MARINES units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "nauseating-paroxysms-flyblown-host-death-guard",
+          name: "NAUSEATING PAROXYSMS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Plague Marines"],
+          text: "At the start of the Fight phase, select one enemy unit that is within Engagement Range of this unit. That unit must take a Battle-shock test, applying -1 to that test.\nApplies to: PLAGUE MARINES units.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "mortarions-hammer",
+      name: "Mortarion\u2019s Hammer",
+      dp: 2,
+      forceDispositions: ["Purge the Foe"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "miasmic-bombardment-death-guard",
+          name: "Miasmic Bombardment",
+          phases: ["command"],
+          text: "At the start of the battle round, while this unit is not within 12\" of a friendly unit, until the end of the battle round, enemy units are Afflicted.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      enhancements: [
+        {
+          id: "eye-of-affliction-mortarions-hammer-death-guard",
+          name: "Eye of Affliction",
+          cost: 20,
+          detachmentId: "mortarions-hammer",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Death Guard"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Against AFFLICTED targets, ranged weapons equipped by models in this unit gain [IGNORES COVER].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "bilemaw-blight-mortarions-hammer-death-guard",
+          name: "Bilemaw Blight",
+          cost: 10,
+          detachmentId: "mortarions-hammer",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Malignant Plaguecaster"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the start of your Shooting phase, until the end of the phase, add 12\" to the Range characteristic of ranged plague wind weapons equipped by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "shriekworm-familiar-mortarions-hammer-death-guard",
+          name: "Shriekworm Familiar",
+          cost: 15,
+          detachmentId: "mortarions-hammer",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Death Guard"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "You can use this ability: Once per battle round per model, the Fire Overwatch Stratagem that targets this unit costs 0 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "tendrilous-emissions-mortarions-hammer-death-guard",
+          name: "Tendrilous Emissions",
+          cost: 30,
+          detachmentId: "mortarions-hammer",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Lord of Virulence"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this model is within 3\" of a friendly DEATH GUARD VEHICLE unit:\n  - This model gains the Lone Operative ability.\n  - While making ranged attacks, while the target unit is an enemy unit and the target is visible to this model, you can re-roll Wound rolls of 1 for attacks made by friendly DEATH GUARD VEHICLE units within 3\" of this model.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "blighted-land-mortarions-hammer-death-guard",
+          name: "BLIGHTED LAND",
+          cp: 2,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "relentless-grind-mortarions-hammer-death-guard",
+          name: "RELENTLESS GRIND",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["charge", "movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Death Guard", "Vehicle"],
+          text: "When this unit ends a Normal, Advance or Charge move, until the end of the phase, this unit can move over terrain features as though they were not there; this unit ignores vertical distances when it moves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "drawn-to-despair-mortarions-hammer-death-guard",
+          name: "DRAWN TO DESPAIR",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Death Guard"],
+          text: "While the target does not have the AIRCRAFT keyword and the target unit is within enemy deployment zone, until the end of the phase, you can re-roll Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "font-of-filth-mortarions-hammer-death-guard",
+          name: "FONT OF FILTH",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Death Guard", "Vehicle"],
+          text: "Until the end of the phase, ranged weapons equipped by models in this unit gain [ASSAULT].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "eyestinger-storm-mortarions-hammer-death-guard",
+          name: "EYESTINGER STORM",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Death Guard", "Vehicle"],
+          text: "Until the end of the phase:\n  - Select one objective marker visible to one or more models in the unit (referred to below as the objective marker):\n    For each enemy unit that is Afflicted: While this unit is within range of that objective marker, that unit must take a Battle-shock test; that unit does not need to take any further Battle-shock tests this phase.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "stinking-mire-mortarions-hammer-death-guard",
+          name: "STINKING MIRE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["charge"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Death Guard", "Vehicle"],
+          text: "At the start of your opponent's Charge phase, until the end of the phase:\n  - Select one enemy unit visible to this model that is within 12\" of this unit:\n    - When a Charge is declared, subtract 1 from this unit's Charge rolls.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "paragons-of-putrescence",
+      name: "Paragons of Putrescence",
+      dp: 1,
+      forceDispositions: ["Priority Assets"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "hypervirulent-strains-death-guard",
+          name: "Hypervirulent Strains",
+          phases: ["command", "shooting", "fight"],
+          text: "Increase the range of friendly CHARACTER DEATH GUARD units' Nurgle's Gift (Aura) ability by 3\" (to a maximum of 12).\nApplies to: DEATH GUARD CHARACTER units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "rejuvenating-swarm-paragons-of-putrescence-death-guard",
+          name: "Rejuvenating Swarm",
+          cost: 20,
+          detachmentId: "paragons-of-putrescence",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Death Guard", "Infantry"]],
+          datasheetGroups: [],
+          excluded: ["Terminator"],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When the attack's S is more than the target's T, subtract 1 from the attacking unit's Wound rolls.\nApplies to: DEATH GUARD INFANTRY units (excluding TERMINATOR units).",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "host-of-the-hybridised-pox-paragons-of-putrescence-death-guard",
+          name: "Host of the Hybridised Pox",
+          cost: 40,
+          detachmentId: "paragons-of-putrescence",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Death Guard", "Infantry"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "You can use this ability: Once per battle per army, during your Command phase, for the rest of the battle, while an enemy unit is within Contagion Range of this unit, select one option of Nurgle's Gift (Aura) (picked once and shared) for that unit, in addition to any already active.\nApplies to: DEATH GUARD INFANTRY units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "territorial-infection-paragons-of-putrescence-death-guard",
+          name: "TERRITORIAL INFECTION",
+          cp: 1,
+          type: null,
+          phases: ["command"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Character", "Death Guard"],
+          text: "At the start of the Command phase, until the end of the turn, improve this unit's Objective Control characteristic by 1.\nApplies to: DEATH GUARD CHARACTER units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "simultaneous-contamination-paragons-of-putrescence-death-guard",
+          name: "SIMULTANEOUS CONTAMINATION",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Character", "Death Guard"],
+          text: "Each time a friendly CHARACTER DEATH GUARD unit uses action, until the end of the phase, that unit is eligible to shoot even if it is performing an Action.\nApplies to: DEATH GUARD CHARACTER units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "aggravus-spasms-paragons-of-putrescence-death-guard",
+          name: "AGGRAVUS SPASMS",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Character", "Death Guard"],
+          text: "At the start of your Shooting phase, until the end of the phase, select one enemy unit visible to this model that is within Contagion Range of this unit. Add 6\" to that unit's detection range.\nApplies to: DEATH GUARD CHARACTER units.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "shamblerot-vectorium",
+      name: "Shamblerot Vectorium",
+      dp: 2,
+      forceDispositions: ["Disruption"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "numberless-horde-death-guard",
+          name: "Numberless Horde",
+          phases: ["command", "movement"],
+          text: "During your Command phase, add a Poxwalkers unit to your army in Strategic Reserves.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      enhancements: [
+        {
+          id: "witherbone-pipes-shamblerot-vectorium-death-guard",
+          name: "Witherbone Pipes",
+          cost: 25,
+          detachmentId: "shamblerot-vectorium",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Noxious Blightbringer"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this model is leading a POXWALKERS unit:\n  - Add 1 to this unit's Objective Control characteristic.\n  - Add 1 to this unit's Battle-shock rolls.\n  - Add 1 to this unit's Leadership rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "lord-of-the-walking-pox-shamblerot-vectorium-death-guard",
+          name: "Lord of the Walking Pox",
+          cost: 15,
+          detachmentId: "shamblerot-vectorium",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Death Guard"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "sorrowsyphon-shamblerot-vectorium-death-guard",
+          name: "Sorrowsyphon",
+          cost: 10,
+          detachmentId: "shamblerot-vectorium",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Malignant Plaguecaster"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this model is leading a POXWALKERS unit, add 1 to the Damage characteristic of ranged plague wind weapons equipped by this model.\nAfter this unit resolves its attacks, while making attacks made with plague wind, destroy D3 of the BODYGUARD models in this unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "talisman-of-burgeoning-shamblerot-vectorium-death-guard",
+          name: "Talisman of Burgeoning",
+          cost: 25,
+          detachmentId: "shamblerot-vectorium",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Death Guard"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this model is leading a unit, add 1 to POXWALKERS models in this unit's Toughness characteristic.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "grip-of-the-walking-pox-shamblerot-vectorium-death-guard",
+          name: "GRIP OF THE WALKING POX",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "smeared-with-filth-shamblerot-vectorium-death-guard",
+          name: "SMEARED WITH FILTH",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Poxwalkers"],
+          text: "When this unit is destroyed, you can use this ability, for the rest of the battle:\n  - This unit is eligible to be targeted with Stratagems even if it has just been destroyed.\n  - Select one enemy unit with selected this unit as a target this phase. That unit is Afflicted.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "gnawing-hunger-shamblerot-vectorium-death-guard",
+          name: "GNAWING HUNGER",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Poxwalkers"],
+          text: "Until the end of the turn:\n  - Add 1\" to this unit's Move characteristic.\n  - Add 1 to the Attacks characteristic of melee weapons equipped by models in this unit.\n  - Add 1 to the Strength characteristic of melee weapons equipped by models in this unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "hidden-amongst-the-dead-shamblerot-vectorium-death-guard",
+          name: "HIDDEN AMONGST THE DEAD",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Poxwalkers"],
+          text: "At the start of the Reinforcements step, until the end of the phase, this unit gains the Deep Strike ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "shock-and-horror-shamblerot-vectorium-death-guard",
+          name: "SHOCK AND HORROR",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["charge"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Death Guard"],
+          text: "Each time a friendly DEATH GUARD unit ends a Charge move:\n  For each enemy unit within Engagement Range of this unit: That unit must take a Battle-shock test, applying -1 to that test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "shambling-wall-shamblerot-vectorium-death-guard",
+          name: "SHAMBLING WALL",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "tallyband-summoners",
+      name: "Tallyband Summoners",
+      dp: 2,
+      forceDispositions: ["Disruption"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "reverberant-rancidity-death-guard",
+          name: "Reverberant Rancidity",
+          phases: ["shooting", "fight"],
+          text: "While a friendly PLAGUE LEGIONS unit is within 7\" of a friendly DEATH GUARD unit, that unit gains the Nurgle's Gift (Aura) ability.\nWhile a friendly DEATH GUARD unit is within 7\" of a friendly PLAGUE LEGIONS unit, increase the range of that unit's Nurgle's Gift (Aura) ability by 3\".",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "beckoning-blight-tallyband-summoners-death-guard",
+          name: "Beckoning Blight",
+          cost: 20,
+          detachmentId: "tallyband-summoners",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Death Guard"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When a friendly PLAGUE LEGIONS unit is set up, if the triggering unit is using Deep Strike, while the triggering unit is wholly within 12\" of this model, that unit can be set up on the battlefield more than 6\" away from all enemy models.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "fell-harvester-tallyband-summoners-death-guard",
+          name: "Fell Harvester",
+          cost: 10,
+          detachmentId: "tallyband-summoners",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Death Guard"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 2 to the Attacks characteristic of melee weapons equipped by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "entropic-knell-tallyband-summoners-death-guard",
+          name: "Entropic Knell",
+          cost: 15,
+          detachmentId: "tallyband-summoners",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Great Unclean One"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the start of the Battle Shock step in your opponent's turn:\n  For each enemy unit within 6\" of this model: While this unit is below its Starting Strength, that unit must take a Battle-shock test, applying -1 to that test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "tome-of-bounteous-blessings-tallyband-summoners-death-guard",
+          name: "Tome of Bounteous Blessings",
+          cost: 20,
+          detachmentId: "tallyband-summoners",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Malignant Plaguecaster"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When this unit takes a Battle-shock test, while a friendly PLAGUE LEGIONS unit is within 12\" of this model, add 1 to that unit's Battle-shock rolls; if the triggering battle shock roll succeeded, unless this unit has the BATTLELINE keyword and the triggering battle shock roll succeeded, one model in that unit regains up to D3 lost wounds; if this unit has the BATTLELINE keyword and the triggering battle shock roll succeeded, return D3 destroyed models to that unit, each with its full wounds remaining.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "persistent-pests-tallyband-summoners-death-guard",
+          name: "PERSISTENT PESTS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Nurglings"],
+          text: "When this unit is destroyed, you can use this ability, until the end of the phase:\n  - This unit is eligible to be targeted with Stratagems even if it has just been destroyed.\n  - Add a new unit identical to that unit to your army in Strategic Reserves, at its Starting Strength and with all of its wounds remaining.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "clutching-corruption-tallyband-summoners-death-guard",
+          name: "CLUTCHING CORRUPTION",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Death Guard"],
+          text: "While the target is within Engagement Range of a friendly PLAGUE LEGIONS unit, until the end of the phase, you can re-roll Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "all-is-rot-tallyband-summoners-death-guard",
+          name: "ALL IS ROT",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Plague Legions"],
+          text: "Until the end of the phase:\n  - Enemy units are not considered to be within Engagement Range of this unit when targets are selected with ranged weapons.\n  - When damage is allocated to an enemy model, until the end of the phase:\n    - Roll one D6: on a 5+, while that model is within Engagement Range of this unit, after the attacking unit resolves its attacks, this unit suffers 1 mortal wound.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "fleshy-avalanche-tallyband-summoners-death-guard",
+          name: "FLESHY AVALANCHE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["charge", "movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Monster", "Plague Legions"],
+          text: "When this unit ends a Normal, Advance or Charge move, until the end of the phase, this unit can move over terrain features as though they were not there; this unit ignores vertical distances when it moves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "avatars-of-decay-tallyband-summoners-death-guard",
+          name: "AVATARS OF DECAY",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Plague Legions"],
+          text: "Until the end of the phase, while an enemy unit is within 6\" of this unit, that unit is Afflicted.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "mireslick-tallyband-summoners-death-guard",
+          name: "MIRESLICK",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Plague Legions"],
+          text: "When an enemy unit (excluding MONSTER or VEHICLE units) is selected to make a Fall Back move, while the triggering unit is within Engagement Range of this unit, until the end of the phase:\n  - The triggering unit must take a Leadership test.\n  - If the triggering leadership roll was a failure, the triggering unit cannot Fall Back.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "virulent-vectorium",
+      name: "Virulent Vectorium",
+      dp: 3,
+      forceDispositions: ["Purge the Foe", "Take and Hold"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "worldblight-death-guard",
+          name: "Worldblight",
+          phases: ["command"],
+          text: "At the end of your Command phase:\n  For each friendly DEATH GUARD unit:\n    - Objective markers that unit controls remain under your control until your opponent's Level of Control over them is greater than yours at the end of a phase.\n    - The objective that this unit was controlling when the rule was triggered is Secured.\n  - Until you no longer control that objective marker:\n    For each enemy unit: While this unit is within range of an objective marker you control tagged secured, that unit is Afflicted.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "daemon-weapon-of-nurgle-virulent-vectorium-death-guard",
+          name: "Daemon Weapon of Nurgle",
+          cost: 10,
+          detachmentId: "virulent-vectorium",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Death Guard"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While making melee attacks, this model scores Critical Hits on Hit rolls of 5+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "furnace-of-plagues-virulent-vectorium-death-guard",
+          name: "Furnace of Plagues",
+          cost: 25,
+          detachmentId: "virulent-vectorium",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Death Guard"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 1 to the Attacks characteristic of melee weapons equipped by this model.\nAdd 1 to the Strength characteristic of melee weapons equipped by this model.\nMelee weapons equipped by this model gain [DEVASTATING WOUNDS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "arch-contaminator-virulent-vectorium-death-guard",
+          name: "Arch Contaminator",
+          cost: 25,
+          detachmentId: "virulent-vectorium",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Death Guard"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this unit is within range of an objective marker you control, you can re-roll Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "revolting-regeneration-virulent-vectorium-death-guard",
+          name: "Revolting Regeneration",
+          cost: 30,
+          detachmentId: "virulent-vectorium",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Death Guard"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This model has Feel No Pain 5+.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "putrid-detonation-virulent-vectorium-death-guard",
+          name: "PUTRID DETONATION",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "disgustingly-resilient-virulent-vectorium-death-guard",
+          name: "DISGUSTINGLY RESILIENT",
+          cp: 2,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Death Guard"],
+          text: "When an enemy unit targets this unit, until the end of the phase:\n  - When damage is allocated, subtract 1 from the Damage characteristic of that attack.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "plaguesurge-virulent-vectorium-death-guard",
+          name: "PLAGUESURGE",
+          cp: 2,
+          type: "epic-deed",
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Death Guard"],
+          text: "Until the start of your next Command phase, increase the range of friendly models' Nurgle's Gift (Aura) ability by 3\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leechspore-eruption-virulent-vectorium-death-guard",
+          name: "LEECHSPORE ERUPTION",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "overwhelming-generosity-virulent-vectorium-death-guard",
+          name: "OVERWHELMING GENEROSITY",
+          cp: 1,
+          type: "wargear",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Character", "Death Guard"],
+          text: "At the start of your Shooting phase, you can use this ability, until the end of the phase:\n  - Select one enemy unit that is visible to this unit:\n    - When a friendly DEATH GUARD unit selects its targets, while making ranged attacks, you can re-roll the Attacks roll.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "creeping-blight-virulent-vectorium-death-guard",
+          name: "CREEPING BLIGHT",
+          cp: 1,
+          type: "wargear",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Death Guard", "Infantry"],
+          text: "While making ranged attacks against AFFLICTED targets, until the end of the phase:\n  - You can re-roll Hit rolls.\n  - You can re-roll Wound rolls.",
+          generated: true,
+          quality: null
+        }
+      ]
+    }
+  ]
+});

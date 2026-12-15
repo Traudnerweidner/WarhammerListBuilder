@@ -1,0 +1,41 @@
+{
+  "hinweis": "Eigene englische Regeltexte für Regeln ohne Text im Datensatz. 'text' ausfüllen und im Ordner tools/ 'npm run build-data' ausführen. Ausgefüllte Einträge haben Vorrang vor generierten Beschreibungen; ein Eintrag mit 'text' kann auch eine ungenaue generierte Beschreibung ersetzen, dazu den Eintrag mit dem Schlüssel (z. B. \"stratagem:<id>\") von Hand hinzufügen. Leere Einträge werden bei jedem Lauf neu erzeugt.",
+  "entries": {
+    "ability:daemonic-allegiance-chaos-daemons": {
+      "name": "Daemonic Allegiance",
+      "where": [
+        "Daemon Prince of Chaos",
+        "Daemon Prince of Chaos with Wings"
+      ],
+      "text": ""
+    },
+    "enhancement:gateway-unto-damnation-blood-legion-chaos-daemons": {
+      "name": "Gateway Unto Damnation",
+      "where": [
+        "Detachment Blood Legion"
+      ],
+      "text": ""
+    },
+    "stratagem:delirium-unmade-scintillating-legion-chaos-daemons": {
+      "name": "DELIRIUM UNMADE",
+      "where": [
+        "Detachment Scintillating Legion"
+      ],
+      "text": ""
+    },
+    "stratagem:flickering-reality-scintillating-legion-chaos-daemons": {
+      "name": "FLICKERING REALITY",
+      "where": [
+        "Detachment Scintillating Legion"
+      ],
+      "text": ""
+    },
+    "stratagem:plague-of-woes-plague-legion-chaos-daemons": {
+      "name": "PLAGUE OF WOES",
+      "where": [
+        "Detachment Plague Legion"
+      ],
+      "text": ""
+    }
+  }
+}

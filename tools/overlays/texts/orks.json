@@ -1,0 +1,19 @@
+{
+  "hinweis": "Eigene englische Regeltexte für Regeln ohne Text im Datensatz. 'text' ausfüllen und im Ordner tools/ 'npm run build-data' ausführen. Ausgefüllte Einträge haben Vorrang vor generierten Beschreibungen; ein Eintrag mit 'text' kann auch eine ungenaue generierte Beschreibung ersetzen, dazu den Eintrag mit dem Schlüssel (z. B. \"stratagem:<id>\") von Hand hinzufügen. Leere Einträge werden bei jedem Lauf neu erzeugt.",
+  "entries": {
+    "ability:waaagh-energy-orks": {
+      "name": "Waaagh! Energy (Psyker level 1)",
+      "where": [
+        "Weirdboy"
+      ],
+      "text": ""
+    },
+    "ability:wurrboy-orks": {
+      "name": "Wurrboy (psyker level 1)",
+      "where": [
+        "Kill Rig"
+      ],
+      "text": ""
+    }
+  }
+}

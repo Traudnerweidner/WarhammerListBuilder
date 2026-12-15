@@ -1,1 +1,12937 @@
-FACTION_LIBRARY.register({"id":"orks","name":"Orks","parentId":null,"keywords":["Orks"],"alliance":"Xenos","armyRules":[{"id":"waaagh-orks","name":"Waaagh!","text":"","sections":[],"phases":[]},{"id":"da-boss-orks","name":"Da Boss","text":"","sections":[],"phases":[]},{"id":"unstable-energies-orks","name":"Unstable energies","text":"","sections":[],"phases":[]},{"id":"special-move-types-orks","name":"Special Move Types","text":"","sections":[],"phases":[]}],"keywordLimits":[],"choiceGroups":[],"units":[{"id":"bannernob","name":"Bannernob","role":"character","attachmentRole":"support","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Bannernob"],"factionKeywords":["Orks"],"owned":["Infantry","Character","Bannernob","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,30,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["waaagh-orks","waaagh-banner-orks","support"],"profiles":[{"name":"Bannernob","stats":{"M":"6\"","T":"5","SV":"4+","W":"4","LD":"7+","OC":"3","INV":"5+"},"notes":""}],"base":"40mm","weapons":[{"id":"shoota-bannernob","name":"Shoota","type":"ranged","profiles":[{"name":"Shoota","range":"18\"","a":"2","skill":"5+","s":"4","ap":"0","d":"1","abilities":["Lethal Hits (not vs Monster / Vehicle)","Rapid Fire 1"]}]},{"id":"kustom-choppa-bannernob","name":"Kustom Choppa","type":"melee","profiles":[{"name":"Kustom Choppa","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"2","abilities":[]}]}],"abilities":[{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"waaagh-banner-orks","name":"Waaagh! Banner","label":"Waaagh! Banner","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"support","name":"Support","label":"Support","kind":"core","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Bannernob","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"shoota-bannernob":"Shoota","kustom-choppa-bannernob":"Kustom Choppa"},"loadout":{"rows":[{"name":"Bannernob","label":"Bannernob","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["kustom-choppa-bannernob",1],["shoota-bannernob",1]]]}],"alternate":[],"template":[["kustom-choppa-bannernob",1],["shoota-bannernob",1]],"bare":0,"caps":[["kustom-choppa-bannernob",1],["shoota-bannernob",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["boyz","nobz"],"groups":[]}},{"id":"battlewagon","name":"Battlewagon","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Transport","Battlewagon","Frame","Wagon"],"factionKeywords":["Orks"],"owned":["Vehicle","Transport","Battlewagon","Frame","Wagon","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,160,1,2],[1,null,180,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","firing-deck","mobile-fortress-orks","damaged","waaagh-orks"],"profiles":[{"name":"Battlewagon","stats":{"M":"10\"","T":"11","SV":"3+","W":"16","LD":"7+","OC":"5","INV":"6+"},"notes":""}],"base":"Hull","weapons":[{"id":"big-shoota","name":"Big shoota","type":"ranged","profiles":[{"name":"Big shoota","range":"36\"","a":"3","skill":"5+","s":"5","ap":"0","d":"1","abilities":["Lethal Hits (not vs Monster / Vehicle)","Rapid Fire 2"]}]},{"id":"grabbin-klaw","name":"Grabbin\u2019 Klaw","type":"melee","profiles":[{"name":"Grabbin\u2019 Klaw","range":"Melee","a":"2","skill":"3+","s":"10","ap":"-2","d":"2","abilities":["Extra Attacks"]}]},{"id":"wreckin-ball","name":"Wreckin\u2019 Ball","type":"melee","profiles":[{"name":"Wreckin\u2019 Ball","range":"Melee","a":"1","skill":"3+","s":"10","ap":"0","d":"D6","abilities":["Extra Attacks","Cleave 2"]}]},{"id":"crushin-bulk","name":"Crushin\u2019 Bulk","type":"melee","profiles":[{"name":"Crushin\u2019 Bulk","range":"Melee","a":"6","skill":"3+","s":"8","ap":"-2","d":"2","abilities":["Cleave 1"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"firing-deck","name":"Firing Deck","label":"Firing Deck 11","kind":"core","wargear":null,"phases":["movement","shooting"],"text":""},{"id":"mobile-fortress-orks","name":"Mobile Fortress","label":"Mobile Fortress","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-6 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":{"capacity":22,"excluded":[]},"rows":[{"name":"Battlewagon","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"big-shoota":"Big shoota","grabbin-klaw":"Grabbin\u2019 Klaw","wreckin-ball":"Wreckin\u2019 Ball","crushin-bulk":"Crushin\u2019 Bulk"},"loadout":{"rows":[{"name":"Battlewagon","label":"Battlewagon","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["grabbin-klaw",1]]]},{"picks":1,"repeats":false,"choices":[[],[["wreckin-ball",1]]]},{"picks":1,"repeats":false,"choices":[[["crushin-bulk",1]]]},{"picks":4,"repeats":true,"choices":[[],[["big-shoota",1]]]}],"alternate":[],"template":[["crushin-bulk",1]],"bare":0,"caps":[["crushin-bulk",1],["grabbin-klaw",1],["wreckin-ball",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0],[0,0,0,0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"beast-snagga-boyz","name":"Beast Snagga Boyz","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Battleline","Beast Snagga","Mob","Beast Snagga Boyz"],"factionKeywords":["Orks"],"owned":["Infantry","Battleline","Beast Snagga","Mob","Beast Snagga Boyz","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[10,null,80,1,3],[20,null,160,1,3],[10,null,90,4,null],[20,null,170,4,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["mobbed-orks","waaagh-orks"],"profiles":[{"name":"Beast Snagga Boy","stats":{"M":"6\"","T":"5","SV":"5+","W":"1","LD":"7+","OC":"2","INV":"-"},"notes":""},{"name":"Nob","stats":{"M":"6\"","T":"5","SV":"5+","W":"3","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"choppa-beast-snagga-boyz","name":"Choppa","type":"melee","profiles":[{"name":"Hunter","range":"Melee","a":"3","skill":"3+","s":"6","ap":"-2","d":"1","abilities":["Hunter (Monster)","Hunter (Vehicle)","Only vs Monster / Vehicle"]},{"name":"Standard","range":"Melee","a":"3","skill":"3+","s":"5","ap":"-1","d":"1","abilities":[]}]},{"id":"power-snappa","name":"Power Snappa","type":"melee","profiles":[{"name":"Power Snappa","range":"Melee","a":"3","skill":"3+","s":"8","ap":"-2","d":"2","abilities":["Anti-Monster 4+","Anti-Vehicle 4+"]}]},{"id":"slugga","name":"Slugga","type":"ranged","profiles":[{"name":"Slugga","range":"12\"","a":"1","skill":"5+","s":"4","ap":"0","d":"1","abilities":["Close-quarters","Lethal Hits (not vs Monster / Vehicle)"]}]},{"id":"thump-gun","name":"Thump Gun","type":"ranged","profiles":[{"name":"Thump Gun","range":"18\"","a":"3","skill":"5+","s":"6","ap":"0","d":"2","abilities":["Anti-Monster 4+","Anti-Vehicle 4+"]}]}],"abilities":[{"id":"mobbed-orks","name":"Mobbed","label":"Mobbed","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Beast Snagga Boy","min":9,"max":18,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Nob","min":1,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"choppa-beast-snagga-boyz":"Choppa","power-snappa":"Power Snappa","slugga":"Slugga","thump-gun":"Thump Gun"},"loadout":{"rows":[{"name":"Beast Snagga Boy","label":"Beast Snagga Boy","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["thump-gun",1]]]},{"picks":1,"repeats":false,"choices":[[["choppa-beast-snagga-boyz",1],["slugga",1]]]}],"alternate":[],"template":[["choppa-beast-snagga-boyz",1],["slugga",1]],"bare":0,"caps":[],"individual":false},{"name":"Nob","label":"Nob","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["power-snappa",1],["slugga",1]]]}],"alternate":[],"template":[["power-snappa",1],["slugga",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Beast Snagga Boy","points":[[10,1,null],[20,2,null]],"choices":[[["thump-gun",1]]]}],"uniform":[]},"sizes":[{"models":10,"splits":[{"rows":[9,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":20,"splits":[{"rows":[18,2],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"beastboss","name":"Beastboss","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Beast Snagga","Warboss","Beastboss"],"factionKeywords":["Orks"],"owned":["Infantry","Character","Beast Snagga","Warboss","Beastboss","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,85,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["dodge-dis-orks","keep-huntin-orks","leader","feel-no-pain","da-boss-orks","waaagh-orks"],"profiles":[{"name":"Beastboss","stats":{"M":"6\"","T":"6","SV":"4+","W":"6","LD":"6+","OC":"1","INV":"5+"},"notes":""}],"base":"50mm","weapons":[{"id":"shoota-beastboss","name":"Shoota","type":"ranged","profiles":[{"name":"Shoota","range":"18\"","a":"2","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Lethal Hits (not vs Monster / Vehicle)","Rapid Fire 1"]}]},{"id":"beast-snagga-klaw-and-beastchoppa","name":"Beast Snagga Klaw and Beastchoppa","type":"melee","profiles":[{"name":"Beast Snagga Klaw and Beastchoppa","range":"Melee","a":"6","skill":"2+","s":"12","ap":"-2","d":"2","abilities":["Sustained Hits 2 (vs Monster / Vehicle)"]}]}],"abilities":[{"id":"dodge-dis-orks","name":"Dodge Dis","label":"Dodge Dis","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"keep-huntin-orks","name":"Keep Huntin\u2019","label":"Keep Huntin\u2019","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 6+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"da-boss-orks","name":"Da Boss","label":"Da Boss","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Beastboss","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"shoota-beastboss":"Shoota","beast-snagga-klaw-and-beastchoppa":"Beast Snagga Klaw and Beastchoppa"},"loadout":{"rows":[{"name":"Beastboss","label":"Beastboss","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["beast-snagga-klaw-and-beastchoppa",1],["shoota-beastboss",1]]]}],"alternate":[],"template":[["beast-snagga-klaw-and-beastchoppa",1],["shoota-beastboss",1]],"bare":0,"caps":[["beast-snagga-klaw-and-beastchoppa",1],["shoota-beastboss",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["beast-snagga-boyz"],"groups":[]}},{"id":"beastboss-on-squigosaur","name":"Beastboss on Squigosaur","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Character","Beast Snagga","Warboss","Beastboss on Squigosaur","Monster"],"factionKeywords":["Orks"],"owned":["Character","Beast Snagga","Warboss","Beastboss on Squigosaur","Monster","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,140,1,2],[1,null,155,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["boss-of-da-hunt-orks","feel-no-pain","thundering-stampede-orks","keep-huntin-beastboss-on-squigosaur-orks","da-boss-orks","waaagh-orks"],"profiles":[{"name":"Beastboss on Squigosaur","stats":{"M":"10\"","T":"9","SV":"3+","W":"10","LD":"6+","OC":"3","INV":"5+"},"notes":""}],"base":"80mm","weapons":[{"id":"beastchoppa","name":"Beastchoppa","type":"melee","profiles":[{"name":"Hunter","range":"Melee","a":"6","skill":"2+","s":"12","ap":"-2","d":"D6","abilities":["Hunter (Monster)","Hunter (Vehicle)","Only vs Monster / Vehicle"]},{"name":"Standard","range":"Melee","a":"6","skill":"2+","s":"6","ap":"-2","d":"2","abilities":["Cleave 1"]}]},{"id":"slugga","name":"Slugga","type":"ranged","profiles":[{"name":"Slugga","range":"12\"","a":"1","skill":"5+","s":"4","ap":"0","d":"1","abilities":["Close-quarters","Lethal Hits (not vs Monster / Vehicle)"]}]},{"id":"squigosaurs-jaws","name":"Squigosaur\u2019s Jaws","type":"melee","profiles":[{"name":"Squigosaur\u2019s Jaws","range":"Melee","a":"3","skill":"3+","s":"7","ap":"-2","d":"3","abilities":["Anti-Monster 3+","Anti-Vehicle 3+","Extra Attacks"]}]},{"id":"thump-gun","name":"Thump Gun","type":"ranged","profiles":[{"name":"Thump Gun","range":"18\"","a":"3","skill":"5+","s":"6","ap":"0","d":"2","abilities":["Anti-Monster 4+","Anti-Vehicle 4+"]}]}],"abilities":[{"id":"boss-of-da-hunt-orks","name":"Boss of da Hunt","label":"Boss of da Hunt","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 5+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"thundering-stampede-orks","name":"Thundering Stampede (Aura)","label":"Thundering Stampede (Aura)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"keep-huntin-beastboss-on-squigosaur-orks","name":"Keep Huntin\u2019! (Once per battle round, per army)","label":"Keep Huntin\u2019! (Once per battle round, per army)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"da-boss-orks","name":"Da Boss","label":"Da Boss","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Beastboss on Squigosaur","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"beastchoppa":"Beastchoppa","slugga":"Slugga","squigosaurs-jaws":"Squigosaur\u2019s Jaws","thump-gun":"Thump Gun"},"loadout":{"rows":[{"name":"Beastboss on Squigosaur","label":"Beastboss on Squigosaur","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["thump-gun",1]]]},{"picks":1,"repeats":false,"choices":[[["beastchoppa",1],["slugga",1],["squigosaurs-jaws",1]]]}],"alternate":[],"template":[["beastchoppa",1],["slugga",1],["squigosaurs-jaws",1]],"bare":0,"caps":[["beastchoppa",1],["slugga",1],["squigosaurs-jaws",1],["thump-gun",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["squighog-boyz"],"groups":[]}},{"id":"big-mek","name":"Big Mek","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Big Mek","Explosives"],"factionKeywords":["Orks"],"owned":["Infantry","Character","Big Mek","Explosives","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,100,1,2],[1,null,115,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["more-dakka-orks","shokk-boosta-orks","leader","waaagh-orks"],"profiles":[{"name":"Big Mek","stats":{"M":"6\"","T":"5","SV":"3+","W":"6","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"50mm","weapons":[{"id":"drilla","name":"Drilla","type":"melee","profiles":[{"name":"Drilla","range":"Melee","a":"3","skill":"3+","s":"12","ap":"-3","d":"3","abilities":[]}]},{"id":"kustom-mega-blasta","name":"Kustom mega-blasta","type":"ranged","profiles":[{"name":"Kustom Mega-blasta","range":"24\"","a":"3","skill":"4+","s":"9","ap":"-2","d":"3","abilities":["Hazardous"]}]},{"id":"power-klaw-big-mek","name":"Power klaw","type":"melee","profiles":[{"name":"Power Klaw","range":"Melee","a":"5","skill":"3+","s":"10","ap":"-2","d":"2","abilities":[]}]},{"id":"traktor-blasta","name":"Traktor blasta","type":"ranged","profiles":[{"name":"Traktor Blasta","range":"24\"","a":"3","skill":"4+","s":"6","ap":"-2","d":"D3+3","abilities":["Anti-Fly 2+"]}]}],"abilities":[{"id":"more-dakka-orks","name":"More Dakka","label":"More Dakka","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"shokk-boosta-orks","name":"Shokk-boosta","label":"Shokk-boosta","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Big Mek","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"drilla":"Drilla","kustom-mega-blasta":"Kustom mega-blasta","power-klaw-big-mek":"Power klaw","traktor-blasta":"Traktor blasta"},"loadout":{"rows":[{"name":"Big Mek","label":"Big Mek","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["drilla",1]],[["power-klaw-big-mek",1]]]},{"picks":1,"repeats":false,"choices":[[["kustom-mega-blasta",1]],[["traktor-blasta",1]]]}],"alternate":[],"template":[["kustom-mega-blasta",1],["power-klaw-big-mek",1]],"bare":0,"caps":[["drilla",1],["kustom-mega-blasta",1],["power-klaw-big-mek",1],["traktor-blasta",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["boyz","breaka-boyz","flash-gitz","mek-gunz","nobz","tankbustas"],"groups":[]}},{"id":"big-mek-dakkarig","name":"Big Mek Dakkarig","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Walker","Big Mek","Character","Vehicle","Big Mek Dakkarig"],"factionKeywords":["Orks"],"owned":["Walker","Big Mek","Character","Vehicle","Big Mek Dakkarig","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,160,1,2],[1,null,180,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["blitz-dem-gitz-orks","even-more-dakka-orks","deadly-demise","waaagh-orks"],"profiles":[{"name":"Big Mek Dakkarig","stats":{"M":"8\"","T":"8","SV":"3+","W":"11","LD":"7+","OC":"3","INV":"5+"},"notes":""}],"base":"90mm","weapons":[{"id":"blitzkannon","name":"Blitzkannon","type":"ranged","profiles":[{"name":"Blitzkannon","range":"24\"","a":"8","skill":"4+","s":"7","ap":"-2","d":"2","abilities":["Lethal Hits (not vs Monster / Vehicle)","Ignores Cover"]}]},{"id":"stompy-feet-big-mek-dakkarig","name":"Stompy Feet","type":"melee","profiles":[{"name":"Stompy Feet","range":"Melee","a":"4","skill":"3+","s":"6","ap":"-1","d":"1","abilities":[]}]},{"id":"multi-busta-launcha","name":"Multi-busta Launcha","type":"ranged","profiles":[{"name":"Multi-busta Launcha","range":"24\"","a":"6","skill":"5+","s":"10","ap":"-2","d":"3","abilities":["Ignores Cover","Lethal Hits"]}]}],"abilities":[{"id":"blitz-dem-gitz-orks","name":"Blitz Dem Gitz","label":"Blitz Dem Gitz","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"even-more-dakka-orks","name":"Even More Dakka","label":"Even More Dakka","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 1","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Big Mek Dakkarig","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"blitzkannon":"Blitzkannon","stompy-feet-big-mek-dakkarig":"Stompy Feet","multi-busta-launcha":"Multi-busta Launcha"},"loadout":{"rows":[{"name":"Big Mek Dakkarig","label":"Big Mek Dakkarig","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["blitzkannon",1],["multi-busta-launcha",1],["stompy-feet-big-mek-dakkarig",1]]]}],"alternate":[],"template":[["blitzkannon",1],["multi-busta-launcha",1],["stompy-feet-big-mek-dakkarig",1]],"bare":0,"caps":[["blitzkannon",1],["multi-busta-launcha",1],["stompy-feet-big-mek-dakkarig",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"big-mek-in-mega-armour","name":"Big Mek in Mega Armour","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Mega Armour","Big Mek in Mega Armour","Big Mek","Explosives"],"factionKeywords":["Orks"],"owned":["Infantry","Character","Mega Armour","Big Mek in Mega Armour","Big Mek","Explosives","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,90,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["fix-dat-armour-up-orks","kustom-force-field-orks","more-dakka-orks","leader","waaagh-orks"],"profiles":[{"name":"Big Mek in Mega Armour","stats":{"M":"5\"","T":"6","SV":"2+","W":"5","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"killsaw","name":"Killsaw","type":"melee","profiles":[{"name":"Killsaw","range":"Melee","a":"3","skill":"4+","s":"10","ap":"-2","d":"3","abilities":[]}]},{"id":"kombi-weapon-big-mek-in-mega-armour","name":"Kombi-weapon","type":"ranged","profiles":[{"name":"Kill Shot","range":"24\"","a":"1","skill":"4+","s":"10","ap":"-2","d":"3","abilities":[]},{"name":"Point Blank","range":"12\"","a":"3","skill":"N/A","s":"5","ap":"0","d":"1","abilities":["Blast 1","Torrent"]},{"name":"Shoota","range":"18\"","a":"2","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Lethal Hits (not vs Monster / Vehicle)","Rapid Fire 1"]}]},{"id":"kustom-mega-blasta","name":"Kustom mega-blasta","type":"ranged","profiles":[{"name":"Kustom Mega-blasta","range":"24\"","a":"3","skill":"4+","s":"9","ap":"-2","d":"3","abilities":["Hazardous"]}]},{"id":"kustom-shoota-big-mek-in-mega-armour","name":"Kustom shoota","type":"ranged","profiles":[{"name":"Aimed","range":"18\"","a":"4","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Rapid Fire 2","Lethal Hits (not vs Monster / Vehicle)"]},{"name":"Point Blank","range":"6\"","a":"D3+3","skill":"N/A","s":"4","ap":"0","d":"1","abilities":["Torrent","Close-quarters"]}]},{"id":"power-klaw-big-mek-in-mega-armour","name":"Power klaw","type":"melee","profiles":[{"name":"Power Klaw","range":"Melee","a":"3","skill":"3+","s":"10","ap":"-2","d":"2","abilities":[]}]},{"id":"tellyport-blasta","name":"Tellyport blasta","type":"ranged","profiles":[{"name":"Tellyport Blasta","range":"12\"","a":"6","skill":"4+","s":"9","ap":"-2","d":"3","abilities":["Blast 1"]}]}],"abilities":[{"id":"fix-dat-armour-up-orks","name":"Fix Dat Armour Up","label":"Fix Dat Armour Up","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"kustom-force-field-orks","name":"Kustom Force Field","label":"Kustom Force Field","kind":"unit","wargear":"kustom-force-field","phases":[],"text":""},{"id":"more-dakka-orks","name":"More Dakka","label":"More Dakka","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Big Mek in Mega Armour","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"killsaw":"Killsaw","kombi-weapon-big-mek-in-mega-armour":"Kombi-weapon","kustom-mega-blasta":"Kustom mega-blasta","kustom-shoota-big-mek-in-mega-armour":"Kustom shoota","power-klaw-big-mek-in-mega-armour":"Power klaw","tellyport-blasta":"Tellyport blasta","kustom-force-field":"Kustom force field"},"loadout":{"rows":[{"name":"Big Mek in Mega Armour","label":"Big Mek in Mega Armour","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["kustom-force-field",1]],[["tellyport-blasta",1]]]},{"picks":1,"repeats":false,"choices":[[["killsaw",1]],[["kombi-weapon-big-mek-in-mega-armour",1]],[["kustom-mega-blasta",1]],[["kustom-shoota-big-mek-in-mega-armour",1]]]},{"picks":1,"repeats":false,"choices":[[["power-klaw-big-mek-in-mega-armour",1]]]}],"alternate":[],"template":[["kustom-shoota-big-mek-in-mega-armour",1],["power-klaw-big-mek-in-mega-armour",1]],"bare":0,"caps":[["killsaw",1],["kombi-weapon-big-mek-in-mega-armour",1],["kustom-force-field",1],["kustom-mega-blasta",1],["kustom-shoota-big-mek-in-mega-armour",1],["power-klaw-big-mek-in-mega-armour",1],["tellyport-blasta",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[3],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["meganobz","mek-gunz"],"groups":[]}},{"id":"big-mek-with-shokk-attack-gun","name":"Big Mek with Shokk Attack Gun","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Big Mek with Shokk Attack Gun","Big Mek","Explosives"],"factionKeywords":["Orks"],"owned":["Infantry","Character","Big Mek with Shokk Attack Gun","Big Mek","Explosives","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,110,1,1],[1,null,125,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["more-dakka-orks","leader","support-shokka-orks","waaagh-orks"],"profiles":[{"name":"Big Mek with Shokk Attack Gun","stats":{"M":"6\"","T":"5","SV":"4+","W":"5","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"shokk-attack-gun","name":"Shokk Attack Gun","type":"ranged","profiles":[{"name":"Shokk Attack Gun","range":"60\"","a":"D3+3","skill":"5+","s":"12","ap":"-4","d":"D6+1","abilities":["Heavy","Blast 1"]}]},{"id":"big-meks-toolz","name":"Big Mek\u2019s Toolz","type":"melee","profiles":[{"name":"Big Mek\u2019s Toolz","range":"Melee","a":"4","skill":"3+","s":"5","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"more-dakka-orks","name":"More Dakka","label":"More Dakka","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"support-shokka-orks","name":"Support Shokka","label":"Support Shokka","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Big Mek with Shokk Attack Gun","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"shokk-attack-gun":"Shokk Attack Gun","big-meks-toolz":"Big Mek\u2019s Toolz"},"loadout":{"rows":[{"name":"Big Mek with Shokk Attack Gun","label":"Big Mek with Shokk Attack Gun","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["big-meks-toolz",1],["shokk-attack-gun",1]]]}],"alternate":[],"template":[["big-meks-toolz",1],["shokk-attack-gun",1]],"bare":0,"caps":[["big-meks-toolz",1],["shokk-attack-gun",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["boyz","mek-gunz","nobz","tankbustas"],"groups":[]}},{"id":"biged-bossbunka","name":"Big\u2019ed Bossbunka","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Fortification","Frame","Transport","Big\u2019Ed Bossbunka"],"factionKeywords":["Orks"],"owned":["Vehicle","Fortification","Frame","Transport","Big\u2019Ed Bossbunka","Orks","Big\u2019ed Bossbunka"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,135,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","fortification-orks","ramshackle-cover-orks","raucous-occupants-orks","firing-deck","waaagh-orks"],"profiles":[{"name":"Big\u2019ed Bossbunka","stats":{"M":"-","T":"10","SV":"3+","W":"12","LD":"7+","OC":"0","INV":"-"},"notes":""}],"base":"Hull","weapons":[{"id":"big-shoota","name":"Big shoota","type":"ranged","profiles":[{"name":"Big shoota","range":"36\"","a":"3","skill":"5+","s":"5","ap":"0","d":"1","abilities":["Lethal Hits (not vs Monster / Vehicle)","Rapid Fire 2"]}]},{"id":"gaze-of-gork","name":"Gaze of Gork","type":"ranged","profiles":[{"name":"Glare","range":"24\"","a":"3","skill":"5+","s":"5","ap":"0","d":"1","abilities":["Blast 1"]},{"name":"Squint","range":"18\"","a":"1","skill":"5+","s":"12","ap":"-3","d":"3","abilities":[]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"fortification-orks","name":"Fortification","label":"Fortification","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"ramshackle-cover-orks","name":"Ramshackle Cover","label":"Ramshackle Cover","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"raucous-occupants-orks","name":"Raucous Occupants","label":"Raucous Occupants","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"firing-deck","name":"Firing Deck","label":"Firing Deck 11","kind":"core","wargear":null,"phases":["movement","shooting"],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":{"capacity":11,"excluded":[]},"rows":[{"name":"Big 'Ed Bossbunka","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"big-shoota":"Big shoota","gaze-of-gork":"Gaze of Gork"},"loadout":{"rows":[{"name":"Big 'Ed Bossbunka","label":"Big 'Ed Bossbunka","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["big-shoota",1]],[["big-shoota",2]],[["big-shoota",3]],[["big-shoota",4]]]},{"picks":1,"repeats":false,"choices":[[["gaze-of-gork",1]]]}],"alternate":[],"template":[["big-shoota",1],["gaze-of-gork",1]],"bare":0,"caps":[["gaze-of-gork",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"bigboss","name":"Bigboss","role":"character","attachmentRole":"support","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Bigboss"],"factionKeywords":["Orks"],"owned":["Infantry","Character","Bigboss","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,50,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["sumfin-to-prove-orks","support","waaagh-orks"],"profiles":[{"name":"Bigboss","stats":{"M":"6\"","T":"5","SV":"4+","W":"5","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"slugga-bigboss","name":"Slugga","type":"ranged","profiles":[{"name":"Slugga","range":"12\"","a":"1","skill":"5+","s":"4","ap":"0","d":"1","abilities":["Lethal Hits (not vs Monster / Vehicle)","Close-quarters"]}]},{"id":"big-choppa-bigboss","name":"Big choppa","type":"melee","profiles":[{"name":"Big Choppa","range":"Melee","a":"5","skill":"3+","s":"7","ap":"-2","d":"2","abilities":["Precision"]}]}],"abilities":[{"id":"sumfin-to-prove-orks","name":"Sumfin\u2019 to Prove","label":"Sumfin\u2019 to Prove","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"support","name":"Support","label":"Support","kind":"core","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Bigboss","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"slugga-bigboss":"Slugga","big-choppa-bigboss":"Big choppa"},"loadout":{"rows":[{"name":"Bigboss","label":"Bigboss","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["big-choppa-bigboss",1],["slugga-bigboss",1]]]}],"alternate":[],"template":[["big-choppa-bigboss",1],["slugga-bigboss",1]],"bare":0,"caps":[["big-choppa-bigboss",1],["slugga-bigboss",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["boyz","breaka-boyz","nobz"],"groups":[]}},{"id":"blitza-bommer","name":"Blitza-bommer","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Aircraft","Fly","Speed Freeks","Blitza-bommer"],"factionKeywords":["Orks"],"owned":["Vehicle","Aircraft","Fly","Speed Freeks","Blitza-bommer","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,115,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["boom-bomb-orks","damaged","deadly-demise","waaagh-orks"],"profiles":[{"name":"Blitza-bommer","stats":{"M":"-","T":"9","SV":"3+","W":"12","LD":"7+","OC":"-","INV":"6+"},"notes":""}],"base":"120 x 92mm","weapons":[{"id":"big-shoota","name":"Big shoota","type":"ranged","profiles":[{"name":"Big shoota","range":"36\"","a":"3","skill":"5+","s":"5","ap":"0","d":"1","abilities":["Lethal Hits (not vs Monster / Vehicle)","Rapid Fire 2"]}]},{"id":"armoured-impact","name":"Armoured Impact","type":"melee","profiles":[{"name":"Armoured Impact","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"dual-supa-shoota","name":"Dual Supa-shoota","type":"ranged","profiles":[{"name":"Dual Supa-shoota","range":"36\"","a":"8","skill":"5+","s":"6","ap":"-1","d":"1","abilities":["Lethal Hits (not vs Monster / Vehicle)","Rapid Fire 4"]}]}],"abilities":[{"id":"boom-bomb-orks","name":"Boom Bomb","label":"Boom Bomb","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Blitza-bommer","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"big-shoota":"Big shoota","armoured-impact":"Armoured Impact","dual-supa-shoota":"Dual Supa-shoota"},"loadout":{"rows":[{"name":"Blitza-bommer","label":"Blitza-bommer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-impact",1],["big-shoota",1],["dual-supa-shoota",1]]]}],"alternate":[],"template":[["armoured-impact",1],["big-shoota",1],["dual-supa-shoota",1]],"bare":0,"caps":[["armoured-impact",1],["big-shoota",1],["dual-supa-shoota",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"boss-snikrot","name":"Boss Snikrot","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Explosives","Smoke","Boss Snikrot"],"factionKeywords":["Orks"],"owned":["Infantry","Character","Epic Hero","Explosives","Smoke","Boss Snikrot","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,80,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["infiltrators","kunnin-infiltrator-orks","lone-operative","stealth","deff-from-the-shadows-orks","leader","waaagh-orks"],"profiles":[{"name":"Boss Snikrot","stats":{"M":"6\"","T":"5","SV":"5+","W":"6","LD":"6+","OC":"1","INV":"5+"},"notes":""}],"base":"40mm","weapons":[{"id":"slugga-boss-snikrot","name":"Slugga","type":"ranged","profiles":[{"name":"Slugga","range":"12\"","a":"1","skill":"5+","s":"4","ap":"0","d":"1","abilities":["Precision","Lethal Hits (not vs Monster / Vehicle)","Close-quarters"]}]},{"id":"morks-teef","name":"Mork\u2019s Teef","type":"melee","profiles":[{"name":"Mork\u2019s Teef","range":"Melee","a":"6","skill":"2+","s":"6","ap":"-2","d":"2","abilities":["Anti-Infantry 2+","Precision"]}]}],"abilities":[{"id":"infiltrators","name":"Infiltrators","label":"Infiltrators","kind":"core","wargear":null,"phases":[],"text":""},{"id":"kunnin-infiltrator-orks","name":"Kunnin\u2019 Infiltrator","label":"Kunnin\u2019 Infiltrator","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"lone-operative","name":"Lone Operative","label":"Lone Operative","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"deff-from-the-shadows-orks","name":"Deff from the Shadows (First battle round onwards)","label":"Deff from the Shadows (First battle round onwards)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Boss Snikrot","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"slugga-boss-snikrot":"Slugga","morks-teef":"Mork\u2019s Teef"},"loadout":{"rows":[{"name":"Boss Snikrot","label":"Boss Snikrot","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["morks-teef",1],["slugga-boss-snikrot",1]]]}],"alternate":[],"template":[["morks-teef",1],["slugga-boss-snikrot",1]],"bare":0,"caps":[["morks-teef",1],["slugga-boss-snikrot",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["kommandos"],"groups":[]}},{"id":"boyz","name":"Boyz","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Battleline","Explosives","Mob","Boyz"],"factionKeywords":["Orks"],"owned":["Infantry","Battleline","Explosives","Mob","Boyz","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[10,null,85,1,3],[20,null,170,1,3],[10,null,95,4,null],[20,null,180,4,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["ammo-runts-orks","never-too-busy-to-fight-orks","tide-of-muscle-orks","waaagh-orks"],"profiles":[{"name":"Boy","stats":{"M":"6\"","T":"5","SV":"5+","W":"1","LD":"7+","OC":"2","INV":"-"},"notes":""},{"name":"Nob","stats":{"M":"6\"","T":"5","SV":"5+","W":"3","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"big-shoota-boyz","name":"Big Shoota","type":"ranged","profiles":[{"name":"Big Shoota","range":"36\"","a":"3","skill":"5+","s":"4","ap":"0","d":"1","abilities":["Rapid Fire 2","Lethal Hits (not vs Monster / Vehicle)"]}]},{"id":"kombi-rokkit-boyz","name":"Kombi-rokkit","type":"ranged","profiles":[{"name":"Busta Rokkit","range":"24\"","a":"1","skill":"5+","s":"10","ap":"-2","d":"3","abilities":[]},{"name":"Shoota","range":"18\"","a":"2","skill":"5+","s":"4","ap":"0","d":"1","abilities":["Rapid Fire 1","Lethal Hits (not vs Monster / Vehicle)"]}]},{"id":"kombi-skorcha-boyz","name":"Kombi-skorcha","type":"ranged","profiles":[{"name":"Shoota","range":"18\"","a":"2","skill":"5+","s":"4","ap":"0","d":"1","abilities":["Lethal Hits (not vs Monster / Vehicle)","Rapid Fire 1"]},{"name":"Skorcha","range":"12\"","a":"3","skill":"N/A","s":"5","ap":"0","d":"1","abilities":["Torrent","Blast 1"]}]},{"id":"kustom-shoota-boyz","name":"Kustom Shoota","type":"ranged","profiles":[{"name":"Kustom Shoota","range":"18\"","a":"4","skill":"5+","s":"4","ap":"0","d":"1","abilities":["Rapid Fire 2","Lethal Hits (not vs Monster / Vehicle)"]}]},{"id":"rokkit-launcha-boyz","name":"Rokkit Launcha","type":"ranged","profiles":[{"name":"Blasta","range":"24\"","a":"2","skill":"5+","s":"4","ap":"0","d":"1","abilities":["Blast 2"]},{"name":"Busta","range":"24\"","a":"2","skill":"5+","s":"10","ap":"-2","d":"3","abilities":[]}]},{"id":"slugga","name":"Slugga","type":"ranged","profiles":[{"name":"Slugga","range":"12\"","a":"1","skill":"5+","s":"4","ap":"0","d":"1","abilities":["Close-quarters","Lethal Hits (not vs Monster / Vehicle)"]}]},{"id":"big-choppa-boyz","name":"Big Choppa","type":"melee","profiles":[{"name":"Big Choppa","range":"Melee","a":"4","skill":"3+","s":"7","ap":"-1","d":"2","abilities":["Cleave 2"]}]},{"id":"choppa-boyz","name":"Choppa","type":"melee","profiles":[{"name":"Choppa","range":"Melee","a":"3","skill":"3+","s":"5","ap":"-1","d":"1","abilities":[]}]},{"id":"kustom-choppa-boyz","name":"Kustom Choppa","type":"melee","profiles":[{"name":"Kustom Choppa","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"2","abilities":[]}]},{"id":"power-klaw-boyz","name":"Power Klaw","type":"melee","profiles":[{"name":"Power Klaw","range":"Melee","a":"3","skill":"3+","s":"10","ap":"-2","d":"2","abilities":[]}]},{"id":"shoota-boyz","name":"Shoota","type":"ranged","profiles":[{"name":"Shoota","range":"18\"","a":"2","skill":"5+","s":"4","ap":"0","d":"1","abilities":["Lethal Hits (not vs Monster / Vehicle)","Rapid Fire 1"]}]},{"id":"burna","name":"Burna","type":"ranged","profiles":[{"name":"Burna","range":"12\"","a":"3","skill":"N/A","s":"4","ap":"0","d":"1","abilities":["Blast 1","Torrent"]}]}],"abilities":[{"id":"ammo-runts-orks","name":"Ammo Runts (Once per battle, per unit)","label":"Ammo Runts (Once per battle, per unit)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"never-too-busy-to-fight-orks","name":"Never Too Busy to Fight","label":"Never Too Busy to Fight","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"tide-of-muscle-orks","name":"Tide of Muscle","label":"Tide of Muscle","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Nob","min":1,"max":2,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Boy","min":9,"max":18,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"big-shoota-boyz":"Big Shoota","kombi-rokkit-boyz":"Kombi-rokkit","kombi-skorcha-boyz":"Kombi-skorcha","kustom-shoota-boyz":"Kustom Shoota","rokkit-launcha-boyz":"Rokkit Launcha","slugga":"Slugga","big-choppa-boyz":"Big Choppa","choppa-boyz":"Choppa","kustom-choppa-boyz":"Kustom Choppa","power-klaw-boyz":"Power Klaw","shoota-boyz":"Shoota","burna":"Burna"},"loadout":{"rows":[{"name":"Nob","label":"Nob","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["big-choppa-boyz",1]],[["kombi-rokkit-boyz",1],["kustom-choppa-boyz",1]],[["kombi-rokkit-boyz",1],["power-klaw-boyz",1]],[["kombi-skorcha-boyz",1],["kustom-choppa-boyz",1]],[["kombi-skorcha-boyz",1],["power-klaw-boyz",1]],[["kustom-choppa-boyz",1],["kustom-shoota-boyz",1]],[["kustom-shoota-boyz",1],["power-klaw-boyz",1]]]}],"alternate":[],"template":[["kombi-skorcha-boyz",1],["kustom-choppa-boyz",1]],"bare":0,"caps":[],"individual":false},{"name":"Boy","label":"Boy","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["big-shoota-boyz",1]],[["burna",1]],[["rokkit-launcha-boyz",1]],[["shoota-boyz",1]]]},{"picks":1,"repeats":false,"choices":[[["choppa-boyz",1],["slugga",1]]]}],"alternate":[],"template":[["choppa-boyz",1],["shoota-boyz",1],["slugga",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Boy","points":[[10,1,null],[20,2,null]],"choices":[[["big-shoota-boyz",1]]]},{"row":"Boy","points":[[10,1,null],[20,2,null]],"choices":[[["burna",1]]]},{"row":"Boy","points":[[10,1,null],[20,2,null]],"choices":[[["rokkit-launcha-boyz",1]]]}],"uniform":[]},"sizes":[{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[3]]}],[{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]}]],"unit":[]}}]},{"models":20,"splits":[{"rows":[2,18],"loadout":{"rows":[[{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]}],[{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]},{"mode":"regular","picks":[[3],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"breaka-boyz","name":"Breaka Boyz","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Breaka Boyz","Explosives"],"factionKeywords":["Orks"],"owned":["Infantry","Breaka Boyz","Explosives","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[6,null,120,1,2],[6,null,130,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["bomb-squigs-orks","trophy-hunters-orks","waaagh-orks"],"profiles":[{"name":"Breaka Boy","stats":{"M":"6\"","T":"5","SV":"4+","W":"2","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"choppa-breaka-boyz","name":"Choppa","type":"melee","profiles":[{"name":"Choppa","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-1","d":"1","abilities":[]}]},{"id":"knucklebustas","name":"Knucklebustas","type":"melee","profiles":[{"name":"Knucklebustas","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"2","abilities":["Anti-Monster 4+","Anti-Vehicle 4+"]}]},{"id":"rokkit-pistol","name":"Rokkit Pistol","type":"ranged","profiles":[{"name":"Rokkit Pistol","range":"12\"","a":"1","skill":"5+","s":"10","ap":"-2","d":"3","abilities":["Close-quarters"]}]},{"id":"smash-hammer","name":"Smash Hammer","type":"melee","profiles":[{"name":"Hunter","range":"Melee","a":"3","skill":"3+","s":"12","ap":"-2","d":"3","abilities":["Hunter (Monster)","Hunter (Vehicle)","Only vs Monster / Vehicle"]},{"name":"Standard","range":"Melee","a":"3","skill":"3+","s":"7","ap":"-2","d":"2","abilities":[]}]},{"id":"tankhammer","name":"Tankhammer","type":"melee","profiles":[{"name":"Tankhammer","range":"Melee","a":"3","skill":"4+","s":"12","ap":"-2","d":"3","abilities":["Hazardous","Devastating Wounds"]}]}],"abilities":[{"id":"bomb-squigs-orks","name":"Bomb Squigs","label":"Bomb Squigs","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"trophy-hunters-orks","name":"Trophy Hunters","label":"Trophy Hunters","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Breaka Boy","min":5,"max":5,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Nob","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"choppa-breaka-boyz":"Choppa","knucklebustas":"Knucklebustas","rokkit-pistol":"Rokkit Pistol","smash-hammer":"Smash Hammer","tankhammer":"Tankhammer"},"loadout":{"rows":[{"name":"Breaka Boy","label":"Breaka Boy","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["knucklebustas",1]],[["smash-hammer",1]],[["tankhammer",1]]]}],"alternate":[],"template":[["smash-hammer",1]],"bare":0,"caps":[["knucklebustas",1],["tankhammer",1]],"individual":false},{"name":"Nob","label":"Nob","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["choppa-breaka-boyz",1],["rokkit-pistol",1]]]},{"picks":1,"repeats":false,"choices":[[["rokkit-pistol",1]],[["smash-hammer",1]]]}],"alternate":[],"template":[["choppa-breaka-boyz",1],["rokkit-pistol",1],["smash-hammer",1]],"bare":0,"caps":[["choppa-breaka-boyz",1],["rokkit-pistol",2],["smash-hammer",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":6,"splits":[{"rows":[5,1],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[0],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"burna-bommer","name":"Burna-bommer","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Fly","Aircraft","Speed Freeks","Burna-bommer"],"factionKeywords":["Orks"],"owned":["Vehicle","Fly","Aircraft","Speed Freeks","Burna-bommer","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,125,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["burna-bomb-orks","damaged","deadly-demise","waaagh-orks"],"profiles":[{"name":"Burna-bommer","stats":{"M":"-","T":"9","SV":"3+","W":"12","LD":"7+","OC":"-","INV":"6+"},"notes":""}],"base":"120 x 92mm","weapons":[{"id":"skorcha-missile-rack","name":"Skorcha missile rack","type":"ranged","profiles":[{"name":"Skorcha Missile Rack","range":"36\"","a":"6","skill":"5+","s":"5","ap":"0","d":"1","abilities":["Ignores Cover","Blast 2"]}]},{"id":"armoured-impact","name":"Armoured Impact","type":"melee","profiles":[{"name":"Armoured Impact","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"dual-big-shoota","name":"Dual Big Shoota","type":"ranged","profiles":[{"name":"Dual Big Shoota","range":"36\"","a":"6","skill":"5+","s":"5","ap":"0","d":"1","abilities":["Lethal Hits (not vs Monster / Vehicle)","Rapid Fire 4"]}]},{"id":"dual-supa-shoota-burna-bommer","name":"Dual Supa-shoota","type":"ranged","profiles":[{"name":"Dual Supa Shoota","range":"36\"","a":"8","skill":"5+","s":"6","ap":"-1","d":"1","abilities":["Lethal Hits (not vs Monster / Vehicle)","Rapid Fire 4","Sustained Hits 1"]}]}],"abilities":[{"id":"burna-bomb-orks","name":"Burna Bomb","label":"Burna Bomb","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Burna-bommer","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"skorcha-missile-rack":"Skorcha missile rack","armoured-impact":"Armoured Impact","dual-big-shoota":"Dual Big Shoota","dual-supa-shoota-burna-bommer":"Dual Supa-shoota"},"loadout":{"rows":[{"name":"Burna-bommer","label":"Burna-bommer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["skorcha-missile-rack",1]]]},{"picks":1,"repeats":false,"choices":[[["armoured-impact",1],["dual-big-shoota",1],["dual-supa-shoota-burna-bommer",1]]]}],"alternate":[],"template":[["armoured-impact",1],["dual-big-shoota",1],["dual-supa-shoota-burna-bommer",1]],"bare":0,"caps":[["armoured-impact",1],["dual-big-shoota",1],["dual-supa-shoota-burna-bommer",1],["skorcha-missile-rack",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"dakkajet","name":"Dakkajet","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Fly","Aircraft","Speed Freeks","Dakkajet"],"factionKeywords":["Orks"],"owned":["Vehicle","Fly","Aircraft","Speed Freeks","Dakkajet","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,125,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["strafing-run-orks","damaged","deadly-demise","waaagh-orks"],"profiles":[{"name":"Dakkajet","stats":{"M":"-","T":"9","SV":"3+","W":"12","LD":"7+","OC":"-","INV":"6+"},"notes":""}],"base":"120 x 92mm","weapons":[{"id":"armoured-impact","name":"Armoured Impact","type":"melee","profiles":[{"name":"Armoured Impact","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"dual-supa-shoota","name":"Dual Supa-shoota","type":"ranged","profiles":[{"name":"Dual Supa-shoota","range":"36\"","a":"8","skill":"5+","s":"6","ap":"-1","d":"1","abilities":["Lethal Hits (not vs Monster / Vehicle)","Rapid Fire 4"]}]}],"abilities":[{"id":"strafing-run-orks","name":"Strafing Run","label":"Strafing Run","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Dakkajet","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-impact":"Armoured Impact","dual-supa-shoota":"Dual Supa-shoota"},"loadout":{"rows":[{"name":"Dakkajet","label":"Dakkajet","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-impact",1],["dual-supa-shoota",2]],[["armoured-impact",1],["dual-supa-shoota",3]]]}],"alternate":[],"template":[["armoured-impact",1],["dual-supa-shoota",2]],"bare":0,"caps":[["armoured-impact",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"deff-dread","name":"Deff Dread","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Deff Dread"],"factionKeywords":["Orks"],"owned":["Vehicle","Walker","Deff Dread","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,130,1,2],[1,null,140,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","dread-ard-orks","waaagh-orks"],"profiles":[{"name":"Deff Dread","stats":{"M":"8\"","T":"9","SV":"2+","W":"8","LD":"7+","OC":"3","INV":"6+"},"notes":""}],"base":"60mm","weapons":[{"id":"big-shoota","name":"Big shoota","type":"ranged","profiles":[{"name":"Big shoota","range":"36\"","a":"3","skill":"5+","s":"5","ap":"0","d":"1","abilities":["Lethal Hits (not vs Monster / Vehicle)","Rapid Fire 2"]}]},{"id":"dread-klaw","name":"Dread Klaws","type":"melee","profiles":[{"name":"Dread Klaws","range":"Melee","a":"5","skill":"3+","s":"12","ap":"-2","d":"3","abilities":["Cleave 1"]}]},{"id":"kustom-mega-blasta-deff-dread","name":"Kustom mega-blasta","type":"ranged","profiles":[{"name":"Kustom Mega-blasta","range":"24\"","a":"3","skill":"5+","s":"9","ap":"-2","d":"3","abilities":["Hazardous"]}]},{"id":"rokkit-launcha-deff-dread","name":"Rokkit launcha","type":"ranged","profiles":[{"name":"Blasta","range":"24\"","a":"2","skill":"5+","s":"4","ap":"0","d":"1","abilities":["Blast 2"]},{"name":"Busta","range":"24\"","a":"2","skill":"5+","s":"10","ap":"-2","d":"3","abilities":[]}]},{"id":"skorcha","name":"Skorcha","type":"ranged","profiles":[{"name":"Skorcha","range":"12\"","a":"3","skill":"N/A","s":"5","ap":"0","d":"1","abilities":["Torrent","Blast 1"]}]},{"id":"extra-klaw","name":"Extra Klaw","type":"melee","profiles":[{"name":"Extra Klaw","range":"Melee","a":"1","skill":"3+","s":"12","ap":"-2","d":"3","abilities":["Extra Attacks"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 1","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"dread-ard-orks","name":"Dread \u2019Ard","label":"Dread \u2019Ard","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Deff Dread","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"big-shoota":"Big shoota","dread-klaw":"Dread Klaws","kustom-mega-blasta-deff-dread":"Kustom mega-blasta","rokkit-launcha-deff-dread":"Rokkit launcha","skorcha":"Skorcha","extra-klaw":"Extra Klaw"},"loadout":{"rows":[{"name":"Deff Dread","label":"Deff Dread","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["big-shoota",1]],[["extra-klaw",1]],[["kustom-mega-blasta-deff-dread",1]],[["rokkit-launcha-deff-dread",1]],[["skorcha",1]]]},{"picks":1,"repeats":false,"choices":[[["big-shoota",1]],[["extra-klaw",1]],[["kustom-mega-blasta-deff-dread",1]],[["rokkit-launcha-deff-dread",1]]]},{"picks":1,"repeats":false,"choices":[[["dread-klaw",1]]]}],"alternate":[],"template":[["big-shoota",1],["dread-klaw",1],["skorcha",1]],"bare":0,"caps":[["big-shoota",2],["dread-klaw",1],["extra-klaw",2],["kustom-mega-blasta-deff-dread",2],["rokkit-launcha-deff-dread",2],["skorcha",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[4],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"deffkilla-wartrike","name":"Deffkilla Wartrike","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Character","Warboss","Speed Freeks","Deffkilla Wartrike"],"factionKeywords":["Orks"],"owned":["Mounted","Character","Warboss","Speed Freeks","Deffkilla Wartrike","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,80,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["fuel-mixa-grot-orks","get-back-in-da-race-orks","deadly-demise","leader","da-boss-orks","waaagh-orks"],"profiles":[{"name":"Deffkilla Wartrike","stats":{"M":"12\"","T":"6","SV":"4+","W":"9","LD":"6+","OC":"3","INV":"5+"},"notes":""}],"base":"150 x 95mm","weapons":[{"id":"boomstikks","name":"Boomstikks","type":"ranged","profiles":[{"name":"Boomstikks","range":"12\"","a":"6","skill":"5+","s":"5","ap":"0","d":"1","abilities":["Assault","Lethal Hits (not vs Monster / Vehicle)"]}]},{"id":"killa-jet","name":"Killa Jet","type":"melee","profiles":[{"name":"Burna","range":"Melee","a":"3","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Extra Attacks","Cleave 1"]},{"name":"Cutta","range":"Melee","a":"1","skill":"3+","s":"10","ap":"-3","d":"D6+2","abilities":["Extra Attacks"]}]},{"id":"snagga-klaw","name":"Snagga Klaw","type":"ranged","profiles":[{"name":"Snagga Klaw","range":"12\"","a":"1","skill":"5+","s":"7","ap":"-2","d":"2","abilities":["Precision","Assault"]},{"name":"Snagga Klaw","range":"Melee","a":"5","skill":"2+","s":"7","ap":"-2","d":"2","abilities":["Cleave 2"]}]}],"abilities":[{"id":"fuel-mixa-grot-orks","name":"Fuel-mixa Grot","label":"Fuel-mixa Grot","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"get-back-in-da-race-orks","name":"Get Back in da Race!","label":"Get Back in da Race!","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 1","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"da-boss-orks","name":"Da Boss","label":"Da Boss","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Deffkilla Wartrike","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"boomstikks":"Boomstikks","killa-jet":"Killa Jet","snagga-klaw":"Snagga Klaw"},"loadout":{"rows":[{"name":"Deffkilla Wartrike","label":"Deffkilla Wartrike","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["boomstikks",1],["killa-jet",1],["snagga-klaw",1]]]}],"alternate":[],"template":[["boomstikks",1],["killa-jet",1],["snagga-klaw",1]],"bare":0,"caps":[["boomstikks",1],["killa-jet",1],["snagga-klaw",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["warbikers"],"groups":[]}},{"id":"deffkoptas","name":"Deffkoptas","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Fly","Speed Freeks","Deffkoptas","Explosives","Mounted"],"factionKeywords":["Orks"],"owned":["Fly","Speed Freeks","Deffkoptas","Explosives","Mounted","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,85,1,2],[4,6,170,1,2],[3,null,95,3,null],[4,6,180,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deep-strike","deff-from-above-orks","aerial-manoover-orks","waaagh-orks"],"profiles":[{"name":"Deffkoptas","stats":{"M":"12\"","T":"6","SV":"4+","W":"4","LD":"7+","OC":"2","INV":"6+"},"notes":""}],"base":"75 x 42mm","weapons":[{"id":"kustom-mega-blasta-deffkoptas","name":"Kustom mega-blasta","type":"ranged","profiles":[{"name":"Kustom Mega-blasta","range":"24\"","a":"3","skill":"5+","s":"9","ap":"-2","d":"3","abilities":["Hazardous","Lethal Hits"]}]},{"id":"slugga","name":"Slugga","type":"ranged","profiles":[{"name":"Slugga","range":"12\"","a":"1","skill":"5+","s":"4","ap":"0","d":"1","abilities":["Close-quarters","Lethal Hits (not vs Monster / Vehicle)"]}]},{"id":"spinnin-blades","name":"Spinnin\u2019 blades","type":"melee","profiles":[{"name":"Spinnin\u2019 Blades","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Hazardous","Cleave 1"]}]},{"id":"choppa-deffkoptas","name":"Choppas","type":"melee","profiles":[{"name":"Choppa","range":"Melee","a":"3","skill":"4+","s":"5","ap":"-1","d":"1","abilities":[]}]},{"id":"rokkit-launcha-deffkoptas","name":"Rokkit launcha","type":"ranged","profiles":[{"name":"Blasta","range":"24\"","a":"2","skill":"5+","s":"4","ap":"0","d":"1","abilities":["Blast 2"]},{"name":"Busta","range":"24\"","a":"2","skill":"5+","s":"10","ap":"-2","d":"3","abilities":["Lethal Hits"]}]}],"abilities":[{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"deff-from-above-orks","name":"Deff From Above","label":"Deff From Above","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"aerial-manoover-orks","name":"Aerial Manoover","label":"Aerial Manoover","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Deffkopta","min":3,"max":6,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"kustom-mega-blasta-deffkoptas":"Kustom mega-blasta","slugga":"Slugga","spinnin-blades":"Spinnin\u2019 blades","choppa-deffkoptas":"Choppas","rokkit-launcha-deffkoptas":"Rokkit launcha"},"loadout":{"rows":[{"name":"Deffkopta","label":"Deffkopta","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["choppa-deffkoptas",1],["kustom-mega-blasta-deffkoptas",1],["slugga",1],["spinnin-blades",1]],[["choppa-deffkoptas",1],["rokkit-launcha-deffkoptas",1],["slugga",1],["spinnin-blades",1]]]}],"alternate":[],"template":[["choppa-deffkoptas",1],["rokkit-launcha-deffkoptas",1],["slugga",1],["spinnin-blades",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Deffkopta","points":[[3,1,null],[6,2,null]],"choices":[[["kustom-mega-blasta-deffkoptas",1]]]}],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[4],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":5,"splits":[{"rows":[5],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[6],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"flash-gitz","name":"Flash Gitz","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Flash Gitz","Explosives"],"factionKeywords":["Orks"],"owned":["Infantry","Flash Gitz","Explosives","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,110,1,2],[6,10,220,1,2],[5,null,150,3,null],[6,10,260,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["finderz-keeperz-orks","waaagh-orks"],"profiles":[{"name":"Flash Git","stats":{"M":"6\"","T":"5","SV":"4+","W":"3","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"choppa-flash-gitz","name":"Choppa","type":"melee","profiles":[{"name":"Choppa","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-1","d":"1","abilities":[]}]},{"id":"snazzgun","name":"Snazzgun","type":"ranged","profiles":[{"name":"Cutta","range":"12\"","a":"1","skill":"4+","s":"9","ap":"-3","d":"D3+2","abilities":["Hazardous","Melta 2"]},{"name":"Dakka","range":"24\"","a":"3","skill":"4+","s":"6","ap":"-1","d":"2","abilities":["Lethal Hits (not vs Monster / Vehicle)","Sustained Hits 1"]},{"name":"Kill Shot","range":"36\"","a":"2","skill":"4+","s":"8","ap":"-2","d":"2","abilities":["Hazardous"]}]}],"abilities":[{"id":"finderz-keeperz-orks","name":"Finderz Keeperz","label":"Finderz Keeperz","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Kaptin","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Flash Git","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"choppa-flash-gitz":"Choppa","snazzgun":"Snazzgun"},"loadout":{"rows":[{"name":"Kaptin","label":"Kaptin","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["choppa-flash-gitz",1],["snazzgun",1]]]}],"alternate":[],"template":[["choppa-flash-gitz",1],["snazzgun",1]],"bare":0,"caps":[["choppa-flash-gitz",1],["snazzgun",1]],"individual":false},{"name":"Flash Git","label":"Flash Git","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["choppa-flash-gitz",1],["snazzgun",1]]]}],"alternate":[],"template":[["choppa-flash-gitz",1],["snazzgun",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"gargantuan-squiggoth","name":"Gargantuan Squiggoth","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Titanic","Towering","Transport","Gargantuan Squiggoth","Frame"],"factionKeywords":["Orks"],"owned":["Monster","Titanic","Towering","Transport","Gargantuan Squiggoth","Frame","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,500,1,1],[1,null,600,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["firing-deck","walking-bastion-orks","deadly-demise","damaged","waaagh-orks","super-heavy-walker"],"profiles":[{"name":"Gargantuan Squiggoth","stats":{"M":"10\"","T":"13","SV":"3+","W":"30","LD":"7+","OC":"12","INV":"-"},"notes":""}],"base":"Hull","weapons":[{"id":"huge-tusks","name":"Huge tusks","type":"melee","profiles":[{"name":"Huge Tusks","range":"Melee","a":"6","skill":"3+","s":"14","ap":"-3","d":"12","abilities":["Cleave 2"]}]},{"id":"kannon-gargantuan-squiggoth","name":"Kannon","type":"ranged","profiles":[{"name":"Frag","range":"36\"","a":"6","skill":"5+","s":"5","ap":"0","d":"1","abilities":["Blast 1","Rapid Fire 6"]},{"name":"Shell","range":"36\"","a":"2","skill":"5+","s":"10","ap":"-2","d":"D6+1","abilities":["Rapid Fire 2"]}]},{"id":"supa-kannon","name":"Supa-kannon","type":"ranged","profiles":[{"name":"Supa-kannon","range":"60\"","a":"8","skill":"5+","s":"12","ap":"-2","d":"3","abilities":["Blast 1"]}]}],"abilities":[{"id":"firing-deck","name":"Firing Deck","label":"Firing Deck 11","kind":"core","wargear":null,"phases":["movement","shooting"],"text":""},{"id":"walking-bastion-orks","name":"Walking Bastion","label":"Walking Bastion","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 2D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-10 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"core","wargear":null,"phases":["movement"],"text":""}],"transport":{"capacity":20,"excluded":[]},"rows":[{"name":"Gargantuan Squiggoth","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"huge-tusks":"Huge tusks","kannon-gargantuan-squiggoth":"Kannon","supa-kannon":"Supa-kannon"},"loadout":{"rows":[{"name":"Gargantuan Squiggoth","label":"Gargantuan Squiggoth","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["huge-tusks",1]]]},{"picks":1,"repeats":false,"choices":[[["kannon-gargantuan-squiggoth",1]],[["supa-kannon",1]]]}],"alternate":[],"template":[["huge-tusks",1],["kannon-gargantuan-squiggoth",1]],"bare":0,"caps":[["huge-tusks",1],["kannon-gargantuan-squiggoth",1],["supa-kannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"ghazghkull-thraka","name":"Ghazghkull Thraka","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Explosives","Warboss","Ghazghkull Thraka"],"factionKeywords":["Orks"],"owned":["Infantry","Character","Epic Hero","Explosives","Warboss","Ghazghkull Thraka","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,290,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["da-grand-warlords-ladz-orks","makari-hoist-dat-banner-orks","prophet-of-da-great-waaagh-orks","supreme-commander-orks","da-boss-orks","waaagh-orks"],"profiles":[{"name":"Ghazghkull Thraka","stats":{"M":"8\"","T":"10","SV":"2+","W":"16","LD":"6+","OC":"4","INV":"4+"},"notes":""}],"base":"80mm","weapons":[{"id":"morks-roar","name":"Mork\u2019s Roar","type":"ranged","profiles":[{"name":"Aimed","range":"36\"","a":"12","skill":"5+","s":"6","ap":"-1","d":"1","abilities":["Rapid Fire 4","Lethal Hits (not vs Monster / Vehicle)"]},{"name":"Point Blank","range":"9\"","a":"2D6+2","skill":"N/A","s":"6","ap":"-1","d":"1","abilities":["Close-quarters","Torrent"]}]},{"id":"gorks-klaw","name":"Gork\u2019s Klaw","type":"melee","profiles":[{"name":"Gork\u2019s Klaw","range":"Melee","a":"7","skill":"2+","s":"14","ap":"-3","d":"4","abilities":["Cleave 2","Devastating Wounds"]}]},{"id":"adamantine-eadbutt","name":"Adamantine \u2019Eadbutt","type":"melee","profiles":[{"name":"Adamantine \u2019Eadbutt","range":"Melee","a":"1","skill":"2+","s":"14","ap":"-2","d":"D3+3","abilities":["Devastating Wounds","Extra Attacks","Precision"]}]}],"abilities":[{"id":"da-grand-warlords-ladz-orks","name":"Da Grand Warlord's Ladz","label":"Da Grand Warlord's Ladz","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"makari-hoist-dat-banner-orks","name":"Makari, Hoist Dat Banner","label":"Makari, Hoist Dat Banner","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"prophet-of-da-great-waaagh-orks","name":"Prophet of Da Great Waaagh!","label":"Prophet of Da Great Waaagh!","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"supreme-commander-orks","name":"Supreme Commander","label":"Supreme Commander","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"da-boss-orks","name":"Da Boss","label":"Da Boss","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Ghazghkull Thraka","min":1,"max":1,"leader":false,"supreme":true,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"morks-roar":"Mork\u2019s Roar","gorks-klaw":"Gork\u2019s Klaw","adamantine-eadbutt":"Adamantine \u2019Eadbutt"},"loadout":{"rows":[{"name":"Ghazghkull Thraka","label":"Ghazghkull Thraka","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["adamantine-eadbutt",1],["gorks-klaw",1],["morks-roar",1]]]}],"alternate":[],"template":[["adamantine-eadbutt",1],["gorks-klaw",1],["morks-roar",1]],"bare":0,"caps":[["adamantine-eadbutt",1],["gorks-klaw",1],["morks-roar",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["boyz","breaka-boyz","meganobz","nobz"],"groups":[]}},{"id":"gorkanaut","name":"Gorkanaut","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Titanic","Towering","Walker","Transport","Gorkanaut"],"factionKeywords":["Orks"],"owned":["Vehicle","Titanic","Towering","Walker","Transport","Gorkanaut","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,325,1,2],[1,null,355,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["big-an-stompy-orks","gut-hatch-orks","damaged","deadly-demise","super-heavy-walker","waaagh-orks"],"profiles":[{"name":"Gorkanaut","stats":{"M":"9\"","T":"12","SV":"2+","W":"20","LD":"7+","OC":"8","INV":"6+"},"notes":""}],"base":"170 x 109mm","weapons":[{"id":"deffstorm-mega-shoota","name":"Deffstorm mega-shoota","type":"ranged","profiles":[{"name":"Aimed","range":"36\"","a":"20","skill":"5+","s":"6","ap":"-1","d":"1","abilities":["Lethal Hits (not vs Monster / Vehicle)"]},{"name":"Point Blank","range":"12\"","a":"3D6","skill":"N/A","s":"6","ap":"-1","d":"1","abilities":["Torrent"]}]},{"id":"klaw-of-gork","name":"Klaw of Gork","type":"melee","profiles":[{"name":"Klaw of Gork","range":"Melee","a":"6","skill":"3+","s":"18","ap":"-3","d":"6","abilities":["Cleave 3"]}]},{"id":"rokkit-launcha-gorkanaut","name":"Rokkit launcha","type":"ranged","profiles":[{"name":"Blasta","range":"24\"","a":"2","skill":"5+","s":"5","ap":"0","d":"1","abilities":["Blast 2"]},{"name":"Busta","range":"24\"","a":"2","skill":"5+","s":"10","ap":"-2","d":"3","abilities":[]}]},{"id":"skorcha","name":"Skorcha","type":"ranged","profiles":[{"name":"Skorcha","range":"12\"","a":"3","skill":"N/A","s":"5","ap":"0","d":"1","abilities":["Torrent","Blast 1"]}]},{"id":"dual-big-shoota","name":"Dual Big Shoota","type":"ranged","profiles":[{"name":"Dual Big Shoota","range":"36\"","a":"6","skill":"5+","s":"5","ap":"0","d":"1","abilities":["Lethal Hits (not vs Monster / Vehicle)","Rapid Fire 4"]}]}],"abilities":[{"id":"big-an-stompy-orks","name":"Big an\u2019 Stompy","label":"Big an\u2019 Stompy","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"gut-hatch-orks","name":"Gut Hatch","label":"Gut Hatch","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-7 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"super-heavy-walker","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":{"capacity":12,"excluded":["Jump Pack"]},"rows":[{"name":"Gorkanaut","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"deffstorm-mega-shoota":"Deffstorm mega-shoota","klaw-of-gork":"Klaw of Gork","rokkit-launcha-gorkanaut":"Rokkit launcha","skorcha":"Skorcha","dual-big-shoota":"Dual Big Shoota"},"loadout":{"rows":[{"name":"Gorkanaut","label":"Gorkanaut","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["deffstorm-mega-shoota",1],["dual-big-shoota",2],["klaw-of-gork",1],["rokkit-launcha-gorkanaut",2],["skorcha",1]]]}],"alternate":[],"template":[["deffstorm-mega-shoota",1],["dual-big-shoota",2],["klaw-of-gork",1],["rokkit-launcha-gorkanaut",2],["skorcha",1]],"bare":0,"caps":[["deffstorm-mega-shoota",1],["klaw-of-gork",1],["skorcha",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"gretchin","name":"Gretchin","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Grots","Gretchin"],"factionKeywords":["Orks"],"owned":["Infantry","Grots","Gretchin","Orks"],"detachmentKeywords":[["Battleline","runt-swarm"]],"choiceKeywords":[],"characterBase":false,"points":[[10,null,45,null,null],[20,null,80,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["downtrodden-orks","thievin-scavengers-orks","waaagh-orks"],"profiles":[{"name":"Gretchin","stats":{"M":"6\"","T":"2","SV":"6+","W":"1","LD":"8+","OC":"1","INV":"-"},"notes":""},{"name":"Runtherd","stats":{"M":"6\"","T":"5","SV":"5+","W":"2","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"25mm","weapons":[{"id":"grot-blasta","name":"Grot Blasta","type":"ranged","profiles":[{"name":"Grot Blasta","range":"12\"","a":"1","skill":"4+","s":"3","ap":"0","d":"1","abilities":["Close-quarters"]}]},{"id":"scavenged-shivs","name":"Scavenged Shivs","type":"melee","profiles":[{"name":"Scavenged Shivs","range":"Melee","a":"1","skill":"5+","s":"2","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"downtrodden-orks","name":"Downtrodden","label":"Downtrodden","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"thievin-scavengers-orks","name":"Thievin\u2019 Scavengers","label":"Thievin\u2019 Scavengers","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Gretchin","min":10,"max":20,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"grot-blasta":"Grot Blasta","scavenged-shivs":"Scavenged Shivs"},"loadout":{"rows":[{"name":"Gretchin","label":"Gretchin","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["grot-blasta",1],["scavenged-shivs",1]]]}],"alternate":[],"template":[["grot-blasta",1],["scavenged-shivs",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":10,"splits":[{"rows":[10],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":20,"splits":[{"rows":[20],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"gunwagon","name":"Gunwagon","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Transport","Vehicle","Wagon","Frame","Gunwagon"],"factionKeywords":["Orks"],"owned":["Transport","Vehicle","Wagon","Frame","Gunwagon","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,150,1,2],[1,null,160,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[["zzap-gun",10]],"abilityIds":["damaged","deadly-demise","mobile-arsenal-orks","waaagh-orks"],"profiles":[{"name":"Gunwagon","stats":{"M":"10\"","T":"12","SV":"3+","W":"16","LD":"7+","OC":"5","INV":"-"},"notes":""}],"base":"","weapons":[{"id":"kannon","name":"Kannon","type":"ranged","profiles":[{"name":"Frag","range":"36\"","a":"4","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Rapid Fire 4","Blast 3"]},{"name":"Shell","range":"36\"","a":"2","skill":"4+","s":"10","ap":"-2","d":"D6+1","abilities":["Rapid Fire 2"]}]},{"id":"killkannon","name":"Killkannon","type":"ranged","profiles":[{"name":"Killkannon","range":"24\"","a":"4","skill":"4+","s":"6","ap":"-3","d":"2","abilities":["Rapid Fire 4","Anti-Infantry 3+","Blast 1"]}]},{"id":"zzap-gun","name":"Zzap gun","type":"ranged","profiles":[{"name":"Zzap Gun","range":"36\"","a":"2","skill":"4+","s":"8","ap":"-2","d":"4","abilities":["Anti-Monster 4+","Anti-Vehicle 4+","Sustained Hits 2","Rapid Fire 2","Devastating Wounds (vs Monster / Vehicle)"]}]},{"id":"big-shoota","name":"Big shoota","type":"ranged","profiles":[{"name":"Big shoota","range":"36\"","a":"3","skill":"5+","s":"5","ap":"0","d":"1","abilities":["Lethal Hits (not vs Monster / Vehicle)","Rapid Fire 2"]}]},{"id":"grabbin-klaw","name":"Grabbin\u2019 Klaw","type":"melee","profiles":[{"name":"Grabbin\u2019 Klaw","range":"Melee","a":"2","skill":"3+","s":"10","ap":"-2","d":"2","abilities":["Extra Attacks"]}]},{"id":"lobba","name":"Lobba","type":"ranged","profiles":[{"name":"Lobba","range":"48\"","a":"3","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Indirect Fire","Blast 3"]}]},{"id":"wreckin-ball","name":"Wreckin\u2019 Ball","type":"melee","profiles":[{"name":"Wreckin\u2019 Ball","range":"Melee","a":"1","skill":"3+","s":"10","ap":"0","d":"D6","abilities":["Extra Attacks","Cleave 2"]}]},{"id":"crushin-bulk-gunwagon","name":"Crushin\u2019 Bulk","type":"melee","profiles":[{"name":"Crushin\u2019 Bulk","range":"Melee","a":"6","skill":"3+","s":"8","ap":"-2","d":"2","abilities":["Cleave 2"]}]}],"abilities":[{"id":"damaged","name":"Damaged","label":"Damaged: 1-6 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"mobile-arsenal-orks","name":"Mobile Arsenal","label":"Mobile Arsenal","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Gunwagon","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"kannon":"Kannon","killkannon":"Killkannon","zzap-gun":"Zzap gun","big-shoota":"Big shoota","grabbin-klaw":"Grabbin\u2019 Klaw","lobba":"Lobba","wreckin-ball":"Wreckin\u2019 Ball","crushin-bulk-gunwagon":"Crushin\u2019 Bulk"},"loadout":{"rows":[{"name":"Gunwagon","label":"Gunwagon","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["grabbin-klaw",1]]]},{"picks":1,"repeats":false,"choices":[[],[["lobba",1]]]},{"picks":1,"repeats":false,"choices":[[],[["wreckin-ball",1]]]},{"picks":1,"repeats":false,"choices":[[["crushin-bulk-gunwagon",1]]]},{"picks":1,"repeats":false,"choices":[[["kannon",1]],[["killkannon",1]],[["zzap-gun",1]]]},{"picks":4,"repeats":true,"choices":[[],[["big-shoota",1]]]}],"alternate":[],"template":[["crushin-bulk-gunwagon",1],["kannon",1]],"bare":0,"caps":[["crushin-bulk-gunwagon",1],["grabbin-klaw",1],["kannon",1],["killkannon",1],["lobba",1],["wreckin-ball",1],["zzap-gun",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0],[0],[0],[0,0,0,0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"hunta-rig","name":"Hunta Rig","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Transport","Beast Snagga","Hunta Rig","Wagon"],"factionKeywords":["Orks"],"owned":["Monster","Transport","Beast Snagga","Hunta Rig","Wagon","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,165,1,2],[1,null,185,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["fully-loaded-butchery-orks","tramplasquig-charge-orks","damaged","deadly-demise","feel-no-pain","firing-deck","waaagh-orks"],"profiles":[{"name":"Hunta Rig","stats":{"M":"10\"","T":"10","SV":"3+","W":"16","LD":"7+","OC":"5","INV":"-"},"notes":""}],"base":"170 x 109mm","weapons":[{"id":"butcha-boyz-hunta-rig","name":"Butcha Boyz","type":"melee","profiles":[{"name":"Butcha Boyz","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Anti-Monster 4+","Anti-Vehicle 4+"]}]},{"id":"eavy-lobba","name":"Eavy Lobba","type":"ranged","profiles":[{"name":"\u2019Eavy Lobba","range":"48\"","a":"3","skill":"5+","s":"6","ap":"0","d":"2","abilities":["Blast 2","Indirect Fire"]}]},{"id":"savage-horns-and-hooves","name":"Savage Horns and Hooves","type":"melee","profiles":[{"name":"Savage Horns and Hooves","range":"Melee","a":"4","skill":"4+","s":"8","ap":"-1","d":"3","abilities":["Extra Attacks","Lance"]}]},{"id":"saw-blades-hunta-rig","name":"Saw Blades","type":"melee","profiles":[{"name":"Saw Blades","range":"Melee","a":"6","skill":"3+","s":"10","ap":"-2","d":"2","abilities":["Cleave 1","Extra Attacks"]}]},{"id":"stikka-kannon","name":"Stikka Kannon","type":"ranged","profiles":[{"name":"Stikka Kannon","range":"12\"","a":"1","skill":"5+","s":"12","ap":"-2","d":"3","abilities":["Anti-Monster 2+","Anti-Vehicle 2+"]}]}],"abilities":[{"id":"fully-loaded-butchery-orks","name":"Fully Loaded Butchery","label":"Fully Loaded Butchery","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"tramplasquig-charge-orks","name":"Tramplasquig Charge","label":"Tramplasquig Charge","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-6 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 5+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"firing-deck","name":"Firing Deck","label":"Firing Deck 11","kind":"core","wargear":null,"phases":["movement","shooting"],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":{"capacity":21,"excluded":[]},"rows":[{"name":"Hunta Rig","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"butcha-boyz-hunta-rig":"Butcha Boyz","eavy-lobba":"Eavy Lobba","savage-horns-and-hooves":"Savage Horns and Hooves","saw-blades-hunta-rig":"Saw Blades","stikka-kannon":"Stikka Kannon"},"loadout":{"rows":[{"name":"Hunta Rig","label":"Hunta Rig","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["butcha-boyz-hunta-rig",1],["eavy-lobba",1],["savage-horns-and-hooves",1],["saw-blades-hunta-rig",1],["stikka-kannon",1]]]}],"alternate":[],"template":[["butcha-boyz-hunta-rig",1],["eavy-lobba",1],["savage-horns-and-hooves",1],["saw-blades-hunta-rig",1],["stikka-kannon",1]],"bare":0,"caps":[["butcha-boyz-hunta-rig",1],["eavy-lobba",1],["savage-horns-and-hooves",1],["saw-blades-hunta-rig",1],["stikka-kannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"kill-rig","name":"Kill Rig","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Transport","Psyker","Beast Snagga","Kill Rig","Wagon"],"factionKeywords":["Orks"],"owned":["Monster","Transport","Psyker","Beast Snagga","Kill Rig","Wagon","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,175,1,2],[1,null,195,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["beastscent-orks","warpath-orks","wurrboy-orks","damaged","deadly-demise","feel-no-pain","unstable-energies-orks","waaagh-orks"],"profiles":[{"name":"Kill Rig","stats":{"M":"10\"","T":"10","SV":"3+","W":"16","LD":"7+","OC":"5","INV":"-"},"notes":""}],"base":"170 x 109mm","weapons":[{"id":"butcha-boyz","name":"Butcha Boyz","type":"melee","profiles":[{"name":"Butcha Boyz","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Extra Attacks","Anti-Monster 4+","Anti-Vehicle 4+"]}]},{"id":"eavy-lobba","name":"Eavy Lobba","type":"ranged","profiles":[{"name":"\u2019Eavy Lobba","range":"48\"","a":"3","skill":"5+","s":"6","ap":"0","d":"2","abilities":["Blast 2","Indirect Fire"]}]},{"id":"savage-horns-and-hooves","name":"Savage Horns and Hooves","type":"melee","profiles":[{"name":"Savage Horns and Hooves","range":"Melee","a":"4","skill":"4+","s":"8","ap":"-1","d":"3","abilities":["Extra Attacks","Lance"]}]},{"id":"saw-blades-kill-rig","name":"Saw Blades","type":"melee","profiles":[{"name":"Saw Blades","range":"Melee","a":"6","skill":"3+","s":"10","ap":"-2","d":"2","abilities":["Cleave 1","Extra Attacks"]}]},{"id":"stikka-kannon","name":"Stikka Kannon","type":"ranged","profiles":[{"name":"Stikka Kannon","range":"12\"","a":"1","skill":"5+","s":"12","ap":"-2","d":"3","abilities":["Anti-Monster 2+","Anti-Vehicle 2+"]}]},{"id":"wurrtower","name":"Wurrtower","type":"ranged","profiles":[{"name":"Wurrtower","range":"24\"","a":"1","skill":"N/A","s":"12","ap":"-3","d":"6","abilities":["Torrent","Psychic","Hazardous"]}]}],"abilities":[{"id":"beastscent-orks","name":"Beastscent","label":"Beastscent","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"warpath-orks","name":"Warpath","label":"Warpath","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"wurrboy-orks","name":"Wurrboy (psyker level 1)","label":"Wurrboy (psyker level 1)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-6 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 5+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"unstable-energies-orks","name":"Unstable energies","label":"Unstable energies","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":{"capacity":11,"excluded":[]},"rows":[{"name":"Kill Rig","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"butcha-boyz":"Butcha Boyz","eavy-lobba":"Eavy Lobba","savage-horns-and-hooves":"Savage Horns and Hooves","saw-blades-kill-rig":"Saw Blades","stikka-kannon":"Stikka Kannon","wurrtower":"Wurrtower"},"loadout":{"rows":[{"name":"Kill Rig","label":"Kill Rig","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["butcha-boyz",1],["eavy-lobba",1],["savage-horns-and-hooves",1],["saw-blades-kill-rig",1],["stikka-kannon",1],["wurrtower",1]]]}],"alternate":[],"template":[["butcha-boyz",1],["eavy-lobba",1],["savage-horns-and-hooves",1],["saw-blades-kill-rig",1],["stikka-kannon",1],["wurrtower",1]],"bare":0,"caps":[["butcha-boyz",1],["eavy-lobba",1],["savage-horns-and-hooves",1],["saw-blades-kill-rig",1],["stikka-kannon",1],["wurrtower",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"killa-kans","name":"Killa Kans","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Grots","Killa Kans"],"factionKeywords":["Orks"],"owned":["Vehicle","Walker","Grots","Killa Kans","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,130,1,2],[4,6,275,1,2],[3,null,170,3,null],[4,6,315,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["spiteful-power-trip-orks","deadly-demise","waaagh-orks"],"profiles":[{"name":"Killa Kans","stats":{"M":"8\"","T":"7","SV":"3+","W":"5","LD":"8+","OC":"2","INV":"6+"},"notes":""}],"base":"60mm","weapons":[{"id":"kan-klaw","name":"Kan klaw","type":"melee","profiles":[{"name":"Kan klaw","range":"Melee","a":"3","skill":"4+","s":"8","ap":"-2","d":"3","abilities":[]}]},{"id":"kan-blasta","name":"Kan Blasta","type":"ranged","profiles":[{"name":"Dakka","range":"24\"","a":"4","skill":"4+","s":"6","ap":"-1","d":"1","abilities":["Blast 1","Ignores Cover","Sustained Hits 1"]},{"name":"Kill Shot","range":"24\"","a":"2","skill":"4+","s":"10","ap":"-2","d":"3","abilities":[]},{"name":"Point Blank","range":"12\"","a":"3","skill":"N/A","s":"5","ap":"-1","d":"1","abilities":["Torrent","Blast 2"]}]}],"abilities":[{"id":"spiteful-power-trip-orks","name":"Spiteful Power Trip","label":"Spiteful Power Trip","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 1","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Killa Kan","min":3,"max":6,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"kan-klaw":"Kan klaw","kan-blasta":"Kan Blasta"},"loadout":{"rows":[{"name":"Killa Kan","label":"Killa Kan","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["kan-blasta",1],["kan-klaw",1]]]}],"alternate":[],"template":[["kan-blasta",1],["kan-klaw",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":5,"splits":[{"rows":[5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"kommandos","name":"Kommandos","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Smoke","Kommandos","Explosives"],"factionKeywords":["Orks"],"owned":["Infantry","Smoke","Kommandos","Explosives","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[10,null,125,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["bomb-squig-orks","found-em-orks","nowhere-to-hide-orks","taktikal-know-wotz-orks","infiltrators","stealth","waaagh-orks"],"profiles":[{"name":"Kommando","stats":{"M":"6\"","T":"5","SV":"5+","W":"1","LD":"7+","OC":"1","INV":"-"},"notes":""},{"name":"Nob","stats":{"M":"6\"","T":"5","SV":"5+","W":"3","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"big-choppa-kommandos","name":"Big Choppa","type":"melee","profiles":[{"name":"Big Choppa","range":"Melee","a":"4","skill":"3+","s":"7","ap":"-1","d":"2","abilities":["Cleave 2"]}]},{"id":"breacha-ram","name":"Breacha Ram","type":"melee","profiles":[{"name":"Breacha Ram","range":"Melee","a":"2","skill":"4+","s":"8","ap":"-2","d":"2","abilities":[]}]},{"id":"burna-kommandos","name":"Burna","type":"ranged","profiles":[{"name":"Burna","range":"12\"","a":"3","skill":"N/A","s":"4","ap":"0","d":"1","abilities":["Torrent","Blast 1"]}]},{"id":"choppa-kommandos","name":"Choppas","type":"melee","profiles":[{"name":"Choppa","range":"Melee","a":"3","skill":"3+","s":"5","ap":"-1","d":"1","abilities":[]}]},{"id":"kustom-shoota-kommandos","name":"Kustom Shoota","type":"ranged","profiles":[{"name":"Kustom Shoota","range":"18\"","a":"4","skill":"5+","s":"4","ap":"0","d":"1","abilities":["Lethal Hits (not vs Monster / Vehicle)","Rapid Fire 2"]}]},{"id":"power-klaw","name":"Power Klaw","type":"melee","profiles":[{"name":"Power Klaw","range":"Melee","a":"3","skill":"3+","s":"10","ap":"-2","d":"2","abilities":[]}]},{"id":"rokkit-launcha-kommandos","name":"Rokkit Launcha","type":"ranged","profiles":[{"name":"Blasta","range":"24\"","a":"2","skill":"5+","s":"4","ap":"0","d":"1","abilities":["Blast 2"]},{"name":"Busta","range":"24\"","a":"2","skill":"5+","s":"10","ap":"-2","d":"3","abilities":[]}]},{"id":"slugga","name":"Slugga","type":"ranged","profiles":[{"name":"Slugga","range":"12\"","a":"1","skill":"5+","s":"4","ap":"0","d":"1","abilities":["Close-quarters","Lethal Hits (not vs Monster / Vehicle)"]}]}],"abilities":[{"id":"bomb-squig-orks","name":"Bomb Squig","label":"Bomb Squig","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"found-em-orks","name":"Found \u2019Em!","label":"Found \u2019Em!","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"nowhere-to-hide-orks","name":"Nowhere to Hide","label":"Nowhere to Hide","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"taktikal-know-wotz-orks","name":"Taktikal Know-wotz","label":"Taktikal Know-wotz","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"infiltrators","name":"Infiltrators","label":"Infiltrators","kind":"core","wargear":null,"phases":[],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Kommando","min":9,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Nob","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"big-choppa-kommandos":"Big Choppa","breacha-ram":"Breacha Ram","burna-kommandos":"Burna","choppa-kommandos":"Choppas","kustom-shoota-kommandos":"Kustom Shoota","power-klaw":"Power Klaw","rokkit-launcha-kommandos":"Rokkit Launcha","slugga":"Slugga"},"loadout":{"rows":[{"name":"Kommando","label":"Kommando","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["burna-kommandos",1]],[["kustom-shoota-kommandos",1]],[["rokkit-launcha-kommandos",1]]]},{"picks":1,"repeats":false,"choices":[[["breacha-ram",1],["slugga",1]],[["choppa-kommandos",1],["slugga",1]]]}],"alternate":[],"template":[["choppa-kommandos",1],["slugga",1]],"bare":0,"caps":[["breacha-ram",1],["burna-kommandos",1],["rokkit-launcha-kommandos",1]],"individual":false},{"name":"Nob","label":"Nob","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["big-choppa-kommandos",1],["slugga",1]],[["choppa-kommandos",1],["slugga",1]],[["power-klaw",1],["slugga",1]]]}],"alternate":[],"template":[["choppa-kommandos",1],["slugga",1]],"bare":0,"caps":[["big-choppa-kommandos",1],["choppa-kommandos",1],["power-klaw",1],["slugga",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Kommando","points":[[0,2,null]],"choices":[[["kustom-shoota-kommandos",1]]]}],"uniform":[]},"sizes":[{"models":10,"splits":[{"rows":[9,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"meganobz","name":"Meganobz","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Mega Armour","Meganobz","Explosives"],"factionKeywords":["Orks"],"owned":["Infantry","Mega Armour","Meganobz","Explosives","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[2,null,70,1,2],[3,null,105,1,2],[4,5,175,1,2],[6,null,210,1,2],[2,null,110,3,null],[3,null,145,3,null],[4,5,215,3,null],[6,null,250,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[["killsaw-meganobz",5],["twin-killsaw",5]],"abilityIds":["arrogant-invulnerability-orks","krumpin-time-orks","waaagh-orks"],"profiles":[{"name":"Meganobz","stats":{"M":"5\"","T":"6","SV":"2+","W":"3","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"killsaw-meganobz","name":"Killsaw","type":"melee","profiles":[{"name":"Killsaw","range":"Melee","a":"3","skill":"4+","s":"10","ap":"-2","d":"3","abilities":[]}]},{"id":"kombi-weapon","name":"Kombi-weapon","type":"ranged","profiles":[{"name":"Shoota","range":"18\"","a":"2","skill":"5+","s":"4","ap":"0","d":"1","abilities":["Lethal Hits (not vs Monster / Vehicle)","Rapid Fire 1"]},{"name":"Kill Shot","range":"24\"","a":"1","skill":"5+","s":"10","ap":"-2","d":"3","abilities":[]},{"name":"Point Blank","range":"12\"","a":"3","skill":"N/A","s":"5","ap":"0","d":"1","abilities":["Blast 1","Torrent"]}]},{"id":"kustom-shoota-meganobz","name":"Kustom Shoota","type":"ranged","profiles":[{"name":"Aimed","range":"18\"","a":"4","skill":"5+","s":"4","ap":"0","d":"1","abilities":["Lethal Hits (not vs Monster / Vehicle)","Rapid Fire 2"]},{"name":"Point Blank","range":"6\"","a":"D3+3","skill":"N/A","s":"4","ap":"0","d":"1","abilities":["Close-quarters","Torrent"]}]},{"id":"power-klaw-meganobz","name":"Power Klaw","type":"melee","profiles":[{"name":"Power Klaw","range":"Melee","a":"3","skill":"3+","s":"10","ap":"-2","d":"2","abilities":[]}]},{"id":"twin-killsaw","name":"Twin Killsaws","type":"melee","profiles":[{"name":"Twin Killsaws","range":"Melee","a":"3","skill":"4+","s":"10","ap":"-2","d":"3","abilities":["Twin-linked"]}]}],"abilities":[{"id":"arrogant-invulnerability-orks","name":"Arrogant Invulnerability","label":"Arrogant Invulnerability","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"krumpin-time-orks","name":"Krumpin\u2019 Time","label":"Krumpin\u2019 Time","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Meganob","min":2,"max":6,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"killsaw-meganobz":"Killsaw","kombi-weapon":"Kombi-weapon","kustom-shoota-meganobz":"Kustom Shoota","power-klaw-meganobz":"Power Klaw","twin-killsaw":"Twin Killsaws"},"loadout":{"rows":[{"name":"Meganob","label":"Meganob","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["killsaw-meganobz",1],["kombi-weapon",1]],[["killsaw-meganobz",1],["kustom-shoota-meganobz",1]],[["kombi-weapon",1],["power-klaw-meganobz",1]],[["kustom-shoota-meganobz",1],["power-klaw-meganobz",1]],[["twin-killsaw",1]]]}],"alternate":[],"template":[["kustom-shoota-meganobz",1],["power-klaw-meganobz",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]}]],"unit":[]}}]},{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[4],"loadout":{"rows":[[{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]}]],"unit":[]}}]},{"models":5,"splits":[{"rows":[5],"loadout":{"rows":[[{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[6],"loadout":{"rows":[[{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]},{"mode":"regular","picks":[[3]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"mek","name":"Mek","role":"character","attachmentRole":"support","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Mek","Explosives"],"factionKeywords":["Orks"],"owned":["Infantry","Character","Mek","Explosives","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,55,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["kustom-dakka-orks","clever-know-wotz-orks","support","waaagh-orks"],"profiles":[{"name":"Mek","stats":{"M":"6\"","T":"5","SV":"5+","W":"4","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"kustom-mega-slugga","name":"Kustom Mega-Slugga","type":"ranged","profiles":[{"name":"Kustom Mega-slugga","range":"12\"","a":"3","skill":"4+","s":"8","ap":"-2","d":"3","abilities":["Close-quarters","Hazardous"]}]},{"id":"meks-toolz","name":"Mek\u2019s Toolz","type":"melee","profiles":[{"name":"Mek\u2019s Toolz","range":"Melee","a":"3","skill":"3+","s":"5","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"kustom-dakka-orks","name":"Kustom Dakka","label":"Kustom Dakka","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"clever-know-wotz-orks","name":"Clever Know-wotz","label":"Clever Know-wotz","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"support","name":"Support","label":"Support","kind":"core","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Mek","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"kustom-mega-slugga":"Kustom Mega-Slugga","meks-toolz":"Mek\u2019s Toolz"},"loadout":{"rows":[{"name":"Mek","label":"Mek","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["kustom-mega-slugga",1],["meks-toolz",1]]]}],"alternate":[],"template":[["kustom-mega-slugga",1],["meks-toolz",1]],"bare":0,"caps":[["kustom-mega-slugga",1],["meks-toolz",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["boyz","flash-gitz","mek-gunz","nobz","tankbustas"],"groups":[]}},{"id":"mek-gunz","name":"Mek Gunz","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Grots","Mek Gunz","Frame"],"factionKeywords":["Orks"],"owned":["Vehicle","Grots","Mek Gunz","Frame","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,55,1,2],[2,null,110,1,2],[3,null,165,1,2],[1,null,65,3,null],[2,null,120,3,null],[3,null,175,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["madcap-artillery-orks","waaagh-orks"],"profiles":[{"name":"Mek Gunz","stats":{"M":"5\"","T":"6","SV":"4+","W":"6","LD":"8+","OC":"2","INV":"6+"},"notes":""}],"base":"Hull","weapons":[{"id":"bubblechukka","name":"Bubblechukka","type":"ranged","profiles":[{"name":"Bubblechukka","range":"48\"","a":"8","skill":"4+","s":"3","ap":"-3","d":"1","abilities":["Lethal Hits","Blast 3"]}]},{"id":"kustom-mega-kannon","name":"Kustom Mega-kannon","type":"ranged","profiles":[{"name":"Kustom Mega-kannon","range":"36\"","a":"D3+1","skill":"4+","s":"12","ap":"-2","d":"4","abilities":["Hazardous","Blast 1"]}]},{"id":"smasha-gun-mek-gunz","name":"Smasha Gun","type":"ranged","profiles":[{"name":"Smasha Gun","range":"48\"","a":"4","skill":"4+","s":"7","ap":"-3","d":"3","abilities":["Blast 1"]}]},{"id":"traktor-kannon","name":"Traktor Kannon","type":"ranged","profiles":[{"name":"Traktor Kannon","range":"48\"","a":"2","skill":"4+","s":"6","ap":"-2","d":"D3+3","abilities":["Anti-Fly 2+"]}]},{"id":"scavenged-shivs-mek-gunz","name":"Scavenged Shivs","type":"melee","profiles":[{"name":"Scavenged Shivs","range":"Melee","a":"5","skill":"5+","s":"2","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"madcap-artillery-orks","name":"Madcap Artillery","label":"Madcap Artillery","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Mek Gunz","min":1,"max":3,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"bubblechukka":"Bubblechukka","kustom-mega-kannon":"Kustom Mega-kannon","smasha-gun-mek-gunz":"Smasha Gun","traktor-kannon":"Traktor Kannon","scavenged-shivs-mek-gunz":"Scavenged Shivs"},"loadout":{"rows":[{"name":"Mek Gunz","label":"Mek Gunz","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bubblechukka",1]],[["kustom-mega-kannon",1]],[["smasha-gun-mek-gunz",1]],[["traktor-kannon",1]]]},{"picks":1,"repeats":false,"choices":[[["scavenged-shivs-mek-gunz",1]]]}],"alternate":[],"template":[["scavenged-shivs-mek-gunz",1],["smasha-gun-mek-gunz",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[2],[0]]}]],"unit":[]}}]},{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]}]],"unit":[]}}]},{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"morkanaut","name":"Morkanaut","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Titanic","Towering","Transport","Walker","Morkanaut"],"factionKeywords":["Orks"],"owned":["Vehicle","Titanic","Towering","Transport","Walker","Morkanaut","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,345,1,2],[1,null,375,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["big-an-shooty-orks","gut-hatch-orks","damaged","deadly-demise","super-heavy-walker","waaagh-orks"],"profiles":[{"name":"Morkanaut","stats":{"M":"9\"","T":"12","SV":"2+","W":"20","LD":"7+","OC":"8","INV":"5+"},"notes":""}],"base":"170 x 109mm","weapons":[{"id":"klaw-of-mork","name":"Klaw of Mork","type":"melee","profiles":[{"name":"Klaw of Mork","range":"Melee","a":"5","skill":"3+","s":"18","ap":"-3","d":"6","abilities":["Cleave 2"]}]},{"id":"kustom-mega-blasta","name":"Kustom mega-blasta","type":"ranged","profiles":[{"name":"Kustom Mega-blasta","range":"24\"","a":"3","skill":"4+","s":"9","ap":"-2","d":"3","abilities":["Hazardous"]}]},{"id":"kustom-mega-zappa","name":"Kustom mega-zappa","type":"ranged","profiles":[{"name":"Kustom Mega-zappa","range":"36\"","a":"3","skill":"4+","s":"12","ap":"-2","d":"4","abilities":["Hazardous","Blast 1"]}]},{"id":"rokkit-launcha-morkanaut","name":"Rokkit launcha","type":"ranged","profiles":[{"name":"Blasta","range":"24\"","a":"2","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Blast 2"]},{"name":"Busta","range":"24\"","a":"2","skill":"4+","s":"10","ap":"-2","d":"3","abilities":[]}]},{"id":"dual-big-shoota-morkanaut","name":"Dual Big Shoota","type":"ranged","profiles":[{"name":"Dual Big Shoota","range":"36\"","a":"6","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Rapid Fire 4","Lethal Hits (not vs Monster / Vehicle)"]}]}],"abilities":[{"id":"big-an-shooty-orks","name":"Big an\u2019 Shooty","label":"Big an\u2019 Shooty","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"gut-hatch-orks","name":"Gut Hatch","label":"Gut Hatch","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-7 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"super-heavy-walker","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":{"capacity":12,"excluded":[]},"rows":[{"name":"Morkanaut","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"klaw-of-mork":"Klaw of Mork","kustom-mega-blasta":"Kustom mega-blasta","kustom-mega-zappa":"Kustom mega-zappa","rokkit-launcha-morkanaut":"Rokkit launcha","dual-big-shoota-morkanaut":"Dual Big Shoota"},"loadout":{"rows":[{"name":"Morkanaut","label":"Morkanaut","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["dual-big-shoota-morkanaut",2],["klaw-of-mork",1],["kustom-mega-blasta",1],["kustom-mega-zappa",1],["rokkit-launcha-morkanaut",2]]]}],"alternate":[],"template":[["dual-big-shoota-morkanaut",2],["klaw-of-mork",1],["kustom-mega-blasta",1],["kustom-mega-zappa",1],["rokkit-launcha-morkanaut",2]],"bare":0,"caps":[["klaw-of-mork",1],["kustom-mega-blasta",1],["kustom-mega-zappa",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"mozrog-skragbad","name":"Mozrog Skragbad","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Character","Beast Snagga","Epic Hero","Mozrog Skragbad","Monster"],"factionKeywords":["Orks"],"owned":["Character","Beast Snagga","Epic Hero","Mozrog Skragbad","Monster","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,170,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["beast-snagga-following-orks","da-bigger-dey-iz-orks","one-last-kill-orks","feel-no-pain","waaagh-orks"],"profiles":[{"name":"Mozrog Skragbad","stats":{"M":"10\"","T":"9","SV":"3+","W":"10","LD":"6+","OC":"3","INV":"4+"},"notes":""}],"base":"80mm","weapons":[{"id":"big-chompas-jaws","name":"Big Chompa\u2019s jaws","type":"melee","profiles":[{"name":"Big Chompa\u2019s Jaws","range":"Melee","a":"3","skill":"3+","s":"7","ap":"-2","d":"4","abilities":["Anti-Monster 3+","Anti-Vehicle 3+","Extra Attacks"]}]},{"id":"gutrippa","name":"Gutrippa","type":"melee","profiles":[{"name":"Hunter","range":"Melee","a":"6","skill":"2+","s":"12","ap":"-2","d":"D6+1","abilities":["Lethal Hits","Hunter (Monster)","Hunter (Vehicle)","Only vs Monster / Vehicle"]},{"name":"Standard","range":"Melee","a":"6","skill":"2+","s":"9","ap":"-2","d":"2","abilities":["Cleave 1"]}]},{"id":"thump-gun","name":"Thump Gun","type":"ranged","profiles":[{"name":"Thump Gun","range":"18\"","a":"3","skill":"5+","s":"6","ap":"0","d":"2","abilities":["Anti-Monster 4+","Anti-Vehicle 4+"]}]}],"abilities":[{"id":"beast-snagga-following-orks","name":"Beast Snagga Following","label":"Beast Snagga Following","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"da-bigger-dey-iz-orks","name":"Da Bigger Dey Iz...","label":"Da Bigger Dey Iz...","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"one-last-kill-orks","name":"One Last Kill","label":"One Last Kill","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 5+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Mozrog Skragbad","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"big-chompas-jaws":"Big Chompa\u2019s jaws","gutrippa":"Gutrippa","thump-gun":"Thump Gun"},"loadout":{"rows":[{"name":"Mozrog Skragbad","label":"Mozrog Skragbad","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["big-chompas-jaws",1],["gutrippa",1],["thump-gun",1]]]}],"alternate":[],"template":[["big-chompas-jaws",1],["gutrippa",1],["thump-gun",1]],"bare":0,"caps":[["big-chompas-jaws",1],["gutrippa",1],["thump-gun",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["squighog-boyz"],"groups":[]}},{"id":"nazdreg","name":"Nazdreg","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Mega Armour","Warboss","Nazdreg"],"factionKeywords":["Orks"],"owned":["Infantry","Character","Epic Hero","Mega Armour","Warboss","Nazdreg","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,165,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["intimidating-motivation-orks","nazdregs-know-wotz-orks","supreme-kunnin-orks","waaagh-orks","leader","deep-strike","da-boss-orks"],"profiles":[{"name":"Nazdreg","stats":{"M":"5\"","T":"7","SV":"2+","W":"8","LD":"6+","OC":"1","INV":"5+"},"notes":""}],"base":"60mm","weapons":[{"id":"kustom-blasta-x","name":"Kustom Blasta X","type":"melee","profiles":[{"name":"Kustom Blasta X","range":"Melee","a":"6","skill":"2+","s":"5","ap":"-1","d":"1","abilities":["Extra Attacks","Cleave 1"]},{"name":"Gatler","range":"24\"","a":"6","skill":"4+","s":"9","ap":"-2","d":"3","abilities":["Hazardous"]},{"name":"Shoota","range":"18\"","a":"4","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Rapid Fire 2","Lethal Hits (not vs Monster / Vehicle)"]},{"name":"Skorcha","range":"12\"","a":"3","skill":"N/A","s":"5","ap":"-1","d":"1","abilities":["Torrent","Blast 1"]}]},{"id":"moonchewa","name":"Moonchewa","type":"melee","profiles":[{"name":"Moonchewa","range":"Melee","a":"5","skill":"2+","s":"12","ap":"-2","d":"3","abilities":["Cleave 1","Twin-linked"]}]}],"abilities":[{"id":"intimidating-motivation-orks","name":"Intimidating Motivation","label":"Intimidating Motivation","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"nazdregs-know-wotz-orks","name":"Nazdreg's Know-wotz","label":"Nazdreg's Know-wotz","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"supreme-kunnin-orks","name":"Supreme Kunnin'","label":"Supreme Kunnin'","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"da-boss-orks","name":"Da Boss","label":"Da Boss","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Nazdreg","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"kustom-blasta-x":"Kustom Blasta X","moonchewa":"Moonchewa"},"loadout":{"rows":[{"name":"Nazdreg","label":"Nazdreg","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["kustom-blasta-x",1],["moonchewa",1]]]}],"alternate":[],"template":[["kustom-blasta-x",1],["moonchewa",1]],"bare":0,"caps":[["kustom-blasta-x",1],["moonchewa",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["meganobz"],"groups":[]}},{"id":"nobz","name":"Nobz","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Explosives","Nobz"],"factionKeywords":["Orks"],"owned":["Infantry","Explosives","Nobz","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,115,1,2],[6,10,230,1,2],[5,null,145,3,null],[6,10,260,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[["paired-krumpas",5]],"abilityIds":["ammo-runts-orks","get-out-da-way-orks","paired-krumpas-orks","waaagh-orks"],"profiles":[{"name":"Nob","stats":{"M":"6\"","T":"5","SV":"4+","W":"3","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"big-skorcha-nobz","name":"Big Skorcha","type":"ranged","profiles":[{"name":"Big Skorcha","range":"18\"","a":"3","skill":"N/A","s":"5","ap":"-1","d":"1","abilities":["Blast 2","Torrent"]}]},{"id":"kustom-shoota-nobz","name":"Kustom Shoota","type":"ranged","profiles":[{"name":"Kustom Shoota","range":"18\"","a":"4","skill":"5+","s":"4","ap":"0","d":"1","abilities":["Lethal Hits (not vs Monster / Vehicle)","Rapid Fire 2"]}]},{"id":"kombi-rokkit-nobz","name":"Kombi-rokkit","type":"ranged","profiles":[{"name":"Busta Rokkit","range":"24\"","a":"1","skill":"5+","s":"10","ap":"-2","d":"3","abilities":[]},{"name":"Shoota","range":"18\"","a":"2","skill":"5+","s":"4","ap":"0","d":"1","abilities":["Rapid Fire 1","Lethal Hits (not vs Monster / Vehicle)"]}]},{"id":"big-choppa-nobz","name":"Big Choppa","type":"melee","profiles":[{"name":"Big Choppa","range":"Melee","a":"4","skill":"3+","s":"7","ap":"-1","d":"2","abilities":["Cleave 2"]}]},{"id":"kustom-choppa-nobz","name":"Kustom Choppa","type":"melee","profiles":[{"name":"Kustom Choppa","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"2","abilities":[]}]},{"id":"kustom-krumpa","name":"Kustom Krumpa","type":"melee","profiles":[{"name":"Kustom Krumpa","range":"Melee","a":"3","skill":"3+","s":"10","ap":"-2","d":"2","abilities":[]}]},{"id":"kustom-big-shoota","name":"Kustom Big Shoota","type":"ranged","profiles":[{"name":"Kustom Big Shoota","range":"18\"","a":"8","skill":"5+","s":"4","ap":"0","d":"1","abilities":["Lethal Hits (not vs Monster / Vehicle)"]}]}],"abilities":[{"id":"ammo-runts-orks","name":"Ammo Runts (Once per battle, per unit)","label":"Ammo Runts (Once per battle, per unit)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"get-out-da-way-orks","name":"Get Out da Way!","label":"Get Out da Way!","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"paired-krumpas-orks","name":"Paired Krumpas","label":"Paired Krumpas","kind":"unit","wargear":"paired-krumpas","phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Nob","min":5,"max":10,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"big-skorcha-nobz":"Big Skorcha","kustom-shoota-nobz":"Kustom Shoota","kombi-rokkit-nobz":"Kombi-rokkit","big-choppa-nobz":"Big Choppa","kustom-choppa-nobz":"Kustom Choppa","kustom-krumpa":"Kustom Krumpa","kustom-big-shoota":"Kustom Big Shoota","paired-krumpas":"Paired Krumpas"},"loadout":{"rows":[{"name":"Nob","label":"Nob","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["big-choppa-nobz",1]],[["big-skorcha-nobz",1],["kustom-choppa-nobz",1]],[["kombi-rokkit-nobz",1],["kustom-krumpa",1]],[["kustom-big-shoota",1],["kustom-choppa-nobz",1]],[["kustom-krumpa",1],["kustom-shoota-nobz",1]],[["kustom-krumpa",1],["paired-krumpas",1]]]}],"alternate":[],"template":[["kustom-krumpa",1],["kustom-shoota-nobz",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Nob","points":[[5,1,null],[10,2,null]],"choices":[[["big-choppa-nobz",1]]]},{"row":"Nob","points":[[5,1,null],[10,2,null]],"choices":[[["big-skorcha-nobz",1]]]},{"row":"Nob","points":[[5,1,null],[10,2,null]],"choices":[[["kustom-big-shoota",1]]]},{"row":"Nob","points":[[5,1,null],[10,2,null]],"choices":[[["paired-krumpas",1]]]}],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[5],"loadout":{"rows":[[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[6],"loadout":{"rows":[[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[7],"loadout":{"rows":[[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[8],"loadout":{"rows":[[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[9],"loadout":{"rows":[[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[10],"loadout":{"rows":[[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"painboss","name":"Painboss","role":"character","attachmentRole":"support","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Beast Snagga","Painboss"],"factionKeywords":["Orks"],"owned":["Infantry","Character","Beast Snagga","Painboss","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,60,1,2],[1,null,70,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["hardy-bioniks-orks","push-dat-bit-back-in-orks","runnin-wiv-da-herd-orks","support","waaagh-orks"],"profiles":[{"name":"Painboss","stats":{"M":"6\"","T":"5","SV":"4+","W":"4","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"beast-snagga-klaw","name":"Beast Snagga Klaw","type":"melee","profiles":[{"name":"Beast Snagga Klaw","range":"Melee","a":"3","skill":"3+","s":"10","ap":"-2","d":"2","abilities":["Anti-Monster 4+","Anti-Vehicle 4+"]}]}],"abilities":[{"id":"hardy-bioniks-orks","name":"Hardy Bioniks","label":"Hardy Bioniks","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"push-dat-bit-back-in-orks","name":"Push Dat Bit Back In","label":"Push Dat Bit Back In","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"runnin-wiv-da-herd-orks","name":"Runnin\u2019 Wiv da Herd","label":"Runnin\u2019 Wiv da Herd","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"support","name":"Support","label":"Support","kind":"core","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Painboss","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"beast-snagga-klaw":"Beast Snagga Klaw"},"loadout":{"rows":[{"name":"Painboss","label":"Painboss","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["beast-snagga-klaw",1]]]}],"alternate":[],"template":[["beast-snagga-klaw",1]],"bare":0,"caps":[["beast-snagga-klaw",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[{"predicate":{"allOf":["MOUNTED"],"anyOf":null,"noneOf":null,"notAllOf":null},"changes":[[false,"INFANTRY"],[true,"MOBILE"],[true,"MOUNTED"]]}],"attach":{"ids":["beast-snagga-boyz","squighog-boyz"],"groups":[]}},{"id":"painboy","name":"Painboy","role":"character","attachmentRole":"support","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Painboy"],"factionKeywords":["Orks"],"owned":["Infantry","Character","Painboy","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,45,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["crude-surgery-orks","catch-dat-red-bit-orks","support","waaagh-orks"],"profiles":[{"name":"Painboy","stats":{"M":"6\"","T":"5","SV":"5+","W":"3","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"urty-syringe","name":"Urty Syringe","type":"melee","profiles":[{"name":"\u2019Urty Syringe","range":"Melee","a":"1","skill":"3+","s":"2","ap":"0","d":"D6","abilities":["Anti-Infantry 4+","Devastating Wounds (vs Infantry)","Extra Attacks"]}]},{"id":"doks-toolz","name":"Dok\u2019s Toolz","type":"melee","profiles":[{"name":"Dok\u2019s Toolz","range":"Melee","a":"3","skill":"3+","s":"10","ap":"-2","d":"2","abilities":[]}]}],"abilities":[{"id":"crude-surgery-orks","name":"Crude Surgery","label":"Crude Surgery","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"catch-dat-red-bit-orks","name":"Catch Dat Red Bit (Once per battle, per unit)","label":"Catch Dat Red Bit (Once per battle, per unit)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"support","name":"Support","label":"Support","kind":"core","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Painboy","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"urty-syringe":"Urty Syringe","doks-toolz":"Dok\u2019s Toolz"},"loadout":{"rows":[{"name":"Painboy","label":"Painboy","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["doks-toolz",1],["urty-syringe",1]]]}],"alternate":[],"template":[["doks-toolz",1],["urty-syringe",1]],"bare":0,"caps":[["doks-toolz",1],["urty-syringe",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["boyz","breaka-boyz","flash-gitz","nobz","tankbustas"],"groups":[]}},{"id":"rukkatrukk-squigbuggies","name":"Rukkatrukk Squigbuggies","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Explosives","Speed Freeks","Vehicle","Rukkatrukk Squigbuggies"],"factionKeywords":["Orks"],"owned":["Explosives","Speed Freeks","Vehicle","Rukkatrukk Squigbuggies","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,85,null,null],[2,null,160,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["squig-barrage-orks","waaagh-orks","deadly-demise"],"profiles":[{"name":"Rukkatrukk Squigbuggy","stats":{"M":"12\"","T":"7","SV":"4+","W":"9","LD":"7+","OC":"3","INV":"-"},"notes":""}],"base":"150mm","weapons":[{"id":"saw-blades","name":"Saw Blades","type":"melee","profiles":[{"name":"Saw Blades","range":"Melee","a":"4","skill":"3+","s":"7","ap":"-1","d":"2","abilities":["Cleave 1"]}]},{"id":"sawn-off-shotgun","name":"Sawn-off Shotgun","type":"ranged","profiles":[{"name":"Sawn-off Shotgun","range":"12\"","a":"2","skill":"5+","s":"4","ap":"0","d":"1","abilities":["Lethal Hits (not vs Monster / Vehicle)","Assault"]}]},{"id":"squig-launchas","name":"Squig Launchas","type":"ranged","profiles":[{"name":"Squig Launchas","range":"24\"","a":"D6+6","skill":"4+","s":"5","ap":"-1","d":"2","abilities":["Ignores Cover"]}]}],"abilities":[{"id":"squig-barrage-orks","name":"Squig Barrage","label":"Squig Barrage","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 1","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""}],"transport":null,"rows":[{"name":"Rukkatrukk Squigbuggy","min":1,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"saw-blades":"Saw Blades","sawn-off-shotgun":"Sawn-off Shotgun","squig-launchas":"Squig Launchas"},"loadout":{"rows":[{"name":"Rukkatrukk Squigbuggy","label":"Rukkatrukk Squigbuggy","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["saw-blades",1],["sawn-off-shotgun",1],["squig-launchas",1]]]}],"alternate":[],"template":[["saw-blades",1],["sawn-off-shotgun",1],["squig-launchas",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"runtherd","name":"Runtherd","role":"character","attachmentRole":"support","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Runtherd"],"factionKeywords":["Orks"],"owned":["Infantry","Character","Runtherd","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,10,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["thatll-learn-ya-orks","waaagh-orks","support"],"profiles":[{"name":"Runtherd","stats":{"M":"6\"","T":"5","SV":"5+","W":"3","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"slugga","name":"Slugga","type":"ranged","profiles":[{"name":"Slugga","range":"12\"","a":"1","skill":"5+","s":"4","ap":"0","d":"1","abilities":["Close-quarters","Lethal Hits (not vs Monster / Vehicle)"]}]},{"id":"runtherds-toolz","name":"Runtherd\u2019s Toolz","type":"melee","profiles":[{"name":"Runtherd\u2019s Toolz","range":"Melee","a":"3","skill":"3+","s":"5","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"thatll-learn-ya-orks","name":"That\u2019ll Learn Ya","label":"That\u2019ll Learn Ya","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"support","name":"Support","label":"Support","kind":"core","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Runtherd","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"slugga":"Slugga","runtherds-toolz":"Runtherd\u2019s Toolz"},"loadout":{"rows":[{"name":"Runtherd","label":"Runtherd","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["runtherds-toolz",1],["slugga",1]]]}],"alternate":[],"template":[["runtherds-toolz",1],["slugga",1]],"bare":0,"caps":[["runtherds-toolz",1],["slugga",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["gretchin"],"groups":[]}},{"id":"squighog-boyz","name":"Squighog Boyz","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Beast Snagga","Explosives","Mobile","Squighog Boyz"],"factionKeywords":["Orks"],"owned":["Mounted","Beast Snagga","Explosives","Mobile","Squighog Boyz","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[4,null,130,1,2],[8,null,260,1,2],[4,null,160,3,null],[8,null,290,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["bomb-squig-orks","brutal-impact-orks","waaagh-orks"],"profiles":[{"name":"Squighog Boy","stats":{"M":"10\"","T":"6","SV":"4+","W":"3","LD":"7+","OC":"2","INV":"-"},"notes":""},{"name":"Nob on Smasha Squig","stats":{"M":"10\"","T":"6","SV":"4+","W":"4","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"75 x 42mm","weapons":[{"id":"big-choppa-squighog-boyz","name":"Big Choppa","type":"melee","profiles":[{"name":"Big Choppa","range":"Melee","a":"4","skill":"3+","s":"7","ap":"-1","d":"2","abilities":["Cleave 2","Anti-Monster 4+","Anti-Vehicle 4+"]}]},{"id":"slugga","name":"Slugga","type":"ranged","profiles":[{"name":"Slugga","range":"12\"","a":"1","skill":"5+","s":"4","ap":"0","d":"1","abilities":["Close-quarters","Lethal Hits (not vs Monster / Vehicle)"]}]},{"id":"squig-jaws","name":"Squig\u2019s Jaws","type":"melee","profiles":[{"name":"Squig\u2019s Jaws","range":"Melee","a":"3","skill":"4+","s":"6","ap":"-1","d":"2","abilities":["Extra Attacks"]}]},{"id":"stikka","name":"Stikka","type":"melee","profiles":[{"name":"Stikka","range":"Melee","a":"3","skill":"3+","s":"5","ap":"-1","d":"2","abilities":["Anti-Monster 4+","Anti-Vehicle 4+"]},{"name":"Stikka","range":"9\"","a":"1","skill":"5+","s":"5","ap":"-1","d":"2","abilities":["Assault","Anti-Monster 4+","Anti-Vehicle 4+"]}]},{"id":"saddlegits-shiv","name":"Saddlegit\u2019s Shiv","type":"ranged","profiles":[{"name":"Saddlegit\u2019s Shiv","range":"9\"","a":"1","skill":"4+","s":"3","ap":"0","d":"1","abilities":["Assault"]}]}],"abilities":[{"id":"bomb-squig-orks","name":"Bomb Squig","label":"Bomb Squig","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"brutal-impact-orks","name":"Brutal Impact","label":"Brutal Impact","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Nob on Smasha Squig","min":1,"max":2,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Squighog Boy","min":3,"max":6,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"big-choppa-squighog-boyz":"Big Choppa","slugga":"Slugga","squig-jaws":"Squig\u2019s Jaws","stikka":"Stikka","saddlegits-shiv":"Saddlegit\u2019s Shiv"},"loadout":{"rows":[{"name":"Nob on Smasha Squig","label":"Nob on Smasha Squig","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["big-choppa-squighog-boyz",1],["slugga",1],["squig-jaws",1]]]}],"alternate":[],"template":[["big-choppa-squighog-boyz",1],["slugga",1],["squig-jaws",1]],"bare":0,"caps":[],"individual":false},{"name":"Squighog Boy","label":"Squighog Boy","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["saddlegits-shiv",1],["squig-jaws",1],["stikka",1]]]}],"alternate":[],"template":[["saddlegits-shiv",1],["squig-jaws",1],["stikka",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":4,"splits":[{"rows":[1,3],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[2,6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"stompa","name":"Stompa","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Transport","Titanic","Towering","Walker","Stompa","Frame"],"factionKeywords":["Orks"],"owned":["Vehicle","Transport","Titanic","Towering","Walker","Stompa","Frame","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,700,1,1],[1,null,800,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","idol-of-belligerence-orks","waaagh-effigy-orks","damaged","super-heavy-walker","waaagh-orks"],"profiles":[{"name":"Stompa","stats":{"M":"10\"","T":"14","SV":"2+","W":"30","LD":"6+","OC":"12","INV":"6+"},"notes":""}],"base":"Hull","weapons":[{"id":"big-shoota","name":"Big shoota","type":"ranged","profiles":[{"name":"Big shoota","range":"36\"","a":"3","skill":"5+","s":"5","ap":"0","d":"1","abilities":["Lethal Hits (not vs Monster / Vehicle)","Rapid Fire 2"]}]},{"id":"mega-choppa","name":"Mega-choppa","type":"melee","profiles":[{"name":"Mega-choppa","range":"Melee","a":"6","skill":"3+","s":"24","ap":"-4","d":"10","abilities":["Cleave 4"]}]},{"id":"skorcha-stompa","name":"Skorcha","type":"ranged","profiles":[{"name":"Skorcha","range":"12\"","a":"3","skill":"N/A","s":"5","ap":"-1","d":"1","abilities":["Torrent","Blast 2"]}]},{"id":"supa-gatler","name":"Supa-gatler","type":"ranged","profiles":[{"name":"Aimed","range":"24\"","a":"30","skill":"5+","s":"7","ap":"-2","d":"2","abilities":["Lethal Hits (not vs Monster / Vehicle)","Sustained Hits 1"]},{"name":"Point Blank","range":"12\"","a":"3D6+3","skill":"N/A","s":"7","ap":"-2","d":"2","abilities":["Torrent"]}]},{"id":"deffkannon-and-supa-rokkits","name":"Deffkannon and Supa-rokkits","type":"ranged","profiles":[{"name":"Deffkannon and Supa-rokkits","range":"72\"","a":"12","skill":"5+","s":"14","ap":"-3","d":"D6+2","abilities":["Blast 2"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 2D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"idol-of-belligerence-orks","name":"Idol of Belligerence","label":"Idol of Belligerence","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"waaagh-effigy-orks","name":"Waaagh! Effigy","label":"Waaagh! Effigy","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-10 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":{"capacity":22,"excluded":[]},"rows":[{"name":"Stompa","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"big-shoota":"Big shoota","mega-choppa":"Mega-choppa","skorcha-stompa":"Skorcha","supa-gatler":"Supa-gatler","deffkannon-and-supa-rokkits":"Deffkannon and Supa-rokkits"},"loadout":{"rows":[{"name":"Stompa","label":"Stompa","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["big-shoota",5],["deffkannon-and-supa-rokkits",1],["mega-choppa",1],["skorcha-stompa",1],["supa-gatler",1]]]}],"alternate":[],"template":[["big-shoota",5],["deffkannon-and-supa-rokkits",1],["mega-choppa",1],["skorcha-stompa",1],["supa-gatler",1]],"bare":0,"caps":[["deffkannon-and-supa-rokkits",1],["mega-choppa",1],["skorcha-stompa",1],["supa-gatler",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"stormboyz","name":"Stormboyz","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Jump Pack","Fly","Stormboyz","Explosives"],"factionKeywords":["Orks"],"owned":["Infantry","Jump Pack","Fly","Stormboyz","Explosives","Orks"],"detachmentKeywords":[["Battleline","taktikal-brigade"]],"choiceKeywords":[],"characterBase":false,"points":[[5,null,70,null,null],[6,10,140,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["rokkit-charge-orks","deep-strike","waaagh-orks"],"profiles":[{"name":"Stormboy","stats":{"M":"12\"","T":"5","SV":"5+","W":"1","LD":"7+","OC":"1","INV":"-"},"notes":""},{"name":"Nob","stats":{"M":"12\"","T":"5","SV":"5+","W":"3","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"choppa-stormboyz","name":"Choppas","type":"melee","profiles":[{"name":"Choppa","range":"Melee","a":"3","skill":"3+","s":"5","ap":"-1","d":"1","abilities":[]}]},{"id":"power-klaw","name":"Power Klaw","type":"melee","profiles":[{"name":"Power Klaw","range":"Melee","a":"3","skill":"3+","s":"10","ap":"-2","d":"2","abilities":[]}]},{"id":"slugga","name":"Slugga","type":"ranged","profiles":[{"name":"Slugga","range":"12\"","a":"1","skill":"5+","s":"4","ap":"0","d":"1","abilities":["Close-quarters","Lethal Hits (not vs Monster / Vehicle)"]}]},{"id":"kustom-choppa-stormboyz","name":"Kustom Choppa","type":"melee","profiles":[{"name":"Kustom Choppa","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"2","abilities":[]}]}],"abilities":[{"id":"rokkit-charge-orks","name":"Rokkit Charge","label":"Rokkit Charge","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Stormboy","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Nob","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"choppa-stormboyz":"Choppas","power-klaw":"Power Klaw","slugga":"Slugga","kustom-choppa-stormboyz":"Kustom Choppa"},"loadout":{"rows":[{"name":"Stormboy","label":"Stormboy","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["choppa-stormboyz",1],["slugga",1]]]}],"alternate":[],"template":[["choppa-stormboyz",1],["slugga",1]],"bare":0,"caps":[],"individual":false},{"name":"Nob","label":"Nob","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["kustom-choppa-stormboyz",1]],[["power-klaw",1]]]},{"picks":1,"repeats":false,"choices":[[["slugga",1]]]}],"alternate":[],"template":[["kustom-choppa-stormboyz",1],["slugga",1]],"bare":0,"caps":[["slugga",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[4,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[5,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[6,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[7,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[8,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[9,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"tankbustas","name":"Tankbustas","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Tankbustas","Explosives"],"factionKeywords":["Orks"],"owned":["Infantry","Tankbustas","Explosives","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[6,null,160,1,2],[6,null,170,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["bomb-squigs-orks","pulsa-rokkit-orks","rokkit-barrage-orks","waaagh-orks"],"profiles":[{"name":"Nob","stats":{"M":"6\"","T":"5","SV":"4+","W":"3","LD":"7+","OC":"1","INV":"-"},"notes":""},{"name":"Tankbusta","stats":{"M":"6\"","T":"5","SV":"4+","W":"2","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"choppa-tankbustas","name":"Choppa","type":"melee","profiles":[{"name":"Choppa","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-1","d":"1","abilities":[]}]},{"id":"rokkit-pistol-tankbustas","name":"Rokkit Pistol","type":"ranged","profiles":[{"name":"Rokkit Pistol","range":"12\"","a":"1","skill":"4+","s":"10","ap":"-2","d":"3","abilities":["Close-quarters"]}]},{"id":"smash-hammer","name":"Smash Hammer","type":"melee","profiles":[{"name":"Hunter","range":"Melee","a":"3","skill":"3+","s":"12","ap":"-2","d":"3","abilities":["Hunter (Monster)","Hunter (Vehicle)","Only vs Monster / Vehicle"]},{"name":"Standard","range":"Melee","a":"3","skill":"3+","s":"7","ap":"-2","d":"2","abilities":[]}]},{"id":"busta-rokkit-launcha","name":"Busta Rokkit Launcha","type":"ranged","profiles":[{"name":"Hunter","range":"24\"","a":"3","skill":"4+","s":"12","ap":"-2","d":"3","abilities":["Hunter (Monster)","Hunter (Vehicle)","Only vs Monster / Vehicle"]},{"name":"Standard","range":"24\"","a":"2","skill":"4+","s":"10","ap":"-2","d":"3","abilities":[]}]},{"id":"gitstikka","name":"Gitstikka","type":"melee","profiles":[{"name":"Gitstikka","range":"Melee","a":"3","skill":"3+","s":"5","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"bomb-squigs-orks","name":"Bomb Squigs","label":"Bomb Squigs","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"pulsa-rokkit-orks","name":"Pulsa Rokkit","label":"Pulsa Rokkit","kind":"unit","wargear":"pulsa-rokkit-once-per-battle-per-unit","phases":[],"text":""},{"id":"rokkit-barrage-orks","name":"Rokkit Barrage","label":"Rokkit Barrage","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Tankbusta","min":5,"max":5,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Nob","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"choppa-tankbustas":"Choppa","rokkit-pistol-tankbustas":"Rokkit Pistol","smash-hammer":"Smash Hammer","busta-rokkit-launcha":"Busta Rokkit Launcha","gitstikka":"Gitstikka","pulsa-rokkit-once-per-battle-per-unit":"Pulsa Rokkit (Once per battle, per unit)"},"loadout":{"rows":[{"name":"Tankbusta","label":"Tankbusta","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["busta-rokkit-launcha",1],["gitstikka",1],["pulsa-rokkit-once-per-battle-per-unit",1]],[["busta-rokkit-launcha",1],["gitstikka",1]],[["busta-rokkit-launcha",2],["gitstikka",1]]]}],"alternate":[],"template":[["busta-rokkit-launcha",1],["gitstikka",1]],"bare":0,"caps":[["pulsa-rokkit-once-per-battle-per-unit",1]],"individual":false},{"name":"Nob","label":"Nob","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["choppa-tankbustas",1]]]},{"picks":1,"repeats":false,"choices":[[["rokkit-pistol-tankbustas",1],["smash-hammer",1]],[["rokkit-pistol-tankbustas",2]]]}],"alternate":[],"template":[["choppa-tankbustas",1],["rokkit-pistol-tankbustas",2]],"bare":0,"caps":[["choppa-tankbustas",1],["smash-hammer",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Tankbusta","points":[[0,2,1]],"choices":[[["busta-rokkit-launcha",1]],[["busta-rokkit-launcha",5]],[["pulsa-rokkit-once-per-battle-per-unit",1]]]}],"uniform":[]},"sizes":[{"models":6,"splits":[{"rows":[5,1],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[0],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"trukk","name":"Trukk","role":"dedicated-transport","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Transport","Dedicated Transport","Trukk","Frame","Speed Freeks"],"factionKeywords":["Orks"],"owned":["Vehicle","Transport","Dedicated Transport","Trukk","Frame","Speed Freeks","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,60,1,3],[1,null,70,4,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["firing-deck","deadly-demise","pilin-out-orks","waaagh-orks"],"profiles":[{"name":"Trukk","stats":{"M":"12\"","T":"8","SV":"4+","W":"10","LD":"7+","OC":"2","INV":"6+"},"notes":""}],"base":"Hull","weapons":[{"id":"dual-big-shoota","name":"Dual Big Shoota","type":"ranged","profiles":[{"name":"Dual Big Shoota","range":"36\"","a":"6","skill":"5+","s":"5","ap":"0","d":"1","abilities":["Lethal Hits (not vs Monster / Vehicle)","Rapid Fire 4"]}]},{"id":"spiked-ram","name":"Spiked Ram","type":"melee","profiles":[{"name":"Spiked Ram","range":"Melee","a":"3","skill":"3+","s":"6","ap":"0","d":"1","abilities":["Cleave 1"]}]},{"id":"rokkit-launcha-trukk","name":"Rokkit launcha","type":"ranged","profiles":[{"name":"Blasta","range":"24\"","a":"2","skill":"5+","s":"4","ap":"0","d":"1","abilities":["Blast 2"]},{"name":"Busta","range":"24\"","a":"2","skill":"5+","s":"10","ap":"-2","d":"3","abilities":[]}]},{"id":"grabbin-klaw","name":"Grabbin\u2019 Klaw","type":"melee","profiles":[{"name":"Grabbin\u2019 Klaw","range":"Melee","a":"2","skill":"3+","s":"10","ap":"-2","d":"2","abilities":["Extra Attacks"]}]},{"id":"buzzsaw","name":"Buzzsaw","type":"melee","profiles":[{"name":"Buzzsaw","range":"Melee","a":"2","skill":"3+","s":"6","ap":"-1","d":"2","abilities":["Cleave 1","Extra Attacks"]}]}],"abilities":[{"id":"firing-deck","name":"Firing Deck","label":"Firing Deck 12","kind":"core","wargear":null,"phases":["movement","shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"pilin-out-orks","name":"Pilin\u2019 Out","label":"Pilin\u2019 Out","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":{"capacity":12,"excluded":["Jump Pack"]},"rows":[{"name":"Trukk","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"dual-big-shoota":"Dual Big Shoota","spiked-ram":"Spiked Ram","rokkit-launcha-trukk":"Rokkit launcha","grabbin-klaw":"Grabbin\u2019 Klaw","buzzsaw":"Buzzsaw"},"loadout":{"rows":[{"name":"Trukk","label":"Trukk","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["buzzsaw",1]],[["grabbin-klaw",1]]]},{"picks":1,"repeats":false,"choices":[[["dual-big-shoota",1]],[["rokkit-launcha-trukk",1]]]},{"picks":1,"repeats":false,"choices":[[["spiked-ram",1]]]}],"alternate":[],"template":[["dual-big-shoota",1],["spiked-ram",1]],"bare":0,"caps":[["buzzsaw",1],["dual-big-shoota",1],["grabbin-klaw",1],["rokkit-launcha-trukk",1],["spiked-ram",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"warbikers","name":"Warbikers","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Speed Freeks","Warbikers","Explosives"],"factionKeywords":["Orks"],"owned":["Mounted","Speed Freeks","Warbikers","Explosives","Orks"],"detachmentKeywords":[["Battleline","kult-of-speed"]],"choiceKeywords":[],"characterBase":false,"points":[[3,null,75,null,null],[4,6,140,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["high-speed-carnage-orks","waaagh-orks"],"profiles":[{"name":"Warbiker","stats":{"M":"12\"","T":"6","SV":"4+","W":"3","LD":"7+","OC":"2","INV":"6+"},"notes":""},{"name":"Biker Nob","stats":{"M":"12\"","T":"6","SV":"4+","W":"4","LD":"7+","OC":"2","INV":"6+"},"notes":""}],"base":"75 x 42mm","weapons":[{"id":"choppa-warbikers","name":"Choppas","type":"melee","profiles":[{"name":"Choppa","range":"Melee","a":"3","skill":"3+","s":"5","ap":"-1","d":"1","abilities":[]}]},{"id":"dual-dakkagun","name":"Dual Dakkagun","type":"ranged","profiles":[{"name":"Dual Dakkagun","range":"18\"","a":"6","skill":"5+","s":"5","ap":"0","d":"1","abilities":["Assault","Lethal Hits (not vs Monster / Vehicle)"]}]},{"id":"kustom-choppa-warbikers","name":"Kustom Choppa","type":"melee","profiles":[{"name":"Kustom Choppa","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"2","abilities":[]}]},{"id":"dual-kombi-rokkit","name":"Dual Kombi-rokkit","type":"ranged","profiles":[{"name":"Busta Rokkit","range":"24\"","a":"2","skill":"5+","s":"10","ap":"-2","d":"3","abilities":["Assault"]},{"name":"Dakkagun","range":"18\"","a":"6","skill":"5+","s":"5","ap":"0","d":"1","abilities":["Assault","Lethal Hits (not vs Monster / Vehicle)"]}]}],"abilities":[{"id":"high-speed-carnage-orks","name":"High-speed Carnage","label":"High-speed Carnage","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Warbiker","min":2,"max":5,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Biker Nob","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"choppa-warbikers":"Choppas","dual-dakkagun":"Dual Dakkagun","kustom-choppa-warbikers":"Kustom Choppa","dual-kombi-rokkit":"Dual Kombi-rokkit"},"loadout":{"rows":[{"name":"Warbiker","label":"Warbiker","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["choppa-warbikers",1],["dual-dakkagun",1]]]}],"alternate":[],"template":[["choppa-warbikers",1],["dual-dakkagun",1]],"bare":0,"caps":[],"individual":false},{"name":"Biker Nob","label":"Biker Nob","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["dual-kombi-rokkit",1],["kustom-choppa-warbikers",1]]]}],"alternate":[],"template":[["dual-kombi-rokkit",1],["kustom-choppa-warbikers",1]],"bare":0,"caps":[["dual-kombi-rokkit",1],["kustom-choppa-warbikers",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[2,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[3,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":5,"splits":[{"rows":[4,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[5,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"warboss","name":"Warboss","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Warboss","Explosives"],"factionKeywords":["Orks"],"owned":["Infantry","Character","Warboss","Explosives","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,100,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["intimidating-motivation-orks","might-is-right-orks","boss-ammo-runt-orks","leader","da-boss-orks","waaagh-orks"],"profiles":[{"name":"Warboss","stats":{"M":"6\"","T":"6","SV":"4+","W":"6","LD":"6+","OC":"1","INV":"5+"},"notes":""}],"base":"50mm","weapons":[{"id":"power-klaw-warboss","name":"Power klaw","type":"melee","profiles":[{"name":"Power Klaw","range":"Melee","a":"6","skill":"2+","s":"12","ap":"-2","d":"2","abilities":[]}]},{"id":"kustom-choppa-warboss","name":"Kustom Choppa","type":"melee","profiles":[{"name":"Kustom Choppa","range":"Melee","a":"6","skill":"2+","s":"7","ap":"-2","d":"2","abilities":["Cleave 2"]}]},{"id":"kustom-shoota-warboss","name":"Kustom shoota","type":"ranged","profiles":[{"name":"Kustom Shoota","range":"18\"","a":"4","skill":"5+","s":"4","ap":"0","d":"1","abilities":["Rapid Fire 2","Lethal Hits (not vs Monster / Vehicle)"]}]},{"id":"kombi-rokkit","name":"Kombi-rokkit","type":"ranged","profiles":[{"name":"Busta Rokkit","range":"24\"","a":"1","skill":"5+","s":"10","ap":"-2","d":"3","abilities":[]},{"name":"Shoota","range":"18\"","a":"2","skill":"5+","s":"4","ap":"0","d":"1","abilities":["Lethal Hits (not vs Monster / Vehicle)","Rapid Fire 1"]}]},{"id":"kombi-skorcha","name":"Kombi-skorcha","type":"ranged","profiles":[{"name":"Shoota","range":"18\"","a":"2","skill":"5+","s":"4","ap":"0","d":"1","abilities":["Lethal Hits (not vs Monster / Vehicle)","Rapid Fire 1"]},{"name":"Skorcha","range":"12\"","a":"3","skill":"N/A","s":"5","ap":"0","d":"1","abilities":["Torrent","Blast 1"]}]}],"abilities":[{"id":"intimidating-motivation-orks","name":"Intimidating Motivation","label":"Intimidating Motivation","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"might-is-right-orks","name":"Might is Right","label":"Might is Right","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"boss-ammo-runt-orks","name":"Boss\u2019 Ammo Runt (Once per battle, per unit)","label":"Boss\u2019 Ammo Runt (Once per battle, per unit)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"da-boss-orks","name":"Da Boss","label":"Da Boss","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Warboss","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"power-klaw-warboss":"Power klaw","kustom-choppa-warboss":"Kustom Choppa","kustom-shoota-warboss":"Kustom shoota","kombi-rokkit":"Kombi-rokkit","kombi-skorcha":"Kombi-skorcha"},"loadout":{"rows":[{"name":"Warboss","label":"Warboss","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["kombi-rokkit",1]],[["kombi-skorcha",1]],[["kustom-shoota-warboss",1]]]},{"picks":1,"repeats":false,"choices":[[["kustom-choppa-warboss",1]],[["power-klaw-warboss",1]]]}],"alternate":[],"template":[["kustom-choppa-warboss",1],["kustom-shoota-warboss",1]],"bare":0,"caps":[["kombi-rokkit",1],["kombi-skorcha",1],["kustom-choppa-warboss",1],["kustom-shoota-warboss",1],["power-klaw-warboss",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[2],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["boyz","breaka-boyz","nobz"],"groups":[]}},{"id":"warboss-in-mega-armour","name":"Warboss in Mega Armour","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Mega Armour","Warboss","Warboss in Mega Armour"],"factionKeywords":["Orks"],"owned":["Infantry","Character","Mega Armour","Warboss","Warboss in Mega Armour","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,115,1,2],[1,null,130,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["intimidating-motivation-orks","krushin-impetus-orks","leader","da-boss-orks","waaagh-orks"],"profiles":[{"name":"Warboss in Mega Armour","stats":{"M":"5\"","T":"7","SV":"2+","W":"7","LD":"6+","OC":"1","INV":"5+"},"notes":""}],"base":"50mm","weapons":[{"id":"big-shoota-warboss-in-mega-armour","name":"Big shoota","type":"ranged","profiles":[{"name":"Big Shoota","range":"36\"","a":"3","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Lethal Hits (not vs Monster / Vehicle)","Rapid Fire 2"]}]},{"id":"uge-choppa","name":"Uge choppa","type":"melee","profiles":[{"name":"\u2019Uge Choppa","range":"Melee","a":"5","skill":"2+","s":"12","ap":"-2","d":"3","abilities":["Cleave 2"]}]}],"abilities":[{"id":"intimidating-motivation-orks","name":"Intimidating Motivation","label":"Intimidating Motivation","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"krushin-impetus-orks","name":"Krushin\u2019 Impetus","label":"Krushin\u2019 Impetus","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"da-boss-orks","name":"Da Boss","label":"Da Boss","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Warboss in Mega Armour","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"big-shoota-warboss-in-mega-armour":"Big shoota","uge-choppa":"Uge choppa"},"loadout":{"rows":[{"name":"Warboss in Mega Armour","label":"Warboss in Mega Armour","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["big-shoota-warboss-in-mega-armour",1],["uge-choppa",1]]]}],"alternate":[],"template":[["big-shoota-warboss-in-mega-armour",1],["uge-choppa",1]],"bare":0,"caps":[["big-shoota-warboss-in-mega-armour",1],["uge-choppa",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["meganobz"],"groups":[]}},{"id":"warbuggies","name":"Warbuggies","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Explosives","Speed Freeks","Vehicle","Warbuggies"],"factionKeywords":["Orks"],"owned":["Explosives","Speed Freeks","Vehicle","Warbuggies","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,70,null,null],[2,null,130,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","drive-by-skorchin-orks","waaagh-orks"],"profiles":[{"name":"Warbuggy","stats":{"M":"12\"","T":"7","SV":"4+","W":"9","LD":"7+","OC":"3","INV":"-"},"notes":""}],"base":"150mm","weapons":[{"id":"mek-speshul","name":"Mek Speshul","type":"ranged","profiles":[{"name":"Aimed","range":"24\"","a":"14","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Sustained Hits 1","Lethal Hits (not vs Monster / Vehicle)","Assault"]},{"name":"Point Blank","range":"6\"","a":"2D6+2","skill":"N/A","s":"5","ap":"-1","d":"1","abilities":["Assault","Torrent"]}]},{"id":"rivet-kannon","name":"Rivet Kannon","type":"ranged","profiles":[{"name":"Aimed","range":"24\"","a":"6","skill":"4+","s":"7","ap":"-2","d":"2","abilities":["Anti-Infantry 4+","Assault","Devastating Wounds (vs Infantry)"]},{"name":"Point Blank","range":"6\"","a":"D3+1","skill":"N/A","s":"7","ap":"-2","d":"2","abilities":["Assault","Torrent","Anti-Infantry 4+","Devastating Wounds (vs Infantry)"]}]},{"id":"extra-dakka","name":"Extra Dakka","type":"ranged","profiles":[{"name":"Extra Dakka","range":"12\"","a":"4","skill":"5+","s":"5","ap":"-1","d":"1","abilities":["Sustained Hits 1","Assault","Lethal Hits (not vs Monster / Vehicle)"]}]},{"id":"spiked-ram-warbuggies","name":"Spiked Ram","type":"melee","profiles":[{"name":"Spiked Ram","range":"Melee","a":"4","skill":"3+","s":"7","ap":"-1","d":"2","abilities":["Cleave 1"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 1","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"drive-by-skorchin-orks","name":"Drive-by Skorchin\u2019","label":"Drive-by Skorchin\u2019","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Warbuggy","min":1,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"mek-speshul":"Mek Speshul","rivet-kannon":"Rivet Kannon","extra-dakka":"Extra Dakka","spiked-ram-warbuggies":"Spiked Ram"},"loadout":{"rows":[{"name":"Warbuggy","label":"Warbuggy","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["extra-dakka",1],["spiked-ram-warbuggies",1]]]},{"picks":1,"repeats":false,"choices":[[["mek-speshul",1]],[["rivet-kannon",1]]]}],"alternate":[],"template":[["extra-dakka",1],["mek-speshul",1],["spiked-ram-warbuggies",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"wartrakks","name":"Wartrakks","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Speed Freeks","Wartrakks"],"factionKeywords":["Orks"],"owned":["Mounted","Speed Freeks","Wartrakks","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,70,null,null],[2,null,130,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["bust-em-orks","waaagh-orks","speednob-support-orks"],"profiles":[{"name":"Wartrakk","stats":{"M":"12\"","T":"6","SV":"4+","W":"7","LD":"7+","OC":"3","INV":"-"},"notes":""}],"base":"","weapons":[{"id":"kustom-choppa-wartrakks","name":"Kustom Choppa","type":"melee","profiles":[{"name":"Kustom Choppa","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"2","abilities":[]}]},{"id":"kustom-shoota-wartrakks","name":"Kustom shoota","type":"ranged","profiles":[{"name":"Kustom Shoota","range":"18\"","a":"4","skill":"5+","s":"4","ap":"0","d":"1","abilities":["Rapid Fire 2","Lethal Hits (not vs Monster / Vehicle)"]}]},{"id":"multi-busta-launcha-wartrakks","name":"Multi-busta Launcha","type":"ranged","profiles":[{"name":"Multi-busta Launcha","range":"24\"","a":"D3+3","skill":"5+","s":"10","ap":"-2","d":"3","abilities":[]}]}],"abilities":[{"id":"bust-em-orks","name":"Bust 'Em","label":"Bust 'Em","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"speednob-support-orks","name":"Speednob Support","label":"Speednob Support","kind":"unit","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Wartrakk","min":1,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"kustom-choppa-wartrakks":"Kustom Choppa","kustom-shoota-wartrakks":"Kustom shoota","multi-busta-launcha-wartrakks":"Multi-busta Launcha"},"loadout":{"rows":[{"name":"Wartrakk","label":"Wartrakk","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["kustom-choppa-wartrakks",1],["kustom-shoota-wartrakks",1],["multi-busta-launcha-wartrakks",1]]]}],"alternate":[],"template":[["kustom-choppa-wartrakks",1],["kustom-shoota-wartrakks",1],["multi-busta-launcha-wartrakks",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"wazbom-blastajet","name":"Wazbom Blastajet","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Aircraft","Fly","Speed Freeks","Wazbom Blastajet","Smoke"],"factionKeywords":["Orks"],"owned":["Vehicle","Aircraft","Fly","Speed Freeks","Wazbom Blastajet","Smoke","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,215,1,2],[1,null,235,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["blastajet-force-field-orks","damaged","deadly-demise","go-fer-da-weak-spot-orks","waaagh-orks"],"profiles":[{"name":"Wazbom Blastajet","stats":{"M":"-","T":"9","SV":"3+","W":"12","LD":"7+","OC":"-","INV":"6+"},"notes":""}],"base":"120 x 92mm","weapons":[{"id":"smasha-gun","name":"Smasha gun","type":"ranged","profiles":[{"name":"Smasha Gun","range":"48\"","a":"4","skill":"4+","s":"6","ap":"-3","d":"3","abilities":["Ignores Cover"]}]},{"id":"armoured-impact","name":"Armoured Impact","type":"melee","profiles":[{"name":"Armoured Impact","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"dual-wazbom-mega-kannon","name":"Dual Wazbom Mega-kannon","type":"ranged","profiles":[{"name":"Dual Wazbom Mega-kannon","range":"36\"","a":"4","skill":"4+","s":"12","ap":"-2","d":"4","abilities":["Hazardous","Ignores Cover"]}]},{"id":"dual-tellyport-mega-blasta","name":"Dual Tellyport Mega-blasta","type":"ranged","profiles":[{"name":"Dual Tellyport Mega-blasta","range":"24\"","a":"6","skill":"4+","s":"9","ap":"-2","d":"3","abilities":["Ignores Cover","Blast 1","Rapid Fire 6"]}]},{"id":"dual-supa-shoota-wazbom-blastajet","name":"Dual Supa-shoota","type":"ranged","profiles":[{"name":"Dual Supa-shoota","range":"36\"","a":"8","skill":"4+","s":"6","ap":"-1","d":"1","abilities":["Lethal Hits (not vs Monster / Vehicle)","Rapid Fire 4","Ignores Cover"]}]}],"abilities":[{"id":"blastajet-force-field-orks","name":"Blastajet Force Field","label":"Blastajet Force Field","kind":"unit","wargear":"blastajet-force-field","phases":[],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"go-fer-da-weak-spot-orks","name":"Go fer da Weak Spot","label":"Go fer da Weak Spot","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Wazbom Blastajet","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"smasha-gun":"Smasha gun","armoured-impact":"Armoured Impact","dual-wazbom-mega-kannon":"Dual Wazbom Mega-kannon","dual-tellyport-mega-blasta":"Dual Tellyport Mega-blasta","dual-supa-shoota-wazbom-blastajet":"Dual Supa-shoota","blastajet-force-field":"Blastajet force field"},"loadout":{"rows":[{"name":"Wazbom Blastajet","label":"Wazbom Blastajet","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["blastajet-force-field",1]]]},{"picks":1,"repeats":false,"choices":[[],[["dual-supa-shoota-wazbom-blastajet",1]]]},{"picks":1,"repeats":false,"choices":[[["armoured-impact",1],["smasha-gun",1]]]},{"picks":1,"repeats":false,"choices":[[["dual-tellyport-mega-blasta",1]],[["dual-wazbom-mega-kannon",1]]]}],"alternate":[],"template":[["armoured-impact",1],["dual-wazbom-mega-kannon",1],["smasha-gun",1]],"bare":0,"caps":[["armoured-impact",1],["blastajet-force-field",1],["dual-supa-shoota-wazbom-blastajet",1],["dual-tellyport-mega-blasta",1],["dual-wazbom-mega-kannon",1],["smasha-gun",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"wazdakka-gutsmek","name":"Wazdakka Gutsmek","role":"epic-hero","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Vehicle","Speed Freeks","Epic Hero","Smoke","Character","Wazdakka Gutsmek"],"factionKeywords":["Orks"],"owned":["Mounted","Vehicle","Speed Freeks","Epic Hero","Smoke","Character","Wazdakka Gutsmek","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,200,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["full-throttle-orks","pulse-jet-orks","shokk-attack-engine-orks","turbo-engine-orks","deadly-demise","deep-strike","lone-operative","waaagh-orks"],"profiles":[{"name":"Wazdakka Gutsmek","stats":{"M":"14\"","T":"8","SV":"3+","W":"10","LD":"6+","OC":"3","INV":"4+"},"notes":""}],"base":"120mm","weapons":[{"id":"grabba-dragga","name":"Grabba dragga","type":"ranged","profiles":[{"name":"Grabba Dragga","range":"12\"","a":"1","skill":"2+","s":"10","ap":"-2","d":"3","abilities":["Precision","Assault"]},{"name":"Grabba Dragga","range":"Melee","a":"6","skill":"2+","s":"10","ap":"-2","d":"3","abilities":["Lance","Cleave 2"]}]},{"id":"psyko-gatler","name":"Psyko\u2011gatler","type":"ranged","profiles":[{"name":"Psyko-gatler","range":"24\"","a":"12","skill":"4+","s":"6","ap":"-2","d":"2","abilities":["Sustained Hits 1","Assault","Lethal Hits (not vs Monster / Vehicle)"]}]},{"id":"fixits-wrench","name":"Fixit\u2019s wrench","type":"melee","profiles":[{"name":"Fixit\u2019s wrench","range":"Melee","a":"1","skill":"4+","s":"3","ap":"0","d":"1","abilities":["Extra Attacks"]}]},{"id":"speeding-bulk-and-flaming-exhaust","name":"Speeding bulk and flaming exhaust","type":"melee","profiles":[{"name":"Speeding Bulk and Flaming Exhaust","range":"Melee","a":"3","skill":"2+","s":"5","ap":"-1","d":"1","abilities":["Cleave 1","Extra Attacks"]}]}],"abilities":[{"id":"full-throttle-orks","name":"Full Throttle","label":"Full Throttle","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"pulse-jet-orks","name":"Pulse Jet","label":"Pulse Jet","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"shokk-attack-engine-orks","name":"Shokk Attack Engine","label":"Shokk Attack Engine","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"turbo-engine-orks","name":"Turbo Engine","label":"Turbo Engine","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"lone-operative","name":"Lone Operative","label":"Lone Operative","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Wazdakka Gutsmek","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"grabba-dragga":"Grabba dragga","psyko-gatler":"Psyko\u2011gatler","fixits-wrench":"Fixit\u2019s wrench","speeding-bulk-and-flaming-exhaust":"Speeding bulk and flaming exhaust"},"loadout":{"rows":[{"name":"Wazdakka Gutsmek","label":"Wazdakka Gutsmek","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["fixits-wrench",1],["grabba-dragga",1],["psyko-gatler",1],["speeding-bulk-and-flaming-exhaust",1]]]}],"alternate":[],"template":[["fixits-wrench",1],["grabba-dragga",1],["psyko-gatler",1],["speeding-bulk-and-flaming-exhaust",1]],"bare":0,"caps":[["fixits-wrench",1],["grabba-dragga",1],["psyko-gatler",1],["speeding-bulk-and-flaming-exhaust",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"weirdboy","name":"Weirdboy","role":"character","attachmentRole":"support","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Psyker","Weirdboy"],"factionKeywords":["Orks"],"owned":["Infantry","Character","Psyker","Weirdboy","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,60,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["da-jump-orks","waaagh-energy-orks","warpath-weirdboy-orks","deadly-demise","support","unstable-energies-orks","waaagh-orks"],"profiles":[{"name":"Weirdboy","stats":{"M":"6\"","T":"5","SV":"5+","W":"4","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"50mm","weapons":[{"id":"power-vomit","name":"Power Vomit","type":"ranged","profiles":[{"name":"Power Vomit","range":"12\"","a":"3","skill":"N/A","s":"5","ap":"-3","d":"2","abilities":["Hazardous","Psychic","Blast 1","Torrent"]}]},{"id":"copper-staff","name":"Copper Staff","type":"melee","profiles":[{"name":"Copper Staff","range":"Melee","a":"3","skill":"3+","s":"8","ap":"-1","d":"2","abilities":["Psychic"]}]}],"abilities":[{"id":"da-jump-orks","name":"Da Jump (Psychic level 1)","label":"Da Jump (Psychic level 1)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"waaagh-energy-orks","name":"Waaagh! Energy (Psyker level 1)","label":"Waaagh! Energy (Psyker level 1)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"warpath-weirdboy-orks","name":"Warpath (Psychic level 1)","label":"Warpath (Psychic level 1)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"support","name":"Support","label":"Support","kind":"core","wargear":null,"phases":[],"text":""},{"id":"unstable-energies-orks","name":"Unstable energies","label":"Unstable energies","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Weirdboy","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"power-vomit":"Power Vomit","copper-staff":"Copper Staff"},"loadout":{"rows":[{"name":"Weirdboy","label":"Weirdboy","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["copper-staff",1],["power-vomit",1]]]}],"alternate":[],"template":[["copper-staff",1],["power-vomit",1]],"bare":0,"caps":[["copper-staff",1],["power-vomit",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["beast-snagga-boyz","boyz"],"groups":[]}},{"id":"zodgrod-wortsnagga","name":"Zodgrod Wortsnagga","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Zodgrod Wortsnagga","Runtherd"],"factionKeywords":["Orks"],"owned":["Infantry","Character","Epic Hero","Zodgrod Wortsnagga","Runtherd","Orks"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,50,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["super-runts-orks","leader","waaagh-orks"],"profiles":[{"name":"Zodgrod Wortsnagga","stats":{"M":"6\"","T":"5","SV":"5+","W":"5","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"50mm","weapons":[{"id":"da-grabzappa","name":"Da Grabzappa","type":"melee","profiles":[{"name":"Da Grabzappa","range":"Melee","a":"5","skill":"2+","s":"7","ap":"-2","d":"2","abilities":[]}]},{"id":"squigstoppa","name":"Squigstoppa","type":"ranged","profiles":[{"name":"Squigstoppa","range":"12\"","a":"1","skill":"5+","s":"4","ap":"-1","d":"1","abilities":["Devastating Wounds (vs Monster / Vehicle)","Close-quarters","Anti-Monster 4+","Anti-Vehicle 4+"]}]}],"abilities":[{"id":"super-runts-orks","name":"Super Runts","label":"Super Runts","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"waaagh-orks","name":"Waaagh!","label":"Waaagh!","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Zodgrod Wortsnagga","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"da-grabzappa":"Da Grabzappa","squigstoppa":"Squigstoppa"},"loadout":{"rows":[{"name":"Zodgrod Wortsnagga","label":"Zodgrod Wortsnagga","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["da-grabzappa",1],["squigstoppa",1]]]}],"alternate":[],"template":[["da-grabzappa",1],["squigstoppa",1]],"bare":0,"caps":[["da-grabzappa",1],["squigstoppa",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["gretchin"],"groups":[]}}],"detachments":[{"id":"blitz-brigade","name":"Blitz Brigade","dp":1,"forceDispositions":["Take and Hold"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"unstoppable-momentum-orks","name":"Unstoppable Momentum","text":"","phases":[]}],"enhancements":[{"id":"boss-boomer-upgrade-blitz-brigade-orks","name":"Boss Boomer (Upgrade)","cost":10,"detachmentId":"blitz-brigade","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Wagon"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"targetin-gizmos-upgrade-blitz-brigade-orks","name":"Targetin\u2019 Gizmos (Upgrade)","cost":25,"detachmentId":"blitz-brigade","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Wagon"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"readied-brawlers-blitz-brigade-orks","name":"Readied Brawlers","cp":1,"type":null,"phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Wagon"],"text":""},{"id":"impending-krunch-blitz-brigade-orks","name":"Impending Krunch","cp":1,"type":null,"phases":["charge"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Wagon"],"text":""},{"id":"keep-it-runnin-blitz-brigade-orks","name":"Keep It Runnin\u2019","cp":1,"type":null,"phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Infantry","Orks"],"text":""}]},{"id":"brute-bosses","name":"Brute Bosses","dp":1,"forceDispositions":["Purge the Foe"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"ard-as-nails-orks","name":"\u2019Ard As Nails","text":"","phases":["fight"]}],"enhancements":[{"id":"surly-as-a-squiggoth-brute-bosses-orks","name":"Surly as a Squiggoth","cost":25,"detachmentId":"brute-bosses","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Infantry","Warboss"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"brutal-but-kunnin-brute-bosses-orks","name":"Brutal But Kunnin\u2019","cost":30,"detachmentId":"brute-bosses","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Warboss"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"blitzboss-brute-bosses-orks","name":"Blitzboss","cost":20,"detachmentId":"brute-bosses","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Warboss"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"proper-killy-brute-bosses-orks","name":"Proper Killy","cost":15,"detachmentId":"brute-bosses","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Warboss"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"morgogs-finkin-cap-brute-bosses-orks","name":"Morgog\u2019s Finkin\u2019 Cap","cost":50,"detachmentId":"brute-bosses","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Warboss"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":["movement"]},{"id":"da-gobshot-thunderbuss-brute-bosses-orks","name":"Da Gobshot Thunderbuss","cost":20,"detachmentId":"brute-bosses","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Warboss"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[]},{"id":"bully-boyz","name":"Bully Boyz","dp":1,"forceDispositions":["Purge the Foe"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"displays-of-savagery-orks","name":"Displays of Savagery","text":"","phases":[]}],"enhancements":[{"id":"wimp-kickaz-upgrade-bully-boyz-orks","name":"Wimp-kickaz (Upgrade)","cost":15,"detachmentId":"bully-boyz","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["nobz",[]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"tellyporta-boss-bully-boyz-orks","name":"Tellyporta Boss","cost":20,"detachmentId":"bully-boyz","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Mega Armour"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"armed-to-da-teef-bully-boyz-orks","name":"Armed To Da Teef","cp":1,"type":null,"phases":["shooting","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"hulking-brutes-bully-boyz-orks","name":"Hulking Brutes","cp":1,"type":null,"phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"too-arrogant-to-die-bully-boyz-orks","name":"Too Arrogant to Die","cp":1,"type":null,"phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"da-big-hunt","name":"Da Big Hunt","dp":1,"forceDispositions":["Purge the Foe"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"da-hunt-is-on-orks","name":"Da Hunt Is On","text":"","phases":[]}],"enhancements":[{"id":"glory-hog-da-big-hunt-orks","name":"Glory Hog","cost":25,"detachmentId":"da-big-hunt","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Beast Snagga"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"it-came-from-da-drops-da-big-hunt-orks","name":"It Came from da Drops","cost":20,"detachmentId":"da-big-hunt","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["beastboss-on-squigosaur",[]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"instinctive-hunters-da-big-hunt-orks","name":"Instinctive Hunters","cp":1,"type":null,"phases":["fight"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Beast Snagga"],"text":""},{"id":"where-dya-fink-youre-going-da-big-hunt-orks","name":"Where D\u2019ya Fink You\u2019re Going?","cp":1,"type":null,"phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"goaded-into-action-da-big-hunt-orks","name":"Goaded Into Action","cp":1,"type":null,"phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Beast Snagga"],"text":""}]},{"id":"dread-mob","name":"Dread Mob","dp":1,"forceDispositions":["Purge the Foe"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"try-dat-button-orks","name":"Try Dat Button!","text":"","phases":["shooting","fight"]}],"enhancements":[{"id":"cybork-boosta-dread-mob-orks","name":"Cybork Boosta","cost":10,"detachmentId":"dread-mob","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Big Mek"]],"datasheetGroups":[["big-mek",[]],["mek",[]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"dreadherder-dread-mob-orks","name":"Dreadherder","cost":30,"detachmentId":"dread-mob","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Big Mek"]],"datasheetGroups":[["big-mek",[]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"stomping-juggernaut-dread-mob-orks","name":"Stomping Juggernaut","cp":1,"type":null,"phases":["movement","charge"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Orks","Walker"],"text":""},{"id":"dread-power-dread-mob-orks","name":"Dread Power","cp":1,"type":null,"phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Orks","Walker"],"text":""},{"id":"crazed-rampage-dread-mob-orks","name":"Crazed Rampage","cp":1,"type":null,"phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Orks","Walker"],"text":""}]},{"id":"flyboyz","name":"Flyboyz","dp":1,"forceDispositions":["Reconnaissance"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"skyborne-loons-orks","name":"Skyborne Loons","text":"","phases":[]}],"enhancements":[{"id":"flyboss-upgrade-flyboyz-orks","name":"Flyboss (Upgrade)","cost":20,"detachmentId":"flyboyz","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Aircraft","Orks"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"impulsive-recon-upgrade-flyboyz-orks","name":"Impulsive Recon (Upgrade)","cost":15,"detachmentId":"flyboyz","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Aircraft","Orks"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":["movement"]}],"stratagems":[{"id":"long-uncontrolled-bursts-flyboyz-orks","name":"LONG, UNCONTROLLED BURSTS","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"flyin-headbutt-flyboyz-orks","name":"FLYIN' HEADBUTT","cp":1,"type":null,"phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Orks"],"text":""},{"id":"whirligig-evasion-flyboyz-orks","name":"WHIRLIGIG EVASION","cp":1,"type":null,"phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Deffkoptas"],"text":""}]},{"id":"green-tide","name":"Green Tide","dp":1,"forceDispositions":["Take and Hold"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"mob-handed-brutality-orks","name":"Mob-Handed Brutality","text":"","phases":[]}],"enhancements":[{"id":"ferocious-show-off-green-tide-orks","name":"Ferocious Show-off","cost":15,"detachmentId":"green-tide","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Infantry","Orks"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"ardboyz-upgrade-green-tide-orks","name":"\u2019Ard Boyz","cost":25,"detachmentId":"green-tide","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["boyz",[]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"ere-we-go-green-tide-orks","name":"\u2019ERE WE GO","cp":1,"type":null,"phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"unbridled-carnage-green-tide-orks","name":"UNBRIDLED CARNAGE","cp":1,"type":null,"phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Boyz"],"text":""},{"id":"mob-mentality-green-tide-orks","name":"MOB MENTALITY","cp":1,"type":null,"phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Infantry","Orks"],"text":""}]},{"id":"kult-of-speed","name":"Kult of Speed","dp":1,"forceDispositions":["Reconnaissance"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"adrenaline-junkies-orks","name":"Adrenaline Junkies","text":"","phases":[]}],"enhancements":[{"id":"smoky-gubbinz-upgrade-kult-of-speed-orks","name":"Smoky Gubbinz (Upgrade)","cost":10,"detachmentId":"kult-of-speed","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Speed Freeks"]],"datasheetGroups":[],"excluded":["Aircraft"],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"competitive-streak-kult-of-speed-orks","name":"Competitive Streak","cost":15,"detachmentId":"kult-of-speed","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["deffkilla-wartrike",[]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"delicious-eating-squigs-kult-of-speed-orks","name":"DELICIOUS EATING SQUIGS","cp":1,"type":null,"phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Rukkatrukk Squigbuggies"],"text":""},{"id":"dakkastorm-kult-of-speed-orks","name":"Dakkastorm","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Speed Freeks"],"text":""},{"id":"speediest-freeks-kult-of-speed-orks","name":"Speediest Freeks","cp":1,"type":null,"phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Speed Freeks"],"text":""}]},{"id":"madcap-meks","name":"Madcap Meks","dp":1,"forceDispositions":["Disruption"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"unpredictable-genius-orks","name":"Unpredictable Genius","text":"","phases":["shooting"]}],"enhancements":[{"id":"mekwaaagh-mastermind-madcap-meks-orks","name":"Mekwaaagh! Mastermind","cost":30,"detachmentId":"madcap-meks","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Big Mek"]],"datasheetGroups":[["big-mek",[]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"temperamental-shokka-upgrade-madcap-meks-orks","name":"Temperamental Shokka (Upgrade)","cost":20,"detachmentId":"madcap-meks","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["big-mek-with-shokk-attack-gun",[]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":["shooting"]},{"id":"enhanced-runt-maw-upgrade-madcap-meks-orks","name":"Enhanced Runt-maw (Upgrade)","cost":10,"detachmentId":"madcap-meks","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["big-mek-with-shokk-attack-gun",[]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":["shooting"]}],"stratagems":[{"id":"vindictive-artillerists-madcap-meks-orks","name":"VINDICTIVE ARTILLERISTS","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Mek Gunz"],"text":""}]},{"id":"runt-swarm","name":"Runt Swarm","dp":1,"forceDispositions":["Priority Assets"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"sneaky-little-gitz-orks","name":"Sneaky Little Gitz","text":"","phases":[]}],"enhancements":[{"id":"extra-sneaky-upgrade-runt-swarm-orks","name":"Extra Sneaky (Upgrade)","cost":10,"detachmentId":"runt-swarm","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["gretchin",[]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"minefield-detail-upgrade-runt-swarm-orks","name":"Minefield Detail (Upgrade)","cost":10,"detachmentId":"runt-swarm","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["gretchin",[]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"scarper-runt-swarm-orks","name":"SCARPER!","cp":1,"type":null,"phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Gretchin"],"text":""},{"id":"infested-war-zone-runt-swarm-orks","name":"INFESTED WAR ZONE","cp":2,"type":null,"phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"grot-shields-runt-swarm-orks","name":"GROT SHIELDS","cp":1,"type":null,"phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Gretchin"],"text":""}]},{"id":"shoota-boyz","name":"Shoota Boyz","dp":1,"forceDispositions":["Purge the Foe"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"dakka-dakka-dakka-orks","name":"Dakka! Dakka! Dakka!","text":"","phases":[]}],"enhancements":[{"id":"supa-glowy-fing-shoota-boyz-orks","name":"Supa-glowy Fing","cost":25,"detachmentId":"shoota-boyz","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Infantry","Orks"]],"datasheetGroups":[],"excluded":["Psyker"],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"targetin-squigs-shoota-boyz-orks","name":"Targetin' Squigs","cost":20,"detachmentId":"shoota-boyz","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Big Mek"],["Warboss"]],"datasheetGroups":[["big-mek",[]],["bigboss",[]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"kustom-dakka-shoota-boyz-orks","name":"Kustom Dakka","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Infantry","Orks"],"text":""},{"id":"glowin-dakka-shoota-boyz-orks","name":"Glowin\u2019 Dakka","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Infantry","Orks"],"text":""},{"id":"never-enough-dakka-shoota-boyz-orks","name":"NEVER ENOUGH DAKKA","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Infantry","Orks"],"text":""}]},{"id":"taktikal-brigade","name":"Taktikal Brigade","dp":1,"forceDispositions":["Take and Hold"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"suspiciously-well-organised-orks","name":"Suspiciously Well Organised","text":"","phases":[]}],"enhancements":[{"id":"kill-kommanda-taktikal-brigade-orks","name":"Kill Kommanda","cost":20,"detachmentId":"taktikal-brigade","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Big Mek","Infantry"],["Infantry","Warboss"]],"datasheetGroups":[["big-mek",[]]],"excluded":[],"bodyguards":["kommandos"],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"throat-slittas-upgrade-taktikal-brigade-orks","name":"Throat-Slittas Upgrade","cost":15,"detachmentId":"taktikal-brigade","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["kommandos",[]],["stormboyz",[]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"while-their-backs-are-turned-taktikal-brigade-orks","name":"WHILE THEIR BACKS ARE TURNED","cp":1,"type":null,"phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"mind-mostly-on-the-mission-taktikal-brigade-orks","name":"MIND MOSTLY ON THE MISSION","cp":1,"type":null,"phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"dubious-restraint-taktikal-brigade-orks","name":"DUBIOUS RESTRAINT","cp":1,"type":null,"phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"war-horde","name":"War Horde","dp":3,"forceDispositions":["Take and Hold","Purge the Foe"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"get-stuck-in-orks","name":"Get Stuck In","text":"","phases":[]}],"enhancements":[{"id":"headwoppas-killchoppa-war-horde-orks","name":"Headwoppa's Killchoppa","cost":15,"detachmentId":"war-horde","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Orks"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"da-boss-is-watchin-war-horde-orks","name":"Da Boss is Watchin'","cost":25,"detachmentId":"war-horde","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Orks"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":["movement"]},{"id":"kunnin-but-brutal-war-horde-orks","name":"Kunnin\u2019 But Brutal","cost":20,"detachmentId":"war-horde","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Orks"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"follow-me-ladz-war-horde-orks","name":"Follow Me Ladz","cost":20,"detachmentId":"war-horde","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Orks"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"breakin-heads-war-horde-orks","name":"BREAKIN' HEADS","cp":1,"type":null,"phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Infantry","Orks"],"text":""},{"id":"hit-em-harder-war-horde-orks","name":"HIT \u2019EM HARDER","cp":1,"type":null,"phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Orks"],"text":""},{"id":"fungus-fuel-injection-war-horde-orks","name":"FUNGUS-FUEL INJECTION","cp":1,"type":null,"phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Orks"],"text":""},{"id":"close-range-dakka-war-horde-orks","name":"CLOSE-RANGE DAKKA","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"orks-is-never-beaten-war-horde-orks","name":"Orks Is Never Beaten","cp":1,"type":null,"phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Orks"],"text":""},{"id":"mow-em-down-war-horde-orks","name":"MOW \u2019EM DOWN","cp":1,"type":null,"phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Orks","Vehicle"],"text":""}]},{"id":"wreckas","name":"Wreckas","dp":1,"forceDispositions":["Priority Assets"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"wreckin-and-lootin-orks","name":"Wreckin\u2019 and Lootin\u2019","text":"","phases":["shooting"]}],"enhancements":[{"id":"kaptins-hat-wreckas-orks","name":"Kaptin's Hat","cost":25,"detachmentId":"wreckas","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Infantry","Warboss"],["Big Mek","Infantry"]],"datasheetGroups":[["big-mek",[]]],"excluded":[],"bodyguards":["flash-gitz"],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"supa-snazz-dakka-upgrade-wreckas-orks","name":"Supa-Snazz Dakka Upgrade","cost":25,"detachmentId":"wreckas","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["flash-gitz",[]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"drive-by-bustin-wreckas-orks","name":"DRIVE-BY BUSTIN\u2019","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Orks","Transport"],"text":""},{"id":"grab-it-wreckas-orks","name":"GRAB IT","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"gun-crazy-show-offs-wreckas-orks","name":"GUN-CRAZY SHOW-OFFS","cp":1,"type":null,"phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"wurrband","name":"Wurrband","dp":1,"forceDispositions":["Disruption"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"powers-of-da-waaagh-orks","name":"Powers Of Da Waaagh!","text":"","phases":["movement","fight"]}],"enhancements":[{"id":"da-krunch-wurrband-orks","name":"Da Krunch","cost":10,"detachmentId":"wurrband","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Orks","Psyker"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"eadbanger-wurrband-orks","name":"'Eadbanger","cost":15,"detachmentId":"wurrband","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Orks","Psyker"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"warphead-wurrband-orks","name":"Warphead","cost":25,"detachmentId":"wurrband","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Orks","Psyker"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[]}]});
+// Generated by tools/build-data.mjs from @alpaca-software/40kdc-data@1.5.5. Do not edit by hand.
+// Compact tuples:
+//   points:           [models, modelsMax|null, cost, firstCopy|null, lastCopy|null]
+//   detachmentPoints: [detachmentId, models, modelsMax|null, cost, firstCopy|null, lastCopy|null]
+//   wargearCosts:     [itemId, cost per copy]
+//   loadout items:    [itemId, count]; limit points: [fromModels, maxChoices, maxPerChoice|null]; caps: [itemId, max]
+//   sizes[].splits[]: rows = models per loadout row; loadout.rows[r][m] = { mode, picks: [slot][pick] = choice index }
+
+FACTION_LIBRARY.register({
+  id: "orks",
+  name: "Orks",
+  parentId: null,
+  keywords: ["Orks"],
+  alliance: "Xenos",
+  armyRules: [
+    {
+      id: "waaagh-orks",
+      name: "Waaagh!",
+      sections: [],
+      phases: [],
+      text: "You can re-roll the Advance roll.\nWhile this unit is riled up, this unit has a 5+ invulnerable save.\nWhile this unit is riled up, ranged weapons equipped by models in this unit gain [ASSAULT].\nWhen this unit is selected to make an Advance move, while this unit is riled up, the triggering unit is eligible to declare a charge even if it Advanced this turn.\nAt the start of the Command phase, you can use this ability, once per battle per army, until the end of the next turn, friendly ORKS units with the Waaagh ability are riled up.",
+      generated: true,
+      quality: null
+    },
+    {
+      id: "da-boss-orks",
+      name: "Da Boss",
+      sections: [],
+      phases: [],
+      text: "At the start of the battle round, while this model has the Da Boss ability and this model is the Warlord, you gain 1 CP.",
+      generated: true,
+      quality: null
+    },
+    {
+      id: "unstable-energies-orks",
+      name: "Unstable energies",
+      sections: [],
+      phases: [],
+      text: "At the start of the battle round, friendly ORKS PSYKER units' psychic level becomes their Psyker Level characteristic.",
+      generated: true,
+      quality: null
+    },
+    {
+      id: "special-move-types-orks",
+      name: "Special Move Types",
+      sections: [],
+      phases: [],
+      text: "Pulse Jet move:\n  - The unit can move up to D6+18\".\n  - While it moves, this unit can move over terrain features and models as though they were not there; this unit ignores vertical distances when it moves; this unit cannot end a move within Engagement Range of any enemy unit.\n  - After it moves, until the end of the turn, this unit cannot declare a charge; until the end of the turn, this unit cannot start an Action; until the start of your next turn, subtract 1 from the attacking unit's Hit rolls.\nAssault Disembark move (the Assault mode of a Disembark move):\n  - Each model is set up wholly within 3\" of that Transport.\n  - A unit can make this move only if this unit is embarked and the Transport this unit is embarked within is on the battlefield and this unit did not embark this phase and not (the Transport this unit is embarked within advanced this phase or the Transport this unit is embarked within fell back this phase).",
+      generated: true,
+      quality: null
+    }
+  ],
+  keywordLimits: [],
+  choiceGroups: [],
+  units: [
+    {
+      id: "bannernob",
+      name: "Bannernob",
+      aliases: [],
+      bsdata: ["3b35-92f5-bd1a-af8d"],
+      itemRefs: {
+        "64da-fae7-507d-8b18": "shoota-bannernob",
+        "b2ed-fcb0-cba1-63c4": "shoota-bannernob",
+        "d034-cadd-41e5-dc21": "kustom-choppa-bannernob"
+      },
+      role: "character",
+      attachmentRole: "support",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Bannernob"],
+      factionKeywords: ["Orks"],
+      owned: ["Infantry", "Character", "Bannernob", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 30, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["waaagh-orks", "waaagh-banner-orks", "support"],
+      profiles: [{ name: "Bannernob", stats: { M: "6\"", T: "5", SV: "4+", W: "4", LD: "7+", OC: "3", INV: "5+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "shoota-bannernob",
+          name: "Shoota",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Shoota",
+              range: "18\"",
+              a: "2",
+              skill: "5+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Lethal Hits (not vs Monster / Vehicle)", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "kustom-choppa-bannernob",
+          name: "Kustom Choppa",
+          type: "melee",
+          profiles: [{ name: "Kustom Choppa", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-2", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "waaagh-banner-orks",
+          name: "Waaagh! Banner",
+          label: "Waaagh! Banner",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Add 1 to this unit's Charge rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "support",
+          name: "Support",
+          label: "Support",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Bannernob",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "shoota-bannernob": "Shoota", "kustom-choppa-bannernob": "Kustom Choppa" },
+      loadout: {
+        rows: [
+          {
+            name: "Bannernob",
+            label: "Bannernob",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["kustom-choppa-bannernob", 1], ["shoota-bannernob", 1]]] }],
+            alternate: [],
+            template: [["kustom-choppa-bannernob", 1], ["shoota-bannernob", 1]],
+            bare: 0,
+            caps: [["kustom-choppa-bannernob", 1], ["shoota-bannernob", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["boyz", "nobz"], groups: [] }
+    },
+    {
+      id: "battlewagon",
+      name: "Battlewagon",
+      aliases: [],
+      bsdata: ["306a-b2ac-aaf1-9a7c"],
+      itemRefs: {
+        "1fa0-d99a-154f-ffd8": "big-shoota",
+        "7142-4c07-8072-8474": "big-shoota",
+        "13e7-e408-69ab-5aef": "grabbin-klaw",
+        "3e1a-c27b-7ef-a2d6": "wreckin-ball"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Transport", "Battlewagon", "Frame", "Wagon"],
+      factionKeywords: ["Orks"],
+      owned: ["Vehicle", "Transport", "Battlewagon", "Frame", "Wagon", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 160, 1, 2], [1, null, 180, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["deadly-demise", "firing-deck", "mobile-fortress-orks", "damaged", "waaagh-orks"],
+      profiles: [{ name: "Battlewagon", stats: { M: "10\"", T: "11", SV: "3+", W: "16", LD: "7+", OC: "5", INV: "6+" }, notes: "" }],
+      base: "Hull",
+      weapons: [
+        {
+          id: "big-shoota",
+          name: "Big shoota",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Big shoota",
+              range: "36\"",
+              a: "3",
+              skill: "5+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Lethal Hits (not vs Monster / Vehicle)", "Rapid Fire 2"]
+            }
+          ]
+        },
+        {
+          id: "grabbin-klaw",
+          name: "Grabbin\u2019 Klaw",
+          type: "melee",
+          profiles: [
+            { name: "Grabbin\u2019 Klaw", range: "Melee", a: "2", skill: "3+", s: "10", ap: "-2", d: "2", abilities: ["Extra Attacks"] }
+          ]
+        },
+        {
+          id: "wreckin-ball",
+          name: "Wreckin\u2019 Ball",
+          type: "melee",
+          profiles: [
+            {
+              name: "Wreckin\u2019 Ball",
+              range: "Melee",
+              a: "1",
+              skill: "3+",
+              s: "10",
+              ap: "0",
+              d: "D6",
+              abilities: ["Extra Attacks", "Cleave 2"]
+            }
+          ]
+        },
+        {
+          id: "crushin-bulk",
+          name: "Crushin\u2019 Bulk",
+          type: "melee",
+          profiles: [{ name: "Crushin\u2019 Bulk", range: "Melee", a: "6", skill: "3+", s: "8", ap: "-2", d: "2", abilities: ["Cleave 1"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "firing-deck",
+          name: "Firing Deck",
+          label: "Firing Deck 11",
+          kind: "core",
+          wargear: null,
+          phases: ["movement", "shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "mobile-fortress-orks",
+          name: "Mobile Fortress",
+          label: "Mobile Fortress",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Against ranged attacks, subtract 1 from the Damage characteristic of the attacking unit's attacks.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-6 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 22, excluded: [] },
+      rows: [
+        {
+          name: "Battlewagon",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "big-shoota": "Big shoota",
+        "grabbin-klaw": "Grabbin\u2019 Klaw",
+        "wreckin-ball": "Wreckin\u2019 Ball",
+        "crushin-bulk": "Crushin\u2019 Bulk"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Battlewagon",
+            label: "Battlewagon",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["grabbin-klaw", 1]]] },
+              { picks: 1, repeats: false, choices: [[], [["wreckin-ball", 1]]] },
+              { picks: 1, repeats: false, choices: [[["crushin-bulk", 1]]] },
+              { picks: 4, repeats: true, choices: [[], [["big-shoota", 1]]] }
+            ],
+            alternate: [],
+            template: [["crushin-bulk", 1]],
+            bare: 0,
+            caps: [["crushin-bulk", 1], ["grabbin-klaw", 1], ["wreckin-ball", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        { models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [0], [0, 0, 0, 0]] }]], unit: [] } }] }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "beast-snagga-boyz",
+      name: "Beast Snagga Boyz",
+      aliases: [],
+      bsdata: [],
+      itemRefs: {},
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Battleline", "Beast Snagga", "Mob", "Beast Snagga Boyz"],
+      factionKeywords: ["Orks"],
+      owned: ["Infantry", "Battleline", "Beast Snagga", "Mob", "Beast Snagga Boyz", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[10, null, 80, 1, 3], [20, null, 160, 1, 3], [10, null, 90, 4, null], [20, null, 170, 4, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["mobbed-orks", "waaagh-orks"],
+      profiles: [
+        { name: "Beast Snagga Boy", stats: { M: "6\"", T: "5", SV: "5+", W: "1", LD: "7+", OC: "2", INV: "-" }, notes: "" },
+        { name: "Nob", stats: { M: "6\"", T: "5", SV: "5+", W: "3", LD: "7+", OC: "2", INV: "-" }, notes: "" }
+      ],
+      base: "32mm",
+      weapons: [
+        {
+          id: "choppa-beast-snagga-boyz",
+          name: "Choppa",
+          type: "melee",
+          profiles: [
+            {
+              name: "Hunter",
+              range: "Melee",
+              a: "3",
+              skill: "3+",
+              s: "6",
+              ap: "-2",
+              d: "1",
+              abilities: ["Hunter (Monster)", "Hunter (Vehicle)", "Only vs Monster / Vehicle"]
+            },
+            { name: "Standard", range: "Melee", a: "3", skill: "3+", s: "5", ap: "-1", d: "1", abilities: [] }
+          ]
+        },
+        {
+          id: "power-snappa",
+          name: "Power Snappa",
+          type: "melee",
+          profiles: [
+            {
+              name: "Power Snappa",
+              range: "Melee",
+              a: "3",
+              skill: "3+",
+              s: "8",
+              ap: "-2",
+              d: "2",
+              abilities: ["Anti-Monster 4+", "Anti-Vehicle 4+"]
+            }
+          ]
+        },
+        {
+          id: "slugga",
+          name: "Slugga",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Slugga",
+              range: "12\"",
+              a: "1",
+              skill: "5+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Close-quarters", "Lethal Hits (not vs Monster / Vehicle)"]
+            }
+          ]
+        },
+        {
+          id: "thump-gun",
+          name: "Thump Gun",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Thump Gun",
+              range: "18\"",
+              a: "3",
+              skill: "5+",
+              s: "6",
+              ap: "0",
+              d: "2",
+              abilities: ["Anti-Monster 4+", "Anti-Vehicle 4+"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "mobbed-orks",
+          name: "Mobbed",
+          label: "Mobbed",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this unit ends a Charge move:\n  For each enemy unit with the MONSTER or VEHICLE keyword within Engagement Range of this unit:\n    - Unless this unit contains 13 or more models, that unit must take a Battle-shock test, applying -1 to that test.\n    - Unless this unit does not contain 13 or more models, if this unit contains 13 or more models, that unit must take a Battle-shock test, applying -2 to that test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Beast Snagga Boy",
+          min: 9,
+          max: 18,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Nob",
+          min: 1,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "choppa-beast-snagga-boyz": "Choppa", "power-snappa": "Power Snappa", slugga: "Slugga", "thump-gun": "Thump Gun" },
+      loadout: {
+        rows: [
+          {
+            name: "Beast Snagga Boy",
+            label: "Beast Snagga Boy",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["thump-gun", 1]]] },
+              { picks: 1, repeats: false, choices: [[["choppa-beast-snagga-boyz", 1], ["slugga", 1]]] }
+            ],
+            alternate: [],
+            template: [["choppa-beast-snagga-boyz", 1], ["slugga", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          },
+          {
+            name: "Nob",
+            label: "Nob",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["power-snappa", 1], ["slugga", 1]]] }],
+            alternate: [],
+            template: [["power-snappa", 1], ["slugga", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [{ row: "Beast Snagga Boy", points: [[10, 1, null], [20, 2, null]], choices: [[["thump-gun", 1]]] }],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [9, 1],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ],
+                  [{ mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 20,
+          splits: [
+            {
+              rows: [18, 2],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ],
+                  [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "beastboss",
+      name: "Beastboss",
+      aliases: [],
+      bsdata: ["5a5d-c5a4-39b8-4a3f"],
+      itemRefs: { "64da-fae7-507d-8b18": "shoota-beastboss" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Beast Snagga", "Warboss", "Beastboss"],
+      factionKeywords: ["Orks"],
+      owned: ["Infantry", "Character", "Beast Snagga", "Warboss", "Beastboss", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 85, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["dodge-dis-orks", "keep-huntin-orks", "leader", "feel-no-pain", "da-boss-orks", "waaagh-orks"],
+      profiles: [{ name: "Beastboss", stats: { M: "6\"", T: "6", SV: "4+", W: "6", LD: "6+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "50mm",
+      weapons: [
+        {
+          id: "shoota-beastboss",
+          name: "Shoota",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Shoota",
+              range: "18\"",
+              a: "2",
+              skill: "4+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Lethal Hits (not vs Monster / Vehicle)", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "beast-snagga-klaw-and-beastchoppa",
+          name: "Beast Snagga Klaw and Beastchoppa",
+          type: "melee",
+          profiles: [
+            {
+              name: "Beast Snagga Klaw and Beastchoppa",
+              range: "Melee",
+              a: "6",
+              skill: "2+",
+              s: "12",
+              ap: "-2",
+              d: "2",
+              abilities: ["Sustained Hits 2 (vs Monster / Vehicle)"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "dodge-dis-orks",
+          name: "Dodge Dis",
+          label: "Dodge Dis",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Add 1 to this unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "keep-huntin-orks",
+          name: "Keep Huntin\u2019",
+          label: "Keep Huntin\u2019",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this unit starts a move, you can use this ability or when this unit ends a move, you can use this ability, during your Movement phase, until the start of your next turn:\n  - Select one friendly BEAST SNAGGA unit within 6\" of this unit:\n    - That unit is no longer Battle-shocked.\n    - That unit is riled up.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 6+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "da-boss-orks",
+          name: "Da Boss",
+          label: "Da Boss",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Beastboss",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "shoota-beastboss": "Shoota", "beast-snagga-klaw-and-beastchoppa": "Beast Snagga Klaw and Beastchoppa" },
+      loadout: {
+        rows: [
+          {
+            name: "Beastboss",
+            label: "Beastboss",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["beast-snagga-klaw-and-beastchoppa", 1], ["shoota-beastboss", 1]]] }],
+            alternate: [],
+            template: [["beast-snagga-klaw-and-beastchoppa", 1], ["shoota-beastboss", 1]],
+            bare: 0,
+            caps: [["beast-snagga-klaw-and-beastchoppa", 1], ["shoota-beastboss", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["beast-snagga-boyz"], groups: [] }
+    },
+    {
+      id: "beastboss-on-squigosaur",
+      name: "Beastboss on Squigosaur",
+      aliases: [],
+      bsdata: ["a8b7-351-d911-a4d6"],
+      itemRefs: { "6084-9fb5-76d2-8487": "beastchoppa", "4dcd-5d7f-65c2-245b": "squigosaurs-jaws" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Character", "Beast Snagga", "Warboss", "Beastboss on Squigosaur", "Monster"],
+      factionKeywords: ["Orks"],
+      owned: ["Character", "Beast Snagga", "Warboss", "Beastboss on Squigosaur", "Monster", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 140, 1, 2], [1, null, 155, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "boss-of-da-hunt-orks",
+        "feel-no-pain",
+        "thundering-stampede-orks",
+        "keep-huntin-beastboss-on-squigosaur-orks",
+        "da-boss-orks",
+        "waaagh-orks"
+      ],
+      profiles: [
+        { name: "Beastboss on Squigosaur", stats: { M: "10\"", T: "9", SV: "3+", W: "10", LD: "6+", OC: "3", INV: "5+" }, notes: "" }
+      ],
+      base: "80mm",
+      weapons: [
+        {
+          id: "beastchoppa",
+          name: "Beastchoppa",
+          type: "melee",
+          profiles: [
+            {
+              name: "Hunter",
+              range: "Melee",
+              a: "6",
+              skill: "2+",
+              s: "12",
+              ap: "-2",
+              d: "D6",
+              abilities: ["Hunter (Monster)", "Hunter (Vehicle)", "Only vs Monster / Vehicle"]
+            },
+            { name: "Standard", range: "Melee", a: "6", skill: "2+", s: "6", ap: "-2", d: "2", abilities: ["Cleave 1"] }
+          ]
+        },
+        {
+          id: "slugga",
+          name: "Slugga",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Slugga",
+              range: "12\"",
+              a: "1",
+              skill: "5+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Close-quarters", "Lethal Hits (not vs Monster / Vehicle)"]
+            }
+          ]
+        },
+        {
+          id: "squigosaurs-jaws",
+          name: "Squigosaur\u2019s Jaws",
+          type: "melee",
+          profiles: [
+            {
+              name: "Squigosaur\u2019s Jaws",
+              range: "Melee",
+              a: "3",
+              skill: "3+",
+              s: "7",
+              ap: "-2",
+              d: "3",
+              abilities: ["Anti-Monster 3+", "Anti-Vehicle 3+", "Extra Attacks"]
+            }
+          ]
+        },
+        {
+          id: "thump-gun",
+          name: "Thump Gun",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Thump Gun",
+              range: "18\"",
+              a: "3",
+              skill: "5+",
+              s: "6",
+              ap: "0",
+              d: "2",
+              abilities: ["Anti-Monster 4+", "Anti-Vehicle 4+"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "boss-of-da-hunt-orks",
+          name: "Boss of da Hunt",
+          label: "Boss of da Hunt",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this unit is within 3\" of a friendly BEAST SNAGGA unit (excluding CHARACTER MONSTER units), this unit gains the Lone Operative ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 5+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "thundering-stampede-orks",
+          name: "Thundering Stampede (Aura)",
+          label: "Thundering Stampede (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While a friendly BEAST SNAGGA unit is within 6\" of this unit, add 1 to that unit's Charge rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "keep-huntin-beastboss-on-squigosaur-orks",
+          name: "Keep Huntin\u2019! (Once per battle round, per army)",
+          label: "Keep Huntin\u2019! (Once per battle round, per army)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this unit starts a move, you can use this ability or when this unit ends a move, you can use this ability, during your Movement phase, until the start of your next turn:\n  - Select one friendly BEAST SNAGGA unit within 6\" of this unit:\n    - That unit is no longer Battle-shocked.\n    - That unit is riled up.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "da-boss-orks",
+          name: "Da Boss",
+          label: "Da Boss",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Beastboss on Squigosaur",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { beastchoppa: "Beastchoppa", slugga: "Slugga", "squigosaurs-jaws": "Squigosaur\u2019s Jaws", "thump-gun": "Thump Gun" },
+      loadout: {
+        rows: [
+          {
+            name: "Beastboss on Squigosaur",
+            label: "Beastboss on Squigosaur",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["thump-gun", 1]]] },
+              { picks: 1, repeats: false, choices: [[["beastchoppa", 1], ["slugga", 1], ["squigosaurs-jaws", 1]]] }
+            ],
+            alternate: [],
+            template: [["beastchoppa", 1], ["slugga", 1], ["squigosaurs-jaws", 1]],
+            bare: 0,
+            caps: [["beastchoppa", 1], ["slugga", 1], ["squigosaurs-jaws", 1], ["thump-gun", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["squighog-boyz"], groups: [] }
+    },
+    {
+      id: "big-mek",
+      name: "Big Mek",
+      aliases: [],
+      bsdata: ["fbee-427a-1c46-f621"],
+      itemRefs: {
+        "673b-c3e-6682-ae28": "drilla",
+        "3a32-9786-f13e-4939": "kustom-mega-blasta",
+        "7242-bca9-a3c7-ba6a": "kustom-mega-blasta",
+        "a325-d197-5553-a355": "power-klaw-big-mek",
+        "6b75-9f52-e1fa-681b": "traktor-blasta"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Big Mek", "Explosives"],
+      factionKeywords: ["Orks"],
+      owned: ["Infantry", "Character", "Big Mek", "Explosives", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 100, 1, 2], [1, null, 115, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["more-dakka-orks", "shokk-boosta-orks", "leader", "waaagh-orks"],
+      profiles: [{ name: "Big Mek", stats: { M: "6\"", T: "5", SV: "3+", W: "6", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "50mm",
+      weapons: [
+        {
+          id: "drilla",
+          name: "Drilla",
+          type: "melee",
+          profiles: [{ name: "Drilla", range: "Melee", a: "3", skill: "3+", s: "12", ap: "-3", d: "3", abilities: [] }]
+        },
+        {
+          id: "kustom-mega-blasta",
+          name: "Kustom mega-blasta",
+          type: "ranged",
+          profiles: [{ name: "Kustom Mega-blasta", range: "24\"", a: "3", skill: "4+", s: "9", ap: "-2", d: "3", abilities: ["Hazardous"] }]
+        },
+        {
+          id: "power-klaw-big-mek",
+          name: "Power klaw",
+          type: "melee",
+          profiles: [{ name: "Power Klaw", range: "Melee", a: "5", skill: "3+", s: "10", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "traktor-blasta",
+          name: "Traktor blasta",
+          type: "ranged",
+          profiles: [
+            { name: "Traktor Blasta", range: "24\"", a: "3", skill: "4+", s: "6", ap: "-2", d: "D3+3", abilities: ["Anti-Fly 2+"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "more-dakka-orks",
+          name: "More Dakka",
+          label: "More Dakka",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Ranged weapons equipped by models in this unit gain [IGNORES COVER].\nWhile this unit is riled up, ranged weapons equipped by models in this unit gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "shokk-boosta-orks",
+          name: "Shokk-boosta",
+          label: "Shokk-boosta",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "During your Movement phase, until the end of the phase:\n  - When this unit is selected to make an Advance move, you can use this ability:\n    - This unit's Advance rolls count as 6.\n    - This unit can move over models as though they were not there.\n  - When this unit ends an Advance move, this unit must take a Hazard test for each model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Big Mek",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        drilla: "Drilla",
+        "kustom-mega-blasta": "Kustom mega-blasta",
+        "power-klaw-big-mek": "Power klaw",
+        "traktor-blasta": "Traktor blasta"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Big Mek",
+            label: "Big Mek",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["drilla", 1]], [["power-klaw-big-mek", 1]]] },
+              { picks: 1, repeats: false, choices: [[["kustom-mega-blasta", 1]], [["traktor-blasta", 1]]] }
+            ],
+            alternate: [],
+            template: [["kustom-mega-blasta", 1], ["power-klaw-big-mek", 1]],
+            bare: 0,
+            caps: [["drilla", 1], ["kustom-mega-blasta", 1], ["power-klaw-big-mek", 1], ["traktor-blasta", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["boyz", "breaka-boyz", "flash-gitz", "mek-gunz", "nobz", "tankbustas"], groups: [] }
+    },
+    {
+      id: "big-mek-dakkarig",
+      name: "Big Mek Dakkarig",
+      aliases: [],
+      bsdata: ["78a7-cf35-aa8d-c420"],
+      itemRefs: { "f51b-ebb2-a713-b492": "blitzkannon", "6feb-277f-7f31-504a": "stompy-feet-big-mek-dakkarig" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Walker", "Big Mek", "Character", "Vehicle", "Big Mek Dakkarig"],
+      factionKeywords: ["Orks"],
+      owned: ["Walker", "Big Mek", "Character", "Vehicle", "Big Mek Dakkarig", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 160, 1, 2], [1, null, 180, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["blitz-dem-gitz-orks", "even-more-dakka-orks", "deadly-demise", "waaagh-orks"],
+      profiles: [{ name: "Big Mek Dakkarig", stats: { M: "8\"", T: "8", SV: "3+", W: "11", LD: "7+", OC: "3", INV: "5+" }, notes: "" }],
+      base: "90mm",
+      weapons: [
+        {
+          id: "blitzkannon",
+          name: "Blitzkannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Blitzkannon",
+              range: "24\"",
+              a: "8",
+              skill: "4+",
+              s: "7",
+              ap: "-2",
+              d: "2",
+              abilities: ["Lethal Hits (not vs Monster / Vehicle)", "Ignores Cover"]
+            }
+          ]
+        },
+        {
+          id: "stompy-feet-big-mek-dakkarig",
+          name: "Stompy Feet",
+          type: "melee",
+          profiles: [{ name: "Stompy Feet", range: "Melee", a: "4", skill: "3+", s: "6", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "multi-busta-launcha",
+          name: "Multi-busta Launcha",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Multi-busta Launcha",
+              range: "24\"",
+              a: "6",
+              skill: "5+",
+              s: "10",
+              ap: "-2",
+              d: "3",
+              abilities: ["Ignores Cover", "Lethal Hits"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "blitz-dem-gitz-orks",
+          name: "Blitz Dem Gitz",
+          label: "Blitz Dem Gitz",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "During your Shooting phase against a unit that is not a MONSTER or VEHICLE, improve the Attacks characteristic of ranged blitzkannon weapons equipped by models in this unit by 6.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "even-more-dakka-orks",
+          name: "Even More Dakka",
+          label: "Even More Dakka",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this unit is riled up, ranged weapons equipped by models in this unit gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 1",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Big Mek Dakkarig",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { blitzkannon: "Blitzkannon", "stompy-feet-big-mek-dakkarig": "Stompy Feet", "multi-busta-launcha": "Multi-busta Launcha" },
+      loadout: {
+        rows: [
+          {
+            name: "Big Mek Dakkarig",
+            label: "Big Mek Dakkarig",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["blitzkannon", 1], ["multi-busta-launcha", 1], ["stompy-feet-big-mek-dakkarig", 1]]] }
+            ],
+            alternate: [],
+            template: [["blitzkannon", 1], ["multi-busta-launcha", 1], ["stompy-feet-big-mek-dakkarig", 1]],
+            bare: 0,
+            caps: [["blitzkannon", 1], ["multi-busta-launcha", 1], ["stompy-feet-big-mek-dakkarig", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "big-mek-in-mega-armour",
+      name: "Big Mek in Mega Armour",
+      aliases: [],
+      bsdata: ["95e9-6da3-5e75-2566"],
+      itemRefs: {
+        "1fcb-dc8b-d7f0-8867": "killsaw",
+        "7da1-5006-14ad-879": "killsaw",
+        "8ca4-9bdd-d210-624d": "killsaw",
+        "a3d0-1971-d5df-1651": "killsaw",
+        "f2b6-081e-9852-f9b9": "killsaw",
+        "ac6f-9310-e9ac-678": "kombi-weapon-big-mek-in-mega-armour",
+        "3a32-9786-f13e-4939": "kustom-mega-blasta",
+        "7242-bca9-a3c7-ba6a": "kustom-mega-blasta",
+        "3d2f-5a70-0d67-bce8": "kustom-shoota-big-mek-in-mega-armour",
+        "8bba-d0bf-1102-2131": "kustom-shoota-big-mek-in-mega-armour",
+        "a325-d197-5553-a355": "power-klaw-big-mek-in-mega-armour",
+        "82cc-4b0b-8e55-bf48": "tellyport-blasta"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Mega Armour", "Big Mek in Mega Armour", "Big Mek", "Explosives"],
+      factionKeywords: ["Orks"],
+      owned: ["Infantry", "Character", "Mega Armour", "Big Mek in Mega Armour", "Big Mek", "Explosives", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 90, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["fix-dat-armour-up-orks", "kustom-force-field-orks", "more-dakka-orks", "leader", "waaagh-orks"],
+      profiles: [{ name: "Big Mek in Mega Armour", stats: { M: "5\"", T: "6", SV: "2+", W: "5", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "killsaw",
+          name: "Killsaw",
+          type: "melee",
+          profiles: [{ name: "Killsaw", range: "Melee", a: "3", skill: "4+", s: "10", ap: "-2", d: "3", abilities: [] }]
+        },
+        {
+          id: "kombi-weapon-big-mek-in-mega-armour",
+          name: "Kombi-weapon",
+          type: "ranged",
+          profiles: [
+            { name: "Kill Shot", range: "24\"", a: "1", skill: "4+", s: "10", ap: "-2", d: "3", abilities: [] },
+            { name: "Point Blank", range: "12\"", a: "3", skill: "N/A", s: "5", ap: "0", d: "1", abilities: ["Blast 1", "Torrent"] },
+            {
+              name: "Shoota",
+              range: "18\"",
+              a: "2",
+              skill: "4+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Lethal Hits (not vs Monster / Vehicle)", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "kustom-mega-blasta",
+          name: "Kustom mega-blasta",
+          type: "ranged",
+          profiles: [{ name: "Kustom Mega-blasta", range: "24\"", a: "3", skill: "4+", s: "9", ap: "-2", d: "3", abilities: ["Hazardous"] }]
+        },
+        {
+          id: "kustom-shoota-big-mek-in-mega-armour",
+          name: "Kustom shoota",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Aimed",
+              range: "18\"",
+              a: "4",
+              skill: "4+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Rapid Fire 2", "Lethal Hits (not vs Monster / Vehicle)"]
+            },
+            {
+              name: "Point Blank",
+              range: "6\"",
+              a: "D3+3",
+              skill: "N/A",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Torrent", "Close-quarters"]
+            }
+          ]
+        },
+        {
+          id: "power-klaw-big-mek-in-mega-armour",
+          name: "Power klaw",
+          type: "melee",
+          profiles: [{ name: "Power Klaw", range: "Melee", a: "3", skill: "3+", s: "10", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "tellyport-blasta",
+          name: "Tellyport blasta",
+          type: "ranged",
+          profiles: [{ name: "Tellyport Blasta", range: "12\"", a: "6", skill: "4+", s: "9", ap: "-2", d: "3", abilities: ["Blast 1"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "fix-dat-armour-up-orks",
+          name: "Fix Dat Armour Up",
+          label: "Fix Dat Armour Up",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Once per battle per unit, during your Command phase, this unit regains up to 3 lost wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "kustom-force-field-orks",
+          name: "Kustom Force Field",
+          label: "Kustom Force Field",
+          kind: "unit",
+          wargear: "kustom-force-field",
+          phases: [],
+          text: "Against ranged attacks, this unit has a 4+ invulnerable save.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "more-dakka-orks",
+          name: "More Dakka",
+          label: "More Dakka",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Ranged weapons equipped by models in this unit gain [IGNORES COVER].\nWhile this unit is riled up, ranged weapons equipped by models in this unit gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Big Mek in Mega Armour",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        killsaw: "Killsaw",
+        "kombi-weapon-big-mek-in-mega-armour": "Kombi-weapon",
+        "kustom-mega-blasta": "Kustom mega-blasta",
+        "kustom-shoota-big-mek-in-mega-armour": "Kustom shoota",
+        "power-klaw-big-mek-in-mega-armour": "Power klaw",
+        "tellyport-blasta": "Tellyport blasta",
+        "kustom-force-field": "Kustom force field"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Big Mek in Mega Armour",
+            label: "Big Mek in Mega Armour",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["kustom-force-field", 1]], [["tellyport-blasta", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["killsaw", 1]],
+                  [["kombi-weapon-big-mek-in-mega-armour", 1]],
+                  [["kustom-mega-blasta", 1]],
+                  [["kustom-shoota-big-mek-in-mega-armour", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["power-klaw-big-mek-in-mega-armour", 1]]] }
+            ],
+            alternate: [],
+            template: [["kustom-shoota-big-mek-in-mega-armour", 1], ["power-klaw-big-mek-in-mega-armour", 1]],
+            bare: 0,
+            caps: [
+              ["killsaw", 1],
+              ["kombi-weapon-big-mek-in-mega-armour", 1],
+              ["kustom-force-field", 1],
+              ["kustom-mega-blasta", 1],
+              ["kustom-shoota-big-mek-in-mega-armour", 1],
+              ["power-klaw-big-mek-in-mega-armour", 1],
+              ["tellyport-blasta", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [3], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["meganobz", "mek-gunz"], groups: [] }
+    },
+    {
+      id: "big-mek-with-shokk-attack-gun",
+      name: "Big Mek with Shokk Attack Gun",
+      aliases: [],
+      bsdata: ["dde2-ca42-e3bc-2ef6"],
+      itemRefs: { "5a62-fc16-4f10-8f80": "shokk-attack-gun" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Big Mek with Shokk Attack Gun", "Big Mek", "Explosives"],
+      factionKeywords: ["Orks"],
+      owned: ["Infantry", "Character", "Big Mek with Shokk Attack Gun", "Big Mek", "Explosives", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 110, 1, 1], [1, null, 125, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["more-dakka-orks", "leader", "support-shokka-orks", "waaagh-orks"],
+      profiles: [
+        { name: "Big Mek with Shokk Attack Gun", stats: { M: "6\"", T: "5", SV: "4+", W: "5", LD: "7+", OC: "1", INV: "-" }, notes: "" }
+      ],
+      base: "40mm",
+      weapons: [
+        {
+          id: "shokk-attack-gun",
+          name: "Shokk Attack Gun",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Shokk Attack Gun",
+              range: "60\"",
+              a: "D3+3",
+              skill: "5+",
+              s: "12",
+              ap: "-4",
+              d: "D6+1",
+              abilities: ["Heavy", "Blast 1"]
+            }
+          ]
+        },
+        {
+          id: "big-meks-toolz",
+          name: "Big Mek\u2019s Toolz",
+          type: "melee",
+          profiles: [{ name: "Big Mek\u2019s Toolz", range: "Melee", a: "4", skill: "3+", s: "5", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "more-dakka-orks",
+          name: "More Dakka",
+          label: "More Dakka",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Ranged weapons equipped by models in this unit gain [IGNORES COVER].\nWhile this unit is riled up, ranged weapons equipped by models in this unit gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "support-shokka-orks",
+          name: "Support Shokka",
+          label: "Support Shokka",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is within 3\" of a friendly INFANTRY ORKS unit (excluding BIG MEK WITH SHOKK ATTACK GUN units), this model gains the Lone Operative ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Big Mek with Shokk Attack Gun",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "shokk-attack-gun": "Shokk Attack Gun", "big-meks-toolz": "Big Mek\u2019s Toolz" },
+      loadout: {
+        rows: [
+          {
+            name: "Big Mek with Shokk Attack Gun",
+            label: "Big Mek with Shokk Attack Gun",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["big-meks-toolz", 1], ["shokk-attack-gun", 1]]] }],
+            alternate: [],
+            template: [["big-meks-toolz", 1], ["shokk-attack-gun", 1]],
+            bare: 0,
+            caps: [["big-meks-toolz", 1], ["shokk-attack-gun", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["boyz", "mek-gunz", "nobz", "tankbustas"], groups: [] }
+    },
+    {
+      id: "biged-bossbunka",
+      name: "Big\u2019ed Bossbunka",
+      aliases: [],
+      bsdata: ["b82a-6b65-7050-ac48"],
+      itemRefs: { "1fa0-d99a-154f-ffd8": "big-shoota", "7142-4c07-8072-8474": "big-shoota", "f7a0-9f7-1729-97b5": "gaze-of-gork" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Fortification", "Frame", "Transport", "Big\u2019Ed Bossbunka"],
+      factionKeywords: ["Orks"],
+      owned: ["Vehicle", "Fortification", "Frame", "Transport", "Big\u2019Ed Bossbunka", "Orks", "Big\u2019ed Bossbunka"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 135, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["deadly-demise", "fortification-orks", "ramshackle-cover-orks", "raucous-occupants-orks", "firing-deck", "waaagh-orks"],
+      profiles: [{ name: "Big\u2019ed Bossbunka", stats: { M: "-", T: "10", SV: "3+", W: "12", LD: "7+", OC: "0", INV: "-" }, notes: "" }],
+      base: "Hull",
+      weapons: [
+        {
+          id: "big-shoota",
+          name: "Big shoota",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Big shoota",
+              range: "36\"",
+              a: "3",
+              skill: "5+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Lethal Hits (not vs Monster / Vehicle)", "Rapid Fire 2"]
+            }
+          ]
+        },
+        {
+          id: "gaze-of-gork",
+          name: "Gaze of Gork",
+          type: "ranged",
+          profiles: [
+            { name: "Glare", range: "24\"", a: "3", skill: "5+", s: "5", ap: "0", d: "1", abilities: ["Blast 1"] },
+            { name: "Squint", range: "18\"", a: "1", skill: "5+", s: "12", ap: "-3", d: "3", abilities: [] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "fortification-orks",
+          name: "Fortification",
+          label: "Fortification",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While an enemy unit is engaged with a friendly FORTIFICATION unit and an enemy unit is unengaged with a friendly unit (excluding FORTIFICATION units), for the rest of the battle:\n  - Friendly units can target enemy units that are engaged with ranged attacks.\n  - Against ranged attacks, unless against close quarters shooting attacks, subtract 1 from the attacking unit's Hit rolls.\n  - When this unit is selected to make a Fall Back move, while the triggering unit is engaged with a friendly FORTIFICATION unit and the triggering unit is unengaged with a friendly unit (excluding FORTIFICATION units) and this unit is not Battle-shocked, the triggering unit is not affected by Desperate Escape tests.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "ramshackle-cover-orks",
+          name: "Ramshackle Cover",
+          label: "Ramshackle Cover",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this unit selects its targets, unless the target is not fully visible to the attacking model because of this unit, until the attacking unit finishes resolving its attacks, the target has the Benefit of Cover.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "raucous-occupants-orks",
+          name: "Raucous Occupants",
+          label: "Raucous Occupants",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this unit is within range of a home objective marker and this model is within range of a home objective marker, for the rest of the battle, add 1 to this model's Objective Control characteristic for every 1 models in or embarked within this model.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "firing-deck",
+          name: "Firing Deck",
+          label: "Firing Deck 11",
+          kind: "core",
+          wargear: null,
+          phases: ["movement", "shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 11, excluded: [] },
+      rows: [
+        {
+          name: "Big 'Ed Bossbunka",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "big-shoota": "Big shoota", "gaze-of-gork": "Gaze of Gork" },
+      loadout: {
+        rows: [
+          {
+            name: "Big 'Ed Bossbunka",
+            label: "Big 'Ed Bossbunka",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["big-shoota", 1]], [["big-shoota", 2]], [["big-shoota", 3]], [["big-shoota", 4]]] },
+              { picks: 1, repeats: false, choices: [[["gaze-of-gork", 1]]] }
+            ],
+            alternate: [],
+            template: [["big-shoota", 1], ["gaze-of-gork", 1]],
+            bare: 0,
+            caps: [["gaze-of-gork", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "bigboss",
+      name: "Bigboss",
+      aliases: [],
+      bsdata: ["181e-be55-d9c6-2b69"],
+      itemRefs: { "752e-cd9b-4721-f0b0": "slugga-bigboss" },
+      role: "character",
+      attachmentRole: "support",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Bigboss"],
+      factionKeywords: ["Orks"],
+      owned: ["Infantry", "Character", "Bigboss", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 50, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["sumfin-to-prove-orks", "support", "waaagh-orks"],
+      profiles: [{ name: "Bigboss", stats: { M: "6\"", T: "5", SV: "4+", W: "5", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "slugga-bigboss",
+          name: "Slugga",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Slugga",
+              range: "12\"",
+              a: "1",
+              skill: "5+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Lethal Hits (not vs Monster / Vehicle)", "Close-quarters"]
+            }
+          ]
+        },
+        {
+          id: "big-choppa-bigboss",
+          name: "Big choppa",
+          type: "melee",
+          profiles: [{ name: "Big Choppa", range: "Melee", a: "5", skill: "3+", s: "7", ap: "-2", d: "2", abilities: ["Precision"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "sumfin-to-prove-orks",
+          name: "Sumfin\u2019 to Prove",
+          label: "Sumfin\u2019 to Prove",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Add 1 to this unit's Hit rolls with melee weapons.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "support",
+          name: "Support",
+          label: "Support",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Bigboss",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "slugga-bigboss": "Slugga", "big-choppa-bigboss": "Big choppa" },
+      loadout: {
+        rows: [
+          {
+            name: "Bigboss",
+            label: "Bigboss",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["big-choppa-bigboss", 1], ["slugga-bigboss", 1]]] }],
+            alternate: [],
+            template: [["big-choppa-bigboss", 1], ["slugga-bigboss", 1]],
+            bare: 0,
+            caps: [["big-choppa-bigboss", 1], ["slugga-bigboss", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["boyz", "breaka-boyz", "nobz"], groups: [] }
+    },
+    {
+      id: "blitza-bommer",
+      name: "Blitza-bommer",
+      aliases: [],
+      bsdata: ["a20-d3af-2c3e-3267"],
+      itemRefs: { "1fa0-d99a-154f-ffd8": "big-shoota", "7142-4c07-8072-8474": "big-shoota" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Aircraft", "Fly", "Speed Freeks", "Blitza-bommer"],
+      factionKeywords: ["Orks"],
+      owned: ["Vehicle", "Aircraft", "Fly", "Speed Freeks", "Blitza-bommer", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 115, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["boom-bomb-orks", "damaged", "deadly-demise", "waaagh-orks"],
+      profiles: [{ name: "Blitza-bommer", stats: { M: "-", T: "9", SV: "3+", W: "12", LD: "7+", OC: "-", INV: "6+" }, notes: "" }],
+      base: "120 x 92mm",
+      weapons: [
+        {
+          id: "big-shoota",
+          name: "Big shoota",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Big shoota",
+              range: "36\"",
+              a: "3",
+              skill: "5+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Lethal Hits (not vs Monster / Vehicle)", "Rapid Fire 2"]
+            }
+          ]
+        },
+        {
+          id: "armoured-impact",
+          name: "Armoured Impact",
+          type: "melee",
+          profiles: [{ name: "Armoured Impact", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "dual-supa-shoota",
+          name: "Dual Supa-shoota",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Dual Supa-shoota",
+              range: "36\"",
+              a: "8",
+              skill: "5+",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Lethal Hits (not vs Monster / Vehicle)", "Rapid Fire 4"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "boom-bomb-orks",
+          name: "Boom Bomb",
+          label: "Boom Bomb",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "At the end of your opponent's Fight phase:\n  - Select one enemy unit without the Lone Operative ability visible to this model that is within 24\" of this unit:\n    - Roll one D6:\n      - On 1-3: That unit suffers D3 mortal wounds.\n      - On 4-5: That unit suffers 3 mortal wounds.\n      - On 6: That unit suffers D3+3 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Blitza-bommer",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "big-shoota": "Big shoota", "armoured-impact": "Armoured Impact", "dual-supa-shoota": "Dual Supa-shoota" },
+      loadout: {
+        rows: [
+          {
+            name: "Blitza-bommer",
+            label: "Blitza-bommer",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["armoured-impact", 1], ["big-shoota", 1], ["dual-supa-shoota", 1]]] }],
+            alternate: [],
+            template: [["armoured-impact", 1], ["big-shoota", 1], ["dual-supa-shoota", 1]],
+            bare: 0,
+            caps: [["armoured-impact", 1], ["big-shoota", 1], ["dual-supa-shoota", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "boss-snikrot",
+      name: "Boss Snikrot",
+      aliases: [],
+      bsdata: ["e651-5901-35e5-dc35"],
+      itemRefs: { "b621-5929-fc60-ed8d": "slugga-boss-snikrot" },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Explosives", "Smoke", "Boss Snikrot"],
+      factionKeywords: ["Orks"],
+      owned: ["Infantry", "Character", "Epic Hero", "Explosives", "Smoke", "Boss Snikrot", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 80, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "infiltrators",
+        "kunnin-infiltrator-orks",
+        "lone-operative",
+        "stealth",
+        "deff-from-the-shadows-orks",
+        "leader",
+        "waaagh-orks"
+      ],
+      profiles: [{ name: "Boss Snikrot", stats: { M: "6\"", T: "5", SV: "5+", W: "6", LD: "6+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "slugga-boss-snikrot",
+          name: "Slugga",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Slugga",
+              range: "12\"",
+              a: "1",
+              skill: "5+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Precision", "Lethal Hits (not vs Monster / Vehicle)", "Close-quarters"]
+            }
+          ]
+        },
+        {
+          id: "morks-teef",
+          name: "Mork\u2019s Teef",
+          type: "melee",
+          profiles: [
+            {
+              name: "Mork\u2019s Teef",
+              range: "Melee",
+              a: "6",
+              skill: "2+",
+              s: "6",
+              ap: "-2",
+              d: "2",
+              abilities: ["Anti-Infantry 2+", "Precision"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "infiltrators",
+          name: "Infiltrators",
+          label: "Infiltrators",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "kunnin-infiltrator-orks",
+          name: "Kunnin\u2019 Infiltrator",
+          label: "Kunnin\u2019 Infiltrator",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "At the end of your opponent's Fight phase, you can use this ability, while this unit is hidden and this unit is unengaged, this unit can be placed into Strategic Reserves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "lone-operative",
+          name: "Lone Operative",
+          label: "Lone Operative",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deff-from-the-shadows-orks",
+          name: "Deff from the Shadows (First battle round onwards)",
+          label: "Deff from the Shadows (First battle round onwards)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "At the end of your opponent's Movement phase, while this unit is in Strategic Reserves, this unit can make an Ingress move.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Boss Snikrot",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "slugga-boss-snikrot": "Slugga", "morks-teef": "Mork\u2019s Teef" },
+      loadout: {
+        rows: [
+          {
+            name: "Boss Snikrot",
+            label: "Boss Snikrot",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["morks-teef", 1], ["slugga-boss-snikrot", 1]]] }],
+            alternate: [],
+            template: [["morks-teef", 1], ["slugga-boss-snikrot", 1]],
+            bare: 0,
+            caps: [["morks-teef", 1], ["slugga-boss-snikrot", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["kommandos"], groups: [] }
+    },
+    {
+      id: "boyz",
+      name: "Boyz",
+      aliases: [],
+      bsdata: [],
+      itemRefs: { "64da-fae7-507d-8b18": "shoota-boyz", "b2ed-fcb0-cba1-63c4": "shoota-boyz" },
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Battleline", "Explosives", "Mob", "Boyz"],
+      factionKeywords: ["Orks"],
+      owned: ["Infantry", "Battleline", "Explosives", "Mob", "Boyz", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[10, null, 85, 1, 3], [20, null, 170, 1, 3], [10, null, 95, 4, null], [20, null, 180, 4, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["ammo-runts-orks", "never-too-busy-to-fight-orks", "tide-of-muscle-orks", "waaagh-orks"],
+      profiles: [
+        { name: "Boy", stats: { M: "6\"", T: "5", SV: "5+", W: "1", LD: "7+", OC: "2", INV: "-" }, notes: "" },
+        { name: "Nob", stats: { M: "6\"", T: "5", SV: "5+", W: "3", LD: "7+", OC: "2", INV: "-" }, notes: "" }
+      ],
+      base: "32mm",
+      weapons: [
+        {
+          id: "big-shoota-boyz",
+          name: "Big Shoota",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Big Shoota",
+              range: "36\"",
+              a: "3",
+              skill: "5+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Rapid Fire 2", "Lethal Hits (not vs Monster / Vehicle)"]
+            }
+          ]
+        },
+        {
+          id: "kombi-rokkit-boyz",
+          name: "Kombi-rokkit",
+          type: "ranged",
+          profiles: [
+            { name: "Busta Rokkit", range: "24\"", a: "1", skill: "5+", s: "10", ap: "-2", d: "3", abilities: [] },
+            {
+              name: "Shoota",
+              range: "18\"",
+              a: "2",
+              skill: "5+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Rapid Fire 1", "Lethal Hits (not vs Monster / Vehicle)"]
+            }
+          ]
+        },
+        {
+          id: "kombi-skorcha-boyz",
+          name: "Kombi-skorcha",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Shoota",
+              range: "18\"",
+              a: "2",
+              skill: "5+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Lethal Hits (not vs Monster / Vehicle)", "Rapid Fire 1"]
+            },
+            { name: "Skorcha", range: "12\"", a: "3", skill: "N/A", s: "5", ap: "0", d: "1", abilities: ["Torrent", "Blast 1"] }
+          ]
+        },
+        {
+          id: "kustom-shoota-boyz",
+          name: "Kustom Shoota",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Kustom Shoota",
+              range: "18\"",
+              a: "4",
+              skill: "5+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Rapid Fire 2", "Lethal Hits (not vs Monster / Vehicle)"]
+            }
+          ]
+        },
+        {
+          id: "rokkit-launcha-boyz",
+          name: "Rokkit Launcha",
+          type: "ranged",
+          profiles: [
+            { name: "Blasta", range: "24\"", a: "2", skill: "5+", s: "4", ap: "0", d: "1", abilities: ["Blast 2"] },
+            { name: "Busta", range: "24\"", a: "2", skill: "5+", s: "10", ap: "-2", d: "3", abilities: [] }
+          ]
+        },
+        {
+          id: "slugga",
+          name: "Slugga",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Slugga",
+              range: "12\"",
+              a: "1",
+              skill: "5+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Close-quarters", "Lethal Hits (not vs Monster / Vehicle)"]
+            }
+          ]
+        },
+        {
+          id: "big-choppa-boyz",
+          name: "Big Choppa",
+          type: "melee",
+          profiles: [{ name: "Big Choppa", range: "Melee", a: "4", skill: "3+", s: "7", ap: "-1", d: "2", abilities: ["Cleave 2"] }]
+        },
+        {
+          id: "choppa-boyz",
+          name: "Choppa",
+          type: "melee",
+          profiles: [{ name: "Choppa", range: "Melee", a: "3", skill: "3+", s: "5", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "kustom-choppa-boyz",
+          name: "Kustom Choppa",
+          type: "melee",
+          profiles: [{ name: "Kustom Choppa", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "power-klaw-boyz",
+          name: "Power Klaw",
+          type: "melee",
+          profiles: [{ name: "Power Klaw", range: "Melee", a: "3", skill: "3+", s: "10", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "shoota-boyz",
+          name: "Shoota",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Shoota",
+              range: "18\"",
+              a: "2",
+              skill: "5+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Lethal Hits (not vs Monster / Vehicle)", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "burna",
+          name: "Burna",
+          type: "ranged",
+          profiles: [{ name: "Burna", range: "12\"", a: "3", skill: "N/A", s: "4", ap: "0", d: "1", abilities: ["Blast 1", "Torrent"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "ammo-runts-orks",
+          name: "Ammo Runts (Once per battle, per unit)",
+          label: "Ammo Runts (Once per battle, per unit)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this unit is selected to shoot, you can use this ability, during your Shooting phase, while making ranged attacks, until the end of the phase, add 1 to this unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "never-too-busy-to-fight-orks",
+          name: "Never Too Busy to Fight",
+          label: "Never Too Busy to Fight",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "This unit is eligible to start an Action even if it is within Engagement Range of enemy units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "tide-of-muscle-orks",
+          name: "Tide of Muscle",
+          label: "Tide of Muscle",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "During the Fight phase, if this unit charged this turn, melee weapons equipped by models in this unit gain [LETHAL HITS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Nob",
+          min: 1,
+          max: 2,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Boy",
+          min: 9,
+          max: 18,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "big-shoota-boyz": "Big Shoota",
+        "kombi-rokkit-boyz": "Kombi-rokkit",
+        "kombi-skorcha-boyz": "Kombi-skorcha",
+        "kustom-shoota-boyz": "Kustom Shoota",
+        "rokkit-launcha-boyz": "Rokkit Launcha",
+        slugga: "Slugga",
+        "big-choppa-boyz": "Big Choppa",
+        "choppa-boyz": "Choppa",
+        "kustom-choppa-boyz": "Kustom Choppa",
+        "power-klaw-boyz": "Power Klaw",
+        "shoota-boyz": "Shoota",
+        burna: "Burna"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Nob",
+            label: "Nob",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["big-choppa-boyz", 1]],
+                  [["kombi-rokkit-boyz", 1], ["kustom-choppa-boyz", 1]],
+                  [["kombi-rokkit-boyz", 1], ["power-klaw-boyz", 1]],
+                  [["kombi-skorcha-boyz", 1], ["kustom-choppa-boyz", 1]],
+                  [["kombi-skorcha-boyz", 1], ["power-klaw-boyz", 1]],
+                  [["kustom-choppa-boyz", 1], ["kustom-shoota-boyz", 1]],
+                  [["kustom-shoota-boyz", 1], ["power-klaw-boyz", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["kombi-skorcha-boyz", 1], ["kustom-choppa-boyz", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          },
+          {
+            name: "Boy",
+            label: "Boy",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["big-shoota-boyz", 1]], [["burna", 1]], [["rokkit-launcha-boyz", 1]], [["shoota-boyz", 1]]]
+              },
+              { picks: 1, repeats: false, choices: [[["choppa-boyz", 1], ["slugga", 1]]] }
+            ],
+            alternate: [],
+            template: [["choppa-boyz", 1], ["shoota-boyz", 1], ["slugga", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: "Boy", points: [[10, 1, null], [20, 2, null]], choices: [[["big-shoota-boyz", 1]]] },
+          { row: "Boy", points: [[10, 1, null], [20, 2, null]], choices: [[["burna", 1]]] },
+          { row: "Boy", points: [[10, 1, null], [20, 2, null]], choices: [[["rokkit-launcha-boyz", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[3]] }],
+                  [
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 20,
+          splits: [
+            {
+              rows: [2, 18],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[3]] }, { mode: "regular", picks: [[3]] }],
+                  [
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] },
+                    { mode: "regular", picks: [[3], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "breaka-boyz",
+      name: "Breaka Boyz",
+      aliases: [],
+      bsdata: ["a596-3d99-257e-0ea1"],
+      itemRefs: {
+        "8fca-90dd-a784-b5c0": "choppa-breaka-boyz",
+        "6607-9aad-3469-d672": "knucklebustas",
+        "cf00-d970-eadb-ba80": "knucklebustas",
+        "23e9-8927-f80b-1dc8": "tankhammer",
+        "48d0-4d1b-64c5-bc20": "tankhammer"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Breaka Boyz", "Explosives"],
+      factionKeywords: ["Orks"],
+      owned: ["Infantry", "Breaka Boyz", "Explosives", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[6, null, 120, 1, 2], [6, null, 130, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["bomb-squigs-orks", "trophy-hunters-orks", "waaagh-orks"],
+      profiles: [{ name: "Breaka Boy", stats: { M: "6\"", T: "5", SV: "4+", W: "2", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "choppa-breaka-boyz",
+          name: "Choppa",
+          type: "melee",
+          profiles: [{ name: "Choppa", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "knucklebustas",
+          name: "Knucklebustas",
+          type: "melee",
+          profiles: [
+            {
+              name: "Knucklebustas",
+              range: "Melee",
+              a: "4",
+              skill: "3+",
+              s: "5",
+              ap: "-2",
+              d: "2",
+              abilities: ["Anti-Monster 4+", "Anti-Vehicle 4+"]
+            }
+          ]
+        },
+        {
+          id: "rokkit-pistol",
+          name: "Rokkit Pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Rokkit Pistol", range: "12\"", a: "1", skill: "5+", s: "10", ap: "-2", d: "3", abilities: ["Close-quarters"] }
+          ]
+        },
+        {
+          id: "smash-hammer",
+          name: "Smash Hammer",
+          type: "melee",
+          profiles: [
+            {
+              name: "Hunter",
+              range: "Melee",
+              a: "3",
+              skill: "3+",
+              s: "12",
+              ap: "-2",
+              d: "3",
+              abilities: ["Hunter (Monster)", "Hunter (Vehicle)", "Only vs Monster / Vehicle"]
+            },
+            { name: "Standard", range: "Melee", a: "3", skill: "3+", s: "7", ap: "-2", d: "2", abilities: [] }
+          ]
+        },
+        {
+          id: "tankhammer",
+          name: "Tankhammer",
+          type: "melee",
+          profiles: [
+            {
+              name: "Tankhammer",
+              range: "Melee",
+              a: "3",
+              skill: "4+",
+              s: "12",
+              ap: "-2",
+              d: "3",
+              abilities: ["Hazardous", "Devastating Wounds"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "bomb-squigs-orks",
+          name: "Bomb Squigs",
+          label: "Bomb Squigs",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this unit ends a Normal move, you can use this ability, twice per battle per unit, during your Movement phase:\n  - Select one enemy unit visible to this model that is within 12\" of this unit:\n    - Roll one D6: on a 3+, that unit suffers D3 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "trophy-hunters-orks",
+          name: "Trophy Hunters",
+          label: "Trophy Hunters",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Add 1 to this unit's Charge rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Breaka Boy",
+          min: 5,
+          max: 5,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Nob",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "choppa-breaka-boyz": "Choppa",
+        knucklebustas: "Knucklebustas",
+        "rokkit-pistol": "Rokkit Pistol",
+        "smash-hammer": "Smash Hammer",
+        tankhammer: "Tankhammer"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Breaka Boy",
+            label: "Breaka Boy",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["knucklebustas", 1]], [["smash-hammer", 1]], [["tankhammer", 1]]] }],
+            alternate: [],
+            template: [["smash-hammer", 1]],
+            bare: 0,
+            caps: [["knucklebustas", 1], ["tankhammer", 1]],
+            individual: false
+          },
+          {
+            name: "Nob",
+            label: "Nob",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["choppa-breaka-boyz", 1], ["rokkit-pistol", 1]]] },
+              { picks: 1, repeats: false, choices: [[["rokkit-pistol", 1]], [["smash-hammer", 1]]] }
+            ],
+            alternate: [],
+            template: [["choppa-breaka-boyz", 1], ["rokkit-pistol", 1], ["smash-hammer", 1]],
+            bare: 0,
+            caps: [["choppa-breaka-boyz", 1], ["rokkit-pistol", 2], ["smash-hammer", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [5, 1],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ],
+                  [{ mode: "regular", picks: [[0], [1]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "burna-bommer",
+      name: "Burna-bommer",
+      aliases: [],
+      bsdata: ["93a1-386a-e40f-472f"],
+      itemRefs: { "fa1-d94-c71c-36c8": "skorcha-missile-rack" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Fly", "Aircraft", "Speed Freeks", "Burna-bommer"],
+      factionKeywords: ["Orks"],
+      owned: ["Vehicle", "Fly", "Aircraft", "Speed Freeks", "Burna-bommer", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 125, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["burna-bomb-orks", "damaged", "deadly-demise", "waaagh-orks"],
+      profiles: [{ name: "Burna-bommer", stats: { M: "-", T: "9", SV: "3+", W: "12", LD: "7+", OC: "-", INV: "6+" }, notes: "" }],
+      base: "120 x 92mm",
+      weapons: [
+        {
+          id: "skorcha-missile-rack",
+          name: "Skorcha missile rack",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Skorcha Missile Rack",
+              range: "36\"",
+              a: "6",
+              skill: "5+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Ignores Cover", "Blast 2"]
+            }
+          ]
+        },
+        {
+          id: "armoured-impact",
+          name: "Armoured Impact",
+          type: "melee",
+          profiles: [{ name: "Armoured Impact", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "dual-big-shoota",
+          name: "Dual Big Shoota",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Dual Big Shoota",
+              range: "36\"",
+              a: "6",
+              skill: "5+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Lethal Hits (not vs Monster / Vehicle)", "Rapid Fire 4"]
+            }
+          ]
+        },
+        {
+          id: "dual-supa-shoota-burna-bommer",
+          name: "Dual Supa-shoota",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Dual Supa Shoota",
+              range: "36\"",
+              a: "8",
+              skill: "5+",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Lethal Hits (not vs Monster / Vehicle)", "Rapid Fire 4", "Sustained Hits 1"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "burna-bomb-orks",
+          name: "Burna Bomb",
+          label: "Burna Bomb",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "At the end of your opponent's Fight phase, until the end of your next turn:\n  - Select one enemy unit (excluding MONSTER or VEHICLE units) without the Lone Operative ability visible to this model that is within 36\" of this unit:\n    - Roll one D6: on a 2+, that unit suffers D3 mortal wounds; that unit is Unhideable; each time a ranged attack targets that unit, the attacking weapon has [IGNORES COVER].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Burna-bommer",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "skorcha-missile-rack": "Skorcha missile rack",
+        "armoured-impact": "Armoured Impact",
+        "dual-big-shoota": "Dual Big Shoota",
+        "dual-supa-shoota-burna-bommer": "Dual Supa-shoota"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Burna-bommer",
+            label: "Burna-bommer",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["skorcha-missile-rack", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["armoured-impact", 1], ["dual-big-shoota", 1], ["dual-supa-shoota-burna-bommer", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["armoured-impact", 1], ["dual-big-shoota", 1], ["dual-supa-shoota-burna-bommer", 1]],
+            bare: 0,
+            caps: [["armoured-impact", 1], ["dual-big-shoota", 1], ["dual-supa-shoota-burna-bommer", 1], ["skorcha-missile-rack", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "dakkajet",
+      name: "Dakkajet",
+      aliases: [],
+      bsdata: ["3b42-b41f-d11e-bdca"],
+      itemRefs: {},
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Fly", "Aircraft", "Speed Freeks", "Dakkajet"],
+      factionKeywords: ["Orks"],
+      owned: ["Vehicle", "Fly", "Aircraft", "Speed Freeks", "Dakkajet", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 125, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["strafing-run-orks", "damaged", "deadly-demise", "waaagh-orks"],
+      profiles: [{ name: "Dakkajet", stats: { M: "-", T: "9", SV: "3+", W: "12", LD: "7+", OC: "-", INV: "6+" }, notes: "" }],
+      base: "120 x 92mm",
+      weapons: [
+        {
+          id: "armoured-impact",
+          name: "Armoured Impact",
+          type: "melee",
+          profiles: [{ name: "Armoured Impact", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "dual-supa-shoota",
+          name: "Dual Supa-shoota",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Dual Supa-shoota",
+              range: "36\"",
+              a: "8",
+              skill: "5+",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Lethal Hits (not vs Monster / Vehicle)", "Rapid Fire 4"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "strafing-run-orks",
+          name: "Strafing Run",
+          label: "Strafing Run",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "During your Shooting phase, while making ranged attacks, while the target does not have the FLY keyword, add 1 to this unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Dakkajet",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "armoured-impact": "Armoured Impact", "dual-supa-shoota": "Dual Supa-shoota" },
+      loadout: {
+        rows: [
+          {
+            name: "Dakkajet",
+            label: "Dakkajet",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["armoured-impact", 1], ["dual-supa-shoota", 2]], [["armoured-impact", 1], ["dual-supa-shoota", 3]]]
+              }
+            ],
+            alternate: [],
+            template: [["armoured-impact", 1], ["dual-supa-shoota", 2]],
+            bare: 0,
+            caps: [["armoured-impact", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "deff-dread",
+      name: "Deff Dread",
+      aliases: [],
+      bsdata: ["1594-b986-e77e-d89d"],
+      itemRefs: {
+        "1fa0-d99a-154f-ffd8": "big-shoota",
+        "7142-4c07-8072-8474": "big-shoota",
+        "7cfa-bba3-f906-b473": "dread-klaw",
+        "3a32-9786-f13e-4939": "kustom-mega-blasta-deff-dread",
+        "7242-bca9-a3c7-ba6a": "kustom-mega-blasta-deff-dread",
+        "80bc-5c89-4125-2253": "rokkit-launcha-deff-dread",
+        "7a18-2212-5898-1149": "skorcha"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Deff Dread"],
+      factionKeywords: ["Orks"],
+      owned: ["Vehicle", "Walker", "Deff Dread", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 130, 1, 2], [1, null, 140, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["deadly-demise", "dread-ard-orks", "waaagh-orks"],
+      profiles: [{ name: "Deff Dread", stats: { M: "8\"", T: "9", SV: "2+", W: "8", LD: "7+", OC: "3", INV: "6+" }, notes: "" }],
+      base: "60mm",
+      weapons: [
+        {
+          id: "big-shoota",
+          name: "Big shoota",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Big shoota",
+              range: "36\"",
+              a: "3",
+              skill: "5+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Lethal Hits (not vs Monster / Vehicle)", "Rapid Fire 2"]
+            }
+          ]
+        },
+        {
+          id: "dread-klaw",
+          name: "Dread Klaws",
+          type: "melee",
+          profiles: [{ name: "Dread Klaws", range: "Melee", a: "5", skill: "3+", s: "12", ap: "-2", d: "3", abilities: ["Cleave 1"] }]
+        },
+        {
+          id: "kustom-mega-blasta-deff-dread",
+          name: "Kustom mega-blasta",
+          type: "ranged",
+          profiles: [{ name: "Kustom Mega-blasta", range: "24\"", a: "3", skill: "5+", s: "9", ap: "-2", d: "3", abilities: ["Hazardous"] }]
+        },
+        {
+          id: "rokkit-launcha-deff-dread",
+          name: "Rokkit launcha",
+          type: "ranged",
+          profiles: [
+            { name: "Blasta", range: "24\"", a: "2", skill: "5+", s: "4", ap: "0", d: "1", abilities: ["Blast 2"] },
+            { name: "Busta", range: "24\"", a: "2", skill: "5+", s: "10", ap: "-2", d: "3", abilities: [] }
+          ]
+        },
+        {
+          id: "skorcha",
+          name: "Skorcha",
+          type: "ranged",
+          profiles: [{ name: "Skorcha", range: "12\"", a: "3", skill: "N/A", s: "5", ap: "0", d: "1", abilities: ["Torrent", "Blast 1"] }]
+        },
+        {
+          id: "extra-klaw",
+          name: "Extra Klaw",
+          type: "melee",
+          profiles: [{ name: "Extra Klaw", range: "Melee", a: "1", skill: "3+", s: "12", ap: "-2", d: "3", abilities: ["Extra Attacks"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 1",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "dread-ard-orks",
+          name: "Dread \u2019Ard",
+          label: "Dread \u2019Ard",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Subtract 1 from this unit's Damage characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Deff Dread",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "big-shoota": "Big shoota",
+        "dread-klaw": "Dread Klaws",
+        "kustom-mega-blasta-deff-dread": "Kustom mega-blasta",
+        "rokkit-launcha-deff-dread": "Rokkit launcha",
+        skorcha: "Skorcha",
+        "extra-klaw": "Extra Klaw"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Deff Dread",
+            label: "Deff Dread",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["big-shoota", 1]],
+                  [["extra-klaw", 1]],
+                  [["kustom-mega-blasta-deff-dread", 1]],
+                  [["rokkit-launcha-deff-dread", 1]],
+                  [["skorcha", 1]]
+                ]
+              },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["big-shoota", 1]],
+                  [["extra-klaw", 1]],
+                  [["kustom-mega-blasta-deff-dread", 1]],
+                  [["rokkit-launcha-deff-dread", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["dread-klaw", 1]]] }
+            ],
+            alternate: [],
+            template: [["big-shoota", 1], ["dread-klaw", 1], ["skorcha", 1]],
+            bare: 0,
+            caps: [
+              ["big-shoota", 2],
+              ["dread-klaw", 1],
+              ["extra-klaw", 2],
+              ["kustom-mega-blasta-deff-dread", 2],
+              ["rokkit-launcha-deff-dread", 2],
+              ["skorcha", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[4], [0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "deffkilla-wartrike",
+      name: "Deffkilla Wartrike",
+      aliases: [],
+      bsdata: ["ca85-1d18-dc30-d64e"],
+      itemRefs: { "a413-c17b-1083-8a01": "killa-jet", "16de-5cec-d130-a916": "snagga-klaw" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Character", "Warboss", "Speed Freeks", "Deffkilla Wartrike"],
+      factionKeywords: ["Orks"],
+      owned: ["Mounted", "Character", "Warboss", "Speed Freeks", "Deffkilla Wartrike", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 80, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["fuel-mixa-grot-orks", "get-back-in-da-race-orks", "deadly-demise", "leader", "da-boss-orks", "waaagh-orks"],
+      profiles: [{ name: "Deffkilla Wartrike", stats: { M: "12\"", T: "6", SV: "4+", W: "9", LD: "6+", OC: "3", INV: "5+" }, notes: "" }],
+      base: "150 x 95mm",
+      weapons: [
+        {
+          id: "boomstikks",
+          name: "Boomstikks",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Boomstikks",
+              range: "12\"",
+              a: "6",
+              skill: "5+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Assault", "Lethal Hits (not vs Monster / Vehicle)"]
+            }
+          ]
+        },
+        {
+          id: "killa-jet",
+          name: "Killa Jet",
+          type: "melee",
+          profiles: [
+            { name: "Burna", range: "Melee", a: "3", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Extra Attacks", "Cleave 1"] },
+            { name: "Cutta", range: "Melee", a: "1", skill: "3+", s: "10", ap: "-3", d: "D6+2", abilities: ["Extra Attacks"] }
+          ]
+        },
+        {
+          id: "snagga-klaw",
+          name: "Snagga Klaw",
+          type: "ranged",
+          profiles: [
+            { name: "Snagga Klaw", range: "12\"", a: "1", skill: "5+", s: "7", ap: "-2", d: "2", abilities: ["Precision", "Assault"] },
+            { name: "Snagga Klaw", range: "Melee", a: "5", skill: "2+", s: "7", ap: "-2", d: "2", abilities: ["Cleave 2"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "fuel-mixa-grot-orks",
+          name: "Fuel-mixa Grot",
+          label: "Fuel-mixa Grot",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Add 1 to this unit's Advance rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "get-back-in-da-race-orks",
+          name: "Get Back in da Race!",
+          label: "Get Back in da Race!",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this unit starts a move, you can use this ability or when this unit ends a move, you can use this ability, during your Movement phase, until the start of your next turn:\n  - Select one friendly SPEED FREEKS unit within 6\" of this unit:\n    - That unit is no longer Battle-shocked.\n    - Friendly units embarked within that unit are no longer Battle-shocked.\n    - That unit is riled up.\n    - Friendly units embarked within that unit are riled up.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 1",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "da-boss-orks",
+          name: "Da Boss",
+          label: "Da Boss",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Deffkilla Wartrike",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { boomstikks: "Boomstikks", "killa-jet": "Killa Jet", "snagga-klaw": "Snagga Klaw" },
+      loadout: {
+        rows: [
+          {
+            name: "Deffkilla Wartrike",
+            label: "Deffkilla Wartrike",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["boomstikks", 1], ["killa-jet", 1], ["snagga-klaw", 1]]] }],
+            alternate: [],
+            template: [["boomstikks", 1], ["killa-jet", 1], ["snagga-klaw", 1]],
+            bare: 0,
+            caps: [["boomstikks", 1], ["killa-jet", 1], ["snagga-klaw", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["warbikers"], groups: [] }
+    },
+    {
+      id: "deffkoptas",
+      name: "Deffkoptas",
+      aliases: [],
+      bsdata: ["2d6e-aa3b-c28c-5ef0"],
+      itemRefs: {
+        "3a32-9786-f13e-4939": "kustom-mega-blasta-deffkoptas",
+        "7242-bca9-a3c7-ba6a": "kustom-mega-blasta-deffkoptas",
+        "16ab-3dbd-57ed-34bb": "spinnin-blades",
+        "3f62-4655-f148-baff": "rokkit-launcha-deffkoptas",
+        "44dd-ab41-a003-f560": "rokkit-launcha-deffkoptas",
+        "80bc-5c89-4125-2253": "rokkit-launcha-deffkoptas",
+        "8a55-0ff6-7e3d-1829": "rokkit-launcha-deffkoptas"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Fly", "Speed Freeks", "Deffkoptas", "Explosives", "Mounted"],
+      factionKeywords: ["Orks"],
+      owned: ["Fly", "Speed Freeks", "Deffkoptas", "Explosives", "Mounted", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 85, 1, 2], [4, 6, 170, 1, 2], [3, null, 95, 3, null], [4, 6, 180, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["deep-strike", "deff-from-above-orks", "aerial-manoover-orks", "waaagh-orks"],
+      profiles: [{ name: "Deffkoptas", stats: { M: "12\"", T: "6", SV: "4+", W: "4", LD: "7+", OC: "2", INV: "6+" }, notes: "" }],
+      base: "75 x 42mm",
+      weapons: [
+        {
+          id: "kustom-mega-blasta-deffkoptas",
+          name: "Kustom mega-blasta",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Kustom Mega-blasta",
+              range: "24\"",
+              a: "3",
+              skill: "5+",
+              s: "9",
+              ap: "-2",
+              d: "3",
+              abilities: ["Hazardous", "Lethal Hits"]
+            }
+          ]
+        },
+        {
+          id: "slugga",
+          name: "Slugga",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Slugga",
+              range: "12\"",
+              a: "1",
+              skill: "5+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Close-quarters", "Lethal Hits (not vs Monster / Vehicle)"]
+            }
+          ]
+        },
+        {
+          id: "spinnin-blades",
+          name: "Spinnin\u2019 blades",
+          type: "melee",
+          profiles: [
+            {
+              name: "Spinnin\u2019 Blades",
+              range: "Melee",
+              a: "4",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Hazardous", "Cleave 1"]
+            }
+          ]
+        },
+        {
+          id: "choppa-deffkoptas",
+          name: "Choppas",
+          type: "melee",
+          profiles: [{ name: "Choppa", range: "Melee", a: "3", skill: "4+", s: "5", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "rokkit-launcha-deffkoptas",
+          name: "Rokkit launcha",
+          type: "ranged",
+          profiles: [
+            { name: "Blasta", range: "24\"", a: "2", skill: "5+", s: "4", ap: "0", d: "1", abilities: ["Blast 2"] },
+            { name: "Busta", range: "24\"", a: "2", skill: "5+", s: "10", ap: "-2", d: "3", abilities: ["Lethal Hits"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deff-from-above-orks",
+          name: "Deff From Above",
+          label: "Deff From Above",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "During your Shooting phase, if this unit made an Ingress move this turn, while making ranged attacks, add 1 to this unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "aerial-manoover-orks",
+          name: "Aerial Manoover",
+          label: "Aerial Manoover",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "At the end of your opponent's Fight phase, you can use this ability, while this unit is unengaged, this unit can be placed into Strategic Reserves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Deffkopta",
+          min: 3,
+          max: 6,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "kustom-mega-blasta-deffkoptas": "Kustom mega-blasta",
+        slugga: "Slugga",
+        "spinnin-blades": "Spinnin\u2019 blades",
+        "choppa-deffkoptas": "Choppas",
+        "rokkit-launcha-deffkoptas": "Rokkit launcha"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Deffkopta",
+            label: "Deffkopta",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["choppa-deffkoptas", 1], ["kustom-mega-blasta-deffkoptas", 1], ["slugga", 1], ["spinnin-blades", 1]],
+                  [["choppa-deffkoptas", 1], ["rokkit-launcha-deffkoptas", 1], ["slugga", 1], ["spinnin-blades", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["choppa-deffkoptas", 1], ["rokkit-launcha-deffkoptas", 1], ["slugga", 1], ["spinnin-blades", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [{ row: "Deffkopta", points: [[3, 1, null], [6, 2, null]], choices: [[["kustom-mega-blasta-deffkoptas", 1]]] }],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[1]] }, { mode: "regular", picks: [[1]] }, { mode: "regular", picks: [[1]] }]],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [4],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [6],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "flash-gitz",
+      name: "Flash Gitz",
+      aliases: [],
+      bsdata: ["1de9-b138-28a1-9c4b", "65c-aa48-f306-465a"],
+      itemRefs: { "8fca-90dd-a784-b5c0": "choppa-flash-gitz", "f606-38ce-2ada-4fbd": "snazzgun" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Flash Gitz", "Explosives"],
+      factionKeywords: ["Orks"],
+      owned: ["Infantry", "Flash Gitz", "Explosives", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 110, 1, 2], [6, 10, 220, 1, 2], [5, null, 150, 3, null], [6, 10, 260, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["finderz-keeperz-orks", "waaagh-orks"],
+      profiles: [{ name: "Flash Git", stats: { M: "6\"", T: "5", SV: "4+", W: "3", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "choppa-flash-gitz",
+          name: "Choppa",
+          type: "melee",
+          profiles: [{ name: "Choppa", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "snazzgun",
+          name: "Snazzgun",
+          type: "ranged",
+          profiles: [
+            { name: "Cutta", range: "12\"", a: "1", skill: "4+", s: "9", ap: "-3", d: "D3+2", abilities: ["Hazardous", "Melta 2"] },
+            {
+              name: "Dakka",
+              range: "24\"",
+              a: "3",
+              skill: "4+",
+              s: "6",
+              ap: "-1",
+              d: "2",
+              abilities: ["Lethal Hits (not vs Monster / Vehicle)", "Sustained Hits 1"]
+            },
+            { name: "Kill Shot", range: "36\"", a: "2", skill: "4+", s: "8", ap: "-2", d: "2", abilities: ["Hazardous"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "finderz-keeperz-orks",
+          name: "Finderz Keeperz",
+          label: "Finderz Keeperz",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "During your Shooting phase, while this unit is within range of an objective marker or while the target is within range of an objective marker, improve the Armour Penetration characteristic of ranged weapons equipped by models in this unit by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Kaptin",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Flash Git",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "choppa-flash-gitz": "Choppa", snazzgun: "Snazzgun" },
+      loadout: {
+        rows: [
+          {
+            name: "Kaptin",
+            label: "Kaptin",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["choppa-flash-gitz", 1], ["snazzgun", 1]]] }],
+            alternate: [],
+            template: [["choppa-flash-gitz", 1], ["snazzgun", 1]],
+            bare: 0,
+            caps: [["choppa-flash-gitz", 1], ["snazzgun", 1]],
+            individual: false
+          },
+          {
+            name: "Flash Git",
+            label: "Flash Git",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["choppa-flash-gitz", 1], ["snazzgun", 1]]] }],
+            alternate: [],
+            template: [["choppa-flash-gitz", 1], ["snazzgun", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "gargantuan-squiggoth",
+      name: "Gargantuan Squiggoth",
+      aliases: [],
+      bsdata: ["aeed-c6d9-4b90-376a"],
+      itemRefs: {
+        "c0b1-a70b-89a0-a5f9": "huge-tusks",
+        "b770-d969-e667-3e1a": "kannon-gargantuan-squiggoth",
+        "8d14-e9c0-ad28-fa20": "supa-kannon",
+        "e2e9-d6e3-7d7d-76ae": "supa-kannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Titanic", "Towering", "Transport", "Gargantuan Squiggoth", "Frame"],
+      factionKeywords: ["Orks"],
+      owned: ["Monster", "Titanic", "Towering", "Transport", "Gargantuan Squiggoth", "Frame", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 500, 1, 1], [1, null, 600, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["firing-deck", "walking-bastion-orks", "deadly-demise", "damaged", "waaagh-orks", "super-heavy-walker"],
+      profiles: [
+        { name: "Gargantuan Squiggoth", stats: { M: "10\"", T: "13", SV: "3+", W: "30", LD: "7+", OC: "12", INV: "-" }, notes: "" }
+      ],
+      base: "Hull",
+      weapons: [
+        {
+          id: "huge-tusks",
+          name: "Huge tusks",
+          type: "melee",
+          profiles: [{ name: "Huge Tusks", range: "Melee", a: "6", skill: "3+", s: "14", ap: "-3", d: "12", abilities: ["Cleave 2"] }]
+        },
+        {
+          id: "kannon-gargantuan-squiggoth",
+          name: "Kannon",
+          type: "ranged",
+          profiles: [
+            { name: "Frag", range: "36\"", a: "6", skill: "5+", s: "5", ap: "0", d: "1", abilities: ["Blast 1", "Rapid Fire 6"] },
+            { name: "Shell", range: "36\"", a: "2", skill: "5+", s: "10", ap: "-2", d: "D6+1", abilities: ["Rapid Fire 2"] }
+          ]
+        },
+        {
+          id: "supa-kannon",
+          name: "Supa-kannon",
+          type: "ranged",
+          profiles: [{ name: "Supa-kannon", range: "60\"", a: "8", skill: "5+", s: "12", ap: "-2", d: "3", abilities: ["Blast 1"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "firing-deck",
+          name: "Firing Deck",
+          label: "Firing Deck 11",
+          kind: "core",
+          wargear: null,
+          phases: ["movement", "shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "walking-bastion-orks",
+          name: "Walking Bastion",
+          label: "Walking Bastion",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "This unit ignores any modifiers to its Weapon Skill and Ballistic Skill characteristics.\nThis unit ignores any modifiers to its Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 2D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-10 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 20, excluded: [] },
+      rows: [
+        {
+          name: "Gargantuan Squiggoth",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "huge-tusks": "Huge tusks", "kannon-gargantuan-squiggoth": "Kannon", "supa-kannon": "Supa-kannon" },
+      loadout: {
+        rows: [
+          {
+            name: "Gargantuan Squiggoth",
+            label: "Gargantuan Squiggoth",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["huge-tusks", 1]]] },
+              { picks: 1, repeats: false, choices: [[["kannon-gargantuan-squiggoth", 1]], [["supa-kannon", 1]]] }
+            ],
+            alternate: [],
+            template: [["huge-tusks", 1], ["kannon-gargantuan-squiggoth", 1]],
+            bare: 0,
+            caps: [["huge-tusks", 1], ["kannon-gargantuan-squiggoth", 1], ["supa-kannon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "ghazghkull-thraka",
+      name: "Ghazghkull Thraka",
+      aliases: [],
+      bsdata: ["4ea0-6b70-c17c-bc00", "de55-e326-8a31-d7b0"],
+      itemRefs: { "4325-5811-1915-3c15": "morks-roar", "7f5-23ea-19ab-176": "gorks-klaw" },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Explosives", "Warboss", "Ghazghkull Thraka"],
+      factionKeywords: ["Orks"],
+      owned: ["Infantry", "Character", "Epic Hero", "Explosives", "Warboss", "Ghazghkull Thraka", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 290, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "da-grand-warlords-ladz-orks",
+        "makari-hoist-dat-banner-orks",
+        "prophet-of-da-great-waaagh-orks",
+        "supreme-commander-orks",
+        "da-boss-orks",
+        "waaagh-orks"
+      ],
+      profiles: [{ name: "Ghazghkull Thraka", stats: { M: "8\"", T: "10", SV: "2+", W: "16", LD: "6+", OC: "4", INV: "4+" }, notes: "" }],
+      base: "80mm",
+      weapons: [
+        {
+          id: "morks-roar",
+          name: "Mork\u2019s Roar",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Aimed",
+              range: "36\"",
+              a: "12",
+              skill: "5+",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Rapid Fire 4", "Lethal Hits (not vs Monster / Vehicle)"]
+            },
+            {
+              name: "Point Blank",
+              range: "9\"",
+              a: "2D6+2",
+              skill: "N/A",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Close-quarters", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "gorks-klaw",
+          name: "Gork\u2019s Klaw",
+          type: "melee",
+          profiles: [
+            {
+              name: "Gork\u2019s Klaw",
+              range: "Melee",
+              a: "7",
+              skill: "2+",
+              s: "14",
+              ap: "-3",
+              d: "4",
+              abilities: ["Cleave 2", "Devastating Wounds"]
+            }
+          ]
+        },
+        {
+          id: "adamantine-eadbutt",
+          name: "Adamantine \u2019Eadbutt",
+          type: "melee",
+          profiles: [
+            {
+              name: "Adamantine \u2019Eadbutt",
+              range: "Melee",
+              a: "1",
+              skill: "2+",
+              s: "14",
+              ap: "-2",
+              d: "D3+3",
+              abilities: ["Devastating Wounds", "Extra Attacks", "Precision"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "da-grand-warlords-ladz-orks",
+          name: "Da Grand Warlord's Ladz",
+          label: "Da Grand Warlord's Ladz",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this unit is within 3\" of a friendly INFANTRY ORKS unit other than this unit, this unit gains the Lone Operative ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "makari-hoist-dat-banner-orks",
+          name: "Makari, Hoist Dat Banner",
+          label: "Makari, Hoist Dat Banner",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "During your Movement phase, until the start of your next turn, you can use this ability:\n  - Select any number of friendly ORKS units (at most the battle round number):\n    - For each selected unit:\n      - That unit is riled up.\n      - Place a Makari token marker.\n      - Remove that Makari token marker from the battlefield.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "prophet-of-da-great-waaagh-orks",
+          name: "Prophet of Da Great Waaagh!",
+          label: "Prophet of Da Great Waaagh!",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While making melee attacks, while a friendly ORKS unit is within 6\" of this unit, add 1 to that unit's Hit rolls; add 1 to that unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "supreme-commander-orks",
+          name: "Supreme Commander",
+          label: "Supreme Commander",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is friendly, this unit must be your Warlord.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "da-boss-orks",
+          name: "Da Boss",
+          label: "Da Boss",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Ghazghkull Thraka",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: true,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "morks-roar": "Mork\u2019s Roar", "gorks-klaw": "Gork\u2019s Klaw", "adamantine-eadbutt": "Adamantine \u2019Eadbutt" },
+      loadout: {
+        rows: [
+          {
+            name: "Ghazghkull Thraka",
+            label: "Ghazghkull Thraka",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["adamantine-eadbutt", 1], ["gorks-klaw", 1], ["morks-roar", 1]]] }],
+            alternate: [],
+            template: [["adamantine-eadbutt", 1], ["gorks-klaw", 1], ["morks-roar", 1]],
+            bare: 0,
+            caps: [["adamantine-eadbutt", 1], ["gorks-klaw", 1], ["morks-roar", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["boyz", "breaka-boyz", "meganobz", "nobz"], groups: [] }
+    },
+    {
+      id: "gorkanaut",
+      name: "Gorkanaut",
+      aliases: [],
+      bsdata: ["56d6-a7fc-fa08-4345"],
+      itemRefs: {
+        "75fe-1d78-6e54-db74": "deffstorm-mega-shoota",
+        "c7a9-3d8d-b20-587d": "klaw-of-gork",
+        "80bc-5c89-4125-2253": "rokkit-launcha-gorkanaut",
+        "7a18-2212-5898-1149": "skorcha"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Titanic", "Towering", "Walker", "Transport", "Gorkanaut"],
+      factionKeywords: ["Orks"],
+      owned: ["Vehicle", "Titanic", "Towering", "Walker", "Transport", "Gorkanaut", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 325, 1, 2], [1, null, 355, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["big-an-stompy-orks", "gut-hatch-orks", "damaged", "deadly-demise", "super-heavy-walker", "waaagh-orks"],
+      profiles: [{ name: "Gorkanaut", stats: { M: "9\"", T: "12", SV: "2+", W: "20", LD: "7+", OC: "8", INV: "6+" }, notes: "" }],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "deffstorm-mega-shoota",
+          name: "Deffstorm mega-shoota",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Aimed",
+              range: "36\"",
+              a: "20",
+              skill: "5+",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Lethal Hits (not vs Monster / Vehicle)"]
+            },
+            { name: "Point Blank", range: "12\"", a: "3D6", skill: "N/A", s: "6", ap: "-1", d: "1", abilities: ["Torrent"] }
+          ]
+        },
+        {
+          id: "klaw-of-gork",
+          name: "Klaw of Gork",
+          type: "melee",
+          profiles: [{ name: "Klaw of Gork", range: "Melee", a: "6", skill: "3+", s: "18", ap: "-3", d: "6", abilities: ["Cleave 3"] }]
+        },
+        {
+          id: "rokkit-launcha-gorkanaut",
+          name: "Rokkit launcha",
+          type: "ranged",
+          profiles: [
+            { name: "Blasta", range: "24\"", a: "2", skill: "5+", s: "5", ap: "0", d: "1", abilities: ["Blast 2"] },
+            { name: "Busta", range: "24\"", a: "2", skill: "5+", s: "10", ap: "-2", d: "3", abilities: [] }
+          ]
+        },
+        {
+          id: "skorcha",
+          name: "Skorcha",
+          type: "ranged",
+          profiles: [{ name: "Skorcha", range: "12\"", a: "3", skill: "N/A", s: "5", ap: "0", d: "1", abilities: ["Torrent", "Blast 1"] }]
+        },
+        {
+          id: "dual-big-shoota",
+          name: "Dual Big Shoota",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Dual Big Shoota",
+              range: "36\"",
+              a: "6",
+              skill: "5+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Lethal Hits (not vs Monster / Vehicle)", "Rapid Fire 4"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "big-an-stompy-orks",
+          name: "Big an\u2019 Stompy",
+          label: "Big an\u2019 Stompy",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "You can re-roll Hit rolls of 1 with melee weapons.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "gut-hatch-orks",
+          name: "Gut Hatch",
+          label: "Gut Hatch",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this unit ends a Normal move, during your Movement phase, friendly units embarked within this unit can disembark using the Assault Disembarkation rules.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-7 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 12, excluded: ["Jump Pack"] },
+      rows: [
+        {
+          name: "Gorkanaut",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "deffstorm-mega-shoota": "Deffstorm mega-shoota",
+        "klaw-of-gork": "Klaw of Gork",
+        "rokkit-launcha-gorkanaut": "Rokkit launcha",
+        skorcha: "Skorcha",
+        "dual-big-shoota": "Dual Big Shoota"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Gorkanaut",
+            label: "Gorkanaut",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [
+                    ["deffstorm-mega-shoota", 1],
+                    ["dual-big-shoota", 2],
+                    ["klaw-of-gork", 1],
+                    ["rokkit-launcha-gorkanaut", 2],
+                    ["skorcha", 1]
+                  ]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [
+              ["deffstorm-mega-shoota", 1],
+              ["dual-big-shoota", 2],
+              ["klaw-of-gork", 1],
+              ["rokkit-launcha-gorkanaut", 2],
+              ["skorcha", 1]
+            ],
+            bare: 0,
+            caps: [["deffstorm-mega-shoota", 1], ["klaw-of-gork", 1], ["skorcha", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "gretchin",
+      name: "Gretchin",
+      aliases: [],
+      bsdata: ["0206-4864-9594-65a0", "43dd-f974-3fc8-8abc", "de8f-24f9-c543-92b7"],
+      itemRefs: { "140d-7163-8a11-81c5": "grot-blasta" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Grots", "Gretchin"],
+      factionKeywords: ["Orks"],
+      owned: ["Infantry", "Grots", "Gretchin", "Orks"],
+      detachmentKeywords: [["Battleline", "runt-swarm"]],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[10, null, 45, null, null], [20, null, 80, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["downtrodden-orks", "thievin-scavengers-orks", "waaagh-orks"],
+      profiles: [
+        { name: "Gretchin", stats: { M: "6\"", T: "2", SV: "6+", W: "1", LD: "8+", OC: "1", INV: "-" }, notes: "" },
+        { name: "Runtherd", stats: { M: "6\"", T: "5", SV: "5+", W: "2", LD: "7+", OC: "1", INV: "-" }, notes: "" }
+      ],
+      base: "25mm",
+      weapons: [
+        {
+          id: "grot-blasta",
+          name: "Grot Blasta",
+          type: "ranged",
+          profiles: [{ name: "Grot Blasta", range: "12\"", a: "1", skill: "4+", s: "3", ap: "0", d: "1", abilities: ["Close-quarters"] }]
+        },
+        {
+          id: "scavenged-shivs",
+          name: "Scavenged Shivs",
+          type: "melee",
+          profiles: [{ name: "Scavenged Shivs", range: "Melee", a: "1", skill: "5+", s: "2", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "downtrodden-orks",
+          name: "Downtrodden",
+          label: "Downtrodden",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "For Transport capacity, each group of 2 Gretchin models occupies 1 model space, rounding up.\nApplies to: GRETCHIN units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "thievin-scavengers-orks",
+          name: "Thievin\u2019 Scavengers",
+          label: "Thievin\u2019 Scavengers",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "At the end of your Movement phase, while this unit is within range of an objective marker you control, objective markers this unit controls remain under your control until your opponent's Level of Control over them is greater than yours at the end of a phase.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Gretchin",
+          min: 10,
+          max: 20,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "grot-blasta": "Grot Blasta", "scavenged-shivs": "Scavenged Shivs" },
+      loadout: {
+        rows: [
+          {
+            name: "Gretchin",
+            label: "Gretchin",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["grot-blasta", 1], ["scavenged-shivs", 1]]] }],
+            alternate: [],
+            template: [["grot-blasta", 1], ["scavenged-shivs", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [10],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 20,
+          splits: [
+            {
+              rows: [20],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "gunwagon",
+      name: "Gunwagon",
+      aliases: [],
+      bsdata: [],
+      itemRefs: {
+        "1fcf-a839-4b11-5177": "kannon",
+        "89b2-c3b0-388b-e03a": "kannon",
+        "b770-d969-e667-3e1a": "kannon",
+        "7b79-39d8-0d8a-275c": "killkannon",
+        "d5aa-da6c-782e-c6a9": "killkannon",
+        "2e1d-6e80-e77d-69d9": "zzap-gun",
+        "f587-96e-8972-71a2": "zzap-gun",
+        "fda-8994-d709-20ff": "zzap-gun",
+        "1fa0-d99a-154f-ffd8": "big-shoota",
+        "7142-4c07-8072-8474": "big-shoota",
+        "13e7-e408-69ab-5aef": "grabbin-klaw",
+        "16b8-c9e4-cf9-cf5": "lobba",
+        "2201-5df6-eea7-e216": "lobba",
+        "3e1a-c27b-7ef-a2d6": "wreckin-ball"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Transport", "Vehicle", "Wagon", "Frame", "Gunwagon"],
+      factionKeywords: ["Orks"],
+      owned: ["Transport", "Vehicle", "Wagon", "Frame", "Gunwagon", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 150, 1, 2], [1, null, 160, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [["zzap-gun", 10]],
+      abilityIds: ["damaged", "deadly-demise", "mobile-arsenal-orks", "waaagh-orks"],
+      profiles: [{ name: "Gunwagon", stats: { M: "10\"", T: "12", SV: "3+", W: "16", LD: "7+", OC: "5", INV: "-" }, notes: "" }],
+      base: "",
+      weapons: [
+        {
+          id: "kannon",
+          name: "Kannon",
+          type: "ranged",
+          profiles: [
+            { name: "Frag", range: "36\"", a: "4", skill: "4+", s: "5", ap: "0", d: "1", abilities: ["Rapid Fire 4", "Blast 3"] },
+            { name: "Shell", range: "36\"", a: "2", skill: "4+", s: "10", ap: "-2", d: "D6+1", abilities: ["Rapid Fire 2"] }
+          ]
+        },
+        {
+          id: "killkannon",
+          name: "Killkannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Killkannon",
+              range: "24\"",
+              a: "4",
+              skill: "4+",
+              s: "6",
+              ap: "-3",
+              d: "2",
+              abilities: ["Rapid Fire 4", "Anti-Infantry 3+", "Blast 1"]
+            }
+          ]
+        },
+        {
+          id: "zzap-gun",
+          name: "Zzap gun",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Zzap Gun",
+              range: "36\"",
+              a: "2",
+              skill: "4+",
+              s: "8",
+              ap: "-2",
+              d: "4",
+              abilities: [
+                "Anti-Monster 4+",
+                "Anti-Vehicle 4+",
+                "Sustained Hits 2",
+                "Rapid Fire 2",
+                "Devastating Wounds (vs Monster / Vehicle)"
+              ]
+            }
+          ]
+        },
+        {
+          id: "big-shoota",
+          name: "Big shoota",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Big shoota",
+              range: "36\"",
+              a: "3",
+              skill: "5+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Lethal Hits (not vs Monster / Vehicle)", "Rapid Fire 2"]
+            }
+          ]
+        },
+        {
+          id: "grabbin-klaw",
+          name: "Grabbin\u2019 Klaw",
+          type: "melee",
+          profiles: [
+            { name: "Grabbin\u2019 Klaw", range: "Melee", a: "2", skill: "3+", s: "10", ap: "-2", d: "2", abilities: ["Extra Attacks"] }
+          ]
+        },
+        {
+          id: "lobba",
+          name: "Lobba",
+          type: "ranged",
+          profiles: [
+            { name: "Lobba", range: "48\"", a: "3", skill: "4+", s: "5", ap: "0", d: "1", abilities: ["Indirect Fire", "Blast 3"] }
+          ]
+        },
+        {
+          id: "wreckin-ball",
+          name: "Wreckin\u2019 Ball",
+          type: "melee",
+          profiles: [
+            {
+              name: "Wreckin\u2019 Ball",
+              range: "Melee",
+              a: "1",
+              skill: "3+",
+              s: "10",
+              ap: "0",
+              d: "D6",
+              abilities: ["Extra Attacks", "Cleave 2"]
+            }
+          ]
+        },
+        {
+          id: "crushin-bulk-gunwagon",
+          name: "Crushin\u2019 Bulk",
+          type: "melee",
+          profiles: [{ name: "Crushin\u2019 Bulk", range: "Melee", a: "6", skill: "3+", s: "8", ap: "-2", d: "2", abilities: ["Cleave 2"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-6 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "mobile-arsenal-orks",
+          name: "Mobile Arsenal",
+          label: "Mobile Arsenal",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "During your Shooting phase, you can re-roll Hit rolls of 1 with ranged weapons.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Gunwagon",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        kannon: "Kannon",
+        killkannon: "Killkannon",
+        "zzap-gun": "Zzap gun",
+        "big-shoota": "Big shoota",
+        "grabbin-klaw": "Grabbin\u2019 Klaw",
+        lobba: "Lobba",
+        "wreckin-ball": "Wreckin\u2019 Ball",
+        "crushin-bulk-gunwagon": "Crushin\u2019 Bulk"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Gunwagon",
+            label: "Gunwagon",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["grabbin-klaw", 1]]] },
+              { picks: 1, repeats: false, choices: [[], [["lobba", 1]]] },
+              { picks: 1, repeats: false, choices: [[], [["wreckin-ball", 1]]] },
+              { picks: 1, repeats: false, choices: [[["crushin-bulk-gunwagon", 1]]] },
+              { picks: 1, repeats: false, choices: [[["kannon", 1]], [["killkannon", 1]], [["zzap-gun", 1]]] },
+              { picks: 4, repeats: true, choices: [[], [["big-shoota", 1]]] }
+            ],
+            alternate: [],
+            template: [["crushin-bulk-gunwagon", 1], ["kannon", 1]],
+            bare: 0,
+            caps: [
+              ["crushin-bulk-gunwagon", 1],
+              ["grabbin-klaw", 1],
+              ["kannon", 1],
+              ["killkannon", 1],
+              ["lobba", 1],
+              ["wreckin-ball", 1],
+              ["zzap-gun", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 1,
+          splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [0], [0], [0], [0, 0, 0, 0]] }]], unit: [] } }]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "hunta-rig",
+      name: "Hunta Rig",
+      aliases: [],
+      bsdata: ["70de-d621-8465-f7b8"],
+      itemRefs: {
+        "fbfa-f6a0-217b-655a": "butcha-boyz-hunta-rig",
+        "6dae-573f-7f52-2213": "eavy-lobba",
+        "516b-2a21-d5f6-d774": "savage-horns-and-hooves",
+        "b52d-d0e9-825d-e3a9": "saw-blades-hunta-rig",
+        "d571-b41b-3465-48b4": "stikka-kannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Transport", "Beast Snagga", "Hunta Rig", "Wagon"],
+      factionKeywords: ["Orks"],
+      owned: ["Monster", "Transport", "Beast Snagga", "Hunta Rig", "Wagon", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 165, 1, 2], [1, null, 185, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "fully-loaded-butchery-orks",
+        "tramplasquig-charge-orks",
+        "damaged",
+        "deadly-demise",
+        "feel-no-pain",
+        "firing-deck",
+        "waaagh-orks"
+      ],
+      profiles: [{ name: "Hunta Rig", stats: { M: "10\"", T: "10", SV: "3+", W: "16", LD: "7+", OC: "5", INV: "-" }, notes: "" }],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "butcha-boyz-hunta-rig",
+          name: "Butcha Boyz",
+          type: "melee",
+          profiles: [
+            {
+              name: "Butcha Boyz",
+              range: "Melee",
+              a: "4",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Monster 4+", "Anti-Vehicle 4+"]
+            }
+          ]
+        },
+        {
+          id: "eavy-lobba",
+          name: "Eavy Lobba",
+          type: "ranged",
+          profiles: [
+            {
+              name: "\u2019Eavy Lobba",
+              range: "48\"",
+              a: "3",
+              skill: "5+",
+              s: "6",
+              ap: "0",
+              d: "2",
+              abilities: ["Blast 2", "Indirect Fire"]
+            }
+          ]
+        },
+        {
+          id: "savage-horns-and-hooves",
+          name: "Savage Horns and Hooves",
+          type: "melee",
+          profiles: [
+            {
+              name: "Savage Horns and Hooves",
+              range: "Melee",
+              a: "4",
+              skill: "4+",
+              s: "8",
+              ap: "-1",
+              d: "3",
+              abilities: ["Extra Attacks", "Lance"]
+            }
+          ]
+        },
+        {
+          id: "saw-blades-hunta-rig",
+          name: "Saw Blades",
+          type: "melee",
+          profiles: [
+            { name: "Saw Blades", range: "Melee", a: "6", skill: "3+", s: "10", ap: "-2", d: "2", abilities: ["Cleave 1", "Extra Attacks"] }
+          ]
+        },
+        {
+          id: "stikka-kannon",
+          name: "Stikka Kannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Stikka Kannon",
+              range: "12\"",
+              a: "1",
+              skill: "5+",
+              s: "12",
+              ap: "-2",
+              d: "3",
+              abilities: ["Anti-Monster 2+", "Anti-Vehicle 2+"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "fully-loaded-butchery-orks",
+          name: "Fully Loaded Butchery",
+          label: "Fully Loaded Butchery",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Improve the Attacks characteristic of melee butcha boyz weapons equipped by models in this unit by 2 for every 1 models embarked within this model (to a maximum of 22).",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "tramplasquig-charge-orks",
+          name: "Tramplasquig Charge",
+          label: "Tramplasquig Charge",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When you target this unit with the Crushing Impact Stratagem, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-6 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 5+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "firing-deck",
+          name: "Firing Deck",
+          label: "Firing Deck 11",
+          kind: "core",
+          wargear: null,
+          phases: ["movement", "shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 21, excluded: [] },
+      rows: [
+        {
+          name: "Hunta Rig",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "butcha-boyz-hunta-rig": "Butcha Boyz",
+        "eavy-lobba": "Eavy Lobba",
+        "savage-horns-and-hooves": "Savage Horns and Hooves",
+        "saw-blades-hunta-rig": "Saw Blades",
+        "stikka-kannon": "Stikka Kannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Hunta Rig",
+            label: "Hunta Rig",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [
+                    ["butcha-boyz-hunta-rig", 1],
+                    ["eavy-lobba", 1],
+                    ["savage-horns-and-hooves", 1],
+                    ["saw-blades-hunta-rig", 1],
+                    ["stikka-kannon", 1]
+                  ]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [
+              ["butcha-boyz-hunta-rig", 1],
+              ["eavy-lobba", 1],
+              ["savage-horns-and-hooves", 1],
+              ["saw-blades-hunta-rig", 1],
+              ["stikka-kannon", 1]
+            ],
+            bare: 0,
+            caps: [
+              ["butcha-boyz-hunta-rig", 1],
+              ["eavy-lobba", 1],
+              ["savage-horns-and-hooves", 1],
+              ["saw-blades-hunta-rig", 1],
+              ["stikka-kannon", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "kill-rig",
+      name: "Kill Rig",
+      aliases: [],
+      bsdata: ["eb21-c97f-2d9a-b363"],
+      itemRefs: {
+        "fbfa-f6a0-217b-655a": "butcha-boyz",
+        "6dae-573f-7f52-2213": "eavy-lobba",
+        "516b-2a21-d5f6-d774": "savage-horns-and-hooves",
+        "b52d-d0e9-825d-e3a9": "saw-blades-kill-rig",
+        "d571-b41b-3465-48b4": "stikka-kannon",
+        "e28c-9fc3-d2d-5efb": "wurrtower"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Transport", "Psyker", "Beast Snagga", "Kill Rig", "Wagon"],
+      factionKeywords: ["Orks"],
+      owned: ["Monster", "Transport", "Psyker", "Beast Snagga", "Kill Rig", "Wagon", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 175, 1, 2], [1, null, 195, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "beastscent-orks",
+        "warpath-orks",
+        "wurrboy-orks",
+        "damaged",
+        "deadly-demise",
+        "feel-no-pain",
+        "unstable-energies-orks",
+        "waaagh-orks"
+      ],
+      profiles: [{ name: "Kill Rig", stats: { M: "10\"", T: "10", SV: "3+", W: "16", LD: "7+", OC: "5", INV: "-" }, notes: "" }],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "butcha-boyz",
+          name: "Butcha Boyz",
+          type: "melee",
+          profiles: [
+            {
+              name: "Butcha Boyz",
+              range: "Melee",
+              a: "4",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Extra Attacks", "Anti-Monster 4+", "Anti-Vehicle 4+"]
+            }
+          ]
+        },
+        {
+          id: "eavy-lobba",
+          name: "Eavy Lobba",
+          type: "ranged",
+          profiles: [
+            {
+              name: "\u2019Eavy Lobba",
+              range: "48\"",
+              a: "3",
+              skill: "5+",
+              s: "6",
+              ap: "0",
+              d: "2",
+              abilities: ["Blast 2", "Indirect Fire"]
+            }
+          ]
+        },
+        {
+          id: "savage-horns-and-hooves",
+          name: "Savage Horns and Hooves",
+          type: "melee",
+          profiles: [
+            {
+              name: "Savage Horns and Hooves",
+              range: "Melee",
+              a: "4",
+              skill: "4+",
+              s: "8",
+              ap: "-1",
+              d: "3",
+              abilities: ["Extra Attacks", "Lance"]
+            }
+          ]
+        },
+        {
+          id: "saw-blades-kill-rig",
+          name: "Saw Blades",
+          type: "melee",
+          profiles: [
+            { name: "Saw Blades", range: "Melee", a: "6", skill: "3+", s: "10", ap: "-2", d: "2", abilities: ["Cleave 1", "Extra Attacks"] }
+          ]
+        },
+        {
+          id: "stikka-kannon",
+          name: "Stikka Kannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Stikka Kannon",
+              range: "12\"",
+              a: "1",
+              skill: "5+",
+              s: "12",
+              ap: "-2",
+              d: "3",
+              abilities: ["Anti-Monster 2+", "Anti-Vehicle 2+"]
+            }
+          ]
+        },
+        {
+          id: "wurrtower",
+          name: "Wurrtower",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Wurrtower",
+              range: "24\"",
+              a: "1",
+              skill: "N/A",
+              s: "12",
+              ap: "-3",
+              d: "6",
+              abilities: ["Torrent", "Psychic", "Hazardous"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "beastscent-orks",
+          name: "Beastscent",
+          label: "Beastscent",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When a friendly unit is selected to make a Disembark move, you can use this ability, during your Movement phase, while this unit is not Battle-shocked, until the end of the turn:\n  - Roll D6, then:\n    - Roll one D6:\n      - On 1: That unit is Battle-shocked.\n      - On 2-6: Nothing happens.\n  - Against MONSTER or VEHICLE targets, add 1 to that unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "warpath-orks",
+          name: "Warpath",
+          label: "Warpath",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this unit is selected to fight, you can use this ability, during the Fight phase, while this unit is not Battle-shocked, until the end of the phase:\n  - Roll D6, then:\n    - Roll one D6:\n      - On 1: This unit is Battle-shocked.\n      - On 2-6: Nothing happens.\n  - Melee weapons equipped by models in this unit gain [LETHAL HITS] and [PSYCHIC].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "wurrboy-orks",
+          name: "Wurrboy (psyker level 1)",
+          label: "Wurrboy (psyker level 1)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-6 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 5+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "unstable-energies-orks",
+          name: "Unstable energies",
+          label: "Unstable energies",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 11, excluded: [] },
+      rows: [
+        {
+          name: "Kill Rig",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "butcha-boyz": "Butcha Boyz",
+        "eavy-lobba": "Eavy Lobba",
+        "savage-horns-and-hooves": "Savage Horns and Hooves",
+        "saw-blades-kill-rig": "Saw Blades",
+        "stikka-kannon": "Stikka Kannon",
+        wurrtower: "Wurrtower"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Kill Rig",
+            label: "Kill Rig",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [
+                    ["butcha-boyz", 1],
+                    ["eavy-lobba", 1],
+                    ["savage-horns-and-hooves", 1],
+                    ["saw-blades-kill-rig", 1],
+                    ["stikka-kannon", 1],
+                    ["wurrtower", 1]
+                  ]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [
+              ["butcha-boyz", 1],
+              ["eavy-lobba", 1],
+              ["savage-horns-and-hooves", 1],
+              ["saw-blades-kill-rig", 1],
+              ["stikka-kannon", 1],
+              ["wurrtower", 1]
+            ],
+            bare: 0,
+            caps: [
+              ["butcha-boyz", 1],
+              ["eavy-lobba", 1],
+              ["savage-horns-and-hooves", 1],
+              ["saw-blades-kill-rig", 1],
+              ["stikka-kannon", 1],
+              ["wurrtower", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "killa-kans",
+      name: "Killa Kans",
+      aliases: [],
+      bsdata: ["8c36-c946-2e0f-f648"],
+      itemRefs: { "d7b7-a7e-ef2-783a": "kan-klaw" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Grots", "Killa Kans"],
+      factionKeywords: ["Orks"],
+      owned: ["Vehicle", "Walker", "Grots", "Killa Kans", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 130, 1, 2], [4, 6, 275, 1, 2], [3, null, 170, 3, null], [4, 6, 315, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["spiteful-power-trip-orks", "deadly-demise", "waaagh-orks"],
+      profiles: [{ name: "Killa Kans", stats: { M: "8\"", T: "7", SV: "3+", W: "5", LD: "8+", OC: "2", INV: "6+" }, notes: "" }],
+      base: "60mm",
+      weapons: [
+        {
+          id: "kan-klaw",
+          name: "Kan klaw",
+          type: "melee",
+          profiles: [{ name: "Kan klaw", range: "Melee", a: "3", skill: "4+", s: "8", ap: "-2", d: "3", abilities: [] }]
+        },
+        {
+          id: "kan-blasta",
+          name: "Kan Blasta",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Dakka",
+              range: "24\"",
+              a: "4",
+              skill: "4+",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Blast 1", "Ignores Cover", "Sustained Hits 1"]
+            },
+            { name: "Kill Shot", range: "24\"", a: "2", skill: "4+", s: "10", ap: "-2", d: "3", abilities: [] },
+            { name: "Point Blank", range: "12\"", a: "3", skill: "N/A", s: "5", ap: "-1", d: "1", abilities: ["Torrent", "Blast 2"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "spiteful-power-trip-orks",
+          name: "Spiteful Power Trip",
+          label: "Spiteful Power Trip",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When the target's highest T is less than 7, add 1 to this unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 1",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Killa Kan",
+          min: 3,
+          max: 6,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "kan-klaw": "Kan klaw", "kan-blasta": "Kan Blasta" },
+      loadout: {
+        rows: [
+          {
+            name: "Killa Kan",
+            label: "Killa Kan",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["kan-blasta", 1], ["kan-klaw", 1]]] }],
+            alternate: [],
+            template: [["kan-blasta", 1], ["kan-klaw", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [4],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [6],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "kommandos",
+      name: "Kommandos",
+      aliases: [],
+      bsdata: ["303-267f-e45c-6aa9"],
+      itemRefs: {
+        "5bf6-ed4b-e32a-d7c1": "big-choppa-kommandos",
+        "4c8b-44bb-8180-b0ed": "breacha-ram",
+        "8f0e-a9ba-1cfd-3106": "burna-kommandos",
+        "8bba-d0bf-1102-2131": "kustom-shoota-kommandos",
+        "80bc-5c89-4125-2253": "rokkit-launcha-kommandos"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Smoke", "Kommandos", "Explosives"],
+      factionKeywords: ["Orks"],
+      owned: ["Infantry", "Smoke", "Kommandos", "Explosives", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[10, null, 125, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "bomb-squig-orks",
+        "found-em-orks",
+        "nowhere-to-hide-orks",
+        "taktikal-know-wotz-orks",
+        "infiltrators",
+        "stealth",
+        "waaagh-orks"
+      ],
+      profiles: [
+        { name: "Kommando", stats: { M: "6\"", T: "5", SV: "5+", W: "1", LD: "7+", OC: "1", INV: "-" }, notes: "" },
+        { name: "Nob", stats: { M: "6\"", T: "5", SV: "5+", W: "3", LD: "7+", OC: "1", INV: "-" }, notes: "" }
+      ],
+      base: "32mm",
+      weapons: [
+        {
+          id: "big-choppa-kommandos",
+          name: "Big Choppa",
+          type: "melee",
+          profiles: [{ name: "Big Choppa", range: "Melee", a: "4", skill: "3+", s: "7", ap: "-1", d: "2", abilities: ["Cleave 2"] }]
+        },
+        {
+          id: "breacha-ram",
+          name: "Breacha Ram",
+          type: "melee",
+          profiles: [{ name: "Breacha Ram", range: "Melee", a: "2", skill: "4+", s: "8", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "burna-kommandos",
+          name: "Burna",
+          type: "ranged",
+          profiles: [{ name: "Burna", range: "12\"", a: "3", skill: "N/A", s: "4", ap: "0", d: "1", abilities: ["Torrent", "Blast 1"] }]
+        },
+        {
+          id: "choppa-kommandos",
+          name: "Choppas",
+          type: "melee",
+          profiles: [{ name: "Choppa", range: "Melee", a: "3", skill: "3+", s: "5", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "kustom-shoota-kommandos",
+          name: "Kustom Shoota",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Kustom Shoota",
+              range: "18\"",
+              a: "4",
+              skill: "5+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Lethal Hits (not vs Monster / Vehicle)", "Rapid Fire 2"]
+            }
+          ]
+        },
+        {
+          id: "power-klaw",
+          name: "Power Klaw",
+          type: "melee",
+          profiles: [{ name: "Power Klaw", range: "Melee", a: "3", skill: "3+", s: "10", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "rokkit-launcha-kommandos",
+          name: "Rokkit Launcha",
+          type: "ranged",
+          profiles: [
+            { name: "Blasta", range: "24\"", a: "2", skill: "5+", s: "4", ap: "0", d: "1", abilities: ["Blast 2"] },
+            { name: "Busta", range: "24\"", a: "2", skill: "5+", s: "10", ap: "-2", d: "3", abilities: [] }
+          ]
+        },
+        {
+          id: "slugga",
+          name: "Slugga",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Slugga",
+              range: "12\"",
+              a: "1",
+              skill: "5+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Close-quarters", "Lethal Hits (not vs Monster / Vehicle)"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "bomb-squig-orks",
+          name: "Bomb Squig",
+          label: "Bomb Squig",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this unit ends a Normal move, you can use this ability, once per battle per unit, during your Movement phase:\n  - Select one enemy unit visible to this model that is within 12\" of this unit:\n    - Roll one D6: on a 3+, that unit suffers D3 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "found-em-orks",
+          name: "Found \u2019Em!",
+          label: "Found \u2019Em!",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "During your Movement phase, until the end of the turn, you can use this ability:\n  - Select one enemy unit within 12\" of this unit. Add 3\" to that unit's detection range.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "nowhere-to-hide-orks",
+          name: "Nowhere to Hide",
+          label: "Nowhere to Hide",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While the target is hidden, add 1 to this unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "taktikal-know-wotz-orks",
+          name: "Taktikal Know-wotz",
+          label: "Taktikal Know-wotz",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When declaring Battle Formations, you can use this ability:\n  - Split this unit into 2 units of 5 and 5 models.\n  - This unit gains the Bomb Squig ability.\n  - This unit gains the Found Em ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "infiltrators",
+          name: "Infiltrators",
+          label: "Infiltrators",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Kommando",
+          min: 9,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Nob",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "big-choppa-kommandos": "Big Choppa",
+        "breacha-ram": "Breacha Ram",
+        "burna-kommandos": "Burna",
+        "choppa-kommandos": "Choppas",
+        "kustom-shoota-kommandos": "Kustom Shoota",
+        "power-klaw": "Power Klaw",
+        "rokkit-launcha-kommandos": "Rokkit Launcha",
+        slugga: "Slugga"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Kommando",
+            label: "Kommando",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[], [["burna-kommandos", 1]], [["kustom-shoota-kommandos", 1]], [["rokkit-launcha-kommandos", 1]]]
+              },
+              { picks: 1, repeats: false, choices: [[["breacha-ram", 1], ["slugga", 1]], [["choppa-kommandos", 1], ["slugga", 1]]] }
+            ],
+            alternate: [],
+            template: [["choppa-kommandos", 1], ["slugga", 1]],
+            bare: 0,
+            caps: [["breacha-ram", 1], ["burna-kommandos", 1], ["rokkit-launcha-kommandos", 1]],
+            individual: false
+          },
+          {
+            name: "Nob",
+            label: "Nob",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["big-choppa-kommandos", 1], ["slugga", 1]],
+                  [["choppa-kommandos", 1], ["slugga", 1]],
+                  [["power-klaw", 1], ["slugga", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["choppa-kommandos", 1], ["slugga", 1]],
+            bare: 0,
+            caps: [["big-choppa-kommandos", 1], ["choppa-kommandos", 1], ["power-klaw", 1], ["slugga", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [{ row: "Kommando", points: [[0, 2, null]], choices: [[["kustom-shoota-kommandos", 1]]] }],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [9, 1],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [1]] },
+                    { mode: "regular", picks: [[0], [1]] },
+                    { mode: "regular", picks: [[0], [1]] },
+                    { mode: "regular", picks: [[0], [1]] },
+                    { mode: "regular", picks: [[0], [1]] },
+                    { mode: "regular", picks: [[0], [1]] },
+                    { mode: "regular", picks: [[0], [1]] },
+                    { mode: "regular", picks: [[0], [1]] },
+                    { mode: "regular", picks: [[0], [1]] }
+                  ],
+                  [{ mode: "regular", picks: [[1]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "meganobz",
+      name: "Meganobz",
+      aliases: [],
+      bsdata: ["7067-34f4-5272-e05f"],
+      itemRefs: {
+        "a3d0-1971-d5df-1651": "killsaw-meganobz",
+        "ac6f-9310-e9ac-678": "kombi-weapon",
+        "8bba-d0bf-1102-2131": "kustom-shoota-meganobz",
+        "ee65-6385-44ba-3758": "power-klaw-meganobz",
+        "b46a-4885-3b28-428b": "twin-killsaw"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Mega Armour", "Meganobz", "Explosives"],
+      factionKeywords: ["Orks"],
+      owned: ["Infantry", "Mega Armour", "Meganobz", "Explosives", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [
+        [2, null, 70, 1, 2],
+        [3, null, 105, 1, 2],
+        [4, 5, 175, 1, 2],
+        [6, null, 210, 1, 2],
+        [2, null, 110, 3, null],
+        [3, null, 145, 3, null],
+        [4, 5, 215, 3, null],
+        [6, null, 250, 3, null]
+      ],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [["killsaw-meganobz", 5], ["twin-killsaw", 5]],
+      abilityIds: ["arrogant-invulnerability-orks", "krumpin-time-orks", "waaagh-orks"],
+      profiles: [{ name: "Meganobz", stats: { M: "5\"", T: "6", SV: "2+", W: "3", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "killsaw-meganobz",
+          name: "Killsaw",
+          type: "melee",
+          profiles: [{ name: "Killsaw", range: "Melee", a: "3", skill: "4+", s: "10", ap: "-2", d: "3", abilities: [] }]
+        },
+        {
+          id: "kombi-weapon",
+          name: "Kombi-weapon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Shoota",
+              range: "18\"",
+              a: "2",
+              skill: "5+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Lethal Hits (not vs Monster / Vehicle)", "Rapid Fire 1"]
+            },
+            { name: "Kill Shot", range: "24\"", a: "1", skill: "5+", s: "10", ap: "-2", d: "3", abilities: [] },
+            { name: "Point Blank", range: "12\"", a: "3", skill: "N/A", s: "5", ap: "0", d: "1", abilities: ["Blast 1", "Torrent"] }
+          ]
+        },
+        {
+          id: "kustom-shoota-meganobz",
+          name: "Kustom Shoota",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Aimed",
+              range: "18\"",
+              a: "4",
+              skill: "5+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Lethal Hits (not vs Monster / Vehicle)", "Rapid Fire 2"]
+            },
+            {
+              name: "Point Blank",
+              range: "6\"",
+              a: "D3+3",
+              skill: "N/A",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Close-quarters", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "power-klaw-meganobz",
+          name: "Power Klaw",
+          type: "melee",
+          profiles: [{ name: "Power Klaw", range: "Melee", a: "3", skill: "3+", s: "10", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "twin-killsaw",
+          name: "Twin Killsaws",
+          type: "melee",
+          profiles: [{ name: "Twin Killsaws", range: "Melee", a: "3", skill: "4+", s: "10", ap: "-2", d: "3", abilities: ["Twin-linked"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "arrogant-invulnerability-orks",
+          name: "Arrogant Invulnerability",
+          label: "Arrogant Invulnerability",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Worsen the Armour Penetration characteristic of the attacking unit's attacks by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "krumpin-time-orks",
+          name: "Krumpin\u2019 Time",
+          label: "Krumpin\u2019 Time",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "During the Fight phase, while this unit is riled up, add 1 to this unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Meganob",
+          min: 2,
+          max: 6,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "killsaw-meganobz": "Killsaw",
+        "kombi-weapon": "Kombi-weapon",
+        "kustom-shoota-meganobz": "Kustom Shoota",
+        "power-klaw-meganobz": "Power Klaw",
+        "twin-killsaw": "Twin Killsaws"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Meganob",
+            label: "Meganob",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["killsaw-meganobz", 1], ["kombi-weapon", 1]],
+                  [["killsaw-meganobz", 1], ["kustom-shoota-meganobz", 1]],
+                  [["kombi-weapon", 1], ["power-klaw-meganobz", 1]],
+                  [["kustom-shoota-meganobz", 1], ["power-klaw-meganobz", 1]],
+                  [["twin-killsaw", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["kustom-shoota-meganobz", 1], ["power-klaw-meganobz", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 2,
+          splits: [{ rows: [2], loadout: { rows: [[{ mode: "regular", picks: [[3]] }, { mode: "regular", picks: [[3]] }]], unit: [] } }]
+        },
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[3]] }, { mode: "regular", picks: [[3]] }, { mode: "regular", picks: [[3]] }]],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [4],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [6],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] },
+                    { mode: "regular", picks: [[3]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "mek",
+      name: "Mek",
+      aliases: [],
+      bsdata: ["3b2-8c11-616a-1005"],
+      itemRefs: { "45df-1f49-a53f-13eb": "kustom-mega-slugga" },
+      role: "character",
+      attachmentRole: "support",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Mek", "Explosives"],
+      factionKeywords: ["Orks"],
+      owned: ["Infantry", "Character", "Mek", "Explosives", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 55, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["kustom-dakka-orks", "clever-know-wotz-orks", "support", "waaagh-orks"],
+      profiles: [{ name: "Mek", stats: { M: "6\"", T: "5", SV: "5+", W: "4", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "kustom-mega-slugga",
+          name: "Kustom Mega-Slugga",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Kustom Mega-slugga",
+              range: "12\"",
+              a: "3",
+              skill: "4+",
+              s: "8",
+              ap: "-2",
+              d: "3",
+              abilities: ["Close-quarters", "Hazardous"]
+            }
+          ]
+        },
+        {
+          id: "meks-toolz",
+          name: "Mek\u2019s Toolz",
+          type: "melee",
+          profiles: [{ name: "Mek\u2019s Toolz", range: "Melee", a: "3", skill: "3+", s: "5", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "kustom-dakka-orks",
+          name: "Kustom Dakka",
+          label: "Kustom Dakka",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Ranged weapons equipped by models in this unit gain [IGNORES COVER].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "clever-know-wotz-orks",
+          name: "Clever Know-wotz",
+          label: "Clever Know-wotz",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this unit starts a move, you can use this ability or when this unit ends a move, you can use this ability, during your Movement phase, until the start of your next Movement phase:\n  - Select one friendly ORKS VEHICLE model (excluding AIRCRAFT or TITANIC models) that is within 3\" of this model:\n    - That model regains up to D3 lost wounds.\n    - Add 1 to that model's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "support",
+          name: "Support",
+          label: "Support",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Mek",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "kustom-mega-slugga": "Kustom Mega-Slugga", "meks-toolz": "Mek\u2019s Toolz" },
+      loadout: {
+        rows: [
+          {
+            name: "Mek",
+            label: "Mek",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["kustom-mega-slugga", 1], ["meks-toolz", 1]]] }],
+            alternate: [],
+            template: [["kustom-mega-slugga", 1], ["meks-toolz", 1]],
+            bare: 0,
+            caps: [["kustom-mega-slugga", 1], ["meks-toolz", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["boyz", "flash-gitz", "mek-gunz", "nobz", "tankbustas"], groups: [] }
+    },
+    {
+      id: "mek-gunz",
+      name: "Mek Gunz",
+      aliases: [],
+      bsdata: ["b37a-8686-db2c-8cbd"],
+      itemRefs: {
+        "7405-d2d-3719-ef01": "bubblechukka",
+        "7c57-a55a-77b9-88f3": "kustom-mega-kannon",
+        "507e-5415-d6c5-f5f5": "smasha-gun-mek-gunz",
+        "8c70-6865-15de-27f1": "traktor-kannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Grots", "Mek Gunz", "Frame"],
+      factionKeywords: ["Orks"],
+      owned: ["Vehicle", "Grots", "Mek Gunz", "Frame", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [
+        [1, null, 55, 1, 2],
+        [2, null, 110, 1, 2],
+        [3, null, 165, 1, 2],
+        [1, null, 65, 3, null],
+        [2, null, 120, 3, null],
+        [3, null, 175, 3, null]
+      ],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["madcap-artillery-orks", "waaagh-orks"],
+      profiles: [{ name: "Mek Gunz", stats: { M: "5\"", T: "6", SV: "4+", W: "6", LD: "8+", OC: "2", INV: "6+" }, notes: "" }],
+      base: "Hull",
+      weapons: [
+        {
+          id: "bubblechukka",
+          name: "Bubblechukka",
+          type: "ranged",
+          profiles: [
+            { name: "Bubblechukka", range: "48\"", a: "8", skill: "4+", s: "3", ap: "-3", d: "1", abilities: ["Lethal Hits", "Blast 3"] }
+          ]
+        },
+        {
+          id: "kustom-mega-kannon",
+          name: "Kustom Mega-kannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Kustom Mega-kannon",
+              range: "36\"",
+              a: "D3+1",
+              skill: "4+",
+              s: "12",
+              ap: "-2",
+              d: "4",
+              abilities: ["Hazardous", "Blast 1"]
+            }
+          ]
+        },
+        {
+          id: "smasha-gun-mek-gunz",
+          name: "Smasha Gun",
+          type: "ranged",
+          profiles: [{ name: "Smasha Gun", range: "48\"", a: "4", skill: "4+", s: "7", ap: "-3", d: "3", abilities: ["Blast 1"] }]
+        },
+        {
+          id: "traktor-kannon",
+          name: "Traktor Kannon",
+          type: "ranged",
+          profiles: [
+            { name: "Traktor Kannon", range: "48\"", a: "2", skill: "4+", s: "6", ap: "-2", d: "D3+3", abilities: ["Anti-Fly 2+"] }
+          ]
+        },
+        {
+          id: "scavenged-shivs-mek-gunz",
+          name: "Scavenged Shivs",
+          type: "melee",
+          profiles: [{ name: "Scavenged Shivs", range: "Melee", a: "5", skill: "5+", s: "2", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "madcap-artillery-orks",
+          name: "Madcap Artillery",
+          label: "Madcap Artillery",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "After this unit resolves its attacks, during your Shooting phase, if all ranged weapons equipped by each MEK GUNZ model in the unit are the same, until the start of your next turn:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence:\n    - If one or more models in this unit are each equipped with one weapon named \"Bubblechukka\", that unit gains the Bubblechukka ability (this unit is wobbled; while this unit is wobbled, the target has the Benefit of Cover).\n    - If one or more models in this unit are each equipped with one weapon named \"Kustom Mega-kannon\", that unit gains the Kustom Mega-kannon ability (this unit is zapped; while this unit is zapped, subtract 1 from this unit's Leadership characteristic).\n    - If one or more models in this unit are each equipped with one weapon named \"Smasha Gun\", that unit gains the Smasha Gun ability (this unit is smashed; while this unit is smashed, subtract 2\" from this unit's Move characteristic).\n    - If one or more models in this unit are each equipped with one weapon named \"Traktor Kannon\", that unit gains the Traktor Kannon ability (this unit is grounded; while this unit is grounded, this unit loses the Take to the Skies rule).",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Mek Gunz",
+          min: 1,
+          max: 3,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        bubblechukka: "Bubblechukka",
+        "kustom-mega-kannon": "Kustom Mega-kannon",
+        "smasha-gun-mek-gunz": "Smasha Gun",
+        "traktor-kannon": "Traktor Kannon",
+        "scavenged-shivs-mek-gunz": "Scavenged Shivs"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Mek Gunz",
+            label: "Mek Gunz",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["bubblechukka", 1]], [["kustom-mega-kannon", 1]], [["smasha-gun-mek-gunz", 1]], [["traktor-kannon", 1]]]
+              },
+              { picks: 1, repeats: false, choices: [[["scavenged-shivs-mek-gunz", 1]]] }
+            ],
+            alternate: [],
+            template: [["scavenged-shivs-mek-gunz", 1], ["smasha-gun-mek-gunz", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        { models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[2], [0]] }]], unit: [] } }] },
+        {
+          models: 2,
+          splits: [
+            { rows: [2], loadout: { rows: [[{ mode: "regular", picks: [[2], [0]] }, { mode: "regular", picks: [[2], [0]] }]], unit: [] } }
+          ]
+        },
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[2], [0]] }, { mode: "regular", picks: [[2], [0]] }, { mode: "regular", picks: [[2], [0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "morkanaut",
+      name: "Morkanaut",
+      aliases: [],
+      bsdata: ["9ee5-2b39-de06-dda6"],
+      itemRefs: {
+        "4d14-52f3-b6dd-b10c": "klaw-of-mork",
+        "3a32-9786-f13e-4939": "kustom-mega-blasta",
+        "7242-bca9-a3c7-ba6a": "kustom-mega-blasta",
+        "a551-a1e2-3fcd-4f4b": "kustom-mega-zappa",
+        "80bc-5c89-4125-2253": "rokkit-launcha-morkanaut"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Titanic", "Towering", "Transport", "Walker", "Morkanaut"],
+      factionKeywords: ["Orks"],
+      owned: ["Vehicle", "Titanic", "Towering", "Transport", "Walker", "Morkanaut", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 345, 1, 2], [1, null, 375, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["big-an-shooty-orks", "gut-hatch-orks", "damaged", "deadly-demise", "super-heavy-walker", "waaagh-orks"],
+      profiles: [{ name: "Morkanaut", stats: { M: "9\"", T: "12", SV: "2+", W: "20", LD: "7+", OC: "8", INV: "5+" }, notes: "" }],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "klaw-of-mork",
+          name: "Klaw of Mork",
+          type: "melee",
+          profiles: [{ name: "Klaw of Mork", range: "Melee", a: "5", skill: "3+", s: "18", ap: "-3", d: "6", abilities: ["Cleave 2"] }]
+        },
+        {
+          id: "kustom-mega-blasta",
+          name: "Kustom mega-blasta",
+          type: "ranged",
+          profiles: [{ name: "Kustom Mega-blasta", range: "24\"", a: "3", skill: "4+", s: "9", ap: "-2", d: "3", abilities: ["Hazardous"] }]
+        },
+        {
+          id: "kustom-mega-zappa",
+          name: "Kustom mega-zappa",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Kustom Mega-zappa",
+              range: "36\"",
+              a: "3",
+              skill: "4+",
+              s: "12",
+              ap: "-2",
+              d: "4",
+              abilities: ["Hazardous", "Blast 1"]
+            }
+          ]
+        },
+        {
+          id: "rokkit-launcha-morkanaut",
+          name: "Rokkit launcha",
+          type: "ranged",
+          profiles: [
+            { name: "Blasta", range: "24\"", a: "2", skill: "4+", s: "5", ap: "0", d: "1", abilities: ["Blast 2"] },
+            { name: "Busta", range: "24\"", a: "2", skill: "4+", s: "10", ap: "-2", d: "3", abilities: [] }
+          ]
+        },
+        {
+          id: "dual-big-shoota-morkanaut",
+          name: "Dual Big Shoota",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Dual Big Shoota",
+              range: "36\"",
+              a: "6",
+              skill: "4+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Rapid Fire 4", "Lethal Hits (not vs Monster / Vehicle)"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "big-an-shooty-orks",
+          name: "Big an\u2019 Shooty",
+          label: "Big an\u2019 Shooty",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "During your Shooting phase, you can re-roll Hit rolls of 1 with ranged weapons.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "gut-hatch-orks",
+          name: "Gut Hatch",
+          label: "Gut Hatch",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this unit ends a Normal move, during your Movement phase, friendly units embarked within this unit can disembark using the Assault Disembarkation rules.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-7 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 12, excluded: [] },
+      rows: [
+        {
+          name: "Morkanaut",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "klaw-of-mork": "Klaw of Mork",
+        "kustom-mega-blasta": "Kustom mega-blasta",
+        "kustom-mega-zappa": "Kustom mega-zappa",
+        "rokkit-launcha-morkanaut": "Rokkit launcha",
+        "dual-big-shoota-morkanaut": "Dual Big Shoota"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Morkanaut",
+            label: "Morkanaut",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [
+                    ["dual-big-shoota-morkanaut", 2],
+                    ["klaw-of-mork", 1],
+                    ["kustom-mega-blasta", 1],
+                    ["kustom-mega-zappa", 1],
+                    ["rokkit-launcha-morkanaut", 2]
+                  ]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [
+              ["dual-big-shoota-morkanaut", 2],
+              ["klaw-of-mork", 1],
+              ["kustom-mega-blasta", 1],
+              ["kustom-mega-zappa", 1],
+              ["rokkit-launcha-morkanaut", 2]
+            ],
+            bare: 0,
+            caps: [["klaw-of-mork", 1], ["kustom-mega-blasta", 1], ["kustom-mega-zappa", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "mozrog-skragbad",
+      name: "Mozrog Skragbad",
+      aliases: [],
+      bsdata: ["b42b-ea0-38f1-6300"],
+      itemRefs: { "2ace-f88f-3405-d191": "big-chompas-jaws", "2fec-7b95-a5df-f688": "gutrippa" },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Character", "Beast Snagga", "Epic Hero", "Mozrog Skragbad", "Monster"],
+      factionKeywords: ["Orks"],
+      owned: ["Character", "Beast Snagga", "Epic Hero", "Mozrog Skragbad", "Monster", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 170, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["beast-snagga-following-orks", "da-bigger-dey-iz-orks", "one-last-kill-orks", "feel-no-pain", "waaagh-orks"],
+      profiles: [{ name: "Mozrog Skragbad", stats: { M: "10\"", T: "9", SV: "3+", W: "10", LD: "6+", OC: "3", INV: "4+" }, notes: "" }],
+      base: "80mm",
+      weapons: [
+        {
+          id: "big-chompas-jaws",
+          name: "Big Chompa\u2019s jaws",
+          type: "melee",
+          profiles: [
+            {
+              name: "Big Chompa\u2019s Jaws",
+              range: "Melee",
+              a: "3",
+              skill: "3+",
+              s: "7",
+              ap: "-2",
+              d: "4",
+              abilities: ["Anti-Monster 3+", "Anti-Vehicle 3+", "Extra Attacks"]
+            }
+          ]
+        },
+        {
+          id: "gutrippa",
+          name: "Gutrippa",
+          type: "melee",
+          profiles: [
+            {
+              name: "Hunter",
+              range: "Melee",
+              a: "6",
+              skill: "2+",
+              s: "12",
+              ap: "-2",
+              d: "D6+1",
+              abilities: ["Lethal Hits", "Hunter (Monster)", "Hunter (Vehicle)", "Only vs Monster / Vehicle"]
+            },
+            { name: "Standard", range: "Melee", a: "6", skill: "2+", s: "9", ap: "-2", d: "2", abilities: ["Cleave 1"] }
+          ]
+        },
+        {
+          id: "thump-gun",
+          name: "Thump Gun",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Thump Gun",
+              range: "18\"",
+              a: "3",
+              skill: "5+",
+              s: "6",
+              ap: "0",
+              d: "2",
+              abilities: ["Anti-Monster 4+", "Anti-Vehicle 4+"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "beast-snagga-following-orks",
+          name: "Beast Snagga Following",
+          label: "Beast Snagga Following",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this unit is within 3\" of a friendly BEAST SNAGGA unit (excluding CHARACTER MONSTER units), this unit gains the Lone Operative ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "da-bigger-dey-iz-orks",
+          name: "Da Bigger Dey Iz...",
+          label: "Da Bigger Dey Iz...",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While making melee attacks against an enemy unit with the MONSTER or VEHICLE keyword, you can re-roll Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "one-last-kill-orks",
+          name: "One Last Kill",
+          label: "One Last Kill",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Before this model is removed from play, until the end of the phase, during the Fight phase, unless this unit has fought this phase, roll one D6. On a 2+, leave that model on the battlefield; when its unit is selected to fight, it can fight. Remove it after this unit has fought or at the end of the phase, whichever comes first.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 5+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Mozrog Skragbad",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "big-chompas-jaws": "Big Chompa\u2019s jaws", gutrippa: "Gutrippa", "thump-gun": "Thump Gun" },
+      loadout: {
+        rows: [
+          {
+            name: "Mozrog Skragbad",
+            label: "Mozrog Skragbad",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["big-chompas-jaws", 1], ["gutrippa", 1], ["thump-gun", 1]]] }],
+            alternate: [],
+            template: [["big-chompas-jaws", 1], ["gutrippa", 1], ["thump-gun", 1]],
+            bare: 0,
+            caps: [["big-chompas-jaws", 1], ["gutrippa", 1], ["thump-gun", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["squighog-boyz"], groups: [] }
+    },
+    {
+      id: "nazdreg",
+      name: "Nazdreg",
+      aliases: [],
+      bsdata: [],
+      itemRefs: {},
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Mega Armour", "Warboss", "Nazdreg"],
+      factionKeywords: ["Orks"],
+      owned: ["Infantry", "Character", "Epic Hero", "Mega Armour", "Warboss", "Nazdreg", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 165, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "intimidating-motivation-orks",
+        "nazdregs-know-wotz-orks",
+        "supreme-kunnin-orks",
+        "waaagh-orks",
+        "leader",
+        "deep-strike",
+        "da-boss-orks"
+      ],
+      profiles: [{ name: "Nazdreg", stats: { M: "5\"", T: "7", SV: "2+", W: "8", LD: "6+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "60mm",
+      weapons: [
+        {
+          id: "kustom-blasta-x",
+          name: "Kustom Blasta X",
+          type: "melee",
+          profiles: [
+            {
+              name: "Kustom Blasta X",
+              range: "Melee",
+              a: "6",
+              skill: "2+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Extra Attacks", "Cleave 1"]
+            },
+            { name: "Gatler", range: "24\"", a: "6", skill: "4+", s: "9", ap: "-2", d: "3", abilities: ["Hazardous"] },
+            {
+              name: "Shoota",
+              range: "18\"",
+              a: "4",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Rapid Fire 2", "Lethal Hits (not vs Monster / Vehicle)"]
+            },
+            { name: "Skorcha", range: "12\"", a: "3", skill: "N/A", s: "5", ap: "-1", d: "1", abilities: ["Torrent", "Blast 1"] }
+          ]
+        },
+        {
+          id: "moonchewa",
+          name: "Moonchewa",
+          type: "melee",
+          profiles: [
+            { name: "Moonchewa", range: "Melee", a: "5", skill: "2+", s: "12", ap: "-2", d: "3", abilities: ["Cleave 1", "Twin-linked"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "intimidating-motivation-orks",
+          name: "Intimidating Motivation",
+          label: "Intimidating Motivation",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this unit starts a move, you can use this ability or when this unit ends a move, you can use this ability, during your Movement phase, until the start of your next turn:\n  - Select one friendly ORKS unit that is within 6\" of this unit:\n    - That unit is no longer Battle-shocked.\n    - That unit is riled up.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "nazdregs-know-wotz-orks",
+          name: "Nazdreg's Know-wotz",
+          label: "Nazdreg's Know-wotz",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "This unit gains the Deep Strike ability.\nRanged weapons equipped by models in this unit gain [IGNORES COVER].",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "supreme-kunnin-orks",
+          name: "Supreme Kunnin'",
+          label: "Supreme Kunnin'",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Each time an enemy unit ends a move, you can use this ability, during your opponent's Movement phase, while the triggering unit is within 8\" of this unit and this unit is unengaged:\n  Choose one of the following:\n    - This unit can make a Normal move of up to D6\".\n    - While this unit is riled up, this unit can make a Normal move of up to 5\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "da-boss-orks",
+          name: "Da Boss",
+          label: "Da Boss",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Nazdreg",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "kustom-blasta-x": "Kustom Blasta X", moonchewa: "Moonchewa" },
+      loadout: {
+        rows: [
+          {
+            name: "Nazdreg",
+            label: "Nazdreg",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["kustom-blasta-x", 1], ["moonchewa", 1]]] }],
+            alternate: [],
+            template: [["kustom-blasta-x", 1], ["moonchewa", 1]],
+            bare: 0,
+            caps: [["kustom-blasta-x", 1], ["moonchewa", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["meganobz"], groups: [] }
+    },
+    {
+      id: "nobz",
+      name: "Nobz",
+      aliases: [],
+      bsdata: [],
+      itemRefs: {},
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Explosives", "Nobz"],
+      factionKeywords: ["Orks"],
+      owned: ["Infantry", "Explosives", "Nobz", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 115, 1, 2], [6, 10, 230, 1, 2], [5, null, 145, 3, null], [6, 10, 260, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [["paired-krumpas", 5]],
+      abilityIds: ["ammo-runts-orks", "get-out-da-way-orks", "paired-krumpas-orks", "waaagh-orks"],
+      profiles: [{ name: "Nob", stats: { M: "6\"", T: "5", SV: "4+", W: "3", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "big-skorcha-nobz",
+          name: "Big Skorcha",
+          type: "ranged",
+          profiles: [
+            { name: "Big Skorcha", range: "18\"", a: "3", skill: "N/A", s: "5", ap: "-1", d: "1", abilities: ["Blast 2", "Torrent"] }
+          ]
+        },
+        {
+          id: "kustom-shoota-nobz",
+          name: "Kustom Shoota",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Kustom Shoota",
+              range: "18\"",
+              a: "4",
+              skill: "5+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Lethal Hits (not vs Monster / Vehicle)", "Rapid Fire 2"]
+            }
+          ]
+        },
+        {
+          id: "kombi-rokkit-nobz",
+          name: "Kombi-rokkit",
+          type: "ranged",
+          profiles: [
+            { name: "Busta Rokkit", range: "24\"", a: "1", skill: "5+", s: "10", ap: "-2", d: "3", abilities: [] },
+            {
+              name: "Shoota",
+              range: "18\"",
+              a: "2",
+              skill: "5+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Rapid Fire 1", "Lethal Hits (not vs Monster / Vehicle)"]
+            }
+          ]
+        },
+        {
+          id: "big-choppa-nobz",
+          name: "Big Choppa",
+          type: "melee",
+          profiles: [{ name: "Big Choppa", range: "Melee", a: "4", skill: "3+", s: "7", ap: "-1", d: "2", abilities: ["Cleave 2"] }]
+        },
+        {
+          id: "kustom-choppa-nobz",
+          name: "Kustom Choppa",
+          type: "melee",
+          profiles: [{ name: "Kustom Choppa", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "kustom-krumpa",
+          name: "Kustom Krumpa",
+          type: "melee",
+          profiles: [{ name: "Kustom Krumpa", range: "Melee", a: "3", skill: "3+", s: "10", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "kustom-big-shoota",
+          name: "Kustom Big Shoota",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Kustom Big Shoota",
+              range: "18\"",
+              a: "8",
+              skill: "5+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Lethal Hits (not vs Monster / Vehicle)"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "ammo-runts-orks",
+          name: "Ammo Runts (Once per battle, per unit)",
+          label: "Ammo Runts (Once per battle, per unit)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this unit is selected to shoot, you can use this ability, during your Shooting phase, while making ranged attacks, until the end of the phase, add 1 to this unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "get-out-da-way-orks",
+          name: "Get Out da Way!",
+          label: "Get Out da Way!",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "This unit can move over models (excluding MONSTER and VEHICLE models) as though they were not there, during its Charge moves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "paired-krumpas-orks",
+          name: "Paired Krumpas",
+          label: "Paired Krumpas",
+          kind: "unit",
+          wargear: "paired-krumpas",
+          phases: [],
+          text: "While making attacks made with Kustom Krumpa:\n  - You can re-roll Hit rolls for attacks made by this model.\n  - You can re-roll Wound rolls for attacks made by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Nob",
+          min: 5,
+          max: 10,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "big-skorcha-nobz": "Big Skorcha",
+        "kustom-shoota-nobz": "Kustom Shoota",
+        "kombi-rokkit-nobz": "Kombi-rokkit",
+        "big-choppa-nobz": "Big Choppa",
+        "kustom-choppa-nobz": "Kustom Choppa",
+        "kustom-krumpa": "Kustom Krumpa",
+        "kustom-big-shoota": "Kustom Big Shoota",
+        "paired-krumpas": "Paired Krumpas"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Nob",
+            label: "Nob",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["big-choppa-nobz", 1]],
+                  [["big-skorcha-nobz", 1], ["kustom-choppa-nobz", 1]],
+                  [["kombi-rokkit-nobz", 1], ["kustom-krumpa", 1]],
+                  [["kustom-big-shoota", 1], ["kustom-choppa-nobz", 1]],
+                  [["kustom-krumpa", 1], ["kustom-shoota-nobz", 1]],
+                  [["kustom-krumpa", 1], ["paired-krumpas", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["kustom-krumpa", 1], ["kustom-shoota-nobz", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: "Nob", points: [[5, 1, null], [10, 2, null]], choices: [[["big-choppa-nobz", 1]]] },
+          { row: "Nob", points: [[5, 1, null], [10, 2, null]], choices: [[["big-skorcha-nobz", 1]]] },
+          { row: "Nob", points: [[5, 1, null], [10, 2, null]], choices: [[["kustom-big-shoota", 1]]] },
+          { row: "Nob", points: [[5, 1, null], [10, 2, null]], choices: [[["paired-krumpas", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [6],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [7],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [8],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [9],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [10],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "painboss",
+      name: "Painboss",
+      aliases: [],
+      bsdata: ["a74a-107a-e2ac-7e4c"],
+      itemRefs: {
+        "3d1d-54d6-45fb-669f": "beast-snagga-klaw",
+        "8e20-4ae8-9125-42a6": "beast-snagga-klaw",
+        "e9e3-3cff-1ff2-f9cc": "beast-snagga-klaw"
+      },
+      role: "character",
+      attachmentRole: "support",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Beast Snagga", "Painboss"],
+      factionKeywords: ["Orks"],
+      owned: ["Infantry", "Character", "Beast Snagga", "Painboss", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 60, 1, 2], [1, null, 70, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["hardy-bioniks-orks", "push-dat-bit-back-in-orks", "runnin-wiv-da-herd-orks", "support", "waaagh-orks"],
+      profiles: [{ name: "Painboss", stats: { M: "6\"", T: "5", SV: "4+", W: "4", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "beast-snagga-klaw",
+          name: "Beast Snagga Klaw",
+          type: "melee",
+          profiles: [
+            {
+              name: "Beast Snagga Klaw",
+              range: "Melee",
+              a: "3",
+              skill: "3+",
+              s: "10",
+              ap: "-2",
+              d: "2",
+              abilities: ["Anti-Monster 4+", "Anti-Vehicle 4+"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "hardy-bioniks-orks",
+          name: "Hardy Bioniks",
+          label: "Hardy Bioniks",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When the attack's S is more than the target's T, subtract 1 from the attacking unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "push-dat-bit-back-in-orks",
+          name: "Push Dat Bit Back In",
+          label: "Push Dat Bit Back In",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "During your Command phase:\n  - Select one friendly BEAST SNAGGA unit that is within 6\" of this unit. That unit regains up to 3 lost wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "runnin-wiv-da-herd-orks",
+          name: "Runnin\u2019 Wiv da Herd",
+          label: "Runnin\u2019 Wiv da Herd",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is attached to a MOUNTED unit:\n  - This model loses the INFANTRY keyword.\n  - This model gains the MOBILE and MOUNTED keywords.\n  - Add 4\" to this model's Move characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "support",
+          name: "Support",
+          label: "Support",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Painboss",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "beast-snagga-klaw": "Beast Snagga Klaw" },
+      loadout: {
+        rows: [
+          {
+            name: "Painboss",
+            label: "Painboss",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["beast-snagga-klaw", 1]]] }],
+            alternate: [],
+            template: [["beast-snagga-klaw", 1]],
+            bare: 0,
+            caps: [["beast-snagga-klaw", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [
+        {
+          predicate: { allOf: ["MOUNTED"], anyOf: null, noneOf: null, notAllOf: null },
+          changes: [[false, "INFANTRY"], [true, "MOBILE"], [true, "MOUNTED"]]
+        }
+      ],
+      attach: { ids: ["beast-snagga-boyz", "squighog-boyz"], groups: [] }
+    },
+    {
+      id: "painboy",
+      name: "Painboy",
+      aliases: [],
+      bsdata: ["7669-1442-2c0b-e0c9"],
+      itemRefs: { "14e-7f95-331e-8d6c": "urty-syringe" },
+      role: "character",
+      attachmentRole: "support",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Painboy"],
+      factionKeywords: ["Orks"],
+      owned: ["Infantry", "Character", "Painboy", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 45, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["crude-surgery-orks", "catch-dat-red-bit-orks", "support", "waaagh-orks"],
+      profiles: [{ name: "Painboy", stats: { M: "6\"", T: "5", SV: "5+", W: "3", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "urty-syringe",
+          name: "Urty Syringe",
+          type: "melee",
+          profiles: [
+            {
+              name: "\u2019Urty Syringe",
+              range: "Melee",
+              a: "1",
+              skill: "3+",
+              s: "2",
+              ap: "0",
+              d: "D6",
+              abilities: ["Anti-Infantry 4+", "Devastating Wounds (vs Infantry)", "Extra Attacks"]
+            }
+          ]
+        },
+        {
+          id: "doks-toolz",
+          name: "Dok\u2019s Toolz",
+          type: "melee",
+          profiles: [{ name: "Dok\u2019s Toolz", range: "Melee", a: "3", skill: "3+", s: "10", ap: "-2", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "crude-surgery-orks",
+          name: "Crude Surgery",
+          label: "Crude Surgery",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "During your Command phase, this unit regains up to 3 lost wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "catch-dat-red-bit-orks",
+          name: "Catch Dat Red Bit (Once per battle, per unit)",
+          label: "Catch Dat Red Bit (Once per battle, per unit)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Each time this model uses Crude Surgery, you can use this ability:\n  - This unit regains up to D3 lost wounds.\n  - Place a Grot Orderly token marker.\n  - Remove that Grot Orderly token marker from the battlefield.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "support",
+          name: "Support",
+          label: "Support",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Painboy",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "urty-syringe": "Urty Syringe", "doks-toolz": "Dok\u2019s Toolz" },
+      loadout: {
+        rows: [
+          {
+            name: "Painboy",
+            label: "Painboy",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["doks-toolz", 1], ["urty-syringe", 1]]] }],
+            alternate: [],
+            template: [["doks-toolz", 1], ["urty-syringe", 1]],
+            bare: 0,
+            caps: [["doks-toolz", 1], ["urty-syringe", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["boyz", "breaka-boyz", "flash-gitz", "nobz", "tankbustas"], groups: [] }
+    },
+    {
+      id: "rukkatrukk-squigbuggies",
+      name: "Rukkatrukk Squigbuggies",
+      aliases: [],
+      bsdata: [],
+      itemRefs: {},
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Explosives", "Speed Freeks", "Vehicle", "Rukkatrukk Squigbuggies"],
+      factionKeywords: ["Orks"],
+      owned: ["Explosives", "Speed Freeks", "Vehicle", "Rukkatrukk Squigbuggies", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 85, null, null], [2, null, 160, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["squig-barrage-orks", "waaagh-orks", "deadly-demise"],
+      profiles: [{ name: "Rukkatrukk Squigbuggy", stats: { M: "12\"", T: "7", SV: "4+", W: "9", LD: "7+", OC: "3", INV: "-" }, notes: "" }],
+      base: "150mm",
+      weapons: [
+        {
+          id: "saw-blades",
+          name: "Saw Blades",
+          type: "melee",
+          profiles: [{ name: "Saw Blades", range: "Melee", a: "4", skill: "3+", s: "7", ap: "-1", d: "2", abilities: ["Cleave 1"] }]
+        },
+        {
+          id: "sawn-off-shotgun",
+          name: "Sawn-off Shotgun",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Sawn-off Shotgun",
+              range: "12\"",
+              a: "2",
+              skill: "5+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Lethal Hits (not vs Monster / Vehicle)", "Assault"]
+            }
+          ]
+        },
+        {
+          id: "squig-launchas",
+          name: "Squig Launchas",
+          type: "ranged",
+          profiles: [
+            { name: "Squig Launchas", range: "24\"", a: "D6+6", skill: "4+", s: "5", ap: "-1", d: "2", abilities: ["Ignores Cover"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "squig-barrage-orks",
+          name: "Squig Barrage",
+          label: "Squig Barrage",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the start of your next turn:\n  - Select one enemy unit (excluding MONSTER or VEHICLE units) that was hit by an attack made by the triggering unit by Squig Launchas during that shooting sequence:\n    - That unit is designated as Covered in Squigs.\n    - While the selected unit is designated as Covered in Squigs, subtract 1 from that unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 1",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Rukkatrukk Squigbuggy",
+          min: 1,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "saw-blades": "Saw Blades", "sawn-off-shotgun": "Sawn-off Shotgun", "squig-launchas": "Squig Launchas" },
+      loadout: {
+        rows: [
+          {
+            name: "Rukkatrukk Squigbuggy",
+            label: "Rukkatrukk Squigbuggy",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["saw-blades", 1], ["sawn-off-shotgun", 1], ["squig-launchas", 1]]] }],
+            alternate: [],
+            template: [["saw-blades", 1], ["sawn-off-shotgun", 1], ["squig-launchas", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        { models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] },
+        {
+          models: 2,
+          splits: [{ rows: [2], loadout: { rows: [[{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]], unit: [] } }]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "runtherd",
+      name: "Runtherd",
+      aliases: [],
+      bsdata: [],
+      itemRefs: {},
+      role: "character",
+      attachmentRole: "support",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Runtherd"],
+      factionKeywords: ["Orks"],
+      owned: ["Infantry", "Character", "Runtherd", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 10, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["thatll-learn-ya-orks", "waaagh-orks", "support"],
+      profiles: [{ name: "Runtherd", stats: { M: "6\"", T: "5", SV: "5+", W: "3", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "slugga",
+          name: "Slugga",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Slugga",
+              range: "12\"",
+              a: "1",
+              skill: "5+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Close-quarters", "Lethal Hits (not vs Monster / Vehicle)"]
+            }
+          ]
+        },
+        {
+          id: "runtherds-toolz",
+          name: "Runtherd\u2019s Toolz",
+          type: "melee",
+          profiles: [{ name: "Runtherd\u2019s Toolz", range: "Melee", a: "3", skill: "3+", s: "5", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "thatll-learn-ya-orks",
+          name: "That\u2019ll Learn Ya",
+          label: "That\u2019ll Learn Ya",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "After a Battle-shock test is made, if this unit is Battle-shocked and this unit contains 4 or more GRETCHIN models, you can use this ability, once per battle round per unit:\n  - Destroy D3 of the GRETCHIN models in this unit.\n  - This unit is no longer Battle-shocked.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "support",
+          name: "Support",
+          label: "Support",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Runtherd",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { slugga: "Slugga", "runtherds-toolz": "Runtherd\u2019s Toolz" },
+      loadout: {
+        rows: [
+          {
+            name: "Runtherd",
+            label: "Runtherd",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["runtherds-toolz", 1], ["slugga", 1]]] }],
+            alternate: [],
+            template: [["runtherds-toolz", 1], ["slugga", 1]],
+            bare: 0,
+            caps: [["runtherds-toolz", 1], ["slugga", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["gretchin"], groups: [] }
+    },
+    {
+      id: "squighog-boyz",
+      name: "Squighog Boyz",
+      aliases: [],
+      bsdata: ["6a83-8e1f-63ef-50c3"],
+      itemRefs: { "aecd-6ba5-5558-fee2": "big-choppa-squighog-boyz", "fa30-43a8-57eb-a82e": "squig-jaws", "5efb-f61f-fdb6-a7d7": "stikka" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Beast Snagga", "Explosives", "Mobile", "Squighog Boyz"],
+      factionKeywords: ["Orks"],
+      owned: ["Mounted", "Beast Snagga", "Explosives", "Mobile", "Squighog Boyz", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[4, null, 130, 1, 2], [8, null, 260, 1, 2], [4, null, 160, 3, null], [8, null, 290, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["bomb-squig-orks", "brutal-impact-orks", "waaagh-orks"],
+      profiles: [
+        { name: "Squighog Boy", stats: { M: "10\"", T: "6", SV: "4+", W: "3", LD: "7+", OC: "2", INV: "-" }, notes: "" },
+        { name: "Nob on Smasha Squig", stats: { M: "10\"", T: "6", SV: "4+", W: "4", LD: "7+", OC: "2", INV: "-" }, notes: "" }
+      ],
+      base: "75 x 42mm",
+      weapons: [
+        {
+          id: "big-choppa-squighog-boyz",
+          name: "Big Choppa",
+          type: "melee",
+          profiles: [
+            {
+              name: "Big Choppa",
+              range: "Melee",
+              a: "4",
+              skill: "3+",
+              s: "7",
+              ap: "-1",
+              d: "2",
+              abilities: ["Cleave 2", "Anti-Monster 4+", "Anti-Vehicle 4+"]
+            }
+          ]
+        },
+        {
+          id: "slugga",
+          name: "Slugga",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Slugga",
+              range: "12\"",
+              a: "1",
+              skill: "5+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Close-quarters", "Lethal Hits (not vs Monster / Vehicle)"]
+            }
+          ]
+        },
+        {
+          id: "squig-jaws",
+          name: "Squig\u2019s Jaws",
+          type: "melee",
+          profiles: [
+            { name: "Squig\u2019s Jaws", range: "Melee", a: "3", skill: "4+", s: "6", ap: "-1", d: "2", abilities: ["Extra Attacks"] }
+          ]
+        },
+        {
+          id: "stikka",
+          name: "Stikka",
+          type: "melee",
+          profiles: [
+            {
+              name: "Stikka",
+              range: "Melee",
+              a: "3",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "2",
+              abilities: ["Anti-Monster 4+", "Anti-Vehicle 4+"]
+            },
+            {
+              name: "Stikka",
+              range: "9\"",
+              a: "1",
+              skill: "5+",
+              s: "5",
+              ap: "-1",
+              d: "2",
+              abilities: ["Assault", "Anti-Monster 4+", "Anti-Vehicle 4+"]
+            }
+          ]
+        },
+        {
+          id: "saddlegits-shiv",
+          name: "Saddlegit\u2019s Shiv",
+          type: "ranged",
+          profiles: [{ name: "Saddlegit\u2019s Shiv", range: "9\"", a: "1", skill: "4+", s: "3", ap: "0", d: "1", abilities: ["Assault"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "bomb-squig-orks",
+          name: "Bomb Squig",
+          label: "Bomb Squig",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this unit ends a Normal move, you can use this ability, once per battle per unit, during your Movement phase:\n  - Select one enemy unit visible to this model that is within 12\" of this unit:\n    - Roll one D6: on a 3+, that unit suffers D3 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "brutal-impact-orks",
+          name: "Brutal Impact",
+          label: "Brutal Impact",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "If this unit charged this turn, improve this unit's Damage characteristic by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Nob on Smasha Squig",
+          min: 1,
+          max: 2,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Squighog Boy",
+          min: 3,
+          max: 6,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "big-choppa-squighog-boyz": "Big Choppa",
+        slugga: "Slugga",
+        "squig-jaws": "Squig\u2019s Jaws",
+        stikka: "Stikka",
+        "saddlegits-shiv": "Saddlegit\u2019s Shiv"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Nob on Smasha Squig",
+            label: "Nob on Smasha Squig",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["big-choppa-squighog-boyz", 1], ["slugga", 1], ["squig-jaws", 1]]] }],
+            alternate: [],
+            template: [["big-choppa-squighog-boyz", 1], ["slugga", 1], ["squig-jaws", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          },
+          {
+            name: "Squighog Boy",
+            label: "Squighog Boy",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["saddlegits-shiv", 1], ["squig-jaws", 1], ["stikka", 1]]] }],
+            alternate: [],
+            template: [["saddlegits-shiv", 1], ["squig-jaws", 1], ["stikka", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [1, 3],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [2, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "stompa",
+      name: "Stompa",
+      aliases: [],
+      bsdata: ["6c08-9131-14a3-a3b4"],
+      itemRefs: {
+        "1fa0-d99a-154f-ffd8": "big-shoota",
+        "7142-4c07-8072-8474": "big-shoota",
+        "dccf-9841-24d4-bc7b": "mega-choppa",
+        "7a18-2212-5898-1149": "skorcha-stompa",
+        "6e92-6712-f0a8-94ee": "supa-gatler"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Transport", "Titanic", "Towering", "Walker", "Stompa", "Frame"],
+      factionKeywords: ["Orks"],
+      owned: ["Vehicle", "Transport", "Titanic", "Towering", "Walker", "Stompa", "Frame", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 700, 1, 1], [1, null, 800, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["deadly-demise", "idol-of-belligerence-orks", "waaagh-effigy-orks", "damaged", "super-heavy-walker", "waaagh-orks"],
+      profiles: [{ name: "Stompa", stats: { M: "10\"", T: "14", SV: "2+", W: "30", LD: "6+", OC: "12", INV: "6+" }, notes: "" }],
+      base: "Hull",
+      weapons: [
+        {
+          id: "big-shoota",
+          name: "Big shoota",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Big shoota",
+              range: "36\"",
+              a: "3",
+              skill: "5+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Lethal Hits (not vs Monster / Vehicle)", "Rapid Fire 2"]
+            }
+          ]
+        },
+        {
+          id: "mega-choppa",
+          name: "Mega-choppa",
+          type: "melee",
+          profiles: [{ name: "Mega-choppa", range: "Melee", a: "6", skill: "3+", s: "24", ap: "-4", d: "10", abilities: ["Cleave 4"] }]
+        },
+        {
+          id: "skorcha-stompa",
+          name: "Skorcha",
+          type: "ranged",
+          profiles: [{ name: "Skorcha", range: "12\"", a: "3", skill: "N/A", s: "5", ap: "-1", d: "1", abilities: ["Torrent", "Blast 2"] }]
+        },
+        {
+          id: "supa-gatler",
+          name: "Supa-gatler",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Aimed",
+              range: "24\"",
+              a: "30",
+              skill: "5+",
+              s: "7",
+              ap: "-2",
+              d: "2",
+              abilities: ["Lethal Hits (not vs Monster / Vehicle)", "Sustained Hits 1"]
+            },
+            { name: "Point Blank", range: "12\"", a: "3D6+3", skill: "N/A", s: "7", ap: "-2", d: "2", abilities: ["Torrent"] }
+          ]
+        },
+        {
+          id: "deffkannon-and-supa-rokkits",
+          name: "Deffkannon and Supa-rokkits",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Deffkannon and Supa-rokkits",
+              range: "72\"",
+              a: "12",
+              skill: "5+",
+              s: "14",
+              ap: "-3",
+              d: "D6+2",
+              abilities: ["Blast 2"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 2D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "idol-of-belligerence-orks",
+          name: "Idol of Belligerence",
+          label: "Idol of Belligerence",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When a friendly unit embarked within this unit is selected to make a Disembark move, during your Movement phase, until the start of your next turn, that unit is riled up.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "waaagh-effigy-orks",
+          name: "Waaagh! Effigy",
+          label: "Waaagh! Effigy",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "This unit is riled up.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-10 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 22, excluded: [] },
+      rows: [
+        {
+          name: "Stompa",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "big-shoota": "Big shoota",
+        "mega-choppa": "Mega-choppa",
+        "skorcha-stompa": "Skorcha",
+        "supa-gatler": "Supa-gatler",
+        "deffkannon-and-supa-rokkits": "Deffkannon and Supa-rokkits"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Stompa",
+            label: "Stompa",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["big-shoota", 5], ["deffkannon-and-supa-rokkits", 1], ["mega-choppa", 1], ["skorcha-stompa", 1], ["supa-gatler", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["big-shoota", 5], ["deffkannon-and-supa-rokkits", 1], ["mega-choppa", 1], ["skorcha-stompa", 1], ["supa-gatler", 1]],
+            bare: 0,
+            caps: [["deffkannon-and-supa-rokkits", 1], ["mega-choppa", 1], ["skorcha-stompa", 1], ["supa-gatler", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "stormboyz",
+      name: "Stormboyz",
+      aliases: [],
+      bsdata: ["4adf-8249-c6b2-dd4f"],
+      itemRefs: { "d034-cadd-41e5-dc21": "kustom-choppa-stormboyz" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Jump Pack", "Fly", "Stormboyz", "Explosives"],
+      factionKeywords: ["Orks"],
+      owned: ["Infantry", "Jump Pack", "Fly", "Stormboyz", "Explosives", "Orks"],
+      detachmentKeywords: [["Battleline", "taktikal-brigade"]],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 70, null, null], [6, 10, 140, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["rokkit-charge-orks", "deep-strike", "waaagh-orks"],
+      profiles: [
+        { name: "Stormboy", stats: { M: "12\"", T: "5", SV: "5+", W: "1", LD: "7+", OC: "1", INV: "-" }, notes: "" },
+        { name: "Nob", stats: { M: "12\"", T: "5", SV: "5+", W: "3", LD: "7+", OC: "1", INV: "-" }, notes: "" }
+      ],
+      base: "32mm",
+      weapons: [
+        {
+          id: "choppa-stormboyz",
+          name: "Choppas",
+          type: "melee",
+          profiles: [{ name: "Choppa", range: "Melee", a: "3", skill: "3+", s: "5", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "power-klaw",
+          name: "Power Klaw",
+          type: "melee",
+          profiles: [{ name: "Power Klaw", range: "Melee", a: "3", skill: "3+", s: "10", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "slugga",
+          name: "Slugga",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Slugga",
+              range: "12\"",
+              a: "1",
+              skill: "5+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Close-quarters", "Lethal Hits (not vs Monster / Vehicle)"]
+            }
+          ]
+        },
+        {
+          id: "kustom-choppa-stormboyz",
+          name: "Kustom Choppa",
+          type: "melee",
+          profiles: [{ name: "Kustom Choppa", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-2", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "rokkit-charge-orks",
+          name: "Rokkit Charge",
+          label: "Rokkit Charge",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this unit is selected to fight, you can use this ability, if this unit charged this turn, until the end of the phase:\n  - Improve the Attacks characteristic of melee weapons equipped by models in this unit by 1.\n  - Improve the Strength characteristic of melee weapons equipped by models in this unit by 1.\n  - Melee weapons equipped by models in this unit gain [HAZARDOUS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Stormboy",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Nob",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "choppa-stormboyz": "Choppas", "power-klaw": "Power Klaw", slugga: "Slugga", "kustom-choppa-stormboyz": "Kustom Choppa" },
+      loadout: {
+        rows: [
+          {
+            name: "Stormboy",
+            label: "Stormboy",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["choppa-stormboyz", 1], ["slugga", 1]]] }],
+            alternate: [],
+            template: [["choppa-stormboyz", 1], ["slugga", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          },
+          {
+            name: "Nob",
+            label: "Nob",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["kustom-choppa-stormboyz", 1]], [["power-klaw", 1]]] },
+              { picks: 1, repeats: false, choices: [[["slugga", 1]]] }
+            ],
+            alternate: [],
+            template: [["kustom-choppa-stormboyz", 1], ["slugga", 1]],
+            bare: 0,
+            caps: [["slugga", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [4, 1],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ],
+                  [{ mode: "regular", picks: [[0], [0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [5, 1],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ],
+                  [{ mode: "regular", picks: [[0], [0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [6, 1],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ],
+                  [{ mode: "regular", picks: [[0], [0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [7, 1],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ],
+                  [{ mode: "regular", picks: [[0], [0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [8, 1],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ],
+                  [{ mode: "regular", picks: [[0], [0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [9, 1],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ],
+                  [{ mode: "regular", picks: [[0], [0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "tankbustas",
+      name: "Tankbustas",
+      aliases: [],
+      bsdata: [],
+      itemRefs: {},
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Tankbustas", "Explosives"],
+      factionKeywords: ["Orks"],
+      owned: ["Infantry", "Tankbustas", "Explosives", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[6, null, 160, 1, 2], [6, null, 170, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["bomb-squigs-orks", "pulsa-rokkit-orks", "rokkit-barrage-orks", "waaagh-orks"],
+      profiles: [
+        { name: "Nob", stats: { M: "6\"", T: "5", SV: "4+", W: "3", LD: "7+", OC: "1", INV: "-" }, notes: "" },
+        { name: "Tankbusta", stats: { M: "6\"", T: "5", SV: "4+", W: "2", LD: "7+", OC: "1", INV: "-" }, notes: "" }
+      ],
+      base: "32mm",
+      weapons: [
+        {
+          id: "choppa-tankbustas",
+          name: "Choppa",
+          type: "melee",
+          profiles: [{ name: "Choppa", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "rokkit-pistol-tankbustas",
+          name: "Rokkit Pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Rokkit Pistol", range: "12\"", a: "1", skill: "4+", s: "10", ap: "-2", d: "3", abilities: ["Close-quarters"] }
+          ]
+        },
+        {
+          id: "smash-hammer",
+          name: "Smash Hammer",
+          type: "melee",
+          profiles: [
+            {
+              name: "Hunter",
+              range: "Melee",
+              a: "3",
+              skill: "3+",
+              s: "12",
+              ap: "-2",
+              d: "3",
+              abilities: ["Hunter (Monster)", "Hunter (Vehicle)", "Only vs Monster / Vehicle"]
+            },
+            { name: "Standard", range: "Melee", a: "3", skill: "3+", s: "7", ap: "-2", d: "2", abilities: [] }
+          ]
+        },
+        {
+          id: "busta-rokkit-launcha",
+          name: "Busta Rokkit Launcha",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Hunter",
+              range: "24\"",
+              a: "3",
+              skill: "4+",
+              s: "12",
+              ap: "-2",
+              d: "3",
+              abilities: ["Hunter (Monster)", "Hunter (Vehicle)", "Only vs Monster / Vehicle"]
+            },
+            { name: "Standard", range: "24\"", a: "2", skill: "4+", s: "10", ap: "-2", d: "3", abilities: [] }
+          ]
+        },
+        {
+          id: "gitstikka",
+          name: "Gitstikka",
+          type: "melee",
+          profiles: [{ name: "Gitstikka", range: "Melee", a: "3", skill: "3+", s: "5", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "bomb-squigs-orks",
+          name: "Bomb Squigs",
+          label: "Bomb Squigs",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this unit ends a Normal move, you can use this ability, twice per battle per unit, during your Movement phase:\n  - Select one enemy unit visible to this model that is within 12\" of this unit:\n    - Roll one D6: on a 3+, that unit suffers D3 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "pulsa-rokkit-orks",
+          name: "Pulsa Rokkit",
+          label: "Pulsa Rokkit",
+          kind: "unit",
+          wargear: "pulsa-rokkit-once-per-battle-per-unit",
+          phases: [],
+          text: "When this unit is selected to shoot, you can use this ability, once per battle per unit, during your Shooting phase, until the end of the phase:\n  - Select one enemy unit with the MONSTER or VEHICLE keyword that is within 24\" of this unit (your Pulsa Rokkit Target). Each time a friendly unit makes an attack against it:\n    - This unit's weapons gain [LETHAL HITS].\n    - Improve the Armour Penetration characteristic of that attack by 1 if it is made by this unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "rokkit-barrage-orks",
+          name: "Rokkit Barrage",
+          label: "Rokkit Barrage",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "After this unit resolves its attacks, during your Shooting phase:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence. That unit must take a Battle-shock test, applying -1 to that test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Tankbusta",
+          min: 5,
+          max: 5,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Nob",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "choppa-tankbustas": "Choppa",
+        "rokkit-pistol-tankbustas": "Rokkit Pistol",
+        "smash-hammer": "Smash Hammer",
+        "busta-rokkit-launcha": "Busta Rokkit Launcha",
+        gitstikka: "Gitstikka",
+        "pulsa-rokkit-once-per-battle-per-unit": "Pulsa Rokkit (Once per battle, per unit)"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Tankbusta",
+            label: "Tankbusta",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["busta-rokkit-launcha", 1], ["gitstikka", 1], ["pulsa-rokkit-once-per-battle-per-unit", 1]],
+                  [["busta-rokkit-launcha", 1], ["gitstikka", 1]],
+                  [["busta-rokkit-launcha", 2], ["gitstikka", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["busta-rokkit-launcha", 1], ["gitstikka", 1]],
+            bare: 0,
+            caps: [["pulsa-rokkit-once-per-battle-per-unit", 1]],
+            individual: false
+          },
+          {
+            name: "Nob",
+            label: "Nob",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["choppa-tankbustas", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["rokkit-pistol-tankbustas", 1], ["smash-hammer", 1]], [["rokkit-pistol-tankbustas", 2]]]
+              }
+            ],
+            alternate: [],
+            template: [["choppa-tankbustas", 1], ["rokkit-pistol-tankbustas", 2]],
+            bare: 0,
+            caps: [["choppa-tankbustas", 1], ["smash-hammer", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          {
+            row: "Tankbusta",
+            points: [[0, 2, 1]],
+            choices: [[["busta-rokkit-launcha", 1]], [["busta-rokkit-launcha", 5]], [["pulsa-rokkit-once-per-battle-per-unit", 1]]]
+          }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [5, 1],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ],
+                  [{ mode: "regular", picks: [[0], [1]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "trukk",
+      name: "Trukk",
+      aliases: [],
+      bsdata: ["1291-7ba8-2c5a-4a92"],
+      itemRefs: {
+        "3f62-4655-f148-baff": "rokkit-launcha-trukk",
+        "44dd-ab41-a003-f560": "rokkit-launcha-trukk",
+        "80bc-5c89-4125-2253": "rokkit-launcha-trukk",
+        "8a55-0ff6-7e3d-1829": "rokkit-launcha-trukk",
+        "13e7-e408-69ab-5aef": "grabbin-klaw"
+      },
+      role: "dedicated-transport",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Transport", "Dedicated Transport", "Trukk", "Frame", "Speed Freeks"],
+      factionKeywords: ["Orks"],
+      owned: ["Vehicle", "Transport", "Dedicated Transport", "Trukk", "Frame", "Speed Freeks", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 60, 1, 3], [1, null, 70, 4, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["firing-deck", "deadly-demise", "pilin-out-orks", "waaagh-orks"],
+      profiles: [{ name: "Trukk", stats: { M: "12\"", T: "8", SV: "4+", W: "10", LD: "7+", OC: "2", INV: "6+" }, notes: "" }],
+      base: "Hull",
+      weapons: [
+        {
+          id: "dual-big-shoota",
+          name: "Dual Big Shoota",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Dual Big Shoota",
+              range: "36\"",
+              a: "6",
+              skill: "5+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Lethal Hits (not vs Monster / Vehicle)", "Rapid Fire 4"]
+            }
+          ]
+        },
+        {
+          id: "spiked-ram",
+          name: "Spiked Ram",
+          type: "melee",
+          profiles: [{ name: "Spiked Ram", range: "Melee", a: "3", skill: "3+", s: "6", ap: "0", d: "1", abilities: ["Cleave 1"] }]
+        },
+        {
+          id: "rokkit-launcha-trukk",
+          name: "Rokkit launcha",
+          type: "ranged",
+          profiles: [
+            { name: "Blasta", range: "24\"", a: "2", skill: "5+", s: "4", ap: "0", d: "1", abilities: ["Blast 2"] },
+            { name: "Busta", range: "24\"", a: "2", skill: "5+", s: "10", ap: "-2", d: "3", abilities: [] }
+          ]
+        },
+        {
+          id: "grabbin-klaw",
+          name: "Grabbin\u2019 Klaw",
+          type: "melee",
+          profiles: [
+            { name: "Grabbin\u2019 Klaw", range: "Melee", a: "2", skill: "3+", s: "10", ap: "-2", d: "2", abilities: ["Extra Attacks"] }
+          ]
+        },
+        {
+          id: "buzzsaw",
+          name: "Buzzsaw",
+          type: "melee",
+          profiles: [
+            { name: "Buzzsaw", range: "Melee", a: "2", skill: "3+", s: "6", ap: "-1", d: "2", abilities: ["Cleave 1", "Extra Attacks"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "firing-deck",
+          name: "Firing Deck",
+          label: "Firing Deck 12",
+          kind: "core",
+          wargear: null,
+          phases: ["movement", "shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "pilin-out-orks",
+          name: "Pilin\u2019 Out",
+          label: "Pilin\u2019 Out",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Each time an enemy unit ends a move, during your opponent's Movement phase, while the triggering unit is within 8\" of this model, friendly units embarked within this model can disembark using the Rapid Disembarkation rules.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 12, excluded: ["Jump Pack"] },
+      rows: [
+        {
+          name: "Trukk",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "dual-big-shoota": "Dual Big Shoota",
+        "spiked-ram": "Spiked Ram",
+        "rokkit-launcha-trukk": "Rokkit launcha",
+        "grabbin-klaw": "Grabbin\u2019 Klaw",
+        buzzsaw: "Buzzsaw"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Trukk",
+            label: "Trukk",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["buzzsaw", 1]], [["grabbin-klaw", 1]]] },
+              { picks: 1, repeats: false, choices: [[["dual-big-shoota", 1]], [["rokkit-launcha-trukk", 1]]] },
+              { picks: 1, repeats: false, choices: [[["spiked-ram", 1]]] }
+            ],
+            alternate: [],
+            template: [["dual-big-shoota", 1], ["spiked-ram", 1]],
+            bare: 0,
+            caps: [["buzzsaw", 1], ["dual-big-shoota", 1], ["grabbin-klaw", 1], ["rokkit-launcha-trukk", 1], ["spiked-ram", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "warbikers",
+      name: "Warbikers",
+      aliases: [],
+      bsdata: [],
+      itemRefs: { "d034-cadd-41e5-dc21": "kustom-choppa-warbikers" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Speed Freeks", "Warbikers", "Explosives"],
+      factionKeywords: ["Orks"],
+      owned: ["Mounted", "Speed Freeks", "Warbikers", "Explosives", "Orks"],
+      detachmentKeywords: [["Battleline", "kult-of-speed"]],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 75, null, null], [4, 6, 140, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["high-speed-carnage-orks", "waaagh-orks"],
+      profiles: [
+        { name: "Warbiker", stats: { M: "12\"", T: "6", SV: "4+", W: "3", LD: "7+", OC: "2", INV: "6+" }, notes: "" },
+        { name: "Biker Nob", stats: { M: "12\"", T: "6", SV: "4+", W: "4", LD: "7+", OC: "2", INV: "6+" }, notes: "" }
+      ],
+      base: "75 x 42mm",
+      weapons: [
+        {
+          id: "choppa-warbikers",
+          name: "Choppas",
+          type: "melee",
+          profiles: [{ name: "Choppa", range: "Melee", a: "3", skill: "3+", s: "5", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "dual-dakkagun",
+          name: "Dual Dakkagun",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Dual Dakkagun",
+              range: "18\"",
+              a: "6",
+              skill: "5+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Assault", "Lethal Hits (not vs Monster / Vehicle)"]
+            }
+          ]
+        },
+        {
+          id: "kustom-choppa-warbikers",
+          name: "Kustom Choppa",
+          type: "melee",
+          profiles: [{ name: "Kustom Choppa", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "dual-kombi-rokkit",
+          name: "Dual Kombi-rokkit",
+          type: "ranged",
+          profiles: [
+            { name: "Busta Rokkit", range: "24\"", a: "2", skill: "5+", s: "10", ap: "-2", d: "3", abilities: ["Assault"] },
+            {
+              name: "Dakkagun",
+              range: "18\"",
+              a: "6",
+              skill: "5+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Assault", "Lethal Hits (not vs Monster / Vehicle)"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "high-speed-carnage-orks",
+          name: "High-speed Carnage",
+          label: "High-speed Carnage",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "If this unit charged this turn:\n  - Improve the Strength characteristic of melee weapons equipped by models in this unit by 1.\n  - Improve the Damage characteristic of melee weapons equipped by models in this unit by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Warbiker",
+          min: 2,
+          max: 5,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Biker Nob",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "choppa-warbikers": "Choppas",
+        "dual-dakkagun": "Dual Dakkagun",
+        "kustom-choppa-warbikers": "Kustom Choppa",
+        "dual-kombi-rokkit": "Dual Kombi-rokkit"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Warbiker",
+            label: "Warbiker",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["choppa-warbikers", 1], ["dual-dakkagun", 1]]] }],
+            alternate: [],
+            template: [["choppa-warbikers", 1], ["dual-dakkagun", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          },
+          {
+            name: "Biker Nob",
+            label: "Biker Nob",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["dual-kombi-rokkit", 1], ["kustom-choppa-warbikers", 1]]] }],
+            alternate: [],
+            template: [["dual-kombi-rokkit", 1], ["kustom-choppa-warbikers", 1]],
+            bare: 0,
+            caps: [["dual-kombi-rokkit", 1], ["kustom-choppa-warbikers", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [2, 1],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }], [{ mode: "regular", picks: [[0]] }]],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [3, 1],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }],
+                  [{ mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [4, 1],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ],
+                  [{ mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [5, 1],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ],
+                  [{ mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "warboss",
+      name: "Warboss",
+      aliases: [],
+      bsdata: ["2efc-c4b3-2ecc-5a37"],
+      itemRefs: {
+        "edac-a910-975a-d4fd": "power-klaw-warboss",
+        "d034-cadd-41e5-dc21": "kustom-choppa-warboss",
+        "3d2f-5a70-0d67-bce8": "kustom-shoota-warboss",
+        "8bba-d0bf-1102-2131": "kustom-shoota-warboss"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Warboss", "Explosives"],
+      factionKeywords: ["Orks"],
+      owned: ["Infantry", "Character", "Warboss", "Explosives", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 100, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["intimidating-motivation-orks", "might-is-right-orks", "boss-ammo-runt-orks", "leader", "da-boss-orks", "waaagh-orks"],
+      profiles: [{ name: "Warboss", stats: { M: "6\"", T: "6", SV: "4+", W: "6", LD: "6+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "50mm",
+      weapons: [
+        {
+          id: "power-klaw-warboss",
+          name: "Power klaw",
+          type: "melee",
+          profiles: [{ name: "Power Klaw", range: "Melee", a: "6", skill: "2+", s: "12", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "kustom-choppa-warboss",
+          name: "Kustom Choppa",
+          type: "melee",
+          profiles: [{ name: "Kustom Choppa", range: "Melee", a: "6", skill: "2+", s: "7", ap: "-2", d: "2", abilities: ["Cleave 2"] }]
+        },
+        {
+          id: "kustom-shoota-warboss",
+          name: "Kustom shoota",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Kustom Shoota",
+              range: "18\"",
+              a: "4",
+              skill: "5+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Rapid Fire 2", "Lethal Hits (not vs Monster / Vehicle)"]
+            }
+          ]
+        },
+        {
+          id: "kombi-rokkit",
+          name: "Kombi-rokkit",
+          type: "ranged",
+          profiles: [
+            { name: "Busta Rokkit", range: "24\"", a: "1", skill: "5+", s: "10", ap: "-2", d: "3", abilities: [] },
+            {
+              name: "Shoota",
+              range: "18\"",
+              a: "2",
+              skill: "5+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Lethal Hits (not vs Monster / Vehicle)", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "kombi-skorcha",
+          name: "Kombi-skorcha",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Shoota",
+              range: "18\"",
+              a: "2",
+              skill: "5+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Lethal Hits (not vs Monster / Vehicle)", "Rapid Fire 1"]
+            },
+            { name: "Skorcha", range: "12\"", a: "3", skill: "N/A", s: "5", ap: "0", d: "1", abilities: ["Torrent", "Blast 1"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "intimidating-motivation-orks",
+          name: "Intimidating Motivation",
+          label: "Intimidating Motivation",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this unit starts a move, you can use this ability or when this unit ends a move, you can use this ability, during your Movement phase, until the start of your next turn:\n  - Select one friendly ORKS unit that is within 6\" of this unit:\n    - That unit is no longer Battle-shocked.\n    - That unit is riled up.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "might-is-right-orks",
+          name: "Might is Right",
+          label: "Might is Right",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "If this unit charged this turn:\n  - Improve the Attacks characteristic of melee weapons equipped by this model by 3.\n  - Improve the Strength characteristic of melee weapons equipped by this model by 2.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "boss-ammo-runt-orks",
+          name: "Boss\u2019 Ammo Runt (Once per battle, per unit)",
+          label: "Boss\u2019 Ammo Runt (Once per battle, per unit)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this unit is selected to shoot, you can use this ability, during your Shooting phase, while making ranged attacks, until the end of the phase, add 1 to this model's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "da-boss-orks",
+          name: "Da Boss",
+          label: "Da Boss",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Warboss",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "power-klaw-warboss": "Power klaw",
+        "kustom-choppa-warboss": "Kustom Choppa",
+        "kustom-shoota-warboss": "Kustom shoota",
+        "kombi-rokkit": "Kombi-rokkit",
+        "kombi-skorcha": "Kombi-skorcha"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Warboss",
+            label: "Warboss",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["kombi-rokkit", 1]], [["kombi-skorcha", 1]], [["kustom-shoota-warboss", 1]]] },
+              { picks: 1, repeats: false, choices: [[["kustom-choppa-warboss", 1]], [["power-klaw-warboss", 1]]] }
+            ],
+            alternate: [],
+            template: [["kustom-choppa-warboss", 1], ["kustom-shoota-warboss", 1]],
+            bare: 0,
+            caps: [
+              ["kombi-rokkit", 1],
+              ["kombi-skorcha", 1],
+              ["kustom-choppa-warboss", 1],
+              ["kustom-shoota-warboss", 1],
+              ["power-klaw-warboss", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[2], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["boyz", "breaka-boyz", "nobz"], groups: [] }
+    },
+    {
+      id: "warboss-in-mega-armour",
+      name: "Warboss in Mega Armour",
+      aliases: [],
+      bsdata: ["494b-11ce-5af-5b50"],
+      itemRefs: { "7142-4c07-8072-8474": "big-shoota-warboss-in-mega-armour", "dfb9-6a5b-f638-73d9": "uge-choppa" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Mega Armour", "Warboss", "Warboss in Mega Armour"],
+      factionKeywords: ["Orks"],
+      owned: ["Infantry", "Character", "Mega Armour", "Warboss", "Warboss in Mega Armour", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 115, 1, 2], [1, null, 130, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["intimidating-motivation-orks", "krushin-impetus-orks", "leader", "da-boss-orks", "waaagh-orks"],
+      profiles: [{ name: "Warboss in Mega Armour", stats: { M: "5\"", T: "7", SV: "2+", W: "7", LD: "6+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "50mm",
+      weapons: [
+        {
+          id: "big-shoota-warboss-in-mega-armour",
+          name: "Big shoota",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Big Shoota",
+              range: "36\"",
+              a: "3",
+              skill: "4+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Lethal Hits (not vs Monster / Vehicle)", "Rapid Fire 2"]
+            }
+          ]
+        },
+        {
+          id: "uge-choppa",
+          name: "Uge choppa",
+          type: "melee",
+          profiles: [{ name: "\u2019Uge Choppa", range: "Melee", a: "5", skill: "2+", s: "12", ap: "-2", d: "3", abilities: ["Cleave 2"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "intimidating-motivation-orks",
+          name: "Intimidating Motivation",
+          label: "Intimidating Motivation",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this unit starts a move, you can use this ability or when this unit ends a move, you can use this ability, during your Movement phase, until the start of your next turn:\n  - Select one friendly ORKS unit that is within 6\" of this unit:\n    - That unit is no longer Battle-shocked.\n    - That unit is riled up.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "krushin-impetus-orks",
+          name: "Krushin\u2019 Impetus",
+          label: "Krushin\u2019 Impetus",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this unit ends a Charge move, you can use this ability, select one enemy unit that is within Engagement Range of this unit. Roll one D6 for each friendly model in this unit that is within Engagement Range of the selected unit: for each 3+, that unit suffers 1 mortal wound.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "da-boss-orks",
+          name: "Da Boss",
+          label: "Da Boss",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Warboss in Mega Armour",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "big-shoota-warboss-in-mega-armour": "Big shoota", "uge-choppa": "Uge choppa" },
+      loadout: {
+        rows: [
+          {
+            name: "Warboss in Mega Armour",
+            label: "Warboss in Mega Armour",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["big-shoota-warboss-in-mega-armour", 1], ["uge-choppa", 1]]] }],
+            alternate: [],
+            template: [["big-shoota-warboss-in-mega-armour", 1], ["uge-choppa", 1]],
+            bare: 0,
+            caps: [["big-shoota-warboss-in-mega-armour", 1], ["uge-choppa", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["meganobz"], groups: [] }
+    },
+    {
+      id: "warbuggies",
+      name: "Warbuggies",
+      aliases: [],
+      bsdata: [],
+      itemRefs: {},
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Explosives", "Speed Freeks", "Vehicle", "Warbuggies"],
+      factionKeywords: ["Orks"],
+      owned: ["Explosives", "Speed Freeks", "Vehicle", "Warbuggies", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 70, null, null], [2, null, 130, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["deadly-demise", "drive-by-skorchin-orks", "waaagh-orks"],
+      profiles: [{ name: "Warbuggy", stats: { M: "12\"", T: "7", SV: "4+", W: "9", LD: "7+", OC: "3", INV: "-" }, notes: "" }],
+      base: "150mm",
+      weapons: [
+        {
+          id: "mek-speshul",
+          name: "Mek Speshul",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Aimed",
+              range: "24\"",
+              a: "14",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Sustained Hits 1", "Lethal Hits (not vs Monster / Vehicle)", "Assault"]
+            },
+            { name: "Point Blank", range: "6\"", a: "2D6+2", skill: "N/A", s: "5", ap: "-1", d: "1", abilities: ["Assault", "Torrent"] }
+          ]
+        },
+        {
+          id: "rivet-kannon",
+          name: "Rivet Kannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Aimed",
+              range: "24\"",
+              a: "6",
+              skill: "4+",
+              s: "7",
+              ap: "-2",
+              d: "2",
+              abilities: ["Anti-Infantry 4+", "Assault", "Devastating Wounds (vs Infantry)"]
+            },
+            {
+              name: "Point Blank",
+              range: "6\"",
+              a: "D3+1",
+              skill: "N/A",
+              s: "7",
+              ap: "-2",
+              d: "2",
+              abilities: ["Assault", "Torrent", "Anti-Infantry 4+", "Devastating Wounds (vs Infantry)"]
+            }
+          ]
+        },
+        {
+          id: "extra-dakka",
+          name: "Extra Dakka",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Extra Dakka",
+              range: "12\"",
+              a: "4",
+              skill: "5+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Sustained Hits 1", "Assault", "Lethal Hits (not vs Monster / Vehicle)"]
+            }
+          ]
+        },
+        {
+          id: "spiked-ram-warbuggies",
+          name: "Spiked Ram",
+          type: "melee",
+          profiles: [{ name: "Spiked Ram", range: "Melee", a: "4", skill: "3+", s: "7", ap: "-1", d: "2", abilities: ["Cleave 1"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 1",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "drive-by-skorchin-orks",
+          name: "Drive-by Skorchin\u2019",
+          label: "Drive-by Skorchin\u2019",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "During your Movement phase, until the end of the turn, you can use this ability:\n  - Select one enemy unit (excluding MONSTER or VEHICLE units) visible to this model that is within 6\" of this unit. That unit cannot be targeted with the Fire Overwatch Stratagem.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Warbuggy",
+          min: 1,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "mek-speshul": "Mek Speshul",
+        "rivet-kannon": "Rivet Kannon",
+        "extra-dakka": "Extra Dakka",
+        "spiked-ram-warbuggies": "Spiked Ram"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Warbuggy",
+            label: "Warbuggy",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["extra-dakka", 1], ["spiked-ram-warbuggies", 1]]] },
+              { picks: 1, repeats: false, choices: [[["mek-speshul", 1]], [["rivet-kannon", 1]]] }
+            ],
+            alternate: [],
+            template: [["extra-dakka", 1], ["mek-speshul", 1], ["spiked-ram-warbuggies", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        { models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0]] }]], unit: [] } }] },
+        {
+          models: 2,
+          splits: [
+            { rows: [2], loadout: { rows: [[{ mode: "regular", picks: [[0], [0]] }, { mode: "regular", picks: [[0], [0]] }]], unit: [] } }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "wartrakks",
+      name: "Wartrakks",
+      aliases: [],
+      bsdata: [],
+      itemRefs: {
+        "d034-cadd-41e5-dc21": "kustom-choppa-wartrakks",
+        "3d2f-5a70-0d67-bce8": "kustom-shoota-wartrakks",
+        "8bba-d0bf-1102-2131": "kustom-shoota-wartrakks"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Speed Freeks", "Wartrakks"],
+      factionKeywords: ["Orks"],
+      owned: ["Mounted", "Speed Freeks", "Wartrakks", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 70, null, null], [2, null, 130, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["bust-em-orks", "waaagh-orks", "speednob-support-orks"],
+      profiles: [{ name: "Wartrakk", stats: { M: "12\"", T: "6", SV: "4+", W: "7", LD: "7+", OC: "3", INV: "-" }, notes: "" }],
+      base: "",
+      weapons: [
+        {
+          id: "kustom-choppa-wartrakks",
+          name: "Kustom Choppa",
+          type: "melee",
+          profiles: [{ name: "Kustom Choppa", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "kustom-shoota-wartrakks",
+          name: "Kustom shoota",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Kustom Shoota",
+              range: "18\"",
+              a: "4",
+              skill: "5+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Rapid Fire 2", "Lethal Hits (not vs Monster / Vehicle)"]
+            }
+          ]
+        },
+        {
+          id: "multi-busta-launcha-wartrakks",
+          name: "Multi-busta Launcha",
+          type: "ranged",
+          profiles: [{ name: "Multi-busta Launcha", range: "24\"", a: "D3+3", skill: "5+", s: "10", ap: "-2", d: "3", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "bust-em-orks",
+          name: "Bust 'Em",
+          label: "Bust 'Em",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the end of the turn:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence:\n    - That unit is Busted.\n    - While the target is Busted, friendly SPEED FREEKS units' weapons gain [LETHAL HITS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "speednob-support-orks",
+          name: "Speednob Support",
+          label: "Speednob Support",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While every model in this unit is within 3\" of a friendly SPEED FREEKS unit (excluding WARTRAKK units) other than this unit, this unit gains the Lone Operative ability.",
+          generated: true,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Wartrakk",
+          min: 1,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "kustom-choppa-wartrakks": "Kustom Choppa",
+        "kustom-shoota-wartrakks": "Kustom shoota",
+        "multi-busta-launcha-wartrakks": "Multi-busta Launcha"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Wartrakk",
+            label: "Wartrakk",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["kustom-choppa-wartrakks", 1], ["kustom-shoota-wartrakks", 1], ["multi-busta-launcha-wartrakks", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["kustom-choppa-wartrakks", 1], ["kustom-shoota-wartrakks", 1], ["multi-busta-launcha-wartrakks", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        { models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] },
+        {
+          models: 2,
+          splits: [{ rows: [2], loadout: { rows: [[{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]], unit: [] } }]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "wazbom-blastajet",
+      name: "Wazbom Blastajet",
+      aliases: [],
+      bsdata: ["3832-ad97-2b3b-8775"],
+      itemRefs: { "507e-5415-d6c5-f5f5": "smasha-gun", "c12-1527-2508-aa3f": "smasha-gun" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Aircraft", "Fly", "Speed Freeks", "Wazbom Blastajet", "Smoke"],
+      factionKeywords: ["Orks"],
+      owned: ["Vehicle", "Aircraft", "Fly", "Speed Freeks", "Wazbom Blastajet", "Smoke", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 215, 1, 2], [1, null, 235, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["blastajet-force-field-orks", "damaged", "deadly-demise", "go-fer-da-weak-spot-orks", "waaagh-orks"],
+      profiles: [{ name: "Wazbom Blastajet", stats: { M: "-", T: "9", SV: "3+", W: "12", LD: "7+", OC: "-", INV: "6+" }, notes: "" }],
+      base: "120 x 92mm",
+      weapons: [
+        {
+          id: "smasha-gun",
+          name: "Smasha gun",
+          type: "ranged",
+          profiles: [{ name: "Smasha Gun", range: "48\"", a: "4", skill: "4+", s: "6", ap: "-3", d: "3", abilities: ["Ignores Cover"] }]
+        },
+        {
+          id: "armoured-impact",
+          name: "Armoured Impact",
+          type: "melee",
+          profiles: [{ name: "Armoured Impact", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "dual-wazbom-mega-kannon",
+          name: "Dual Wazbom Mega-kannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Dual Wazbom Mega-kannon",
+              range: "36\"",
+              a: "4",
+              skill: "4+",
+              s: "12",
+              ap: "-2",
+              d: "4",
+              abilities: ["Hazardous", "Ignores Cover"]
+            }
+          ]
+        },
+        {
+          id: "dual-tellyport-mega-blasta",
+          name: "Dual Tellyport Mega-blasta",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Dual Tellyport Mega-blasta",
+              range: "24\"",
+              a: "6",
+              skill: "4+",
+              s: "9",
+              ap: "-2",
+              d: "3",
+              abilities: ["Ignores Cover", "Blast 1", "Rapid Fire 6"]
+            }
+          ]
+        },
+        {
+          id: "dual-supa-shoota-wazbom-blastajet",
+          name: "Dual Supa-shoota",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Dual Supa-shoota",
+              range: "36\"",
+              a: "8",
+              skill: "4+",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Lethal Hits (not vs Monster / Vehicle)", "Rapid Fire 4", "Ignores Cover"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "blastajet-force-field-orks",
+          name: "Blastajet Force Field",
+          label: "Blastajet Force Field",
+          kind: "unit",
+          wargear: "blastajet-force-field",
+          phases: [],
+          text: "This unit has a 5+ invulnerable save.\nThis unit loses the SMOKE keyword.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "go-fer-da-weak-spot-orks",
+          name: "Go fer da Weak Spot",
+          label: "Go fer da Weak Spot",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "During your Shooting phase, while making ranged attacks against an enemy unit with the MONSTER or VEHICLE keyword, add 1 to this unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Wazbom Blastajet",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "smasha-gun": "Smasha gun",
+        "armoured-impact": "Armoured Impact",
+        "dual-wazbom-mega-kannon": "Dual Wazbom Mega-kannon",
+        "dual-tellyport-mega-blasta": "Dual Tellyport Mega-blasta",
+        "dual-supa-shoota-wazbom-blastajet": "Dual Supa-shoota",
+        "blastajet-force-field": "Blastajet force field"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Wazbom Blastajet",
+            label: "Wazbom Blastajet",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["blastajet-force-field", 1]]] },
+              { picks: 1, repeats: false, choices: [[], [["dual-supa-shoota-wazbom-blastajet", 1]]] },
+              { picks: 1, repeats: false, choices: [[["armoured-impact", 1], ["smasha-gun", 1]]] },
+              { picks: 1, repeats: false, choices: [[["dual-tellyport-mega-blasta", 1]], [["dual-wazbom-mega-kannon", 1]]] }
+            ],
+            alternate: [],
+            template: [["armoured-impact", 1], ["dual-wazbom-mega-kannon", 1], ["smasha-gun", 1]],
+            bare: 0,
+            caps: [
+              ["armoured-impact", 1],
+              ["blastajet-force-field", 1],
+              ["dual-supa-shoota-wazbom-blastajet", 1],
+              ["dual-tellyport-mega-blasta", 1],
+              ["dual-wazbom-mega-kannon", 1],
+              ["smasha-gun", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [0], [1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "wazdakka-gutsmek",
+      name: "Wazdakka Gutsmek",
+      aliases: [],
+      bsdata: ["2ab7-ab71-0af4-5d39"],
+      itemRefs: {
+        "c26c-fe9c-e557-e706": "grabba-dragga",
+        "5447-603b-27a0-7240": "psyko-gatler",
+        "ef63-b27a-c026-19f2": "fixits-wrench",
+        "6739-941d-5e71-b461": "speeding-bulk-and-flaming-exhaust"
+      },
+      role: "epic-hero",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Vehicle", "Speed Freeks", "Epic Hero", "Smoke", "Character", "Wazdakka Gutsmek"],
+      factionKeywords: ["Orks"],
+      owned: ["Mounted", "Vehicle", "Speed Freeks", "Epic Hero", "Smoke", "Character", "Wazdakka Gutsmek", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 200, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "full-throttle-orks",
+        "pulse-jet-orks",
+        "shokk-attack-engine-orks",
+        "turbo-engine-orks",
+        "deadly-demise",
+        "deep-strike",
+        "lone-operative",
+        "waaagh-orks"
+      ],
+      profiles: [{ name: "Wazdakka Gutsmek", stats: { M: "14\"", T: "8", SV: "3+", W: "10", LD: "6+", OC: "3", INV: "4+" }, notes: "" }],
+      base: "120mm",
+      weapons: [
+        {
+          id: "grabba-dragga",
+          name: "Grabba dragga",
+          type: "ranged",
+          profiles: [
+            { name: "Grabba Dragga", range: "12\"", a: "1", skill: "2+", s: "10", ap: "-2", d: "3", abilities: ["Precision", "Assault"] },
+            { name: "Grabba Dragga", range: "Melee", a: "6", skill: "2+", s: "10", ap: "-2", d: "3", abilities: ["Lance", "Cleave 2"] }
+          ]
+        },
+        {
+          id: "psyko-gatler",
+          name: "Psyko\u2011gatler",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Psyko-gatler",
+              range: "24\"",
+              a: "12",
+              skill: "4+",
+              s: "6",
+              ap: "-2",
+              d: "2",
+              abilities: ["Sustained Hits 1", "Assault", "Lethal Hits (not vs Monster / Vehicle)"]
+            }
+          ]
+        },
+        {
+          id: "fixits-wrench",
+          name: "Fixit\u2019s wrench",
+          type: "melee",
+          profiles: [
+            { name: "Fixit\u2019s wrench", range: "Melee", a: "1", skill: "4+", s: "3", ap: "0", d: "1", abilities: ["Extra Attacks"] }
+          ]
+        },
+        {
+          id: "speeding-bulk-and-flaming-exhaust",
+          name: "Speeding bulk and flaming exhaust",
+          type: "melee",
+          profiles: [
+            {
+              name: "Speeding Bulk and Flaming Exhaust",
+              range: "Melee",
+              a: "3",
+              skill: "2+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Cleave 1", "Extra Attacks"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "full-throttle-orks",
+          name: "Full Throttle",
+          label: "Full Throttle",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "During your Command phase, until the start of your next Command phase:\n  Choose one of the following (Throttlerokkit Shokka Engine Ability):\n    - When this unit is selected to make an Advance or Fall Back move, this unit is eligible to declare a charge even if it Advanced this turn or it Fell Back this turn.\n    - During your Command phase, while this unit is unengaged, this unit can be placed into Strategic Reserves.\n    - When this unit is selected to move, you can use this ability: during your Movement phase, while this unit is unengaged, this unit can make a Pulse Jet move.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "pulse-jet-orks",
+          name: "Pulse Jet",
+          label: "Pulse Jet",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this unit is selected to move, you can use this ability, during your Movement phase, while this unit is unengaged, this unit can make a Pulse Jet move.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "shokk-attack-engine-orks",
+          name: "Shokk Attack Engine",
+          label: "Shokk Attack Engine",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "You can use this ability: During your Command phase, while this unit is unengaged, this unit can be placed into Strategic Reserves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "turbo-engine-orks",
+          name: "Turbo Engine",
+          label: "Turbo Engine",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this unit is selected to make an Advance or Fall Back move, this unit is eligible to declare a charge even if it Advanced this turn or it Fell Back this turn.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "lone-operative",
+          name: "Lone Operative",
+          label: "Lone Operative",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Wazdakka Gutsmek",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "grabba-dragga": "Grabba dragga",
+        "psyko-gatler": "Psyko\u2011gatler",
+        "fixits-wrench": "Fixit\u2019s wrench",
+        "speeding-bulk-and-flaming-exhaust": "Speeding bulk and flaming exhaust"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Wazdakka Gutsmek",
+            label: "Wazdakka Gutsmek",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["fixits-wrench", 1], ["grabba-dragga", 1], ["psyko-gatler", 1], ["speeding-bulk-and-flaming-exhaust", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["fixits-wrench", 1], ["grabba-dragga", 1], ["psyko-gatler", 1], ["speeding-bulk-and-flaming-exhaust", 1]],
+            bare: 0,
+            caps: [["fixits-wrench", 1], ["grabba-dragga", 1], ["psyko-gatler", 1], ["speeding-bulk-and-flaming-exhaust", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "weirdboy",
+      name: "Weirdboy",
+      aliases: [],
+      bsdata: ["260d-9ce4-ea1f-a957"],
+      itemRefs: {},
+      role: "character",
+      attachmentRole: "support",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Psyker", "Weirdboy"],
+      factionKeywords: ["Orks"],
+      owned: ["Infantry", "Character", "Psyker", "Weirdboy", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 60, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "da-jump-orks",
+        "waaagh-energy-orks",
+        "warpath-weirdboy-orks",
+        "deadly-demise",
+        "support",
+        "unstable-energies-orks",
+        "waaagh-orks"
+      ],
+      profiles: [{ name: "Weirdboy", stats: { M: "6\"", T: "5", SV: "5+", W: "4", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "50mm",
+      weapons: [
+        {
+          id: "power-vomit",
+          name: "Power Vomit",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Power Vomit",
+              range: "12\"",
+              a: "3",
+              skill: "N/A",
+              s: "5",
+              ap: "-3",
+              d: "2",
+              abilities: ["Hazardous", "Psychic", "Blast 1", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "copper-staff",
+          name: "Copper Staff",
+          type: "melee",
+          profiles: [{ name: "Copper Staff", range: "Melee", a: "3", skill: "3+", s: "8", ap: "-1", d: "2", abilities: ["Psychic"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "da-jump-orks",
+          name: "Da Jump (Psychic level 1)",
+          label: "Da Jump (Psychic level 1)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "During your Movement phase, while this unit is not Battle-shocked, until the end of the phase, you can use this ability:\n  - Roll D6, then:\n    - Roll one D6:\n      - On 1: This unit is Battle-shocked.\n      - On 2-6: Nothing happens.\n  - This unit can be placed into Strategic Reserves.\n  - This unit gains the Deep Strike ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "waaagh-energy-orks",
+          name: "Waaagh! Energy (Psyker level 1)",
+          label: "Waaagh! Energy (Psyker level 1)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "warpath-weirdboy-orks",
+          name: "Warpath (Psychic level 1)",
+          label: "Warpath (Psychic level 1)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this unit is selected to fight, you can use this ability, during the Fight phase, while this unit is not Battle-shocked, until the end of the phase:\n  - Roll D6, then:\n    - Roll one D6:\n      - On 1: This unit is Battle-shocked.\n      - On 2-6: Nothing happens.\n  - You can re-roll Wound rolls of 1 with melee weapons.\n  - Melee weapons equipped by models in this unit gain [PSYCHIC].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "support",
+          name: "Support",
+          label: "Support",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "unstable-energies-orks",
+          name: "Unstable energies",
+          label: "Unstable energies",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Weirdboy",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "power-vomit": "Power Vomit", "copper-staff": "Copper Staff" },
+      loadout: {
+        rows: [
+          {
+            name: "Weirdboy",
+            label: "Weirdboy",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["copper-staff", 1], ["power-vomit", 1]]] }],
+            alternate: [],
+            template: [["copper-staff", 1], ["power-vomit", 1]],
+            bare: 0,
+            caps: [["copper-staff", 1], ["power-vomit", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["beast-snagga-boyz", "boyz"], groups: [] }
+    },
+    {
+      id: "zodgrod-wortsnagga",
+      name: "Zodgrod Wortsnagga",
+      aliases: [],
+      bsdata: ["ce45-db08-3795-18a9"],
+      itemRefs: { "7dfc-efc5-a31c-a724": "da-grabzappa", "c1a7-616a-af3a-cdf9": "squigstoppa" },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Zodgrod Wortsnagga", "Runtherd"],
+      factionKeywords: ["Orks"],
+      owned: ["Infantry", "Character", "Epic Hero", "Zodgrod Wortsnagga", "Runtherd", "Orks"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 50, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["super-runts-orks", "leader", "waaagh-orks"],
+      profiles: [{ name: "Zodgrod Wortsnagga", stats: { M: "6\"", T: "5", SV: "5+", W: "5", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "50mm",
+      weapons: [
+        {
+          id: "da-grabzappa",
+          name: "Da Grabzappa",
+          type: "melee",
+          profiles: [{ name: "Da Grabzappa", range: "Melee", a: "5", skill: "2+", s: "7", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "squigstoppa",
+          name: "Squigstoppa",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Squigstoppa",
+              range: "12\"",
+              a: "1",
+              skill: "5+",
+              s: "4",
+              ap: "-1",
+              d: "1",
+              abilities: ["Devastating Wounds (vs Monster / Vehicle)", "Close-quarters", "Anti-Monster 4+", "Anti-Vehicle 4+"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "super-runts-orks",
+          name: "Super Runts",
+          label: "Super Runts",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "This unit is riled up.\nImprove the Attacks characteristic of melee scavenged shivs weapons equipped by models in this unit by 1.\nImprove the Weapon Skill characteristic of melee scavenged shivs weapons equipped by models in this unit by 1.\nImprove the Strength characteristic of melee scavenged shivs weapons equipped by models in this unit by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "waaagh-orks",
+          name: "Waaagh!",
+          label: "Waaagh!",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Zodgrod Wortsnagga",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "da-grabzappa": "Da Grabzappa", squigstoppa: "Squigstoppa" },
+      loadout: {
+        rows: [
+          {
+            name: "Zodgrod Wortsnagga",
+            label: "Zodgrod Wortsnagga",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["da-grabzappa", 1], ["squigstoppa", 1]]] }],
+            alternate: [],
+            template: [["da-grabzappa", 1], ["squigstoppa", 1]],
+            bare: 0,
+            caps: [["da-grabzappa", 1], ["squigstoppa", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["gretchin"], groups: [] }
+    }
+  ],
+  detachments: [
+    {
+      id: "blitz-brigade",
+      name: "Blitz Brigade",
+      dp: 1,
+      forceDispositions: ["Take and Hold"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "unstoppable-momentum-orks",
+          name: "Unstoppable Momentum",
+          phases: [],
+          text: "You can re-roll the Charge roll for friendly WAGON units.\nWhen a friendly WAGON unit is selected to make an Advance move, this unit's Advance rolls count as 6.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "boss-boomer-upgrade-blitz-brigade-orks",
+          name: "Boss Boomer (Upgrade)",
+          cost: 10,
+          detachmentId: "blitz-brigade",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Wagon"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While a friendly WARBOSS model with the Intimidating Motivation ability embarked within this unit is embarked, this unit gains the Intimidating Motivation ability.\nWhile a friendly WARBOSS model with the Keep Huntin ability embarked within this unit is embarked, this unit gains the Keep Huntin ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "targetin-gizmos-upgrade-blitz-brigade-orks",
+          name: "Targetin\u2019 Gizmos (Upgrade)",
+          cost: 25,
+          detachmentId: "blitz-brigade",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Wagon"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While a friendly BIG MEK model embarked within this unit is embarked:\n  - Ranged weapons equipped by models in this unit gain [IGNORES COVER].\n  - While this unit is riled up, ranged weapons equipped by models in this unit gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "readied-brawlers-blitz-brigade-orks",
+          name: "Readied Brawlers",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Wagon"],
+          text: "Each time a friendly WAGON unit ends a Normal move, friendly units embarked within that unit can disembark using the Assault Disembarkation rules.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "impending-krunch-blitz-brigade-orks",
+          name: "Impending Krunch",
+          cp: 1,
+          type: null,
+          phases: ["charge"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Wagon"],
+          text: "Each time a friendly WAGON unit ends a Charge move:\n  For each enemy unit within Engagement Range of this unit: That unit must take a Battle-shock test, applying -1 to that test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "keep-it-runnin-blitz-brigade-orks",
+          name: "Keep It Runnin\u2019",
+          cp: 1,
+          type: null,
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Infantry", "Orks"],
+          text: "At the end of the Fight phase, this unit can embark within a Transport it is able to embark within, if every model is within 6\" of that Transport instead of 3\".",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "brute-bosses",
+      name: "Brute Bosses",
+      dp: 1,
+      forceDispositions: ["Purge the Foe"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "ard-as-nails-orks",
+          name: "\u2019Ard As Nails",
+          phases: ["fight"],
+          text: "When a friendly WARBOSS model in this unit is destroyed:\n  - Unless this unit has fought this phase, while this unit is riled up, roll one D6+1. On a 3+, leave that model on the battlefield; when its unit is selected to fight, it can fight. Remove it after this unit has fought or at the end of the phase, whichever comes first.\n  - Unless this unit has fought this phase, while this unit is not riled up, roll one D6. On a 3+, leave that model on the battlefield; when its unit is selected to fight, it can fight. Remove it after this unit has fought or at the end of the phase, whichever comes first.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "surly-as-a-squiggoth-brute-bosses-orks",
+          name: "Surly as a Squiggoth",
+          cost: 25,
+          detachmentId: "brute-bosses",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Infantry", "Warboss"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the end of each phase, if this model was destroyed this phase (one or more times), once per battle per army, roll one D6: on a 2+, this model can be set up on the battlefield as close as possible to where it was destroyed more than 1\" away from all enemy models, with 3 wounds remaining.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "brutal-but-kunnin-brute-bosses-orks",
+          name: "Brutal But Kunnin\u2019",
+          cost: 30,
+          detachmentId: "brute-bosses",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Warboss"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Improve the Damage characteristic of melee weapons equipped by this model by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "blitzboss-brute-bosses-orks",
+          name: "Blitzboss",
+          cost: 20,
+          detachmentId: "brute-bosses",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Warboss"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "If the Transport this unit is embarked within has the TRANSPORT keyword, unless the Transport this unit is embarked within has the WALKER keyword, while this unit is embarked:\n  - Add 2\" to the Transport this unit is embarked within's Move characteristic.\n  - The Transport this unit is embarked within has a 5+ invulnerable save.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "proper-killy-brute-bosses-orks",
+          name: "Proper Killy",
+          cost: 15,
+          detachmentId: "brute-bosses",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Warboss"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "You can re-roll Hit rolls of 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "morgogs-finkin-cap-brute-bosses-orks",
+          name: "Morgog\u2019s Finkin\u2019 Cap",
+          cost: 50,
+          detachmentId: "brute-bosses",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Warboss"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: ["movement"],
+          text: "At the end of your opponent's Movement phase, you can use this ability, once per battle per army, while this unit is unengaged:\n  - This unit can make a Normal move of up to D6\".\n  - While this unit is riled up, you can re-roll any roll.\nApplies to: WARBOSS units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "da-gobshot-thunderbuss-brute-bosses-orks",
+          name: "Da Gobshot Thunderbuss",
+          cost: 20,
+          detachmentId: "brute-bosses",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Warboss"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This model gains 1 Da Gobshot Thunderbuss Brute Bosses weapon.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: []
+    },
+    {
+      id: "bully-boyz",
+      name: "Bully Boyz",
+      dp: 1,
+      forceDispositions: ["Purge the Foe"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "displays-of-savagery-orks",
+          name: "Displays of Savagery",
+          phases: [],
+          text: "Melee weapons equipped by friendly units with the MEGANOBZ or NOBZ keyword gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "wimp-kickaz-upgrade-bully-boyz-orks",
+          name: "Wimp-kickaz (Upgrade)",
+          cost: 15,
+          detachmentId: "bully-boyz",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["nobz", []]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When an enemy unit is selected to make a Fall Back move, while the triggering unit is within Engagement Range of this unit:\n  - While this unit is riled up, the triggering unit must take a Desperate Escape test, applying -1 to that test.\n  - While this unit is not riled up, the triggering unit must take a Desperate Escape test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "tellyporta-boss-bully-boyz-orks",
+          name: "Tellyporta Boss",
+          cost: 20,
+          detachmentId: "bully-boyz",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Mega Armour"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Unless this unit has the VEHICLE keyword, this model gains the Deep Strike ability.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      stratagems: [
+        {
+          id: "armed-to-da-teef-bully-boyz-orks",
+          name: "Armed To Da Teef",
+          cp: 1,
+          type: null,
+          phases: ["shooting", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When a friendly MEGANOBZ or NOBZ unit is selected to shoot or fight, during your Shooting phase or during the Fight phase, until the end of the phase:\n  - You can re-roll Hit rolls of 1.\n  - While this unit is riled up, you can re-roll Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "hulking-brutes-bully-boyz-orks",
+          name: "Hulking Brutes",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When an enemy unit targets a friendly unit with the MEGANOBZ or NOBZ keyword, while making ranged attacks, until the end of the phase:\n  Choose one of the following:\n    - When the attack's S is more than the target's T, subtract 1 from the attacking unit's Wound rolls.\n    - Secondary effect (extra CP): against ranged attacks, subtract 1 from the attacking unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "too-arrogant-to-die-bully-boyz-orks",
+          name: "Too Arrogant to Die",
+          cp: 1,
+          type: null,
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When an enemy unit targets a friendly unit with the MEGANOBZ or NOBZ keyword, until the end of the phase:\n  - When a friendly model is destroyed:\n    - During the Fight phase, unless this unit has fought this phase, while this unit is riled up, roll one D6+1. On a 4+, leave that model on the battlefield; when its unit is selected to fight, it can fight. Remove it after this unit has fought or at the end of the phase, whichever comes first.\n    - During the Fight phase, unless this unit has fought this phase, while this unit is not riled up, roll one D6. On a 4+, leave that model on the battlefield; when its unit is selected to fight, it can fight. Remove it after this unit has fought or at the end of the phase, whichever comes first.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "da-big-hunt",
+      name: "Da Big Hunt",
+      dp: 1,
+      forceDispositions: ["Purge the Foe"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "da-hunt-is-on-orks",
+          name: "Da Hunt Is On",
+          phases: [],
+          text: "While the target is an enemy unit with the MONSTER or VEHICLE keyword, improve friendly BEAST SNAGGA units' Armour Penetration characteristic by 1.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "glory-hog-da-big-hunt-orks",
+          name: "Glory Hog",
+          cost: 25,
+          detachmentId: "da-big-hunt",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Beast Snagga"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When this unit is selected to make a Fall Back move, this unit is eligible to declare a charge even if it Fell Back this turn.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "it-came-from-da-drops-da-big-hunt-orks",
+          name: "It Came from da Drops",
+          cost: 20,
+          detachmentId: "da-big-hunt",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["beastboss-on-squigosaur", []]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 1 to this model's Toughness characteristic.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "instinctive-hunters-da-big-hunt-orks",
+          name: "Instinctive Hunters",
+          cp: 1,
+          type: null,
+          phases: ["fight"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Beast Snagga"],
+          text: "At the end of your opponent's Fight phase, this unit can be placed into Strategic Reserves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "where-dya-fink-youre-going-da-big-hunt-orks",
+          name: "Where D\u2019ya Fink You\u2019re Going?",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When an enemy unit is selected to make a Fall Back move during your opponent's Movement phase, if the triggering unit is engaged with a friendly BEAST SNAGGA unit:\n  - The triggering unit must take Desperate Escape tests.\n  - Against MONSTER or VEHICLE targets:\n    - While the triggering unit is Battle-shocked, the triggering unit must take 3 Hazard tests for each engaged beast snagga unit, applying -1 to those tests.\n    - While the triggering unit is not Battle-shocked, the triggering unit must take 3 Hazard tests for each engaged beast snagga unit.\nApplies to: BEAST SNAGGA units.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "goaded-into-action-da-big-hunt-orks",
+          name: "Goaded Into Action",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Beast Snagga"],
+          text: "After an enemy unit shoots, until the end of the phase:\n  - This unit can make a Surge move of up to D6\".\n  - While this unit is riled up, you can re-roll any roll.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "dread-mob",
+      name: "Dread Mob",
+      dp: 1,
+      forceDispositions: ["Purge the Foe"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "try-dat-button-orks",
+          name: "Try Dat Button!",
+          phases: ["shooting", "fight"],
+          text: "During your Shooting phase or during the Fight phase, until the end of the phase:\n  - When a friendly ORKS WALKER unit (excluding TITANIC units) is selected to shoot or fight, you can use this ability:\n    Choose one of the following:\n      - Roll one D6: on 1-2, improve the triggering unit's Attacks characteristic by 1; on 3-4, improve the triggering unit's Strength characteristic by 2; on 5-6, improve the triggering unit's Armour Penetration characteristic by 1.\n      - Roll 2 D6 and resolve each one (re-rolling any repeated result): on 1-2, improve the triggering unit's Attacks characteristic by 1; on 3-4, improve the triggering unit's Strength characteristic by 2; on 5-6, improve the triggering unit's Armour Penetration characteristic by 1; after the triggering unit resolves its attacks, the triggering unit must take a Hazard test.",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "cybork-boosta-dread-mob-orks",
+          name: "Cybork Boosta",
+          cost: 10,
+          detachmentId: "dread-mob",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Big Mek"]],
+          datasheetGroups: [["big-mek", []], ["mek", []]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 2\" to this model's Move characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dreadherder-dread-mob-orks",
+          name: "Dreadherder",
+          cost: 30,
+          detachmentId: "dread-mob",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Big Mek"]],
+          datasheetGroups: [["big-mek", []]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this model is within 3\" of a friendly ORKS WALKER unit (excluding BIG MEK units), this model gains the Lone Operative ability.\nUntil the end of the turn, while this model is within 3\" of a friendly ORKS WALKER unit (excluding BIG MEK units), during your Shooting phase, select one friendly ORKS WALKER unit that is within 3\" of this model; you can re-roll Hit rolls of 1 for attacks made by that unit.\nApplies to: BIG MEK units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "stomping-juggernaut-dread-mob-orks",
+          name: "Stomping Juggernaut",
+          cp: 1,
+          type: null,
+          phases: ["movement", "charge"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Orks", "Walker"],
+          text: "When a friendly ORKS WALKER unit is selected to move or after a friendly ORKS WALKER unit selects targets for its charge but before it makes a Charge move, until the end of the phase, that unit gains the MOBILE keyword.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dread-power-dread-mob-orks",
+          name: "Dread Power",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Orks", "Walker"],
+          text: "Until the start of your next turn, this unit is riled up.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "crazed-rampage-dread-mob-orks",
+          name: "Crazed Rampage",
+          cp: 1,
+          type: null,
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Orks", "Walker"],
+          text: "When an enemy unit targets a friendly ORKS WALKER unit (excluding TITANIC units), until the end of the phase:\n  - When a friendly model is destroyed:\n    - Unless this unit has fought this phase, if this unit has the DEFF DREAD keyword, roll one D6+3. On a 4+, leave that model on the battlefield; when its unit is selected to fight, it can fight. Remove it after this unit has fought or at the end of the phase, whichever comes first.\n    - Unless this unit has fought this phase, unless this unit has the DEFF DREAD keyword, roll one D6. On a 4+, leave that model on the battlefield; when its unit is selected to fight, it can fight. Remove it after this unit has fought or at the end of the phase, whichever comes first.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "flyboyz",
+      name: "Flyboyz",
+      dp: 1,
+      forceDispositions: ["Reconnaissance"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "skyborne-loons-orks",
+          name: "Skyborne Loons",
+          phases: [],
+          text: "Friendly AIRCRAFT ORKS units do not count toward the points limit for Strategic Reserves.\nWhile a friendly ORKS unit with the AIRCRAFT or DEFFKOPTAS keyword is riled up, add 1 to that unit's Hit rolls with ranged weapons.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "flyboss-upgrade-flyboyz-orks",
+          name: "Flyboss (Upgrade)",
+          cost: 20,
+          detachmentId: "flyboyz",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Aircraft", "Orks"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit gains the CHARACTER keyword.\nWhen this unit ends an Ingress move, until the start of your next turn:\n  For each friendly ORKS unit with the AIRCRAFT or DEFFKOPTAS keyword within 6\" of this unit: That unit is riled up.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "impulsive-recon-upgrade-flyboyz-orks",
+          name: "Impulsive Recon (Upgrade)",
+          cost: 15,
+          detachmentId: "flyboyz",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Aircraft", "Orks"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: ["movement"],
+          text: "During the first battle round, during your Movement phase, this unit can make an Ingress move.\nApplies to: ORKS AIRCRAFT units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "long-uncontrolled-bursts-flyboyz-orks",
+          name: "LONG, UNCONTROLLED BURSTS",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When a friendly ORKS unit with the AIRCRAFT or DEFFKOPTAS keyword is selected to shoot, during your Shooting phase, while making ranged attacks against FLY targets, until the end of the phase, you can re-roll Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "flyin-headbutt-flyboyz-orks",
+          name: "FLYIN' HEADBUTT",
+          cp: 1,
+          type: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Orks"],
+          text: "Each time a friendly AIRCRAFT ORKS unit is destroyed or before a Deadly Demise roll is made, if this unit has the ORKS keyword, until the end of the phase:\n  - This unit loses the Deadly Demise ability.\n  - Select one enemy unit that is within 12\" of this unit:\n    - Roll 8 D6: for each 4+, that unit suffers 1 mortal wound.\n    - Remove every model in this unit from play.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "whirligig-evasion-flyboyz-orks",
+          name: "WHIRLIGIG EVASION",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Deffkoptas"],
+          text: "Each time an enemy unit ends a move:\n  - While this unit is not riled up, this unit can make a Normal move of up to D6\".\n  - While this unit is riled up, this unit can make a Normal move of up to 6\".",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "green-tide",
+      name: "Green Tide",
+      dp: 1,
+      forceDispositions: ["Take and Hold"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "mob-handed-brutality-orks",
+          name: "Mob-Handed Brutality",
+          phases: [],
+          text: "Melee weapons equipped by friendly BOYZ units gain [SUSTAINED HITS 1].\nIf a friendly INFANTRY ORKS unit charged this turn against a unit that is not a MONSTER or VEHICLE, melee weapons equipped by that unit gain [LETHAL HITS].",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "ferocious-show-off-green-tide-orks",
+          name: "Ferocious Show-off",
+          cost: 15,
+          detachmentId: "green-tide",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Infantry", "Orks"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Choose one of the following:\n  - Improve the Attacks characteristic of melee weapons equipped by this model by 1.\n  - If this unit contains 11 or more models, improve the Attacks characteristic of melee weapons equipped by this model by 2.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "ardboyz-upgrade-green-tide-orks",
+          name: "\u2019Ard Boyz",
+          cost: 25,
+          detachmentId: "green-tide",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["boyz", []]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Set this unit's Save characteristic to 4+.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "ere-we-go-green-tide-orks",
+          name: "\u2019ERE WE GO",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When a friendly BEAST SNAGGA BOYZ or BOYZ unit is selected to move, until the end of the phase, add 2 to that unit's Advance rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "unbridled-carnage-green-tide-orks",
+          name: "UNBRIDLED CARNAGE",
+          cp: 1,
+          type: null,
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Boyz"],
+          text: "When a friendly BOYZ unit is selected to fight, if this unit charged this turn, until the end of the phase, improve the Attacks characteristic of melee weapons equipped by models in that unit by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "mob-mentality-green-tide-orks",
+          name: "MOB MENTALITY",
+          cp: 1,
+          type: null,
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Infantry", "Orks"],
+          text: "At the start of the Battle Shock step, until the end of the phase, select one friendly ORKS unit visible to this model that is within 12\" of this unit. That unit automatically passes Battle-shock tests.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "kult-of-speed",
+      name: "Kult of Speed",
+      dp: 1,
+      forceDispositions: ["Reconnaissance"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "adrenaline-junkies-orks",
+          name: "Adrenaline Junkies",
+          phases: [],
+          text: "Friendly WARBIKERS units gain the BATTLELINE keyword.\nWhen a friendly SPEED FREEKS unit is selected to make an Advance or Fall Back move, until the end of the turn:\n  - Ranged weapons equipped by the triggering unit gain [ASSAULT].\n  - The triggering unit is eligible to declare a charge even if it Advanced this turn or it Fell Back this turn.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "smoky-gubbinz-upgrade-kult-of-speed-orks",
+          name: "Smoky Gubbinz (Upgrade)",
+          cost: 10,
+          detachmentId: "kult-of-speed",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Speed Freeks"]],
+          datasheetGroups: [],
+          excluded: ["Aircraft"],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When this unit selects its targets, unless the target is not fully visible to the attacking model because of this unit, until the attacking unit finishes resolving its attacks, the target has the Benefit of Cover.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "competitive-streak-kult-of-speed-orks",
+          name: "Competitive Streak",
+          cost: 15,
+          detachmentId: "kult-of-speed",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["deffkilla-wartrike", []]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "You can re-roll the Charge roll.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "delicious-eating-squigs-kult-of-speed-orks",
+          name: "DELICIOUS EATING SQUIGS",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Rukkatrukk Squigbuggies"],
+          text: "Select one or more friendly INFANTRY ORKS units that is within 3\" of this unit. Those units regain up to 3 lost wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dakkastorm-kult-of-speed-orks",
+          name: "Dakkastorm",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Speed Freeks"],
+          text: "When a friendly SPEED FREEKS unit is selected to shoot, until the end of the phase, ranged weapons equipped by models in that unit gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "speediest-freeks-kult-of-speed-orks",
+          name: "Speediest Freeks",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Speed Freeks"],
+          text: "When an enemy unit targets a friendly SPEED FREEKS unit, during your opponent's Shooting phase, while making ranged attacks, if the target unit is the same unit as this unit, until the end of the phase, enemy units' Hit rolls always fail on an unmodified 1-3.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "madcap-meks",
+      name: "Madcap Meks",
+      dp: 1,
+      forceDispositions: ["Disruption"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "unpredictable-genius-orks",
+          name: "Unpredictable Genius",
+          phases: ["shooting"],
+          text: "When a friendly BIG MEK, MEK GUNZ, MORKANAUT or WAZBOM BLASTAJET unit selects its targets, during your Shooting phase, while making ranged attacks, when all of the unit's attacks target the same enemy unit, until this unit has resolved its ranged attacks:\n  - Roll one D6:\n    - On 1: The target has a 4+ invulnerable save.\n    - On 2-3: Select one enemy unit other than the target that is within 3\" of the target unit; that unit suffers D3 mortal wounds.\n    - On 4: Add 1 to that unit's Hit rolls.\n    - On 5: The target gains the FLY keyword; the target cannot benefit from Cover.\n    - On 6: Worsen the target's Toughness characteristic by 1.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "mekwaaagh-mastermind-madcap-meks-orks",
+          name: "Mekwaaagh! Mastermind",
+          cost: 30,
+          detachmentId: "madcap-meks",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Big Mek"]],
+          datasheetGroups: [["big-mek", []]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit is riled up.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "temperamental-shokka-upgrade-madcap-meks-orks",
+          name: "Temperamental Shokka (Upgrade)",
+          cost: 20,
+          detachmentId: "madcap-meks",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["big-mek-with-shokk-attack-gun", []]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: ["shooting"],
+          text: "When this unit is selected to shoot, you can use this ability, during your Shooting phase, until the end of the phase:\n  - Roll one D6:\n    - On 1: Ranged Shokk Attack Gun weapons equipped by this model gain [TORRENT]; after this unit resolves its attacks, destroy this model.\n    - On 2-5: Improve the Attacks characteristic of ranged shokk attack gun weapons equipped by this model by 1.\n    - On 6: Ranged Shokk Attack Gun weapons equipped by this model gain [SUSTAINED HITS 2].\nApplies to: BIG MEK WITH SHOKK ATTACK GUN units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "enhanced-runt-maw-upgrade-madcap-meks-orks",
+          name: "Enhanced Runt-maw (Upgrade)",
+          cost: 10,
+          detachmentId: "madcap-meks",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["big-mek-with-shokk-attack-gun", []]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: ["shooting"],
+          text: "After this unit resolves its attacks, until the start of your next turn:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence:\n    - That unit is infested with Snotlings.\n    - While an enemy unit is infested with Snotlings, subtract 1 from that unit's Leadership rolls.\nApplies to: BIG MEK WITH SHOKK ATTACK GUN units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "vindictive-artillerists-madcap-meks-orks",
+          name: "VINDICTIVE ARTILLERISTS",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Mek Gunz"],
+          text: "When a friendly MEK GUNZ unit is selected to shoot, until the end of the phase:\n  Choose one of the following:\n    - Ranged weapons equipped by models in that unit gain [LETHAL HITS].\n    - Ranged weapons equipped by models in that unit gain [SUSTAINED HITS 1].\n    - Ranged weapons equipped by models in that unit gain [HAZARDOUS]; ranged weapons equipped by models in that unit gain [LETHAL HITS]; ranged weapons equipped by models in that unit gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "runt-swarm",
+      name: "Runt Swarm",
+      dp: 1,
+      forceDispositions: ["Priority Assets"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "sneaky-little-gitz-orks",
+          name: "Sneaky Little Gitz",
+          phases: [],
+          text: "Friendly GRETCHIN units gain the BATTLELINE keyword.\nWhen a friendly GRETCHIN unit is selected to make an Advance or Fall Back move, the triggering unit is eligible to start an Action.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "extra-sneaky-upgrade-runt-swarm-orks",
+          name: "Extra Sneaky (Upgrade)",
+          cost: 10,
+          detachmentId: "runt-swarm",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["gretchin", []]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Subtract 3\" from this unit's detection range.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "minefield-detail-upgrade-runt-swarm-orks",
+          name: "Minefield Detail (Upgrade)",
+          cost: 10,
+          detachmentId: "runt-swarm",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["gretchin", []]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this unit is not embarked, this unit gains the Scouts 6\" ability.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "scarper-runt-swarm-orks",
+          name: "SCARPER!",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Gretchin"],
+          text: "Each time an enemy unit ends a move, during your opponent's Movement phase, while the triggering unit is within 8\" of a friendly GRETCHIN unit that is unengaged:\n  - Unless this unit is an attached unit, this unit can make a Normal move of up to D6\".\n  - While this unit is an attached unit, this unit can make a Normal move of up to 6\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "infested-war-zone-runt-swarm-orks",
+          name: "INFESTED WAR ZONE",
+          cp: 2,
+          type: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "After an enemy unit shoots, if one or more friendly units destroyed, while this unit is friendly and this unit is an enemy unit, if this unit has the GRETCHIN keyword:\n  - Add a new unit identical to that unit to your army in Strategic Reserves.\n  - Nothing happens.\n  - Nothing happens.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "grot-shields-runt-swarm-orks",
+          name: "GROT SHIELDS",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Gretchin"],
+          text: "When an enemy unit targets a friendly INFANTRY ORKS unit (excluding GRETCHIN units):\n  - Each time an attack made by that unit scores a hit, while making ranged attacks, if the attack targets the unit that unit targeted, while this unit is on the battlefield, the attack sequence ends; this unit suffers 1 mortal wound.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "shoota-boyz",
+      name: "Shoota Boyz",
+      dp: 1,
+      forceDispositions: ["Purge the Foe"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "dakka-dakka-dakka-orks",
+          name: "Dakka! Dakka! Dakka!",
+          phases: [],
+          text: "Ranged weapons equipped by friendly INFANTRY ORKS units gain [ASSAULT].\nWhile this unit is riled up, add 3\" to the Range characteristic of ranged weapons equipped by models in this unit.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "supa-glowy-fing-shoota-boyz-orks",
+          name: "Supa-glowy Fing",
+          cost: 25,
+          detachmentId: "shoota-boyz",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Infantry", "Orks"]],
+          datasheetGroups: [],
+          excluded: ["Psyker"],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Against ORKS targets that are also INFANTRY (excluding Vehicle units), for the rest of the battle:\n  - Ranged weapons equipped by this model gain [ANTI-INFANTRY 4+] and [DEVASTATING WOUNDS] and [SUPA HAZARDOUS].\n  - After this unit resolves its attacks, this unit must take 2 Hazard tests for each selected supa hazardous weapon.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "targetin-squigs-shoota-boyz-orks",
+          name: "Targetin' Squigs",
+          cost: 20,
+          detachmentId: "shoota-boyz",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Big Mek"], ["Warboss"]],
+          datasheetGroups: [["big-mek", []], ["bigboss", []]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While making ranged attacks, unless making ranged attacks made with [TORRENT] weapons, add 3\" to the Range characteristic of ranged weapons equipped by models in this unit.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "kustom-dakka-shoota-boyz-orks",
+          name: "Kustom Dakka",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Infantry", "Orks"],
+          text: "When a friendly INFANTRY ORKS unit is selected to shoot, during your Shooting phase, while making ranged attacks, while the target does not have the MONSTER or VEHICLE keyword, until the end of the phase, add 1 to that unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "glowin-dakka-shoota-boyz-orks",
+          name: "Glowin\u2019 Dakka",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Infantry", "Orks"],
+          text: "When a friendly INFANTRY ORKS unit is selected to shoot, while making ranged attacks, while the target is within 9\" of the attacking unit, until the end of the phase, improve that unit's Armour Penetration characteristic by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "never-enough-dakka-shoota-boyz-orks",
+          name: "NEVER ENOUGH DAKKA",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Infantry", "Orks"],
+          text: "When a friendly INFANTRY ORKS unit is selected to shoot, until the end of the phase, ranged weapons equipped by models in that unit gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "taktikal-brigade",
+      name: "Taktikal Brigade",
+      dp: 1,
+      forceDispositions: ["Take and Hold"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "suspiciously-well-organised-orks",
+          name: "Suspiciously Well Organised",
+          phases: [],
+          text: "Friendly STORMBOYZ units gain the BATTLELINE keyword.\nWhen a friendly BOYZ, KOMMANDOS or STORMBOYZ unit is selected to make a Fall Back move, the triggering unit is eligible to declare a charge even if it Fell Back this turn.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "kill-kommanda-taktikal-brigade-orks",
+          name: "Kill Kommanda",
+          cost: 20,
+          detachmentId: "taktikal-brigade",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Big Mek", "Infantry"], ["Infantry", "Warboss"]],
+          datasheetGroups: [["big-mek", []]],
+          excluded: [],
+          bodyguards: ["kommandos"],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this model is an attached unit:\n  - This unit gains the Infiltrators ability.\n  - This unit gains the Stealth ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "throat-slittas-upgrade-taktikal-brigade-orks",
+          name: "Throat-Slittas Upgrade",
+          cost: 15,
+          detachmentId: "taktikal-brigade",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["kommandos", []], ["stormboyz", []]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Against a unit that is not a MONSTER or VEHICLE, melee weapons equipped by models in this unit gain [LETHAL HITS].",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "while-their-backs-are-turned-taktikal-brigade-orks",
+          name: "WHILE THEIR BACKS ARE TURNED",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "At the end of your opponent's Movement phase, this unit can make a Normal move of up to 6\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "mind-mostly-on-the-mission-taktikal-brigade-orks",
+          name: "MIND MOSTLY ON THE MISSION",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When a friendly BOYZ, KOMMANDOS or STORMBOYZ unit is selected to make an Advance or Fall Back move, until the end of the phase, that unit is eligible to start an Action even if it Advanced this turn or it Fell Back this turn.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dubious-restraint-taktikal-brigade-orks",
+          name: "DUBIOUS RESTRAINT",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "At the start of your Movement phase or at the end of your Movement phase:\n  - Select one objective marker your unit controls: that objective marker remains under your control until your opponent's Level of Control over it is greater than yours at the end of a phase.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "war-horde",
+      name: "War Horde",
+      dp: 3,
+      forceDispositions: ["Take and Hold", "Purge the Foe"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "get-stuck-in-orks",
+          name: "Get Stuck In",
+          phases: [],
+          text: "Melee weapons equipped by friendly ORKS units gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "headwoppas-killchoppa-war-horde-orks",
+          name: "Headwoppa's Killchoppa",
+          cost: 15,
+          detachmentId: "war-horde",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Orks"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "If this unit charged this turn, improve the Armour Penetration characteristic of melee weapons equipped by this model by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "da-boss-is-watchin-war-horde-orks",
+          name: "Da Boss is Watchin'",
+          cost: 25,
+          detachmentId: "war-horde",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Orks"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: ["movement"],
+          text: "You can use this ability: Once per battle per army, during your Movement phase, until the start of your next turn, this unit is riled up.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "kunnin-but-brutal-war-horde-orks",
+          name: "Kunnin\u2019 But Brutal",
+          cost: 20,
+          detachmentId: "war-horde",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Orks"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When this unit is selected to make a Fall Back move:\n  - This unit is eligible to shoot in a turn in which it Fell Back.\n  - This unit is eligible to declare a charge in a turn in which it Fell Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "follow-me-ladz-war-horde-orks",
+          name: "Follow Me Ladz",
+          cost: 20,
+          detachmentId: "war-horde",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Orks"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 2\" to this unit's Move characteristic.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "breakin-heads-war-horde-orks",
+          name: "BREAKIN' HEADS",
+          cp: 1,
+          type: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Infantry", "Orks"],
+          text: "When this unit becomes Battle-shocked, if this unit has the INFANTRY and ORKS keywords, you can use this ability, while this unit is an attached unit, until the end of the phase:\n  - This unit is eligible to be targeted with Stratagems even if it is Battle-shocked.\n  - Roll D3; then this unit suffers a number of mortal wounds equal to the result of that roll.\n  - This unit is no longer Battle-shocked.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "hit-em-harder-war-horde-orks",
+          name: "HIT \u2019EM HARDER",
+          cp: 1,
+          type: null,
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Orks"],
+          text: "When a friendly ORKS unit is selected to fight, until the end of the phase, melee weapons equipped by models in that unit gain [LETHAL HITS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "fungus-fuel-injection-war-horde-orks",
+          name: "FUNGUS-FUEL INJECTION",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Orks"],
+          text: "When a friendly ORKS unit with the MOUNTED or VEHICLE keyword is selected to move, until the end of the phase, add 2\" to that unit's Move characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "close-range-dakka-war-horde-orks",
+          name: "CLOSE-RANGE DAKKA",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When this unit is selected to shoot during the Shooting phase, if this unit has the ORKS keyword, until the end of the phase, ranged weapons equipped by models in this unit gain [RAPID FIRE 1] (a weapon that already has that ability adds the ratings together).",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "orks-is-never-beaten-war-horde-orks",
+          name: "Orks Is Never Beaten",
+          cp: 1,
+          type: null,
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Orks"],
+          text: "When an enemy unit targets a friendly ORKS unit (excluding TITANIC units), until the end of the phase:\n  - When a friendly model is destroyed:\n    - During the Fight phase, unless this unit has fought this phase, while this unit is riled up, roll one D6+1. On a 4+, leave that model on the battlefield; when its unit is selected to fight, it can fight. Remove it after this unit has fought or at the end of the phase, whichever comes first.\n    - During the Fight phase, unless this unit has fought this phase, while this unit is not riled up, roll one D6. On a 4+, leave that model on the battlefield; when its unit is selected to fight, it can fight. Remove it after this unit has fought or at the end of the phase, whichever comes first.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "mow-em-down-war-horde-orks",
+          name: "MOW \u2019EM DOWN",
+          cp: 1,
+          type: null,
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Orks", "Vehicle"],
+          text: "When a friendly ORKS VEHICLE unit (excluding WALKER units) is selected to fight, if the triggering unit charged this turn, until the end of the phase:\n  Choose one of the following:\n    - Melee weapons equipped by models in that unit gain [CLEAVE 1].\n    - Melee weapons equipped by models in that unit gain [CLEAVE 1] (a weapon that already has that ability adds the ratings together).",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "wreckas",
+      name: "Wreckas",
+      dp: 1,
+      forceDispositions: ["Priority Assets"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "wreckin-and-lootin-orks",
+          name: "Wreckin\u2019 and Lootin\u2019",
+          phases: ["shooting"],
+          text: "When a friendly BREAKA BOYZ, FLASH GITZ or TANKBUSTAS unit is selected to shoot, during your Shooting phase, while the triggering unit is within range of an objective marker or while the target is within range of an objective marker, until the end of the phase, you can re-roll Hit rolls of 1.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "kaptins-hat-wreckas-orks",
+          name: "Kaptin's Hat",
+          cost: 25,
+          detachmentId: "wreckas",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Infantry", "Warboss"], ["Big Mek", "Infantry"]],
+          datasheetGroups: [["big-mek", []]],
+          excluded: [],
+          bodyguards: ["flash-gitz"],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "After deployment, you can use this ability:\n  - Select up to 3 friendly INFANTRY ORKS units:\n    - For each selected unit:\n      Choose one of the following:\n        - That unit can be set up on the battlefield.\n        - That unit can be placed into Strategic Reserves, ignoring any limits on units in Strategic Reserves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "supa-snazz-dakka-upgrade-wreckas-orks",
+          name: "Supa-Snazz Dakka Upgrade",
+          cost: 25,
+          detachmentId: "wreckas",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["flash-gitz", []]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Ranged Snazzgun weapons equipped by models in this unit gain [RAPID FIRE 1].",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "drive-by-bustin-wreckas-orks",
+          name: "DRIVE-BY BUSTIN\u2019",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Orks", "Transport"],
+          text: "When a friendly ORKS TRANSPORT unit is selected to shoot, while making ranged attacks, while making attacks made with the weapons selected for Firing Deck, until the end of the phase, add 1 to that unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "grab-it-wreckas-orks",
+          name: "GRAB IT",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "After a friendly BREAKA BOYZ, FLASH GITZ or TANKBUSTAS unit that is unengaged shoots, until the end of the turn:\n  - That unit can make a Normal move of up to 6\"; it must end that move where this unit is within range of an objective marker.\n  - That unit cannot declare a charge.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "gun-crazy-show-offs-wreckas-orks",
+          name: "GUN-CRAZY SHOW-OFFS",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "After an enemy unit shoots, until the end of the phase:\n  - While making normal shooting attacks, this unit is eligible to shoot.\n  - While making normal shooting attacks, this unit must target the triggering unit with ranged attacks.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "wurrband",
+      name: "Wurrband",
+      dp: 1,
+      forceDispositions: ["Disruption"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "powers-of-da-waaagh-orks",
+          name: "Powers Of Da Waaagh!",
+          phases: ["movement", "fight"],
+          text: "Improve the Strength characteristic of weapons with [PSYCHIC] equipped by friendly ORKS PSYKER models by 1.\nImprove the Strength characteristic of weapons with [PSYCHIC] equipped by friendly ORKS PSYKER models by 1 for every 5 models in or embarked within this model.\nFriendly ORKS PSYKER models gain the Roar of Mork ability:\n  - You can:\n    - By paying this cost (spend 1 Psychic Level), during your Movement phase, while this unit is not Battle-shocked, roll D6; then roll one D6: on 1, this unit is Battle-shocked; on 2-6, nothing happens; select one enemy unit (excluding MONSTER or VEHICLE units) that is within 12\" of this unit; that unit must take a Battle-shock test, applying -1 to that test for every 10 models in this unit.\nFriendly ORKS PSYKER models gain the Visions of Violence ability:\n  - At the start of the Fight phase, you can use this ability, until the end of the phase, by paying this cost (spend 1 Psychic Level), while this unit is not Battle-shocked, roll D6; then roll one D6: on 1, this unit is Battle-shocked; on 2-6, nothing happens; this unit gains the Fights First ability.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "da-krunch-wurrband-orks",
+          name: "Da Krunch",
+          cost: 10,
+          detachmentId: "wurrband",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Orks", "Psyker"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This model gains 1 Da Krunch Wurrband weapon.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "eadbanger-wurrband-orks",
+          name: "'Eadbanger",
+          cost: 15,
+          detachmentId: "wurrband",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Orks", "Psyker"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This model gains 1 'Eadbanger weapon.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "warphead-wurrband-orks",
+          name: "Warphead",
+          cost: 25,
+          detachmentId: "wurrband",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Orks", "Psyker"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Set this model's Psyker Level characteristic to 2.\nThis model gains the Deadly Demise D6 ability.\nYou can re-roll the Psychic roll.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: []
+    }
+  ]
+});

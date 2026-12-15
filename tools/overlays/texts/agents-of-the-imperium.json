@@ -1,0 +1,47 @@
+{
+  "hinweis": "Eigene englische Regeltexte für Regeln ohne Text im Datensatz. 'text' ausfüllen und im Ordner tools/ 'npm run build-data' ausführen. Ausgefüllte Einträge haben Vorrang vor generierten Beschreibungen; ein Eintrag mit 'text' kann auch eine ungenaue generierte Beschreibung ersetzen, dazu den Eintrag mit dem Schlüssel (z. B. \"stratagem:<id>\") von Hand hinzufügen. Leere Einträge werden bei jedem Lauf neu erzeugt.",
+  "entries": {
+    "enhancement:digital-weapons-imperialis-fleet-agents-of-the-imperium": {
+      "name": "Digital Weapons",
+      "where": [
+        "Detachment Imperialis Fleet"
+      ],
+      "text": ""
+    },
+    "enhancement:gift-of-the-prescient-ordo-malleus-daemon-hunters-agents-of-the-imperium": {
+      "name": "Gift of the Prescient",
+      "where": [
+        "Detachment Ordo Malleus, Daemon Hunters"
+      ],
+      "text": ""
+    },
+    "enhancement:no-escape-aura-ordo-hereticus-purgation-force-agents-of-the-imperium": {
+      "name": "No Escape (Aura)",
+      "where": [
+        "Detachment Ordo Hereticus, Purgation Force"
+      ],
+      "text": ""
+    },
+    "stratagem:kraken-rounds-ordo-xenos-alien-hunters-agents-of-the-imperium": {
+      "name": "KRAKEN ROUNDS",
+      "where": [
+        "Detachment Ordo Xenos, Alien Hunters"
+      ],
+      "text": ""
+    },
+    "stratagem:ritual-of-warding-ordo-malleus-daemon-hunters-agents-of-the-imperium": {
+      "name": "RITUAL OF WARDING",
+      "where": [
+        "Detachment Ordo Malleus, Daemon Hunters"
+      ],
+      "text": ""
+    },
+    "stratagem:selfless-bodyguard-imperialis-fleet-agents-of-the-imperium": {
+      "name": "SELFLESS BODYGUARD",
+      "where": [
+        "Detachment Imperialis Fleet"
+      ],
+      "text": ""
+    }
+  }
+}

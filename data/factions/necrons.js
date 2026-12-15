@@ -1,1 +1,11671 @@
-FACTION_LIBRARY.register({"id":"necrons","name":"Necrons","parentId":null,"keywords":["Necrons"],"alliance":"Xenos","armyRules":[{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","text":"","sections":[],"phases":[]}],"keywordLimits":[],"choiceGroups":[],"units":[{"id":"annihilation-barge","name":"Annihilation Barge","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Fly","Annihilation Barge","Frame"],"factionKeywords":["Necrons"],"owned":["Vehicle","Fly","Annihilation Barge","Frame","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,100,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["malevolent-arcing-necrons","deadly-demise","reanimation-protocols-necrons"],"profiles":[{"name":"Annihilation Barge","stats":{"M":"10\"","T":"8","SV":"3+","W":"9","LD":"7+","OC":"3","INV":"4+"},"notes":""}],"base":"Flying base (large)","weapons":[{"id":"armoured-bulk","name":"Armoured bulk","type":"melee","profiles":[{"name":"Armoured bulk","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"gauss-cannon","name":"Gauss cannon","type":"ranged","profiles":[{"name":"Gauss cannon","range":"24\"","a":"3","skill":"3+","s":"5","ap":"-2","d":"2","abilities":["Lethal Hits"]}]},{"id":"tesla-cannon","name":"Tesla cannon","type":"ranged","profiles":[{"name":"Tesla cannon","range":"24\"","a":"4","skill":"3+","s":"6","ap":"0","d":"1","abilities":["Sustained Hits 2"]}]},{"id":"twin-tesla-destructor","name":"Twin tesla destructor","type":"ranged","profiles":[{"name":"Twin tesla destructor","range":"36\"","a":"6","skill":"3+","s":"8","ap":"0","d":"2","abilities":["Sustained Hits 2","Twin-linked"]}]}],"abilities":[{"id":"malevolent-arcing-necrons","name":"Malevolent Arcing","label":"Malevolent Arcing","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 1","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Annihilation Barge","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-bulk":"Armoured bulk","gauss-cannon":"Gauss cannon","tesla-cannon":"Tesla cannon","twin-tesla-destructor":"Twin tesla destructor"},"loadout":{"rows":[{"name":"Annihilation Barge","label":"Annihilation Barge","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-bulk",1],["twin-tesla-destructor",1]]]},{"picks":1,"repeats":false,"choices":[[["gauss-cannon",1]],[["tesla-cannon",1]]]}],"alternate":[],"template":[["armoured-bulk",1],["gauss-cannon",1],["twin-tesla-destructor",1]],"bare":0,"caps":[["armoured-bulk",1],["gauss-cannon",1],["tesla-cannon",1],["twin-tesla-destructor",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"ctan-shard-of-the-deceiver","name":"C\u2019tan Shard of the Deceiver","role":"epic-hero","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Character","Epic Hero","Fly","C\u2019tan Shard of the Deceiver"],"factionKeywords":["Necrons"],"owned":["Monster","Character","Epic Hero","Fly","C\u2019tan Shard of the Deceiver","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,330,null,null]],"detachmentPoints":[["pantheon-of-woe",1,null,375,null,null]],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","deep-strike","enslaved-star-god-necrons","feel-no-pain","grand-illusion-necrons","necrodermis-necrons","reanimation-protocols-necrons","stealth"],"profiles":[{"name":"C\u2019tan Shard of the Deceiver","stats":{"M":"8\"","T":"11","SV":"3+","W":"16","LD":"6+","OC":"4","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"cosmic-insanity","name":"Cosmic insanity","type":"ranged","profiles":[{"name":"Cosmic insanity","range":"18\"","a":"6","skill":"2+","s":"6","ap":"-2","d":"2","abilities":["Anti-Character 4+","Devastating Wounds","Precision"]}]},{"id":"golden-fists","name":"Golden fists","type":"melee","profiles":[{"name":"Golden fists","range":"Melee","a":"8","skill":"2+","s":"10","ap":"-3","d":"3","abilities":[]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"enslaved-star-god-necrons","name":"Enslaved Star God","label":"Enslaved Star God","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 5+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"grand-illusion-necrons","name":"Grand Illusion","label":"Grand Illusion","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"necrodermis-necrons","name":"Necrodermis","label":"Necrodermis","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""}],"transport":null,"rows":[{"name":"C\u2019tan Shard of the Deceiver","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":true,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"cosmic-insanity":"Cosmic insanity","golden-fists":"Golden fists"},"loadout":{"rows":[{"name":"C\u2019tan Shard of the Deceiver","label":"C\u2019tan Shard of the Deceiver","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["cosmic-insanity",1],["golden-fists",1]]]}],"alternate":[],"template":[["cosmic-insanity",1],["golden-fists",1]],"bare":0,"caps":[["cosmic-insanity",1],["golden-fists",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"ctan-shard-of-the-nightbringer","name":"C\u2019tan Shard of the Nightbringer","role":"epic-hero","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Character","Epic Hero","Fly","C\u2019tan Shard of the Nightbringer"],"factionKeywords":["Necrons"],"owned":["Monster","Character","Epic Hero","Fly","C\u2019tan Shard of the Nightbringer","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,360,null,null]],"detachmentPoints":[["pantheon-of-woe",1,null,405,null,null]],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","deep-strike","drain-life-necrons","enslaved-star-god-necrons","feel-no-pain","necrodermis-necrons","reanimation-protocols-necrons"],"profiles":[{"name":"C\u2019tan Shard of the Nightbringer","stats":{"M":"10\"","T":"11","SV":"3+","W":"16","LD":"6+","OC":"4","INV":"4+"},"notes":""}],"base":"90mm","weapons":[{"id":"gaze-of-death","name":"Gaze of death","type":"ranged","profiles":[{"name":"Gaze of death","range":"18\"","a":"D3","skill":"2+","s":"12","ap":"-3","d":"D6+3","abilities":[]}]},{"id":"scythe-of-the-nightbringer","name":"Scythe of the Nightbringer","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"14","skill":"2+","s":"8","ap":"-2","d":"2","abilities":[]},{"name":"Strike","range":"Melee","a":"6","skill":"2+","s":"14","ap":"-4","d":"D6+2","abilities":["Devastating Wounds"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"drain-life-necrons","name":"Drain Life","label":"Drain Life","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"enslaved-star-god-necrons","name":"Enslaved Star God","label":"Enslaved Star God","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 5+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"necrodermis-necrons","name":"Necrodermis","label":"Necrodermis","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"C\u2019tan Shard of the Nightbringer","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":true,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"gaze-of-death":"Gaze of death","scythe-of-the-nightbringer":"Scythe of the Nightbringer"},"loadout":{"rows":[{"name":"C\u2019tan Shard of the Nightbringer","label":"C\u2019tan Shard of the Nightbringer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["gaze-of-death",1],["scythe-of-the-nightbringer",1]]]}],"alternate":[],"template":[["gaze-of-death",1],["scythe-of-the-nightbringer",1]],"bare":0,"caps":[["gaze-of-death",1],["scythe-of-the-nightbringer",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"ctan-shard-of-the-void-dragon","name":"C\u2019tan Shard of the Void Dragon","role":"epic-hero","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Character","Epic Hero","Fly","C\u2019tan Shard of the Void Dragon"],"factionKeywords":["Necrons"],"owned":["Monster","Character","Epic Hero","Fly","C\u2019tan Shard of the Void Dragon","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,345,null,null]],"detachmentPoints":[["pantheon-of-woe",1,null,380,null,null]],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","deep-strike","enslaved-star-god-necrons","feel-no-pain","matter-absorption-necrons","necrodermis-necrons","reanimation-protocols-necrons"],"profiles":[{"name":"C\u2019tan Shard of the Void Dragon","stats":{"M":"10\"","T":"11","SV":"3+","W":"16","LD":"6+","OC":"4","INV":"4+"},"notes":""}],"base":"80mm","weapons":[{"id":"canoptek-tail-blades","name":"Canoptek tail blades","type":"melee","profiles":[{"name":"Canoptek tail blades","range":"Melee","a":"6","skill":"2+","s":"6","ap":"-1","d":"1","abilities":["Extra Attacks"]}]},{"id":"spear-of-the-void-dragon","name":"Spear of the Void Dragon","type":"ranged","profiles":[{"name":"Ranged","range":"12\"","a":"D3","skill":"2+","s":"8","ap":"-3","d":"D6+2","abilities":["Anti-Vehicle 2+"]},{"name":"Sweep","range":"Melee","a":"10","skill":"2+","s":"8","ap":"-1","d":"2","abilities":[]},{"name":"Strike","range":"Melee","a":"5","skill":"2+","s":"12","ap":"-4","d":"D6+2","abilities":["Anti-Vehicle 2+"]}]},{"id":"voltaic-storm","name":"Voltaic storm","type":"ranged","profiles":[{"name":"Voltaic storm","range":"18\"","a":"D6+3","skill":"2+","s":"7","ap":"-1","d":"2","abilities":["Blast","Sustained Hits 2"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"enslaved-star-god-necrons","name":"Enslaved Star God","label":"Enslaved Star God","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 5+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"matter-absorption-necrons","name":"Matter Absorption","label":"Matter Absorption","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"necrodermis-necrons","name":"Necrodermis","label":"Necrodermis","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"C\u2019tan Shard of the Void Dragon","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":true,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"canoptek-tail-blades":"Canoptek tail blades","spear-of-the-void-dragon":"Spear of the Void Dragon","voltaic-storm":"Voltaic storm"},"loadout":{"rows":[{"name":"C\u2019tan Shard of the Void Dragon","label":"C\u2019tan Shard of the Void Dragon","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["canoptek-tail-blades",1],["spear-of-the-void-dragon",1],["voltaic-storm",1]]]}],"alternate":[],"template":[["canoptek-tail-blades",1],["spear-of-the-void-dragon",1],["voltaic-storm",1]],"bare":0,"caps":[["canoptek-tail-blades",1],["spear-of-the-void-dragon",1],["voltaic-storm",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"canoptek-doomstalker","name":"Canoptek Doomstalker","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Canoptek","Doomstalker","Canoptek Doomstalker"],"factionKeywords":["Necrons"],"owned":["Vehicle","Walker","Canoptek","Doomstalker","Canoptek Doomstalker","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,130,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["sentinel-construct-necrons","deadly-demise","damaged","reanimation-protocols-necrons"],"profiles":[{"name":"Canoptek Doomstalker","stats":{"M":"8\"","T":"8","SV":"3+","W":"12","LD":"8+","OC":"4","INV":"4+"},"notes":""}],"base":"90mm","weapons":[{"id":"doomsday-blaster","name":"Doomsday blaster","type":"ranged","profiles":[{"name":"Doomsday blaster","range":"48\"","a":"D6+1","skill":"4+","s":"14","ap":"-3","d":"3","abilities":["Blast","Heavy"]}]},{"id":"doomstalker-limbs","name":"Doomstalker limbs","type":"melee","profiles":[{"name":"Doomstalker limbs","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"twin-gauss-flayer","name":"Twin gauss flayer","type":"ranged","profiles":[{"name":"Twin gauss flayer","range":"24\"","a":"1","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Lethal Hits","Rapid Fire 1","Twin-linked"]}]}],"abilities":[{"id":"sentinel-construct-necrons","name":"Sentinel Construct","label":"Sentinel Construct","kind":"unit","wargear":null,"phases":["command","shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Canoptek Doomstalker","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"doomsday-blaster":"Doomsday blaster","doomstalker-limbs":"Doomstalker limbs","twin-gauss-flayer":"Twin gauss flayer"},"loadout":{"rows":[{"name":"Canoptek Doomstalker","label":"Canoptek Doomstalker","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["doomsday-blaster",1],["doomstalker-limbs",1],["twin-gauss-flayer",1]]]}],"alternate":[],"template":[["doomsday-blaster",1],["doomstalker-limbs",1],["twin-gauss-flayer",1]],"bare":0,"caps":[["doomsday-blaster",1],["doomstalker-limbs",1],["twin-gauss-flayer",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"canoptek-macrocytes","name":"Canoptek Macrocytes","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Beasts","Fly","Canoptek","Macrocytes","Canoptek Macrocytes"],"factionKeywords":["Necrons"],"owned":["Beasts","Fly","Canoptek","Macrocytes","Canoptek Macrocytes","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,70,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["accelerator-mandible-necrons","harassment-swarm-necrons","nanoscarab-projector-necrons","scouts","reanimation-protocols-necrons"],"profiles":[{"name":"Canoptek Macrocytes","stats":{"M":"8\"","T":"3","SV":"4+","W":"1","LD":"8+","OC":"1","INV":"-"},"notes":""}],"base":"28.5mm","weapons":[{"id":"atomiser-beam","name":"Atomiser beam","type":"ranged","profiles":[{"name":"Atomiser beam","range":"12\"","a":"1","skill":"4+","s":"6","ap":"-1","d":"1","abilities":[]}]},{"id":"claws","name":"Claws","type":"melee","profiles":[{"name":"Claws","range":"Melee","a":"2","skill":"4+","s":"4","ap":"-1","d":"1","abilities":[]}]},{"id":"gauss-scalpel","name":"Gauss scalpel","type":"ranged","profiles":[{"name":"Gauss scalpel","range":"18\"","a":"1","skill":"4+","s":"4","ap":"-1","d":"1","abilities":["Lethal Hits"]}]},{"id":"tesla-caster","name":"Tesla caster","type":"ranged","profiles":[{"name":"Tesla caster","range":"18\"","a":"1","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Assault","Sustained Hits 1"]}]}],"abilities":[{"id":"accelerator-mandible-necrons","name":"Accelerator Mandible","label":"Accelerator Mandible","kind":"unit","wargear":"accelerator-mandible","phases":["fight"],"text":""},{"id":"harassment-swarm-necrons","name":"Harassment Swarm (Aura)","label":"Harassment Swarm (Aura)","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"nanoscarab-projector-necrons","name":"Nanoscarab Projector","label":"Nanoscarab Projector","kind":"unit","wargear":"nanoscarab-projector","phases":["command"],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 8\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Canoptek Macrocytes","min":5,"max":5,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"atomiser-beam":"Atomiser beam","claws":"Claws","gauss-scalpel":"Gauss scalpel","tesla-caster":"Tesla caster","accelerator-mandible":"Accelerator mandible","nanoscarab-projector":"Nanoscarab Projector"},"loadout":{"rows":[{"name":"Canoptek Macrocytes","label":"Canoptek Macrocytes","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["accelerator-mandible",1]],[["atomiser-beam",1],["nanoscarab-projector",1]],[["gauss-scalpel",1]],[["tesla-caster",1]]]},{"picks":1,"repeats":false,"choices":[[["claws",1]]]}],"alternate":[],"template":[["claws",1],["gauss-scalpel",1]],"bare":0,"caps":[["accelerator-mandible",1],["atomiser-beam",1],["nanoscarab-projector",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[{"row":"Canoptek Macrocytes","choices":[{"items":[["accelerator-mandible",1]],"substitute":true},{"items":[["atomiser-beam",1],["nanoscarab-projector",1]],"substitute":true},{"items":[["gauss-scalpel",1]],"substitute":false},{"items":[["tesla-caster",1]],"substitute":false}]}]},"sizes":[{"models":5,"splits":[{"rows":[5],"loadout":{"rows":[[{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]},{"mode":"regular","picks":[[2],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"canoptek-reanimator","name":"Canoptek Reanimator","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Canoptek","Reanimator","Canoptek Reanimator"],"factionKeywords":["Necrons"],"owned":["Vehicle","Walker","Canoptek","Reanimator","Canoptek Reanimator","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,75,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["feel-no-pain","nanoscarab-reanimation-beam-necrons","reanimation-protocols-necrons"],"profiles":[{"name":"Canoptek Reanimator","stats":{"M":"8\"","T":"6","SV":"3+","W":"6","LD":"8+","OC":"3","INV":"-"},"notes":""}],"base":"60mm","weapons":[{"id":"atomiser-beam-canoptek-reanimator","name":"Atomiser beam","type":"ranged","profiles":[{"name":"Atomiser beam","range":"12\"","a":"3","skill":"4+","s":"6","ap":"-2","d":"1","abilities":[]}]},{"id":"reanimators-claws","name":"Reanimator\u2019s claws","type":"melee","profiles":[{"name":"Reanimator\u2019s claws","range":"Melee","a":"4","skill":"4+","s":"5","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 4+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"nanoscarab-reanimation-beam-necrons","name":"Nanoscarab Reanimation Beam (Aura)","label":"Nanoscarab Reanimation Beam (Aura)","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Canoptek Reanimator","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"atomiser-beam-canoptek-reanimator":"Atomiser beam","reanimators-claws":"Reanimator\u2019s claws"},"loadout":{"rows":[{"name":"Canoptek Reanimator","label":"Canoptek Reanimator","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["atomiser-beam-canoptek-reanimator",2],["reanimators-claws",1]]]}],"alternate":[],"template":[["atomiser-beam-canoptek-reanimator",2],["reanimators-claws",1]],"bare":0,"caps":[["reanimators-claws",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"canoptek-scarab-swarms","name":"Canoptek Scarab Swarms","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Swarm","Fly","Canoptek","Scarab Swarms","Canoptek Scarab Swarms"],"factionKeywords":["Necrons"],"owned":["Swarm","Fly","Canoptek","Scarab Swarms","Canoptek Scarab Swarms","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,40,null,null],[4,6,80,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["chittering-swarm-necrons","self-destruction-necrons","reanimation-protocols-necrons"],"profiles":[{"name":"Canoptek Scarab Swarms","stats":{"M":"10\"","T":"2","SV":"6+","W":"4","LD":"8+","OC":"0","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"feeder-mandibles","name":"Feeder mandibles","type":"melee","profiles":[{"name":"Feeder mandibles","range":"Melee","a":"6","skill":"5+","s":"2","ap":"0","d":"1","abilities":["Lethal Hits"]}]}],"abilities":[{"id":"chittering-swarm-necrons","name":"Chittering Swarm","label":"Chittering Swarm","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"self-destruction-necrons","name":"Self-destruction","label":"Self-destruction","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Canoptek Scarab Swarm","min":3,"max":6,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"feeder-mandibles":"Feeder mandibles"},"loadout":{"rows":[{"name":"Canoptek Scarab Swarm","label":"Canoptek Scarab Swarm","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["feeder-mandibles",1]]]}],"alternate":[],"template":[["feeder-mandibles",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":5,"splits":[{"rows":[5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"canoptek-spyders","name":"Canoptek Spyders","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Fly","Canoptek","Spyders","Canoptek Spyders"],"factionKeywords":["Necrons"],"owned":["Vehicle","Fly","Canoptek","Spyders","Canoptek Spyders","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,65,null,null],[2,null,110,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["canoptek-swarm-necrons","fabricator-claw-array-necrons","gloom-prism-necrons","deadly-demise","reanimation-protocols-necrons"],"profiles":[{"name":"Canoptek Spyders","stats":{"M":"5\"","T":"7","SV":"3+","W":"6","LD":"8+","OC":"2","INV":"-"},"notes":""}],"base":"60mm","weapons":[{"id":"automaton-claws","name":"Automaton claws","type":"melee","profiles":[{"name":"Automaton claws","range":"Melee","a":"5","skill":"4+","s":"8","ap":"-2","d":"2","abilities":[]}]},{"id":"particle-beamer-canoptek-spyders","name":"Particle beamer","type":"ranged","profiles":[{"name":"Particle beamer","range":"18\"","a":"D6","skill":"3+","s":"6","ap":"0","d":"1","abilities":["Blast","Devastating Wounds"]}]}],"abilities":[{"id":"canoptek-swarm-necrons","name":"Canoptek Swarm","label":"Canoptek Swarm","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"fabricator-claw-array-necrons","name":"Fabricator Claw Array (Aura)","label":"Fabricator Claw Array (Aura)","kind":"unit","wargear":"fabricator-claw-array-aura","phases":[],"text":""},{"id":"gloom-prism-necrons","name":"Gloom Prism (Aura)","label":"Gloom Prism (Aura)","kind":"unit","wargear":"gloom-prism-aura","phases":[],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 1","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Canoptek Spyder","min":1,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"automaton-claws":"Automaton claws","particle-beamer-canoptek-spyders":"Particle beamer","fabricator-claw-array-aura":"Fabricator Claw Array (Aura)","gloom-prism-aura":"Gloom Prism (Aura)"},"loadout":{"rows":[{"name":"Canoptek Spyder","label":"Canoptek Spyder","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["fabricator-claw-array-aura",1]]]},{"picks":1,"repeats":false,"choices":[[],[["gloom-prism-aura",1]]]},{"picks":1,"repeats":false,"choices":[[],[["particle-beamer-canoptek-spyders",2]]]},{"picks":1,"repeats":false,"choices":[[["automaton-claws",1]]]}],"alternate":[],"template":[["automaton-claws",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0],[0]]}]],"unit":[]}}]},{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"canoptek-tomb-crawlers","name":"Canoptek Tomb Crawlers","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Beasts","Canoptek","Tomb Crawlers","Canoptek Tomb Crawlers"],"factionKeywords":["Necrons"],"owned":["Beasts","Canoptek","Tomb Crawlers","Canoptek Tomb Crawlers","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[2,null,60,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["canoptek-retinue-necrons","weapon-sentinels-necrons","reanimation-protocols-necrons"],"profiles":[{"name":"Canoptek Tomb Crawlers","stats":{"M":"5\"","T":"4","SV":"3+","W":"3","LD":"8+","OC":"1","INV":"-"},"notes":""}],"base":"50mm","weapons":[{"id":"claws-canoptek-tomb-crawlers","name":"Claws","type":"melee","profiles":[{"name":"Claws","range":"Melee","a":"4","skill":"4+","s":"6","ap":"-1","d":"1","abilities":[]}]},{"id":"transdimensional-isolator","name":"Transdimensional isolator","type":"ranged","profiles":[{"name":"Transdimensional isolator","range":"12\"","a":"2","skill":"4+","s":"4","ap":"-2","d":"2","abilities":[]}]},{"id":"twin-gauss-reaper","name":"Twin gauss reaper","type":"ranged","profiles":[{"name":"Twin gauss reaper","range":"12\"","a":"2","skill":"4+","s":"4","ap":"-1","d":"1","abilities":["Lethal Hits","Twin-linked"]}]}],"abilities":[{"id":"canoptek-retinue-necrons","name":"Canoptek Retinue","label":"Canoptek Retinue","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"weapon-sentinels-necrons","name":"Weapon Sentinels","label":"Weapon Sentinels","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Canoptek Tomb Crawlers","min":2,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"claws-canoptek-tomb-crawlers":"Claws","transdimensional-isolator":"Transdimensional isolator","twin-gauss-reaper":"Twin gauss reaper"},"loadout":{"rows":[{"name":"Canoptek Tomb Crawlers","label":"Canoptek Tomb Crawlers","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["claws-canoptek-tomb-crawlers",1]]]},{"picks":1,"repeats":false,"choices":[[["transdimensional-isolator",1]],[["twin-gauss-reaper",1]]]}],"alternate":[],"template":[["claws-canoptek-tomb-crawlers",1],["twin-gauss-reaper",1]],"bare":0,"caps":[["transdimensional-isolator",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"canoptek-wraiths","name":"Canoptek Wraiths","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Beasts","Fly","Canoptek","Wraiths","Canoptek Wraiths"],"factionKeywords":["Necrons"],"owned":["Beasts","Fly","Canoptek","Wraiths","Canoptek Wraiths","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,95,1,1],[4,6,220,1,1],[3,null,115,2,null],[4,6,240,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["wraith-form-necrons","reanimation-protocols-necrons"],"profiles":[{"name":"Canoptek Wraiths","stats":{"M":"10\"","T":"6","SV":"3+","W":"4","LD":"8+","OC":"2","INV":"4+"},"notes":""}],"base":"50mm","weapons":[{"id":"particle-caster-canoptek-wraiths","name":"Particle caster","type":"ranged","profiles":[{"name":"Particle caster","range":"12\"","a":"3","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Devastating Wounds","Pistol"]}]},{"id":"transdimensional-beamer","name":"Transdimensional beamer","type":"ranged","profiles":[{"name":"Transdimensional beamer","range":"12\"","a":"1","skill":"4+","s":"4","ap":"-2","d":"3","abilities":[]}]},{"id":"vicious-claws","name":"Vicious claws","type":"melee","profiles":[{"name":"Vicious claws","range":"Melee","a":"4","skill":"4+","s":"6","ap":"-1","d":"2","abilities":[]}]},{"id":"whip-coils","name":"Whip coils","type":"melee","profiles":[{"name":"Whip coils","range":"Melee","a":"8","skill":"4+","s":"5","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"wraith-form-necrons","name":"Wraith Form","label":"Wraith Form","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Canoptek Wraith","min":3,"max":6,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"particle-caster-canoptek-wraiths":"Particle caster","transdimensional-beamer":"Transdimensional beamer","vicious-claws":"Vicious claws","whip-coils":"Whip coils"},"loadout":{"rows":[{"name":"Canoptek Wraith","label":"Canoptek Wraith","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["particle-caster-canoptek-wraiths",1]],[["transdimensional-beamer",1]]]},{"picks":1,"repeats":false,"choices":[[["vicious-claws",1]],[["whip-coils",1]]]}],"alternate":[],"template":[["vicious-claws",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[4],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":5,"splits":[{"rows":[5],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[6],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"catacomb-command-barge","name":"Catacomb Command Barge","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Character","Fly","Catacomb Command Barge","Frame","Noble"],"factionKeywords":["Necrons"],"owned":["Vehicle","Character","Fly","Catacomb Command Barge","Frame","Noble","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,120,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["advanced-quantum-shielding-necrons","carrier-wave-necrons","deadly-demise","resurrection-orb-catacomb-command-barge-necrons","reanimation-protocols-necrons"],"profiles":[{"name":"Catacomb Command Barge","stats":{"M":"10\"","T":"8","SV":"3+","W":"9","LD":"6+","OC":"3","INV":"4+"},"notes":""}],"base":"Flying base (large)","weapons":[{"id":"gauss-cannon","name":"Gauss cannon","type":"ranged","profiles":[{"name":"Gauss cannon","range":"24\"","a":"3","skill":"3+","s":"5","ap":"-2","d":"2","abilities":["Lethal Hits"]}]},{"id":"overlords-blade","name":"Overlord\u2019s blade","type":"melee","profiles":[{"name":"Overlord\u2019s blade","range":"Melee","a":"4","skill":"2+","s":"8","ap":"-3","d":"2","abilities":["Devastating Wounds"]}]},{"id":"staff-of-light-catacomb-command-barge","name":"Staff of light","type":"ranged","profiles":[{"name":"Ranged","range":"18\"","a":"3","skill":"2+","s":"5","ap":"-2","d":"1","abilities":[]},{"name":"Melee","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"1","abilities":[]}]},{"id":"tesla-cannon","name":"Tesla cannon","type":"ranged","profiles":[{"name":"Tesla cannon","range":"24\"","a":"4","skill":"3+","s":"6","ap":"0","d":"1","abilities":["Sustained Hits 2"]}]}],"abilities":[{"id":"advanced-quantum-shielding-necrons","name":"Advanced Quantum Shielding","label":"Advanced Quantum Shielding","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"carrier-wave-necrons","name":"Carrier Wave (Aura)","label":"Carrier Wave (Aura)","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 1","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"resurrection-orb-catacomb-command-barge-necrons","name":"Resurrection Orb","label":"Resurrection Orb","kind":"unit","wargear":"resurrection-orb","phases":[],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Catacomb Command Barge","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"gauss-cannon":"Gauss cannon","overlords-blade":"Overlord\u2019s blade","staff-of-light-catacomb-command-barge":"Staff of light","tesla-cannon":"Tesla cannon","resurrection-orb":"Resurrection orb"},"loadout":{"rows":[{"name":"Catacomb Command Barge","label":"Catacomb Command Barge","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["resurrection-orb",1]]]},{"picks":1,"repeats":false,"choices":[[["gauss-cannon",1]],[["tesla-cannon",1]]]},{"picks":1,"repeats":false,"choices":[[["overlords-blade",1]],[["staff-of-light-catacomb-command-barge",1]]]}],"alternate":[],"template":[["gauss-cannon",1],["staff-of-light-catacomb-command-barge",1]],"bare":0,"caps":[["gauss-cannon",1],["overlords-blade",1],["resurrection-orb",1],["staff-of-light-catacomb-command-barge",1],["tesla-cannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"chronomancer","name":"Chronomancer","role":"character","attachmentRole":"support","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Cryptek","Chronomancer"],"factionKeywords":["Necrons"],"owned":["Infantry","Character","Cryptek","Chronomancer","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,70,1,1],[1,null,80,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["chronometron-necrons","timesplinter-mantle-necrons","support","reanimation-protocols-necrons"],"profiles":[{"name":"Chronomancer","stats":{"M":"5\"","T":"4","SV":"4+","W":"4","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"chronomancers-stave","name":"Chronomancer\u2019s stave","type":"ranged","profiles":[{"name":"Ranged","range":"18\"","a":"D6","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Blast"]},{"name":"Melee","range":"Melee","a":"3","skill":"4+","s":"5","ap":"-1","d":"1","abilities":[]}]}],"abilities":[{"id":"chronometron-necrons","name":"Chronometron","label":"Chronometron","kind":"unit","wargear":null,"phases":["movement","shooting","charge"],"text":""},{"id":"timesplinter-mantle-necrons","name":"Timesplinter Mantle","label":"Timesplinter Mantle","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"support","name":"Support","label":"Support","kind":"core","wargear":null,"phases":[],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Chronomancer","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"chronomancers-stave":"Chronomancer\u2019s stave"},"loadout":{"rows":[{"name":"Chronomancer","label":"Chronomancer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["chronomancers-stave",1]]]}],"alternate":[],"template":[["chronomancers-stave",1]],"bare":0,"caps":[["chronomancers-stave",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["immortals","necron-warriors"],"groups":[]}},{"id":"convergence-of-dominion","name":"Convergence of Dominion","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Fortification","Vehicle","Convergence of Dominion","Frame"],"factionKeywords":["Necrons"],"owned":["Fortification","Vehicle","Convergence of Dominion","Frame","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,60,null,null],[2,null,120,null,null],[3,null,180,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["ancient-cover-necrons","deployment-necrons","fortification-necrons","reanimation-nodes-necrons","reanimation-protocols-necrons"],"profiles":[{"name":"Convergence of Dominion","stats":{"M":"-","T":"9","SV":"3+","W":"7","LD":"8+","OC":"0","INV":"-"},"notes":""}],"base":"Hull","weapons":[{"id":"transdimensional-abductor","name":"Transdimensional abductor","type":"ranged","profiles":[{"name":"Transdimensional abductor","range":"18\"","a":"3","skill":"4+","s":"6","ap":"-2","d":"3","abilities":[]}]}],"abilities":[{"id":"ancient-cover-necrons","name":"Ancient Cover","label":"Ancient Cover","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deployment-necrons","name":"Deployment","label":"Deployment","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"fortification-necrons","name":"Fortification","label":"Fortification","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"reanimation-nodes-necrons","name":"Reanimation Nodes (Aura)","label":"Reanimation Nodes (Aura)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Convergence of Dominion Starsteles","min":1,"max":3,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"transdimensional-abductor":"Transdimensional abductor"},"loadout":{"rows":[{"name":"Convergence of Dominion Starsteles","label":"Convergence of Dominion Starsteles","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["transdimensional-abductor",1]]]}],"alternate":[],"template":[["transdimensional-abductor",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"cryptothralls","name":"Cryptothralls","role":null,"attachmentRole":"support","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Cryptothralls"],"factionKeywords":["Necrons"],"owned":["Infantry","Cryptothralls","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[2,null,60,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["bound-creation-necrons","cryptek-retinue-necrons","systematic-vigour-necrons","reanimation-protocols-necrons"],"profiles":[{"name":"Cryptothralls","stats":{"M":"5\"","T":"4","SV":"3+","W":"3","LD":"8+","OC":"1","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"scouring-eye","name":"Scouring eye","type":"ranged","profiles":[{"name":"Scouring eye","range":"6\"","a":"2","skill":"4+","s":"5","ap":"-1","d":"1","abilities":[]}]},{"id":"scythed-limbs","name":"Scythed limbs","type":"melee","profiles":[{"name":"Scythed limbs","range":"Melee","a":"4","skill":"4+","s":"5","ap":"-1","d":"1","abilities":[]}]}],"abilities":[{"id":"bound-creation-necrons","name":"Bound Creation","label":"Bound Creation","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"cryptek-retinue-necrons","name":"Cryptek Retinue","label":"Cryptek Retinue","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"systematic-vigour-necrons","name":"Systematic Vigour","label":"Systematic Vigour","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Cryptothrall","min":2,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"scouring-eye":"Scouring eye","scythed-limbs":"Scythed limbs"},"loadout":{"rows":[{"name":"Cryptothrall","label":"Cryptothrall","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["scouring-eye",1],["scythed-limbs",1]]]}],"alternate":[],"template":[["scouring-eye",1],["scythed-limbs",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"deathmarks","name":"Deathmarks","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Deathmarks"],"factionKeywords":["Necrons"],"owned":["Infantry","Deathmarks","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,60,1,2],[6,10,120,1,2],[5,null,70,3,null],[6,10,130,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["hyperspace-hunters-necrons","deep-strike","reanimation-protocols-necrons"],"profiles":[{"name":"Deathmarks","stats":{"M":"5\"","T":"5","SV":"3+","W":"1","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"close-combat-weapon-deathmarks","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"3+","s":"4","ap":"0","d":"1","abilities":[]}]},{"id":"synaptic-disintegrator","name":"Synaptic disintegrator","type":"ranged","profiles":[{"name":"Synaptic disintegrator","range":"36\"","a":"1","skill":"3+","s":"5","ap":"-2","d":"2","abilities":["Heavy","Precision"]}]}],"abilities":[{"id":"hyperspace-hunters-necrons","name":"Hyperspace Hunters","label":"Hyperspace Hunters","kind":"unit","wargear":null,"phases":["movement","shooting"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Deathmark","min":5,"max":10,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon-deathmarks":"Close combat weapon","synaptic-disintegrator":"Synaptic disintegrator"},"loadout":{"rows":[{"name":"Deathmark","label":"Deathmark","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-deathmarks",1],["synaptic-disintegrator",1]]]}],"alternate":[],"template":[["close-combat-weapon-deathmarks",1],["synaptic-disintegrator",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[7],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[8],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[9],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[10],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"doom-scythe","name":"Doom Scythe","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Aircraft","Fly","Doom Scythe"],"factionKeywords":["Necrons"],"owned":["Vehicle","Aircraft","Fly","Doom Scythe","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,200,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["atavistic-instigation-necrons","deadly-demise","damaged","reanimation-protocols-necrons"],"profiles":[{"name":"Doom Scythe","stats":{"M":"-","T":"9","SV":"3+","W":"12","LD":"7+","OC":"-","INV":"-"},"notes":""}],"base":"120 x 92mm","weapons":[{"id":"armoured-bulk","name":"Armoured bulk","type":"melee","profiles":[{"name":"Armoured bulk","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"heavy-death-ray","name":"Heavy death ray","type":"ranged","profiles":[{"name":"Heavy death ray","range":"36\"","a":"3","skill":"3+","s":"16","ap":"-4","d":"D6+1","abilities":["Sustained Hits D3"]}]},{"id":"twin-tesla-destructor","name":"Twin tesla destructor","type":"ranged","profiles":[{"name":"Twin tesla destructor","range":"36\"","a":"6","skill":"3+","s":"8","ap":"0","d":"2","abilities":["Sustained Hits 2","Twin-linked"]}]}],"abilities":[{"id":"atavistic-instigation-necrons","name":"Atavistic Instigation","label":"Atavistic Instigation","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Doom Scythe","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-bulk":"Armoured bulk","heavy-death-ray":"Heavy death ray","twin-tesla-destructor":"Twin tesla destructor"},"loadout":{"rows":[{"name":"Doom Scythe","label":"Doom Scythe","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-bulk",1],["heavy-death-ray",1],["twin-tesla-destructor",1]]]}],"alternate":[],"template":[["armoured-bulk",1],["heavy-death-ray",1],["twin-tesla-destructor",1]],"bare":0,"caps":[["armoured-bulk",1],["heavy-death-ray",1],["twin-tesla-destructor",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"doomsday-ark","name":"Doomsday Ark","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Fly","Doomsday Ark","Frame"],"factionKeywords":["Necrons"],"owned":["Vehicle","Fly","Doomsday Ark","Frame","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,200,1,2],[1,null,230,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["overwhelming-obliteration-necrons","deadly-demise","damaged","reanimation-protocols-necrons"],"profiles":[{"name":"Doomsday Ark","stats":{"M":"10\"","T":"9","SV":"3+","W":"14","LD":"7+","OC":"5","INV":"4+"},"notes":""}],"base":"Flying base (large)","weapons":[{"id":"armoured-bulk","name":"Armoured bulk","type":"melee","profiles":[{"name":"Armoured bulk","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"doomsday-cannon","name":"Doomsday cannon","type":"ranged","profiles":[{"name":"Doomsday cannon","range":"72\"","a":"D6+1","skill":"3+","s":"18","ap":"-4","d":"4","abilities":["Blast","Heavy"]}]},{"id":"gauss-flayer-array","name":"Gauss flayer array","type":"ranged","profiles":[{"name":"Gauss flayer array","range":"24\"","a":"5","skill":"3+","s":"4","ap":"0","d":"1","abilities":["Lethal Hits","Rapid Fire 5"]}]}],"abilities":[{"id":"overwhelming-obliteration-necrons","name":"Overwhelming Obliteration","label":"Overwhelming Obliteration","kind":"unit","wargear":null,"phases":["movement","shooting","fight"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-5 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Doomsday Ark","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-bulk":"Armoured bulk","doomsday-cannon":"Doomsday cannon","gauss-flayer-array":"Gauss flayer array"},"loadout":{"rows":[{"name":"Doomsday Ark","label":"Doomsday Ark","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-bulk",1],["doomsday-cannon",1],["gauss-flayer-array",2]]]}],"alternate":[],"template":[["armoured-bulk",1],["doomsday-cannon",1],["gauss-flayer-array",2]],"bare":0,"caps":[["armoured-bulk",1],["doomsday-cannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"flayed-ones","name":"Flayed Ones","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Flayed Ones"],"factionKeywords":["Necrons"],"owned":["Infantry","Flayed Ones","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,55,null,null],[6,10,100,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["flesh-hunger-necrons","infiltrators","stealth","reanimation-protocols-necrons"],"profiles":[{"name":"Flayed Ones","stats":{"M":"5\"","T":"4","SV":"4+","W":"1","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"28.5mm","weapons":[{"id":"flayer-claws","name":"Flayer claws","type":"melee","profiles":[{"name":"Flayer claws","range":"Melee","a":"4","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Sustained Hits 1","Twin-linked"]}]}],"abilities":[{"id":"flesh-hunger-necrons","name":"Flesh Hunger","label":"Flesh Hunger","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"infiltrators","name":"Infiltrators","label":"Infiltrators","kind":"core","wargear":null,"phases":[],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Flayed One","min":5,"max":10,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"flayer-claws":"Flayer claws"},"loadout":{"rows":[{"name":"Flayed One","label":"Flayed One","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["flayer-claws",1]]]}],"alternate":[],"template":[["flayer-claws",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[7],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[8],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[9],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[10],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"geomancer","name":"Geomancer","role":"character","attachmentRole":"support","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Cryptek","Geomancer"],"factionKeywords":["Necrons"],"owned":["Infantry","Character","Cryptek","Geomancer","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,75,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["obelisk-node-control-necrons","tectonic-reverberations-necrons","vanguard-protocols-necrons","support","reanimation-protocols-necrons"],"profiles":[{"name":"Geomancer","stats":{"M":"8\"","T":"4","SV":"4+","W":"4","LD":"6+","OC":"1","INV":"-"},"notes":""}],"base":"50mm","weapons":[{"id":"tremorglaive","name":"Tremorglaive","type":"ranged","profiles":[{"name":"Reverberating beam","range":"18\"","a":"2","skill":"4+","s":"8","ap":"-2","d":"2","abilities":["Melta 2"]},{"name":"Shock wave pulse","range":"18\"","a":"D6+2","skill":"N/A","s":"4","ap":"0","d":"1","abilities":["Ignores Cover","Torrent"]},{"name":"Tremorglaive","range":"Melee","a":"2","skill":"4+","s":"8","ap":"-2","d":"2","abilities":[]}]}],"abilities":[{"id":"obelisk-node-control-necrons","name":"Obelisk Node Control","label":"Obelisk Node Control","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"tectonic-reverberations-necrons","name":"Tectonic Reverberations","label":"Tectonic Reverberations","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"vanguard-protocols-necrons","name":"Vanguard Protocols","label":"Vanguard Protocols","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"support","name":"Support","label":"Support","kind":"core","wargear":null,"phases":[],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Geomancer","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"tremorglaive":"Tremorglaive"},"loadout":{"rows":[{"name":"Geomancer","label":"Geomancer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["tremorglaive",1]]]}],"alternate":[],"template":[["tremorglaive",1]],"bare":0,"caps":[["tremorglaive",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["canoptek-macrocytes","immortals","necron-warriors"],"groups":[]}},{"id":"ghost-ark","name":"Ghost Ark","role":"dedicated-transport","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Fly","Transport","Dedicated Transport","Ghost Ark","Frame"],"factionKeywords":["Necrons"],"owned":["Vehicle","Fly","Transport","Dedicated Transport","Ghost Ark","Frame","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,100,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","repair-barge-necrons","reanimation-protocols-necrons"],"profiles":[{"name":"Ghost Ark","stats":{"M":"10\"","T":"9","SV":"3+","W":"14","LD":"7+","OC":"3","INV":"4+"},"notes":""}],"base":"Flying base (large)","weapons":[{"id":"armoured-bulk","name":"Armoured bulk","type":"melee","profiles":[{"name":"Armoured bulk","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"gauss-flayer-array","name":"Gauss flayer array","type":"ranged","profiles":[{"name":"Gauss flayer array","range":"24\"","a":"5","skill":"3+","s":"4","ap":"0","d":"1","abilities":["Lethal Hits","Rapid Fire 5"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"repair-barge-necrons","name":"Repair Barge","label":"Repair Barge","kind":"unit","wargear":null,"phases":["command","fight"],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":{"capacity":10,"excluded":[]},"rows":[{"name":"Ghost Ark","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-bulk":"Armoured bulk","gauss-flayer-array":"Gauss flayer array"},"loadout":{"rows":[{"name":"Ghost Ark","label":"Ghost Ark","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-bulk",1],["gauss-flayer-array",2]]]}],"alternate":[],"template":[["armoured-bulk",1],["gauss-flayer-array",2]],"bare":0,"caps":[["armoured-bulk",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"hexmark-destroyer","name":"Hexmark Destroyer","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Destroyer Cult","Hexmark Destroyer"],"factionKeywords":["Necrons"],"owned":["Infantry","Character","Destroyer Cult","Hexmark Destroyer","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,75,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["inescapable-death-necrons","lone-operative","multi-threat-eliminator-necrons","deep-strike","reanimation-protocols-necrons"],"profiles":[{"name":"Hexmark Destroyer","stats":{"M":"8\"","T":"5","SV":"3+","W":"5","LD":"6+","OC":"1","INV":"-"},"notes":""}],"base":"50mm","weapons":[{"id":"close-combat-weapon-hexmark-destroyer","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"4","skill":"3+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"enmitic-disintegrator-pistols","name":"Enmitic disintegrator pistols","type":"ranged","profiles":[{"name":"Enmitic disintegrator pistols","range":"18\"","a":"6","skill":"2+","s":"6","ap":"-2","d":"1","abilities":["Ignores Cover","Pistol"]}]}],"abilities":[{"id":"inescapable-death-necrons","name":"Inescapable Death","label":"Inescapable Death","kind":"unit","wargear":null,"phases":["command","shooting"],"text":""},{"id":"lone-operative","name":"Lone Operative","label":"Lone Operative","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"multi-threat-eliminator-necrons","name":"Multi-threat Eliminator","label":"Multi-threat Eliminator","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Hexmark Destroyer","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon-hexmark-destroyer":"Close combat weapon","enmitic-disintegrator-pistols":"Enmitic disintegrator pistols"},"loadout":{"rows":[{"name":"Hexmark Destroyer","label":"Hexmark Destroyer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-hexmark-destroyer",1],["enmitic-disintegrator-pistols",1]]]}],"alternate":[],"template":[["close-combat-weapon-hexmark-destroyer",1],["enmitic-disintegrator-pistols",1]],"bare":0,"caps":[["close-combat-weapon-hexmark-destroyer",1],["enmitic-disintegrator-pistols",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"illuminor-szeras","name":"Illuminor Szeras","role":"epic-hero","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Cryptek","Illuminor Szeras"],"factionKeywords":["Necrons"],"owned":["Infantry","Character","Epic Hero","Cryptek","Illuminor Szeras","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,175,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["atomic-energy-manipulator-necrons","illuminor-necrons","mechanical-augmentation-necrons","feel-no-pain","reanimation-protocols-necrons"],"profiles":[{"name":"Illuminor Szeras","stats":{"M":"8\"","T":"8","SV":"2+","W":"9","LD":"6+","OC":"3","INV":"4+"},"notes":""}],"base":"80mm","weapons":[{"id":"eldritch-lance","name":"Eldritch Lance","type":"ranged","profiles":[{"name":"Ranged","range":"36\"","a":"3","skill":"3+","s":"9","ap":"-3","d":"3","abilities":[]},{"name":"Melee","range":"Melee","a":"4","skill":"3+","s":"9","ap":"-3","d":"3","abilities":[]}]},{"id":"impaling-legs","name":"Impaling legs","type":"melee","profiles":[{"name":"Impaling legs","range":"Melee","a":"4","skill":"3+","s":"6","ap":"-1","d":"1","abilities":["Extra Attacks"]}]}],"abilities":[{"id":"atomic-energy-manipulator-necrons","name":"Atomic Energy Manipulator","label":"Atomic Energy Manipulator","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"illuminor-necrons","name":"Illuminor","label":"Illuminor","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"mechanical-augmentation-necrons","name":"Mechanical Augmentation (Aura)","label":"Mechanical Augmentation (Aura)","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 4+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Illuminor Szeras","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"eldritch-lance":"Eldritch Lance","impaling-legs":"Impaling legs"},"loadout":{"rows":[{"name":"Illuminor Szeras","label":"Illuminor Szeras","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["eldritch-lance",1],["impaling-legs",1]]]}],"alternate":[],"template":[["eldritch-lance",1],["impaling-legs",1]],"bare":0,"caps":[["eldritch-lance",1],["impaling-legs",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"immortals","name":"Immortals","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Battleline","Immortals"],"factionKeywords":["Necrons"],"owned":["Infantry","Battleline","Immortals","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,65,null,null],[6,10,130,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["implacable-eradication-necrons","reanimation-protocols-necrons"],"profiles":[{"name":"Immortals","stats":{"M":"5\"","T":"5","SV":"3+","W":"1","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"close-combat-weapon-immortals","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"3+","s":"4","ap":"0","d":"1","abilities":[]}]},{"id":"gauss-blaster","name":"Gauss blaster","type":"ranged","profiles":[{"name":"Gauss blaster","range":"24\"","a":"2","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Lethal Hits"]}]},{"id":"tesla-carbine","name":"Tesla carbine","type":"ranged","profiles":[{"name":"Tesla carbine","range":"24\"","a":"2","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Assault","Sustained Hits 2"]}]}],"abilities":[{"id":"implacable-eradication-necrons","name":"Implacable Eradication","label":"Implacable Eradication","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Immortal","min":5,"max":10,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon-immortals":"Close combat weapon","gauss-blaster":"Gauss blaster","tesla-carbine":"Tesla carbine"},"loadout":{"rows":[{"name":"Immortal","label":"Immortal","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-immortals",1]]]},{"picks":1,"repeats":false,"choices":[[["gauss-blaster",1]],[["tesla-carbine",1]]]}],"alternate":[],"template":[["close-combat-weapon-immortals",1],["gauss-blaster",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[{"row":"Immortal","choices":[{"items":[["gauss-blaster",1]],"substitute":false},{"items":[["tesla-carbine",1]],"substitute":false}]}]},"sizes":[{"models":5,"splits":[{"rows":[5],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[6],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[7],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[8],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[9],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[10],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"imotekh-the-stormlord","name":"Imotekh the Stormlord","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Noble","Imotekh the Stormlord"],"factionKeywords":["Necrons"],"owned":["Infantry","Character","Epic Hero","Noble","Imotekh the Stormlord","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,100,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["grand-strategist-necrons","leader","lord-of-the-storm-necrons","reanimation-protocols-necrons"],"profiles":[{"name":"Imotekh the Stormlord","stats":{"M":"5\"","T":"5","SV":"2+","W":"6","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"gauntlet-of-fire","name":"Gauntlet of Fire","type":"ranged","profiles":[{"name":"Gauntlet of Fire","range":"12\"","a":"D6","skill":"N/A","s":"5","ap":"-1","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"staff-of-the-destroyer","name":"Staff of the Destroyer","type":"ranged","profiles":[{"name":"Ranged","range":"18\"","a":"3","skill":"2+","s":"6","ap":"-3","d":"2","abilities":[]},{"name":"Melee","range":"Melee","a":"4","skill":"2+","s":"6","ap":"-3","d":"2","abilities":["Devastating Wounds"]}]}],"abilities":[{"id":"grand-strategist-necrons","name":"Grand Strategist","label":"Grand Strategist","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"lord-of-the-storm-necrons","name":"Lord of the Storm","label":"Lord of the Storm","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Imotekh the Stormlord","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"gauntlet-of-fire":"Gauntlet of Fire","staff-of-the-destroyer":"Staff of the Destroyer"},"loadout":{"rows":[{"name":"Imotekh the Stormlord","label":"Imotekh the Stormlord","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["gauntlet-of-fire",1],["staff-of-the-destroyer",1]]]}],"alternate":[],"template":[["gauntlet-of-fire",1],["staff-of-the-destroyer",1]],"bare":0,"caps":[["gauntlet-of-fire",1],["staff-of-the-destroyer",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["immortals","lychguard","necron-warriors"],"groups":[]}},{"id":"lokhust-destroyers","name":"Lokhust Destroyers","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Fly","Destroyer Cult","Lokhust Destroyers"],"factionKeywords":["Necrons"],"owned":["Mounted","Fly","Destroyer Cult","Lokhust Destroyers","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,40,1,2],[2,null,55,1,2],[3,null,80,1,2],[4,6,190,1,2],[1,null,70,3,null],[2,null,85,3,null],[3,null,110,3,null],[4,6,220,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["hard-wired-for-destruction-necrons","reanimation-protocols-necrons"],"profiles":[{"name":"Lokhust Destroyers","stats":{"M":"8\"","T":"6","SV":"3+","W":"3","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"Flying base (large)","weapons":[{"id":"close-combat-weapon-lokhust-destroyers","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"3+","s":"4","ap":"0","d":"1","abilities":[]}]},{"id":"gauss-cannon","name":"Gauss cannon","type":"ranged","profiles":[{"name":"Gauss cannon","range":"24\"","a":"3","skill":"3+","s":"5","ap":"-2","d":"2","abilities":["Lethal Hits"]}]}],"abilities":[{"id":"hard-wired-for-destruction-necrons","name":"Hard-wired for Destruction","label":"Hard-wired for Destruction","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Lokhust Destroyer","min":1,"max":6,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon-lokhust-destroyers":"Close combat weapon","gauss-cannon":"Gauss cannon"},"loadout":{"rows":[{"name":"Lokhust Destroyer","label":"Lokhust Destroyer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-lokhust-destroyers",1],["gauss-cannon",1]]]}],"alternate":[],"template":[["close-combat-weapon-lokhust-destroyers",1],["gauss-cannon",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":5,"splits":[{"rows":[5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"lokhust-heavy-destroyers","name":"Lokhust Heavy Destroyers","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Fly","Destroyer Cult","Lokhust Heavy Destroyers"],"factionKeywords":["Necrons"],"owned":["Mounted","Fly","Destroyer Cult","Lokhust Heavy Destroyers","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,50,1,2],[2,null,100,1,2],[3,null,165,1,2],[1,null,60,3,null],[2,null,110,3,null],[3,null,175,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["optimised-for-slaughter-necrons","reanimation-protocols-necrons"],"profiles":[{"name":"Lokhust Heavy Destroyers","stats":{"M":"8\"","T":"6","SV":"3+","W":"4","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"60mm","weapons":[{"id":"close-combat-weapon-lokhust-heavy-destroyers","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"3+","s":"4","ap":"0","d":"1","abilities":[]}]},{"id":"enmitic-exterminator","name":"Enmitic exterminator","type":"ranged","profiles":[{"name":"Enmitic exterminator","range":"36\"","a":"6","skill":"3+","s":"6","ap":"-1","d":"1","abilities":["Heavy","Rapid Fire 6","Sustained Hits 1"]}]},{"id":"gauss-destructor","name":"Gauss destructor","type":"ranged","profiles":[{"name":"Gauss destructor","range":"48\"","a":"1","skill":"3+","s":"14","ap":"-4","d":"6","abilities":["Heavy","Lethal Hits"]}]}],"abilities":[{"id":"optimised-for-slaughter-necrons","name":"Optimised for Slaughter","label":"Optimised for Slaughter","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Lokhust Heavy Destroyer","min":1,"max":3,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon-lokhust-heavy-destroyers":"Close combat weapon","enmitic-exterminator":"Enmitic exterminator","gauss-destructor":"Gauss destructor"},"loadout":{"rows":[{"name":"Lokhust Heavy Destroyer","label":"Lokhust Heavy Destroyer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-lokhust-heavy-destroyers",1]]]},{"picks":1,"repeats":false,"choices":[[["enmitic-exterminator",1]],[["gauss-destructor",1]]]}],"alternate":[],"template":[["close-combat-weapon-lokhust-heavy-destroyers",1],["gauss-destructor",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}]],"unit":[]}}]},{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]}]],"unit":[]}}]},{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"lokhust-lord","name":"Lokhust Lord","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Character","Fly","Destroyer Cult","Lokhust Lord"],"factionKeywords":["Necrons"],"owned":["Mounted","Character","Fly","Destroyer Cult","Lokhust Lord","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,80,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["destroyer-cult-necrons","driven-by-hatred-necrons","leader","nanoscarab-amulet-necrons","resurrection-orb-necrons","reanimation-protocols-necrons"],"profiles":[{"name":"Lokhust Lord","stats":{"M":"8\"","T":"6","SV":"3+","W":"6","LD":"6+","OC":"2","INV":"4+"},"notes":""}],"base":"Flying base (large)","weapons":[{"id":"lords-blade","name":"Lord\u2019s blade","type":"melee","profiles":[{"name":"Lord\u2019s blade","range":"Melee","a":"4","skill":"2+","s":"8","ap":"-3","d":"2","abilities":["Devastating Wounds"]}]},{"id":"staff-of-light-lokhust-lord","name":"Staff of light","type":"ranged","profiles":[{"name":"Ranged","range":"18\"","a":"3","skill":"2+","s":"5","ap":"-2","d":"1","abilities":[]},{"name":"Melee","range":"Melee","a":"4","skill":"2+","s":"5","ap":"-2","d":"1","abilities":[]}]}],"abilities":[{"id":"destroyer-cult-necrons","name":"Destroyer Cult","label":"Destroyer Cult","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"driven-by-hatred-necrons","name":"Driven by Hatred","label":"Driven by Hatred","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"nanoscarab-amulet-necrons","name":"Nanoscarab Amulet","label":"Nanoscarab Amulet","kind":"unit","wargear":"nanoscarab-amulet","phases":[],"text":""},{"id":"resurrection-orb-necrons","name":"Resurrection Orb","label":"Resurrection Orb","kind":"unit","wargear":"resurrection-orb","phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Lokhust Lord","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"lords-blade":"Lord\u2019s blade","staff-of-light-lokhust-lord":"Staff of light","nanoscarab-amulet":"Nanoscarab amulet","resurrection-orb":"Resurrection orb"},"loadout":{"rows":[{"name":"Lokhust Lord","label":"Lokhust Lord","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["nanoscarab-amulet",1]],[["resurrection-orb",1]]]},{"picks":1,"repeats":false,"choices":[[["lords-blade",1]],[["staff-of-light-lokhust-lord",1]]]}],"alternate":[],"template":[["staff-of-light-lokhust-lord",1]],"bare":0,"caps":[["lords-blade",1],["nanoscarab-amulet",1],["resurrection-orb",1],["staff-of-light-lokhust-lord",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["lokhust-destroyers","lokhust-heavy-destroyers"],"groups":[]}},{"id":"lychguard","name":"Lychguard","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Lychguard"],"factionKeywords":["Necrons"],"owned":["Infantry","Lychguard","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,80,null,null],[6,10,160,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["dispersion-shield-necrons","guardian-protocols-necrons","reanimation-protocols-necrons"],"profiles":[{"name":"Lychguard","stats":{"M":"5\"","T":"5","SV":"3+","W":"2","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"hyperphase-sword","name":"Hyperphase sword","type":"melee","profiles":[{"name":"Hyperphase sword","range":"Melee","a":"3","skill":"3+","s":"6","ap":"-2","d":"1","abilities":[]}]},{"id":"warscythe","name":"Warscythe","type":"melee","profiles":[{"name":"Warscythe","range":"Melee","a":"2","skill":"3+","s":"8","ap":"-3","d":"2","abilities":["Devastating Wounds"]}]}],"abilities":[{"id":"dispersion-shield-necrons","name":"Dispersion Shield","label":"Dispersion Shield","kind":"unit","wargear":"dispersion-shield","phases":[],"text":""},{"id":"guardian-protocols-necrons","name":"Guardian Protocols","label":"Guardian Protocols","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Lychguard","min":5,"max":10,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"hyperphase-sword":"Hyperphase sword","warscythe":"Warscythe","dispersion-shield":"Dispersion shield"},"loadout":{"rows":[{"name":"Lychguard","label":"Lychguard","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["dispersion-shield",1],["hyperphase-sword",1]],[["warscythe",1]]]}],"alternate":[],"template":[["warscythe",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[{"row":"Lychguard","choices":[{"items":[["dispersion-shield",1],["hyperphase-sword",1]],"substitute":false},{"items":[["warscythe",1]],"substitute":false}]}]},"sizes":[{"models":5,"splits":[{"rows":[5],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[6],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[7],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[8],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[9],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[10],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"monolith","name":"Monolith","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Titanic","Fly","Towering","Monolith","Frame"],"factionKeywords":["Necrons"],"owned":["Vehicle","Titanic","Fly","Towering","Monolith","Frame","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,420,1,1],[1,null,440,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["eternity-gate-necrons","deep-strike","deadly-demise","damaged","damaged-objective-control","reanimation-protocols-necrons"],"profiles":[{"name":"Monolith","stats":{"M":"8\"","T":"13","SV":"2+","W":"22","LD":"7+","OC":"8","INV":"-"},"notes":""}],"base":"160mm","weapons":[{"id":"death-ray","name":"Death ray","type":"ranged","profiles":[{"name":"Death ray","range":"24\"","a":"1","skill":"3+","s":"12","ap":"-4","d":"D6+1","abilities":["Sustained Hits D3"]}]},{"id":"gauss-flux-arc","name":"Gauss flux arc","type":"ranged","profiles":[{"name":"Gauss flux arc","range":"24\"","a":"3","skill":"3+","s":"6","ap":"-1","d":"1","abilities":["Lethal Hits","Rapid Fire 3"]}]},{"id":"particle-whip","name":"Particle whip","type":"ranged","profiles":[{"name":"Particle whip","range":"24\"","a":"3D6","skill":"3+","s":"8","ap":"-1","d":"2","abilities":["Blast","Devastating Wounds"]}]},{"id":"portal-of-exile","name":"Portal of exile","type":"melee","profiles":[{"name":"Portal of exile","range":"Melee","a":"6","skill":"2+","s":"8","ap":"-2","d":"3","abilities":[]}]}],"abilities":[{"id":"eternity-gate-necrons","name":"Eternity Gate","label":"Eternity Gate","kind":"unit","wargear":null,"phases":["movement","charge"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-7 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -4 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Monolith","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"death-ray":"Death ray","gauss-flux-arc":"Gauss flux arc","particle-whip":"Particle whip","portal-of-exile":"Portal of exile"},"loadout":{"rows":[{"name":"Monolith","label":"Monolith","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["death-ray",4]],[["gauss-flux-arc",4]]]},{"picks":1,"repeats":false,"choices":[[["particle-whip",1],["portal-of-exile",1]]]}],"alternate":[],"template":[["gauss-flux-arc",4],["particle-whip",1],["portal-of-exile",1]],"bare":0,"caps":[["particle-whip",1],["portal-of-exile",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"necron-warriors","name":"Necron Warriors","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Battleline","Necron Warriors"],"factionKeywords":["Necrons"],"owned":["Infantry","Battleline","Necron Warriors","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[10,null,85,null,null],[11,20,190,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["their-number-is-legion-necrons","reanimation-protocols-necrons"],"profiles":[{"name":"Necron Warriors","stats":{"M":"5\"","T":"4","SV":"4+","W":"1","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"close-combat-weapon","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"1","skill":"4+","s":"4","ap":"0","d":"1","abilities":[]}]},{"id":"gauss-flayer","name":"Gauss flayer","type":"ranged","profiles":[{"name":"Gauss flayer","range":"24\"","a":"1","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Lethal Hits","Rapid Fire 1"]}]},{"id":"gauss-reaper","name":"Gauss reaper","type":"ranged","profiles":[{"name":"Gauss reaper","range":"12\"","a":"2","skill":"4+","s":"4","ap":"-1","d":"1","abilities":["Lethal Hits"]}]}],"abilities":[{"id":"their-number-is-legion-necrons","name":"Their Number is Legion","label":"Their Number is Legion","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Necron Warrior","min":10,"max":20,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon":"Close combat weapon","gauss-flayer":"Gauss flayer","gauss-reaper":"Gauss reaper"},"loadout":{"rows":[{"name":"Necron Warrior","label":"Necron Warrior","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1]]]},{"picks":1,"repeats":false,"choices":[[["gauss-flayer",1]],[["gauss-reaper",1]]]}],"alternate":[],"template":[["close-combat-weapon",1],["gauss-flayer",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":10,"splits":[{"rows":[10],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":11,"splits":[{"rows":[11],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":12,"splits":[{"rows":[12],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":13,"splits":[{"rows":[13],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":14,"splits":[{"rows":[14],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":15,"splits":[{"rows":[15],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":16,"splits":[{"rows":[16],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":17,"splits":[{"rows":[17],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":18,"splits":[{"rows":[18],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":19,"splits":[{"rows":[19],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":20,"splits":[{"rows":[20],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"nekrosor-ammentar","name":"Nekrosor Ammentar","role":"epic-hero","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Destroyer Cult","Nekrosor Ammentar"],"factionKeywords":["Necrons"],"owned":["Infantry","Character","Epic Hero","Destroyer Cult","Nekrosor Ammentar","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,195,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deep-strike","fights-first","infectious-murder-madness-necrons","nullstone-field-generator-necrons","prophet-of-destruction-necrons","protective-disciples-necrons","reanimation-protocols-necrons"],"profiles":[{"name":"Nekrosor Ammentar","stats":{"M":"10\"","T":"8","SV":"3+","W":"9","LD":"6+","OC":"3","INV":"4+"},"notes":""}],"base":"80mm","weapons":[{"id":"enmitic-disintegrators","name":"Enmitic disintegrators","type":"ranged","profiles":[{"name":"Enmitic disintegrators","range":"18\"","a":"4","skill":"2+","s":"6","ap":"-2","d":"1","abilities":["Ignores Cover","Pistol","Sustained Hits 2"]}]},{"id":"unmaker-gauntlet","name":"Unmaker Gauntlet","type":"melee","profiles":[{"name":"Unmaker Gauntlet","range":"Melee","a":"6","skill":"2+","s":"10","ap":"-3","d":"3","abilities":[]}]},{"id":"blade-tail-and-whip-coils","name":"Blade tail and whip coils","type":"melee","profiles":[{"name":"Blade tail and whip coils","range":"Melee","a":"6","skill":"2+","s":"6","ap":"-1","d":"1","abilities":["Extra Attacks"]}]}],"abilities":[{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"fights-first","name":"Fights First","label":"Fights First","kind":"core","wargear":null,"phases":["fight"],"text":""},{"id":"infectious-murder-madness-necrons","name":"Infectious Murder-Madness (Aura)","label":"Infectious Murder-Madness (Aura)","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"nullstone-field-generator-necrons","name":"Nullstone Field Generator (Aura)","label":"Nullstone Field Generator (Aura)","kind":"unit","wargear":"nullstone-field-generator-aura","phases":[],"text":""},{"id":"prophet-of-destruction-necrons","name":"Prophet of Destruction","label":"Prophet of Destruction","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"protective-disciples-necrons","name":"Protective Disciples","label":"Protective Disciples","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Nekrosor Ammentar","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"enmitic-disintegrators":"Enmitic disintegrators","unmaker-gauntlet":"Unmaker Gauntlet","blade-tail-and-whip-coils":"Blade tail and whip coils","nullstone-field-generator-aura":"Nullstone Field Generator (Aura)"},"loadout":{"rows":[{"name":"Nekrosor Ammentar","label":"Nekrosor Ammentar","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["blade-tail-and-whip-coils",1],["enmitic-disintegrators",1],["nullstone-field-generator-aura",1],["unmaker-gauntlet",1]]]}],"alternate":[],"template":[["blade-tail-and-whip-coils",1],["enmitic-disintegrators",1],["nullstone-field-generator-aura",1],["unmaker-gauntlet",1]],"bare":0,"caps":[["blade-tail-and-whip-coils",1],["enmitic-disintegrators",1],["nullstone-field-generator-aura",1],["unmaker-gauntlet",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"night-scythe","name":"Night Scythe","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Fly","Transport","Night Scythe"],"factionKeywords":["Necrons"],"owned":["Vehicle","Fly","Transport","Night Scythe","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,125,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["hover","invasion-beams-necrons","quantum-invader-necrons","deep-strike","deadly-demise","damaged","reanimation-protocols-necrons"],"profiles":[{"name":"Night Scythe","stats":{"M":"14\"","T":"9","SV":"3+","W":"12","LD":"7+","OC":"0","INV":"-"},"notes":""}],"base":"120 x 92mm","weapons":[{"id":"armoured-bulk","name":"Armoured bulk","type":"melee","profiles":[{"name":"Armoured bulk","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"twin-tesla-destructor","name":"Twin tesla destructor","type":"ranged","profiles":[{"name":"Twin tesla destructor","range":"36\"","a":"6","skill":"3+","s":"8","ap":"0","d":"2","abilities":["Sustained Hits 2","Twin-linked"]}]}],"abilities":[{"id":"hover","name":"Hover","label":"Hover","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"invasion-beams-necrons","name":"Invasion Beams","label":"Invasion Beams","kind":"unit","wargear":null,"phases":["movement","fight"],"text":""},{"id":"quantum-invader-necrons","name":"Quantum Invader","label":"Quantum Invader","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":{"capacity":1,"excluded":[]},"rows":[{"name":"Night Scythe","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-bulk":"Armoured bulk","twin-tesla-destructor":"Twin tesla destructor"},"loadout":{"rows":[{"name":"Night Scythe","label":"Night Scythe","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-bulk",1],["twin-tesla-destructor",1]]]}],"alternate":[],"template":[["armoured-bulk",1],["twin-tesla-destructor",1]],"bare":0,"caps":[["armoured-bulk",1],["twin-tesla-destructor",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"obelisk","name":"Obelisk","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Titanic","Fly","Towering","Obelisk","Frame"],"factionKeywords":["Necrons"],"owned":["Vehicle","Titanic","Fly","Towering","Obelisk","Frame","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,280,1,1],[1,null,310,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","gravitic-pulse-necrons","deep-strike","damaged","damaged-objective-control","reanimation-protocols-necrons"],"profiles":[{"name":"Obelisk","stats":{"M":"8\"","T":"13","SV":"2+","W":"24","LD":"7+","OC":"8","INV":"-"},"notes":""}],"base":"120 x 92mm","weapons":[{"id":"armoured-bulk-obelisk","name":"Armoured bulk","type":"melee","profiles":[{"name":"Armoured bulk","range":"Melee","a":"6","skill":"4+","s":"8","ap":"0","d":"1","abilities":[]}]},{"id":"tesla-sphere","name":"Tesla sphere","type":"ranged","profiles":[{"name":"Tesla sphere","range":"24\"","a":"6","skill":"3+","s":"7","ap":"0","d":"1","abilities":["Anti-Fly 4+","Sustained Hits 2"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"gravitic-pulse-necrons","name":"Gravitic Pulse","label":"Gravitic Pulse","kind":"unit","wargear":null,"phases":["movement","charge"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-8 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -4 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Obelisk","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-bulk-obelisk":"Armoured bulk","tesla-sphere":"Tesla sphere"},"loadout":{"rows":[{"name":"Obelisk","label":"Obelisk","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-bulk-obelisk",1],["tesla-sphere",4]]]}],"alternate":[],"template":[["armoured-bulk-obelisk",1],["tesla-sphere",4]],"bare":0,"caps":[["armoured-bulk-obelisk",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"ophydian-destroyers","name":"Ophydian Destroyers","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Destroyer Cult","Ophydian Destroyers"],"factionKeywords":["Necrons"],"owned":["Infantry","Destroyer Cult","Ophydian Destroyers","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,80,1,2],[4,6,150,1,2],[3,null,90,3,null],[4,6,160,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["tunnelling-horrors-necrons","deep-strike","plasmacyte-necrons","reanimation-protocols-necrons"],"profiles":[{"name":"Ophydian Destroyers","stats":{"M":"10\"","T":"5","SV":"4+","W":"3","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"50mm","weapons":[{"id":"ophydian-hyperphase-weapons","name":"Ophydian hyperphase weapons","type":"melee","profiles":[{"name":"Ophydian hyperphase weapons","range":"Melee","a":"5","skill":"3+","s":"4","ap":"-2","d":"2","abilities":[]}]}],"abilities":[{"id":"tunnelling-horrors-necrons","name":"Tunnelling Horrors","label":"Tunnelling Horrors","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"plasmacyte-necrons","name":"Plasmacyte","label":"Plasmacyte","kind":"unit","wargear":"plasmacyte","phases":["shooting","fight"],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Ophydian Destroyer","min":3,"max":6,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"ophydian-hyperphase-weapons":"Ophydian hyperphase weapons","plasmacyte":"Plasmacyte"},"loadout":{"rows":[{"name":"Ophydian Destroyer","label":"Ophydian Destroyer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["plasmacyte",1]]]},{"picks":1,"repeats":false,"choices":[[["ophydian-hyperphase-weapons",1]]]}],"alternate":[],"template":[["ophydian-hyperphase-weapons",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Ophydian Destroyer","points":[[3,1,null],[6,2,null]],"choices":[[["plasmacyte",1]]]}],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[4],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":5,"splits":[{"rows":[5],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[6],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"orikan-the-diviner","name":"Orikan the Diviner","role":"epic-hero","attachmentRole":"support","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Cryptek","Chronomancer","Orikan the Diviner"],"factionKeywords":["Necrons"],"owned":["Infantry","Character","Epic Hero","Cryptek","Chronomancer","Orikan the Diviner","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,90,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["master-chronomancer-necrons","the-stars-are-right-necrons","support","reanimation-protocols-necrons"],"profiles":[{"name":"Orikan the Diviner","stats":{"M":"5\"","T":"4","SV":"4+","W":"4","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"staff-of-tomorrow","name":"Staff of Tomorrow","type":"melee","profiles":[{"name":"Staff of Tomorrow","range":"Melee","a":"2","skill":"3+","s":"4","ap":"-3","d":"D3","abilities":["Devastating Wounds"]}]}],"abilities":[{"id":"master-chronomancer-necrons","name":"Master Chronomancer","label":"Master Chronomancer","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"the-stars-are-right-necrons","name":"The Stars Are Right","label":"The Stars Are Right","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"support","name":"Support","label":"Support","kind":"core","wargear":null,"phases":[],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Orikan the Diviner","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"staff-of-tomorrow":"Staff of Tomorrow"},"loadout":{"rows":[{"name":"Orikan the Diviner","label":"Orikan the Diviner","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["staff-of-tomorrow",1]]]}],"alternate":[],"template":[["staff-of-tomorrow",1]],"bare":0,"caps":[["staff-of-tomorrow",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["immortals","necron-warriors"],"groups":[]}},{"id":"overlord","name":"Overlord","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Noble","Overlord"],"factionKeywords":["Necrons"],"owned":["Infantry","Character","Noble","Overlord","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,90,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["implacable-resilience-necrons","leader","my-will-be-done-necrons","resurrection-orb-necrons","reanimation-protocols-necrons"],"profiles":[{"name":"Overlord","stats":{"M":"5\"","T":"5","SV":"2+","W":"6","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"overlords-blade","name":"Overlord\u2019s blade","type":"melee","profiles":[{"name":"Overlord\u2019s blade","range":"Melee","a":"4","skill":"2+","s":"8","ap":"-3","d":"2","abilities":["Devastating Wounds"]}]},{"id":"staff-of-light-overlord","name":"Staff of light","type":"ranged","profiles":[{"name":"Ranged","range":"18\"","a":"3","skill":"2+","s":"5","ap":"-2","d":"1","abilities":[]},{"name":"Melee","range":"Melee","a":"4","skill":"2+","s":"5","ap":"-2","d":"1","abilities":[]}]},{"id":"tachyon-arrow","name":"Tachyon arrow","type":"ranged","profiles":[{"name":"Tachyon arrow","range":"72\"","a":"1","skill":"2+","s":"16","ap":"-5","d":"D6+2","abilities":["One Shot"]}]},{"id":"voidscythe","name":"Voidscythe","type":"melee","profiles":[{"name":"Voidscythe","range":"Melee","a":"3","skill":"3+","s":"12","ap":"-3","d":"3","abilities":["Devastating Wounds"]}]}],"abilities":[{"id":"implacable-resilience-necrons","name":"Implacable Resilience","label":"Implacable Resilience","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"my-will-be-done-necrons","name":"My Will Be Done","label":"My Will Be Done","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"resurrection-orb-necrons","name":"Resurrection Orb","label":"Resurrection Orb","kind":"unit","wargear":"resurrection-orb","phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Overlord","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"overlords-blade":"Overlord\u2019s blade","staff-of-light-overlord":"Staff of light","tachyon-arrow":"Tachyon arrow","voidscythe":"Voidscythe","resurrection-orb":"Resurrection orb"},"loadout":{"rows":[{"name":"Overlord","label":"Overlord","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["overlords-blade",1],["tachyon-arrow",1]],[["resurrection-orb",1],["staff-of-light-overlord",1]],[["resurrection-orb",1],["voidscythe",1]],[["staff-of-light-overlord",1]],[["voidscythe",1]]]}],"alternate":[],"template":[["overlords-blade",1],["tachyon-arrow",1]],"bare":0,"caps":[["overlords-blade",1],["resurrection-orb",1],["staff-of-light-overlord",1],["tachyon-arrow",1],["voidscythe",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["immortals","lychguard","necron-warriors"],"groups":[]}},{"id":"overlord-with-translocation-shroud","name":"Overlord with Translocation Shroud","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Noble","Overlord","Overlord with Translocation Shroud"],"factionKeywords":["Necrons"],"owned":["Infantry","Character","Noble","Overlord","Overlord with Translocation Shroud","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,90,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["leader","translocation-shroud-necrons","my-will-be-done-necrons","resurrection-orb-necrons","reanimation-protocols-necrons"],"profiles":[{"name":"Overlord with Translocation Shroud","stats":{"M":"5\"","T":"5","SV":"2+","W":"6","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"overlords-blade","name":"Overlord\u2019s blade","type":"melee","profiles":[{"name":"Overlord\u2019s blade","range":"Melee","a":"4","skill":"2+","s":"8","ap":"-3","d":"2","abilities":["Devastating Wounds"]}]}],"abilities":[{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"translocation-shroud-necrons","name":"Translocation Shroud","label":"Translocation Shroud","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"my-will-be-done-necrons","name":"My Will Be Done","label":"My Will Be Done","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"resurrection-orb-necrons","name":"Resurrection Orb","label":"Resurrection Orb","kind":"unit","wargear":"resurrection-orb","phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Overlord with Translocation Shroud","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"overlords-blade":"Overlord\u2019s blade","resurrection-orb":"Resurrection orb"},"loadout":{"rows":[{"name":"Overlord with Translocation Shroud","label":"Overlord with Translocation Shroud","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["overlords-blade",1],["resurrection-orb",1]]]}],"alternate":[],"template":[["overlords-blade",1],["resurrection-orb",1]],"bare":0,"caps":[["overlords-blade",1],["resurrection-orb",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["immortals","lychguard","necron-warriors"],"groups":[]}},{"id":"plasmancer","name":"Plasmancer","role":"character","attachmentRole":"support","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Cryptek","Plasmancer"],"factionKeywords":["Necrons"],"owned":["Infantry","Character","Cryptek","Plasmancer","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,60,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["harbinger-of-destruction-necrons","living-lightning-necrons","support","reanimation-protocols-necrons"],"profiles":[{"name":"Plasmancer","stats":{"M":"5\"","T":"4","SV":"4+","W":"4","LD":"6+","OC":"1","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"plasmic-lance","name":"Plasmic lance","type":"ranged","profiles":[{"name":"Ranged","range":"18\"","a":"3","skill":"4+","s":"7","ap":"-3","d":"2","abilities":[]},{"name":"Melee","range":"Melee","a":"2","skill":"4+","s":"7","ap":"-3","d":"2","abilities":[]}]}],"abilities":[{"id":"harbinger-of-destruction-necrons","name":"Harbinger of Destruction","label":"Harbinger of Destruction","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"living-lightning-necrons","name":"Living Lightning","label":"Living Lightning","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"support","name":"Support","label":"Support","kind":"core","wargear":null,"phases":[],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Plasmancer","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"plasmic-lance":"Plasmic lance"},"loadout":{"rows":[{"name":"Plasmancer","label":"Plasmancer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["plasmic-lance",1]]]}],"alternate":[],"template":[["plasmic-lance",1]],"bare":0,"caps":[["plasmic-lance",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["immortals","necron-warriors"],"groups":[]}},{"id":"psychomancer","name":"Psychomancer","role":"character","attachmentRole":"support","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Cryptek","Psychomancer"],"factionKeywords":["Necrons"],"owned":["Infantry","Character","Cryptek","Psychomancer","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,65,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["harbinger-of-despair-necrons","nightmare-shroud-necrons","support","reanimation-protocols-necrons"],"profiles":[{"name":"Psychomancer","stats":{"M":"5\"","T":"4","SV":"4+","W":"4","LD":"6+","OC":"1","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"abyssal-lance","name":"Abyssal lance","type":"ranged","profiles":[{"name":"Ranged","range":"18\"","a":"1","skill":"4+","s":"6","ap":"-3","d":"3","abilities":[]},{"name":"Melee","range":"Melee","a":"1","skill":"4+","s":"6","ap":"-3","d":"3","abilities":[]}]}],"abilities":[{"id":"harbinger-of-despair-necrons","name":"Harbinger of Despair","label":"Harbinger of Despair","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"nightmare-shroud-necrons","name":"Nightmare Shroud (Aura)","label":"Nightmare Shroud (Aura)","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"support","name":"Support","label":"Support","kind":"core","wargear":null,"phases":[],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Psychomancer","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"abyssal-lance":"Abyssal lance"},"loadout":{"rows":[{"name":"Psychomancer","label":"Psychomancer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["abyssal-lance",1]]]}],"alternate":[],"template":[["abyssal-lance",1]],"bare":0,"caps":[["abyssal-lance",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["immortals","necron-warriors"],"groups":[]}},{"id":"royal-warden","name":"Royal Warden","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Royal Warden"],"factionKeywords":["Necrons"],"owned":["Infantry","Character","Royal Warden","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,50,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["adaptive-strategy-necrons","engrammatic-logic-necrons","leader","reanimation-protocols-necrons"],"profiles":[{"name":"Royal Warden","stats":{"M":"5\"","T":"5","SV":"3+","W":"4","LD":"6+","OC":"1","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"close-combat-weapon-royal-warden","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"4","skill":"3+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"relic-gauss-blaster","name":"Relic gauss blaster","type":"ranged","profiles":[{"name":"Relic gauss blaster","range":"24\"","a":"2","skill":"3+","s":"5","ap":"-1","d":"2","abilities":["Lethal Hits","Rapid Fire 2"]}]}],"abilities":[{"id":"adaptive-strategy-necrons","name":"Adaptive Strategy","label":"Adaptive Strategy","kind":"unit","wargear":null,"phases":["shooting","charge"],"text":""},{"id":"engrammatic-logic-necrons","name":"Engrammatic Logic","label":"Engrammatic Logic","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Royal Warden","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon-royal-warden":"Close combat weapon","relic-gauss-blaster":"Relic gauss blaster"},"loadout":{"rows":[{"name":"Royal Warden","label":"Royal Warden","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-royal-warden",1],["relic-gauss-blaster",1]]]}],"alternate":[],"template":[["close-combat-weapon-royal-warden",1],["relic-gauss-blaster",1]],"bare":0,"caps":[["close-combat-weapon-royal-warden",1],["relic-gauss-blaster",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["immortals","necron-warriors"],"groups":[]}},{"id":"seraptek-heavy-construct","name":"Seraptek Heavy Construct","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Titanic","Towering","Seraptek Heavy Construct","Frame"],"factionKeywords":["Necrons"],"owned":["Vehicle","Walker","Titanic","Towering","Seraptek Heavy Construct","Frame","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,540,1,1],[1,null,570,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","terrifying-monstrosity-necrons","damaged","super-heavy-walker","damaged-objective-control","reanimation-protocols-necrons"],"profiles":[{"name":"Seraptek Heavy Construct","stats":{"M":"10\"","T":"12","SV":"3+","W":"24","LD":"7+","OC":"10","INV":"5+"},"notes":""}],"base":"Hull","weapons":[{"id":"singularity-generator","name":"Singularity generator","type":"ranged","profiles":[{"name":"Singularity generator","range":"36\"","a":"2D6","skill":"3+","s":"10","ap":"-3","d":"4","abilities":["Blast","Devastating Wounds"]}]},{"id":"synaptic-obliterator","name":"Synaptic obliterator","type":"ranged","profiles":[{"name":"Synaptic obliterator","range":"48\"","a":"8","skill":"3+","s":"5","ap":"-1","d":"2","abilities":["Sustained Hits 2"]}]},{"id":"titanic-forelimbs","name":"Titanic forelimbs","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"12","skill":"3+","s":"8","ap":"-1","d":"2","abilities":[]},{"name":"Strike","range":"Melee","a":"6","skill":"3+","s":"14","ap":"-3","d":"5","abilities":[]}]},{"id":"transdimensional-projector","name":"Transdimensional projector","type":"ranged","profiles":[{"name":"Transdimensional projector","range":"48\"","a":"2","skill":"3+","s":"24","ap":"-4","d":"D6+4","abilities":[]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6+2","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"terrifying-monstrosity-necrons","name":"Terrifying Monstrosity","label":"Terrifying Monstrosity","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-9 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Seraptek Heavy Construct","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"singularity-generator":"Singularity generator","synaptic-obliterator":"Synaptic obliterator","titanic-forelimbs":"Titanic forelimbs","transdimensional-projector":"Transdimensional projector"},"loadout":{"rows":[{"name":"Seraptek Heavy Construct","label":"Seraptek Heavy Construct","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["singularity-generator",2]],[["synaptic-obliterator",2],["transdimensional-projector",2]]]},{"picks":1,"repeats":false,"choices":[[["titanic-forelimbs",1]]]}],"alternate":[],"template":[["singularity-generator",2],["titanic-forelimbs",1]],"bare":0,"caps":[["titanic-forelimbs",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"skorpekh-destroyers","name":"Skorpekh Destroyers","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Destroyer Cult","Skorpekh Destroyers"],"factionKeywords":["Necrons"],"owned":["Infantry","Destroyer Cult","Skorpekh Destroyers","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,85,1,2],[4,6,170,1,2],[3,null,95,3,null],[4,6,180,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["plasmacyte-necrons","whirling-onslaught-necrons","reanimation-protocols-necrons"],"profiles":[{"name":"Skorpekh Destroyers","stats":{"M":"8\"","T":"6","SV":"3+","W":"3","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"50mm","weapons":[{"id":"skorpekh-hyperphase-weapons","name":"Skorpekh hyperphase weapons","type":"melee","profiles":[{"name":"Skorpekh hyperphase weapons","range":"Melee","a":"4","skill":"3+","s":"7","ap":"-2","d":"2","abilities":[]}]}],"abilities":[{"id":"plasmacyte-necrons","name":"Plasmacyte","label":"Plasmacyte","kind":"unit","wargear":"plasmacyte","phases":["shooting","fight"],"text":""},{"id":"whirling-onslaught-necrons","name":"Whirling Onslaught","label":"Whirling Onslaught","kind":"unit","wargear":null,"phases":["charge","fight"],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Skorpekh Destroyer","min":3,"max":6,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"skorpekh-hyperphase-weapons":"Skorpekh hyperphase weapons","plasmacyte":"Plasmacyte"},"loadout":{"rows":[{"name":"Skorpekh Destroyer","label":"Skorpekh Destroyer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["plasmacyte",1]]]},{"picks":1,"repeats":false,"choices":[[["skorpekh-hyperphase-weapons",1]]]}],"alternate":[],"template":[["skorpekh-hyperphase-weapons",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Skorpekh Destroyer","points":[[0,1,null],[6,2,null]],"choices":[[["plasmacyte",1]]]}],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[4],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":5,"splits":[{"rows":[5],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[6],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"skorpekh-lord","name":"Skorpekh Lord","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Destroyer Cult","Skorpekh Lord"],"factionKeywords":["Necrons"],"owned":["Infantry","Character","Destroyer Cult","Skorpekh Lord","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,95,1,2],[1,null,105,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["crimson-harvest-necrons","leader","united-in-destruction-necrons","reanimation-protocols-necrons"],"profiles":[{"name":"Skorpekh Lord","stats":{"M":"8\"","T":"7","SV":"3+","W":"7","LD":"6+","OC":"2","INV":"4+"},"notes":""}],"base":"60mm","weapons":[{"id":"enmitic-annihilator","name":"Enmitic annihilator","type":"ranged","profiles":[{"name":"Enmitic annihilator","range":"18\"","a":"2","skill":"2+","s":"6","ap":"-1","d":"1","abilities":["Rapid Fire 2"]}]},{"id":"flensing-claw","name":"Flensing claw","type":"melee","profiles":[{"name":"Flensing claw","range":"Melee","a":"8","skill":"2+","s":"6","ap":"-1","d":"1","abilities":[]}]},{"id":"hyperphase-harvester","name":"Hyperphase harvester","type":"melee","profiles":[{"name":"Hyperphase harvester","range":"Melee","a":"4","skill":"2+","s":"10","ap":"-3","d":"3","abilities":[]}]}],"abilities":[{"id":"crimson-harvest-necrons","name":"Crimson Harvest","label":"Crimson Harvest","kind":"unit","wargear":null,"phases":["charge"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"united-in-destruction-necrons","name":"United In Destruction","label":"United In Destruction","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Skorpekh Lord","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"enmitic-annihilator":"Enmitic annihilator","flensing-claw":"Flensing claw","hyperphase-harvester":"Hyperphase harvester"},"loadout":{"rows":[{"name":"Skorpekh Lord","label":"Skorpekh Lord","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["enmitic-annihilator",1],["flensing-claw",1],["hyperphase-harvester",1]]]}],"alternate":[],"template":[["enmitic-annihilator",1],["flensing-claw",1],["hyperphase-harvester",1]],"bare":0,"caps":[["enmitic-annihilator",1],["flensing-claw",1],["hyperphase-harvester",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["skorpekh-destroyers"],"groups":[]}},{"id":"technomancer","name":"Technomancer","role":"character","attachmentRole":"support","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Fly","Cryptek","Technomancer"],"factionKeywords":["Necrons"],"owned":["Infantry","Character","Fly","Cryptek","Technomancer","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,80,1,1],[1,null,90,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["rites-of-reanimation-necrons","technomancer-necrons","support","reanimation-protocols-necrons"],"profiles":[{"name":"Technomancer","stats":{"M":"10\"","T":"4","SV":"4+","W":"4","LD":"6+","OC":"1","INV":"-"},"notes":""}],"base":"50mm","weapons":[{"id":"staff-of-light","name":"Staff of light","type":"ranged","profiles":[{"name":"Ranged","range":"18\"","a":"3","skill":"4+","s":"5","ap":"-2","d":"1","abilities":[]},{"name":"Melee","range":"Melee","a":"2","skill":"4+","s":"5","ap":"-2","d":"1","abilities":[]}]}],"abilities":[{"id":"rites-of-reanimation-necrons","name":"Rites of Reanimation","label":"Rites of Reanimation","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"technomancer-necrons","name":"Technomancer","label":"Technomancer","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"support","name":"Support","label":"Support","kind":"core","wargear":null,"phases":[],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Technomancer","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"staff-of-light":"Staff of light"},"loadout":{"rows":[{"name":"Technomancer","label":"Technomancer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["staff-of-light",1]]]}],"alternate":[],"template":[["staff-of-light",1]],"bare":0,"caps":[["staff-of-light",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["canoptek-wraiths","immortals","necron-warriors"],"groups":[]}},{"id":"tesseract-vault","name":"Tesseract Vault","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Titanic","Fly","Towering","Tesseract Vault","Frame"],"factionKeywords":["Necrons"],"owned":["Vehicle","Titanic","Fly","Towering","Tesseract Vault","Frame","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,465,1,1],[1,null,505,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","powers-of-the-ctan-necrons","damaged-1-8-wounds-remaining-necrons","reanimation-protocols-necrons"],"profiles":[{"name":"Tesseract Vault","stats":{"M":"8\"","T":"12","SV":"2+","W":"24","LD":"7+","OC":"8","INV":"4+"},"notes":""}],"base":"120 x 92mm","weapons":[{"id":"armoured-bulk-tesseract-vault","name":"Armoured bulk","type":"melee","profiles":[{"name":"Armoured bulk","range":"Melee","a":"6","skill":"4+","s":"8","ap":"0","d":"1","abilities":[]}]},{"id":"tesla-spheres","name":"Tesla spheres","type":"ranged","profiles":[{"name":"Tesla spheres","range":"24\"","a":"6","skill":"3+","s":"7","ap":"0","d":"1","abilities":["Sustained Hits 2"]}]},{"id":"tesla-sphere-tesseract-vault","name":"Tesla sphere","type":"ranged","profiles":[{"name":"Tesla sphere","range":"24\"","a":"6","skill":"3+","s":"7","ap":"0","d":"1","abilities":["Sustained Hits 2"]}]},{"id":"cosmic-fire","name":"Cosmic Fire","type":"ranged","profiles":[{"name":"Cosmic Fire","range":"18\"","a":"3D6","skill":"N/A","s":"6","ap":"-2","d":"1","abilities":["Ignores Cover","Devastating Wounds","Torrent"]}]},{"id":"times-arrow","name":"Time\u2019s Arrow","type":"ranged","profiles":[{"name":"Time\u2019s Arrow","range":"24\"","a":"1","skill":"2+","s":"3","ap":"-2","d":"6","abilities":["Devastating Wounds","Anti-Character 4+","Precision"]}]},{"id":"antimatter-meteor","name":"Antimatter Meteor","type":"ranged","profiles":[{"name":"Antimatter Meteor","range":"24\"","a":"D6+3","skill":"3+","s":"10","ap":"-3","d":"3","abilities":["Blast","Devastating Wounds","Indirect Fire"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6+3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"powers-of-the-ctan-necrons","name":"Powers of the C\u2019tan","label":"Powers of the C\u2019tan","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"damaged-1-8-wounds-remaining-necrons","name":"DAMAGED: 1-8 WOUNDS REMAINING","label":"DAMAGED: 1-8 WOUNDS REMAINING","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Tesseract Vault","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-bulk-tesseract-vault":"Armoured bulk","tesla-spheres":"Tesla spheres","tesla-sphere-tesseract-vault":"Tesla sphere","cosmic-fire":"Cosmic Fire","times-arrow":"Time\u2019s Arrow","antimatter-meteor":"Antimatter Meteor"},"loadout":{"rows":[{"name":"Tesseract Vault","label":"Tesseract Vault","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-bulk-tesseract-vault",1],["tesla-sphere-tesseract-vault",4]]]}],"alternate":[],"template":[["armoured-bulk-tesseract-vault",1],["tesla-sphere-tesseract-vault",4]],"bare":0,"caps":[["armoured-bulk-tesseract-vault",1]],"individual":false}],"unitSlots":[{"picks":1,"repeats":false,"choices":[[["antimatter-meteor",1],["cosmic-fire",1],["times-arrow",1]]]}],"unitCaps":[["antimatter-meteor",1],["cosmic-fire",1],["times-arrow",1]],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[[0]]}}]}],"attachChanges":[],"attach":null},{"id":"the-silent-king","name":"The Silent King","role":"epic-hero","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Epic Hero","Triarch","Character","The Silent King"],"factionKeywords":["Necrons"],"owned":["Vehicle","Epic Hero","Triarch","Character","The Silent King","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[3,null,420,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","supreme-commander-necrons","the-silent-king-necrons","triarch-abilities-necrons","triarchal-menhirs-necrons","damaged-1-6-wounds-remaining-necrons","reanimation-protocols-necrons"],"profiles":[{"name":"Szarekh","stats":{"M":"8\"","T":"10","SV":"2+","W":"16","LD":"6+","OC":"6","INV":"4+"},"notes":""},{"name":"Triarchal Menhir","stats":{"M":"8\"","T":"10","SV":"2+","W":"5","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"50mm","weapons":[{"id":"annihilator-beam","name":"Annihilator beam","type":"ranged","profiles":[{"name":"Annihilator beam","range":"24\"","a":"1","skill":"2+","s":"14","ap":"-4","d":"6","abilities":[]}]},{"id":"armoured-bulk-the-silent-king","name":"Armoured bulk","type":"melee","profiles":[{"name":"Armoured bulk","range":"Melee","a":"1","skill":"4+","s":"4","ap":"0","d":"1","abilities":[]}]},{"id":"sceptre-of-eternal-glory","name":"Sceptre of Eternal Glory","type":"ranged","profiles":[{"name":"Sceptre of Eternal Glory","range":"24\"","a":"2","skill":"2+","s":"10","ap":"-3","d":"3","abilities":["Devastating Wounds"]}]},{"id":"scythe-of-dust","name":"Scythe of Dust","type":"melee","profiles":[{"name":"Scythe of Dust","range":"Melee","a":"12","skill":"2+","s":"8","ap":"-3","d":"2","abilities":["Lethal Hits"]}]},{"id":"staff-of-stars","name":"Staff of Stars","type":"ranged","profiles":[{"name":"Staff of Stars","range":"24\"","a":"12","skill":"2+","s":"6","ap":"-1","d":"1","abilities":["Indirect Fire"]}]},{"id":"weapons-of-the-final-triarch","name":"Weapons of the Final Triarch","type":"melee","profiles":[{"name":"Weapons of the Final Triarch","range":"Melee","a":"12","skill":"2+","s":"8","ap":"-3","d":"2","abilities":["Lethal Hits"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6+3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"supreme-commander-necrons","name":"Supreme Commander","label":"Supreme Commander","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"the-silent-king-necrons","name":"The Silent King","label":"The Silent King","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"triarch-abilities-necrons","name":"Triarch Abilities","label":"Triarch Abilities","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"triarchal-menhirs-necrons","name":"Triarchal Menhirs","label":"Triarchal Menhirs","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged-1-6-wounds-remaining-necrons","name":"DAMAGED: 1-6 WOUNDS REMAINING","label":"DAMAGED: 1-6 WOUNDS REMAINING","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Szarekh","min":1,"max":1,"leader":true,"supreme":true,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Triarchal Menhir","min":2,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"annihilator-beam":"Annihilator beam","armoured-bulk-the-silent-king":"Armoured bulk","sceptre-of-eternal-glory":"Sceptre of Eternal Glory","scythe-of-dust":"Scythe of Dust","staff-of-stars":"Staff of Stars","weapons-of-the-final-triarch":"Weapons of the Final Triarch"},"loadout":{"rows":[{"name":"Szarekh","label":"Szarekh","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["sceptre-of-eternal-glory",1],["staff-of-stars",1],["weapons-of-the-final-triarch",1]]]}],"alternate":[],"template":[["sceptre-of-eternal-glory",1],["staff-of-stars",1],["weapons-of-the-final-triarch",1]],"bare":0,"caps":[["sceptre-of-eternal-glory",1],["staff-of-stars",1],["weapons-of-the-final-triarch",1]],"individual":false},{"name":"Triarchal Menhir","label":"Triarchal Menhir","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["annihilator-beam",1],["armoured-bulk-the-silent-king",1]]]}],"alternate":[],"template":[["annihilator-beam",1],["armoured-bulk-the-silent-king",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[1,2],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"tomb-blades","name":"Tomb Blades","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Fly","Tomb Blades"],"factionKeywords":["Necrons"],"owned":["Mounted","Fly","Tomb Blades","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,70,1,2],[4,6,140,1,2],[3,null,80,3,null],[4,6,150,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["evasion-engrams-necrons","nebuloscope-necrons","scouts","shadowloom-necrons","shieldvanes-necrons","reanimation-protocols-necrons"],"profiles":[{"name":"Tomb Blades","stats":{"M":"12\"","T":"5","SV":"4+","W":"2","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"Flying base (small)","weapons":[{"id":"close-combat-weapon","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"1","skill":"4+","s":"4","ap":"0","d":"1","abilities":[]}]},{"id":"particle-beamer","name":"Particle beamer","type":"ranged","profiles":[{"name":"Particle beamer","range":"18\"","a":"D6","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Blast","Devastating Wounds"]}]},{"id":"twin-gauss-blaster","name":"Twin gauss blaster","type":"ranged","profiles":[{"name":"Twin gauss blaster","range":"24\"","a":"2","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Lethal Hits","Twin-linked"]}]},{"id":"twin-tesla-carbine","name":"Twin tesla carbine","type":"ranged","profiles":[{"name":"Twin tesla carbine","range":"24\"","a":"2","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Assault","Sustained Hits 2","Twin-linked"]}]}],"abilities":[{"id":"evasion-engrams-necrons","name":"Evasion Engrams","label":"Evasion Engrams","kind":"unit","wargear":null,"phases":["movement","shooting","charge"],"text":""},{"id":"nebuloscope-necrons","name":"Nebuloscope","label":"Nebuloscope","kind":"unit","wargear":"nebuloscope","phases":["shooting"],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 9\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"shadowloom-necrons","name":"Shadowloom","label":"Shadowloom","kind":"unit","wargear":"shadowloom","phases":[],"text":""},{"id":"shieldvanes-necrons","name":"Shieldvanes","label":"Shieldvanes","kind":"unit","wargear":"shieldvanes","phases":["movement"],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Tomb Blade","min":3,"max":6,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon":"Close combat weapon","particle-beamer":"Particle beamer","twin-gauss-blaster":"Twin gauss blaster","twin-tesla-carbine":"Twin tesla carbine","nebuloscope":"Nebuloscope","shadowloom":"Shadowloom","shieldvanes":"Shieldvanes"},"loadout":{"rows":[{"name":"Tomb Blade","label":"Tomb Blade","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["nebuloscope",1]],[["shadowloom",1]]]},{"picks":1,"repeats":false,"choices":[[],[["shieldvanes",1]]]},{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1]]]},{"picks":1,"repeats":false,"choices":[[["particle-beamer",1]],[["twin-gauss-blaster",1]],[["twin-tesla-carbine",1]]]}],"alternate":[],"template":[["close-combat-weapon",1],["twin-gauss-blaster",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0],[1]]},{"mode":"regular","picks":[[0],[0],[0],[1]]},{"mode":"regular","picks":[[0],[0],[0],[1]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[4],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0],[1]]},{"mode":"regular","picks":[[0],[0],[0],[1]]},{"mode":"regular","picks":[[0],[0],[0],[1]]},{"mode":"regular","picks":[[0],[0],[0],[1]]}]],"unit":[]}}]},{"models":5,"splits":[{"rows":[5],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0],[1]]},{"mode":"regular","picks":[[0],[0],[0],[1]]},{"mode":"regular","picks":[[0],[0],[0],[1]]},{"mode":"regular","picks":[[0],[0],[0],[1]]},{"mode":"regular","picks":[[0],[0],[0],[1]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[6],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0],[1]]},{"mode":"regular","picks":[[0],[0],[0],[1]]},{"mode":"regular","picks":[[0],[0],[0],[1]]},{"mode":"regular","picks":[[0],[0],[0],[1]]},{"mode":"regular","picks":[[0],[0],[0],[1]]},{"mode":"regular","picks":[[0],[0],[0],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"transcendent-ctan","name":"Transcendent C\u2019tan","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Character","Fly","Transcendent C\u2019tan"],"factionKeywords":["Necrons"],"owned":["Monster","Character","Fly","Transcendent C\u2019tan","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,340,1,1],[1,null,360,2,null]],"detachmentPoints":[["pantheon-of-woe",1,null,380,1,1],["pantheon-of-woe",1,null,400,2,null]],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["ctan-shard-necrons","deadly-demise","deep-strike","enslaved-star-god-necrons","feel-no-pain","necrodermis-necrons","reanimation-protocols-necrons","transdimensional-displacement-necrons"],"profiles":[{"name":"Transcendent C\u2019tan","stats":{"M":"8\"","T":"11","SV":"3+","W":"16","LD":"6+","OC":"4","INV":"4+"},"notes":""}],"base":"60mm","weapons":[{"id":"crackling-tendrils","name":"Crackling tendrils","type":"melee","profiles":[{"name":"Crackling tendrils","range":"Melee","a":"8","skill":"2+","s":"10","ap":"-3","d":"D6","abilities":["Sustained Hits 1"]}]},{"id":"seismic-assault","name":"Seismic assault","type":"ranged","profiles":[{"name":"Seismic assault","range":"12\"","a":"6","skill":"2+","s":"8","ap":"-2","d":"2","abilities":["Assault","Sustained Hits 1"]}]}],"abilities":[{"id":"ctan-shard-necrons","name":"C\u2019tan Shard","label":"C\u2019tan Shard","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"enslaved-star-god-necrons","name":"Enslaved Star God","label":"Enslaved Star God","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 5+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"necrodermis-necrons","name":"Necrodermis","label":"Necrodermis","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"transdimensional-displacement-necrons","name":"Transdimensional Displacement","label":"Transdimensional Displacement","kind":"unit","wargear":null,"phases":["movement"],"text":""}],"transport":null,"rows":[{"name":"Transcendent C\u2019tan","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":true,"nonCharacterWarlord":false,"noEnhancement":true}],"items":{"crackling-tendrils":"Crackling tendrils","seismic-assault":"Seismic assault"},"loadout":{"rows":[{"name":"Transcendent C\u2019tan","label":"Transcendent C\u2019tan","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["crackling-tendrils",1],["seismic-assault",1]]]}],"alternate":[],"template":[["crackling-tendrils",1],["seismic-assault",1]],"bare":0,"caps":[["crackling-tendrils",1],["seismic-assault",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"trazyn-the-infinite","name":"Trazyn the Infinite","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Noble","Trazyn the Infinite"],"factionKeywords":["Necrons"],"owned":["Infantry","Character","Epic Hero","Noble","Trazyn the Infinite","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,60,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["ancient-collector-necrons","leader","surrogate-hosts-necrons","reanimation-protocols-necrons"],"profiles":[{"name":"Trazyn the Infinite","stats":{"M":"5\"","T":"5","SV":"2+","W":"6","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"25mm","weapons":[{"id":"empathic-obliterator","name":"Empathic Obliterator","type":"melee","profiles":[{"name":"Empathic Obliterator","range":"Melee","a":"4","skill":"2+","s":"7","ap":"0","d":"D3","abilities":["Sustained Hits D3"]}]}],"abilities":[{"id":"ancient-collector-necrons","name":"Ancient Collector","label":"Ancient Collector","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"surrogate-hosts-necrons","name":"Surrogate Hosts","label":"Surrogate Hosts","kind":"unit","wargear":null,"phases":["command","shooting","fight"],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Trazyn the Infinite","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"empathic-obliterator":"Empathic Obliterator"},"loadout":{"rows":[{"name":"Trazyn the Infinite","label":"Trazyn the Infinite","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["empathic-obliterator",1]]]}],"alternate":[],"template":[["empathic-obliterator",1]],"bare":0,"caps":[["empathic-obliterator",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["immortals","lychguard","necron-warriors"],"groups":[]}},{"id":"triarch-praetorians","name":"Triarch Praetorians","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Fly","Triarch","Praetorians","Triarch Praetorians"],"factionKeywords":["Necrons"],"owned":["Infantry","Fly","Triarch","Praetorians","Triarch Praetorians","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,80,null,null],[6,10,160,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deep-strike","relentless-combatants-necrons","reanimation-protocols-necrons"],"profiles":[{"name":"Triarch Praetorians","stats":{"M":"10\"","T":"5","SV":"3+","W":"2","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"particle-caster","name":"Particle caster","type":"ranged","profiles":[{"name":"Particle caster","range":"12\"","a":"3","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Devastating Wounds","Pistol"]}]},{"id":"rod-of-covenant","name":"Rod of covenant","type":"ranged","profiles":[{"name":"Ranged","range":"12\"","a":"1","skill":"3+","s":"5","ap":"-2","d":"2","abilities":[]},{"name":"Melee","range":"Melee","a":"3","skill":"3+","s":"5","ap":"-2","d":"2","abilities":[]}]},{"id":"voidblade","name":"Voidblade","type":"melee","profiles":[{"name":"Voidblade","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"1","abilities":[]}]}],"abilities":[{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"relentless-combatants-necrons","name":"Relentless Combatants","label":"Relentless Combatants","kind":"unit","wargear":null,"phases":["charge"],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Triarch Praetorian","min":5,"max":10,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"particle-caster":"Particle caster","rod-of-covenant":"Rod of covenant","voidblade":"Voidblade"},"loadout":{"rows":[{"name":"Triarch Praetorian","label":"Triarch Praetorian","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["particle-caster",1],["voidblade",1]],[["rod-of-covenant",1]]]}],"alternate":[],"template":[["rod-of-covenant",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[{"row":"Triarch Praetorian","choices":[{"items":[["particle-caster",1],["voidblade",1]],"substitute":false},{"items":[["rod-of-covenant",1]],"substitute":false}]}]},"sizes":[{"models":5,"splits":[{"rows":[5],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[6],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[7],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[8],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[9],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[10],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"triarch-stalker","name":"Triarch Stalker","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Triarch","Stalker","Frame","Triarch Stalker"],"factionKeywords":["Necrons"],"owned":["Vehicle","Walker","Triarch","Stalker","Frame","Triarch Stalker","Necrons"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,110,1,2],[1,null,120,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["targeting-relay-necrons","scouts","deadly-demise","reanimation-protocols-necrons"],"profiles":[{"name":"Triarch Stalker","stats":{"M":"8\"","T":"8","SV":"3+","W":"12","LD":"7+","OC":"4","INV":"4+"},"notes":""}],"base":"Hull","weapons":[{"id":"heat-ray","name":"Heat ray","type":"ranged","profiles":[{"name":"Dispersed","range":"12\"","a":"2D6","skill":"N/A","s":"5","ap":"-1","d":"1","abilities":["Ignores Cover","Torrent"]},{"name":"Focused","range":"18\"","a":"2","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Melta 4"]}]},{"id":"heavy-gauss-cannon-array","name":"Heavy gauss cannon array","type":"ranged","profiles":[{"name":"Heavy gauss cannon array","range":"24\"","a":"6","skill":"3+","s":"8","ap":"-2","d":"2","abilities":["Lethal Hits"]}]},{"id":"particle-shredder","name":"Particle shredder","type":"ranged","profiles":[{"name":"Particle shredder","range":"18\"","a":"D6+6","skill":"2+","s":"7","ap":"0","d":"1","abilities":["Blast","Devastating Wounds"]}]},{"id":"stalkers-forelimbs","name":"Stalker\u2019s forelimbs","type":"melee","profiles":[{"name":"Stalker\u2019s forelimbs","range":"Melee","a":"4","skill":"3+","s":"7","ap":"-1","d":"3","abilities":[]}]}],"abilities":[{"id":"targeting-relay-necrons","name":"Targeting Relay","label":"Targeting Relay","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 8\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"reanimation-protocols-necrons","name":"Reanimation Protocols","label":"Reanimation Protocols","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Triarch Stalker","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"heat-ray":"Heat ray","heavy-gauss-cannon-array":"Heavy gauss cannon array","particle-shredder":"Particle shredder","stalkers-forelimbs":"Stalker\u2019s forelimbs"},"loadout":{"rows":[{"name":"Triarch Stalker","label":"Triarch Stalker","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["heat-ray",1]],[["heavy-gauss-cannon-array",1]],[["particle-shredder",1]]]},{"picks":1,"repeats":false,"choices":[[["stalkers-forelimbs",1]]]}],"alternate":[],"template":[["heat-ray",1],["stalkers-forelimbs",1]],"bare":0,"caps":[["heat-ray",1],["heavy-gauss-cannon-array",1],["particle-shredder",1],["stalkers-forelimbs",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null}],"detachments":[{"id":"annihilation-legion","name":"Annihilation Legion","dp":2,"forceDispositions":["Purge the Foe"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"annihilation-protocol-necrons","name":"Annihilation Protocol","text":"","phases":["shooting","charge"]}],"enhancements":[{"id":"eternal-madness-annihilation-legion-necrons","name":"Eternal Madness","cost":20,"detachmentId":"annihilation-legion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Necrons"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"ingrained-superiority-annihilation-legion-necrons","name":"Ingrained Superiority","cost":5,"detachmentId":"annihilation-legion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Necrons"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"soulless-reaper-annihilation-legion-necrons","name":"Soulless Reaper","cost":15,"detachmentId":"annihilation-legion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Destroyer Cult"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"eldritch-nightmare-annihilation-legion-necrons","name":"Eldritch Nightmare","cost":10,"detachmentId":"annihilation-legion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Destroyer Cult"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"masks-of-death-annihilation-legion-necrons","name":"MASKS OF DEATH","cp":1,"type":"strategic-ploy","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"the-spoor-of-frailty-annihilation-legion-necrons","name":"THE SPOOR OF FRAILTY","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"murderous-reanimation-annihilation-legion-necrons","name":"MURDEROUS REANIMATION","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"pitiless-hunters-annihilation-legion-necrons","name":"PITILESS HUNTERS","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"blood-fuelled-cruelty-annihilation-legion-necrons","name":"BLOOD-FUELLED CRUELTY","cp":1,"type":"battle-tactic","phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"insanitys-ire-annihilation-legion-necrons","name":"INSANITY\u2019S IRE","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"awakened-dynasty","name":"Awakened Dynasty","dp":3,"forceDispositions":["Take and Hold","Priority Assets"],"tags":["dynasty"],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"command-protocols-necrons","name":"Command Protocols","text":"","phases":["shooting","fight"]}],"enhancements":[{"id":"veil-of-darkness-awakened-dynasty-necrons","name":"Veil of Darkness","cost":20,"detachmentId":"awakened-dynasty","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Necrons"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"nether-realm-casket-awakened-dynasty-necrons","name":"Nether-realm Casket","cost":20,"detachmentId":"awakened-dynasty","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Necrons"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"phasal-subjugator-aura-awakened-dynasty-necrons","name":"Phasal Subjugator (Aura)","cost":35,"detachmentId":"awakened-dynasty","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Necrons"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"enaegic-dermal-bond-awakened-dynasty-necrons","name":"Enaegic Dermal Bond","cost":30,"detachmentId":"awakened-dynasty","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Necrons"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"protocol-of-the-eternal-revenant-awakened-dynasty-necrons","name":"PROTOCOL OF THE ETERNAL REVENANT","cp":1,"type":"epic-deed","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Character","Infantry","Necrons"],"text":""},{"id":"protocol-of-the-undying-legions-awakened-dynasty-necrons","name":"PROTOCOL OF THE UNDYING LEGIONS","cp":1,"type":"strategic-ploy","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Necrons"],"text":""},{"id":"protocol-of-the-hungry-void-awakened-dynasty-necrons","name":"PROTOCOL OF THE HUNGRY VOID","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Necrons"],"text":""},{"id":"protocol-of-the-sudden-storm-awakened-dynasty-necrons","name":"PROTOCOL OF THE SUDDEN STORM","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Necrons"],"text":""},{"id":"protocol-of-the-conquering-tyrant-awakened-dynasty-necrons","name":"PROTOCOL OF THE CONQUERING TYRANT","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Necrons"],"text":""},{"id":"protocol-of-the-vengeful-stars-awakened-dynasty-necrons","name":"PROTOCOL OF THE VENGEFUL STARS","cp":2,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Character","Necrons"],"text":""}]},{"id":"canoptek-court","name":"Canoptek Court","dp":2,"forceDispositions":["Take and Hold"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"power-matrix-necrons","name":"Power Matrix","text":"","phases":["command","movement","shooting","charge","fight"]}],"enhancements":[{"id":"dimensional-sanctum-canoptek-court-necrons","name":"Dimensional Sanctum","cost":20,"detachmentId":"canoptek-court","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Cryptek"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"hyperphasic-fulcrum-canoptek-court-necrons","name":"Hyperphasic Fulcrum","cost":15,"detachmentId":"canoptek-court","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Cryptek"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"autodivinator-canoptek-court-necrons","name":"Autodivinator","cost":15,"detachmentId":"canoptek-court","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Cryptek"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"metalodermal-tesla-weave-canoptek-court-necrons","name":"Metalodermal Tesla Weave","cost":10,"detachmentId":"canoptek-court","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Cryptek"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"curse-of-the-cryptek-canoptek-court-necrons","name":"CURSE OF THE CRYPTEK","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Cryptek"],"text":""},{"id":"cynosure-of-eradication-canoptek-court-necrons","name":"CYNOSURE OF ERADICATION","cp":2,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"solar-pulse-canoptek-court-necrons","name":"SOLAR PULSE","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Cryptek"],"text":""},{"id":"reactive-subroutines-canoptek-court-necrons","name":"REACTIVE SUBROUTINES","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Canoptek"],"text":""},{"id":"countertemporal-shift-canoptek-court-necrons","name":"COUNTERTEMPORAL SHIFT","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Canoptek"],"text":""},{"id":"suboptimal-facade-canoptek-court-necrons","name":"SUBOPTIMAL FACADE","cp":1,"type":"strategic-ploy","phases":["charge"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Canoptek"],"text":""}]},{"id":"cryptek-conclave","name":"Cryptek Conclave","dp":2,"forceDispositions":["Priority Assets"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"technosorcerous-augmentations-necrons","name":"Technosorcerous Augmentations","text":"","phases":["shooting"]}],"enhancements":[{"id":"quantum-abacus-cryptek-conclave-necrons","name":"Quantum Abacus","cost":15,"detachmentId":"cryptek-conclave","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Necrons"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"atomic-disintegrators-cryptek-conclave-necrons","name":"Atomic Disintegrators","cost":10,"detachmentId":"cryptek-conclave","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Cryptek"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"gauntlet-of-compression-cryptek-conclave-necrons","name":"Gauntlet of Compression","cost":20,"detachmentId":"cryptek-conclave","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Necrons"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"gravitic-bolas-cryptek-conclave-necrons","name":"Gravitic Bolas","cost":15,"detachmentId":"cryptek-conclave","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Cryptek"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"molecular-targeting-cryptek-conclave-necrons","name":"MOLECULAR TARGETING","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Necrons"],"text":""},{"id":"microscarab-swarm-cryptek-conclave-necrons","name":"MICROSCARAB SWARM","cp":1,"type":"wargear","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Cryptek","Infantry"],"text":""},{"id":"animus-curse-cryptek-conclave-necrons","name":"ANIMUS CURSE","cp":1,"type":"wargear","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Cryptek"],"text":""},{"id":"synergistic-empowerment-cryptek-conclave-necrons","name":"SYNERGISTIC EMPOWERMENT","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Cryptek"],"text":""},{"id":"untapped-power-cryptek-conclave-necrons","name":"UNTAPPED POWER","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Cryptek"],"text":""},{"id":"potentiality-syphon-cryptek-conclave-necrons","name":"POTENTIALITY SYPHON","cp":1,"type":"strategic-ploy","phases":["command"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Necrons"],"text":""}]},{"id":"cursed-legion","name":"Cursed Legion","dp":2,"forceDispositions":["Purge the Foe"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"cold-fervour-necrons","name":"Cold Fervour","text":"","phases":[]}],"enhancements":[{"id":"destroyer-ankh-cursed-legion-necrons","name":"Destroyer Ankh","cost":20,"detachmentId":"cursed-legion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Catacomb Command Barge"],["Overlord"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"murdermind-cursed-legion-necrons","name":"Murdermind","cost":15,"detachmentId":"cursed-legion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Cryptek"]],"datasheetGroups":[],"excluded":[],"bodyguards":["lokhust-destroyers","lokhust-heavy-destroyers","ophydian-destroyers","skorpekh-destroyers"],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"mark-of-the-nekrosor-cursed-legion-necrons","name":"Mark of the Nekrosor","cost":20,"detachmentId":"cursed-legion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Destroyer Cult"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"cursed-circlet-cursed-legion-necrons","name":"Cursed Circlet","cost":25,"detachmentId":"cursed-legion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Destroyer Cult"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"methodical-murder-cursed-legion-necrons","name":"METHODICAL MURDER","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Necrons"],"text":""},{"id":"image-of-death-cursed-legion-necrons","name":"IMAGE OF DEATH","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Destroyer Cult"],"text":""},{"id":"mortis-protocols-cursed-legion-necrons","name":"MORTIS PROTOCOLS","cp":1,"type":"strategic-ploy","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Necrons"],"text":""},{"id":"driven-to-butchery-cursed-legion-necrons","name":"DRIVEN TO BUTCHERY","cp":1,"type":"strategic-ploy","phases":["charge","shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Destroyer Cult"],"text":""},{"id":"spreading-madness-cursed-legion-necrons","name":"SPREADING MADNESS","cp":1,"type":"battle-tactic","phases":["charge"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Necrons"],"text":""},{"id":"unnatural-aggression-cursed-legion-necrons","name":"UNNATURAL AGGRESSION","cp":2,"type":"strategic-ploy","phases":["charge"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Necrons"],"text":""}]},{"id":"hand-of-the-dynasty","name":"Hand of the Dynasty","dp":1,"forceDispositions":["Take and Hold"],"tags":["dynasty"],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"hypermotility-protocols-necrons","name":"Hypermotility Protocols","text":"","phases":[]}],"enhancements":[{"id":"enlivened-sentinels-upgrade-hand-of-the-dynasty-necrons","name":"Enlivened Sentinels (Upgrade)","cost":20,"detachmentId":"hand-of-the-dynasty","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["necron-warriors",["Necrons"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"tools-of-dominion-upgrade-hand-of-the-dynasty-necrons","name":"Tools of Dominion (Upgrade)","cost":15,"detachmentId":"hand-of-the-dynasty","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["immortals",["Necrons"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"nanosaturation-hand-of-the-dynasty-necrons","name":"Nanosaturation","cp":1,"type":null,"phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"dominance-protocols-hand-of-the-dynasty-necrons","name":"Dominance Protocols","cp":1,"type":null,"phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Immortals"],"text":""},{"id":"will-of-the-conqueror-hand-of-the-dynasty-necrons","name":"Will of the Conqueror","cp":1,"type":null,"phases":["movement"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"hypercrypt-legion","name":"Hypercrypt Legion","dp":2,"forceDispositions":["Reconnaissance"],"tags":["hypercrypt"],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"hyperphasing-necrons","name":"Hyperphasing","text":"","phases":["movement"]}],"enhancements":[{"id":"dimensional-overseer-hypercrypt-legion-necrons","name":"Dimensional Overseer","cost":25,"detachmentId":"hypercrypt-legion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Necrons"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"arisen-tyrant-hypercrypt-legion-necrons","name":"Arisen Tyrant","cost":25,"detachmentId":"hypercrypt-legion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Necrons"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"hyperspatial-transfer-node-hypercrypt-legion-necrons","name":"Hyperspatial Transfer Node","cost":15,"detachmentId":"hypercrypt-legion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Necrons"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"osteoclave-fulcrum-hypercrypt-legion-necrons","name":"Osteoclave Fulcrum","cost":20,"detachmentId":"hypercrypt-legion","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Necrons"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"hyperphasic-recall-hypercrypt-legion-necrons","name":"HYPERPHASIC RECALL","cp":2,"type":"strategic-ploy","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"quantum-deflection-hypercrypt-legion-necrons","name":"QUANTUM DEFLECTION","cp":1,"type":"wargear","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Necrons","Vehicle"],"text":""},{"id":"reanimation-crypts-hypercrypt-legion-necrons","name":"REANIMATION CRYPTS","cp":1,"type":"strategic-ploy","phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Necrons"],"text":""},{"id":"cosmic-precision-hypercrypt-legion-necrons","name":"COSMIC PRECISION","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Necrons"],"text":""},{"id":"dimensional-corridor-hypercrypt-legion-necrons","name":"DIMENSIONAL CORRIDOR","cp":2,"type":"strategic-ploy","phases":["charge"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Necrons"],"text":""},{"id":"entropic-damping-hypercrypt-legion-necrons","name":"ENTROPIC DAMPING","cp":1,"type":"wargear","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Titanic"],"text":""}]},{"id":"obeisance-phalanx","name":"Obeisance Phalanx","dp":2,"forceDispositions":["Disruption"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"worthy-foes-necrons","name":"Worthy Foes","text":"","phases":["command","shooting","fight"]}],"enhancements":[{"id":"honourable-combatant-obeisance-phalanx-necrons","name":"Honourable Combatant","cost":10,"detachmentId":"obeisance-phalanx","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Overlord"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"unflinching-will-obeisance-phalanx-necrons","name":"Unflinching Will","cost":20,"detachmentId":"obeisance-phalanx","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Overlord"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"warrior-noble-obeisance-phalanx-necrons","name":"Warrior Noble","cost":15,"detachmentId":"obeisance-phalanx","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Overlord"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"eternal-conqueror-obeisance-phalanx-necrons","name":"Eternal Conqueror","cost":25,"detachmentId":"obeisance-phalanx","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Overlord"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"your-time-is-nigh-obeisance-phalanx-necrons","name":"YOUR TIME IS NIGH","cp":1,"type":"epic-deed","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Necrons"],"text":""},{"id":"enslaved-artifice-obeisance-phalanx-necrons","name":"ENSLAVED ARTIFICE","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Necrons"],"text":""},{"id":"nanoassembly-protocols-obeisance-phalanx-necrons","name":"NANOASSEMBLY PROTOCOLS","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Necrons","Vehicle"],"text":""},{"id":"sentinels-of-eternity-obeisance-phalanx-necrons","name":"SENTINELS OF ETERNITY","cp":1,"type":"epic-deed","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"suffer-no-rival-obeisance-phalanx-necrons","name":"SUFFER NO RIVAL","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"territorial-obsession-obeisance-phalanx-necrons","name":"TERRITORIAL OBSESSION","cp":1,"type":"strategic-ploy","phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"pantheon-of-woe","name":"Pantheon of Woe","dp":2,"forceDispositions":["Disruption"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"cosmic-distortion-necrons","name":"Cosmic Distortion","text":"","phases":["command","movement","shooting","charge","fight"]}],"enhancements":[{"id":"singularity-matrix-pantheon-of-woe-necrons","name":"Singularity Matrix","cost":45,"detachmentId":"pantheon-of-woe","upgrade":false,"maxTargets":1,"counts":false,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["C\u2019tan Shard of the Deceiver","Necrons"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"quantum-goad-pantheon-of-woe-necrons","name":"Quantum Goad","cost":45,"detachmentId":"pantheon-of-woe","upgrade":false,"maxTargets":1,"counts":false,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["C\u2019tan Shard of the Nightbringer","Necrons"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"animus-damper-pantheon-of-woe-necrons","name":"Animus Damper","cost":35,"detachmentId":"pantheon-of-woe","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["C\u2019tan Shard of the Void Dragon","Necrons"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"reletavistic-tether-pantheon-of-woe-necrons","name":"Reletavistic Tether","cost":40,"detachmentId":"pantheon-of-woe","upgrade":false,"maxTargets":1,"counts":false,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Necrons","Transcendent C\u2019tan"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"disharmonisation-cascade-pantheon-of-woe-necrons","name":"DISHARMONISATION CASCADE","cp":1,"type":"epic-deed","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Monster","Necrons"],"text":""},{"id":"molecular-erosion-pantheon-of-woe-necrons","name":"MOLECULAR EROSION","cp":1,"type":"strategic-ploy","phases":["command"],"turn":"either","timing":"once-per-phase","targetKeywords":["Monster","Necrons"],"text":""},{"id":"mass-transmogrification-pantheon-of-woe-necrons","name":"MASS TRANSMOGRIFICATION","cp":1,"type":"epic-deed","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Necrons"],"text":""},{"id":"entrophasic-aura-targeting-pantheon-of-woe-necrons","name":"ENTROPHASIC AURA TARGETING","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Necrons"],"text":""},{"id":"chronodistortion-pantheon-of-woe-necrons","name":"CHRONODISTORTION","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Necrons"],"text":""},{"id":"phase-melding-pantheon-of-woe-necrons","name":"PHASE MELDING","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Necrons"],"text":""}]},{"id":"skyshroud-spearhead","name":"Skyshroud Spearhead","dp":1,"forceDispositions":["Reconnaissance"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"transdimensional-deployment-necrons","name":"Transdimensional Deployment","text":"","phases":[]}],"enhancements":[{"id":"recursive-reanimation-upgrade-skyshroud-spearhead-necrons","name":"Recursive Reanimation (Upgrade)","cost":5,"detachmentId":"skyshroud-spearhead","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["tomb-blades",["Necrons"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"deepening-madness-upgrade-skyshroud-spearhead-necrons","name":"Deepening Madness (Upgrade)","cost":20,"detachmentId":"skyshroud-spearhead","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Destroyer Cult","Mounted"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"omnilocked-strafing-skyshroud-spearhead-necrons","name":"Omnilocked Strafing","cp":1,"type":null,"phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Mounted","Necrons"],"text":""},{"id":"evasive-protocols-skyshroud-spearhead-necrons","name":"Evasive Protocols","cp":1,"type":null,"phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Mounted","Necrons"],"text":""},{"id":"swift-as-death-skyshroud-spearhead-necrons","name":"Swift As Death","cp":1,"type":null,"phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Mounted","Necrons"],"text":""}]},{"id":"starshatter-arsenal","name":"Starshatter Arsenal","dp":3,"forceDispositions":["Priority Assets","Purge the Foe"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"relentless-onslaught-necrons","name":"Relentless Onslaught","text":"","phases":["shooting","fight"]}],"enhancements":[{"id":"dread-majesty-aura-starshatter-arsenal-necrons","name":"Dread Majesty (Aura)","cost":30,"detachmentId":"starshatter-arsenal","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Overlord"],["Catacomb Command Barge"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"miniaturised-nebuloscope-starshatter-arsenal-necrons","name":"Miniaturised Nebuloscope","cost":15,"detachmentId":"starshatter-arsenal","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Necrons"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"demanding-leader-starshatter-arsenal-necrons","name":"Demanding Leader","cost":10,"detachmentId":"starshatter-arsenal","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Necrons"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"chrono-impedance-fields-starshatter-arsenal-necrons","name":"Chrono-impedance Fields","cost":25,"detachmentId":"starshatter-arsenal","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Necrons"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"merciless-reclamation-starshatter-arsenal-necrons","name":"MERCILESS RECLAMATION","cp":2,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Necrons"],"text":""},{"id":"unyielding-forms-starshatter-arsenal-necrons","name":"UNYIELDING FORMS","cp":2,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Necrons"],"text":""},{"id":"chronoshift-starshatter-arsenal-necrons","name":"CHRONOSHIFT","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Necrons"],"text":""},{"id":"dimensional-tunnel-starshatter-arsenal-necrons","name":"DIMENSIONAL TUNNEL","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Necrons"],"text":""},{"id":"endless-servitude-starshatter-arsenal-necrons","name":"ENDLESS SERVITUDE","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Necrons"],"text":""},{"id":"reactive-reposition-starshatter-arsenal-necrons","name":"REACTIVE REPOSITION","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Necrons"],"text":""}]},{"id":"the-phaerons-armoury","name":"The Phaeron\u2019s Armoury","dp":1,"forceDispositions":["Priority Assets"],"tags":["hypercrypt"],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"empowered-engines-necrons","name":"Empowered Engines","text":"","phases":[]}],"enhancements":[{"id":"prelocational-optimiser-the-phaerons-armoury-necrons","name":"Prelocational Optimiser","cost":25,"detachmentId":"the-phaerons-armoury","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Necrons"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"mortality-shroud-aura-upgrade-the-phaerons-armoury-necrons","name":"Mortality Shroud (Aura) (Upgrade)","cost":10,"detachmentId":"the-phaerons-armoury","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["obelisk",["Necrons"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"cosmic-storm-the-phaerons-armoury-necrons","name":"Cosmic Storm","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"subsurface-quantumweave-the-phaerons-armoury-necrons","name":"Subsurface Quantumweave","cp":1,"type":null,"phases":["shooting","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Fly","Necrons","Titanic"],"text":""},{"id":"particle-pulse-the-phaerons-armoury-necrons","name":"Particle Pulse","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Fly","Necrons","Titanic"],"text":""}]}]});
+// Generated by tools/build-data.mjs from @alpaca-software/40kdc-data@1.5.5. Do not edit by hand.
+// Compact tuples:
+//   points:           [models, modelsMax|null, cost, firstCopy|null, lastCopy|null]
+//   detachmentPoints: [detachmentId, models, modelsMax|null, cost, firstCopy|null, lastCopy|null]
+//   wargearCosts:     [itemId, cost per copy]
+//   loadout items:    [itemId, count]; limit points: [fromModels, maxChoices, maxPerChoice|null]; caps: [itemId, max]
+//   sizes[].splits[]: rows = models per loadout row; loadout.rows[r][m] = { mode, picks: [slot][pick] = choice index }
+
+FACTION_LIBRARY.register({
+  id: "necrons",
+  name: "Necrons",
+  parentId: null,
+  keywords: ["Necrons"],
+  alliance: "Xenos",
+  armyRules: [
+    {
+      id: "reanimation-protocols-necrons",
+      name: "Reanimation Protocols",
+      sections: [],
+      phases: [],
+      text: "If your Army Faction is NECRONS:\n  - At the end of your Command phase:\n    For each friendly unit with the Reanimation Protocols ability: While this unit is on the battlefield, that unit resolves the Reanimation Protocols ability now.\n  - When you use Reanimation Protocols, this unit regains up to D3 lost wounds.",
+      generated: true,
+      quality: null
+    }
+  ],
+  keywordLimits: [],
+  choiceGroups: [],
+  units: [
+    {
+      id: "annihilation-barge",
+      name: "Annihilation Barge",
+      aliases: [],
+      bsdata: ["1ff-6384-ef1a-8297"],
+      itemRefs: {
+        "927a-5f3d-6d88-260": "armoured-bulk",
+        "dea3-f269-a319-129b": "gauss-cannon",
+        "ef5a-444d-fea0-ca68": "gauss-cannon",
+        "fd9a-c779-8317-26e4": "gauss-cannon",
+        "510b-ff7d-bc2d-6b1e": "tesla-cannon",
+        "e2e6-5edd-5585-9c0d": "tesla-cannon",
+        "a25e-3494-a594-4b39": "twin-tesla-destructor",
+        "c003-63df-e497-62f1": "twin-tesla-destructor",
+        "eb36-d3cc-bde0-aa1b": "twin-tesla-destructor"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Fly", "Annihilation Barge", "Frame"],
+      factionKeywords: ["Necrons"],
+      owned: ["Vehicle", "Fly", "Annihilation Barge", "Frame", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 100, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["malevolent-arcing-necrons", "deadly-demise", "reanimation-protocols-necrons"],
+      profiles: [{ name: "Annihilation Barge", stats: { M: "10\"", T: "8", SV: "3+", W: "9", LD: "7+", OC: "3", INV: "4+" }, notes: "" }],
+      base: "Flying base (large)",
+      weapons: [
+        {
+          id: "armoured-bulk",
+          name: "Armoured bulk",
+          type: "melee",
+          profiles: [{ name: "Armoured bulk", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "gauss-cannon",
+          name: "Gauss cannon",
+          type: "ranged",
+          profiles: [{ name: "Gauss cannon", range: "24\"", a: "3", skill: "3+", s: "5", ap: "-2", d: "2", abilities: ["Lethal Hits"] }]
+        },
+        {
+          id: "tesla-cannon",
+          name: "Tesla cannon",
+          type: "ranged",
+          profiles: [{ name: "Tesla cannon", range: "24\"", a: "4", skill: "3+", s: "6", ap: "0", d: "1", abilities: ["Sustained Hits 2"] }]
+        },
+        {
+          id: "twin-tesla-destructor",
+          name: "Twin tesla destructor",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin tesla destructor",
+              range: "36\"",
+              a: "6",
+              skill: "3+",
+              s: "8",
+              ap: "0",
+              d: "2",
+              abilities: ["Sustained Hits 2", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "malevolent-arcing-necrons",
+          name: "Malevolent Arcing",
+          label: "Malevolent Arcing",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "During your Shooting phase:\n  - When this model selects its targets with twin tesla destructor weapons:\n    For each enemy unit that is the same unit as the target unit or an enemy unit within 3\" of the target unit:\n      - Roll one D6: on a 5+, that unit is struck by arcing energies until the end of the phase.\n  - After this model resolves its attacks:\n    For each unit that is struck by arcing energies: That unit suffers D3 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 1",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Annihilation Barge",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-bulk": "Armoured bulk",
+        "gauss-cannon": "Gauss cannon",
+        "tesla-cannon": "Tesla cannon",
+        "twin-tesla-destructor": "Twin tesla destructor"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Annihilation Barge",
+            label: "Annihilation Barge",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["armoured-bulk", 1], ["twin-tesla-destructor", 1]]] },
+              { picks: 1, repeats: false, choices: [[["gauss-cannon", 1]], [["tesla-cannon", 1]]] }
+            ],
+            alternate: [],
+            template: [["armoured-bulk", 1], ["gauss-cannon", 1], ["twin-tesla-destructor", 1]],
+            bare: 0,
+            caps: [["armoured-bulk", 1], ["gauss-cannon", 1], ["tesla-cannon", 1], ["twin-tesla-destructor", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "ctan-shard-of-the-deceiver",
+      name: "C\u2019tan Shard of the Deceiver",
+      aliases: [],
+      bsdata: ["e09-d7d6-e4e3-42c1"],
+      itemRefs: { "bee1-a163-9f4f-6241": "cosmic-insanity", "19b5-6b30-2382-7eab": "golden-fists" },
+      role: "epic-hero",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Character", "Epic Hero", "Fly", "C\u2019tan Shard of the Deceiver"],
+      factionKeywords: ["Necrons"],
+      owned: ["Monster", "Character", "Epic Hero", "Fly", "C\u2019tan Shard of the Deceiver", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 330, null, null]],
+      detachmentPoints: [["pantheon-of-woe", 1, null, 375, null, null]],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deadly-demise",
+        "deep-strike",
+        "enslaved-star-god-necrons",
+        "feel-no-pain",
+        "grand-illusion-necrons",
+        "necrodermis-necrons",
+        "reanimation-protocols-necrons",
+        "stealth"
+      ],
+      profiles: [
+        {
+          name: "C\u2019tan Shard of the Deceiver",
+          stats: { M: "8\"", T: "11", SV: "3+", W: "16", LD: "6+", OC: "4", INV: "4+" },
+          notes: ""
+        }
+      ],
+      base: "40mm",
+      weapons: [
+        {
+          id: "cosmic-insanity",
+          name: "Cosmic insanity",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Cosmic insanity",
+              range: "18\"",
+              a: "6",
+              skill: "2+",
+              s: "6",
+              ap: "-2",
+              d: "2",
+              abilities: ["Anti-Character 4+", "Devastating Wounds", "Precision"]
+            }
+          ]
+        },
+        {
+          id: "golden-fists",
+          name: "Golden fists",
+          type: "melee",
+          profiles: [{ name: "Golden fists", range: "Melee", a: "8", skill: "2+", s: "10", ap: "-3", d: "3", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "enslaved-star-god-necrons",
+          name: "Enslaved Star God",
+          label: "Enslaved Star God",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "This unit cannot be your Warlord.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 5+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "grand-illusion-necrons",
+          name: "Grand Illusion",
+          label: "Grand Illusion",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "After deployment, you can use this ability:\n  - Select up to 3 friendly NECRONS units:\n    - For each selected unit:\n      Choose one of the following:\n        - That unit can be set up on the battlefield.\n        - That unit can be placed into Strategic Reserves, ignoring any limits on units in Strategic Reserves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "necrodermis-necrons",
+          name: "Necrodermis",
+          label: "Necrodermis",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Subtract 1 from the Damage characteristic of the attacking unit's attacks.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "C\u2019tan Shard of the Deceiver",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: true,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "cosmic-insanity": "Cosmic insanity", "golden-fists": "Golden fists" },
+      loadout: {
+        rows: [
+          {
+            name: "C\u2019tan Shard of the Deceiver",
+            label: "C\u2019tan Shard of the Deceiver",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["cosmic-insanity", 1], ["golden-fists", 1]]] }],
+            alternate: [],
+            template: [["cosmic-insanity", 1], ["golden-fists", 1]],
+            bare: 0,
+            caps: [["cosmic-insanity", 1], ["golden-fists", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "ctan-shard-of-the-nightbringer",
+      name: "C\u2019tan Shard of the Nightbringer",
+      aliases: [],
+      bsdata: ["f926-a2fe-3494-24b7"],
+      itemRefs: { "126c-786a-9cdc-4362": "gaze-of-death", "75f-98fd-e088-a7e6": "scythe-of-the-nightbringer" },
+      role: "epic-hero",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Character", "Epic Hero", "Fly", "C\u2019tan Shard of the Nightbringer"],
+      factionKeywords: ["Necrons"],
+      owned: ["Monster", "Character", "Epic Hero", "Fly", "C\u2019tan Shard of the Nightbringer", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 360, null, null]],
+      detachmentPoints: [["pantheon-of-woe", 1, null, 405, null, null]],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deadly-demise",
+        "deep-strike",
+        "drain-life-necrons",
+        "enslaved-star-god-necrons",
+        "feel-no-pain",
+        "necrodermis-necrons",
+        "reanimation-protocols-necrons"
+      ],
+      profiles: [
+        {
+          name: "C\u2019tan Shard of the Nightbringer",
+          stats: { M: "10\"", T: "11", SV: "3+", W: "16", LD: "6+", OC: "4", INV: "4+" },
+          notes: ""
+        }
+      ],
+      base: "90mm",
+      weapons: [
+        {
+          id: "gaze-of-death",
+          name: "Gaze of death",
+          type: "ranged",
+          profiles: [{ name: "Gaze of death", range: "18\"", a: "D3", skill: "2+", s: "12", ap: "-3", d: "D6+3", abilities: [] }]
+        },
+        {
+          id: "scythe-of-the-nightbringer",
+          name: "Scythe of the Nightbringer",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "14", skill: "2+", s: "8", ap: "-2", d: "2", abilities: [] },
+            { name: "Strike", range: "Melee", a: "6", skill: "2+", s: "14", ap: "-4", d: "D6+2", abilities: ["Devastating Wounds"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "drain-life-necrons",
+          name: "Drain Life",
+          label: "Drain Life",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "At the end of the Fight phase:\n  For each enemy unit within 6\" of this model:\n    - Roll one D6: on a 4+, that unit suffers D3 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "enslaved-star-god-necrons",
+          name: "Enslaved Star God",
+          label: "Enslaved Star God",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "This unit cannot be your Warlord.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 5+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "necrodermis-necrons",
+          name: "Necrodermis",
+          label: "Necrodermis",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Subtract 1 from the Damage characteristic of the attacking unit's attacks.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "C\u2019tan Shard of the Nightbringer",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: true,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "gaze-of-death": "Gaze of death", "scythe-of-the-nightbringer": "Scythe of the Nightbringer" },
+      loadout: {
+        rows: [
+          {
+            name: "C\u2019tan Shard of the Nightbringer",
+            label: "C\u2019tan Shard of the Nightbringer",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["gaze-of-death", 1], ["scythe-of-the-nightbringer", 1]]] }],
+            alternate: [],
+            template: [["gaze-of-death", 1], ["scythe-of-the-nightbringer", 1]],
+            bare: 0,
+            caps: [["gaze-of-death", 1], ["scythe-of-the-nightbringer", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "ctan-shard-of-the-void-dragon",
+      name: "C\u2019tan Shard of the Void Dragon",
+      aliases: [],
+      bsdata: ["8065-e9c0-dcb5-be1d"],
+      itemRefs: {
+        "4cf5-d9c7-4cac-7ab3": "canoptek-tail-blades",
+        "3575-502f-fe7d-bee9": "spear-of-the-void-dragon",
+        "da3b-9486-fc3b-7ccd": "voltaic-storm"
+      },
+      role: "epic-hero",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Character", "Epic Hero", "Fly", "C\u2019tan Shard of the Void Dragon"],
+      factionKeywords: ["Necrons"],
+      owned: ["Monster", "Character", "Epic Hero", "Fly", "C\u2019tan Shard of the Void Dragon", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 345, null, null]],
+      detachmentPoints: [["pantheon-of-woe", 1, null, 380, null, null]],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deadly-demise",
+        "deep-strike",
+        "enslaved-star-god-necrons",
+        "feel-no-pain",
+        "matter-absorption-necrons",
+        "necrodermis-necrons",
+        "reanimation-protocols-necrons"
+      ],
+      profiles: [
+        {
+          name: "C\u2019tan Shard of the Void Dragon",
+          stats: { M: "10\"", T: "11", SV: "3+", W: "16", LD: "6+", OC: "4", INV: "4+" },
+          notes: ""
+        }
+      ],
+      base: "80mm",
+      weapons: [
+        {
+          id: "canoptek-tail-blades",
+          name: "Canoptek tail blades",
+          type: "melee",
+          profiles: [
+            { name: "Canoptek tail blades", range: "Melee", a: "6", skill: "2+", s: "6", ap: "-1", d: "1", abilities: ["Extra Attacks"] }
+          ]
+        },
+        {
+          id: "spear-of-the-void-dragon",
+          name: "Spear of the Void Dragon",
+          type: "ranged",
+          profiles: [
+            { name: "Ranged", range: "12\"", a: "D3", skill: "2+", s: "8", ap: "-3", d: "D6+2", abilities: ["Anti-Vehicle 2+"] },
+            { name: "Sweep", range: "Melee", a: "10", skill: "2+", s: "8", ap: "-1", d: "2", abilities: [] },
+            { name: "Strike", range: "Melee", a: "5", skill: "2+", s: "12", ap: "-4", d: "D6+2", abilities: ["Anti-Vehicle 2+"] }
+          ]
+        },
+        {
+          id: "voltaic-storm",
+          name: "Voltaic storm",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Voltaic storm",
+              range: "18\"",
+              a: "D6+3",
+              skill: "2+",
+              s: "7",
+              ap: "-1",
+              d: "2",
+              abilities: ["Blast", "Sustained Hits 2"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "enslaved-star-god-necrons",
+          name: "Enslaved Star God",
+          label: "Enslaved Star God",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "This unit cannot be your Warlord.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 5+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "matter-absorption-necrons",
+          name: "Matter Absorption",
+          label: "Matter Absorption",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "At the start of your Shooting phase:\n  - Select one enemy VEHICLE unit within 12\" of this model:\n    - Roll one D6: on a 2+, that unit suffers D3 mortal wounds; this model regains up to D3 lost wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "necrodermis-necrons",
+          name: "Necrodermis",
+          label: "Necrodermis",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Subtract 1 from the Damage characteristic of the attacking unit's attacks.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "C\u2019tan Shard of the Void Dragon",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: true,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "canoptek-tail-blades": "Canoptek tail blades",
+        "spear-of-the-void-dragon": "Spear of the Void Dragon",
+        "voltaic-storm": "Voltaic storm"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "C\u2019tan Shard of the Void Dragon",
+            label: "C\u2019tan Shard of the Void Dragon",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["canoptek-tail-blades", 1], ["spear-of-the-void-dragon", 1], ["voltaic-storm", 1]]] }
+            ],
+            alternate: [],
+            template: [["canoptek-tail-blades", 1], ["spear-of-the-void-dragon", 1], ["voltaic-storm", 1]],
+            bare: 0,
+            caps: [["canoptek-tail-blades", 1], ["spear-of-the-void-dragon", 1], ["voltaic-storm", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "canoptek-doomstalker",
+      name: "Canoptek Doomstalker",
+      aliases: [],
+      bsdata: ["ff8f-2e43-8af1-3470"],
+      itemRefs: {
+        "5edb-d0a-d124-1957": "doomsday-blaster",
+        "3c3c-3338-d05-da67": "doomstalker-limbs",
+        "a8e7-20a4-a9-49fa": "twin-gauss-flayer"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Canoptek", "Doomstalker", "Canoptek Doomstalker"],
+      factionKeywords: ["Necrons"],
+      owned: ["Vehicle", "Walker", "Canoptek", "Doomstalker", "Canoptek Doomstalker", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 130, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["sentinel-construct-necrons", "deadly-demise", "damaged", "reanimation-protocols-necrons"],
+      profiles: [{ name: "Canoptek Doomstalker", stats: { M: "8\"", T: "8", SV: "3+", W: "12", LD: "8+", OC: "4", INV: "4+" }, notes: "" }],
+      base: "90mm",
+      weapons: [
+        {
+          id: "doomsday-blaster",
+          name: "Doomsday blaster",
+          type: "ranged",
+          profiles: [
+            { name: "Doomsday blaster", range: "48\"", a: "D6+1", skill: "4+", s: "14", ap: "-3", d: "3", abilities: ["Blast", "Heavy"] }
+          ]
+        },
+        {
+          id: "doomstalker-limbs",
+          name: "Doomstalker limbs",
+          type: "melee",
+          profiles: [{ name: "Doomstalker limbs", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "twin-gauss-flayer",
+          name: "Twin gauss flayer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin gauss flayer",
+              range: "24\"",
+              a: "1",
+              skill: "4+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Lethal Hits", "Rapid Fire 1", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "sentinel-construct-necrons",
+          name: "Sentinel Construct",
+          label: "Sentinel Construct",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "shooting"],
+          text: "When you target this unit with the Fire Overwatch Stratagem, for this activation, this unit's Hit rolls succeed only on an unmodified 5+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Canoptek Doomstalker",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "doomsday-blaster": "Doomsday blaster", "doomstalker-limbs": "Doomstalker limbs", "twin-gauss-flayer": "Twin gauss flayer" },
+      loadout: {
+        rows: [
+          {
+            name: "Canoptek Doomstalker",
+            label: "Canoptek Doomstalker",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["doomsday-blaster", 1], ["doomstalker-limbs", 1], ["twin-gauss-flayer", 1]]] }
+            ],
+            alternate: [],
+            template: [["doomsday-blaster", 1], ["doomstalker-limbs", 1], ["twin-gauss-flayer", 1]],
+            bare: 0,
+            caps: [["doomsday-blaster", 1], ["doomstalker-limbs", 1], ["twin-gauss-flayer", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "canoptek-macrocytes",
+      name: "Canoptek Macrocytes",
+      aliases: [],
+      bsdata: ["97d7-4b22-46b7-dae0"],
+      itemRefs: {
+        "7d19-ecfd-6c86-291c": "atomiser-beam",
+        "92a4-70a7-d394-2eac": "claws",
+        "07ce-5007-b260-ffaf": "gauss-scalpel",
+        "1352-cb9f-4654-f823": "tesla-caster"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Beasts", "Fly", "Canoptek", "Macrocytes", "Canoptek Macrocytes"],
+      factionKeywords: ["Necrons"],
+      owned: ["Beasts", "Fly", "Canoptek", "Macrocytes", "Canoptek Macrocytes", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 70, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "accelerator-mandible-necrons",
+        "harassment-swarm-necrons",
+        "nanoscarab-projector-necrons",
+        "scouts",
+        "reanimation-protocols-necrons"
+      ],
+      profiles: [{ name: "Canoptek Macrocytes", stats: { M: "8\"", T: "3", SV: "4+", W: "1", LD: "8+", OC: "1", INV: "-" }, notes: "" }],
+      base: "28.5mm",
+      weapons: [
+        {
+          id: "atomiser-beam",
+          name: "Atomiser beam",
+          type: "ranged",
+          profiles: [{ name: "Atomiser beam", range: "12\"", a: "1", skill: "4+", s: "6", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "claws",
+          name: "Claws",
+          type: "melee",
+          profiles: [{ name: "Claws", range: "Melee", a: "2", skill: "4+", s: "4", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "gauss-scalpel",
+          name: "Gauss scalpel",
+          type: "ranged",
+          profiles: [{ name: "Gauss scalpel", range: "18\"", a: "1", skill: "4+", s: "4", ap: "-1", d: "1", abilities: ["Lethal Hits"] }]
+        },
+        {
+          id: "tesla-caster",
+          name: "Tesla caster",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Tesla caster",
+              range: "18\"",
+              a: "1",
+              skill: "4+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Assault", "Sustained Hits 1"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "accelerator-mandible-necrons",
+          name: "Accelerator Mandible",
+          label: "Accelerator Mandible",
+          kind: "unit",
+          wargear: "accelerator-mandible",
+          phases: ["fight"],
+          text: "At the start of the Fight phase, until the end of the phase, select one friendly CANOPTEK unit within 3\" of this unit. Improve that unit's Weapon Skill characteristic by 1.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "harassment-swarm-necrons",
+          name: "Harassment Swarm (Aura)",
+          label: "Harassment Swarm (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While an enemy unit (excluding MONSTER or VEHICLE units) is within 3\" of this unit, subtract 1 from that unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "nanoscarab-projector-necrons",
+          name: "Nanoscarab Projector",
+          label: "Nanoscarab Projector",
+          kind: "unit",
+          wargear: "nanoscarab-projector",
+          phases: ["command"],
+          text: "Each time a friendly NECRONS unit uses Reanimation Protocols within 3\" of this model, you can use this ability, once per battle round per unit, that unit regains up to 1 lost wound.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 8\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Canoptek Macrocytes",
+          min: 5,
+          max: 5,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "atomiser-beam": "Atomiser beam",
+        claws: "Claws",
+        "gauss-scalpel": "Gauss scalpel",
+        "tesla-caster": "Tesla caster",
+        "accelerator-mandible": "Accelerator mandible",
+        "nanoscarab-projector": "Nanoscarab Projector"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Canoptek Macrocytes",
+            label: "Canoptek Macrocytes",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["accelerator-mandible", 1]],
+                  [["atomiser-beam", 1], ["nanoscarab-projector", 1]],
+                  [["gauss-scalpel", 1]],
+                  [["tesla-caster", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["claws", 1]]] }
+            ],
+            alternate: [],
+            template: [["claws", 1], ["gauss-scalpel", 1]],
+            bare: 0,
+            caps: [["accelerator-mandible", 1], ["atomiser-beam", 1], ["nanoscarab-projector", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: [
+          {
+            row: "Canoptek Macrocytes",
+            choices: [
+              { items: [["accelerator-mandible", 1]], substitute: true },
+              { items: [["atomiser-beam", 1], ["nanoscarab-projector", 1]], substitute: true },
+              { items: [["gauss-scalpel", 1]], substitute: false },
+              { items: [["tesla-caster", 1]], substitute: false }
+            ]
+          }
+        ]
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] },
+                    { mode: "regular", picks: [[2], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "canoptek-reanimator",
+      name: "Canoptek Reanimator",
+      aliases: [],
+      bsdata: ["7c45-2aab-7526-febe"],
+      itemRefs: { "3dcb-6d4a-632b-b2c5": "atomiser-beam-canoptek-reanimator", "4dec-6404-8188-646a": "reanimators-claws" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Canoptek", "Reanimator", "Canoptek Reanimator"],
+      factionKeywords: ["Necrons"],
+      owned: ["Vehicle", "Walker", "Canoptek", "Reanimator", "Canoptek Reanimator", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 75, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["feel-no-pain", "nanoscarab-reanimation-beam-necrons", "reanimation-protocols-necrons"],
+      profiles: [{ name: "Canoptek Reanimator", stats: { M: "8\"", T: "6", SV: "3+", W: "6", LD: "8+", OC: "3", INV: "-" }, notes: "" }],
+      base: "60mm",
+      weapons: [
+        {
+          id: "atomiser-beam-canoptek-reanimator",
+          name: "Atomiser beam",
+          type: "ranged",
+          profiles: [{ name: "Atomiser beam", range: "12\"", a: "3", skill: "4+", s: "6", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "reanimators-claws",
+          name: "Reanimator\u2019s claws",
+          type: "melee",
+          profiles: [{ name: "Reanimator\u2019s claws", range: "Melee", a: "4", skill: "4+", s: "5", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 4+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "nanoscarab-reanimation-beam-necrons",
+          name: "Nanoscarab Reanimation Beam (Aura)",
+          label: "Nanoscarab Reanimation Beam (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "Each time a friendly NECRONS unit uses Reanimation Protocols within 3\" of this model, that unit regains up to D3 lost wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Canoptek Reanimator",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "atomiser-beam-canoptek-reanimator": "Atomiser beam", "reanimators-claws": "Reanimator\u2019s claws" },
+      loadout: {
+        rows: [
+          {
+            name: "Canoptek Reanimator",
+            label: "Canoptek Reanimator",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["atomiser-beam-canoptek-reanimator", 2], ["reanimators-claws", 1]]] }],
+            alternate: [],
+            template: [["atomiser-beam-canoptek-reanimator", 2], ["reanimators-claws", 1]],
+            bare: 0,
+            caps: [["reanimators-claws", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "canoptek-scarab-swarms",
+      name: "Canoptek Scarab Swarms",
+      aliases: [],
+      bsdata: ["259b-a8e3-928f-1d0c"],
+      itemRefs: { "bb5a-5eb3-1bd4-e813": "feeder-mandibles" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Swarm", "Fly", "Canoptek", "Scarab Swarms", "Canoptek Scarab Swarms"],
+      factionKeywords: ["Necrons"],
+      owned: ["Swarm", "Fly", "Canoptek", "Scarab Swarms", "Canoptek Scarab Swarms", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 40, null, null], [4, 6, 80, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["chittering-swarm-necrons", "self-destruction-necrons", "reanimation-protocols-necrons"],
+      profiles: [{ name: "Canoptek Scarab Swarms", stats: { M: "10\"", T: "2", SV: "6+", W: "4", LD: "8+", OC: "0", INV: "-" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "feeder-mandibles",
+          name: "Feeder mandibles",
+          type: "melee",
+          profiles: [{ name: "Feeder mandibles", range: "Melee", a: "6", skill: "5+", s: "2", ap: "0", d: "1", abilities: ["Lethal Hits"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "chittering-swarm-necrons",
+          name: "Chittering Swarm",
+          label: "Chittering Swarm",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "While an enemy unit is within Engagement Range of this unit, subtract 1 from that unit's Objective Control characteristic, to a minimum of 1.\nWhile this unit is within 6\" of a friendly CRYPTEK model, set this unit's Objective Control characteristic to 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "self-destruction-necrons",
+          name: "Self-destruction",
+          label: "Self-destruction",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "At the start of the Fight phase, you can use this ability, while this unit is engaged:\n  - Destroy 1 model in this unit.\n  - Select one enemy unit that is within Engagement Range of this unit:\n    - If the selected unit has the VEHICLE keyword:\n      - Roll one D6:\n        - On 1-4: That unit suffers D3 mortal wounds.\n        - On 5-6: That unit suffers 3 mortal wounds.\n    - Unless the selected unit has the VEHICLE keyword:\n      - Roll one D6:\n        - On 1: Nothing happens.\n        - On 2-5: That unit suffers D3 mortal wounds.\n        - On 6: That unit suffers 3 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Canoptek Scarab Swarm",
+          min: 3,
+          max: 6,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "feeder-mandibles": "Feeder mandibles" },
+      loadout: {
+        rows: [
+          {
+            name: "Canoptek Scarab Swarm",
+            label: "Canoptek Scarab Swarm",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["feeder-mandibles", 1]]] }],
+            alternate: [],
+            template: [["feeder-mandibles", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [4],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [6],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "canoptek-spyders",
+      name: "Canoptek Spyders",
+      aliases: [],
+      bsdata: ["cae9-5277-87f4-54b8"],
+      itemRefs: { "1141-4991-58b-8d13": "automaton-claws", "cba8-5b8b-824-30b6": "particle-beamer-canoptek-spyders" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Fly", "Canoptek", "Spyders", "Canoptek Spyders"],
+      factionKeywords: ["Necrons"],
+      owned: ["Vehicle", "Fly", "Canoptek", "Spyders", "Canoptek Spyders", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 65, null, null], [2, null, 110, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "canoptek-swarm-necrons",
+        "fabricator-claw-array-necrons",
+        "gloom-prism-necrons",
+        "deadly-demise",
+        "reanimation-protocols-necrons"
+      ],
+      profiles: [{ name: "Canoptek Spyders", stats: { M: "5\"", T: "7", SV: "3+", W: "6", LD: "8+", OC: "2", INV: "-" }, notes: "" }],
+      base: "60mm",
+      weapons: [
+        {
+          id: "automaton-claws",
+          name: "Automaton claws",
+          type: "melee",
+          profiles: [{ name: "Automaton claws", range: "Melee", a: "5", skill: "4+", s: "8", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "particle-beamer-canoptek-spyders",
+          name: "Particle beamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Particle beamer",
+              range: "18\"",
+              a: "D6",
+              skill: "3+",
+              s: "6",
+              ap: "0",
+              d: "1",
+              abilities: ["Blast", "Devastating Wounds"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "canoptek-swarm-necrons",
+          name: "Canoptek Swarm",
+          label: "Canoptek Swarm",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "During the Command phase, if this unit has the CANOPTEK SCARAB SWARM keyword, return 1 destroyed model to friendly CANOPTEK SCARAB SWARM units within 6\", each with its full wounds remaining.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "fabricator-claw-array-necrons",
+          name: "Fabricator Claw Array (Aura)",
+          label: "Fabricator Claw Array (Aura)",
+          kind: "unit",
+          wargear: "fabricator-claw-array-aura",
+          phases: [],
+          text: "While a friendly NECRONS VEHICLE unit is within 6\" of this model, that unit has Feel No Pain 6+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "gloom-prism-necrons",
+          name: "Gloom Prism (Aura)",
+          label: "Gloom Prism (Aura)",
+          kind: "unit",
+          wargear: "gloom-prism-aura",
+          phases: [],
+          text: "While a friendly NECRONS unit is within 6\" of this model, that unit has Feel No Pain 5+ against Psychic Attacks and mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 1",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Canoptek Spyder",
+          min: 1,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "automaton-claws": "Automaton claws",
+        "particle-beamer-canoptek-spyders": "Particle beamer",
+        "fabricator-claw-array-aura": "Fabricator Claw Array (Aura)",
+        "gloom-prism-aura": "Gloom Prism (Aura)"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Canoptek Spyder",
+            label: "Canoptek Spyder",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["fabricator-claw-array-aura", 1]]] },
+              { picks: 1, repeats: false, choices: [[], [["gloom-prism-aura", 1]]] },
+              { picks: 1, repeats: false, choices: [[], [["particle-beamer-canoptek-spyders", 2]]] },
+              { picks: 1, repeats: false, choices: [[["automaton-claws", 1]]] }
+            ],
+            alternate: [],
+            template: [["automaton-claws", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        { models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [0], [0]] }]], unit: [] } }] },
+        {
+          models: 2,
+          splits: [
+            {
+              rows: [2],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[0], [0], [0], [0]] }, { mode: "regular", picks: [[0], [0], [0], [0]] }]],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "canoptek-tomb-crawlers",
+      name: "Canoptek Tomb Crawlers",
+      aliases: [],
+      bsdata: ["b7ee-a0fa-5736-b58f"],
+      itemRefs: {
+        "2a0f-2733-0620-e777": "claws-canoptek-tomb-crawlers",
+        "7fdc-857c-6179-5808": "claws-canoptek-tomb-crawlers",
+        "008e-1fe4-dc3c-b1ea": "twin-gauss-reaper",
+        "f1ba-39db-8001-a992": "twin-gauss-reaper"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Beasts", "Canoptek", "Tomb Crawlers", "Canoptek Tomb Crawlers"],
+      factionKeywords: ["Necrons"],
+      owned: ["Beasts", "Canoptek", "Tomb Crawlers", "Canoptek Tomb Crawlers", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[2, null, 60, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["canoptek-retinue-necrons", "weapon-sentinels-necrons", "reanimation-protocols-necrons"],
+      profiles: [{ name: "Canoptek Tomb Crawlers", stats: { M: "5\"", T: "4", SV: "3+", W: "3", LD: "8+", OC: "1", INV: "-" }, notes: "" }],
+      base: "50mm",
+      weapons: [
+        {
+          id: "claws-canoptek-tomb-crawlers",
+          name: "Claws",
+          type: "melee",
+          profiles: [{ name: "Claws", range: "Melee", a: "4", skill: "4+", s: "6", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "transdimensional-isolator",
+          name: "Transdimensional isolator",
+          type: "ranged",
+          profiles: [{ name: "Transdimensional isolator", range: "12\"", a: "2", skill: "4+", s: "4", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "twin-gauss-reaper",
+          name: "Twin gauss reaper",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin gauss reaper",
+              range: "12\"",
+              a: "2",
+              skill: "4+",
+              s: "4",
+              ap: "-1",
+              d: "1",
+              abilities: ["Lethal Hits", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "canoptek-retinue-necrons",
+          name: "Canoptek Retinue",
+          label: "Canoptek Retinue",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "At the start of the Declare Battle Formations step, this unit can join one friendly unit led by a Cryptek model, becoming part of that Bodyguard unit.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "weapon-sentinels-necrons",
+          name: "Weapon Sentinels",
+          label: "Weapon Sentinels",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While making ranged attacks, while the target is within 12\" of the attacking unit, you can use this ability:\n  - This unit ignores any modifiers to its Ballistic Skill characteristics.\n  - This unit ignores any modifiers to its Hit and Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Canoptek Tomb Crawlers",
+          min: 2,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "claws-canoptek-tomb-crawlers": "Claws",
+        "transdimensional-isolator": "Transdimensional isolator",
+        "twin-gauss-reaper": "Twin gauss reaper"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Canoptek Tomb Crawlers",
+            label: "Canoptek Tomb Crawlers",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["claws-canoptek-tomb-crawlers", 1]]] },
+              { picks: 1, repeats: false, choices: [[["transdimensional-isolator", 1]], [["twin-gauss-reaper", 1]]] }
+            ],
+            alternate: [],
+            template: [["claws-canoptek-tomb-crawlers", 1], ["twin-gauss-reaper", 1]],
+            bare: 0,
+            caps: [["transdimensional-isolator", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 2,
+          splits: [
+            { rows: [2], loadout: { rows: [[{ mode: "regular", picks: [[0], [1]] }, { mode: "regular", picks: [[0], [1]] }]], unit: [] } }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "canoptek-wraiths",
+      name: "Canoptek Wraiths",
+      aliases: [],
+      bsdata: ["a022-9bf6-f08b-c416"],
+      itemRefs: {
+        "47d9-c7ea-bdff-7acc": "particle-caster-canoptek-wraiths",
+        "9da4-7ea8-8392-bc3": "transdimensional-beamer",
+        "f702-9067-d0c3-4240": "vicious-claws",
+        "28a0-eb82-f9dc-5ac1": "whip-coils"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Beasts", "Fly", "Canoptek", "Wraiths", "Canoptek Wraiths"],
+      factionKeywords: ["Necrons"],
+      owned: ["Beasts", "Fly", "Canoptek", "Wraiths", "Canoptek Wraiths", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 95, 1, 1], [4, 6, 220, 1, 1], [3, null, 115, 2, null], [4, 6, 240, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["wraith-form-necrons", "reanimation-protocols-necrons"],
+      profiles: [{ name: "Canoptek Wraiths", stats: { M: "10\"", T: "6", SV: "3+", W: "4", LD: "8+", OC: "2", INV: "4+" }, notes: "" }],
+      base: "50mm",
+      weapons: [
+        {
+          id: "particle-caster-canoptek-wraiths",
+          name: "Particle caster",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Particle caster",
+              range: "12\"",
+              a: "3",
+              skill: "4+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Devastating Wounds", "Pistol"]
+            }
+          ]
+        },
+        {
+          id: "transdimensional-beamer",
+          name: "Transdimensional beamer",
+          type: "ranged",
+          profiles: [{ name: "Transdimensional beamer", range: "12\"", a: "1", skill: "4+", s: "4", ap: "-2", d: "3", abilities: [] }]
+        },
+        {
+          id: "vicious-claws",
+          name: "Vicious claws",
+          type: "melee",
+          profiles: [{ name: "Vicious claws", range: "Melee", a: "4", skill: "4+", s: "6", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "whip-coils",
+          name: "Whip coils",
+          type: "melee",
+          profiles: [{ name: "Whip coils", range: "Melee", a: "8", skill: "4+", s: "5", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "wraith-form-necrons",
+          name: "Wraith Form",
+          label: "Wraith Form",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "When this unit ends a Normal move, you can use this ability, select one enemy unit that was moved over by this model during that move. Roll one D6 for each model in this unit: for each 4+, that unit suffers 1 mortal wound.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Canoptek Wraith",
+          min: 3,
+          max: 6,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "particle-caster-canoptek-wraiths": "Particle caster",
+        "transdimensional-beamer": "Transdimensional beamer",
+        "vicious-claws": "Vicious claws",
+        "whip-coils": "Whip coils"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Canoptek Wraith",
+            label: "Canoptek Wraith",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["particle-caster-canoptek-wraiths", 1]], [["transdimensional-beamer", 1]]] },
+              { picks: 1, repeats: false, choices: [[["vicious-claws", 1]], [["whip-coils", 1]]] }
+            ],
+            alternate: [],
+            template: [["vicious-claws", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }, { mode: "regular", picks: [[0], [0]] }, { mode: "regular", picks: [[0], [0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [4],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [6],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "catacomb-command-barge",
+      name: "Catacomb Command Barge",
+      aliases: [],
+      bsdata: ["e667-b37c-61c-4893"],
+      itemRefs: {
+        "dea3-f269-a319-129b": "gauss-cannon",
+        "ef5a-444d-fea0-ca68": "gauss-cannon",
+        "fd9a-c779-8317-26e4": "gauss-cannon",
+        "10c5-11df-dd25-b5b0": "overlords-blade",
+        "77f2-d4ed-87d6-9ca": "staff-of-light-catacomb-command-barge",
+        "510b-ff7d-bc2d-6b1e": "tesla-cannon",
+        "e2e6-5edd-5585-9c0d": "tesla-cannon"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Character", "Fly", "Catacomb Command Barge", "Frame", "Noble"],
+      factionKeywords: ["Necrons"],
+      owned: ["Vehicle", "Character", "Fly", "Catacomb Command Barge", "Frame", "Noble", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 120, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "advanced-quantum-shielding-necrons",
+        "carrier-wave-necrons",
+        "deadly-demise",
+        "resurrection-orb-catacomb-command-barge-necrons",
+        "reanimation-protocols-necrons"
+      ],
+      profiles: [
+        { name: "Catacomb Command Barge", stats: { M: "10\"", T: "8", SV: "3+", W: "9", LD: "6+", OC: "3", INV: "4+" }, notes: "" }
+      ],
+      base: "Flying base (large)",
+      weapons: [
+        {
+          id: "gauss-cannon",
+          name: "Gauss cannon",
+          type: "ranged",
+          profiles: [{ name: "Gauss cannon", range: "24\"", a: "3", skill: "3+", s: "5", ap: "-2", d: "2", abilities: ["Lethal Hits"] }]
+        },
+        {
+          id: "overlords-blade",
+          name: "Overlord\u2019s blade",
+          type: "melee",
+          profiles: [
+            {
+              name: "Overlord\u2019s blade",
+              range: "Melee",
+              a: "4",
+              skill: "2+",
+              s: "8",
+              ap: "-3",
+              d: "2",
+              abilities: ["Devastating Wounds"]
+            }
+          ]
+        },
+        {
+          id: "staff-of-light-catacomb-command-barge",
+          name: "Staff of light",
+          type: "ranged",
+          profiles: [
+            { name: "Ranged", range: "18\"", a: "3", skill: "2+", s: "5", ap: "-2", d: "1", abilities: [] },
+            { name: "Melee", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-2", d: "1", abilities: [] }
+          ]
+        },
+        {
+          id: "tesla-cannon",
+          name: "Tesla cannon",
+          type: "ranged",
+          profiles: [{ name: "Tesla cannon", range: "24\"", a: "4", skill: "3+", s: "6", ap: "0", d: "1", abilities: ["Sustained Hits 2"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "advanced-quantum-shielding-necrons",
+          name: "Advanced Quantum Shielding",
+          label: "Advanced Quantum Shielding",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When the attack's S is more than the target's T, subtract 1 from the attacking unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "carrier-wave-necrons",
+          name: "Carrier Wave (Aura)",
+          label: "Carrier Wave (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "While a friendly NECRONS unit is within 6\" of this model, add 1 to that unit's Objective Control characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 1",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "resurrection-orb-catacomb-command-barge-necrons",
+          name: "Resurrection Orb",
+          label: "Resurrection Orb",
+          kind: "unit",
+          wargear: "resurrection-orb",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Catacomb Command Barge",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "gauss-cannon": "Gauss cannon",
+        "overlords-blade": "Overlord\u2019s blade",
+        "staff-of-light-catacomb-command-barge": "Staff of light",
+        "tesla-cannon": "Tesla cannon",
+        "resurrection-orb": "Resurrection orb"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Catacomb Command Barge",
+            label: "Catacomb Command Barge",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["resurrection-orb", 1]]] },
+              { picks: 1, repeats: false, choices: [[["gauss-cannon", 1]], [["tesla-cannon", 1]]] },
+              { picks: 1, repeats: false, choices: [[["overlords-blade", 1]], [["staff-of-light-catacomb-command-barge", 1]]] }
+            ],
+            alternate: [],
+            template: [["gauss-cannon", 1], ["staff-of-light-catacomb-command-barge", 1]],
+            bare: 0,
+            caps: [
+              ["gauss-cannon", 1],
+              ["overlords-blade", 1],
+              ["resurrection-orb", 1],
+              ["staff-of-light-catacomb-command-barge", 1],
+              ["tesla-cannon", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "chronomancer",
+      name: "Chronomancer",
+      aliases: [],
+      bsdata: ["5b7d-54ea-f7a8-9688"],
+      itemRefs: { "2858-d50c-c90a-4039": "chronomancers-stave" },
+      role: "character",
+      attachmentRole: "support",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Cryptek", "Chronomancer"],
+      factionKeywords: ["Necrons"],
+      owned: ["Infantry", "Character", "Cryptek", "Chronomancer", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 70, 1, 1], [1, null, 80, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["chronometron-necrons", "timesplinter-mantle-necrons", "support", "reanimation-protocols-necrons"],
+      profiles: [{ name: "Chronomancer", stats: { M: "5\"", T: "4", SV: "4+", W: "4", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "chronomancers-stave",
+          name: "Chronomancer\u2019s stave",
+          type: "ranged",
+          profiles: [
+            { name: "Ranged", range: "18\"", a: "D6", skill: "4+", s: "5", ap: "-1", d: "1", abilities: ["Blast"] },
+            { name: "Melee", range: "Melee", a: "3", skill: "4+", s: "5", ap: "-1", d: "1", abilities: [] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "chronometron-necrons",
+          name: "Chronometron",
+          label: "Chronometron",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "shooting", "charge"],
+          text: "After this unit resolves its attacks, you can use this ability, during your Shooting phase, while this unit is unengaged, until the end of the turn:\n  - The triggering unit can make a Normal move of up to 5\".\n  - The triggering unit cannot declare a charge.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "timesplinter-mantle-necrons",
+          name: "Timesplinter Mantle",
+          label: "Timesplinter Mantle",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "This unit gains the Stealth ability.\nAgainst melee attacks, subtract 1 from the attacking unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "support",
+          name: "Support",
+          label: "Support",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Chronomancer",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "chronomancers-stave": "Chronomancer\u2019s stave" },
+      loadout: {
+        rows: [
+          {
+            name: "Chronomancer",
+            label: "Chronomancer",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["chronomancers-stave", 1]]] }],
+            alternate: [],
+            template: [["chronomancers-stave", 1]],
+            bare: 0,
+            caps: [["chronomancers-stave", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["immortals", "necron-warriors"], groups: [] }
+    },
+    {
+      id: "convergence-of-dominion",
+      name: "Convergence of Dominion",
+      aliases: [],
+      bsdata: ["919f-7076-c827-b844"],
+      itemRefs: { "357f-d85b-f837-ed60": "transdimensional-abductor" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Fortification", "Vehicle", "Convergence of Dominion", "Frame"],
+      factionKeywords: ["Necrons"],
+      owned: ["Fortification", "Vehicle", "Convergence of Dominion", "Frame", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 60, null, null], [2, null, 120, null, null], [3, null, 180, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "ancient-cover-necrons",
+        "deployment-necrons",
+        "fortification-necrons",
+        "reanimation-nodes-necrons",
+        "reanimation-protocols-necrons"
+      ],
+      profiles: [{ name: "Convergence of Dominion", stats: { M: "-", T: "9", SV: "3+", W: "7", LD: "8+", OC: "0", INV: "-" }, notes: "" }],
+      base: "Hull",
+      weapons: [
+        {
+          id: "transdimensional-abductor",
+          name: "Transdimensional abductor",
+          type: "ranged",
+          profiles: [{ name: "Transdimensional abductor", range: "18\"", a: "3", skill: "4+", s: "6", ap: "-2", d: "3", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "ancient-cover-necrons",
+          name: "Ancient Cover",
+          label: "Ancient Cover",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "When a ranged attack is allocated, unless the target is not fully visible to the attacking model because of this model, that unit has the Benefit of Cover.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deployment-necrons",
+          name: "Deployment",
+          label: "Deployment",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "When this unit is set up, for the rest of the battle, this model can be set up on the battlefield as 10 separate sections with its sections touching.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "fortification-necrons",
+          name: "Fortification",
+          label: "Fortification",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "During the Shooting phase, subtract 1 from the attacking unit's Hit rolls.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "reanimation-nodes-necrons",
+          name: "Reanimation Nodes (Aura)",
+          label: "Reanimation Nodes (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While a friendly INFANTRY NECRONS unit is within 6\" of this unit, that unit has Feel No Pain 6+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Convergence of Dominion Starsteles",
+          min: 1,
+          max: 3,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "transdimensional-abductor": "Transdimensional abductor" },
+      loadout: {
+        rows: [
+          {
+            name: "Convergence of Dominion Starsteles",
+            label: "Convergence of Dominion Starsteles",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["transdimensional-abductor", 1]]] }],
+            alternate: [],
+            template: [["transdimensional-abductor", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        { models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] },
+        {
+          models: 2,
+          splits: [{ rows: [2], loadout: { rows: [[{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]], unit: [] } }]
+        },
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "cryptothralls",
+      name: "Cryptothralls",
+      aliases: [],
+      bsdata: ["ef7a-c413-c779-2d18"],
+      itemRefs: { "ef53-a198-2d36-c86d": "scouring-eye", "cfd7-e9eb-a356-eabc": "scythed-limbs" },
+      role: null,
+      attachmentRole: "support",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Cryptothralls"],
+      factionKeywords: ["Necrons"],
+      owned: ["Infantry", "Cryptothralls", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[2, null, 60, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["bound-creation-necrons", "cryptek-retinue-necrons", "systematic-vigour-necrons", "reanimation-protocols-necrons"],
+      profiles: [{ name: "Cryptothralls", stats: { M: "5\"", T: "4", SV: "3+", W: "3", LD: "8+", OC: "1", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "scouring-eye",
+          name: "Scouring eye",
+          type: "ranged",
+          profiles: [{ name: "Scouring eye", range: "6\"", a: "2", skill: "4+", s: "5", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "scythed-limbs",
+          name: "Scythed limbs",
+          type: "melee",
+          profiles: [{ name: "Scythed limbs", range: "Melee", a: "4", skill: "4+", s: "5", ap: "-1", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "bound-creation-necrons",
+          name: "Bound Creation",
+          label: "Bound Creation",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "If this unit has the CRYPTEK keyword, CRYPTEK models in this unit have Feel No Pain 4+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "cryptek-retinue-necrons",
+          name: "Cryptek Retinue",
+          label: "Cryptek Retinue",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "At the start of the Declare Battle Formations step, this unit can join one friendly unit led by a Cryptek model, becoming part of that Bodyguard unit.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "systematic-vigour-necrons",
+          name: "Systematic Vigour",
+          label: "Systematic Vigour",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "When a friendly CRYPTOTHRALLS model in this unit is destroyed, while making melee attacks, unless that model has fought this phase, roll one D6. On a 2+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Cryptothrall",
+          min: 2,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "scouring-eye": "Scouring eye", "scythed-limbs": "Scythed limbs" },
+      loadout: {
+        rows: [
+          {
+            name: "Cryptothrall",
+            label: "Cryptothrall",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["scouring-eye", 1], ["scythed-limbs", 1]]] }],
+            alternate: [],
+            template: [["scouring-eye", 1], ["scythed-limbs", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 2,
+          splits: [{ rows: [2], loadout: { rows: [[{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]], unit: [] } }]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "deathmarks",
+      name: "Deathmarks",
+      aliases: [],
+      bsdata: ["b7d7-14c9-63c1-ded5"],
+      itemRefs: { "99c2-7d2c-865-fdfa": "close-combat-weapon-deathmarks", "1a6f-1d7d-2442-38c6": "synaptic-disintegrator" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Deathmarks"],
+      factionKeywords: ["Necrons"],
+      owned: ["Infantry", "Deathmarks", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 60, 1, 2], [6, 10, 120, 1, 2], [5, null, 70, 3, null], [6, 10, 130, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["hyperspace-hunters-necrons", "deep-strike", "reanimation-protocols-necrons"],
+      profiles: [{ name: "Deathmarks", stats: { M: "5\"", T: "5", SV: "3+", W: "1", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "close-combat-weapon-deathmarks",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "3+", s: "4", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "synaptic-disintegrator",
+          name: "Synaptic disintegrator",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Synaptic disintegrator",
+              range: "36\"",
+              a: "1",
+              skill: "3+",
+              s: "5",
+              ap: "-2",
+              d: "2",
+              abilities: ["Heavy", "Precision"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "hyperspace-hunters-necrons",
+          name: "Hyperspace Hunters",
+          label: "Hyperspace Hunters",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "shooting"],
+          text: "Each time an enemy unit ends an Ingress move, once per turn per unit, during your opponent's Movement phase, while the triggering unit is within 18\" of this unit and the triggering unit is visible to this unit, until the end of the phase:\n  - If this unit is eligible to shoot, this unit is eligible to shoot as if it were your Shooting phase.\n  - If this unit is eligible to shoot, this unit must target the triggering unit with ranged attacks.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Deathmark",
+          min: 5,
+          max: 10,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "close-combat-weapon-deathmarks": "Close combat weapon", "synaptic-disintegrator": "Synaptic disintegrator" },
+      loadout: {
+        rows: [
+          {
+            name: "Deathmark",
+            label: "Deathmark",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["close-combat-weapon-deathmarks", 1], ["synaptic-disintegrator", 1]]] }],
+            alternate: [],
+            template: [["close-combat-weapon-deathmarks", 1], ["synaptic-disintegrator", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [6],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [7],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [8],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [9],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [10],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "doom-scythe",
+      name: "Doom Scythe",
+      aliases: [],
+      bsdata: ["52fb-edb1-c747-415a"],
+      itemRefs: {
+        "927a-5f3d-6d88-260": "armoured-bulk",
+        "eb40-13b0-f6f4-e7cf": "heavy-death-ray",
+        "a25e-3494-a594-4b39": "twin-tesla-destructor",
+        "c003-63df-e497-62f1": "twin-tesla-destructor",
+        "eb36-d3cc-bde0-aa1b": "twin-tesla-destructor"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Aircraft", "Fly", "Doom Scythe"],
+      factionKeywords: ["Necrons"],
+      owned: ["Vehicle", "Aircraft", "Fly", "Doom Scythe", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 200, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["atavistic-instigation-necrons", "deadly-demise", "damaged", "reanimation-protocols-necrons"],
+      profiles: [{ name: "Doom Scythe", stats: { M: "-", T: "9", SV: "3+", W: "12", LD: "7+", OC: "-", INV: "-" }, notes: "" }],
+      base: "120 x 92mm",
+      weapons: [
+        {
+          id: "armoured-bulk",
+          name: "Armoured bulk",
+          type: "melee",
+          profiles: [{ name: "Armoured bulk", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "heavy-death-ray",
+          name: "Heavy death ray",
+          type: "ranged",
+          profiles: [
+            { name: "Heavy death ray", range: "36\"", a: "3", skill: "3+", s: "16", ap: "-4", d: "D6+1", abilities: ["Sustained Hits D3"] }
+          ]
+        },
+        {
+          id: "twin-tesla-destructor",
+          name: "Twin tesla destructor",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin tesla destructor",
+              range: "36\"",
+              a: "6",
+              skill: "3+",
+              s: "8",
+              ap: "0",
+              d: "2",
+              abilities: ["Sustained Hits 2", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "atavistic-instigation-necrons",
+          name: "Atavistic Instigation",
+          label: "Atavistic Instigation",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "During the Shooting phase, subtract 1 from the attacking unit's Hit rolls.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Doom Scythe",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "armoured-bulk": "Armoured bulk", "heavy-death-ray": "Heavy death ray", "twin-tesla-destructor": "Twin tesla destructor" },
+      loadout: {
+        rows: [
+          {
+            name: "Doom Scythe",
+            label: "Doom Scythe",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["armoured-bulk", 1], ["heavy-death-ray", 1], ["twin-tesla-destructor", 1]]] }],
+            alternate: [],
+            template: [["armoured-bulk", 1], ["heavy-death-ray", 1], ["twin-tesla-destructor", 1]],
+            bare: 0,
+            caps: [["armoured-bulk", 1], ["heavy-death-ray", 1], ["twin-tesla-destructor", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "doomsday-ark",
+      name: "Doomsday Ark",
+      aliases: [],
+      bsdata: ["e046-8220-d8a2-1d19"],
+      itemRefs: {
+        "927a-5f3d-6d88-260": "armoured-bulk",
+        "6767-c738-31be-b32a": "doomsday-cannon",
+        "c9e6-b252-d410-4ce3": "gauss-flayer-array",
+        "f97d-ed16-324f-ef9f": "gauss-flayer-array"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Fly", "Doomsday Ark", "Frame"],
+      factionKeywords: ["Necrons"],
+      owned: ["Vehicle", "Fly", "Doomsday Ark", "Frame", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 200, 1, 2], [1, null, 230, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["overwhelming-obliteration-necrons", "deadly-demise", "damaged", "reanimation-protocols-necrons"],
+      profiles: [{ name: "Doomsday Ark", stats: { M: "10\"", T: "9", SV: "3+", W: "14", LD: "7+", OC: "5", INV: "4+" }, notes: "" }],
+      base: "Flying base (large)",
+      weapons: [
+        {
+          id: "armoured-bulk",
+          name: "Armoured bulk",
+          type: "melee",
+          profiles: [{ name: "Armoured bulk", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "doomsday-cannon",
+          name: "Doomsday cannon",
+          type: "ranged",
+          profiles: [
+            { name: "Doomsday cannon", range: "72\"", a: "D6+1", skill: "3+", s: "18", ap: "-4", d: "4", abilities: ["Blast", "Heavy"] }
+          ]
+        },
+        {
+          id: "gauss-flayer-array",
+          name: "Gauss flayer array",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Gauss flayer array",
+              range: "24\"",
+              a: "5",
+              skill: "3+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Lethal Hits", "Rapid Fire 5"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "overwhelming-obliteration-necrons",
+          name: "Overwhelming Obliteration",
+          label: "Overwhelming Obliteration",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "shooting", "fight"],
+          text: "During your Movement phase, if this model remained stationary this turn, until the end of the turn, doomsday cannon weapons equipped by this model gain [DEVASTATING WOUNDS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-5 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Doomsday Ark",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "armoured-bulk": "Armoured bulk", "doomsday-cannon": "Doomsday cannon", "gauss-flayer-array": "Gauss flayer array" },
+      loadout: {
+        rows: [
+          {
+            name: "Doomsday Ark",
+            label: "Doomsday Ark",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["armoured-bulk", 1], ["doomsday-cannon", 1], ["gauss-flayer-array", 2]]] }],
+            alternate: [],
+            template: [["armoured-bulk", 1], ["doomsday-cannon", 1], ["gauss-flayer-array", 2]],
+            bare: 0,
+            caps: [["armoured-bulk", 1], ["doomsday-cannon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "flayed-ones",
+      name: "Flayed Ones",
+      aliases: [],
+      bsdata: ["c219-a708-f5b0-f0e7"],
+      itemRefs: { "81b-e6a8-24bb-1f63": "flayer-claws" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Flayed Ones"],
+      factionKeywords: ["Necrons"],
+      owned: ["Infantry", "Flayed Ones", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 55, null, null], [6, 10, 100, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["flesh-hunger-necrons", "infiltrators", "stealth", "reanimation-protocols-necrons"],
+      profiles: [{ name: "Flayed Ones", stats: { M: "5\"", T: "4", SV: "4+", W: "1", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "28.5mm",
+      weapons: [
+        {
+          id: "flayer-claws",
+          name: "Flayer claws",
+          type: "melee",
+          profiles: [
+            {
+              name: "Flayer claws",
+              range: "Melee",
+              a: "4",
+              skill: "3+",
+              s: "4",
+              ap: "-1",
+              d: "1",
+              abilities: ["Sustained Hits 1", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "flesh-hunger-necrons",
+          name: "Flesh Hunger",
+          label: "Flesh Hunger",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "While making melee attacks, while the target unit is Below Half-strength, each successful Hit roll made by this unit is a Critical Hit.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "infiltrators",
+          name: "Infiltrators",
+          label: "Infiltrators",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Flayed One",
+          min: 5,
+          max: 10,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "flayer-claws": "Flayer claws" },
+      loadout: {
+        rows: [
+          {
+            name: "Flayed One",
+            label: "Flayed One",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["flayer-claws", 1]]] }],
+            alternate: [],
+            template: [["flayer-claws", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [6],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [7],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [8],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [9],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [10],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "geomancer",
+      name: "Geomancer",
+      aliases: [],
+      bsdata: ["92cc-9d54-5d0c-6663"],
+      itemRefs: { "00f4-1c90-1139-bcf2": "tremorglaive" },
+      role: "character",
+      attachmentRole: "support",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Cryptek", "Geomancer"],
+      factionKeywords: ["Necrons"],
+      owned: ["Infantry", "Character", "Cryptek", "Geomancer", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 75, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "obelisk-node-control-necrons",
+        "tectonic-reverberations-necrons",
+        "vanguard-protocols-necrons",
+        "support",
+        "reanimation-protocols-necrons"
+      ],
+      profiles: [{ name: "Geomancer", stats: { M: "8\"", T: "4", SV: "4+", W: "4", LD: "6+", OC: "1", INV: "-" }, notes: "" }],
+      base: "50mm",
+      weapons: [
+        {
+          id: "tremorglaive",
+          name: "Tremorglaive",
+          type: "ranged",
+          profiles: [
+            { name: "Reverberating beam", range: "18\"", a: "2", skill: "4+", s: "8", ap: "-2", d: "2", abilities: ["Melta 2"] },
+            {
+              name: "Shock wave pulse",
+              range: "18\"",
+              a: "D6+2",
+              skill: "N/A",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            },
+            { name: "Tremorglaive", range: "Melee", a: "2", skill: "4+", s: "8", ap: "-2", d: "2", abilities: [] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "obelisk-node-control-necrons",
+          name: "Obelisk Node Control",
+          label: "Obelisk Node Control",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "While this model is within range of an objective marker you control, enemy units cannot be set up on the battlefield from Strategic Reserves within 12\" of this model.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "tectonic-reverberations-necrons",
+          name: "Tectonic Reverberations",
+          label: "Tectonic Reverberations",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "During your Movement phase, until the start of your next Movement phase, you can use this ability:\n  - Select one enemy unit that is within 18\" of this model and visible to this model:\n    - That unit is Pinned.\n    - While the selected unit is Pinned, subtract 2\" from that unit's Move characteristic.\n    - While the selected unit is Pinned, subtract 2 from that unit's Charge rolls.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "vanguard-protocols-necrons",
+          name: "Vanguard Protocols",
+          label: "Vanguard Protocols",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "When declaring Battle Formations, while this model is attached to a CANOPTEK MACROCYTES unit, this unit gains the Scouts 8\" ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "support",
+          name: "Support",
+          label: "Support",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Geomancer",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { tremorglaive: "Tremorglaive" },
+      loadout: {
+        rows: [
+          {
+            name: "Geomancer",
+            label: "Geomancer",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["tremorglaive", 1]]] }],
+            alternate: [],
+            template: [["tremorglaive", 1]],
+            bare: 0,
+            caps: [["tremorglaive", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["canoptek-macrocytes", "immortals", "necron-warriors"], groups: [] }
+    },
+    {
+      id: "ghost-ark",
+      name: "Ghost Ark",
+      aliases: [],
+      bsdata: ["9928-da6-4e86-ec9f"],
+      itemRefs: {
+        "927a-5f3d-6d88-260": "armoured-bulk",
+        "c9e6-b252-d410-4ce3": "gauss-flayer-array",
+        "f97d-ed16-324f-ef9f": "gauss-flayer-array"
+      },
+      role: "dedicated-transport",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Fly", "Transport", "Dedicated Transport", "Ghost Ark", "Frame"],
+      factionKeywords: ["Necrons"],
+      owned: ["Vehicle", "Fly", "Transport", "Dedicated Transport", "Ghost Ark", "Frame", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 100, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["deadly-demise", "repair-barge-necrons", "reanimation-protocols-necrons"],
+      profiles: [{ name: "Ghost Ark", stats: { M: "10\"", T: "9", SV: "3+", W: "14", LD: "7+", OC: "3", INV: "4+" }, notes: "" }],
+      base: "Flying base (large)",
+      weapons: [
+        {
+          id: "armoured-bulk",
+          name: "Armoured bulk",
+          type: "melee",
+          profiles: [{ name: "Armoured bulk", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "gauss-flayer-array",
+          name: "Gauss flayer array",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Gauss flayer array",
+              range: "24\"",
+              a: "5",
+              skill: "3+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Lethal Hits", "Rapid Fire 5"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "repair-barge-necrons",
+          name: "Repair Barge",
+          label: "Repair Barge",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "fight"],
+          text: "Once per turn, select one friendly NECRON WARRIORS unit within 3\" of this model that lost one or more wounds from the triggering attacks (each unit can be selected for this ability at most once per turn across your army). That unit resolves the Reanimation Protocols ability now.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 10, excluded: [] },
+      rows: [
+        {
+          name: "Ghost Ark",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "armoured-bulk": "Armoured bulk", "gauss-flayer-array": "Gauss flayer array" },
+      loadout: {
+        rows: [
+          {
+            name: "Ghost Ark",
+            label: "Ghost Ark",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["armoured-bulk", 1], ["gauss-flayer-array", 2]]] }],
+            alternate: [],
+            template: [["armoured-bulk", 1], ["gauss-flayer-array", 2]],
+            bare: 0,
+            caps: [["armoured-bulk", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "hexmark-destroyer",
+      name: "Hexmark Destroyer",
+      aliases: [],
+      bsdata: ["d504-e79e-f4d9-90aa"],
+      itemRefs: { "d36d-2a66-84c9-e4be": "close-combat-weapon-hexmark-destroyer", "c9ef-62d-cd87-ef26": "enmitic-disintegrator-pistols" },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Destroyer Cult", "Hexmark Destroyer"],
+      factionKeywords: ["Necrons"],
+      owned: ["Infantry", "Character", "Destroyer Cult", "Hexmark Destroyer", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 75, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "inescapable-death-necrons",
+        "lone-operative",
+        "multi-threat-eliminator-necrons",
+        "deep-strike",
+        "reanimation-protocols-necrons"
+      ],
+      profiles: [{ name: "Hexmark Destroyer", stats: { M: "8\"", T: "5", SV: "3+", W: "5", LD: "6+", OC: "1", INV: "-" }, notes: "" }],
+      base: "50mm",
+      weapons: [
+        {
+          id: "close-combat-weapon-hexmark-destroyer",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "4", skill: "3+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "enmitic-disintegrator-pistols",
+          name: "Enmitic disintegrator pistols",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Enmitic disintegrator pistols",
+              range: "18\"",
+              a: "6",
+              skill: "2+",
+              s: "6",
+              ap: "-2",
+              d: "1",
+              abilities: ["Ignores Cover", "Pistol"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "inescapable-death-necrons",
+          name: "Inescapable Death",
+          label: "Inescapable Death",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "shooting"],
+          text: "Once per turn per army, for this activation:\n  - Friendly units with the Inescapable Death ability can be targeted with the Fire Overwatch Stratagem.\n  - The Fire Overwatch Stratagem that targets this unit costs 0 CP.\n  - This unit is eligible to be targeted with the Fire Overwatch Stratagem even if it has already been targeted with that Stratagem this phase.\nWhen this model's unit is targeted with a Stratagem, for this activation, this unit's Hit rolls succeed only on an unmodified 2+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "lone-operative",
+          name: "Lone Operative",
+          label: "Lone Operative",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "multi-threat-eliminator-necrons",
+          name: "Multi-threat Eliminator",
+          label: "Multi-threat Eliminator",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "Once per turn, while that unit is within 3\" of this model, during the Shooting phase:\n  - This model is eligible to shoot as if it were your Shooting phase.\n  - This model must target the triggering unit with ranged attacks.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Hexmark Destroyer",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "close-combat-weapon-hexmark-destroyer": "Close combat weapon",
+        "enmitic-disintegrator-pistols": "Enmitic disintegrator pistols"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Hexmark Destroyer",
+            label: "Hexmark Destroyer",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon-hexmark-destroyer", 1], ["enmitic-disintegrator-pistols", 1]]] }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon-hexmark-destroyer", 1], ["enmitic-disintegrator-pistols", 1]],
+            bare: 0,
+            caps: [["close-combat-weapon-hexmark-destroyer", 1], ["enmitic-disintegrator-pistols", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "illuminor-szeras",
+      name: "Illuminor Szeras",
+      aliases: [],
+      bsdata: ["d977-6a26-bc03-4722"],
+      itemRefs: { "3eab-3cdf-4bf9-f5db": "eldritch-lance", "9765-fba4-a218-78c9": "impaling-legs" },
+      role: "epic-hero",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Cryptek", "Illuminor Szeras"],
+      factionKeywords: ["Necrons"],
+      owned: ["Infantry", "Character", "Epic Hero", "Cryptek", "Illuminor Szeras", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 175, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "atomic-energy-manipulator-necrons",
+        "illuminor-necrons",
+        "mechanical-augmentation-necrons",
+        "feel-no-pain",
+        "reanimation-protocols-necrons"
+      ],
+      profiles: [{ name: "Illuminor Szeras", stats: { M: "8\"", T: "8", SV: "2+", W: "9", LD: "6+", OC: "3", INV: "4+" }, notes: "" }],
+      base: "80mm",
+      weapons: [
+        {
+          id: "eldritch-lance",
+          name: "Eldritch Lance",
+          type: "ranged",
+          profiles: [
+            { name: "Ranged", range: "36\"", a: "3", skill: "3+", s: "9", ap: "-3", d: "3", abilities: [] },
+            { name: "Melee", range: "Melee", a: "4", skill: "3+", s: "9", ap: "-3", d: "3", abilities: [] }
+          ]
+        },
+        {
+          id: "impaling-legs",
+          name: "Impaling legs",
+          type: "melee",
+          profiles: [{ name: "Impaling legs", range: "Melee", a: "4", skill: "3+", s: "6", ap: "-1", d: "1", abilities: ["Extra Attacks"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "atomic-energy-manipulator-necrons",
+          name: "Atomic Energy Manipulator",
+          label: "Atomic Energy Manipulator",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "At the end of the Fight phase, if this model has destroyed one or more enemy models this phase, for the rest of the battle, increase the range of this model's Mechanical Augmentation ability by 3\" (to a maximum of 12).",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "illuminor-necrons",
+          name: "Illuminor",
+          label: "Illuminor",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is within 3\" of a friendly NECRONS unit other than this model, this model gains the Lone Operative ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "mechanical-augmentation-necrons",
+          name: "Mechanical Augmentation (Aura)",
+          label: "Mechanical Augmentation (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While a friendly BATTLELINE NECRONS unit is within 3\" of this model, improve that unit's Armour Penetration characteristic by 1; worsen the Armour Penetration characteristic of the attacking unit's attacks by 1.\nApplies to: NECRONS BATTLELINE units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 4+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Illuminor Szeras",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "eldritch-lance": "Eldritch Lance", "impaling-legs": "Impaling legs" },
+      loadout: {
+        rows: [
+          {
+            name: "Illuminor Szeras",
+            label: "Illuminor Szeras",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["eldritch-lance", 1], ["impaling-legs", 1]]] }],
+            alternate: [],
+            template: [["eldritch-lance", 1], ["impaling-legs", 1]],
+            bare: 0,
+            caps: [["eldritch-lance", 1], ["impaling-legs", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "immortals",
+      name: "Immortals",
+      aliases: [],
+      bsdata: ["f81-b23c-e183-39d7"],
+      itemRefs: {
+        "d967-31ed-9604-3098": "close-combat-weapon-immortals",
+        "cc7c-74ca-3bb6-926f": "gauss-blaster",
+        "7a74-dc6f-1118-92c3": "tesla-carbine"
+      },
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Battleline", "Immortals"],
+      factionKeywords: ["Necrons"],
+      owned: ["Infantry", "Battleline", "Immortals", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 65, null, null], [6, 10, 130, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["implacable-eradication-necrons", "reanimation-protocols-necrons"],
+      profiles: [{ name: "Immortals", stats: { M: "5\"", T: "5", SV: "3+", W: "1", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "close-combat-weapon-immortals",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "3+", s: "4", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "gauss-blaster",
+          name: "Gauss blaster",
+          type: "ranged",
+          profiles: [{ name: "Gauss blaster", range: "24\"", a: "2", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Lethal Hits"] }]
+        },
+        {
+          id: "tesla-carbine",
+          name: "Tesla carbine",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Tesla carbine",
+              range: "24\"",
+              a: "2",
+              skill: "3+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Assault", "Sustained Hits 2"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "implacable-eradication-necrons",
+          name: "Implacable Eradication",
+          label: "Implacable Eradication",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While the target is not within range of an objective marker, you can re-roll Wound rolls of 1.\nWhile the target is within range of an objective marker, you can re-roll Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Immortal",
+          min: 5,
+          max: 10,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "close-combat-weapon-immortals": "Close combat weapon", "gauss-blaster": "Gauss blaster", "tesla-carbine": "Tesla carbine" },
+      loadout: {
+        rows: [
+          {
+            name: "Immortal",
+            label: "Immortal",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon-immortals", 1]]] },
+              { picks: 1, repeats: false, choices: [[["gauss-blaster", 1]], [["tesla-carbine", 1]]] }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon-immortals", 1], ["gauss-blaster", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: [
+          {
+            row: "Immortal",
+            choices: [{ items: [["gauss-blaster", 1]], substitute: false }, { items: [["tesla-carbine", 1]], substitute: false }]
+          }
+        ]
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [6],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [7],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [8],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [9],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [10],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "imotekh-the-stormlord",
+      name: "Imotekh the Stormlord",
+      aliases: [],
+      bsdata: ["49fd-a80d-8cc0-c76b"],
+      itemRefs: { "e135-2748-1287-ec58": "gauntlet-of-fire", "579e-7f68-433b-7072": "staff-of-the-destroyer" },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Noble", "Imotekh the Stormlord"],
+      factionKeywords: ["Necrons"],
+      owned: ["Infantry", "Character", "Epic Hero", "Noble", "Imotekh the Stormlord", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 100, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["grand-strategist-necrons", "leader", "lord-of-the-storm-necrons", "reanimation-protocols-necrons"],
+      profiles: [{ name: "Imotekh the Stormlord", stats: { M: "5\"", T: "5", SV: "2+", W: "6", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "gauntlet-of-fire",
+          name: "Gauntlet of Fire",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Gauntlet of Fire",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "staff-of-the-destroyer",
+          name: "Staff of the Destroyer",
+          type: "ranged",
+          profiles: [
+            { name: "Ranged", range: "18\"", a: "3", skill: "2+", s: "6", ap: "-3", d: "2", abilities: [] },
+            { name: "Melee", range: "Melee", a: "4", skill: "2+", s: "6", ap: "-3", d: "2", abilities: ["Devastating Wounds"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "grand-strategist-necrons",
+          name: "Grand Strategist",
+          label: "Grand Strategist",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "At the start of your Command phase, while this model is on the battlefield, you gain 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "lord-of-the-storm-necrons",
+          name: "Lord of the Storm",
+          label: "Lord of the Storm",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "At the end of your Command phase, you can use this ability, once per battle per unit:\n  For each enemy unit within 12\" of this model:\n    - Roll one D6:\n      - On 1: Nothing happens.\n      - On 2-5: That unit suffers D3 mortal wounds.\n      - On 6: That unit suffers D3+3 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Imotekh the Stormlord",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "gauntlet-of-fire": "Gauntlet of Fire", "staff-of-the-destroyer": "Staff of the Destroyer" },
+      loadout: {
+        rows: [
+          {
+            name: "Imotekh the Stormlord",
+            label: "Imotekh the Stormlord",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["gauntlet-of-fire", 1], ["staff-of-the-destroyer", 1]]] }],
+            alternate: [],
+            template: [["gauntlet-of-fire", 1], ["staff-of-the-destroyer", 1]],
+            bare: 0,
+            caps: [["gauntlet-of-fire", 1], ["staff-of-the-destroyer", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["immortals", "lychguard", "necron-warriors"], groups: [] }
+    },
+    {
+      id: "lokhust-destroyers",
+      name: "Lokhust Destroyers",
+      aliases: [],
+      bsdata: ["6f72-b8f7-fd8d-5c2c"],
+      itemRefs: {
+        "bd84-b380-b9b8-abe0": "close-combat-weapon-lokhust-destroyers",
+        "dea3-f269-a319-129b": "gauss-cannon",
+        "ef5a-444d-fea0-ca68": "gauss-cannon",
+        "fd9a-c779-8317-26e4": "gauss-cannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Fly", "Destroyer Cult", "Lokhust Destroyers"],
+      factionKeywords: ["Necrons"],
+      owned: ["Mounted", "Fly", "Destroyer Cult", "Lokhust Destroyers", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [
+        [1, null, 40, 1, 2],
+        [2, null, 55, 1, 2],
+        [3, null, 80, 1, 2],
+        [4, 6, 190, 1, 2],
+        [1, null, 70, 3, null],
+        [2, null, 85, 3, null],
+        [3, null, 110, 3, null],
+        [4, 6, 220, 3, null]
+      ],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["hard-wired-for-destruction-necrons", "reanimation-protocols-necrons"],
+      profiles: [{ name: "Lokhust Destroyers", stats: { M: "8\"", T: "6", SV: "3+", W: "3", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "Flying base (large)",
+      weapons: [
+        {
+          id: "close-combat-weapon-lokhust-destroyers",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "3+", s: "4", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "gauss-cannon",
+          name: "Gauss cannon",
+          type: "ranged",
+          profiles: [{ name: "Gauss cannon", range: "24\"", a: "3", skill: "3+", s: "5", ap: "-2", d: "2", abilities: ["Lethal Hits"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "hard-wired-for-destruction-necrons",
+          name: "Hard-wired for Destruction",
+          label: "Hard-wired for Destruction",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While making ranged attacks, if the target is the closest eligible target:\n  - While the target is not within range of an objective marker your opponent controls, you can re-roll Hit rolls of 1.\n  - While the target is within range of an objective marker your opponent controls, you can re-roll Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Lokhust Destroyer",
+          min: 1,
+          max: 6,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "close-combat-weapon-lokhust-destroyers": "Close combat weapon", "gauss-cannon": "Gauss cannon" },
+      loadout: {
+        rows: [
+          {
+            name: "Lokhust Destroyer",
+            label: "Lokhust Destroyer",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["close-combat-weapon-lokhust-destroyers", 1], ["gauss-cannon", 1]]] }],
+            alternate: [],
+            template: [["close-combat-weapon-lokhust-destroyers", 1], ["gauss-cannon", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        { models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] },
+        {
+          models: 2,
+          splits: [{ rows: [2], loadout: { rows: [[{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]], unit: [] } }]
+        },
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [4],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [6],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "lokhust-heavy-destroyers",
+      name: "Lokhust Heavy Destroyers",
+      aliases: [],
+      bsdata: ["d9ea-2965-24-d3a3"],
+      itemRefs: {
+        "77d-65cf-d088-2296": "close-combat-weapon-lokhust-heavy-destroyers",
+        "d996-113e-f476-a4ec": "enmitic-exterminator",
+        "1210-f8dd-d2fd-6e6a": "gauss-destructor"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Fly", "Destroyer Cult", "Lokhust Heavy Destroyers"],
+      factionKeywords: ["Necrons"],
+      owned: ["Mounted", "Fly", "Destroyer Cult", "Lokhust Heavy Destroyers", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [
+        [1, null, 50, 1, 2],
+        [2, null, 100, 1, 2],
+        [3, null, 165, 1, 2],
+        [1, null, 60, 3, null],
+        [2, null, 110, 3, null],
+        [3, null, 175, 3, null]
+      ],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["optimised-for-slaughter-necrons", "reanimation-protocols-necrons"],
+      profiles: [
+        { name: "Lokhust Heavy Destroyers", stats: { M: "8\"", T: "6", SV: "3+", W: "4", LD: "7+", OC: "2", INV: "-" }, notes: "" }
+      ],
+      base: "60mm",
+      weapons: [
+        {
+          id: "close-combat-weapon-lokhust-heavy-destroyers",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "3+", s: "4", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "enmitic-exterminator",
+          name: "Enmitic exterminator",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Enmitic exterminator",
+              range: "36\"",
+              a: "6",
+              skill: "3+",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Heavy", "Rapid Fire 6", "Sustained Hits 1"]
+            }
+          ]
+        },
+        {
+          id: "gauss-destructor",
+          name: "Gauss destructor",
+          type: "ranged",
+          profiles: [
+            { name: "Gauss destructor", range: "48\"", a: "1", skill: "3+", s: "14", ap: "-4", d: "6", abilities: ["Heavy", "Lethal Hits"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "optimised-for-slaughter-necrons",
+          name: "Optimised for Slaughter",
+          label: "Optimised for Slaughter",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While making attacks made with enmitic exterminator, while the target does not have the MONSTER or VEHICLE keyword, you can re-roll Wound rolls of 1.\nWhile making attacks made with gauss destructor against MONSTER or VEHICLE targets, you can re-roll Wound rolls of 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Lokhust Heavy Destroyer",
+          min: 1,
+          max: 3,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "close-combat-weapon-lokhust-heavy-destroyers": "Close combat weapon",
+        "enmitic-exterminator": "Enmitic exterminator",
+        "gauss-destructor": "Gauss destructor"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Lokhust Heavy Destroyer",
+            label: "Lokhust Heavy Destroyer",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon-lokhust-heavy-destroyers", 1]]] },
+              { picks: 1, repeats: false, choices: [[["enmitic-exterminator", 1]], [["gauss-destructor", 1]]] }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon-lokhust-heavy-destroyers", 1], ["gauss-destructor", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        { models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [1]] }]], unit: [] } }] },
+        {
+          models: 2,
+          splits: [
+            { rows: [2], loadout: { rows: [[{ mode: "regular", picks: [[0], [1]] }, { mode: "regular", picks: [[0], [1]] }]], unit: [] } }
+          ]
+        },
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }, { mode: "regular", picks: [[0], [1]] }, { mode: "regular", picks: [[0], [1]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "lokhust-lord",
+      name: "Lokhust Lord",
+      aliases: [],
+      bsdata: ["8725-de36-7ef7-45f6"],
+      itemRefs: { "960f-d536-c51c-f9b3": "lords-blade", "e3b4-5998-8b15-4d65": "staff-of-light-lokhust-lord" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Character", "Fly", "Destroyer Cult", "Lokhust Lord"],
+      factionKeywords: ["Necrons"],
+      owned: ["Mounted", "Character", "Fly", "Destroyer Cult", "Lokhust Lord", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 80, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "destroyer-cult-necrons",
+        "driven-by-hatred-necrons",
+        "leader",
+        "nanoscarab-amulet-necrons",
+        "resurrection-orb-necrons",
+        "reanimation-protocols-necrons"
+      ],
+      profiles: [{ name: "Lokhust Lord", stats: { M: "8\"", T: "6", SV: "3+", W: "6", LD: "6+", OC: "2", INV: "4+" }, notes: "" }],
+      base: "Flying base (large)",
+      weapons: [
+        {
+          id: "lords-blade",
+          name: "Lord\u2019s blade",
+          type: "melee",
+          profiles: [
+            { name: "Lord\u2019s blade", range: "Melee", a: "4", skill: "2+", s: "8", ap: "-3", d: "2", abilities: ["Devastating Wounds"] }
+          ]
+        },
+        {
+          id: "staff-of-light-lokhust-lord",
+          name: "Staff of light",
+          type: "ranged",
+          profiles: [
+            { name: "Ranged", range: "18\"", a: "3", skill: "2+", s: "5", ap: "-2", d: "1", abilities: [] },
+            { name: "Melee", range: "Melee", a: "4", skill: "2+", s: "5", ap: "-2", d: "1", abilities: [] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "destroyer-cult-necrons",
+          name: "Destroyer Cult",
+          label: "Destroyer Cult",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While this model is leading a unit, while making ranged attacks, this unit scores Critical Hits on Hit rolls of 5+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "driven-by-hatred-necrons",
+          name: "Driven by Hatred",
+          label: "Driven by Hatred",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While the target unit is Below Half-strength:\n  - You can re-roll Hit rolls for attacks made by this model.\n  - You can re-roll Wound rolls for attacks made by this model.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "nanoscarab-amulet-necrons",
+          name: "Nanoscarab Amulet",
+          label: "Nanoscarab Amulet",
+          kind: "unit",
+          wargear: "nanoscarab-amulet",
+          phases: [],
+          text: "This model has Feel No Pain 5+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "resurrection-orb-necrons",
+          name: "Resurrection Orb",
+          label: "Resurrection Orb",
+          kind: "unit",
+          wargear: "resurrection-orb",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "At the end of each phase, you can use this ability, once per battle, while this model is leading a unit, this unit regains up to D6 lost wounds.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Lokhust Lord",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "lords-blade": "Lord\u2019s blade",
+        "staff-of-light-lokhust-lord": "Staff of light",
+        "nanoscarab-amulet": "Nanoscarab amulet",
+        "resurrection-orb": "Resurrection orb"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Lokhust Lord",
+            label: "Lokhust Lord",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["nanoscarab-amulet", 1]], [["resurrection-orb", 1]]] },
+              { picks: 1, repeats: false, choices: [[["lords-blade", 1]], [["staff-of-light-lokhust-lord", 1]]] }
+            ],
+            alternate: [],
+            template: [["staff-of-light-lokhust-lord", 1]],
+            bare: 0,
+            caps: [["lords-blade", 1], ["nanoscarab-amulet", 1], ["resurrection-orb", 1], ["staff-of-light-lokhust-lord", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["lokhust-destroyers", "lokhust-heavy-destroyers"], groups: [] }
+    },
+    {
+      id: "lychguard",
+      name: "Lychguard",
+      aliases: [],
+      bsdata: ["c4e3-f6b0-f3aa-9d90", "f5ac-5a05-f1de-5796"],
+      itemRefs: { "b2e0-6b74-8a82-c842": "hyperphase-sword", "423a-4db1-981-163": "warscythe" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Lychguard"],
+      factionKeywords: ["Necrons"],
+      owned: ["Infantry", "Lychguard", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 80, null, null], [6, 10, 160, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["dispersion-shield-necrons", "guardian-protocols-necrons", "reanimation-protocols-necrons"],
+      profiles: [{ name: "Lychguard", stats: { M: "5\"", T: "5", SV: "3+", W: "2", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "hyperphase-sword",
+          name: "Hyperphase sword",
+          type: "melee",
+          profiles: [{ name: "Hyperphase sword", range: "Melee", a: "3", skill: "3+", s: "6", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "warscythe",
+          name: "Warscythe",
+          type: "melee",
+          profiles: [
+            { name: "Warscythe", range: "Melee", a: "2", skill: "3+", s: "8", ap: "-3", d: "2", abilities: ["Devastating Wounds"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "dispersion-shield-necrons",
+          name: "Dispersion Shield",
+          label: "Dispersion Shield",
+          kind: "unit",
+          wargear: "dispersion-shield",
+          phases: [],
+          text: "This model has a 4+ invulnerable save.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "guardian-protocols-necrons",
+          name: "Guardian Protocols",
+          label: "Guardian Protocols",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this unit is being led by a NOBLE model, when the attack's S is more than the target's T, subtract 1 from the attacking unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Lychguard",
+          min: 5,
+          max: 10,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "hyperphase-sword": "Hyperphase sword", warscythe: "Warscythe", "dispersion-shield": "Dispersion shield" },
+      loadout: {
+        rows: [
+          {
+            name: "Lychguard",
+            label: "Lychguard",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["dispersion-shield", 1], ["hyperphase-sword", 1]], [["warscythe", 1]]] }],
+            alternate: [],
+            template: [["warscythe", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: [
+          {
+            row: "Lychguard",
+            choices: [
+              { items: [["dispersion-shield", 1], ["hyperphase-sword", 1]], substitute: false },
+              { items: [["warscythe", 1]], substitute: false }
+            ]
+          }
+        ]
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [6],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [7],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [8],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [9],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [10],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "monolith",
+      name: "Monolith",
+      aliases: [],
+      bsdata: ["db10-2662-da6a-516e"],
+      itemRefs: {
+        "c6d1-a1e4-774c-9f24": "death-ray",
+        "8a4d-6b24-a4ff-a37": "gauss-flux-arc",
+        "713c-56a-6daf-39": "particle-whip",
+        "828c-60df-8e28-7d4c": "portal-of-exile"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Titanic", "Fly", "Towering", "Monolith", "Frame"],
+      factionKeywords: ["Necrons"],
+      owned: ["Vehicle", "Titanic", "Fly", "Towering", "Monolith", "Frame", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 420, 1, 1], [1, null, 440, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "eternity-gate-necrons",
+        "deep-strike",
+        "deadly-demise",
+        "damaged",
+        "damaged-objective-control",
+        "reanimation-protocols-necrons"
+      ],
+      profiles: [{ name: "Monolith", stats: { M: "8\"", T: "13", SV: "2+", W: "22", LD: "7+", OC: "8", INV: "-" }, notes: "" }],
+      base: "160mm",
+      weapons: [
+        {
+          id: "death-ray",
+          name: "Death ray",
+          type: "ranged",
+          profiles: [
+            { name: "Death ray", range: "24\"", a: "1", skill: "3+", s: "12", ap: "-4", d: "D6+1", abilities: ["Sustained Hits D3"] }
+          ]
+        },
+        {
+          id: "gauss-flux-arc",
+          name: "Gauss flux arc",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Gauss flux arc",
+              range: "24\"",
+              a: "3",
+              skill: "3+",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Lethal Hits", "Rapid Fire 3"]
+            }
+          ]
+        },
+        {
+          id: "particle-whip",
+          name: "Particle whip",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Particle whip",
+              range: "24\"",
+              a: "3D6",
+              skill: "3+",
+              s: "8",
+              ap: "-1",
+              d: "2",
+              abilities: ["Blast", "Devastating Wounds"]
+            }
+          ]
+        },
+        {
+          id: "portal-of-exile",
+          name: "Portal of exile",
+          type: "melee",
+          profiles: [{ name: "Portal of exile", range: "Melee", a: "6", skill: "2+", s: "8", ap: "-2", d: "3", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "eternity-gate-necrons",
+          name: "Eternity Gate",
+          label: "Eternity Gate",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "charge"],
+          text: "When this unit arrives from Strategic Reserves during the Movement phase, until the end of the turn:\n  - This unit gains the Deep Strike ability.\n  - The selected unit cannot declare a charge.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-7 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -4 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Monolith",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "death-ray": "Death ray",
+        "gauss-flux-arc": "Gauss flux arc",
+        "particle-whip": "Particle whip",
+        "portal-of-exile": "Portal of exile"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Monolith",
+            label: "Monolith",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["death-ray", 4]], [["gauss-flux-arc", 4]]] },
+              { picks: 1, repeats: false, choices: [[["particle-whip", 1], ["portal-of-exile", 1]]] }
+            ],
+            alternate: [],
+            template: [["gauss-flux-arc", 4], ["particle-whip", 1], ["portal-of-exile", 1]],
+            bare: 0,
+            caps: [["particle-whip", 1], ["portal-of-exile", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "necron-warriors",
+      name: "Necron Warriors",
+      aliases: [],
+      bsdata: ["58e9-5212-f5a6-c12d"],
+      itemRefs: {
+        "69d2-ffd6-3daf-b437": "close-combat-weapon",
+        "c6ea-6387-14b2-fc83": "close-combat-weapon",
+        "abb0-d7fe-2195-4655": "gauss-flayer",
+        "2fd0-e05c-ae52-2465": "gauss-reaper"
+      },
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Battleline", "Necron Warriors"],
+      factionKeywords: ["Necrons"],
+      owned: ["Infantry", "Battleline", "Necron Warriors", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[10, null, 85, null, null], [11, 20, 190, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["their-number-is-legion-necrons", "reanimation-protocols-necrons"],
+      profiles: [{ name: "Necron Warriors", stats: { M: "5\"", T: "4", SV: "4+", W: "1", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "close-combat-weapon",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "1", skill: "4+", s: "4", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "gauss-flayer",
+          name: "Gauss flayer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Gauss flayer",
+              range: "24\"",
+              a: "1",
+              skill: "4+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Lethal Hits", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "gauss-reaper",
+          name: "Gauss reaper",
+          type: "ranged",
+          profiles: [{ name: "Gauss reaper", range: "12\"", a: "2", skill: "4+", s: "4", ap: "-1", d: "1", abilities: ["Lethal Hits"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "their-number-is-legion-necrons",
+          name: "Their Number is Legion",
+          label: "Their Number is Legion",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "When you use Reanimation Protocols, you can use this ability, you can re-roll the Reanimation Protocols roll.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Necron Warrior",
+          min: 10,
+          max: 20,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "close-combat-weapon": "Close combat weapon", "gauss-flayer": "Gauss flayer", "gauss-reaper": "Gauss reaper" },
+      loadout: {
+        rows: [
+          {
+            name: "Necron Warrior",
+            label: "Necron Warrior",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon", 1]]] },
+              { picks: 1, repeats: false, choices: [[["gauss-flayer", 1]], [["gauss-reaper", 1]]] }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon", 1], ["gauss-flayer", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [10],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 11,
+          splits: [
+            {
+              rows: [11],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 12,
+          splits: [
+            {
+              rows: [12],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 13,
+          splits: [
+            {
+              rows: [13],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 14,
+          splits: [
+            {
+              rows: [14],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 15,
+          splits: [
+            {
+              rows: [15],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 16,
+          splits: [
+            {
+              rows: [16],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 17,
+          splits: [
+            {
+              rows: [17],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 18,
+          splits: [
+            {
+              rows: [18],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 19,
+          splits: [
+            {
+              rows: [19],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 20,
+          splits: [
+            {
+              rows: [20],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "nekrosor-ammentar",
+      name: "Nekrosor Ammentar",
+      aliases: [],
+      bsdata: ["1d4b-a179-ae99-3283"],
+      itemRefs: {
+        "b50f-3d17-1d8f-ae81": "enmitic-disintegrators",
+        "d3ec-fd61-4989-07d5": "unmaker-gauntlet",
+        "5481-c090-8363-be82": "blade-tail-and-whip-coils"
+      },
+      role: "epic-hero",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Destroyer Cult", "Nekrosor Ammentar"],
+      factionKeywords: ["Necrons"],
+      owned: ["Infantry", "Character", "Epic Hero", "Destroyer Cult", "Nekrosor Ammentar", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 195, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deep-strike",
+        "fights-first",
+        "infectious-murder-madness-necrons",
+        "nullstone-field-generator-necrons",
+        "prophet-of-destruction-necrons",
+        "protective-disciples-necrons",
+        "reanimation-protocols-necrons"
+      ],
+      profiles: [{ name: "Nekrosor Ammentar", stats: { M: "10\"", T: "8", SV: "3+", W: "9", LD: "6+", OC: "3", INV: "4+" }, notes: "" }],
+      base: "80mm",
+      weapons: [
+        {
+          id: "enmitic-disintegrators",
+          name: "Enmitic disintegrators",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Enmitic disintegrators",
+              range: "18\"",
+              a: "4",
+              skill: "2+",
+              s: "6",
+              ap: "-2",
+              d: "1",
+              abilities: ["Ignores Cover", "Pistol", "Sustained Hits 2"]
+            }
+          ]
+        },
+        {
+          id: "unmaker-gauntlet",
+          name: "Unmaker Gauntlet",
+          type: "melee",
+          profiles: [{ name: "Unmaker Gauntlet", range: "Melee", a: "6", skill: "2+", s: "10", ap: "-3", d: "3", abilities: [] }]
+        },
+        {
+          id: "blade-tail-and-whip-coils",
+          name: "Blade tail and whip coils",
+          type: "melee",
+          profiles: [
+            {
+              name: "Blade tail and whip coils",
+              range: "Melee",
+              a: "6",
+              skill: "2+",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Extra Attacks"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "fights-first",
+          name: "Fights First",
+          label: "Fights First",
+          kind: "core",
+          wargear: null,
+          phases: ["fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "infectious-murder-madness-necrons",
+          name: "Infectious Murder-Madness (Aura)",
+          label: "Infectious Murder-Madness (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While a friendly NECRONS unit (excluding MONSTER or TITANIC units) is within 6\" of this model, if this unit has the DESTROYER CULT keyword or if the target is the closest eligible target, that unit's weapons gain [SUSTAINED HITS 1].\nApplies to: NECRONS units (excluding MONSTER or TITANIC units).",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "nullstone-field-generator-necrons",
+          name: "Nullstone Field Generator (Aura)",
+          label: "Nullstone Field Generator (Aura)",
+          kind: "unit",
+          wargear: "nullstone-field-generator-aura",
+          phases: [],
+          text: "While a friendly NECRONS unit is within 6\" of this model, that unit has Feel No Pain 5+ against Psychic Attacks and mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "prophet-of-destruction-necrons",
+          name: "Prophet of Destruction",
+          label: "Prophet of Destruction",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "Each time this model destroys an enemy unit, until the end of the phase, select one friendly DESTROYER CULT unit other than this unit that is within 9\" of this model. You can re-roll Wound rolls of 1 for attacks made by that unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "protective-disciples-necrons",
+          name: "Protective Disciples",
+          label: "Protective Disciples",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is within 3\" of a friendly DESTROYER CULT unit other than this model, this model gains the Lone Operative ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Nekrosor Ammentar",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "enmitic-disintegrators": "Enmitic disintegrators",
+        "unmaker-gauntlet": "Unmaker Gauntlet",
+        "blade-tail-and-whip-coils": "Blade tail and whip coils",
+        "nullstone-field-generator-aura": "Nullstone Field Generator (Aura)"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Nekrosor Ammentar",
+            label: "Nekrosor Ammentar",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [
+                    ["blade-tail-and-whip-coils", 1],
+                    ["enmitic-disintegrators", 1],
+                    ["nullstone-field-generator-aura", 1],
+                    ["unmaker-gauntlet", 1]
+                  ]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [
+              ["blade-tail-and-whip-coils", 1],
+              ["enmitic-disintegrators", 1],
+              ["nullstone-field-generator-aura", 1],
+              ["unmaker-gauntlet", 1]
+            ],
+            bare: 0,
+            caps: [
+              ["blade-tail-and-whip-coils", 1],
+              ["enmitic-disintegrators", 1],
+              ["nullstone-field-generator-aura", 1],
+              ["unmaker-gauntlet", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "night-scythe",
+      name: "Night Scythe",
+      aliases: [],
+      bsdata: ["2a86-2d6-6446-7f1"],
+      itemRefs: {
+        "927a-5f3d-6d88-260": "armoured-bulk",
+        "a25e-3494-a594-4b39": "twin-tesla-destructor",
+        "c003-63df-e497-62f1": "twin-tesla-destructor",
+        "eb36-d3cc-bde0-aa1b": "twin-tesla-destructor"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Fly", "Transport", "Night Scythe"],
+      factionKeywords: ["Necrons"],
+      owned: ["Vehicle", "Fly", "Transport", "Night Scythe", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 125, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "hover",
+        "invasion-beams-necrons",
+        "quantum-invader-necrons",
+        "deep-strike",
+        "deadly-demise",
+        "damaged",
+        "reanimation-protocols-necrons"
+      ],
+      profiles: [{ name: "Night Scythe", stats: { M: "14\"", T: "9", SV: "3+", W: "12", LD: "7+", OC: "0", INV: "-" }, notes: "" }],
+      base: "120 x 92mm",
+      weapons: [
+        {
+          id: "armoured-bulk",
+          name: "Armoured bulk",
+          type: "melee",
+          profiles: [{ name: "Armoured bulk", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "twin-tesla-destructor",
+          name: "Twin tesla destructor",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin tesla destructor",
+              range: "36\"",
+              a: "6",
+              skill: "3+",
+              s: "8",
+              ap: "0",
+              d: "2",
+              abilities: ["Sustained Hits 2", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "hover",
+          name: "Hover",
+          label: "Hover",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "invasion-beams-necrons",
+          name: "Invasion Beams",
+          label: "Invasion Beams",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "fight"],
+          text: "At the end of the Fight phase, you can use this ability, while a unit embarked within this unit is not embarked:\n  - Select one friendly INFANTRY NECRONS unit that is within 6\" of this unit and unengaged. That unit is eligible to embark into this unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "quantum-invader-necrons",
+          name: "Quantum Invader",
+          label: "Quantum Invader",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "This model can be set up on the battlefield from Strategic Reserves in the Reinforcements step of your next Movement phase (even in the first battle round).",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 1, excluded: [] },
+      rows: [
+        {
+          name: "Night Scythe",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "armoured-bulk": "Armoured bulk", "twin-tesla-destructor": "Twin tesla destructor" },
+      loadout: {
+        rows: [
+          {
+            name: "Night Scythe",
+            label: "Night Scythe",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["armoured-bulk", 1], ["twin-tesla-destructor", 1]]] }],
+            alternate: [],
+            template: [["armoured-bulk", 1], ["twin-tesla-destructor", 1]],
+            bare: 0,
+            caps: [["armoured-bulk", 1], ["twin-tesla-destructor", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "obelisk",
+      name: "Obelisk",
+      aliases: [],
+      bsdata: ["256d-92cd-5d14-bbab"],
+      itemRefs: {
+        "ddbc-8eca-bda7-2bf2": "armoured-bulk-obelisk",
+        "68e9-a3fc-4ef2-b655": "tesla-sphere",
+        "e0a6-ce43-b479-de3b": "tesla-sphere"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Titanic", "Fly", "Towering", "Obelisk", "Frame"],
+      factionKeywords: ["Necrons"],
+      owned: ["Vehicle", "Titanic", "Fly", "Towering", "Obelisk", "Frame", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 280, 1, 1], [1, null, 310, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deadly-demise",
+        "gravitic-pulse-necrons",
+        "deep-strike",
+        "damaged",
+        "damaged-objective-control",
+        "reanimation-protocols-necrons"
+      ],
+      profiles: [{ name: "Obelisk", stats: { M: "8\"", T: "13", SV: "2+", W: "24", LD: "7+", OC: "8", INV: "-" }, notes: "" }],
+      base: "120 x 92mm",
+      weapons: [
+        {
+          id: "armoured-bulk-obelisk",
+          name: "Armoured bulk",
+          type: "melee",
+          profiles: [{ name: "Armoured bulk", range: "Melee", a: "6", skill: "4+", s: "8", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "tesla-sphere",
+          name: "Tesla sphere",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Tesla sphere",
+              range: "24\"",
+              a: "6",
+              skill: "3+",
+              s: "7",
+              ap: "0",
+              d: "1",
+              abilities: ["Anti-Fly 4+", "Sustained Hits 2"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "gravitic-pulse-necrons",
+          name: "Gravitic Pulse",
+          label: "Gravitic Pulse",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "charge"],
+          text: "At the start of your opponent's Movement phase, you can use this ability:\n  - Select one enemy unit that is within 18\" of this model and visible to this model:\n    - Until the end of the turn, halve that unit's Move characteristic.\n    - Until the end of the turn:\n      - Halve that unit's Advance rolls.\n      - Halve that unit's Charge rolls.\n    - When the selected unit ends a move, until the start of your next Movement phase:\n      - Roll one D6: on a 4+, if the selected unit has the FLY keyword, that unit suffers D3 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-8 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -4 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Obelisk",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "armoured-bulk-obelisk": "Armoured bulk", "tesla-sphere": "Tesla sphere" },
+      loadout: {
+        rows: [
+          {
+            name: "Obelisk",
+            label: "Obelisk",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["armoured-bulk-obelisk", 1], ["tesla-sphere", 4]]] }],
+            alternate: [],
+            template: [["armoured-bulk-obelisk", 1], ["tesla-sphere", 4]],
+            bare: 0,
+            caps: [["armoured-bulk-obelisk", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "ophydian-destroyers",
+      name: "Ophydian Destroyers",
+      aliases: [],
+      bsdata: ["c6db-9736-4d53-3ef6"],
+      itemRefs: { "379d-5b8f-fa70-f892": "ophydian-hyperphase-weapons" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Destroyer Cult", "Ophydian Destroyers"],
+      factionKeywords: ["Necrons"],
+      owned: ["Infantry", "Destroyer Cult", "Ophydian Destroyers", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 80, 1, 2], [4, 6, 150, 1, 2], [3, null, 90, 3, null], [4, 6, 160, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["tunnelling-horrors-necrons", "deep-strike", "plasmacyte-necrons", "reanimation-protocols-necrons"],
+      profiles: [{ name: "Ophydian Destroyers", stats: { M: "10\"", T: "5", SV: "4+", W: "3", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "50mm",
+      weapons: [
+        {
+          id: "ophydian-hyperphase-weapons",
+          name: "Ophydian hyperphase weapons",
+          type: "melee",
+          profiles: [{ name: "Ophydian hyperphase weapons", range: "Melee", a: "5", skill: "3+", s: "4", ap: "-2", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "tunnelling-horrors-necrons",
+          name: "Tunnelling Horrors",
+          label: "Tunnelling Horrors",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "At the end of your opponent's turn, you can use this ability, while this unit is unengaged, this unit can be placed into Strategic Reserves; it arrives in the Reinforcements step of your next Movement phase, even in the first battle round.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "plasmacyte-necrons",
+          name: "Plasmacyte",
+          label: "Plasmacyte",
+          kind: "unit",
+          wargear: "plasmacyte",
+          phases: ["shooting", "fight"],
+          text: "Once per battle, until the end of the phase, this unit's weapons gain [DEVASTATING WOUNDS].",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Ophydian Destroyer",
+          min: 3,
+          max: 6,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "ophydian-hyperphase-weapons": "Ophydian hyperphase weapons", plasmacyte: "Plasmacyte" },
+      loadout: {
+        rows: [
+          {
+            name: "Ophydian Destroyer",
+            label: "Ophydian Destroyer",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["plasmacyte", 1]]] },
+              { picks: 1, repeats: false, choices: [[["ophydian-hyperphase-weapons", 1]]] }
+            ],
+            alternate: [],
+            template: [["ophydian-hyperphase-weapons", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [{ row: "Ophydian Destroyer", points: [[3, 1, null], [6, 2, null]], choices: [[["plasmacyte", 1]]] }],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }, { mode: "regular", picks: [[0], [0]] }, { mode: "regular", picks: [[0], [0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [4],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [6],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "orikan-the-diviner",
+      name: "Orikan the Diviner",
+      aliases: [],
+      bsdata: ["ba86-eaad-5396-fc07"],
+      itemRefs: { "ecf2-4048-b392-2e54": "staff-of-tomorrow" },
+      role: "epic-hero",
+      attachmentRole: "support",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Cryptek", "Chronomancer", "Orikan the Diviner"],
+      factionKeywords: ["Necrons"],
+      owned: ["Infantry", "Character", "Epic Hero", "Cryptek", "Chronomancer", "Orikan the Diviner", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 90, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["master-chronomancer-necrons", "the-stars-are-right-necrons", "support", "reanimation-protocols-necrons"],
+      profiles: [{ name: "Orikan the Diviner", stats: { M: "5\"", T: "4", SV: "4+", W: "4", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "staff-of-tomorrow",
+          name: "Staff of Tomorrow",
+          type: "melee",
+          profiles: [
+            { name: "Staff of Tomorrow", range: "Melee", a: "2", skill: "3+", s: "4", ap: "-3", d: "D3", abilities: ["Devastating Wounds"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "master-chronomancer-necrons",
+          name: "Master Chronomancer",
+          label: "Master Chronomancer",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is leading a unit, this unit has a 4+ invulnerable save.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "the-stars-are-right-necrons",
+          name: "The Stars Are Right",
+          label: "The Stars Are Right",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "At the start of the Fight phase, you can use this ability, once per battle, until the end of the phase:\n  - Multiply this model's Attacks characteristic by 3.\n  - Multiply this model's Strength characteristic by 3.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "support",
+          name: "Support",
+          label: "Support",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Orikan the Diviner",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "staff-of-tomorrow": "Staff of Tomorrow" },
+      loadout: {
+        rows: [
+          {
+            name: "Orikan the Diviner",
+            label: "Orikan the Diviner",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["staff-of-tomorrow", 1]]] }],
+            alternate: [],
+            template: [["staff-of-tomorrow", 1]],
+            bare: 0,
+            caps: [["staff-of-tomorrow", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["immortals", "necron-warriors"], groups: [] }
+    },
+    {
+      id: "overlord",
+      name: "Overlord",
+      aliases: [],
+      bsdata: ["dbe5-257e-e2bd-1b40"],
+      itemRefs: {
+        "10c5-11df-dd25-b5b0": "overlords-blade",
+        "697f-bd54-2688-80f3": "staff-of-light-overlord",
+        "6920-cba8-a495-6d1e": "tachyon-arrow",
+        "70cc-3ba1-79a2-91fc": "voidscythe"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Noble", "Overlord"],
+      factionKeywords: ["Necrons"],
+      owned: ["Infantry", "Character", "Noble", "Overlord", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 90, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "implacable-resilience-necrons",
+        "leader",
+        "my-will-be-done-necrons",
+        "resurrection-orb-necrons",
+        "reanimation-protocols-necrons"
+      ],
+      profiles: [{ name: "Overlord", stats: { M: "5\"", T: "5", SV: "2+", W: "6", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "overlords-blade",
+          name: "Overlord\u2019s blade",
+          type: "melee",
+          profiles: [
+            {
+              name: "Overlord\u2019s blade",
+              range: "Melee",
+              a: "4",
+              skill: "2+",
+              s: "8",
+              ap: "-3",
+              d: "2",
+              abilities: ["Devastating Wounds"]
+            }
+          ]
+        },
+        {
+          id: "staff-of-light-overlord",
+          name: "Staff of light",
+          type: "ranged",
+          profiles: [
+            { name: "Ranged", range: "18\"", a: "3", skill: "2+", s: "5", ap: "-2", d: "1", abilities: [] },
+            { name: "Melee", range: "Melee", a: "4", skill: "2+", s: "5", ap: "-2", d: "1", abilities: [] }
+          ]
+        },
+        {
+          id: "tachyon-arrow",
+          name: "Tachyon arrow",
+          type: "ranged",
+          profiles: [{ name: "Tachyon arrow", range: "72\"", a: "1", skill: "2+", s: "16", ap: "-5", d: "D6+2", abilities: ["One Shot"] }]
+        },
+        {
+          id: "voidscythe",
+          name: "Voidscythe",
+          type: "melee",
+          profiles: [
+            { name: "Voidscythe", range: "Melee", a: "3", skill: "3+", s: "12", ap: "-3", d: "3", abilities: ["Devastating Wounds"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "implacable-resilience-necrons",
+          name: "Implacable Resilience",
+          label: "Implacable Resilience",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Subtract 1 from the Damage characteristic of the attacking unit's attacks.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "my-will-be-done-necrons",
+          name: "My Will Be Done",
+          label: "My Will Be Done",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "When this model's unit is targeted with a Stratagem, you can use this ability, once per battle round per army, while this unit has the My Will Be Done ability, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "resurrection-orb-necrons",
+          name: "Resurrection Orb",
+          label: "Resurrection Orb",
+          kind: "unit",
+          wargear: "resurrection-orb",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "At the end of each phase, you can use this ability, once per battle, while this model is leading a unit, this unit regains up to D6 lost wounds.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Overlord",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "overlords-blade": "Overlord\u2019s blade",
+        "staff-of-light-overlord": "Staff of light",
+        "tachyon-arrow": "Tachyon arrow",
+        voidscythe: "Voidscythe",
+        "resurrection-orb": "Resurrection orb"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Overlord",
+            label: "Overlord",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["overlords-blade", 1], ["tachyon-arrow", 1]],
+                  [["resurrection-orb", 1], ["staff-of-light-overlord", 1]],
+                  [["resurrection-orb", 1], ["voidscythe", 1]],
+                  [["staff-of-light-overlord", 1]],
+                  [["voidscythe", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["overlords-blade", 1], ["tachyon-arrow", 1]],
+            bare: 0,
+            caps: [["overlords-blade", 1], ["resurrection-orb", 1], ["staff-of-light-overlord", 1], ["tachyon-arrow", 1], ["voidscythe", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["immortals", "lychguard", "necron-warriors"], groups: [] }
+    },
+    {
+      id: "overlord-with-translocation-shroud",
+      name: "Overlord with Translocation Shroud",
+      aliases: [],
+      bsdata: ["2e4-afdd-efdd-c5c8"],
+      itemRefs: { "10c5-11df-dd25-b5b0": "overlords-blade" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Noble", "Overlord", "Overlord with Translocation Shroud"],
+      factionKeywords: ["Necrons"],
+      owned: ["Infantry", "Character", "Noble", "Overlord", "Overlord with Translocation Shroud", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 90, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "leader",
+        "translocation-shroud-necrons",
+        "my-will-be-done-necrons",
+        "resurrection-orb-necrons",
+        "reanimation-protocols-necrons"
+      ],
+      profiles: [
+        {
+          name: "Overlord with Translocation Shroud",
+          stats: { M: "5\"", T: "5", SV: "2+", W: "6", LD: "6+", OC: "1", INV: "4+" },
+          notes: ""
+        }
+      ],
+      base: "40mm",
+      weapons: [
+        {
+          id: "overlords-blade",
+          name: "Overlord\u2019s blade",
+          type: "melee",
+          profiles: [
+            {
+              name: "Overlord\u2019s blade",
+              range: "Melee",
+              a: "4",
+              skill: "2+",
+              s: "8",
+              ap: "-3",
+              d: "2",
+              abilities: ["Devastating Wounds"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "translocation-shroud-necrons",
+          name: "Translocation Shroud",
+          label: "Translocation Shroud",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "Until the end of the phase, add 6\" to this unit's Move characteristic.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "my-will-be-done-necrons",
+          name: "My Will Be Done",
+          label: "My Will Be Done",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "When this model's unit is targeted with a Stratagem, you can use this ability, once per battle round per army, while this unit has the My Will Be Done ability, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "resurrection-orb-necrons",
+          name: "Resurrection Orb",
+          label: "Resurrection Orb",
+          kind: "unit",
+          wargear: "resurrection-orb",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "At the end of each phase, you can use this ability, once per battle, while this model is leading a unit, this unit regains up to D6 lost wounds.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Overlord with Translocation Shroud",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "overlords-blade": "Overlord\u2019s blade", "resurrection-orb": "Resurrection orb" },
+      loadout: {
+        rows: [
+          {
+            name: "Overlord with Translocation Shroud",
+            label: "Overlord with Translocation Shroud",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["overlords-blade", 1], ["resurrection-orb", 1]]] }],
+            alternate: [],
+            template: [["overlords-blade", 1], ["resurrection-orb", 1]],
+            bare: 0,
+            caps: [["overlords-blade", 1], ["resurrection-orb", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["immortals", "lychguard", "necron-warriors"], groups: [] }
+    },
+    {
+      id: "plasmancer",
+      name: "Plasmancer",
+      aliases: [],
+      bsdata: ["84bc-87b1-1eec-f574"],
+      itemRefs: { "2868-b1aa-bebd-67c8": "plasmic-lance" },
+      role: "character",
+      attachmentRole: "support",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Cryptek", "Plasmancer"],
+      factionKeywords: ["Necrons"],
+      owned: ["Infantry", "Character", "Cryptek", "Plasmancer", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 60, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["harbinger-of-destruction-necrons", "living-lightning-necrons", "support", "reanimation-protocols-necrons"],
+      profiles: [{ name: "Plasmancer", stats: { M: "5\"", T: "4", SV: "4+", W: "4", LD: "6+", OC: "1", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "plasmic-lance",
+          name: "Plasmic lance",
+          type: "ranged",
+          profiles: [
+            { name: "Ranged", range: "18\"", a: "3", skill: "4+", s: "7", ap: "-3", d: "2", abilities: [] },
+            { name: "Melee", range: "Melee", a: "2", skill: "4+", s: "7", ap: "-3", d: "2", abilities: [] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "harbinger-of-destruction-necrons",
+          name: "Harbinger of Destruction",
+          label: "Harbinger of Destruction",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While this model is leading a unit, while making ranged attacks, this unit scores Critical Hits on Hit rolls of 5+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "living-lightning-necrons",
+          name: "Living Lightning",
+          label: "Living Lightning",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "During your Shooting phase:\n  - Select one enemy unit that is within 18\" of this model and visible to this model and (without the Lone Operative ability or that is an attached unit or within 12\" of this model). Roll 4 D6: for each 4+, that unit suffers 1 mortal wound.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "support",
+          name: "Support",
+          label: "Support",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Plasmancer",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "plasmic-lance": "Plasmic lance" },
+      loadout: {
+        rows: [
+          {
+            name: "Plasmancer",
+            label: "Plasmancer",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["plasmic-lance", 1]]] }],
+            alternate: [],
+            template: [["plasmic-lance", 1]],
+            bare: 0,
+            caps: [["plasmic-lance", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["immortals", "necron-warriors"], groups: [] }
+    },
+    {
+      id: "psychomancer",
+      name: "Psychomancer",
+      aliases: [],
+      bsdata: ["aea6-b6a1-a924-d31"],
+      itemRefs: { "1c26-d31e-6562-37ab": "abyssal-lance" },
+      role: "character",
+      attachmentRole: "support",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Cryptek", "Psychomancer"],
+      factionKeywords: ["Necrons"],
+      owned: ["Infantry", "Character", "Cryptek", "Psychomancer", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 65, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["harbinger-of-despair-necrons", "nightmare-shroud-necrons", "support", "reanimation-protocols-necrons"],
+      profiles: [{ name: "Psychomancer", stats: { M: "5\"", T: "4", SV: "4+", W: "4", LD: "6+", OC: "1", INV: "-" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "abyssal-lance",
+          name: "Abyssal lance",
+          type: "ranged",
+          profiles: [
+            { name: "Ranged", range: "18\"", a: "1", skill: "4+", s: "6", ap: "-3", d: "3", abilities: [] },
+            { name: "Melee", range: "Melee", a: "1", skill: "4+", s: "6", ap: "-3", d: "3", abilities: [] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "harbinger-of-despair-necrons",
+          name: "Harbinger of Despair",
+          label: "Harbinger of Despair",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "At the start of each phase in your turn, you can use this ability, once per turn per unit, select one enemy unit within 18\" of this model. That unit must take a Battle-shock test, applying -1 to that test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "nightmare-shroud-necrons",
+          name: "Nightmare Shroud (Aura)",
+          label: "Nightmare Shroud (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "At the start of the Battle Shock step in your opponent's turn, while an enemy unit is below its Starting Strength and that unit is within 6\" of this model, that unit must take a Battle-shock test, applying -1 to that test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "support",
+          name: "Support",
+          label: "Support",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Psychomancer",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "abyssal-lance": "Abyssal lance" },
+      loadout: {
+        rows: [
+          {
+            name: "Psychomancer",
+            label: "Psychomancer",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["abyssal-lance", 1]]] }],
+            alternate: [],
+            template: [["abyssal-lance", 1]],
+            bare: 0,
+            caps: [["abyssal-lance", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["immortals", "necron-warriors"], groups: [] }
+    },
+    {
+      id: "royal-warden",
+      name: "Royal Warden",
+      aliases: [],
+      bsdata: ["379b-d6a0-cd05-ef89"],
+      itemRefs: { "1bfa-d221-8708-c144": "close-combat-weapon-royal-warden", "ee6b-d65-2b19-eb6b": "relic-gauss-blaster" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Royal Warden"],
+      factionKeywords: ["Necrons"],
+      owned: ["Infantry", "Character", "Royal Warden", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 50, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["adaptive-strategy-necrons", "engrammatic-logic-necrons", "leader", "reanimation-protocols-necrons"],
+      profiles: [{ name: "Royal Warden", stats: { M: "5\"", T: "5", SV: "3+", W: "4", LD: "6+", OC: "1", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "close-combat-weapon-royal-warden",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "4", skill: "3+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "relic-gauss-blaster",
+          name: "Relic gauss blaster",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Relic gauss blaster",
+              range: "24\"",
+              a: "2",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "2",
+              abilities: ["Lethal Hits", "Rapid Fire 2"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "adaptive-strategy-necrons",
+          name: "Adaptive Strategy",
+          label: "Adaptive Strategy",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "charge"],
+          text: "This unit is eligible to shoot in a turn in which it Fell Back.\nThis unit is eligible to declare a charge in a turn in which it Fell Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "engrammatic-logic-necrons",
+          name: "Engrammatic Logic",
+          label: "Engrammatic Logic",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "At the start of each phase, you can use this ability, once per battle per unit, select one friendly NECRONS unit that is Battle-shocked and within 12\" of this model. That unit is no longer Battle-shocked.\nApplies to: NECRONS units.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Royal Warden",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "close-combat-weapon-royal-warden": "Close combat weapon", "relic-gauss-blaster": "Relic gauss blaster" },
+      loadout: {
+        rows: [
+          {
+            name: "Royal Warden",
+            label: "Royal Warden",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["close-combat-weapon-royal-warden", 1], ["relic-gauss-blaster", 1]]] }],
+            alternate: [],
+            template: [["close-combat-weapon-royal-warden", 1], ["relic-gauss-blaster", 1]],
+            bare: 0,
+            caps: [["close-combat-weapon-royal-warden", 1], ["relic-gauss-blaster", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["immortals", "necron-warriors"], groups: [] }
+    },
+    {
+      id: "seraptek-heavy-construct",
+      name: "Seraptek Heavy Construct",
+      aliases: [],
+      bsdata: ["fa11-cd65-fcf6-427c"],
+      itemRefs: {
+        "7d24-b5d-c2b5-c041": "singularity-generator",
+        "531b-e85d-aee1-6431": "synaptic-obliterator",
+        "9be5-1d97-4957-fd73": "titanic-forelimbs",
+        "d1f3-4c73-7af8-afb9": "transdimensional-projector"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Titanic", "Towering", "Seraptek Heavy Construct", "Frame"],
+      factionKeywords: ["Necrons"],
+      owned: ["Vehicle", "Walker", "Titanic", "Towering", "Seraptek Heavy Construct", "Frame", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 540, 1, 1], [1, null, 570, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deadly-demise",
+        "terrifying-monstrosity-necrons",
+        "damaged",
+        "super-heavy-walker",
+        "damaged-objective-control",
+        "reanimation-protocols-necrons"
+      ],
+      profiles: [
+        { name: "Seraptek Heavy Construct", stats: { M: "10\"", T: "12", SV: "3+", W: "24", LD: "7+", OC: "10", INV: "5+" }, notes: "" }
+      ],
+      base: "Hull",
+      weapons: [
+        {
+          id: "singularity-generator",
+          name: "Singularity generator",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Singularity generator",
+              range: "36\"",
+              a: "2D6",
+              skill: "3+",
+              s: "10",
+              ap: "-3",
+              d: "4",
+              abilities: ["Blast", "Devastating Wounds"]
+            }
+          ]
+        },
+        {
+          id: "synaptic-obliterator",
+          name: "Synaptic obliterator",
+          type: "ranged",
+          profiles: [
+            { name: "Synaptic obliterator", range: "48\"", a: "8", skill: "3+", s: "5", ap: "-1", d: "2", abilities: ["Sustained Hits 2"] }
+          ]
+        },
+        {
+          id: "titanic-forelimbs",
+          name: "Titanic forelimbs",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "12", skill: "3+", s: "8", ap: "-1", d: "2", abilities: [] },
+            { name: "Strike", range: "Melee", a: "6", skill: "3+", s: "14", ap: "-3", d: "5", abilities: [] }
+          ]
+        },
+        {
+          id: "transdimensional-projector",
+          name: "Transdimensional projector",
+          type: "ranged",
+          profiles: [
+            { name: "Transdimensional projector", range: "48\"", a: "2", skill: "3+", s: "24", ap: "-4", d: "D6+4", abilities: [] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6+2",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "terrifying-monstrosity-necrons",
+          name: "Terrifying Monstrosity",
+          label: "Terrifying Monstrosity",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "At the start of the Fight phase, once per phase per army:\n  For each enemy unit: While this unit is within Engagement Range of a friendly unit with the Terrifying Monstrosity ability, that unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-9 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Seraptek Heavy Construct",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "singularity-generator": "Singularity generator",
+        "synaptic-obliterator": "Synaptic obliterator",
+        "titanic-forelimbs": "Titanic forelimbs",
+        "transdimensional-projector": "Transdimensional projector"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Seraptek Heavy Construct",
+            label: "Seraptek Heavy Construct",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["singularity-generator", 2]], [["synaptic-obliterator", 2], ["transdimensional-projector", 2]]]
+              },
+              { picks: 1, repeats: false, choices: [[["titanic-forelimbs", 1]]] }
+            ],
+            alternate: [],
+            template: [["singularity-generator", 2], ["titanic-forelimbs", 1]],
+            bare: 0,
+            caps: [["titanic-forelimbs", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "skorpekh-destroyers",
+      name: "Skorpekh Destroyers",
+      aliases: [],
+      bsdata: ["66e-26f2-7c38-e4d8"],
+      itemRefs: { "d53f-d496-111d-b6dd": "skorpekh-hyperphase-weapons" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Destroyer Cult", "Skorpekh Destroyers"],
+      factionKeywords: ["Necrons"],
+      owned: ["Infantry", "Destroyer Cult", "Skorpekh Destroyers", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 85, 1, 2], [4, 6, 170, 1, 2], [3, null, 95, 3, null], [4, 6, 180, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["plasmacyte-necrons", "whirling-onslaught-necrons", "reanimation-protocols-necrons"],
+      profiles: [{ name: "Skorpekh Destroyers", stats: { M: "8\"", T: "6", SV: "3+", W: "3", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "50mm",
+      weapons: [
+        {
+          id: "skorpekh-hyperphase-weapons",
+          name: "Skorpekh hyperphase weapons",
+          type: "melee",
+          profiles: [{ name: "Skorpekh hyperphase weapons", range: "Melee", a: "4", skill: "3+", s: "7", ap: "-2", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "plasmacyte-necrons",
+          name: "Plasmacyte",
+          label: "Plasmacyte",
+          kind: "unit",
+          wargear: "plasmacyte",
+          phases: ["shooting", "fight"],
+          text: "Once per battle, until the end of the phase, this unit's weapons gain [DEVASTATING WOUNDS].",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "whirling-onslaught-necrons",
+          name: "Whirling Onslaught",
+          label: "Whirling Onslaught",
+          kind: "unit",
+          wargear: null,
+          phases: ["charge", "fight"],
+          text: "While making melee attacks:\n  - Unless this unit charged this turn, you can re-roll Hit rolls of 1.\n  - If this unit charged this turn, you can re-roll Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Skorpekh Destroyer",
+          min: 3,
+          max: 6,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "skorpekh-hyperphase-weapons": "Skorpekh hyperphase weapons", plasmacyte: "Plasmacyte" },
+      loadout: {
+        rows: [
+          {
+            name: "Skorpekh Destroyer",
+            label: "Skorpekh Destroyer",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["plasmacyte", 1]]] },
+              { picks: 1, repeats: false, choices: [[["skorpekh-hyperphase-weapons", 1]]] }
+            ],
+            alternate: [],
+            template: [["skorpekh-hyperphase-weapons", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [{ row: "Skorpekh Destroyer", points: [[0, 1, null], [6, 2, null]], choices: [[["plasmacyte", 1]]] }],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }, { mode: "regular", picks: [[0], [0]] }, { mode: "regular", picks: [[0], [0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [4],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [6],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "skorpekh-lord",
+      name: "Skorpekh Lord",
+      aliases: [],
+      bsdata: ["c401-d95f-c5ce-7738"],
+      itemRefs: {
+        "d6a0-be29-236d-55fa": "enmitic-annihilator",
+        "2bfb-b90e-c195-c439": "flensing-claw",
+        "4526-490-a589-713e": "hyperphase-harvester"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Destroyer Cult", "Skorpekh Lord"],
+      factionKeywords: ["Necrons"],
+      owned: ["Infantry", "Character", "Destroyer Cult", "Skorpekh Lord", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 95, 1, 2], [1, null, 105, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["crimson-harvest-necrons", "leader", "united-in-destruction-necrons", "reanimation-protocols-necrons"],
+      profiles: [{ name: "Skorpekh Lord", stats: { M: "8\"", T: "7", SV: "3+", W: "7", LD: "6+", OC: "2", INV: "4+" }, notes: "" }],
+      base: "60mm",
+      weapons: [
+        {
+          id: "enmitic-annihilator",
+          name: "Enmitic annihilator",
+          type: "ranged",
+          profiles: [
+            { name: "Enmitic annihilator", range: "18\"", a: "2", skill: "2+", s: "6", ap: "-1", d: "1", abilities: ["Rapid Fire 2"] }
+          ]
+        },
+        {
+          id: "flensing-claw",
+          name: "Flensing claw",
+          type: "melee",
+          profiles: [{ name: "Flensing claw", range: "Melee", a: "8", skill: "2+", s: "6", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "hyperphase-harvester",
+          name: "Hyperphase harvester",
+          type: "melee",
+          profiles: [{ name: "Hyperphase harvester", range: "Melee", a: "4", skill: "2+", s: "10", ap: "-3", d: "3", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "crimson-harvest-necrons",
+          name: "Crimson Harvest",
+          label: "Crimson Harvest",
+          kind: "unit",
+          wargear: null,
+          phases: ["charge"],
+          text: "When this unit ends a Charge move:\n  - Select one enemy unit that is within Engagement Range of this model:\n    - Roll one D6:\n      - On 1: Nothing happens.\n      - On 2-5: That unit suffers D3 mortal wounds.\n      - On 6: That unit suffers D3+3 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "united-in-destruction-necrons",
+          name: "United In Destruction",
+          label: "United In Destruction",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While this model is leading a unit, melee weapons equipped by models in this unit gain [LETHAL HITS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Skorpekh Lord",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "enmitic-annihilator": "Enmitic annihilator",
+        "flensing-claw": "Flensing claw",
+        "hyperphase-harvester": "Hyperphase harvester"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Skorpekh Lord",
+            label: "Skorpekh Lord",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["enmitic-annihilator", 1], ["flensing-claw", 1], ["hyperphase-harvester", 1]]] }
+            ],
+            alternate: [],
+            template: [["enmitic-annihilator", 1], ["flensing-claw", 1], ["hyperphase-harvester", 1]],
+            bare: 0,
+            caps: [["enmitic-annihilator", 1], ["flensing-claw", 1], ["hyperphase-harvester", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["skorpekh-destroyers"], groups: [] }
+    },
+    {
+      id: "technomancer",
+      name: "Technomancer",
+      aliases: [],
+      bsdata: ["852a-ba39-e93f-6b62"],
+      itemRefs: { "49fe-eee5-a977-311": "staff-of-light" },
+      role: "character",
+      attachmentRole: "support",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Fly", "Cryptek", "Technomancer"],
+      factionKeywords: ["Necrons"],
+      owned: ["Infantry", "Character", "Fly", "Cryptek", "Technomancer", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 80, 1, 1], [1, null, 90, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["rites-of-reanimation-necrons", "technomancer-necrons", "support", "reanimation-protocols-necrons"],
+      profiles: [{ name: "Technomancer", stats: { M: "10\"", T: "4", SV: "4+", W: "4", LD: "6+", OC: "1", INV: "-" }, notes: "" }],
+      base: "50mm",
+      weapons: [
+        {
+          id: "staff-of-light",
+          name: "Staff of light",
+          type: "ranged",
+          profiles: [
+            { name: "Ranged", range: "18\"", a: "3", skill: "4+", s: "5", ap: "-2", d: "1", abilities: [] },
+            { name: "Melee", range: "Melee", a: "2", skill: "4+", s: "5", ap: "-2", d: "1", abilities: [] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "rites-of-reanimation-necrons",
+          name: "Rites of Reanimation",
+          label: "Rites of Reanimation",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is leading a unit, this unit has Feel No Pain 5+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "technomancer-necrons",
+          name: "Technomancer",
+          label: "Technomancer",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "At the end of your Movement phase, you can use this ability, select one friendly NECRONS model that is within 6\" of this model (each model can be selected for this ability at most once per turn across your army). That model regains up to D3 lost wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "support",
+          name: "Support",
+          label: "Support",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Technomancer",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "staff-of-light": "Staff of light" },
+      loadout: {
+        rows: [
+          {
+            name: "Technomancer",
+            label: "Technomancer",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["staff-of-light", 1]]] }],
+            alternate: [],
+            template: [["staff-of-light", 1]],
+            bare: 0,
+            caps: [["staff-of-light", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["canoptek-wraiths", "immortals", "necron-warriors"], groups: [] }
+    },
+    {
+      id: "tesseract-vault",
+      name: "Tesseract Vault",
+      aliases: [],
+      bsdata: ["5451-67b5-a66c-71d2"],
+      itemRefs: {
+        "df62-ee85-5169-327e": "armoured-bulk-tesseract-vault",
+        "68e9-a3fc-4ef2-b655": "tesla-sphere-tesseract-vault",
+        "e0a6-ce43-b479-de3b": "tesla-sphere-tesseract-vault"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Titanic", "Fly", "Towering", "Tesseract Vault", "Frame"],
+      factionKeywords: ["Necrons"],
+      owned: ["Vehicle", "Titanic", "Fly", "Towering", "Tesseract Vault", "Frame", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 465, 1, 1], [1, null, 505, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["deadly-demise", "powers-of-the-ctan-necrons", "damaged-1-8-wounds-remaining-necrons", "reanimation-protocols-necrons"],
+      profiles: [{ name: "Tesseract Vault", stats: { M: "8\"", T: "12", SV: "2+", W: "24", LD: "7+", OC: "8", INV: "4+" }, notes: "" }],
+      base: "120 x 92mm",
+      weapons: [
+        {
+          id: "armoured-bulk-tesseract-vault",
+          name: "Armoured bulk",
+          type: "melee",
+          profiles: [{ name: "Armoured bulk", range: "Melee", a: "6", skill: "4+", s: "8", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "tesla-spheres",
+          name: "Tesla spheres",
+          type: "ranged",
+          profiles: [
+            { name: "Tesla spheres", range: "24\"", a: "6", skill: "3+", s: "7", ap: "0", d: "1", abilities: ["Sustained Hits 2"] }
+          ]
+        },
+        {
+          id: "tesla-sphere-tesseract-vault",
+          name: "Tesla sphere",
+          type: "ranged",
+          profiles: [{ name: "Tesla sphere", range: "24\"", a: "6", skill: "3+", s: "7", ap: "0", d: "1", abilities: ["Sustained Hits 2"] }]
+        },
+        {
+          id: "cosmic-fire",
+          name: "Cosmic Fire",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Cosmic Fire",
+              range: "18\"",
+              a: "3D6",
+              skill: "N/A",
+              s: "6",
+              ap: "-2",
+              d: "1",
+              abilities: ["Ignores Cover", "Devastating Wounds", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "times-arrow",
+          name: "Time\u2019s Arrow",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Time\u2019s Arrow",
+              range: "24\"",
+              a: "1",
+              skill: "2+",
+              s: "3",
+              ap: "-2",
+              d: "6",
+              abilities: ["Devastating Wounds", "Anti-Character 4+", "Precision"]
+            }
+          ]
+        },
+        {
+          id: "antimatter-meteor",
+          name: "Antimatter Meteor",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Antimatter Meteor",
+              range: "24\"",
+              a: "D6+3",
+              skill: "3+",
+              s: "10",
+              ap: "-3",
+              d: "3",
+              abilities: ["Blast", "Devastating Wounds", "Indirect Fire"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6+3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "powers-of-the-ctan-necrons",
+          name: "Powers of the C\u2019tan",
+          label: "Powers of the C\u2019tan",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this unit is selected to shoot during the Shooting phase, until the end of the phase:\n  Choose up to 2 of the following:\n    - This model gains 1 Antimatter Meteor weapon.\n    - This model gains 1 Cosmic Fire weapon.\n    - This model gains 1 Seismic Assault weapon.\n    - This model gains 1 Times Arrow weapon.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "damaged-1-8-wounds-remaining-necrons",
+          name: "DAMAGED: 1-8 WOUNDS REMAINING",
+          label: "DAMAGED: 1-8 WOUNDS REMAINING",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While the model has 8 or fewer wounds remaining:\n  - Subtract 4 from this model's Objective Control characteristic.\n  - During your Shooting phase, the number of selections of this model's Powers of the Ctan ability is 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Tesseract Vault",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-bulk-tesseract-vault": "Armoured bulk",
+        "tesla-spheres": "Tesla spheres",
+        "tesla-sphere-tesseract-vault": "Tesla sphere",
+        "cosmic-fire": "Cosmic Fire",
+        "times-arrow": "Time\u2019s Arrow",
+        "antimatter-meteor": "Antimatter Meteor"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Tesseract Vault",
+            label: "Tesseract Vault",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["armoured-bulk-tesseract-vault", 1], ["tesla-sphere-tesseract-vault", 4]]] }],
+            alternate: [],
+            template: [["armoured-bulk-tesseract-vault", 1], ["tesla-sphere-tesseract-vault", 4]],
+            bare: 0,
+            caps: [["armoured-bulk-tesseract-vault", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [{ picks: 1, repeats: false, choices: [[["antimatter-meteor", 1], ["cosmic-fire", 1], ["times-arrow", 1]]] }],
+        unitCaps: [["antimatter-meteor", 1], ["cosmic-fire", 1], ["times-arrow", 1]],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [[0]] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "the-silent-king",
+      name: "The Silent King",
+      aliases: [],
+      bsdata: ["7422-7fbf-8694-364c"],
+      itemRefs: {
+        "a570-1807-bd56-a2ac": "annihilator-beam",
+        "4faa-1c3e-80c-849d": "armoured-bulk-the-silent-king",
+        "d85e-4063-896a-f9": "sceptre-of-eternal-glory",
+        "917e-24b-cc26-7a90": "staff-of-stars",
+        "d146-51bc-c659-9409": "weapons-of-the-final-triarch"
+      },
+      role: "epic-hero",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Epic Hero", "Triarch", "Character", "The Silent King"],
+      factionKeywords: ["Necrons"],
+      owned: ["Vehicle", "Epic Hero", "Triarch", "Character", "The Silent King", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[3, null, 420, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deadly-demise",
+        "supreme-commander-necrons",
+        "the-silent-king-necrons",
+        "triarch-abilities-necrons",
+        "triarchal-menhirs-necrons",
+        "damaged-1-6-wounds-remaining-necrons",
+        "reanimation-protocols-necrons"
+      ],
+      profiles: [
+        { name: "Szarekh", stats: { M: "8\"", T: "10", SV: "2+", W: "16", LD: "6+", OC: "6", INV: "4+" }, notes: "" },
+        { name: "Triarchal Menhir", stats: { M: "8\"", T: "10", SV: "2+", W: "5", LD: "6+", OC: "1", INV: "4+" }, notes: "" }
+      ],
+      base: "50mm",
+      weapons: [
+        {
+          id: "annihilator-beam",
+          name: "Annihilator beam",
+          type: "ranged",
+          profiles: [{ name: "Annihilator beam", range: "24\"", a: "1", skill: "2+", s: "14", ap: "-4", d: "6", abilities: [] }]
+        },
+        {
+          id: "armoured-bulk-the-silent-king",
+          name: "Armoured bulk",
+          type: "melee",
+          profiles: [{ name: "Armoured bulk", range: "Melee", a: "1", skill: "4+", s: "4", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "sceptre-of-eternal-glory",
+          name: "Sceptre of Eternal Glory",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Sceptre of Eternal Glory",
+              range: "24\"",
+              a: "2",
+              skill: "2+",
+              s: "10",
+              ap: "-3",
+              d: "3",
+              abilities: ["Devastating Wounds"]
+            }
+          ]
+        },
+        {
+          id: "scythe-of-dust",
+          name: "Scythe of Dust",
+          type: "melee",
+          profiles: [{ name: "Scythe of Dust", range: "Melee", a: "12", skill: "2+", s: "8", ap: "-3", d: "2", abilities: ["Lethal Hits"] }]
+        },
+        {
+          id: "staff-of-stars",
+          name: "Staff of Stars",
+          type: "ranged",
+          profiles: [
+            { name: "Staff of Stars", range: "24\"", a: "12", skill: "2+", s: "6", ap: "-1", d: "1", abilities: ["Indirect Fire"] }
+          ]
+        },
+        {
+          id: "weapons-of-the-final-triarch",
+          name: "Weapons of the Final Triarch",
+          type: "melee",
+          profiles: [
+            {
+              name: "Weapons of the Final Triarch",
+              range: "Melee",
+              a: "12",
+              skill: "2+",
+              s: "8",
+              ap: "-3",
+              d: "2",
+              abilities: ["Lethal Hits"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6+3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "supreme-commander-necrons",
+          name: "Supreme Commander",
+          label: "Supreme Commander",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this unit is friendly, this unit must be your Warlord.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "the-silent-king-necrons",
+          name: "The Silent King",
+          label: "The Silent King",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "While a friendly NECRONS unit is within 6\" of this model, improve that unit's Leadership characteristic by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "triarch-abilities-necrons",
+          name: "Triarch Abilities",
+          label: "Triarch Abilities",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "shooting", "fight"],
+          text: "At the start of the battle round, until the start of the next battle round:\n  Choose one of the following (Triarch Ability):\n    - While a friendly NECRONS unit (excluding MONSTER units) is within 6\" of this model, you can re-roll Hit rolls of 1 for attacks made by that unit; you can re-roll Wound rolls of 1 for attacks made by that unit.\n    - While a friendly NECRONS unit (excluding MONSTER units) is within 6\" of this model, you can re-roll the Charge roll for that unit; while making melee attacks, add 1 to that unit's Strength characteristic.\n    - While a friendly NECRONS unit (excluding MONSTER units) is within 6\" of this model, add 2\" to that unit's Move characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "triarchal-menhirs-necrons",
+          name: "Triarchal Menhirs",
+          label: "Triarchal Menhirs",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "When a model in this unit is destroyed, destroy TRIARCHAL MENHIR models in this unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged-1-6-wounds-remaining-necrons",
+          name: "DAMAGED: 1-6 WOUNDS REMAINING",
+          label: "DAMAGED: 1-6 WOUNDS REMAINING",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While the model has 6 or fewer wounds remaining:\n  - Halve this model's Attacks characteristic.\n  - Subtract 1 from this unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Szarekh",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: true,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Triarchal Menhir",
+          min: 2,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "annihilator-beam": "Annihilator beam",
+        "armoured-bulk-the-silent-king": "Armoured bulk",
+        "sceptre-of-eternal-glory": "Sceptre of Eternal Glory",
+        "scythe-of-dust": "Scythe of Dust",
+        "staff-of-stars": "Staff of Stars",
+        "weapons-of-the-final-triarch": "Weapons of the Final Triarch"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Szarekh",
+            label: "Szarekh",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["sceptre-of-eternal-glory", 1], ["staff-of-stars", 1], ["weapons-of-the-final-triarch", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["sceptre-of-eternal-glory", 1], ["staff-of-stars", 1], ["weapons-of-the-final-triarch", 1]],
+            bare: 0,
+            caps: [["sceptre-of-eternal-glory", 1], ["staff-of-stars", 1], ["weapons-of-the-final-triarch", 1]],
+            individual: false
+          },
+          {
+            name: "Triarchal Menhir",
+            label: "Triarchal Menhir",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["annihilator-beam", 1], ["armoured-bulk-the-silent-king", 1]]] }],
+            alternate: [],
+            template: [["annihilator-beam", 1], ["armoured-bulk-the-silent-king", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [1, 2],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[0]] }], [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "tomb-blades",
+      name: "Tomb Blades",
+      aliases: [],
+      bsdata: ["77d-d442-a3-422c"],
+      itemRefs: {
+        "69d2-ffd6-3daf-b437": "close-combat-weapon",
+        "c6ea-6387-14b2-fc83": "close-combat-weapon",
+        "cd6a-9b2b-495b-566f": "particle-beamer",
+        "e1fb-c4ad-901f-1b1c": "twin-gauss-blaster",
+        "bf83-35c7-d408-4238": "twin-tesla-carbine"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Fly", "Tomb Blades"],
+      factionKeywords: ["Necrons"],
+      owned: ["Mounted", "Fly", "Tomb Blades", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 70, 1, 2], [4, 6, 140, 1, 2], [3, null, 80, 3, null], [4, 6, 150, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "evasion-engrams-necrons",
+        "nebuloscope-necrons",
+        "scouts",
+        "shadowloom-necrons",
+        "shieldvanes-necrons",
+        "reanimation-protocols-necrons"
+      ],
+      profiles: [{ name: "Tomb Blades", stats: { M: "12\"", T: "5", SV: "4+", W: "2", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "Flying base (small)",
+      weapons: [
+        {
+          id: "close-combat-weapon",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "1", skill: "4+", s: "4", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "particle-beamer",
+          name: "Particle beamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Particle beamer",
+              range: "18\"",
+              a: "D6",
+              skill: "3+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Blast", "Devastating Wounds"]
+            }
+          ]
+        },
+        {
+          id: "twin-gauss-blaster",
+          name: "Twin gauss blaster",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin gauss blaster",
+              range: "24\"",
+              a: "2",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Lethal Hits", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "twin-tesla-carbine",
+          name: "Twin tesla carbine",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin tesla carbine",
+              range: "24\"",
+              a: "2",
+              skill: "3+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Assault", "Sustained Hits 2", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "evasion-engrams-necrons",
+          name: "Evasion Engrams",
+          label: "Evasion Engrams",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "shooting", "charge"],
+          text: "After this unit resolves its attacks, you can use this ability, during your Shooting phase, until the end of the turn:\n  - This unit can make a Normal move of up to 6\".\n  - This unit cannot declare a charge.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "nebuloscope-necrons",
+          name: "Nebuloscope",
+          label: "Nebuloscope",
+          kind: "unit",
+          wargear: "nebuloscope",
+          phases: ["shooting"],
+          text: "Ranged weapons equipped by this model gain [IGNORES COVER].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 9\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "shadowloom-necrons",
+          name: "Shadowloom",
+          label: "Shadowloom",
+          kind: "unit",
+          wargear: "shadowloom",
+          phases: [],
+          text: "This model gains the Stealth ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "shieldvanes-necrons",
+          name: "Shieldvanes",
+          label: "Shieldvanes",
+          kind: "unit",
+          wargear: "shieldvanes",
+          phases: ["movement"],
+          text: "Set this model's Save characteristic to 3+.\nSet this model's Move characteristic to 8\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Tomb Blade",
+          min: 3,
+          max: 6,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "close-combat-weapon": "Close combat weapon",
+        "particle-beamer": "Particle beamer",
+        "twin-gauss-blaster": "Twin gauss blaster",
+        "twin-tesla-carbine": "Twin tesla carbine",
+        nebuloscope: "Nebuloscope",
+        shadowloom: "Shadowloom",
+        shieldvanes: "Shieldvanes"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Tomb Blade",
+            label: "Tomb Blade",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["nebuloscope", 1]], [["shadowloom", 1]]] },
+              { picks: 1, repeats: false, choices: [[], [["shieldvanes", 1]]] },
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon", 1]]] },
+              { picks: 1, repeats: false, choices: [[["particle-beamer", 1]], [["twin-gauss-blaster", 1]], [["twin-tesla-carbine", 1]]] }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon", 1], ["twin-gauss-blaster", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0], [0], [1]] },
+                    { mode: "regular", picks: [[0], [0], [0], [1]] },
+                    { mode: "regular", picks: [[0], [0], [0], [1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [4],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0], [0], [1]] },
+                    { mode: "regular", picks: [[0], [0], [0], [1]] },
+                    { mode: "regular", picks: [[0], [0], [0], [1]] },
+                    { mode: "regular", picks: [[0], [0], [0], [1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0], [0], [1]] },
+                    { mode: "regular", picks: [[0], [0], [0], [1]] },
+                    { mode: "regular", picks: [[0], [0], [0], [1]] },
+                    { mode: "regular", picks: [[0], [0], [0], [1]] },
+                    { mode: "regular", picks: [[0], [0], [0], [1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [6],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0], [0], [1]] },
+                    { mode: "regular", picks: [[0], [0], [0], [1]] },
+                    { mode: "regular", picks: [[0], [0], [0], [1]] },
+                    { mode: "regular", picks: [[0], [0], [0], [1]] },
+                    { mode: "regular", picks: [[0], [0], [0], [1]] },
+                    { mode: "regular", picks: [[0], [0], [0], [1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "transcendent-ctan",
+      name: "Transcendent C\u2019tan",
+      aliases: [],
+      bsdata: ["276e-bc21-e1d0-3c41"],
+      itemRefs: { "7ea0-112b-8b97-be63": "crackling-tendrils", "3be7-4a0d-d4e7-b7cb": "seismic-assault" },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Character", "Fly", "Transcendent C\u2019tan"],
+      factionKeywords: ["Necrons"],
+      owned: ["Monster", "Character", "Fly", "Transcendent C\u2019tan", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 340, 1, 1], [1, null, 360, 2, null]],
+      detachmentPoints: [["pantheon-of-woe", 1, null, 380, 1, 1], ["pantheon-of-woe", 1, null, 400, 2, null]],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "ctan-shard-necrons",
+        "deadly-demise",
+        "deep-strike",
+        "enslaved-star-god-necrons",
+        "feel-no-pain",
+        "necrodermis-necrons",
+        "reanimation-protocols-necrons",
+        "transdimensional-displacement-necrons"
+      ],
+      profiles: [
+        { name: "Transcendent C\u2019tan", stats: { M: "8\"", T: "11", SV: "3+", W: "16", LD: "6+", OC: "4", INV: "4+" }, notes: "" }
+      ],
+      base: "60mm",
+      weapons: [
+        {
+          id: "crackling-tendrils",
+          name: "Crackling tendrils",
+          type: "melee",
+          profiles: [
+            { name: "Crackling tendrils", range: "Melee", a: "8", skill: "2+", s: "10", ap: "-3", d: "D6", abilities: ["Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "seismic-assault",
+          name: "Seismic assault",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Seismic assault",
+              range: "12\"",
+              a: "6",
+              skill: "2+",
+              s: "8",
+              ap: "-2",
+              d: "2",
+              abilities: ["Assault", "Sustained Hits 1"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "ctan-shard-necrons",
+          name: "C\u2019tan Shard",
+          label: "C\u2019tan Shard",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "This unit cannot be given Enhancements.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "enslaved-star-god-necrons",
+          name: "Enslaved Star God",
+          label: "Enslaved Star God",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "This unit cannot be your Warlord.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 5+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "necrodermis-necrons",
+          name: "Necrodermis",
+          label: "Necrodermis",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Subtract 1 from the Damage characteristic of the attacking unit's attacks.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "transdimensional-displacement-necrons",
+          name: "Transdimensional Displacement",
+          label: "Transdimensional Displacement",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "When this unit is selected to make an Advance move, you can use this ability, during your Movement phase, until the end of the phase:\n  - This unit can move any distance, during its Advance moves.\n  - This unit can move over models as though they were not there.\n  - The triggering unit must end its move where this unit is not within 8\" of an enemy unit, during its Advance moves.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Transcendent C\u2019tan",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: true,
+          nonCharacterWarlord: false,
+          noEnhancement: true
+        }
+      ],
+      items: { "crackling-tendrils": "Crackling tendrils", "seismic-assault": "Seismic assault" },
+      loadout: {
+        rows: [
+          {
+            name: "Transcendent C\u2019tan",
+            label: "Transcendent C\u2019tan",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["crackling-tendrils", 1], ["seismic-assault", 1]]] }],
+            alternate: [],
+            template: [["crackling-tendrils", 1], ["seismic-assault", 1]],
+            bare: 0,
+            caps: [["crackling-tendrils", 1], ["seismic-assault", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "trazyn-the-infinite",
+      name: "Trazyn the Infinite",
+      aliases: [],
+      bsdata: ["c1e6-b88a-2003-174d"],
+      itemRefs: { "8841-d8c8-2299-127c": "empathic-obliterator" },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Noble", "Trazyn the Infinite"],
+      factionKeywords: ["Necrons"],
+      owned: ["Infantry", "Character", "Epic Hero", "Noble", "Trazyn the Infinite", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 60, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["ancient-collector-necrons", "leader", "surrogate-hosts-necrons", "reanimation-protocols-necrons"],
+      profiles: [{ name: "Trazyn the Infinite", stats: { M: "5\"", T: "5", SV: "2+", W: "6", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "25mm",
+      weapons: [
+        {
+          id: "empathic-obliterator",
+          name: "Empathic Obliterator",
+          type: "melee",
+          profiles: [
+            {
+              name: "Empathic Obliterator",
+              range: "Melee",
+              a: "4",
+              skill: "2+",
+              s: "7",
+              ap: "0",
+              d: "D3",
+              abilities: ["Sustained Hits D3"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "ancient-collector-necrons",
+          name: "Ancient Collector",
+          label: "Ancient Collector",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "At the end of your Command phase, while this model is leading a unit and this unit is within range of an objective marker you control, objective markers this unit controls remain under your control until your opponent's Level of Control over them is greater than yours at the end of a phase.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "surrogate-hosts-necrons",
+          name: "Surrogate Hosts",
+          label: "Surrogate Hosts",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "shooting", "fight"],
+          text: "At the start of the Command phase, while this model is on the battlefield, for the rest of the battle:\n  - Select up to one friendly NECRONS INFANTRY CHARACTER model (excluding SKORPEKH LORD or EPIC HERO models):\n    - Destroy that model, ignoring any rules triggered by their destruction.\n    - This model can be removed from the battlefield and set up again as close as possible to its original position.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Trazyn the Infinite",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "empathic-obliterator": "Empathic Obliterator" },
+      loadout: {
+        rows: [
+          {
+            name: "Trazyn the Infinite",
+            label: "Trazyn the Infinite",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["empathic-obliterator", 1]]] }],
+            alternate: [],
+            template: [["empathic-obliterator", 1]],
+            bare: 0,
+            caps: [["empathic-obliterator", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["immortals", "lychguard", "necron-warriors"], groups: [] }
+    },
+    {
+      id: "triarch-praetorians",
+      name: "Triarch Praetorians",
+      aliases: [],
+      bsdata: ["6829-6dcb-b342-afe4"],
+      itemRefs: { "cb5c-1d59-4f49-c1e8": "rod-of-covenant" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Fly", "Triarch", "Praetorians", "Triarch Praetorians"],
+      factionKeywords: ["Necrons"],
+      owned: ["Infantry", "Fly", "Triarch", "Praetorians", "Triarch Praetorians", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 80, null, null], [6, 10, 160, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["deep-strike", "relentless-combatants-necrons", "reanimation-protocols-necrons"],
+      profiles: [{ name: "Triarch Praetorians", stats: { M: "10\"", T: "5", SV: "3+", W: "2", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "particle-caster",
+          name: "Particle caster",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Particle caster",
+              range: "12\"",
+              a: "3",
+              skill: "3+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Devastating Wounds", "Pistol"]
+            }
+          ]
+        },
+        {
+          id: "rod-of-covenant",
+          name: "Rod of covenant",
+          type: "ranged",
+          profiles: [
+            { name: "Ranged", range: "12\"", a: "1", skill: "3+", s: "5", ap: "-2", d: "2", abilities: [] },
+            { name: "Melee", range: "Melee", a: "3", skill: "3+", s: "5", ap: "-2", d: "2", abilities: [] }
+          ]
+        },
+        {
+          id: "voidblade",
+          name: "Voidblade",
+          type: "melee",
+          profiles: [{ name: "Voidblade", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-2", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "relentless-combatants-necrons",
+          name: "Relentless Combatants",
+          label: "Relentless Combatants",
+          kind: "unit",
+          wargear: null,
+          phases: ["charge"],
+          text: "You can re-roll the Charge roll.\nThis unit is eligible to declare a charge in a turn in which it Fell Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Triarch Praetorian",
+          min: 5,
+          max: 10,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "particle-caster": "Particle caster", "rod-of-covenant": "Rod of covenant", voidblade: "Voidblade" },
+      loadout: {
+        rows: [
+          {
+            name: "Triarch Praetorian",
+            label: "Triarch Praetorian",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["particle-caster", 1], ["voidblade", 1]], [["rod-of-covenant", 1]]] }],
+            alternate: [],
+            template: [["rod-of-covenant", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: [
+          {
+            row: "Triarch Praetorian",
+            choices: [
+              { items: [["particle-caster", 1], ["voidblade", 1]], substitute: false },
+              { items: [["rod-of-covenant", 1]], substitute: false }
+            ]
+          }
+        ]
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [6],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [7],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [8],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [9],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [10],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "triarch-stalker",
+      name: "Triarch Stalker",
+      aliases: [],
+      bsdata: ["14fa-6813-e51b-7942"],
+      itemRefs: {
+        "86ac-3ebf-e3dd-116b": "heat-ray",
+        "c517-baae-8b-697": "heavy-gauss-cannon-array",
+        "49df-1333-60f6-da40": "particle-shredder",
+        "a2b-3dc2-e1af-5df2": "stalkers-forelimbs"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Triarch", "Stalker", "Frame", "Triarch Stalker"],
+      factionKeywords: ["Necrons"],
+      owned: ["Vehicle", "Walker", "Triarch", "Stalker", "Frame", "Triarch Stalker", "Necrons"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 110, 1, 2], [1, null, 120, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["targeting-relay-necrons", "scouts", "deadly-demise", "reanimation-protocols-necrons"],
+      profiles: [{ name: "Triarch Stalker", stats: { M: "8\"", T: "8", SV: "3+", W: "12", LD: "7+", OC: "4", INV: "4+" }, notes: "" }],
+      base: "Hull",
+      weapons: [
+        {
+          id: "heat-ray",
+          name: "Heat ray",
+          type: "ranged",
+          profiles: [
+            { name: "Dispersed", range: "12\"", a: "2D6", skill: "N/A", s: "5", ap: "-1", d: "1", abilities: ["Ignores Cover", "Torrent"] },
+            { name: "Focused", range: "18\"", a: "2", skill: "3+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 4"] }
+          ]
+        },
+        {
+          id: "heavy-gauss-cannon-array",
+          name: "Heavy gauss cannon array",
+          type: "ranged",
+          profiles: [
+            { name: "Heavy gauss cannon array", range: "24\"", a: "6", skill: "3+", s: "8", ap: "-2", d: "2", abilities: ["Lethal Hits"] }
+          ]
+        },
+        {
+          id: "particle-shredder",
+          name: "Particle shredder",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Particle shredder",
+              range: "18\"",
+              a: "D6+6",
+              skill: "2+",
+              s: "7",
+              ap: "0",
+              d: "1",
+              abilities: ["Blast", "Devastating Wounds"]
+            }
+          ]
+        },
+        {
+          id: "stalkers-forelimbs",
+          name: "Stalker\u2019s forelimbs",
+          type: "melee",
+          profiles: [{ name: "Stalker\u2019s forelimbs", range: "Melee", a: "4", skill: "3+", s: "7", ap: "-1", d: "3", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "targeting-relay-necrons",
+          name: "Targeting Relay",
+          label: "Targeting Relay",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the end of the phase:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence. That unit cannot benefit from Cover.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 8\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "reanimation-protocols-necrons",
+          name: "Reanimation Protocols",
+          label: "Reanimation Protocols",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Triarch Stalker",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "heat-ray": "Heat ray",
+        "heavy-gauss-cannon-array": "Heavy gauss cannon array",
+        "particle-shredder": "Particle shredder",
+        "stalkers-forelimbs": "Stalker\u2019s forelimbs"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Triarch Stalker",
+            label: "Triarch Stalker",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["heat-ray", 1]], [["heavy-gauss-cannon-array", 1]], [["particle-shredder", 1]]] },
+              { picks: 1, repeats: false, choices: [[["stalkers-forelimbs", 1]]] }
+            ],
+            alternate: [],
+            template: [["heat-ray", 1], ["stalkers-forelimbs", 1]],
+            bare: 0,
+            caps: [["heat-ray", 1], ["heavy-gauss-cannon-array", 1], ["particle-shredder", 1], ["stalkers-forelimbs", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    }
+  ],
+  detachments: [
+    {
+      id: "annihilation-legion",
+      name: "Annihilation Legion",
+      dp: 2,
+      forceDispositions: ["Purge the Foe"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "annihilation-protocol-necrons",
+          name: "Annihilation Protocol",
+          phases: ["shooting", "charge"],
+          text: "After a friendly DESTROYER CULT or FLAYED ONES unit selects targets for its charge but before it makes a Charge move, you can use this ability:\n  - You can re-roll the Charge roll.\n  - While the target unit is Below Half-strength, add 1 to this unit's Charge rolls.\nWhile making ranged attacks, if the target is the closest eligible target, improve friendly DESTROYER CULT units' Armour Penetration characteristic by 1.",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "eternal-madness-annihilation-legion-necrons",
+          name: "Eternal Madness",
+          cost: 20,
+          detachmentId: "annihilation-legion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Necrons"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When a model in this unit is destroyed, until the end of the phase, during the Fight phase, unless the triggering unit has fought this phase, roll one D6. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "ingrained-superiority-annihilation-legion-necrons",
+          name: "Ingrained Superiority",
+          cost: 5,
+          detachmentId: "annihilation-legion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Necrons"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "If the triggering wound roll was a critical, improve this unit's Armour Penetration characteristic by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "soulless-reaper-annihilation-legion-necrons",
+          name: "Soulless Reaper",
+          cost: 15,
+          detachmentId: "annihilation-legion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Destroyer Cult"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When an enemy unit is selected to make a Fall Back move, while the triggering unit is within Engagement Range of this unit:\n  - Roll one D6: on a 3+, the triggering unit cannot Fall Back; the triggering unit cannot move.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "eldritch-nightmare-annihilation-legion-necrons",
+          name: "Eldritch Nightmare",
+          cost: 10,
+          detachmentId: "annihilation-legion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Destroyer Cult"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the start of the Fight phase:\n  For each enemy unit within Engagement Range of this model: That unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "masks-of-death-annihilation-legion-necrons",
+          name: "MASKS OF DEATH",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When an enemy unit targets this unit, until the end of the phase, subtract 1 from the attacking unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "the-spoor-of-frailty-annihilation-legion-necrons",
+          name: "THE SPOOR OF FRAILTY",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "While the target unit is below its Starting Strength, until the end of the phase:\n  - Add 1 to this unit's Hit rolls.\n  - While the target unit is Below Half-strength, add 1 to this unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "murderous-reanimation-annihilation-legion-necrons",
+          name: "MURDEROUS REANIMATION",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Each time this unit destroys an enemy unit or when this unit causes an enemy unit to become Below Half-strength, this unit resolves the Reanimation Protocols ability now.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "pitiless-hunters-annihilation-legion-necrons",
+          name: "PITILESS HUNTERS",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase, add 3\" to this unit's Pile-in and Consolidation moves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "blood-fuelled-cruelty-annihilation-legion-necrons",
+          name: "BLOOD-FUELLED CRUELTY",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Each time an enemy unit Falls Back:\n  - Roll one D6:\n    - On 1: Nothing happens.\n    - On 2-5: The triggering unit suffers D3 mortal wounds.\n    - On 6: The triggering unit suffers 3 mortal wounds.\n  - This unit can make a Normal move; it must end that move as close as possible to that enemy unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "insanitys-ire-annihilation-legion-necrons",
+          name: "INSANITY\u2019S IRE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "After an enemy unit shoots, if the triggering unit has selected this unit as a target, this unit can make a Surge move of up to D6\".",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "awakened-dynasty",
+      name: "Awakened Dynasty",
+      dp: 3,
+      forceDispositions: ["Take and Hold", "Priority Assets"],
+      tags: ["dynasty"],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "command-protocols-necrons",
+          name: "Command Protocols",
+          phases: ["shooting", "fight"],
+          text: "While this unit is being led by a CHARACTER NECRONS model, add 1 to this unit's Hit rolls.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "veil-of-darkness-awakened-dynasty-necrons",
+          name: "Veil of Darkness",
+          cost: 20,
+          detachmentId: "awakened-dynasty",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Necrons"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the end of your opponent's turn, you can use this ability, once per battle per army, while this unit is unengaged, until the start of your next Shooting phase:\n  - This unit can be placed into Strategic Reserves; it arrives in the Reinforcements step of your next Movement phase, even in the first battle round.\n  - This unit gains the Deep Strike ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "nether-realm-casket-awakened-dynasty-necrons",
+          name: "Nether-realm Casket",
+          cost: 20,
+          detachmentId: "awakened-dynasty",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Necrons"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this model is leading a unit, this unit gains the Stealth ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "phasal-subjugator-aura-awakened-dynasty-necrons",
+          name: "Phasal Subjugator (Aura)",
+          cost: 35,
+          detachmentId: "awakened-dynasty",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Necrons"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While a friendly NECRONS unit (excluding CHARACTER units) is within 6\" of this model, add 1 to that unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "enaegic-dermal-bond-awakened-dynasty-necrons",
+          name: "Enaegic Dermal Bond",
+          cost: 30,
+          detachmentId: "awakened-dynasty",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Necrons"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This model has Feel No Pain 4+.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "protocol-of-the-eternal-revenant-awakened-dynasty-necrons",
+          name: "PROTOCOL OF THE ETERNAL REVENANT",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Character", "Infantry", "Necrons"],
+          text: "At the end of each phase, if this model was destroyed this phase (one or more times), once per battle per model, until the end of the phase:\n  - This model is eligible to be targeted with Stratagems even if it has just been destroyed.\n  - This model can be set up on the battlefield as close as possible to where it was destroyed more than 1\" away from all enemy models, with half of its starting number of wounds remaining, as a separate unit with a Starting Strength of 1 (it is no longer part of its attached unit).",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "protocol-of-the-undying-legions-awakened-dynasty-necrons",
+          name: "PROTOCOL OF THE UNDYING LEGIONS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Necrons"],
+          text: "After an enemy unit shoots:\n  - This unit resolves the Reanimation Protocols ability now.\n  - Unless this unit is being led by a CHARACTER NECRONS model, this unit regains up to D3 lost wounds.\n  - While this unit is being led by a CHARACTER NECRONS model, this unit regains up to D3+1 lost wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "protocol-of-the-hungry-void-awakened-dynasty-necrons",
+          name: "PROTOCOL OF THE HUNGRY VOID",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Necrons"],
+          text: "Until the end of the phase, add 1 to the Strength characteristic of melee weapons equipped by models in this unit.\nUntil the end of the phase, while this unit is being led by a CHARACTER NECRONS model, improve the Armour Penetration characteristic of melee weapons equipped by models in this unit by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "protocol-of-the-sudden-storm-awakened-dynasty-necrons",
+          name: "PROTOCOL OF THE SUDDEN STORM",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Necrons"],
+          text: "Until the end of the turn, ranged weapons equipped by models in this unit gain [ASSAULT].\nUntil the end of the phase, while this unit is being led by a CHARACTER NECRONS model, you can re-roll the Advance roll.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "protocol-of-the-conquering-tyrant-awakened-dynasty-necrons",
+          name: "PROTOCOL OF THE CONQUERING TYRANT",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Necrons"],
+          text: "While the target is within half the attacking weapon's range, until the end of the phase:\n  - Unless this unit is being led by a CHARACTER NECRONS model, you can re-roll Hit rolls of 1.\n  - While this unit is being led by a CHARACTER NECRONS model, you can re-roll Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "protocol-of-the-vengeful-stars-awakened-dynasty-necrons",
+          name: "PROTOCOL OF THE VENGEFUL STARS",
+          cp: 2,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Character", "Necrons"],
+          text: "When this unit is destroyed, until the end of the phase:\n  - After an enemy unit shoots:\n    - If this unit is eligible to shoot, this unit is eligible to shoot as if it were your Shooting phase.\n    - If this unit is eligible to shoot, this unit must target the triggering unit with ranged attacks.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "canoptek-court",
+      name: "Canoptek Court",
+      dp: 2,
+      forceDispositions: ["Take and Hold"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "power-matrix-necrons",
+          name: "Power Matrix",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "Your deployment zone is within Power Matrix. At the start of each phase, if you control at least half of the objectives in no man's land, no man's land is within Power Matrix until the end of the phase (evaluated once at that time). At the start of each phase, if you control at least half of the objectives in your opponent's deployment zone, your opponent's deployment zone is within Power Matrix until the end of the phase (evaluated once at that time). You can re-roll Hit rolls of 1. If every model in this unit is wholly within Power Matrix, you can re-roll Hit rolls instead.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "dimensional-sanctum-canoptek-court-necrons",
+          name: "Dimensional Sanctum",
+          cost: 20,
+          detachmentId: "canoptek-court",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Cryptek"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit gains the Infiltrators ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "hyperphasic-fulcrum-canoptek-court-necrons",
+          name: "Hyperphasic Fulcrum",
+          cost: 15,
+          detachmentId: "canoptek-court",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Cryptek"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this model is leading a unit and every model in this unit is wholly within Power Matrix, you can re-roll Wound rolls of 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "autodivinator-canoptek-court-necrons",
+          name: "Autodivinator",
+          cost: 15,
+          detachmentId: "canoptek-court",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Cryptek"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Each time your opponent gains a CP as the result of an ability, roll one D6: on a 2+, you gain 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "metalodermal-tesla-weave-canoptek-court-necrons",
+          name: "Metalodermal Tesla Weave",
+          cost: 10,
+          detachmentId: "canoptek-court",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Cryptek"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "After an enemy unit selects targets for its charge but before it makes a Charge move, once per phase per model:\n  - Roll one D6:\n    - On 1: Nothing happens.\n    - On 2-5: The triggering unit suffers D3 mortal wounds.\n    - On 6: The triggering unit suffers 3 mortal wounds.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "curse-of-the-cryptek-canoptek-court-necrons",
+          name: "CURSE OF THE CRYPTEK",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Cryptek"],
+          text: "After an enemy unit shoots, for the rest of the battle:\n  - This model is eligible to be targeted with Stratagems even if it has just been destroyed.\n  - If the attacking unit has the CANOPTEK keyword and the target unit is the same unit as the triggering unit, add 1 to friendly units' Hit rolls.\n  - If the attacking unit has the CANOPTEK keyword and the target unit is the same unit as the triggering unit, add 1 to friendly units' Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "cynosure-of-eradication-canoptek-court-necrons",
+          name: "CYNOSURE OF ERADICATION",
+          cp: 2,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "At the start of your Shooting phase or at the start of the Fight phase, until the end of the phase, the weapons of friendly models with the CANOPTEK or CRYPTEK keyword in that unit gain [DEVASTATING WOUNDS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "solar-pulse-canoptek-court-necrons",
+          name: "SOLAR PULSE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Cryptek"],
+          text: "At the start of your Shooting phase:\n  - Select one objective marker within 18\" of this model (referred to below as the objective marker):\n    - Until the end of the phase, while the target is within range of that objective marker, friendly NECRONS models' weapons gain [IGNORES COVER].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "reactive-subroutines-canoptek-court-necrons",
+          name: "REACTIVE SUBROUTINES",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Canoptek"],
+          text: "Each time an enemy unit ends a Normal, Advance or Fall Back move, this unit can make a Normal move of up to 6\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "countertemporal-shift-canoptek-court-necrons",
+          name: "COUNTERTEMPORAL SHIFT",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Canoptek"],
+          text: "When an enemy unit targets this unit, while the attacking unit is within 18\" of this unit, until the end of the phase, enemy units can target this unit with ranged weapons.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "suboptimal-facade-canoptek-court-necrons",
+          name: "SUBOPTIMAL FACADE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["charge"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Canoptek"],
+          text: "After an enemy unit selects targets for its charge but before it makes a Charge move, this unit resolves the Reanimation Protocols ability now.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "cryptek-conclave",
+      name: "Cryptek Conclave",
+      dp: 2,
+      forceDispositions: ["Priority Assets"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "technosorcerous-augmentations-necrons",
+          name: "Technosorcerous Augmentations",
+          phases: ["shooting"],
+          text: "Ranged weapons equipped by friendly CRYPTEK models gain [ASSAULT].\nWhen a friendly CRYPTEK unit is selected to shoot, until the end of the phase, during your Shooting phase, choose one of the following: ranged weapons equipped by models in this unit gain [ANTI-INFANTRY 3+] / ranged weapons equipped by models in this unit gain [ANTI-MOUNTED 4+] / ranged weapons equipped by models in this unit gain [ASSAULT] / ranged weapons equipped by models in this unit gain [HEAVY] / ranged weapons equipped by models in this unit gain [IGNORES COVER].\nApplies to: CRYPTEK units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "quantum-abacus-cryptek-conclave-necrons",
+          name: "Quantum Abacus",
+          cost: 15,
+          detachmentId: "cryptek-conclave",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Necrons"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Each time you target this unit with a Stratagem:\n  - While this unit is within range of an objective marker:\n    - Roll one D6+1: on a 4+, you gain 1 CP.\n  - While this unit is not within range of an objective marker:\n    - Roll one D6: on a 4+, you gain 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "atomic-disintegrators-cryptek-conclave-necrons",
+          name: "Atomic Disintegrators",
+          cost: 10,
+          detachmentId: "cryptek-conclave",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Cryptek"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "gauntlet-of-compression-cryptek-conclave-necrons",
+          name: "Gauntlet of Compression",
+          cost: 20,
+          detachmentId: "cryptek-conclave",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Necrons"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 6\" to the Range characteristic of ranged weapons equipped by models in this unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "gravitic-bolas-cryptek-conclave-necrons",
+          name: "Gravitic Bolas",
+          cost: 15,
+          detachmentId: "cryptek-conclave",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Cryptek"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the start of your next turn:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence and without the TITANIC keyword:\n    - That unit is Pinned.\n    - While the selected unit is Pinned, subtract 2\" from that unit's Move characteristic.\n    - While the selected unit is Pinned, subtract 2 from that unit's Charge rolls.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "molecular-targeting-cryptek-conclave-necrons",
+          name: "MOLECULAR TARGETING",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Necrons"],
+          text: "Until the end of the phase:\n  - This unit ignores any modifiers to its Weapon Skill and Ballistic Skill characteristics.\n  - This unit ignores any modifiers to its Hit rolls.\n  - If this unit has the CRYPTEK keyword, this unit ignores any modifiers to its Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "microscarab-swarm-cryptek-conclave-necrons",
+          name: "MICROSCARAB SWARM",
+          cp: 1,
+          type: "wargear",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Cryptek", "Infantry"],
+          text: "When an enemy unit targets this unit, until the end of the phase:\n  - If this unit has the NECRON WARRIORS keyword, this unit has a 5+ invulnerable save.\n  - If this unit has the IMMORTALS keyword, this unit has a 4+ invulnerable save.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "animus-curse-cryptek-conclave-necrons",
+          name: "ANIMUS CURSE",
+          cp: 1,
+          type: "wargear",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Cryptek"],
+          text: "After an enemy unit shoots, for the rest of the battle:\n  - This model is eligible to be targeted with Stratagems even if it has just been destroyed.\n  - If the target unit is the same unit as the triggering unit, you can re-roll Hit rolls for attacks made by friendly NECRONS models.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "synergistic-empowerment-cryptek-conclave-necrons",
+          name: "SYNERGISTIC EMPOWERMENT",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Cryptek"],
+          text: "At the start of your Shooting phase, until the end of the phase, select one friendly NECRONS model (excluding MONSTER or VEHICLE models) that is within 12\" of a friendly CRYPTEK model in the selected unit. That model gains the CRYPTEK keyword.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "untapped-power-cryptek-conclave-necrons",
+          name: "UNTAPPED POWER",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Cryptek"],
+          text: "When this unit is selected to shoot, you can use this ability, until the end of the phase, increase the number of selections of this unit's Technosorcerous Augmentations ability by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "potentiality-syphon-cryptek-conclave-necrons",
+          name: "POTENTIALITY SYPHON",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Necrons"],
+          text: "This unit resolves the Reanimation Protocols ability now.\nIf this unit has the CRYPTEK keyword, this unit regains up to 1 lost wound.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "cursed-legion",
+      name: "Cursed Legion",
+      dp: 2,
+      forceDispositions: ["Purge the Foe"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "cold-fervour-necrons",
+          name: "Cold Fervour",
+          phases: [],
+          text: "Add 2 to friendly DESTROYER CULT models' Strength characteristic.\nAfter a friendly DESTROYER CULT unit resolves its attacks, if the triggering unit has destroyed one or more units with those attacks or a unit became Below Half-strength, the first time each turn, until the end of the turn, add 2 to friendly NECRONS models (excluding DESTROYER CULT, MONSTER or TITANIC models)'s Strength characteristic.",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "destroyer-ankh-cursed-legion-necrons",
+          name: "Destroyer Ankh",
+          cost: 20,
+          detachmentId: "cursed-legion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Catacomb Command Barge"], ["Overlord"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This model gains the DESTROYER CULT keyword.\nAdd 2\" to this unit's Move characteristic.\nAdd 2 to the Attacks characteristic of melee weapons equipped by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "murdermind-cursed-legion-necrons",
+          name: "Murdermind",
+          cost: 15,
+          detachmentId: "cursed-legion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Cryptek"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: ["lokhust-destroyers", "lokhust-heavy-destroyers", "ophydian-destroyers", "skorpekh-destroyers"],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This model gains the DESTROYER CULT keyword.\nAdd 3\" to this model's Move characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "mark-of-the-nekrosor-cursed-legion-necrons",
+          name: "Mark of the Nekrosor",
+          cost: 20,
+          detachmentId: "cursed-legion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Destroyer Cult"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 1 to this unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "cursed-circlet-cursed-legion-necrons",
+          name: "Cursed Circlet",
+          cost: 25,
+          detachmentId: "cursed-legion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Destroyer Cult"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "After an enemy unit shoots, during your opponent's Shooting phase, if one or more models destroyed, this unit can make a Surge move of up to D6\".",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "methodical-murder-cursed-legion-necrons",
+          name: "METHODICAL MURDER",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Necrons"],
+          text: "Until the end of the phase, this unit's weapons gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "image-of-death-cursed-legion-necrons",
+          name: "IMAGE OF DEATH",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Destroyer Cult"],
+          text: "When an enemy unit targets this unit, until the end of the phase, subtract 1 from the attacking unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "mortis-protocols-cursed-legion-necrons",
+          name: "MORTIS PROTOCOLS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Necrons"],
+          text: "Each time a friendly DESTROYER CULT unit destroys an enemy unit, the first time each turn per army, that unit resolves the Reanimation Protocols ability now.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "driven-to-butchery-cursed-legion-necrons",
+          name: "DRIVEN TO BUTCHERY",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["charge", "shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Destroyer Cult"],
+          text: "Once per turn per army, until the end of the turn:\n  - Ranged weapons equipped by models in this unit gain [ASSAULT].\n  - This unit is eligible to declare a charge in a turn in which it Advanced.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "spreading-madness-cursed-legion-necrons",
+          name: "SPREADING MADNESS",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["charge"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Necrons"],
+          text: "When a Charge is declared, while the target is within Engagement Range of a friendly unit, until the end of the phase, add 2 to this unit's Charge rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "unnatural-aggression-cursed-legion-necrons",
+          name: "UNNATURAL AGGRESSION",
+          cp: 2,
+          type: "strategic-ploy",
+          phases: ["charge"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Necrons"],
+          text: "At the end of your opponent's Charge phase, until the end of the phase:\n  - This unit is eligible to declare a charge.\n  - This unit must target enemy units within 6\" of this unit with a charge.\n  - This unit can declare a charge.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "hand-of-the-dynasty",
+      name: "Hand of the Dynasty",
+      dp: 1,
+      forceDispositions: ["Take and Hold"],
+      tags: ["dynasty"],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "hypermotility-protocols-necrons",
+          name: "Hypermotility Protocols",
+          phases: [],
+          text: "Ranged weapons equipped by friendly units with the IMMORTALS or NECRON WARRIORS keyword gain [ASSAULT].\nWhen a friendly IMMORTALS or NECRON WARRIORS unit is selected to make an Advance move, the triggering unit is eligible to start an Action.\nYou cannot select this Detachment together with another DYNASTY Detachment.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "enlivened-sentinels-upgrade-hand-of-the-dynasty-necrons",
+          name: "Enlivened Sentinels (Upgrade)",
+          cost: 20,
+          detachmentId: "hand-of-the-dynasty",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["necron-warriors", ["Necrons"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit gains the Scouts 5\" ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "tools-of-dominion-upgrade-hand-of-the-dynasty-necrons",
+          name: "Tools of Dominion (Upgrade)",
+          cost: 15,
+          detachmentId: "hand-of-the-dynasty",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["immortals", ["Necrons"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Ranged weapons equipped by models in this unit gain [RAPID FIRE 1].",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "nanosaturation-hand-of-the-dynasty-necrons",
+          name: "Nanosaturation",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "After an enemy unit shoots, if the triggering unit has selected this unit as a target, until the end of the phase:\n  - This unit is eligible to shoot using the Snap Shooting rules.\n  - This unit must target the triggering unit with ranged attacks.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dominance-protocols-hand-of-the-dynasty-necrons",
+          name: "Dominance Protocols",
+          cp: 1,
+          type: null,
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Immortals"],
+          text: "Until the end of the turn, improve this unit's Objective Control characteristic by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "will-of-the-conqueror-hand-of-the-dynasty-necrons",
+          name: "Will of the Conqueror",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "At the end of your Movement phase:\n  - Select one objective marker your unit controls: objective markers this unit controls remain under your control until your opponent's Level of Control over them is greater than yours at the end of a phase.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "hypercrypt-legion",
+      name: "Hypercrypt Legion",
+      dp: 2,
+      forceDispositions: ["Reconnaissance"],
+      tags: ["hypercrypt"],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "hyperphasing-necrons",
+          name: "Hyperphasing",
+          phases: ["movement"],
+          text: "At the end of your opponent's turn, you can use this ability, select up to 1/2/3 friendly NECRONS units (Incursion/Strike Force/Onslaught) that is unengaged. Those units can be placed into Strategic Reserves.",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "dimensional-overseer-hypercrypt-legion-necrons",
+          name: "Dimensional Overseer",
+          cost: 25,
+          detachmentId: "hypercrypt-legion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Necrons"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this model is on the battlefield or while this model is in Strategic Reserves, increase the number of selections of this model's Hyperphasing ability by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "arisen-tyrant-hypercrypt-legion-necrons",
+          name: "Arisen Tyrant",
+          cost: 25,
+          detachmentId: "hypercrypt-legion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Necrons"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Unless this unit was set up this turn, you can re-roll Hit rolls of 1.\nIf this unit was set up this turn, you can re-roll Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "hyperspatial-transfer-node-hypercrypt-legion-necrons",
+          name: "Hyperspatial Transfer Node",
+          cost: 15,
+          detachmentId: "hypercrypt-legion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Necrons"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When this unit ends an Advance move, until the end of the phase, this unit does not make an Advance roll; add 6\" to its Move characteristic instead.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "osteoclave-fulcrum-hypercrypt-legion-necrons",
+          name: "Osteoclave Fulcrum",
+          cost: 20,
+          detachmentId: "hypercrypt-legion",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Necrons"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit gains the Deep Strike ability.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "hyperphasic-recall-hypercrypt-legion-necrons",
+          name: "HYPERPHASIC RECALL",
+          cp: 2,
+          type: "strategic-ploy",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "After an enemy unit shoots, the first target can be removed from the battlefield and set up again not within Engagement Range of any enemy units wholly within 6\" of the second target.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "quantum-deflection-hypercrypt-legion-necrons",
+          name: "QUANTUM DEFLECTION",
+          cp: 1,
+          type: "wargear",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Necrons", "Vehicle"],
+          text: "When an enemy unit targets this unit, until the end of the phase, this unit has a 4+ invulnerable save.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "reanimation-crypts-hypercrypt-legion-necrons",
+          name: "REANIMATION CRYPTS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Necrons"],
+          text: "For each friendly NECRONS unit that is in Strategic Reserves: That unit resolves the Reanimation Protocols ability now.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "cosmic-precision-hypercrypt-legion-necrons",
+          name: "COSMIC PRECISION",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Necrons"],
+          text: "Until the end of the turn:\n  - This unit can be set up on the battlefield more than 6\" away from all enemy models.\n  - This unit cannot declare a charge.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dimensional-corridor-hypercrypt-legion-necrons",
+          name: "DIMENSIONAL CORRIDOR",
+          cp: 2,
+          type: "strategic-ploy",
+          phases: ["charge"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Necrons"],
+          text: "Until the end of the phase, this unit is eligible to declare a charge.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "entropic-damping-hypercrypt-legion-necrons",
+          name: "ENTROPIC DAMPING",
+          cp: 1,
+          type: "wargear",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Titanic"],
+          text: "When an enemy unit targets this unit, until the end of the phase, the triggering unit's weapons gain [HAZARDOUS].",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "obeisance-phalanx",
+      name: "Obeisance Phalanx",
+      dp: 2,
+      forceDispositions: ["Disruption"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "worthy-foes-necrons",
+          name: "Worthy Foes",
+          phases: ["command", "shooting", "fight"],
+          text: "During your Command phase, until the start of your next Command phase:\n  - Select one enemy unit (your Worthy Foes target). Until the start of your next Command phase, each time a friendly unit makes an attack against it, add 1 to the Wound rolls of friendly units with the LYCHGUARD, NOBLE or TRIARCH keyword.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "honourable-combatant-obeisance-phalanx-necrons",
+          name: "Honourable Combatant",
+          cost: 10,
+          detachmentId: "obeisance-phalanx",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Overlord"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "unflinching-will-obeisance-phalanx-necrons",
+          name: "Unflinching Will",
+          cost: 20,
+          detachmentId: "obeisance-phalanx",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Overlord"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Melee weapons equipped by this model gain [PRECISION] and [ANTI-INFANTRY 5+].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "warrior-noble-obeisance-phalanx-necrons",
+          name: "Warrior Noble",
+          cost: 15,
+          detachmentId: "obeisance-phalanx",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Overlord"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Against melee attacks, subtract 1 from the attacking unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "eternal-conqueror-obeisance-phalanx-necrons",
+          name: "Eternal Conqueror",
+          cost: 25,
+          detachmentId: "obeisance-phalanx",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Overlord"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While the target is within range of an objective marker, you can re-roll Hit rolls.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "your-time-is-nigh-obeisance-phalanx-necrons",
+          name: "YOUR TIME IS NIGH",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Necrons"],
+          text: "When a model in this unit is destroyed, for the rest of the battle:\n  - When an enemy unit takes a Battle-shock test or when an enemy unit takes a Leadership test:\n    - Subtract 1 from the triggering unit's Battle-shock rolls.\n    - Subtract 1 from the triggering unit's Leadership rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "enslaved-artifice-obeisance-phalanx-necrons",
+          name: "ENSLAVED ARTIFICE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Necrons"],
+          text: "Until the end of the phase, this unit scores Critical Hits on Hit rolls of 5+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "nanoassembly-protocols-obeisance-phalanx-necrons",
+          name: "NANOASSEMBLY PROTOCOLS",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Necrons", "Vehicle"],
+          text: "When an enemy unit targets this unit, until the end of the phase:\n  - When damage is allocated, subtract 1 from the Damage characteristic of that attack.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "sentinels-of-eternity-obeisance-phalanx-necrons",
+          name: "SENTINELS OF ETERNITY",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When an enemy unit targets this unit, until the end of the phase:\n  - When a model in this unit is destroyed, unless the triggering unit has fought this phase, roll one D6. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "suffer-no-rival-obeisance-phalanx-necrons",
+          name: "SUFFER NO RIVAL",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase, melee weapons equipped by models in this unit gain [PRECISION].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "territorial-obsession-obeisance-phalanx-necrons",
+          name: "TERRITORIAL OBSESSION",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the start of your next Command phase:\n  - Unless this unit has the VEHICLE keyword, add 1 to this unit's Objective Control characteristic.\n  - If this unit has the VEHICLE keyword, add 3 to this unit's Objective Control characteristic.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "pantheon-of-woe",
+      name: "Pantheon of Woe",
+      dp: 2,
+      forceDispositions: ["Disruption"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "cosmic-distortion-necrons",
+          name: "Cosmic Distortion",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "While an enemy unit is within 6\" of this model, improve the Armour Penetration characteristic of enemy units within 6\" by 1.",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "singularity-matrix-pantheon-of-woe-necrons",
+          name: "Singularity Matrix",
+          cost: 45,
+          detachmentId: "pantheon-of-woe",
+          upgrade: false,
+          maxTargets: 1,
+          counts: false,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["C\u2019tan Shard of the Deceiver", "Necrons"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When an enemy unit within 12\" of this model is targeted with a Stratagem, you can use this ability, once per turn per model, increase the CP cost of that use of the Stratagem by 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "quantum-goad-pantheon-of-woe-necrons",
+          name: "Quantum Goad",
+          cost: 45,
+          detachmentId: "pantheon-of-woe",
+          upgrade: false,
+          maxTargets: 1,
+          counts: false,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["C\u2019tan Shard of the Nightbringer", "Necrons"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This model is eligible to declare a charge in a turn in which it Advanced.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "animus-damper-pantheon-of-woe-necrons",
+          name: "Animus Damper",
+          cost: 35,
+          detachmentId: "pantheon-of-woe",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["C\u2019tan Shard of the Void Dragon", "Necrons"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the start of your opponent's Shooting phase, once per turn per model, until the end of the phase:\n  - Select one enemy VEHICLE unit that is visible to this model:\n    - That unit must take a Leadership test.\n    - Subtract 1 from that unit's Hit rolls.\n    - If the triggering leadership roll was a failure, subtract 1 from that unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "reletavistic-tether-pantheon-of-woe-necrons",
+          name: "Reletavistic Tether",
+          cost: 40,
+          detachmentId: "pantheon-of-woe",
+          upgrade: false,
+          maxTargets: 1,
+          counts: false,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Necrons", "Transcendent C\u2019tan"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "disharmonisation-cascade-pantheon-of-woe-necrons",
+          name: "DISHARMONISATION CASCADE",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Monster", "Necrons"],
+          text: "When a friendly MONSTER NECRONS model in this unit is destroyed, before its Deadly Demise roll is made, until the end of the phase:\n  - This model is eligible to be targeted with Stratagems even if it has just been destroyed.\n  - This unit's Deadly Demise rolls succeed only on an unmodified 3+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "molecular-erosion-pantheon-of-woe-necrons",
+          name: "MOLECULAR EROSION",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Monster", "Necrons"],
+          text: "Once per battle round per army, until the end of the phase:\n  - Select one enemy unit that is unravelling and visible to this unit:\n    - That unit must take a Battle-shock test, applying -1 to that test.\n    - If the triggering battle shock roll was a failure, that unit suffers D3+1 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "mass-transmogrification-pantheon-of-woe-necrons",
+          name: "MASS TRANSMOGRIFICATION",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Necrons"],
+          text: "Each time a friendly MONSTER NECRONS unit destroys an enemy unit, once per turn per army, while that unit was unravelling at the start of the phase, that unit resolves the Reanimation Protocols ability now.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "entrophasic-aura-targeting-pantheon-of-woe-necrons",
+          name: "ENTROPHASIC AURA TARGETING",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Necrons"],
+          text: "Until the end of the phase:\n  - You can re-roll Hit rolls of 1.\n  - While the target is unravelling, you can re-roll Wound rolls of 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "chronodistortion-pantheon-of-woe-necrons",
+          name: "CHRONODISTORTION",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Necrons"],
+          text: "When an enemy unit targets this unit, until the end of the phase:\n  - When a model in this unit is destroyed:\n    - Unless the triggering unit has fought this phase, while the attacking unit is unravelling, roll one D6+1. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.\n    - Unless the triggering unit has fought this phase, while the attacking unit is not unravelling, roll one D6. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "phase-melding-pantheon-of-woe-necrons",
+          name: "PHASE MELDING",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Necrons"],
+          text: "When an enemy unit is selected to make a Fall Back move, until the end of the phase:\n  - When the triggering unit ends a Fall Back move, while the triggering unit is unravelling, while the triggering unit is Battle-shocked, the triggering unit must take a Desperate Escape test, applying -1 to that test; while the triggering unit is not Battle-shocked, the triggering unit must take a Desperate Escape test.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "skyshroud-spearhead",
+      name: "Skyshroud Spearhead",
+      dp: 1,
+      forceDispositions: ["Reconnaissance"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "transdimensional-deployment-necrons",
+          name: "Transdimensional Deployment",
+          phases: [],
+          text: "Friendly TOMB BLADES units gain the Deep Strike ability.\nWhen a friendly TOMB BLADES unit is selected to shoot, until the end of the phase, if the triggering unit made an Ingress move this turn, add 1 to this unit's Hit rolls.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "recursive-reanimation-upgrade-skyshroud-spearhead-necrons",
+          name: "Recursive Reanimation (Upgrade)",
+          cost: 5,
+          detachmentId: "skyshroud-spearhead",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["tomb-blades", ["Necrons"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When you use Reanimation Protocols, add 1 to this unit's Reanimation Protocols rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deepening-madness-upgrade-skyshroud-spearhead-necrons",
+          name: "Deepening Madness (Upgrade)",
+          cost: 20,
+          detachmentId: "skyshroud-spearhead",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Destroyer Cult", "Mounted"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Ranged weapons equipped by models in this unit gain [ASSAULT].",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "omnilocked-strafing-skyshroud-spearhead-necrons",
+          name: "Omnilocked Strafing",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Mounted", "Necrons"],
+          text: "When a friendly MOUNTED NECRONS unit is selected to make a Fall Back move, until the end of the phase, that unit is eligible to shoot.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "evasive-protocols-skyshroud-spearhead-necrons",
+          name: "Evasive Protocols",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Mounted", "Necrons"],
+          text: "When an enemy unit targets a friendly MOUNTED NECRONS unit, against ranged attacks, when the attack's S is more than the target's T, until the end of the phase, subtract 1 from the attacking unit's Wound rolls.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "swift-as-death-skyshroud-spearhead-necrons",
+          name: "Swift As Death",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Mounted", "Necrons"],
+          text: "Each time an enemy unit ends a move, while the triggering unit is within 8\" of a friendly MOUNTED NECRONS unit that is unengaged, this unit can make a Normal move of up to D3+3\".",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "starshatter-arsenal",
+      name: "Starshatter Arsenal",
+      dp: 3,
+      forceDispositions: ["Priority Assets", "Purge the Foe"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "relentless-onslaught-necrons",
+          name: "Relentless Onslaught",
+          phases: ["shooting", "fight"],
+          text: "While the target is within range of an objective marker, add 1 to friendly NECRONS models (excluding MONSTER models)'s Hit rolls.\nRanged weapons equipped by friendly NECRONS models with the MOUNTED or VEHICLE keyword (excluding TITANIC models) gain [ASSAULT].",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "dread-majesty-aura-starshatter-arsenal-necrons",
+          name: "Dread Majesty (Aura)",
+          cost: 30,
+          detachmentId: "starshatter-arsenal",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Overlord"], ["Catacomb Command Barge"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While a friendly NECRONS unit (excluding MONSTER or TITANIC units) is within 6\" of this model, you can re-roll Hit rolls of 1 for attacks made by that unit; you can re-roll Wound rolls of 1 for attacks made by that unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "miniaturised-nebuloscope-starshatter-arsenal-necrons",
+          name: "Miniaturised Nebuloscope",
+          cost: 15,
+          detachmentId: "starshatter-arsenal",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Necrons"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Ranged weapons equipped by models in this unit gain [IGNORES COVER].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "demanding-leader-starshatter-arsenal-necrons",
+          name: "Demanding Leader",
+          cost: 10,
+          detachmentId: "starshatter-arsenal",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Necrons"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "During your Command phase, until the start of your next Command phase:\n  - Select one friendly NECRONS unit with the MOUNTED or VEHICLE keyword (excluding TITANIC units) that is within 6\" of this model. This unit is eligible to shoot in a turn in which it Fell Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "chrono-impedance-fields-starshatter-arsenal-necrons",
+          name: "Chrono-impedance Fields",
+          cost: 25,
+          detachmentId: "starshatter-arsenal",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Necrons"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "During your Command phase, until the start of your next Command phase:\n  - Select one friendly NECRONS unit with the MOUNTED or VEHICLE keyword (excluding TITANIC units) that is within 6\" of this model:\n    - When damage is allocated to selected unit, subtract 1 from the Damage characteristic of that attack.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "merciless-reclamation-starshatter-arsenal-necrons",
+          name: "MERCILESS RECLAMATION",
+          cp: 2,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Necrons"],
+          text: "While the target is within range of an objective marker, until the end of the phase, add 1 to this unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "unyielding-forms-starshatter-arsenal-necrons",
+          name: "UNYIELDING FORMS",
+          cp: 2,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Necrons"],
+          text: "When an enemy unit targets this unit, when the attack's S is more than the target's T, until the end of the phase, subtract 1 from the attacking unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "chronoshift-starshatter-arsenal-necrons",
+          name: "CHRONOSHIFT",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Necrons"],
+          text: "When this unit starts an Advance move, until the end of the phase, this unit does not make an Advance roll; add 6\" to its Move characteristic instead.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dimensional-tunnel-starshatter-arsenal-necrons",
+          name: "DIMENSIONAL TUNNEL",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Necrons"],
+          text: "Until the end of the phase:\n  - This unit can move over models as though they were not there; this unit ignores vertical distances when it moves.\n  - This unit can move over terrain features as though they were not there; this unit ignores vertical distances when it moves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "endless-servitude-starshatter-arsenal-necrons",
+          name: "ENDLESS SERVITUDE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Necrons"],
+          text: "At the end of your Fight phase, this unit resolves the Reanimation Protocols ability now.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "reactive-reposition-starshatter-arsenal-necrons",
+          name: "REACTIVE REPOSITION",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Necrons"],
+          text: "After an enemy unit shoots, this unit can make a Normal move of up to D6\".",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "the-phaerons-armoury",
+      name: "The Phaeron\u2019s Armoury",
+      dp: 1,
+      forceDispositions: ["Priority Assets"],
+      tags: ["hypercrypt"],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "empowered-engines-necrons",
+          name: "Empowered Engines",
+          phases: [],
+          text: "Add 6\" to friendly FLY NECRONS TITANIC units' Move characteristic.\nYou cannot select this Detachment together with another HYPERCRYPT Detachment.\nApplies to: TITANIC FLY units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "prelocational-optimiser-the-phaerons-armoury-necrons",
+          name: "Prelocational Optimiser",
+          cost: 25,
+          detachmentId: "the-phaerons-armoury",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Necrons"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When this unit is selected to shoot, if this unit was set up this turn and a friendly MONOLITH model used the Eternity Gate ability this turn:\n  Choose one of the following:\n    - Ranged weapons equipped by models in this unit gain [LETHAL HITS].\n    - Ranged weapons equipped by models in this unit gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "mortality-shroud-aura-upgrade-the-phaerons-armoury-necrons",
+          name: "Mortality Shroud (Aura) (Upgrade)",
+          cost: 10,
+          detachmentId: "the-phaerons-armoury",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["obelisk", ["Necrons"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the start of the Battle Shock step in your opponent's turn, while an enemy unit is within 8\" of this unit, while this unit is below its Starting Strength, that unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "cosmic-storm-the-phaerons-armoury-necrons",
+          name: "Cosmic Storm",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When a friendly OBELISK or TESSERACT VAULT unit is selected to shoot, until the end of the phase, improve the Armour Penetration characteristic of ranged tesla sphere weapons equipped by models in that unit by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "subsurface-quantumweave-the-phaerons-armoury-necrons",
+          name: "Subsurface Quantumweave",
+          cp: 1,
+          type: null,
+          phases: ["shooting", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Fly", "Necrons", "Titanic"],
+          text: "When an enemy unit targets a friendly FLY NECRONS TITANIC unit, until the attacking unit finishes resolving its attacks, worsen the Armour Penetration characteristic of the attacking unit's attacks by 1.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "particle-pulse-the-phaerons-armoury-necrons",
+          name: "Particle Pulse",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Fly", "Necrons", "Titanic"],
+          text: "At the start of your Shooting phase, until the end of the phase, select one enemy unit visible to this model that is within 12\" of this unit. Add 3\" to that unit's detection range.",
+          generated: true,
+          quality: null
+        }
+      ]
+    }
+  ]
+});

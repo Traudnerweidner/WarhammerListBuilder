@@ -1,1 +1,5479 @@
-FACTION_LIBRARY.register({"id":"emperors-children","name":"Emperor\u2019s Children","parentId":null,"keywords":["Chaos","Slaanesh","Emperor\u2019s Children"],"alliance":"Chaos","armyRules":[{"id":"thrill-seekers-emperors-children","name":"Thrill Seekers","text":"","sections":[],"phases":[]},{"id":"pact-of-excess-emperors-children","name":"Pact of Excess","text":"","sections":[],"phases":[]}],"keywordLimits":[],"choiceGroups":[],"units":[{"id":"chaos-land-raider","name":"Chaos Land Raider","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Transport","Smoke","Chaos","Slaanesh","Land Raider","Frame","Chaos Land Raider"],"factionKeywords":["Emperor\u2019s Children"],"owned":["Vehicle","Transport","Smoke","Chaos","Slaanesh","Land Raider","Frame","Chaos Land Raider","Emperor\u2019s Children"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,210,1,2],[1,null,230,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["assault-ramp-emperors-children","deadly-demise","damaged","thrill-seekers-emperors-children"],"profiles":[{"name":"Chaos Land Raider","stats":{"M":"10\"","T":"12","SV":"2+","W":"16","LD":"6+","OC":"5","INV":"-"},"notes":""}],"base":"Hull","weapons":[{"id":"armoured-tracks","name":"Armoured tracks","type":"melee","profiles":[{"name":"Armoured tracks","range":"Melee","a":"6","skill":"4+","s":"8","ap":"0","d":"1","abilities":[]}]},{"id":"combi-bolter","name":"Combi-bolter","type":"ranged","profiles":[{"name":"Combi-bolter","range":"24\"","a":"2","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Rapid Fire 2"]}]},{"id":"combi-weapon","name":"Combi-weapon","type":"ranged","profiles":[{"name":"Combi-weapon","range":"24\"","a":"1","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Anti-Infantry 4+","Devastating Wounds","Rapid Fire 1"]}]},{"id":"havoc-launcher","name":"Havoc launcher","type":"ranged","profiles":[{"name":"Havoc launcher","range":"48\"","a":"D6","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Blast"]}]},{"id":"soulshatter-lascannon","name":"Soulshatter lascannon","type":"ranged","profiles":[{"name":"Soulshatter lascannon","range":"48\"","a":"2","skill":"3+","s":"12","ap":"-3","d":"D6+1","abilities":[]}]},{"id":"twin-heavy-bolter","name":"Twin heavy bolter","type":"ranged","profiles":[{"name":"Twin heavy bolter","range":"36\"","a":"3","skill":"3+","s":"5","ap":"-1","d":"2","abilities":["Sustained Hits 1","Twin-linked"]}]}],"abilities":[{"id":"assault-ramp-emperors-children","name":"Assault Ramp","label":"Assault Ramp","kind":"unit","wargear":null,"phases":["movement","charge"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-5 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"thrill-seekers-emperors-children","name":"Thrill Seekers","label":"Thrill Seekers","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":{"capacity":14,"excluded":[]},"rows":[{"name":"Chaos Land Raider","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-tracks":"Armoured tracks","combi-bolter":"Combi-bolter","combi-weapon":"Combi-weapon","havoc-launcher":"Havoc launcher","soulshatter-lascannon":"Soulshatter lascannon","twin-heavy-bolter":"Twin heavy bolter"},"loadout":{"rows":[{"name":"Chaos Land Raider","label":"Chaos Land Raider","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["combi-bolter",1]],[["combi-weapon",1]]]},{"picks":1,"repeats":false,"choices":[[],[["havoc-launcher",1]]]},{"picks":1,"repeats":false,"choices":[[["armoured-tracks",1],["soulshatter-lascannon",2],["twin-heavy-bolter",1]]]}],"alternate":[],"template":[["armoured-tracks",1],["soulshatter-lascannon",2],["twin-heavy-bolter",1]],"bare":0,"caps":[["armoured-tracks",1],["combi-bolter",1],["combi-weapon",1],["havoc-launcher",1],["twin-heavy-bolter",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"chaos-rhino","name":"Chaos Rhino","role":"dedicated-transport","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Transport","Dedicated Transport","Smoke","Chaos","Slaanesh","Rhino","Frame","Chaos Rhino"],"factionKeywords":["Emperor\u2019s Children"],"owned":["Vehicle","Transport","Dedicated Transport","Smoke","Chaos","Slaanesh","Rhino","Frame","Chaos Rhino","Emperor\u2019s Children"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,70,1,3],[1,null,80,4,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["assault-vehicle-emperors-children","firing-deck","deadly-demise","thrill-seekers-emperors-children"],"profiles":[{"name":"Chaos Rhino","stats":{"M":"12\"","T":"9","SV":"3+","W":"10","LD":"6+","OC":"2","INV":"-"},"notes":""}],"base":"Hull","weapons":[{"id":"armoured-tracks-chaos-rhino","name":"Armoured tracks","type":"melee","profiles":[{"name":"Armoured tracks","range":"Melee","a":"3","skill":"4+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"combi-bolter","name":"Combi-bolter","type":"ranged","profiles":[{"name":"Combi-bolter","range":"24\"","a":"2","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Rapid Fire 2"]}]},{"id":"combi-weapon","name":"Combi-weapon","type":"ranged","profiles":[{"name":"Combi-weapon","range":"24\"","a":"1","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Anti-Infantry 4+","Devastating Wounds","Rapid Fire 1"]}]},{"id":"havoc-launcher","name":"Havoc launcher","type":"ranged","profiles":[{"name":"Havoc launcher","range":"48\"","a":"D6","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Blast"]}]}],"abilities":[{"id":"assault-vehicle-emperors-children","name":"Assault Vehicle","label":"Assault Vehicle","kind":"unit","wargear":null,"phases":["movement","charge"],"text":""},{"id":"firing-deck","name":"Firing Deck","label":"Firing Deck 2","kind":"core","wargear":null,"phases":["movement","shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"thrill-seekers-emperors-children","name":"Thrill Seekers","label":"Thrill Seekers","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":{"capacity":12,"excluded":[]},"rows":[{"name":"Chaos Rhino","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-tracks-chaos-rhino":"Armoured tracks","combi-bolter":"Combi-bolter","combi-weapon":"Combi-weapon","havoc-launcher":"Havoc launcher"},"loadout":{"rows":[{"name":"Chaos Rhino","label":"Chaos Rhino","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-tracks-chaos-rhino",1]]]},{"picks":1,"repeats":false,"choices":[[["combi-bolter",1],["combi-weapon",1],["havoc-launcher",1]],[["combi-bolter",1],["combi-weapon",1]],[["combi-bolter",1],["havoc-launcher",1]],[["combi-bolter",1]],[["combi-bolter",2],["havoc-launcher",1]],[["combi-bolter",2]],[["combi-weapon",1],["havoc-launcher",1]],[["havoc-launcher",1]]]}],"alternate":[],"template":[["armoured-tracks-chaos-rhino",1],["combi-bolter",1]],"bare":0,"caps":[["armoured-tracks-chaos-rhino",1],["combi-bolter",2],["combi-weapon",1],["havoc-launcher",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[3]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"chaos-spawn","name":"Chaos Spawn","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Beast","Chaos","Slaanesh","Chaos Spawn"],"factionKeywords":["Emperor\u2019s Children"],"owned":["Beast","Chaos","Slaanesh","Chaos Spawn","Emperor\u2019s Children"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[2,null,70,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["feel-no-pain","scuttling-horrors-emperors-children","thrill-seekers-emperors-children"],"profiles":[{"name":"Chaos Spawn","stats":{"M":"10\"","T":"5","SV":"4+","W":"4","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"50mm","weapons":[{"id":"hideous-mutations","name":"Hideous mutations","type":"melee","profiles":[{"name":"Hideous mutations","range":"Melee","a":"D6+2","skill":"4+","s":"5","ap":"-1","d":"2","abilities":[]}]}],"abilities":[{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 5+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"scuttling-horrors-emperors-children","name":"Scuttling Horrors","label":"Scuttling Horrors","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"thrill-seekers-emperors-children","name":"Thrill Seekers","label":"Thrill Seekers","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Chaos Spawn","min":2,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"hideous-mutations":"Hideous mutations"},"loadout":{"rows":[{"name":"Chaos Spawn","label":"Chaos Spawn","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["hideous-mutations",1]]]}],"alternate":[],"template":[["hideous-mutations",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"chaos-terminators","name":"Chaos Terminators","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Chaos","Slaanesh","Terminator","Terminator Squad","Chaos Terminators"],"factionKeywords":["Emperor\u2019s Children"],"owned":["Infantry","Chaos","Slaanesh","Terminator","Terminator Squad","Chaos Terminators","Emperor\u2019s Children"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,155,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deep-strike","lethal-obsession-emperors-children","thrill-seekers-emperors-children"],"profiles":[{"name":"Chaos Terminator","stats":{"M":"6\"","T":"6","SV":"2+","W":"3","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"accursed-weapon","name":"Accursed weapon","type":"melee","profiles":[{"name":"Accursed weapon","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"1","abilities":[]}]},{"id":"chainfist","name":"Chainfist","type":"melee","profiles":[{"name":"Chainfist","range":"Melee","a":"3","skill":"4+","s":"8","ap":"-2","d":"2","abilities":["Anti-Vehicle 3+"]}]},{"id":"combi-bolter","name":"Combi-bolter","type":"ranged","profiles":[{"name":"Combi-bolter","range":"24\"","a":"2","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Rapid Fire 2"]}]},{"id":"combi-weapon","name":"Combi-weapon","type":"ranged","profiles":[{"name":"Combi-weapon","range":"24\"","a":"1","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Anti-Infantry 4+","Devastating Wounds","Rapid Fire 1"]}]},{"id":"heavy-flamer","name":"Heavy flamer","type":"ranged","profiles":[{"name":"Heavy flamer","range":"12\"","a":"D6","skill":"N/A","s":"5","ap":"-1","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"paired-accursed-weapons","name":"Paired accursed weapons","type":"melee","profiles":[{"name":"Paired accursed weapons","range":"Melee","a":"5","skill":"3+","s":"5","ap":"-2","d":"1","abilities":["Twin-linked"]}]},{"id":"power-fist","name":"Power fist","type":"melee","profiles":[{"name":"Power fist","range":"Melee","a":"3","skill":"3+","s":"8","ap":"-2","d":"2","abilities":[]}]},{"id":"reaper-autocannon","name":"Reaper autocannon","type":"ranged","profiles":[{"name":"Reaper autocannon","range":"36\"","a":"4","skill":"3+","s":"7","ap":"-1","d":"1","abilities":["Devastating Wounds","Sustained Hits 1"]}]}],"abilities":[{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"lethal-obsession-emperors-children","name":"Lethal Obsession","label":"Lethal Obsession","kind":"unit","wargear":null,"phases":["shooting","charge"],"text":""},{"id":"thrill-seekers-emperors-children","name":"Thrill Seekers","label":"Thrill Seekers","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Terminator Champion","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Chaos Terminator","min":4,"max":4,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"accursed-weapon":"Accursed weapon","chainfist":"Chainfist","combi-bolter":"Combi-bolter","combi-weapon":"Combi-weapon","heavy-flamer":"Heavy flamer","paired-accursed-weapons":"Paired accursed weapons","power-fist":"Power fist","reaper-autocannon":"Reaper autocannon"},"loadout":{"rows":[{"name":"Terminator Champion","label":"Terminator Champion","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["accursed-weapon",1]],[["chainfist",1]],[["power-fist",1]]]},{"picks":1,"repeats":false,"choices":[[["combi-bolter",1]],[["combi-weapon",1]]]}],"alternate":[{"picks":1,"repeats":false,"choices":[[["paired-accursed-weapons",1]]]}],"template":[["accursed-weapon",1],["combi-bolter",1]],"bare":0,"caps":[["accursed-weapon",1],["chainfist",1],["combi-bolter",1],["combi-weapon",1],["paired-accursed-weapons",1],["power-fist",1]],"individual":false},{"name":"Chaos Terminator","label":"Chaos Terminator","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["accursed-weapon",1]],[["chainfist",1]],[["power-fist",1]]]},{"picks":1,"repeats":false,"choices":[[["combi-bolter",1]],[["combi-weapon",1]],[["heavy-flamer",1]],[["reaper-autocannon",1]]]}],"alternate":[{"picks":1,"repeats":false,"choices":[[["paired-accursed-weapons",1]]]}],"template":[["accursed-weapon",1],["combi-bolter",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":null,"points":[[0,1,null]],"choices":[[["chainfist",1]]]},{"row":null,"points":[[0,1,null]],"choices":[[["paired-accursed-weapons",1]]]},{"row":null,"points":[[0,3,null]],"choices":[[["power-fist",1]]]},{"row":"Chaos Terminator","points":[[0,1,null]],"choices":[[["heavy-flamer",1]],[["reaper-autocannon",1]]]}],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"daemon-prince-of-slaanesh","name":"Daemon Prince of Slaanesh","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Character","Chaos","Daemon","Slaanesh","Daemon Prince","Daemon Prince of Slaanesh"],"factionKeywords":["Emperor\u2019s Children"],"owned":["Monster","Character","Chaos","Daemon","Slaanesh","Daemon Prince","Daemon Prince of Slaanesh","Emperor\u2019s Children"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,165,1,1],[1,null,180,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","ecstatic-death-emperors-children","excessive-vigour-emperors-children","lord-of-excess-emperors-children","thrill-seekers-emperors-children"],"profiles":[{"name":"Daemon Prince of Slaanesh","stats":{"M":"10\"","T":"10","SV":"2+","W":"10","LD":"6+","OC":"3","INV":"4+"},"notes":""}],"base":"60mm","weapons":[{"id":"hellforged-weapons","name":"Hellforged weapons","type":"melee","profiles":[{"name":"Strike","range":"Melee","a":"6","skill":"2+","s":"8","ap":"-2","d":"3","abilities":[]},{"name":"Sweep","range":"Melee","a":"14","skill":"2+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"infernal-cannon","name":"Infernal cannon","type":"ranged","profiles":[{"name":"Infernal cannon","range":"24\"","a":"3","skill":"2+","s":"5","ap":"-1","d":"2","abilities":[]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"ecstatic-death-emperors-children","name":"Ecstatic Death","label":"Ecstatic Death","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"excessive-vigour-emperors-children","name":"Excessive Vigour (Aura)","label":"Excessive Vigour (Aura)","kind":"unit","wargear":null,"phases":["shooting","charge","fight"],"text":""},{"id":"lord-of-excess-emperors-children","name":"Lord of Excess","label":"Lord of Excess","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"thrill-seekers-emperors-children","name":"Thrill Seekers","label":"Thrill Seekers","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Daemon Prince of Slaanesh","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"hellforged-weapons":"Hellforged weapons","infernal-cannon":"Infernal cannon"},"loadout":{"rows":[{"name":"Daemon Prince of Slaanesh","label":"Daemon Prince of Slaanesh","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["hellforged-weapons",1],["infernal-cannon",1]]]}],"alternate":[],"template":[],"bare":0,"caps":[["hellforged-weapons",1],["infernal-cannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"daemon-prince-of-slaanesh-with-wings","name":"Daemon Prince of Slaanesh with Wings","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Fly","Character","Chaos","Daemon","Slaanesh","Daemon Prince with Wings","Daemon Prince of Slaanesh with Wings"],"factionKeywords":["Emperor\u2019s Children"],"owned":["Monster","Fly","Character","Chaos","Daemon","Slaanesh","Daemon Prince with Wings","Daemon Prince of Slaanesh with Wings","Emperor\u2019s Children"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,205,1,1],[1,null,225,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["daemonic-destruction-emperors-children","stimulated-by-pain-emperors-children","deep-strike","deadly-demise","thrill-seekers-emperors-children"],"profiles":[{"name":"Daemon Prince of Slaanesh with Wings","stats":{"M":"14\"","T":"9","SV":"2+","W":"10","LD":"6+","OC":"3","INV":"4+"},"notes":""}],"base":"60mm","weapons":[{"id":"hellforged-weapons","name":"Hellforged weapons","type":"melee","profiles":[{"name":"Strike","range":"Melee","a":"6","skill":"2+","s":"8","ap":"-2","d":"3","abilities":[]},{"name":"Sweep","range":"Melee","a":"14","skill":"2+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"infernal-cannon","name":"Infernal cannon","type":"ranged","profiles":[{"name":"Infernal cannon","range":"24\"","a":"3","skill":"2+","s":"5","ap":"-1","d":"2","abilities":[]}]}],"abilities":[{"id":"daemonic-destruction-emperors-children","name":"Daemonic Destruction","label":"Daemonic Destruction","kind":"unit","wargear":null,"phases":["charge"],"text":""},{"id":"stimulated-by-pain-emperors-children","name":"Stimulated by Pain","label":"Stimulated by Pain","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"thrill-seekers-emperors-children","name":"Thrill Seekers","label":"Thrill Seekers","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Daemon Prince of Slaanesh with Wings","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"hellforged-weapons":"Hellforged weapons","infernal-cannon":"Infernal cannon"},"loadout":{"rows":[{"name":"Daemon Prince of Slaanesh with Wings","label":"Daemon Prince of Slaanesh with Wings","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["hellforged-weapons",1],["infernal-cannon",1]]]}],"alternate":[],"template":[],"bare":0,"caps":[["hellforged-weapons",1],["infernal-cannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"defiler","name":"Defiler","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Chaos","Slaanesh","Daemon","Defiler"],"factionKeywords":["Emperor\u2019s Children"],"owned":["Vehicle","Walker","Chaos","Slaanesh","Daemon","Defiler","Emperor\u2019s Children"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,300,1,1],[1,null,350,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[["hades-lascannon",15],["heavy-reaper-autocannon",15]],"abilityIds":["deadly-demise","revel-in-desecration-emperors-children","scuttling-walker-emperors-children","damaged","thrill-seekers-emperors-children"],"profiles":[{"name":"Defiler","stats":{"M":"12\"","T":"11","SV":"3+","W":"18","LD":"6+","OC":"5","INV":"-"},"notes":""}],"base":"160mm","weapons":[{"id":"hades-battle-cannon","name":"Hades battle cannon","type":"ranged","profiles":[{"name":"Hades battle cannon","range":"48\"","a":"D6+3","skill":"3+","s":"10","ap":"-1","d":"3","abilities":["Blast"]}]},{"id":"ectoplasma-destructor","name":"Ectoplasma destructor","type":"ranged","profiles":[{"name":"Ectoplasma destructor","range":"36\"","a":"D6","skill":"3+","s":"12","ap":"-3","d":"3","abilities":["Blast"]}]},{"id":"excruciator-cannon","name":"Excruciator cannon","type":"ranged","profiles":[{"name":"Excruciator cannon","range":"36\"","a":"6","skill":"3+","s":"6","ap":"-1","d":"2","abilities":[]}]},{"id":"magma-cutters-defiler","name":"Magma cutters","type":"ranged","profiles":[{"name":"Magma cutters","range":"12\"","a":"2","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2"]}]},{"id":"heavy-missile-launcher","name":"Heavy missile launcher","type":"ranged","profiles":[{"name":"krak","range":"48\"","a":"2","skill":"3+","s":"10","ap":"-2","d":"D6+1","abilities":[]},{"name":"frag","range":"48\"","a":"2D6","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Blast"]}]},{"id":"heavy-baleflamer","name":"Heavy baleflamer","type":"ranged","profiles":[{"name":"Heavy baleflamer","range":"12\"","a":"D6+3","skill":"N/A","s":"7","ap":"-2","d":"2","abilities":["Torrent","Ignores Cover"]}]},{"id":"heavy-reaper-autocannon","name":"Heavy reaper autocannon","type":"ranged","profiles":[{"name":"Heavy reaper autocannon","range":"48\"","a":"4","skill":"3+","s":"9","ap":"-1","d":"3","abilities":["Sustained Hits 1","Devastating Wounds"]}]},{"id":"electroscourge","name":"Electroscourge","type":"melee","profiles":[{"name":"Electroscourge","range":"Melee","a":"5","skill":"3+","s":"12","ap":"-2","d":"2","abilities":["Sustained Hits 2","Extra Attacks"]}]},{"id":"hades-lascannon","name":"Hades lascannon","type":"ranged","profiles":[{"name":"Hades lascannon","range":"48\"","a":"2","skill":"3+","s":"12","ap":"-3","d":"D6+1","abilities":[]}]},{"id":"shearing-claws","name":"Shearing Claws","type":"melee","profiles":[{"name":"strike","range":"Melee","a":"5","skill":"3+","s":"16","ap":"-3","d":"D6+1","abilities":["Precision"]},{"name":"sweep","range":"Melee","a":"10","skill":"3+","s":"6","ap":"-2","d":"1","abilities":[]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"revel-in-desecration-emperors-children","name":"Revel in Desecration","label":"Revel in Desecration","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"scuttling-walker-emperors-children","name":"Scuttling Walker","label":"Scuttling Walker","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-6 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"thrill-seekers-emperors-children","name":"Thrill Seekers","label":"Thrill Seekers","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Defiler","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"hades-battle-cannon":"Hades battle cannon","ectoplasma-destructor":"Ectoplasma destructor","excruciator-cannon":"Excruciator cannon","magma-cutters-defiler":"Magma cutters","heavy-missile-launcher":"Heavy missile launcher","heavy-baleflamer":"Heavy baleflamer","heavy-reaper-autocannon":"Heavy reaper autocannon","electroscourge":"Electroscourge","hades-lascannon":"Hades lascannon","shearing-claws":"Shearing Claws"},"loadout":{"rows":[{"name":"Defiler","label":"Defiler","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["ectoplasma-destructor",1]],[["hades-battle-cannon",1]]]},{"picks":1,"repeats":false,"choices":[[["electroscourge",1],["hades-lascannon",1]],[["electroscourge",1],["heavy-baleflamer",1]],[["electroscourge",1],["heavy-missile-launcher",1]],[["electroscourge",1],["heavy-reaper-autocannon",1]],[["hades-lascannon",1],["heavy-baleflamer",1]],[["hades-lascannon",1],["heavy-missile-launcher",1]],[["hades-lascannon",1],["heavy-reaper-autocannon",1]],[["hades-lascannon",2]],[["heavy-baleflamer",1],["heavy-missile-launcher",1]],[["heavy-baleflamer",1],["heavy-missile-launcher",1]],[["heavy-baleflamer",1],["heavy-reaper-autocannon",1]],[["heavy-missile-launcher",1],["heavy-reaper-autocannon",1]],[["heavy-reaper-autocannon",2]]]},{"picks":1,"repeats":false,"choices":[[["excruciator-cannon",2]],[["magma-cutters-defiler",2]]]},{"picks":1,"repeats":false,"choices":[[["shearing-claws",1]]]}],"alternate":[],"template":[["excruciator-cannon",2],["hades-battle-cannon",1],["heavy-baleflamer",1],["heavy-missile-launcher",1],["shearing-claws",1]],"bare":0,"caps":[["ectoplasma-destructor",1],["electroscourge",2],["hades-battle-cannon",1],["hades-lascannon",2],["heavy-baleflamer",1],["heavy-missile-launcher",1],["heavy-reaper-autocannon",2],["shearing-claws",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[8],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"flawless-blades","name":"Flawless Blades","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Grenades","Chaos","Slaanesh","Flawless Blades"],"factionKeywords":["Emperor\u2019s Children"],"owned":["Infantry","Grenades","Chaos","Slaanesh","Flawless Blades","Emperor\u2019s Children"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,95,null,null],[4,6,190,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["daemonic-patrons-emperors-children","thrill-seekers-emperors-children"],"profiles":[{"name":"Flawless Blades","stats":{"M":"8\"","T":"5","SV":"3+","W":"3","LD":"6+","OC":"1","INV":"5+"},"notes":""}],"base":"40mm","weapons":[{"id":"blissblade","name":"Blissblade","type":"melee","profiles":[{"name":"Blissblade","range":"Melee","a":"4","skill":"2+","s":"6","ap":"-3","d":"2","abilities":[]}]},{"id":"bolt-pistol-flawless-blades","name":"Bolt pistol","type":"ranged","profiles":[{"name":"Bolt pistol","range":"12\"","a":"1","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Pistol"]}]}],"abilities":[{"id":"daemonic-patrons-emperors-children","name":"Daemonic Patrons","label":"Daemonic Patrons","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"thrill-seekers-emperors-children","name":"Thrill Seekers","label":"Thrill Seekers","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Flawless Blade","min":3,"max":6,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"blissblade":"Blissblade","bolt-pistol-flawless-blades":"Bolt pistol"},"loadout":{"rows":[{"name":"Flawless Blade","label":"Flawless Blade","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["blissblade",1],["bolt-pistol-flawless-blades",1]]]}],"alternate":[],"template":[["blissblade",1],["bolt-pistol-flawless-blades",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":5,"splits":[{"rows":[5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"fulgrim","name":"Fulgrim","role":"epic-hero","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Fly","Character","Epic Hero","Daemon","Chaos","Slaanesh","Primarch","Fulgrim","Mobile"],"factionKeywords":["Emperor\u2019s Children"],"owned":["Monster","Fly","Character","Epic Hero","Daemon","Chaos","Slaanesh","Primarch","Fulgrim","Mobile","Emperor\u2019s Children"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,340,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["daemon-primarch-of-slaanesh-emperors-children","daemonic-poisons-emperors-children","supreme-commander-emperors-children","deep-strike","deadly-demise","damaged","thrill-seekers-emperors-children"],"profiles":[{"name":"Fulgrim","stats":{"M":"16\"","T":"11","SV":"2+","W":"16","LD":"5+","OC":"6","INV":"4+"},"notes":""}],"base":"130mm","weapons":[{"id":"daemonic-blades","name":"Daemonic blades","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"12","skill":"2+","s":"8","ap":"-2","d":"2","abilities":["Sustained Hits 1"]},{"name":"Strike","range":"Melee","a":"6","skill":"2+","s":"14","ap":"-3","d":"D6+1","abilities":["Sustained Hits 1"]}]},{"id":"malefic-lash","name":"Malefic lash","type":"ranged","profiles":[{"name":"Malefic lash","range":"12\"","a":"6","skill":"2+","s":"8","ap":"-2","d":"2","abilities":["Sustained Hits 1"]}]},{"id":"serpentine-tail","name":"Serpentine tail","type":"melee","profiles":[{"name":"Serpentine tail","range":"Melee","a":"6","skill":"2+","s":"6","ap":"-1","d":"1","abilities":["Extra Attacks"]}]}],"abilities":[{"id":"daemon-primarch-of-slaanesh-emperors-children","name":"Daemon Primarch of Slaanesh","label":"Daemon Primarch of Slaanesh","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"daemonic-poisons-emperors-children","name":"Daemonic Poisons","label":"Daemonic Poisons","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"supreme-commander-emperors-children","name":"Supreme Commander","label":"Supreme Commander","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-6 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"thrill-seekers-emperors-children","name":"Thrill Seekers","label":"Thrill Seekers","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Fulgrim","min":1,"max":1,"leader":false,"supreme":true,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"daemonic-blades":"Daemonic blades","malefic-lash":"Malefic lash","serpentine-tail":"Serpentine tail"},"loadout":{"rows":[{"name":"Fulgrim","label":"Fulgrim","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["daemonic-blades",1],["malefic-lash",1],["serpentine-tail",1]]]}],"alternate":[],"template":[],"bare":0,"caps":[["daemonic-blades",1],["malefic-lash",1],["serpentine-tail",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"heldrake","name":"Heldrake","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Fly","Chaos","Slaanesh","Daemon","Heldrake"],"factionKeywords":["Emperor\u2019s Children"],"owned":["Vehicle","Fly","Chaos","Slaanesh","Daemon","Heldrake","Emperor\u2019s Children"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,175,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["airborne-predator-emperors-children","hover","deadly-demise","damaged","thrill-seekers-emperors-children"],"profiles":[{"name":"Heldrake","stats":{"M":"12\"","T":"10","SV":"3+","W":"14","LD":"7+","OC":"0","INV":"5+"},"notes":""}],"base":"120 x 92mm","weapons":[{"id":"baleflamer","name":"Baleflamer","type":"ranged","profiles":[{"name":"Baleflamer","range":"12\"","a":"D6+3","skill":"N/A","s":"6","ap":"-1","d":"2","abilities":["Ignores Cover","Torrent"]}]},{"id":"hades-autocannon","name":"Hades autocannon","type":"ranged","profiles":[{"name":"Hades autocannon","range":"36\"","a":"6","skill":"3+","s":"8","ap":"-1","d":"2","abilities":[]}]},{"id":"heldrake-claws","name":"Heldrake claws","type":"melee","profiles":[{"name":"Heldrake claws","range":"Melee","a":"5","skill":"3+","s":"7","ap":"-1","d":"2","abilities":["Anti-Fly 2+","Devastating Wounds"]}]}],"abilities":[{"id":"airborne-predator-emperors-children","name":"Airborne Predator","label":"Airborne Predator","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"hover","name":"Hover","label":"Hover","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"thrill-seekers-emperors-children","name":"Thrill Seekers","label":"Thrill Seekers","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Heldrake","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"baleflamer":"Baleflamer","hades-autocannon":"Hades autocannon","heldrake-claws":"Heldrake claws"},"loadout":{"rows":[{"name":"Heldrake","label":"Heldrake","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["baleflamer",1]],[["hades-autocannon",1]]]},{"picks":1,"repeats":false,"choices":[[["heldrake-claws",1]]]}],"alternate":[],"template":[["hades-autocannon",1],["heldrake-claws",1]],"bare":0,"caps":[["baleflamer",1],["hades-autocannon",1],["heldrake-claws",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"infractors","name":"Infractors","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Battleline","Grenades","Chaos","Slaanesh","Infractors"],"factionKeywords":["Emperor\u2019s Children"],"owned":["Infantry","Battleline","Grenades","Chaos","Slaanesh","Infractors","Emperor\u2019s Children"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,95,null,null],[6,10,175,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["excessive-assault-emperors-children","scouts","icon-of-excess-emperors-children","thrill-seekers-emperors-children"],"profiles":[{"name":"Infractor","stats":{"M":"7\"","T":"5","SV":"3+","W":"2","LD":"6+","OC":"2","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"bolt-pistol-infractors","name":"Bolt pistol","type":"ranged","profiles":[{"name":"Bolt pistol","range":"12\"","a":"1","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Pistol"]}]},{"id":"duelling-sabre-infractors","name":"Duelling sabre","type":"melee","profiles":[{"name":"Duelling sabre","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Precision"]}]},{"id":"plasma-pistol-infractors","name":"Plasma pistol","type":"ranged","profiles":[{"name":"Standard","range":"12\"","a":"1","skill":"3+","s":"7","ap":"-2","d":"1","abilities":["Pistol"]},{"name":"Supercharge","range":"12\"","a":"1","skill":"3+","s":"8","ap":"-3","d":"2","abilities":["Hazardous","Pistol"]}]},{"id":"power-sword-infractors","name":"Power sword","type":"melee","profiles":[{"name":"Power sword","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"1","abilities":["Precision"]}]},{"id":"rapture-lash-infractors","name":"Rapture lash","type":"melee","profiles":[{"name":"Rapture lash","range":"Melee","a":"6","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Precision"]}]}],"abilities":[{"id":"excessive-assault-emperors-children","name":"Excessive Assault","label":"Excessive Assault","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 6\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"icon-of-excess-emperors-children","name":"Icon of Excess","label":"Icon of Excess","kind":"unit","wargear":"icon-of-excess","phases":["shooting"],"text":""},{"id":"thrill-seekers-emperors-children","name":"Thrill Seekers","label":"Thrill Seekers","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Obsessionist","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Infractor","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"bolt-pistol-infractors":"Bolt pistol","duelling-sabre-infractors":"Duelling sabre","plasma-pistol-infractors":"Plasma pistol","power-sword-infractors":"Power sword","rapture-lash-infractors":"Rapture lash","icon-of-excess":"Icon of Excess"},"loadout":{"rows":[{"name":"Obsessionist","label":"Obsessionist","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bolt-pistol-infractors",1]],[["plasma-pistol-infractors",1]]]},{"picks":1,"repeats":false,"choices":[[["power-sword-infractors",1]],[["rapture-lash-infractors",1]]]}],"alternate":[],"template":[["bolt-pistol-infractors",1],["power-sword-infractors",1]],"bare":0,"caps":[["bolt-pistol-infractors",1],["plasma-pistol-infractors",1],["power-sword-infractors",1],["rapture-lash-infractors",1]],"individual":false},{"name":"Infractor","label":"Infractor","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["icon-of-excess",1]]]},{"picks":1,"repeats":false,"choices":[[["bolt-pistol-infractors",1],["duelling-sabre-infractors",1]]]}],"alternate":[],"template":[["bolt-pistol-infractors",1],["duelling-sabre-infractors",1]],"bare":0,"caps":[["icon-of-excess",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"lord-exultant","name":"Lord Exultant","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Grenades","Chaos","Slaanesh","Lord Exultant"],"factionKeywords":["Emperor\u2019s Children"],"owned":["Infantry","Character","Grenades","Chaos","Slaanesh","Lord Exultant","Emperor\u2019s Children"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,95,1,2],[1,null,105,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["euphoric-strikes-emperors-children","leader","lord-of-the-host-emperors-children","perfectionists-emperors-children","thrill-seekers-emperors-children"],"profiles":[{"name":"Lord Exultant","stats":{"M":"7\"","T":"5","SV":"3+","W":"5","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"bolt-pistol-lord-exultant","name":"Bolt Pistol","type":"ranged","profiles":[{"name":"Bolt Pistol","range":"12\"","a":"1","skill":"2+","s":"5","ap":"-1","d":"1","abilities":["Pistol"]}]},{"id":"close-combat-weapon","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"6","skill":"2+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"master-crafted-power-sword","name":"Master-crafted power sword","type":"melee","profiles":[{"name":"Master-crafted power sword","range":"Melee","a":"5","skill":"2+","s":"5","ap":"-2","d":"2","abilities":["Precision"]}]},{"id":"phoenix-power-spear","name":"Phoenix power spear","type":"melee","profiles":[{"name":"Phoenix power spear","range":"Melee","a":"5","skill":"2+","s":"7","ap":"-2","d":"2","abilities":["Lance"]}]},{"id":"plasma-pistol","name":"Plasma pistol","type":"ranged","profiles":[{"name":"Standard","range":"12\"","a":"1","skill":"2+","s":"7","ap":"-2","d":"1","abilities":["Pistol"]},{"name":"Supercharge","range":"12\"","a":"1","skill":"2+","s":"8","ap":"-3","d":"2","abilities":["Hazardous","Pistol"]}]},{"id":"power-fist-lord-exultant","name":"Power fist","type":"melee","profiles":[{"name":"Power fist","range":"Melee","a":"5","skill":"2+","s":"8","ap":"-2","d":"2","abilities":[]}]},{"id":"rapture-lash","name":"Rapture lash","type":"melee","profiles":[{"name":"Rapture lash","range":"Melee","a":"4","skill":"2+","s":"4","ap":"-1","d":"1","abilities":["Extra Attacks"]}]},{"id":"screamer-pistol","name":"Screamer pistol","type":"ranged","profiles":[{"name":"Screamer pistol","range":"12\"","a":"3","skill":"2+","s":"5","ap":"-1","d":"2","abilities":["Ignores Cover","Pistol"]}]}],"abilities":[{"id":"euphoric-strikes-emperors-children","name":"Euphoric Strikes","label":"Euphoric Strikes","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"lord-of-the-host-emperors-children","name":"Lord of the Host","label":"Lord of the Host","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"perfectionists-emperors-children","name":"Perfectionists","label":"Perfectionists","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"thrill-seekers-emperors-children","name":"Thrill Seekers","label":"Thrill Seekers","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Lord Exultant","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"bolt-pistol-lord-exultant":"Bolt Pistol","close-combat-weapon":"Close combat weapon","master-crafted-power-sword":"Master-crafted power sword","phoenix-power-spear":"Phoenix power spear","plasma-pistol":"Plasma pistol","power-fist-lord-exultant":"Power fist","rapture-lash":"Rapture lash","screamer-pistol":"Screamer pistol"},"loadout":{"rows":[{"name":"Lord Exultant","label":"Lord Exultant","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bolt-pistol-lord-exultant",1],["close-combat-weapon",1]]]},{"picks":1,"repeats":false,"choices":[[["master-crafted-power-sword",1]],[["phoenix-power-spear",1]],[["screamer-pistol",1]]]},{"picks":1,"repeats":false,"choices":[[["plasma-pistol",1]],[["power-fist-lord-exultant",1]],[["rapture-lash",1]]]}],"alternate":[],"template":[["bolt-pistol-lord-exultant",1],["close-combat-weapon",1],["phoenix-power-spear",1],["plasma-pistol",1]],"bare":0,"caps":[["bolt-pistol-lord-exultant",1],["close-combat-weapon",1],["master-crafted-power-sword",1],["phoenix-power-spear",1],["plasma-pistol",1],["power-fist-lord-exultant",1],["rapture-lash",1],["screamer-pistol",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["infractors","tormentors"],"groups":[]}},{"id":"lord-kakophonist","name":"Lord Kakophonist","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Grenades","Chaos","Slaanesh","Lord Kakophonist"],"factionKeywords":["Emperor\u2019s Children"],"owned":["Infantry","Character","Grenades","Chaos","Slaanesh","Lord Kakophonist","Emperor\u2019s Children"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,70,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["doom-siren-emperors-children","leader","obsessive-annunciation-emperors-children","thrill-seekers-emperors-children"],"profiles":[{"name":"Lord Kakophonist","stats":{"M":"6\"","T":"6","SV":"2+","W":"6","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"close-combat-weapon","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"6","skill":"2+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"power-sword","name":"Power sword","type":"melee","profiles":[{"name":"Power sword","range":"Melee","a":"6","skill":"2+","s":"5","ap":"-2","d":"1","abilities":[]}]},{"id":"screamer-pistol","name":"Screamer pistol","type":"ranged","profiles":[{"name":"Screamer pistol","range":"12\"","a":"3","skill":"2+","s":"5","ap":"-1","d":"2","abilities":["Ignores Cover","Pistol"]}]}],"abilities":[{"id":"doom-siren-emperors-children","name":"Doom Siren","label":"Doom Siren","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"obsessive-annunciation-emperors-children","name":"Obsessive Annunciation","label":"Obsessive Annunciation","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"thrill-seekers-emperors-children","name":"Thrill Seekers","label":"Thrill Seekers","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Lord Kakophonist","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon":"Close combat weapon","power-sword":"Power sword","screamer-pistol":"Screamer pistol"},"loadout":{"rows":[{"name":"Lord Kakophonist","label":"Lord Kakophonist","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1],["screamer-pistol",2]],[["power-sword",1],["screamer-pistol",1]]]}],"alternate":[],"template":[["power-sword",1],["screamer-pistol",1]],"bare":0,"caps":[["close-combat-weapon",1],["power-sword",1],["screamer-pistol",2]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["chaos-terminators","noise-marines"],"groups":[]}},{"id":"lucius-the-eternal","name":"Lucius the Eternal","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Chaos","Slaanesh","Lucius the Eternal"],"factionKeywords":["Emperor\u2019s Children"],"owned":["Infantry","Character","Epic Hero","Chaos","Slaanesh","Lucius the Eternal","Emperor\u2019s Children"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,130,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["a-challenge-worthy-of-skill-emperors-children","duellists-hubris-emperors-children","leader","lone-operative","feel-no-pain","thrill-seekers-emperors-children"],"profiles":[{"name":"Lucius the Eternal","stats":{"M":"8\"","T":"6","SV":"2+","W":"6","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"50mm","weapons":[{"id":"blade-of-the-laer","name":"Blade of the Laer","type":"melee","profiles":[{"name":"Blade of the Laer","range":"Melee","a":"6","skill":"2+","s":"8","ap":"-3","d":"3","abilities":["Precision"]}]},{"id":"lash-of-torment","name":"Lash of Torment","type":"melee","profiles":[{"name":"Lash of Torment","range":"Melee","a":"10","skill":"2+","s":"4","ap":"-1","d":"1","abilities":["Sustained Hits 1"]}]}],"abilities":[{"id":"a-challenge-worthy-of-skill-emperors-children","name":"A Challenge Worthy of Skill","label":"A Challenge Worthy of Skill","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"duellists-hubris-emperors-children","name":"Duellist\u2019s Hubris","label":"Duellist\u2019s Hubris","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"lone-operative","name":"Lone Operative","label":"Lone Operative","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 5+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"thrill-seekers-emperors-children","name":"Thrill Seekers","label":"Thrill Seekers","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Lucius the Eternal","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"blade-of-the-laer":"Blade of the Laer","lash-of-torment":"Lash of Torment"},"loadout":{"rows":[{"name":"Lucius the Eternal","label":"Lucius the Eternal","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["blade-of-the-laer",1],["lash-of-torment",1]]]}],"alternate":[],"template":[["blade-of-the-laer",1],["lash-of-torment",1]],"bare":0,"caps":[["blade-of-the-laer",1],["lash-of-torment",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["flawless-blades"],"groups":[]}},{"id":"maulerfiend","name":"Maulerfiend","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Chaos","Slaanesh","Daemon","Maulerfiend"],"factionKeywords":["Emperor\u2019s Children"],"owned":["Vehicle","Walker","Chaos","Slaanesh","Daemon","Maulerfiend","Emperor\u2019s Children"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,120,1,2],[1,null,130,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["glutton-for-punishment-emperors-children","deadly-demise","damaged","thrill-seekers-emperors-children"],"profiles":[{"name":"Maulerfiend","stats":{"M":"10\"","T":"10","SV":"3+","W":"12","LD":"6+","OC":"3","INV":"5+"},"notes":""}],"base":"120 x 92mm","weapons":[{"id":"lasher-tendrils","name":"Lasher tendrils","type":"melee","profiles":[{"name":"Lasher tendrils","range":"Melee","a":"6","skill":"3+","s":"7","ap":"-1","d":"1","abilities":["Extra Attacks"]}]},{"id":"magma-cutters","name":"Magma cutters","type":"ranged","profiles":[{"name":"Magma cutters","range":"6\"","a":"2","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2"]}]},{"id":"maulerfiend-fists","name":"Maulerfiend fists","type":"melee","profiles":[{"name":"Maulerfiend fists","range":"Melee","a":"6","skill":"3+","s":"14","ap":"-2","d":"D6+1","abilities":[]}]}],"abilities":[{"id":"glutton-for-punishment-emperors-children","name":"Glutton for Punishment","label":"Glutton for Punishment","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"thrill-seekers-emperors-children","name":"Thrill Seekers","label":"Thrill Seekers","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Maulerfiend","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"lasher-tendrils":"Lasher tendrils","magma-cutters":"Magma cutters","maulerfiend-fists":"Maulerfiend fists"},"loadout":{"rows":[{"name":"Maulerfiend","label":"Maulerfiend","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["lasher-tendrils",1]],[["magma-cutters",2]]]},{"picks":1,"repeats":false,"choices":[[["maulerfiend-fists",1]]]}],"alternate":[],"template":[["lasher-tendrils",1],["maulerfiend-fists",1]],"bare":0,"caps":[["lasher-tendrils",1],["maulerfiend-fists",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"noise-marines","name":"Noise Marines","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Chaos","Slaanesh","Noise Marines"],"factionKeywords":["Emperor\u2019s Children"],"owned":["Infantry","Chaos","Slaanesh","Noise Marines","Emperor\u2019s Children"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[6,null,160,1,2],[6,null,175,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["terrifying-crescendo-emperors-children","thrill-seekers-emperors-children"],"profiles":[{"name":"Noise Marine","stats":{"M":"6\"","T":"5","SV":"3+","W":"3","LD":"6+","OC":"1","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"blastmaster","name":"Blastmaster","type":"ranged","profiles":[{"name":"Single frequency","range":"18\"","a":"3","skill":"3+","s":"10","ap":"-2","d":"3","abilities":["Ignores Cover"]},{"name":"Varied frequency","range":"18\"","a":"6","skill":"3+","s":"6","ap":"-2","d":"1","abilities":["Ignores Cover"]}]},{"id":"close-combat-weapon-noise-marines","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close Combat Weapon","range":"Melee","a":"3","skill":"3+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"power-sword-noise-marines","name":"Power sword","type":"melee","profiles":[{"name":"Power sword","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"1","abilities":[]}]},{"id":"screamer-pistol-noise-marines","name":"Screamer pistol","type":"ranged","profiles":[{"name":"Screamer pistol","range":"12\"","a":"3","skill":"3+","s":"5","ap":"-1","d":"2","abilities":["Ignores Cover","Pistol"]}]},{"id":"sonic-blaster","name":"Sonic blaster","type":"ranged","profiles":[{"name":"Sonic blaster","range":"18\"","a":"3","skill":"3+","s":"5","ap":"-1","d":"2","abilities":["Ignores Cover"]}]}],"abilities":[{"id":"terrifying-crescendo-emperors-children","name":"Terrifying Crescendo","label":"Terrifying Crescendo","kind":"unit","wargear":null,"phases":["command","shooting"],"text":""},{"id":"thrill-seekers-emperors-children","name":"Thrill Seekers","label":"Thrill Seekers","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Disharmonist","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Noise Marine","min":5,"max":5,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"blastmaster":"Blastmaster","close-combat-weapon-noise-marines":"Close combat weapon","power-sword-noise-marines":"Power sword","screamer-pistol-noise-marines":"Screamer pistol","sonic-blaster":"Sonic blaster"},"loadout":{"rows":[{"name":"Disharmonist","label":"Disharmonist","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-noise-marines",1]]]},{"picks":1,"repeats":false,"choices":[[["power-sword-noise-marines",1],["screamer-pistol-noise-marines",1]],[["sonic-blaster",1]]]}],"alternate":[],"template":[["close-combat-weapon-noise-marines",1],["sonic-blaster",1]],"bare":0,"caps":[["close-combat-weapon-noise-marines",1],["power-sword-noise-marines",1],["screamer-pistol-noise-marines",1],["sonic-blaster",1]],"individual":false},{"name":"Noise Marine","label":"Noise Marine","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["blastmaster",1]],[["sonic-blaster",1]]]},{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-noise-marines",1]]]}],"alternate":[],"template":[["close-combat-weapon-noise-marines",1],["sonic-blaster",1]],"bare":1,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Noise Marine","points":[[0,2,null]],"choices":[[["blastmaster",1]]]}],"uniform":[]},"sizes":[{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}],[{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]},{"mode":"bare","picks":[]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"sorcerer","name":"Sorcerer","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Psyker","Grenades","Chaos","Slaanesh","Sorcerer"],"factionKeywords":["Emperor\u2019s Children"],"owned":["Infantry","Character","Psyker","Grenades","Chaos","Slaanesh","Sorcerer","Emperor\u2019s Children"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,55,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["leader","warped-interference-emperors-children","wracking-agonies-emperors-children","thrill-seekers-emperors-children"],"profiles":[{"name":"Sorcerer","stats":{"M":"7\"","T":"5","SV":"3+","W":"4","LD":"6+","OC":"1","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"agonising-energies","name":"Agonising Energies","type":"ranged","profiles":[{"name":"Witchfire","range":"18\"","a":"D6","skill":"3+","s":"5","ap":"-1","d":"D3","abilities":["Psychic"]},{"name":"Focused witchfire","range":"18\"","a":"D6","skill":"3+","s":"6","ap":"-2","d":"D3","abilities":["Devastating Wounds","Hazardous","Psychic"]}]},{"id":"bolt-pistol-sorcerer","name":"Bolt pistol","type":"ranged","profiles":[{"name":"Bolt pistol","range":"12\"","a":"1","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Pistol"]}]},{"id":"force-weapon","name":"Force weapon","type":"melee","profiles":[{"name":"Force weapon","range":"Melee","a":"4","skill":"3+","s":"6","ap":"-2","d":"D3","abilities":["Psychic"]}]}],"abilities":[{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"warped-interference-emperors-children","name":"Warped Interference (Psychic)","label":"Warped Interference (Psychic)","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"wracking-agonies-emperors-children","name":"Wracking Agonies (Psychic)","label":"Wracking Agonies (Psychic)","kind":"unit","wargear":null,"phases":["movement","shooting"],"text":""},{"id":"thrill-seekers-emperors-children","name":"Thrill Seekers","label":"Thrill Seekers","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Sorcerer","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"agonising-energies":"Agonising Energies","bolt-pistol-sorcerer":"Bolt pistol","force-weapon":"Force weapon"},"loadout":{"rows":[{"name":"Sorcerer","label":"Sorcerer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["agonising-energies",1],["bolt-pistol-sorcerer",1],["force-weapon",1]]]}],"alternate":[],"template":[["agonising-energies",1],["bolt-pistol-sorcerer",1],["force-weapon",1]],"bare":0,"caps":[["agonising-energies",1],["bolt-pistol-sorcerer",1],["force-weapon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["infractors","noise-marines","tormentors"],"groups":[{"role":"leader","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":null,"excludedDetachment":"pactbound-zealots","sharedKeyword":null},{"role":"leader","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Chaos Undivided"},{"role":"leader","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Nurgle"},{"role":"leader","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Khorne"},{"role":"leader","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Tzeentch"},{"role":"leader","ids":["chosen","legionaries","nemesis-claw","red-corsairs-raiders"],"requiredUnits":null,"excludedUnits":null,"requiredDetachment":"pactbound-zealots","excludedDetachment":null,"sharedKeyword":"Slaanesh"}]}},{"id":"tormentors","name":"Tormentors","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Battleline","Grenades","Chaos","Slaanesh","Tormentors"],"factionKeywords":["Emperor\u2019s Children"],"owned":["Infantry","Battleline","Grenades","Chaos","Slaanesh","Tormentors","Emperor\u2019s Children"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,85,null,null],[6,10,170,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["icon-of-excess-emperors-children","infiltrators","objective-defiled-emperors-children","thrill-seekers-emperors-children"],"profiles":[{"name":"Tormentor","stats":{"M":"7\"","T":"5","SV":"3+","W":"2","LD":"6+","OC":"2","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"bolt-pistol-tormentors","name":"Bolt pistol","type":"ranged","profiles":[{"name":"Bolt pistol","range":"12\"","a":"1","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Pistol","Precision"]}]},{"id":"boltgun","name":"Boltgun","type":"ranged","profiles":[{"name":"Boltgun","range":"24\"","a":"2","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Precision"]}]},{"id":"close-combat-weapon-tormentors","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close Combat Weapon","range":"Melee","a":"3","skill":"3+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"meltagun","name":"Meltagun","type":"ranged","profiles":[{"name":"Meltagun","range":"12\"","a":"1","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2","Precision"]}]},{"id":"plasma-gun","name":"Plasma gun","type":"ranged","profiles":[{"name":"Standard","range":"24\"","a":"1","skill":"3+","s":"7","ap":"-2","d":"1","abilities":["Precision","Rapid Fire 1"]},{"name":"Supercharge","range":"24\"","a":"1","skill":"3+","s":"8","ap":"-3","d":"2","abilities":["Hazardous","Precision","Rapid Fire 1"]}]},{"id":"plasma-pistol-tormentors","name":"Plasma pistol","type":"ranged","profiles":[{"name":"Standard","range":"12\"","a":"1","skill":"3+","s":"7","ap":"-2","d":"1","abilities":["Pistol","Precision"]},{"name":"Supercharge","range":"12\"","a":"1","skill":"3+","s":"8","ap":"-3","d":"2","abilities":["Hazardous","Pistol","Precision"]}]},{"id":"power-sword-tormentors","name":"Power sword","type":"melee","profiles":[{"name":"Power sword","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"1","abilities":[]}]},{"id":"rapture-lash-tormentors","name":"Rapture lash","type":"melee","profiles":[{"name":"Rapture lash","range":"Melee","a":"6","skill":"3+","s":"4","ap":"-1","d":"1","abilities":[]}]}],"abilities":[{"id":"icon-of-excess-emperors-children","name":"Icon of Excess","label":"Icon of Excess","kind":"unit","wargear":"icon-of-excess","phases":["shooting"],"text":""},{"id":"infiltrators","name":"Infiltrators","label":"Infiltrators","kind":"core","wargear":null,"phases":[],"text":""},{"id":"objective-defiled-emperors-children","name":"Objective Defiled","label":"Objective Defiled","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"thrill-seekers-emperors-children","name":"Thrill Seekers","label":"Thrill Seekers","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Obsessionist","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Tormentor","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"bolt-pistol-tormentors":"Bolt pistol","boltgun":"Boltgun","close-combat-weapon-tormentors":"Close combat weapon","meltagun":"Meltagun","plasma-gun":"Plasma gun","plasma-pistol-tormentors":"Plasma pistol","power-sword-tormentors":"Power sword","rapture-lash-tormentors":"Rapture lash","icon-of-excess":"Icon of Excess"},"loadout":{"rows":[{"name":"Obsessionist","label":"Obsessionist","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bolt-pistol-tormentors",1]],[["plasma-pistol-tormentors",1]]]},{"picks":1,"repeats":false,"choices":[[["power-sword-tormentors",1]],[["rapture-lash-tormentors",1]]]}],"alternate":[],"template":[["bolt-pistol-tormentors",1],["power-sword-tormentors",1]],"bare":0,"caps":[["bolt-pistol-tormentors",1],["plasma-pistol-tormentors",1],["power-sword-tormentors",1],["rapture-lash-tormentors",1]],"individual":false},{"name":"Tormentor","label":"Tormentor","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["icon-of-excess",1]]]},{"picks":1,"repeats":false,"choices":[[["boltgun",1]],[["meltagun",1]],[["plasma-gun",1]]]},{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-tormentors",1]]]}],"alternate":[],"template":[["boltgun",1],["close-combat-weapon-tormentors",1]],"bare":0,"caps":[["icon-of-excess",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Tormentor","points":[[0,1,null]],"choices":[[["icon-of-excess",1]]]},{"row":"Tormentor","points":[[5,1,null],[10,2,null]],"choices":[[["meltagun",1]]]},{"row":"Tormentor","points":[[5,1,null],[10,2,null]],"choices":[[["plasma-gun",1]]]}],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null}],"detachments":[{"id":"carnival-of-excess","name":"Carnival of Excess","dp":3,"forceDispositions":["Priority Assets","Disruption"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"daemonic-empowerment-emperors-children","name":"Daemonic Empowerment","text":"","phases":["shooting","fight"]}],"enhancements":[{"id":"empyric-suffusion-carnival-of-excess-emperors-children","name":"Empyric Suffusion","cost":15,"detachmentId":"carnival-of-excess","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Emperor\u2019s Children"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"dark-blessings-carnival-of-excess-emperors-children","name":"Dark Blessings","cost":10,"detachmentId":"carnival-of-excess","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Emperor\u2019s Children","Infantry"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"possessed-blade-carnival-of-excess-emperors-children","name":"Possessed Blade","cost":35,"detachmentId":"carnival-of-excess","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Emperor\u2019s Children"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"warp-walker-carnival-of-excess-emperors-children","name":"Warp Walker","cost":35,"detachmentId":"carnival-of-excess","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Emperor\u2019s Children"],["Keeper of Secrets"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"sustained-by-agony-carnival-of-excess-emperors-children","name":"SUSTAINED BY AGONY","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Emperor\u2019s Children"],"text":""},{"id":"ecstatic-slaughter-carnival-of-excess-emperors-children","name":"ECSTATIC SLAUGHTER","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"violent-crescendo-carnival-of-excess-emperors-children","name":"VIOLENT CRESCENDO","cp":2,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Slaanesh"],"text":""},{"id":"sycophantic-surge-carnival-of-excess-emperors-children","name":"SYCOPHANTIC SURGE","cp":1,"type":"battle-tactic","phases":["charge"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"uncanny-reactions-carnival-of-excess-emperors-children","name":"UNCANNY REACTIONS","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Slaanesh"],"text":""},{"id":"dark-apparitions-carnival-of-excess-emperors-children","name":"DARK APPARITIONS","cp":2,"type":"strategic-ploy","phases":["fight"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Daemonettes"],"text":""}]},{"id":"coterie-of-the-conceited","name":"Coterie of the Conceited","dp":3,"forceDispositions":["Priority Assets","Purge the Foe"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"pledges-to-the-dark-prince-emperors-children","name":"Pledges to the Dark Prince","text":"","phases":["command"]}],"enhancements":[{"id":"pledge-of-eternal-servitude-coterie-of-the-conceited-emperors-children","name":"Pledge of Eternal Servitude","cost":25,"detachmentId":"coterie-of-the-conceited","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Emperor\u2019s Children"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"pledge-of-dark-glory-coterie-of-the-conceited-emperors-children","name":"Pledge of Dark Glory","cost":25,"detachmentId":"coterie-of-the-conceited","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Emperor\u2019s Children"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"pledge-of-mortal-pain-coterie-of-the-conceited-emperors-children","name":"Pledge of Mortal Pain","cost":15,"detachmentId":"coterie-of-the-conceited","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Emperor\u2019s Children"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"pledge-of-unholy-fortune-coterie-of-the-conceited-emperors-children","name":"Pledge of Unholy Fortune","cost":30,"detachmentId":"coterie-of-the-conceited","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Emperor\u2019s Children"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"protection-of-the-dark-prince-coterie-of-the-conceited-emperors-children","name":"PROTECTION OF THE DARK PRINCE","cp":1,"type":"strategic-ploy","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Emperor\u2019s Children"],"text":""},{"id":"unshakeable-opponents-coterie-of-the-conceited-emperors-children","name":"UNSHAKEABLE OPPONENTS","cp":1,"type":"epic-deed","phases":["command"],"turn":"either","timing":"once-per-phase","targetKeywords":["Emperor\u2019s Children"],"text":""},{"id":"embrace-the-pain-coterie-of-the-conceited-emperors-children","name":"EMBRACE THE PAIN","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Emperor\u2019s Children","Infantry"],"text":""},{"id":"martial-perfection-coterie-of-the-conceited-emperors-children","name":"MARTIAL PERFECTION","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Emperor\u2019s Children"],"text":""},{"id":"unbound-arrogance-coterie-of-the-conceited-emperors-children","name":"UNBOUND ARROGANCE","cp":1,"type":"epic-deed","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"armour-of-abhorrence-coterie-of-the-conceited-emperors-children","name":"ARMOUR OF ABHORRENCE","cp":1,"type":"wargear","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Emperor\u2019s Children"],"text":""}]},{"id":"court-of-the-phoenician","name":"Court of the Phoenician","dp":2,"forceDispositions":["Purge the Foe"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"sensational-performance-emperors-children","name":"Sensational Performance","text":"","phases":["charge","fight"]},{"id":"master-of-the-pageant-emperors-children","name":"Master of the Pageant","text":"","phases":["command"]}],"enhancements":[{"id":"tears-of-the-phoenix-court-of-the-phoenician-emperors-children","name":"Tears of the Phoenix","cost":25,"detachmentId":"court-of-the-phoenician","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Emperor\u2019s Children"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"exalted-patron-court-of-the-phoenician-emperors-children","name":"Exalted Patron","cost":15,"detachmentId":"court-of-the-phoenician","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Lord Exultant"]],"datasheetGroups":[],"excluded":[],"bodyguards":["flawless-blades"],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"soulstain-made-manifest-court-of-the-phoenician-emperors-children","name":"Soulstain Made Manifest","cost":15,"detachmentId":"court-of-the-phoenician","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Emperor\u2019s Children"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"spiritsliver-court-of-the-phoenician-emperors-children","name":"Spiritsliver","cost":20,"detachmentId":"court-of-the-phoenician","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Daemon Prince","Emperor\u2019s Children"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"contemptuous-disregard-court-of-the-phoenician-emperors-children","name":"CONTEMPTUOUS DISREGARD","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Emperor\u2019s Children"],"text":""},{"id":"prideful-superiority-court-of-the-phoenician-emperors-children","name":"PRIDEFUL SUPERIORITY","cp":2,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Emperor\u2019s Children"],"text":""},{"id":"sinuous-breach-court-of-the-phoenician-emperors-children","name":"SINUOUS BREACH","cp":1,"type":"strategic-ploy","phases":["charge","movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Daemon","Emperor\u2019s Children"],"text":""},{"id":"close-quarters-excruciation-court-of-the-phoenician-emperors-children","name":"CLOSE-QUARTERS EXCRUCIATION","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Emperor\u2019s Children"],"text":""},{"id":"euphoric-inspiration-court-of-the-phoenician-emperors-children","name":"EUPHORIC INSPIRATION","cp":1,"type":"battle-tactic","phases":["charge"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Daemon","Emperor\u2019s Children"],"text":""},{"id":"catalytic-stimulus-court-of-the-phoenician-emperors-children","name":"CATALYTIC STIMULUS","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Emperor\u2019s Children"],"text":""}]},{"id":"elegant-brutes","name":"Elegant Brutes","dp":1,"forceDispositions":["Take and Hold"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"eager-to-kill-emperors-children","name":"Eager to Kill","text":"","phases":["charge"]}],"enhancements":[{"id":"cacophonic-accompaniment-elegant-brutes-emperors-children","name":"Cacophonic Accompaniment","cost":20,"detachmentId":"elegant-brutes","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["lord-kakophonist",["Emperor\u2019s Children"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"frenzied-ferocity-upgrade-elegant-brutes-emperors-children","name":"Frenzied Ferocity (Upgrade)","cost":15,"detachmentId":"elegant-brutes","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Emperor\u2019s Children","Terminator Squad"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"delight-in-agony-elegant-brutes-emperors-children","name":"DELIGHT IN AGONY","cp":1,"type":null,"phases":["shooting","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Emperor\u2019s Children","Terminator"],"text":""},{"id":"warp-plunge-elegant-brutes-emperors-children","name":"WARP PLUNGE","cp":1,"type":null,"phases":["fight"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Emperor\u2019s Children","Terminator"],"text":""},{"id":"psychedelic-soulflame-elegant-brutes-emperors-children","name":"PSYCHEDELIC SOULFLAME","cp":1,"type":null,"phases":["shooting","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Emperor\u2019s Children","Terminator"],"text":""}]},{"id":"frenzied-host","name":"Frenzied Host","dp":1,"forceDispositions":["Reconnaissance"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"frantic-focus-emperors-children","name":"Frantic Focus","text":"","phases":["movement","shooting","fight"]}],"enhancements":[{"id":"euphoric-crown-frenzied-host-emperors-children","name":"Euphoric Crown","cost":20,"detachmentId":"frenzied-host","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["lord-exultant",["Emperor\u2019s Children"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"howling-plate-frenzied-host-emperors-children","name":"Howling Plate","cost":20,"detachmentId":"frenzied-host","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["lord-exultant",["Emperor\u2019s Children"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"agonised-cacophony-frenzied-host-emperors-children","name":"AGONISED CACOPHONY","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Battleline","Emperor\u2019s Children"],"text":""},{"id":"absolute-sensory-overload-frenzied-host-emperors-children","name":"ABSOLUTE SENSORY OVERLOAD","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Battleline","Emperor\u2019s Children"],"text":""},{"id":"possessive-mania-frenzied-host-emperors-children","name":"POSSESSIVE MANIA","cp":1,"type":null,"phases":["shooting","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Battleline","Emperor\u2019s Children"],"text":""}]},{"id":"mercurial-host","name":"Mercurial Host","dp":2,"forceDispositions":["Reconnaissance"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"quicksilver-grace-emperors-children","name":"Quicksilver Grace","text":"","phases":["movement"]}],"enhancements":[{"id":"steeped-in-suffering-mercurial-host-emperors-children","name":"Steeped in Suffering","cost":20,"detachmentId":"mercurial-host","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Emperor\u2019s Children"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"intoxicating-musk-mercurial-host-emperors-children","name":"Intoxicating Musk","cost":20,"detachmentId":"mercurial-host","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Emperor\u2019s Children"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"tactical-perfection-mercurial-host-emperors-children","name":"Tactical Perfection","cost":15,"detachmentId":"mercurial-host","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Emperor\u2019s Children"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"loathsome-dexterity-mercurial-host-emperors-children","name":"Loathsome Dexterity","cost":10,"detachmentId":"mercurial-host","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Emperor\u2019s Children"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"violent-excess-mercurial-host-emperors-children","name":"VIOLENT EXCESS","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Emperor\u2019s Children"],"text":""},{"id":"combat-stimms-mercurial-host-emperors-children","name":"COMBAT STIMMS","cp":2,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Emperor\u2019s Children","Infantry"],"text":""},{"id":"honour-the-prince-mercurial-host-emperors-children","name":"HONOUR THE PRINCE","cp":1,"type":"battle-tactic","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Emperor\u2019s Children","Infantry"],"text":""},{"id":"dark-vigour-mercurial-host-emperors-children","name":"DARK VIGOUR","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Emperor\u2019s Children"],"text":""},{"id":"capricious-reactions-mercurial-host-emperors-children","name":"CAPRICIOUS REACTIONS","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Emperor\u2019s Children"],"text":""},{"id":"cruel-raiders-mercurial-host-emperors-children","name":"CRUEL RAIDERS","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Emperor\u2019s Children"],"text":""}]},{"id":"peerless-bladesmen","name":"Peerless Bladesmen","dp":2,"forceDispositions":["Priority Assets"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"exquisite-swordsmanship-emperors-children","name":"Exquisite Swordsmanship","text":"","phases":["shooting","charge","fight"]}],"enhancements":[{"id":"faultless-opportunist-peerless-bladesmen-emperors-children","name":"Faultless Opportunist","cost":15,"detachmentId":"peerless-bladesmen","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Emperor\u2019s Children"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"blinding-speed-peerless-bladesmen-emperors-children","name":"Blinding Speed","cost":25,"detachmentId":"peerless-bladesmen","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Emperor\u2019s Children"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"distortion-peerless-bladesmen-emperors-children","name":"Distortion","cost":25,"detachmentId":"peerless-bladesmen","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Emperor\u2019s Children"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"rise-to-the-challenge-peerless-bladesmen-emperors-children","name":"Rise to the Challenge","cost":30,"detachmentId":"peerless-bladesmen","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Emperor\u2019s Children","Infantry"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"deft-parry-peerless-bladesmen-emperors-children","name":"DEFT PARRY","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Emperor\u2019s Children"],"text":""},{"id":"death-ecstasy-peerless-bladesmen-emperors-children","name":"DEATH ECSTASY","cp":2,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Emperor\u2019s Children"],"text":""},{"id":"incessant-violence-peerless-bladesmen-emperors-children","name":"INCESSANT VIOLENCE","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"cruel-bladesman-peerless-bladesmen-emperors-children","name":"CRUEL BLADESMAN","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Emperor\u2019s Children"],"text":""},{"id":"terrifying-spectacle-peerless-bladesmen-emperors-children","name":"TERRIFYING SPECTACLE","cp":1,"type":"strategic-ploy","phases":["command"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"cut-down-the-weak-peerless-bladesmen-emperors-children","name":"CUT DOWN THE WEAK","cp":2,"type":"strategic-ploy","phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"rapid-evisceration","name":"Rapid Evisceration","dp":2,"forceDispositions":["Disruption"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"mechanised-murder-emperors-children","name":"Mechanised Murder","text":"","phases":["movement","shooting","fight"]}],"enhancements":[{"id":"sublime-prescience-rapid-evisceration-emperors-children","name":"Sublime Prescience","cost":25,"detachmentId":"rapid-evisceration","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Emperor\u2019s Children","Infantry"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"spearhead-striker-rapid-evisceration-emperors-children","name":"Spearhead Striker","cost":20,"detachmentId":"rapid-evisceration","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Emperor\u2019s Children","Infantry"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"accomplished-tactician-rapid-evisceration-emperors-children","name":"Accomplished Tactician","cost":35,"detachmentId":"rapid-evisceration","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Emperor\u2019s Children","Infantry"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"heretek-adept-rapid-evisceration-emperors-children","name":"Heretek Adept","cost":35,"detachmentId":"rapid-evisceration","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Emperor\u2019s Children","Infantry"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"on-to-the-next-rapid-evisceration-emperors-children","name":"ON TO THE NEXT","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"advance-and-claim-rapid-evisceration-emperors-children","name":"ADVANCE AND CLAIM","cp":1,"type":"strategic-ploy","phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Emperor\u2019s Children","Transport"],"text":""},{"id":"dynamic-breakthrough-rapid-evisceration-emperors-children","name":"DYNAMIC BREAKTHROUGH","cp":1,"type":"epic-deed","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Emperor\u2019s Children","Vehicle"],"text":""},{"id":"ceaseless-onslaught-rapid-evisceration-emperors-children","name":"CEASELESS ONSLAUGHT","cp":1,"type":"strategic-ploy","phases":["charge"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"reactive-disembarkation-rapid-evisceration-emperors-children","name":"REACTIVE DISEMBARKATION","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"outflanking-strike-rapid-evisceration-emperors-children","name":"OUTFLANKING STRIKE","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"slaaneshs-chosen","name":"Slaanesh\u2019s Chosen","dp":1,"forceDispositions":["Purge the Foe"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"internal-rivalries-emperors-children","name":"Internal Rivalries","text":"","phases":["movement","shooting","charge","fight"]}],"enhancements":[{"id":"eager-to-prove-slaaneshs-chosen-emperors-children","name":"Eager to Prove","cost":15,"detachmentId":"slaaneshs-chosen","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Emperor\u2019s Children"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"repulsed-by-weakness-slaaneshs-chosen-emperors-children","name":"Repulsed by Weakness","cost":25,"detachmentId":"slaaneshs-chosen","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Emperor\u2019s Children"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"proud-and-vainglorious-slaaneshs-chosen-emperors-children","name":"Proud and Vainglorious","cost":20,"detachmentId":"slaaneshs-chosen","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Emperor\u2019s Children"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"slayer-of-champions-slaaneshs-chosen-emperors-children","name":"Slayer of Champions","cost":15,"detachmentId":"slaaneshs-chosen","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Emperor\u2019s Children"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"devoted-duellists-slaaneshs-chosen-emperors-children","name":"DEVOTED DUELLISTS","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Character","Emperor\u2019s Children"],"text":""},{"id":"beautiful-death-slaaneshs-chosen-emperors-children","name":"BEAUTIFUL DEATH","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Character","Emperor\u2019s Children"],"text":""},{"id":"heightened-jealousy-slaaneshs-chosen-emperors-children","name":"HEIGHTENED JEALOUSY","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"diabolic-majesty-slaaneshs-chosen-emperors-children","name":"DIABOLIC MAJESTY","cp":1,"type":"epic-deed","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Emperor\u2019s Children"],"text":""},{"id":"refusal-to-be-outdone-slaaneshs-chosen-emperors-children","name":"REFUSAL TO BE OUTDONE","cp":1,"type":"battle-tactic","phases":["charge"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"vengeful-surge-slaaneshs-chosen-emperors-children","name":"VENGEFUL SURGE","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"spectacle-of-slaughter","name":"Spectacle of Slaughter","dp":1,"forceDispositions":["Disruption"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"entitled-to-victory-emperors-children","name":"Entitled to Victory","text":"","phases":["fight"]}],"enhancements":[{"id":"eager-patrons-upgrade-spectacle-of-slaughter-emperors-children","name":"Eager Patrons (Upgrade)","cost":20,"detachmentId":"spectacle-of-slaughter","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["flawless-blades",["Emperor\u2019s Children"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"beguiling-grotesquerie-upgrade-spectacle-of-slaughter-emperors-children","name":"Beguiling Grotesquerie (Upgrade)","cost":15,"detachmentId":"spectacle-of-slaughter","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["flawless-blades",["Emperor\u2019s Children"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"honour-is-for-fools-spectacle-of-slaughter-emperors-children","name":"HONOUR IS FOR FOOLS","cp":1,"type":null,"phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Flawless Blades"],"text":""},{"id":"intoxicated-by-triumph-spectacle-of-slaughter-emperors-children","name":"INTOXICATED BY TRIUMPH","cp":1,"type":null,"phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Flawless Blades"],"text":""},{"id":"single-minded-strike-spectacle-of-slaughter-emperors-children","name":"SINGLE-MINDED STRIKE","cp":1,"type":null,"phases":["charge"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Flawless Blades"],"text":""}]}]});
+// Generated by tools/build-data.mjs from @alpaca-software/40kdc-data@1.5.5. Do not edit by hand.
+// Compact tuples:
+//   points:           [models, modelsMax|null, cost, firstCopy|null, lastCopy|null]
+//   detachmentPoints: [detachmentId, models, modelsMax|null, cost, firstCopy|null, lastCopy|null]
+//   wargearCosts:     [itemId, cost per copy]
+//   loadout items:    [itemId, count]; limit points: [fromModels, maxChoices, maxPerChoice|null]; caps: [itemId, max]
+//   sizes[].splits[]: rows = models per loadout row; loadout.rows[r][m] = { mode, picks: [slot][pick] = choice index }
+
+FACTION_LIBRARY.register({
+  id: "emperors-children",
+  name: "Emperor\u2019s Children",
+  parentId: null,
+  keywords: ["Chaos", "Slaanesh", "Emperor\u2019s Children"],
+  alliance: "Chaos",
+  armyRules: [
+    {
+      id: "thrill-seekers-emperors-children",
+      name: "Thrill Seekers",
+      sections: [],
+      phases: [],
+      text: "If your Army Faction is EMPERORS CHILDREN:\n  - Ranged weapons equipped by models in this unit gain [ASSAULT].\n  - This unit is eligible to declare a charge in a turn in which it Advanced.\n  - This unit is eligible to shoot in a turn in which it Fell Back.\n  - This unit is eligible to declare a charge in a turn in which it Fell Back.\n  - If this unit advanced this turn or if this unit fell back this turn:\n    - This unit cannot target enemy units with ranged attacks if the target unit was engaged with this unit at the start of the turn.\n    - This unit cannot target enemy units with a charge if the target unit was engaged with this unit at the start of the turn.\n  - If this unit advanced this turn or if this unit fell back this turn:\n    - This unit cannot target enemy units with ranged attacks if a unit other than this unit has selected the target unit as a target this phase or a unit other than this unit has selected the target unit as a charge target this phase.\n    - This unit cannot target enemy units with a charge if a unit other than this unit has selected the target unit as a target this phase or a unit other than this unit has selected the target unit as a charge target this phase.",
+      generated: true,
+      quality: null
+    },
+    {
+      id: "pact-of-excess-emperors-children",
+      name: "Pact of Excess",
+      sections: [],
+      phases: [],
+      text: "You cannot select Legions of Excess as your Army Faction.",
+      generated: true,
+      quality: null
+    }
+  ],
+  keywordLimits: [],
+  choiceGroups: [],
+  units: [
+    {
+      id: "chaos-land-raider",
+      name: "Chaos Land Raider",
+      aliases: [],
+      bsdata: ["f10c-5f3e-c09d-0b12"],
+      itemRefs: {
+        "61b6-4d0d-039d-6efc": "armoured-tracks",
+        "7d1a-fb5c-9d3b-fca8": "combi-weapon",
+        "7695-54a2-f38b-a89c": "havoc-launcher",
+        "2e62-00e4-8585-c884": "soulshatter-lascannon",
+        "b16a-3c62-69d6-5c90": "twin-heavy-bolter"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Transport", "Smoke", "Chaos", "Slaanesh", "Land Raider", "Frame", "Chaos Land Raider"],
+      factionKeywords: ["Emperor\u2019s Children"],
+      owned: ["Vehicle", "Transport", "Smoke", "Chaos", "Slaanesh", "Land Raider", "Frame", "Chaos Land Raider", "Emperor\u2019s Children"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 210, 1, 2], [1, null, 230, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["assault-ramp-emperors-children", "deadly-demise", "damaged", "thrill-seekers-emperors-children"],
+      profiles: [{ name: "Chaos Land Raider", stats: { M: "10\"", T: "12", SV: "2+", W: "16", LD: "6+", OC: "5", INV: "-" }, notes: "" }],
+      base: "Hull",
+      weapons: [
+        {
+          id: "armoured-tracks",
+          name: "Armoured tracks",
+          type: "melee",
+          profiles: [{ name: "Armoured tracks", range: "Melee", a: "6", skill: "4+", s: "8", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "combi-bolter",
+          name: "Combi-bolter",
+          type: "ranged",
+          profiles: [{ name: "Combi-bolter", range: "24\"", a: "2", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Rapid Fire 2"] }]
+        },
+        {
+          id: "combi-weapon",
+          name: "Combi-weapon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Combi-weapon",
+              range: "24\"",
+              a: "1",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Infantry 4+", "Devastating Wounds", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "havoc-launcher",
+          name: "Havoc launcher",
+          type: "ranged",
+          profiles: [{ name: "Havoc launcher", range: "48\"", a: "D6", skill: "3+", s: "5", ap: "0", d: "1", abilities: ["Blast"] }]
+        },
+        {
+          id: "soulshatter-lascannon",
+          name: "Soulshatter lascannon",
+          type: "ranged",
+          profiles: [{ name: "Soulshatter lascannon", range: "48\"", a: "2", skill: "3+", s: "12", ap: "-3", d: "D6+1", abilities: [] }]
+        },
+        {
+          id: "twin-heavy-bolter",
+          name: "Twin heavy bolter",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin heavy bolter",
+              range: "36\"",
+              a: "3",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "2",
+              abilities: ["Sustained Hits 1", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "assault-ramp-emperors-children",
+          name: "Assault Ramp",
+          label: "Assault Ramp",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "charge"],
+          text: "When a unit disembarks from this Transport, if this model made a Normal move this turn, the triggering unit is eligible to declare a charge even if it disembarked this turn.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-5 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "thrill-seekers-emperors-children",
+          name: "Thrill Seekers",
+          label: "Thrill Seekers",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 14, excluded: [] },
+      rows: [
+        {
+          name: "Chaos Land Raider",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-tracks": "Armoured tracks",
+        "combi-bolter": "Combi-bolter",
+        "combi-weapon": "Combi-weapon",
+        "havoc-launcher": "Havoc launcher",
+        "soulshatter-lascannon": "Soulshatter lascannon",
+        "twin-heavy-bolter": "Twin heavy bolter"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Chaos Land Raider",
+            label: "Chaos Land Raider",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["combi-bolter", 1]], [["combi-weapon", 1]]] },
+              { picks: 1, repeats: false, choices: [[], [["havoc-launcher", 1]]] },
+              { picks: 1, repeats: false, choices: [[["armoured-tracks", 1], ["soulshatter-lascannon", 2], ["twin-heavy-bolter", 1]]] }
+            ],
+            alternate: [],
+            template: [["armoured-tracks", 1], ["soulshatter-lascannon", 2], ["twin-heavy-bolter", 1]],
+            bare: 0,
+            caps: [["armoured-tracks", 1], ["combi-bolter", 1], ["combi-weapon", 1], ["havoc-launcher", 1], ["twin-heavy-bolter", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "chaos-rhino",
+      name: "Chaos Rhino",
+      aliases: [],
+      bsdata: ["8ae1-aa47-e1d1-1b31"],
+      itemRefs: {
+        "661a-207c-a66d-8da0": "armoured-tracks-chaos-rhino",
+        "7d1a-fb5c-9d3b-fca8": "combi-weapon",
+        "7695-54a2-f38b-a89c": "havoc-launcher"
+      },
+      role: "dedicated-transport",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Transport", "Dedicated Transport", "Smoke", "Chaos", "Slaanesh", "Rhino", "Frame", "Chaos Rhino"],
+      factionKeywords: ["Emperor\u2019s Children"],
+      owned: [
+        "Vehicle",
+        "Transport",
+        "Dedicated Transport",
+        "Smoke",
+        "Chaos",
+        "Slaanesh",
+        "Rhino",
+        "Frame",
+        "Chaos Rhino",
+        "Emperor\u2019s Children"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 70, 1, 3], [1, null, 80, 4, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["assault-vehicle-emperors-children", "firing-deck", "deadly-demise", "thrill-seekers-emperors-children"],
+      profiles: [{ name: "Chaos Rhino", stats: { M: "12\"", T: "9", SV: "3+", W: "10", LD: "6+", OC: "2", INV: "-" }, notes: "" }],
+      base: "Hull",
+      weapons: [
+        {
+          id: "armoured-tracks-chaos-rhino",
+          name: "Armoured tracks",
+          type: "melee",
+          profiles: [{ name: "Armoured tracks", range: "Melee", a: "3", skill: "4+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "combi-bolter",
+          name: "Combi-bolter",
+          type: "ranged",
+          profiles: [{ name: "Combi-bolter", range: "24\"", a: "2", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Rapid Fire 2"] }]
+        },
+        {
+          id: "combi-weapon",
+          name: "Combi-weapon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Combi-weapon",
+              range: "24\"",
+              a: "1",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Infantry 4+", "Devastating Wounds", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "havoc-launcher",
+          name: "Havoc launcher",
+          type: "ranged",
+          profiles: [{ name: "Havoc launcher", range: "48\"", a: "D6", skill: "3+", s: "5", ap: "0", d: "1", abilities: ["Blast"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "assault-vehicle-emperors-children",
+          name: "Assault Vehicle",
+          label: "Assault Vehicle",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "charge"],
+          text: "This model is eligible to disembark in a turn in which it Advanced.\nWhen a friendly unit disembarks from a Transport, if this model advanced this turn, the triggering unit cannot declare a charge.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "firing-deck",
+          name: "Firing Deck",
+          label: "Firing Deck 2",
+          kind: "core",
+          wargear: null,
+          phases: ["movement", "shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "thrill-seekers-emperors-children",
+          name: "Thrill Seekers",
+          label: "Thrill Seekers",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 12, excluded: [] },
+      rows: [
+        {
+          name: "Chaos Rhino",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-tracks-chaos-rhino": "Armoured tracks",
+        "combi-bolter": "Combi-bolter",
+        "combi-weapon": "Combi-weapon",
+        "havoc-launcher": "Havoc launcher"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Chaos Rhino",
+            label: "Chaos Rhino",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["armoured-tracks-chaos-rhino", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["combi-bolter", 1], ["combi-weapon", 1], ["havoc-launcher", 1]],
+                  [["combi-bolter", 1], ["combi-weapon", 1]],
+                  [["combi-bolter", 1], ["havoc-launcher", 1]],
+                  [["combi-bolter", 1]],
+                  [["combi-bolter", 2], ["havoc-launcher", 1]],
+                  [["combi-bolter", 2]],
+                  [["combi-weapon", 1], ["havoc-launcher", 1]],
+                  [["havoc-launcher", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["armoured-tracks-chaos-rhino", 1], ["combi-bolter", 1]],
+            bare: 0,
+            caps: [["armoured-tracks-chaos-rhino", 1], ["combi-bolter", 2], ["combi-weapon", 1], ["havoc-launcher", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [3]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "chaos-spawn",
+      name: "Chaos Spawn",
+      aliases: [],
+      bsdata: ["896c-5816-3abd-5199", "b978-5fcc-7930-41f7"],
+      itemRefs: { "6eea-d6c7-e3f0-5613": "hideous-mutations" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Beast", "Chaos", "Slaanesh", "Chaos Spawn"],
+      factionKeywords: ["Emperor\u2019s Children"],
+      owned: ["Beast", "Chaos", "Slaanesh", "Chaos Spawn", "Emperor\u2019s Children"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[2, null, 70, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["feel-no-pain", "scuttling-horrors-emperors-children", "thrill-seekers-emperors-children"],
+      profiles: [{ name: "Chaos Spawn", stats: { M: "10\"", T: "5", SV: "4+", W: "4", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "50mm",
+      weapons: [
+        {
+          id: "hideous-mutations",
+          name: "Hideous mutations",
+          type: "melee",
+          profiles: [{ name: "Hideous mutations", range: "Melee", a: "D6+2", skill: "4+", s: "5", ap: "-1", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 5+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "scuttling-horrors-emperors-children",
+          name: "Scuttling Horrors",
+          label: "Scuttling Horrors",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "Each time an enemy unit ends a move, you can use this ability, during your opponent's Movement phase, while the triggering unit is within 8\" of this unit and this unit is unengaged, this unit can make a Normal move of up to 6\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "thrill-seekers-emperors-children",
+          name: "Thrill Seekers",
+          label: "Thrill Seekers",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Chaos Spawn",
+          min: 2,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "hideous-mutations": "Hideous mutations" },
+      loadout: {
+        rows: [
+          {
+            name: "Chaos Spawn",
+            label: "Chaos Spawn",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["hideous-mutations", 1]]] }],
+            alternate: [],
+            template: [["hideous-mutations", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 2,
+          splits: [{ rows: [2], loadout: { rows: [[{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]], unit: [] } }]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "chaos-terminators",
+      name: "Chaos Terminators",
+      aliases: [],
+      bsdata: ["5926-4deb-a85d-c73a"],
+      itemRefs: {
+        "5896-a17e-58be-c2e9": "chainfist",
+        "7d1a-fb5c-9d3b-fca8": "combi-weapon",
+        "67b2-85df-2416-e2c1": "heavy-flamer",
+        "bab4-f1b2-607d-7508": "paired-accursed-weapons",
+        "d2dc-a1d1-3834-ffb6": "power-fist",
+        "6d30-9591-4f61-5eb0": "reaper-autocannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Chaos", "Slaanesh", "Terminator", "Terminator Squad", "Chaos Terminators"],
+      factionKeywords: ["Emperor\u2019s Children"],
+      owned: ["Infantry", "Chaos", "Slaanesh", "Terminator", "Terminator Squad", "Chaos Terminators", "Emperor\u2019s Children"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 155, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["deep-strike", "lethal-obsession-emperors-children", "thrill-seekers-emperors-children"],
+      profiles: [{ name: "Chaos Terminator", stats: { M: "6\"", T: "6", SV: "2+", W: "3", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "accursed-weapon",
+          name: "Accursed weapon",
+          type: "melee",
+          profiles: [{ name: "Accursed weapon", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "chainfist",
+          name: "Chainfist",
+          type: "melee",
+          profiles: [{ name: "Chainfist", range: "Melee", a: "3", skill: "4+", s: "8", ap: "-2", d: "2", abilities: ["Anti-Vehicle 3+"] }]
+        },
+        {
+          id: "combi-bolter",
+          name: "Combi-bolter",
+          type: "ranged",
+          profiles: [{ name: "Combi-bolter", range: "24\"", a: "2", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Rapid Fire 2"] }]
+        },
+        {
+          id: "combi-weapon",
+          name: "Combi-weapon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Combi-weapon",
+              range: "24\"",
+              a: "1",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Infantry 4+", "Devastating Wounds", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "heavy-flamer",
+          name: "Heavy flamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Heavy flamer",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "paired-accursed-weapons",
+          name: "Paired accursed weapons",
+          type: "melee",
+          profiles: [
+            { name: "Paired accursed weapons", range: "Melee", a: "5", skill: "3+", s: "5", ap: "-2", d: "1", abilities: ["Twin-linked"] }
+          ]
+        },
+        {
+          id: "power-fist",
+          name: "Power fist",
+          type: "melee",
+          profiles: [{ name: "Power fist", range: "Melee", a: "3", skill: "3+", s: "8", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "reaper-autocannon",
+          name: "Reaper autocannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Reaper autocannon",
+              range: "36\"",
+              a: "4",
+              skill: "3+",
+              s: "7",
+              ap: "-1",
+              d: "1",
+              abilities: ["Devastating Wounds", "Sustained Hits 1"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "lethal-obsession-emperors-children",
+          name: "Lethal Obsession",
+          label: "Lethal Obsession",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "charge"],
+          text: "After this unit resolves its attacks, you can use this ability, during your Shooting phase, until the end of the turn:\n  - Select one enemy unit that was hit by a ranged attack made by the triggering unit during that shooting sequence:\n    - When a Charge is declared:\n      - You can re-roll the Charge roll.\n      - The triggering unit must end its move where the triggering unit is within Engagement Range of the selected unit, during its Charge moves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "thrill-seekers-emperors-children",
+          name: "Thrill Seekers",
+          label: "Thrill Seekers",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Terminator Champion",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Chaos Terminator",
+          min: 4,
+          max: 4,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "accursed-weapon": "Accursed weapon",
+        chainfist: "Chainfist",
+        "combi-bolter": "Combi-bolter",
+        "combi-weapon": "Combi-weapon",
+        "heavy-flamer": "Heavy flamer",
+        "paired-accursed-weapons": "Paired accursed weapons",
+        "power-fist": "Power fist",
+        "reaper-autocannon": "Reaper autocannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Terminator Champion",
+            label: "Terminator Champion",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["accursed-weapon", 1]], [["chainfist", 1]], [["power-fist", 1]]] },
+              { picks: 1, repeats: false, choices: [[["combi-bolter", 1]], [["combi-weapon", 1]]] }
+            ],
+            alternate: [{ picks: 1, repeats: false, choices: [[["paired-accursed-weapons", 1]]] }],
+            template: [["accursed-weapon", 1], ["combi-bolter", 1]],
+            bare: 0,
+            caps: [
+              ["accursed-weapon", 1],
+              ["chainfist", 1],
+              ["combi-bolter", 1],
+              ["combi-weapon", 1],
+              ["paired-accursed-weapons", 1],
+              ["power-fist", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Chaos Terminator",
+            label: "Chaos Terminator",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["accursed-weapon", 1]], [["chainfist", 1]], [["power-fist", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["combi-bolter", 1]], [["combi-weapon", 1]], [["heavy-flamer", 1]], [["reaper-autocannon", 1]]]
+              }
+            ],
+            alternate: [{ picks: 1, repeats: false, choices: [[["paired-accursed-weapons", 1]]] }],
+            template: [["accursed-weapon", 1], ["combi-bolter", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: null, points: [[0, 1, null]], choices: [[["chainfist", 1]]] },
+          { row: null, points: [[0, 1, null]], choices: [[["paired-accursed-weapons", 1]]] },
+          { row: null, points: [[0, 3, null]], choices: [[["power-fist", 1]]] },
+          { row: "Chaos Terminator", points: [[0, 1, null]], choices: [[["heavy-flamer", 1]], [["reaper-autocannon", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "daemon-prince-of-slaanesh",
+      name: "Daemon Prince of Slaanesh",
+      aliases: [],
+      bsdata: ["ad59-b823-900d-ee2d"],
+      itemRefs: { "9ad3-083a-577b-56b0": "hellforged-weapons", "b464-6a59-916f-c9d9": "infernal-cannon" },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Character", "Chaos", "Daemon", "Slaanesh", "Daemon Prince", "Daemon Prince of Slaanesh"],
+      factionKeywords: ["Emperor\u2019s Children"],
+      owned: [
+        "Monster",
+        "Character",
+        "Chaos",
+        "Daemon",
+        "Slaanesh",
+        "Daemon Prince",
+        "Daemon Prince of Slaanesh",
+        "Emperor\u2019s Children"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 165, 1, 1], [1, null, 180, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deadly-demise",
+        "ecstatic-death-emperors-children",
+        "excessive-vigour-emperors-children",
+        "lord-of-excess-emperors-children",
+        "thrill-seekers-emperors-children"
+      ],
+      profiles: [
+        { name: "Daemon Prince of Slaanesh", stats: { M: "10\"", T: "10", SV: "2+", W: "10", LD: "6+", OC: "3", INV: "4+" }, notes: "" }
+      ],
+      base: "60mm",
+      weapons: [
+        {
+          id: "hellforged-weapons",
+          name: "Hellforged weapons",
+          type: "melee",
+          profiles: [
+            { name: "Strike", range: "Melee", a: "6", skill: "2+", s: "8", ap: "-2", d: "3", abilities: [] },
+            { name: "Sweep", range: "Melee", a: "14", skill: "2+", s: "6", ap: "0", d: "1", abilities: [] }
+          ]
+        },
+        {
+          id: "infernal-cannon",
+          name: "Infernal cannon",
+          type: "ranged",
+          profiles: [{ name: "Infernal cannon", range: "24\"", a: "3", skill: "2+", s: "5", ap: "-1", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "ecstatic-death-emperors-children",
+          name: "Ecstatic Death",
+          label: "Ecstatic Death",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While making melee attacks, unless this model has fought this phase, destroy this model.\nEach time a model in this unit is destroyed, roll one D6. On a 2+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.\nAfter an enemy unit shoots, remove this model from play.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "excessive-vigour-emperors-children",
+          name: "Excessive Vigour (Aura)",
+          label: "Excessive Vigour (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "charge", "fight"],
+          text: "While a friendly SLAANESH unit is within 6\" of this model, if this unit charged this turn, improve the Armour Penetration characteristic of melee weapons equipped by that unit by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "lord-of-excess-emperors-children",
+          name: "Lord of Excess",
+          label: "Lord of Excess",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is within 3\" of a friendly INFANTRY SLAANESH unit, this model gains the Lone Operative ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "thrill-seekers-emperors-children",
+          name: "Thrill Seekers",
+          label: "Thrill Seekers",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Daemon Prince of Slaanesh",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "hellforged-weapons": "Hellforged weapons", "infernal-cannon": "Infernal cannon" },
+      loadout: {
+        rows: [
+          {
+            name: "Daemon Prince of Slaanesh",
+            label: "Daemon Prince of Slaanesh",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["hellforged-weapons", 1], ["infernal-cannon", 1]]] }],
+            alternate: [],
+            template: [],
+            bare: 0,
+            caps: [["hellforged-weapons", 1], ["infernal-cannon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "daemon-prince-of-slaanesh-with-wings",
+      name: "Daemon Prince of Slaanesh with Wings",
+      aliases: [],
+      bsdata: ["e452-08be-33e6-3864"],
+      itemRefs: { "9ad3-083a-577b-56b0": "hellforged-weapons", "b464-6a59-916f-c9d9": "infernal-cannon" },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: [
+        "Monster",
+        "Fly",
+        "Character",
+        "Chaos",
+        "Daemon",
+        "Slaanesh",
+        "Daemon Prince with Wings",
+        "Daemon Prince of Slaanesh with Wings"
+      ],
+      factionKeywords: ["Emperor\u2019s Children"],
+      owned: [
+        "Monster",
+        "Fly",
+        "Character",
+        "Chaos",
+        "Daemon",
+        "Slaanesh",
+        "Daemon Prince with Wings",
+        "Daemon Prince of Slaanesh with Wings",
+        "Emperor\u2019s Children"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 205, 1, 1], [1, null, 225, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "daemonic-destruction-emperors-children",
+        "stimulated-by-pain-emperors-children",
+        "deep-strike",
+        "deadly-demise",
+        "thrill-seekers-emperors-children"
+      ],
+      profiles: [
+        {
+          name: "Daemon Prince of Slaanesh with Wings",
+          stats: { M: "14\"", T: "9", SV: "2+", W: "10", LD: "6+", OC: "3", INV: "4+" },
+          notes: ""
+        }
+      ],
+      base: "60mm",
+      weapons: [
+        {
+          id: "hellforged-weapons",
+          name: "Hellforged weapons",
+          type: "melee",
+          profiles: [
+            { name: "Strike", range: "Melee", a: "6", skill: "2+", s: "8", ap: "-2", d: "3", abilities: [] },
+            { name: "Sweep", range: "Melee", a: "14", skill: "2+", s: "6", ap: "0", d: "1", abilities: [] }
+          ]
+        },
+        {
+          id: "infernal-cannon",
+          name: "Infernal cannon",
+          type: "ranged",
+          profiles: [{ name: "Infernal cannon", range: "24\"", a: "3", skill: "2+", s: "5", ap: "-1", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "daemonic-destruction-emperors-children",
+          name: "Daemonic Destruction",
+          label: "Daemonic Destruction",
+          kind: "unit",
+          wargear: null,
+          phases: ["charge"],
+          text: "When this unit ends a Charge move:\n  - Select one enemy unit that is within Engagement Range of this model:\n    - Roll D6, then:\n      - If the result of that roll is a 4+, that unit suffers 1 mortal wound, to a maximum of 6 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "stimulated-by-pain-emperors-children",
+          name: "Stimulated by Pain",
+          label: "Stimulated by Pain",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Subtract 1 from the Damage characteristic of the attacking unit's attacks.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "thrill-seekers-emperors-children",
+          name: "Thrill Seekers",
+          label: "Thrill Seekers",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Daemon Prince of Slaanesh with Wings",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "hellforged-weapons": "Hellforged weapons", "infernal-cannon": "Infernal cannon" },
+      loadout: {
+        rows: [
+          {
+            name: "Daemon Prince of Slaanesh with Wings",
+            label: "Daemon Prince of Slaanesh with Wings",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["hellforged-weapons", 1], ["infernal-cannon", 1]]] }],
+            alternate: [],
+            template: [],
+            bare: 0,
+            caps: [["hellforged-weapons", 1], ["infernal-cannon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "defiler",
+      name: "Defiler",
+      aliases: [],
+      bsdata: [],
+      itemRefs: {},
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Chaos", "Slaanesh", "Daemon", "Defiler"],
+      factionKeywords: ["Emperor\u2019s Children"],
+      owned: ["Vehicle", "Walker", "Chaos", "Slaanesh", "Daemon", "Defiler", "Emperor\u2019s Children"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 300, 1, 1], [1, null, 350, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [["hades-lascannon", 15], ["heavy-reaper-autocannon", 15]],
+      abilityIds: [
+        "deadly-demise",
+        "revel-in-desecration-emperors-children",
+        "scuttling-walker-emperors-children",
+        "damaged",
+        "thrill-seekers-emperors-children"
+      ],
+      profiles: [{ name: "Defiler", stats: { M: "12\"", T: "11", SV: "3+", W: "18", LD: "6+", OC: "5", INV: "-" }, notes: "" }],
+      base: "160mm",
+      weapons: [
+        {
+          id: "hades-battle-cannon",
+          name: "Hades battle cannon",
+          type: "ranged",
+          profiles: [
+            { name: "Hades battle cannon", range: "48\"", a: "D6+3", skill: "3+", s: "10", ap: "-1", d: "3", abilities: ["Blast"] }
+          ]
+        },
+        {
+          id: "ectoplasma-destructor",
+          name: "Ectoplasma destructor",
+          type: "ranged",
+          profiles: [
+            { name: "Ectoplasma destructor", range: "36\"", a: "D6", skill: "3+", s: "12", ap: "-3", d: "3", abilities: ["Blast"] }
+          ]
+        },
+        {
+          id: "excruciator-cannon",
+          name: "Excruciator cannon",
+          type: "ranged",
+          profiles: [{ name: "Excruciator cannon", range: "36\"", a: "6", skill: "3+", s: "6", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "magma-cutters-defiler",
+          name: "Magma cutters",
+          type: "ranged",
+          profiles: [{ name: "Magma cutters", range: "12\"", a: "2", skill: "3+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2"] }]
+        },
+        {
+          id: "heavy-missile-launcher",
+          name: "Heavy missile launcher",
+          type: "ranged",
+          profiles: [
+            { name: "krak", range: "48\"", a: "2", skill: "3+", s: "10", ap: "-2", d: "D6+1", abilities: [] },
+            { name: "frag", range: "48\"", a: "2D6", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Blast"] }
+          ]
+        },
+        {
+          id: "heavy-baleflamer",
+          name: "Heavy baleflamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Heavy baleflamer",
+              range: "12\"",
+              a: "D6+3",
+              skill: "N/A",
+              s: "7",
+              ap: "-2",
+              d: "2",
+              abilities: ["Torrent", "Ignores Cover"]
+            }
+          ]
+        },
+        {
+          id: "heavy-reaper-autocannon",
+          name: "Heavy reaper autocannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Heavy reaper autocannon",
+              range: "48\"",
+              a: "4",
+              skill: "3+",
+              s: "9",
+              ap: "-1",
+              d: "3",
+              abilities: ["Sustained Hits 1", "Devastating Wounds"]
+            }
+          ]
+        },
+        {
+          id: "electroscourge",
+          name: "Electroscourge",
+          type: "melee",
+          profiles: [
+            {
+              name: "Electroscourge",
+              range: "Melee",
+              a: "5",
+              skill: "3+",
+              s: "12",
+              ap: "-2",
+              d: "2",
+              abilities: ["Sustained Hits 2", "Extra Attacks"]
+            }
+          ]
+        },
+        {
+          id: "hades-lascannon",
+          name: "Hades lascannon",
+          type: "ranged",
+          profiles: [{ name: "Hades lascannon", range: "48\"", a: "2", skill: "3+", s: "12", ap: "-3", d: "D6+1", abilities: [] }]
+        },
+        {
+          id: "shearing-claws",
+          name: "Shearing Claws",
+          type: "melee",
+          profiles: [
+            { name: "strike", range: "Melee", a: "5", skill: "3+", s: "16", ap: "-3", d: "D6+1", abilities: ["Precision"] },
+            { name: "sweep", range: "Melee", a: "10", skill: "3+", s: "6", ap: "-2", d: "1", abilities: [] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "revel-in-desecration-emperors-children",
+          name: "Revel in Desecration",
+          label: "Revel in Desecration",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Unless the target unit is Below Half-strength, add 1 to this model's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "scuttling-walker-emperors-children",
+          name: "Scuttling Walker",
+          label: "Scuttling Walker",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this unit ends a Normal, Advance or Fall Back move:\n  - This unit can move over non-Titanic models as though they were not there.\n  - This unit can move over terrain features as though they were not there.\n  - The triggering unit is eligible to move even if it is within Engagement Range of enemy units.\n  - The triggering unit cannot end a move within Engagement Range of any enemy unit, during its Normal, Advance and Fall Back moves.\n  - This unit automatically passes Desperate Escape tests.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-6 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "thrill-seekers-emperors-children",
+          name: "Thrill Seekers",
+          label: "Thrill Seekers",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Defiler",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "hades-battle-cannon": "Hades battle cannon",
+        "ectoplasma-destructor": "Ectoplasma destructor",
+        "excruciator-cannon": "Excruciator cannon",
+        "magma-cutters-defiler": "Magma cutters",
+        "heavy-missile-launcher": "Heavy missile launcher",
+        "heavy-baleflamer": "Heavy baleflamer",
+        "heavy-reaper-autocannon": "Heavy reaper autocannon",
+        electroscourge: "Electroscourge",
+        "hades-lascannon": "Hades lascannon",
+        "shearing-claws": "Shearing Claws"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Defiler",
+            label: "Defiler",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["ectoplasma-destructor", 1]], [["hades-battle-cannon", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["electroscourge", 1], ["hades-lascannon", 1]],
+                  [["electroscourge", 1], ["heavy-baleflamer", 1]],
+                  [["electroscourge", 1], ["heavy-missile-launcher", 1]],
+                  [["electroscourge", 1], ["heavy-reaper-autocannon", 1]],
+                  [["hades-lascannon", 1], ["heavy-baleflamer", 1]],
+                  [["hades-lascannon", 1], ["heavy-missile-launcher", 1]],
+                  [["hades-lascannon", 1], ["heavy-reaper-autocannon", 1]],
+                  [["hades-lascannon", 2]],
+                  [["heavy-baleflamer", 1], ["heavy-missile-launcher", 1]],
+                  [["heavy-baleflamer", 1], ["heavy-missile-launcher", 1]],
+                  [["heavy-baleflamer", 1], ["heavy-reaper-autocannon", 1]],
+                  [["heavy-missile-launcher", 1], ["heavy-reaper-autocannon", 1]],
+                  [["heavy-reaper-autocannon", 2]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["excruciator-cannon", 2]], [["magma-cutters-defiler", 2]]] },
+              { picks: 1, repeats: false, choices: [[["shearing-claws", 1]]] }
+            ],
+            alternate: [],
+            template: [
+              ["excruciator-cannon", 2],
+              ["hades-battle-cannon", 1],
+              ["heavy-baleflamer", 1],
+              ["heavy-missile-launcher", 1],
+              ["shearing-claws", 1]
+            ],
+            bare: 0,
+            caps: [
+              ["ectoplasma-destructor", 1],
+              ["electroscourge", 2],
+              ["hades-battle-cannon", 1],
+              ["hades-lascannon", 2],
+              ["heavy-baleflamer", 1],
+              ["heavy-missile-launcher", 1],
+              ["heavy-reaper-autocannon", 2],
+              ["shearing-claws", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1], [8], [0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "flawless-blades",
+      name: "Flawless Blades",
+      aliases: [],
+      bsdata: ["183e-f3bb-3ce6-7b55"],
+      itemRefs: { "f048-127d-0e0b-2279": "blissblade", "3469-166f-44f3-51b8": "bolt-pistol-flawless-blades" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Grenades", "Chaos", "Slaanesh", "Flawless Blades"],
+      factionKeywords: ["Emperor\u2019s Children"],
+      owned: ["Infantry", "Grenades", "Chaos", "Slaanesh", "Flawless Blades", "Emperor\u2019s Children"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 95, null, null], [4, 6, 190, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["daemonic-patrons-emperors-children", "thrill-seekers-emperors-children"],
+      profiles: [{ name: "Flawless Blades", stats: { M: "8\"", T: "5", SV: "3+", W: "3", LD: "6+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "blissblade",
+          name: "Blissblade",
+          type: "melee",
+          profiles: [{ name: "Blissblade", range: "Melee", a: "4", skill: "2+", s: "6", ap: "-3", d: "2", abilities: [] }]
+        },
+        {
+          id: "bolt-pistol-flawless-blades",
+          name: "Bolt pistol",
+          type: "ranged",
+          profiles: [{ name: "Bolt pistol", range: "12\"", a: "1", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Pistol"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "daemonic-patrons-emperors-children",
+          name: "Daemonic Patrons",
+          label: "Daemonic Patrons",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "When this unit is selected to fight, you can use this ability, until the end of the phase:\n  - This unit resolves the Daemonic Patrons ability now.\n  - This unit scores Critical Wounds on Wound rolls of 3+.\nAt the end of the Fight phase, if this unit used the Daemonic Patrons ability this phase, unless this unit has destroyed one or more enemy models this phase, destroy 1 model in this unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "thrill-seekers-emperors-children",
+          name: "Thrill Seekers",
+          label: "Thrill Seekers",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Flawless Blade",
+          min: 3,
+          max: 6,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { blissblade: "Blissblade", "bolt-pistol-flawless-blades": "Bolt pistol" },
+      loadout: {
+        rows: [
+          {
+            name: "Flawless Blade",
+            label: "Flawless Blade",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["blissblade", 1], ["bolt-pistol-flawless-blades", 1]]] }],
+            alternate: [],
+            template: [["blissblade", 1], ["bolt-pistol-flawless-blades", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [4],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [6],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "fulgrim",
+      name: "Fulgrim",
+      aliases: [],
+      bsdata: ["1e0a-cf2b-6602-2a34"],
+      itemRefs: {
+        "fb08-130a-eb0a-d9a9": "daemonic-blades",
+        "e6eb-4713-7a67-6a2d": "malefic-lash",
+        "37e2-d0fa-d7e5-b958": "serpentine-tail"
+      },
+      role: "epic-hero",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Fly", "Character", "Epic Hero", "Daemon", "Chaos", "Slaanesh", "Primarch", "Fulgrim", "Mobile"],
+      factionKeywords: ["Emperor\u2019s Children"],
+      owned: [
+        "Monster",
+        "Fly",
+        "Character",
+        "Epic Hero",
+        "Daemon",
+        "Chaos",
+        "Slaanesh",
+        "Primarch",
+        "Fulgrim",
+        "Mobile",
+        "Emperor\u2019s Children"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 340, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "daemon-primarch-of-slaanesh-emperors-children",
+        "daemonic-poisons-emperors-children",
+        "supreme-commander-emperors-children",
+        "deep-strike",
+        "deadly-demise",
+        "damaged",
+        "thrill-seekers-emperors-children"
+      ],
+      profiles: [{ name: "Fulgrim", stats: { M: "16\"", T: "11", SV: "2+", W: "16", LD: "5+", OC: "6", INV: "4+" }, notes: "" }],
+      base: "130mm",
+      weapons: [
+        {
+          id: "daemonic-blades",
+          name: "Daemonic blades",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "12", skill: "2+", s: "8", ap: "-2", d: "2", abilities: ["Sustained Hits 1"] },
+            { name: "Strike", range: "Melee", a: "6", skill: "2+", s: "14", ap: "-3", d: "D6+1", abilities: ["Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "malefic-lash",
+          name: "Malefic lash",
+          type: "ranged",
+          profiles: [
+            { name: "Malefic lash", range: "12\"", a: "6", skill: "2+", s: "8", ap: "-2", d: "2", abilities: ["Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "serpentine-tail",
+          name: "Serpentine tail",
+          type: "melee",
+          profiles: [
+            { name: "Serpentine tail", range: "Melee", a: "6", skill: "2+", s: "6", ap: "-1", d: "1", abilities: ["Extra Attacks"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "daemon-primarch-of-slaanesh-emperors-children",
+          name: "Daemon Primarch of Slaanesh",
+          label: "Daemon Primarch of Slaanesh",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "At the start of your opponent's Command phase, until the end of the battle round:\n  - At the start of your opponent's Command phase:\n    - Select one:\n      - Beguiling Form: Each time an attack targets this model, subtract 1 from the Hit roll.\n      - Daemonic Speed: This model gains the Fights First ability.\n      - Enthralling Hypnosis: The triggering unit takes a Leadership test; if failed, enemy units within 6\" of this model cannot Fall Back.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "daemonic-poisons-emperors-children",
+          name: "Daemonic Poisons",
+          label: "Daemonic Poisons",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "After this model resolves its attacks during your Shooting phase or after this model resolves its attacks during the Fight phase, for the rest of the battle:\n  - Select one enemy unit that was hit by an attack made by the triggering unit this phase. That unit is poisoned.\nAt the start of the Command phase:\n  For each enemy unit that is poisoned that is on the battlefield:\n    - Roll one D6: on a 4+, that unit suffers D3 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "supreme-commander-emperors-children",
+          name: "Supreme Commander",
+          label: "Supreme Commander",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is friendly, this unit must be your Warlord.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-6 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "thrill-seekers-emperors-children",
+          name: "Thrill Seekers",
+          label: "Thrill Seekers",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Fulgrim",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: true,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "daemonic-blades": "Daemonic blades", "malefic-lash": "Malefic lash", "serpentine-tail": "Serpentine tail" },
+      loadout: {
+        rows: [
+          {
+            name: "Fulgrim",
+            label: "Fulgrim",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["daemonic-blades", 1], ["malefic-lash", 1], ["serpentine-tail", 1]]] }],
+            alternate: [],
+            template: [],
+            bare: 0,
+            caps: [["daemonic-blades", 1], ["malefic-lash", 1], ["serpentine-tail", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "heldrake",
+      name: "Heldrake",
+      aliases: [],
+      bsdata: ["3750-df25-165d-d003"],
+      itemRefs: { "4b9e-bf33-333b-5a5e": "baleflamer", "c500-c09e-756c-4fe0": "hades-autocannon", "7a65-4137-9c72-54b3": "heldrake-claws" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Fly", "Chaos", "Slaanesh", "Daemon", "Heldrake"],
+      factionKeywords: ["Emperor\u2019s Children"],
+      owned: ["Vehicle", "Fly", "Chaos", "Slaanesh", "Daemon", "Heldrake", "Emperor\u2019s Children"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 175, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["airborne-predator-emperors-children", "hover", "deadly-demise", "damaged", "thrill-seekers-emperors-children"],
+      profiles: [{ name: "Heldrake", stats: { M: "12\"", T: "10", SV: "3+", W: "14", LD: "7+", OC: "0", INV: "5+" }, notes: "" }],
+      base: "120 x 92mm",
+      weapons: [
+        {
+          id: "baleflamer",
+          name: "Baleflamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Baleflamer",
+              range: "12\"",
+              a: "D6+3",
+              skill: "N/A",
+              s: "6",
+              ap: "-1",
+              d: "2",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "hades-autocannon",
+          name: "Hades autocannon",
+          type: "ranged",
+          profiles: [{ name: "Hades autocannon", range: "36\"", a: "6", skill: "3+", s: "8", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "heldrake-claws",
+          name: "Heldrake claws",
+          type: "melee",
+          profiles: [
+            {
+              name: "Heldrake claws",
+              range: "Melee",
+              a: "5",
+              skill: "3+",
+              s: "7",
+              ap: "-1",
+              d: "2",
+              abilities: ["Anti-Fly 2+", "Devastating Wounds"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "airborne-predator-emperors-children",
+          name: "Airborne Predator",
+          label: "Airborne Predator",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "When this unit ends a Normal move, you can use this ability:\n  - Select one enemy unit that was moved over by this model during that move:\n    - If the selected unit has the FLY keyword, roll 2 D6: for each 3+, that unit suffers D3 mortal wounds.\n    - Unless the selected unit has the FLY keyword, roll 2 D6: for each 4+, that unit suffers D3 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "hover",
+          name: "Hover",
+          label: "Hover",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "thrill-seekers-emperors-children",
+          name: "Thrill Seekers",
+          label: "Thrill Seekers",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Heldrake",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { baleflamer: "Baleflamer", "hades-autocannon": "Hades autocannon", "heldrake-claws": "Heldrake claws" },
+      loadout: {
+        rows: [
+          {
+            name: "Heldrake",
+            label: "Heldrake",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["baleflamer", 1]], [["hades-autocannon", 1]]] },
+              { picks: 1, repeats: false, choices: [[["heldrake-claws", 1]]] }
+            ],
+            alternate: [],
+            template: [["hades-autocannon", 1], ["heldrake-claws", 1]],
+            bare: 0,
+            caps: [["baleflamer", 1], ["hades-autocannon", 1], ["heldrake-claws", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "infractors",
+      name: "Infractors",
+      aliases: [],
+      bsdata: ["e456-0afc-9b42-226c"],
+      itemRefs: {
+        "3469-166f-44f3-51b8": "bolt-pistol-infractors",
+        "6ab9-df1b-b1fb-8d20": "duelling-sabre-infractors",
+        "e13a-503d-72dc-f4ed": "plasma-pistol-infractors",
+        "ea86-f483-33bb-182b": "power-sword-infractors",
+        "7d60-17ec-c8ad-1ba4": "rapture-lash-infractors"
+      },
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Battleline", "Grenades", "Chaos", "Slaanesh", "Infractors"],
+      factionKeywords: ["Emperor\u2019s Children"],
+      owned: ["Infantry", "Battleline", "Grenades", "Chaos", "Slaanesh", "Infractors", "Emperor\u2019s Children"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 95, null, null], [6, 10, 175, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["excessive-assault-emperors-children", "scouts", "icon-of-excess-emperors-children", "thrill-seekers-emperors-children"],
+      profiles: [{ name: "Infractor", stats: { M: "7\"", T: "5", SV: "3+", W: "2", LD: "6+", OC: "2", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "bolt-pistol-infractors",
+          name: "Bolt pistol",
+          type: "ranged",
+          profiles: [{ name: "Bolt pistol", range: "12\"", a: "1", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "duelling-sabre-infractors",
+          name: "Duelling sabre",
+          type: "melee",
+          profiles: [{ name: "Duelling sabre", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Precision"] }]
+        },
+        {
+          id: "plasma-pistol-infractors",
+          name: "Plasma pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "12\"", a: "1", skill: "3+", s: "7", ap: "-2", d: "1", abilities: ["Pistol"] },
+            { name: "Supercharge", range: "12\"", a: "1", skill: "3+", s: "8", ap: "-3", d: "2", abilities: ["Hazardous", "Pistol"] }
+          ]
+        },
+        {
+          id: "power-sword-infractors",
+          name: "Power sword",
+          type: "melee",
+          profiles: [{ name: "Power sword", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-2", d: "1", abilities: ["Precision"] }]
+        },
+        {
+          id: "rapture-lash-infractors",
+          name: "Rapture lash",
+          type: "melee",
+          profiles: [{ name: "Rapture lash", range: "Melee", a: "6", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Precision"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "excessive-assault-emperors-children",
+          name: "Excessive Assault",
+          label: "Excessive Assault",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "While making melee attacks:\n  - While the target is not within range of an objective marker, you can re-roll Wound rolls of 1.\n  - While the target is within range of an objective marker, you can re-roll Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 6\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "icon-of-excess-emperors-children",
+          name: "Icon of Excess",
+          label: "Icon of Excess",
+          kind: "unit",
+          wargear: "icon-of-excess",
+          phases: ["shooting"],
+          text: "At the end of your Shooting phase or at the end of the Fight phase, if this unit has destroyed one or more enemy units this phase:\n  - This unit must take a Leadership test.\n  - If the triggering leadership roll succeeded, you gain 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "thrill-seekers-emperors-children",
+          name: "Thrill Seekers",
+          label: "Thrill Seekers",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Obsessionist",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Infractor",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "bolt-pistol-infractors": "Bolt pistol",
+        "duelling-sabre-infractors": "Duelling sabre",
+        "plasma-pistol-infractors": "Plasma pistol",
+        "power-sword-infractors": "Power sword",
+        "rapture-lash-infractors": "Rapture lash",
+        "icon-of-excess": "Icon of Excess"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Obsessionist",
+            label: "Obsessionist",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["bolt-pistol-infractors", 1]], [["plasma-pistol-infractors", 1]]] },
+              { picks: 1, repeats: false, choices: [[["power-sword-infractors", 1]], [["rapture-lash-infractors", 1]]] }
+            ],
+            alternate: [],
+            template: [["bolt-pistol-infractors", 1], ["power-sword-infractors", 1]],
+            bare: 0,
+            caps: [
+              ["bolt-pistol-infractors", 1],
+              ["plasma-pistol-infractors", 1],
+              ["power-sword-infractors", 1],
+              ["rapture-lash-infractors", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Infractor",
+            label: "Infractor",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["icon-of-excess", 1]]] },
+              { picks: 1, repeats: false, choices: [[["bolt-pistol-infractors", 1], ["duelling-sabre-infractors", 1]]] }
+            ],
+            alternate: [],
+            template: [["bolt-pistol-infractors", 1], ["duelling-sabre-infractors", 1]],
+            bare: 0,
+            caps: [["icon-of-excess", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "lord-exultant",
+      name: "Lord Exultant",
+      aliases: [],
+      bsdata: ["7b4c-dfe0-6a0a-304a"],
+      itemRefs: {
+        "3469-166f-44f3-51b8": "bolt-pistol-lord-exultant",
+        "03ba-a2e9-ba7a-6023": "close-combat-weapon",
+        "d5fe-026f-1f46-e9c5": "close-combat-weapon",
+        "d453-bd87-1a87-97dc": "master-crafted-power-sword",
+        "1e16-0387-abcf-0e9a": "phoenix-power-spear",
+        "e13a-503d-72dc-f4ed": "plasma-pistol",
+        "aab5-3545-6d30-9e87": "power-fist-lord-exultant",
+        "f1b5-b55a-e18b-fe84": "rapture-lash",
+        "c0fe-28ad-5f83-e1d1": "screamer-pistol"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Grenades", "Chaos", "Slaanesh", "Lord Exultant"],
+      factionKeywords: ["Emperor\u2019s Children"],
+      owned: ["Infantry", "Character", "Grenades", "Chaos", "Slaanesh", "Lord Exultant", "Emperor\u2019s Children"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 95, 1, 2], [1, null, 105, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "euphoric-strikes-emperors-children",
+        "leader",
+        "lord-of-the-host-emperors-children",
+        "perfectionists-emperors-children",
+        "thrill-seekers-emperors-children"
+      ],
+      profiles: [{ name: "Lord Exultant", stats: { M: "7\"", T: "5", SV: "3+", W: "5", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "bolt-pistol-lord-exultant",
+          name: "Bolt Pistol",
+          type: "ranged",
+          profiles: [{ name: "Bolt Pistol", range: "12\"", a: "1", skill: "2+", s: "5", ap: "-1", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "close-combat-weapon",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "6", skill: "2+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "master-crafted-power-sword",
+          name: "Master-crafted power sword",
+          type: "melee",
+          profiles: [
+            { name: "Master-crafted power sword", range: "Melee", a: "5", skill: "2+", s: "5", ap: "-2", d: "2", abilities: ["Precision"] }
+          ]
+        },
+        {
+          id: "phoenix-power-spear",
+          name: "Phoenix power spear",
+          type: "melee",
+          profiles: [{ name: "Phoenix power spear", range: "Melee", a: "5", skill: "2+", s: "7", ap: "-2", d: "2", abilities: ["Lance"] }]
+        },
+        {
+          id: "plasma-pistol",
+          name: "Plasma pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "12\"", a: "1", skill: "2+", s: "7", ap: "-2", d: "1", abilities: ["Pistol"] },
+            { name: "Supercharge", range: "12\"", a: "1", skill: "2+", s: "8", ap: "-3", d: "2", abilities: ["Hazardous", "Pistol"] }
+          ]
+        },
+        {
+          id: "power-fist-lord-exultant",
+          name: "Power fist",
+          type: "melee",
+          profiles: [{ name: "Power fist", range: "Melee", a: "5", skill: "2+", s: "8", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "rapture-lash",
+          name: "Rapture lash",
+          type: "melee",
+          profiles: [{ name: "Rapture lash", range: "Melee", a: "4", skill: "2+", s: "4", ap: "-1", d: "1", abilities: ["Extra Attacks"] }]
+        },
+        {
+          id: "screamer-pistol",
+          name: "Screamer pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Screamer pistol",
+              range: "12\"",
+              a: "3",
+              skill: "2+",
+              s: "5",
+              ap: "-1",
+              d: "2",
+              abilities: ["Ignores Cover", "Pistol"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "euphoric-strikes-emperors-children",
+          name: "Euphoric Strikes",
+          label: "Euphoric Strikes",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "At the start of the Fight phase, you can use this ability, once per battle per unit, until the end of the phase:\n  - Add 3 to the Attacks characteristic of melee weapons equipped by this model.\n  - Improve the Armour Penetration characteristic of melee weapons equipped by this model by 1.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "lord-of-the-host-emperors-children",
+          name: "Lord of the Host",
+          label: "Lord of the Host",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "When declaring Battle Formations, while this model is attached to a BATTLELINE EMPEROR'S CHILDREN unit:\n  - This unit gains the Infiltrators ability.\n  - This unit gains the Scouts 6\" ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "perfectionists-emperors-children",
+          name: "Perfectionists",
+          label: "Perfectionists",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While this model is leading a unit, this unit's weapons gain [LETHAL HITS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "thrill-seekers-emperors-children",
+          name: "Thrill Seekers",
+          label: "Thrill Seekers",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Lord Exultant",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "bolt-pistol-lord-exultant": "Bolt Pistol",
+        "close-combat-weapon": "Close combat weapon",
+        "master-crafted-power-sword": "Master-crafted power sword",
+        "phoenix-power-spear": "Phoenix power spear",
+        "plasma-pistol": "Plasma pistol",
+        "power-fist-lord-exultant": "Power fist",
+        "rapture-lash": "Rapture lash",
+        "screamer-pistol": "Screamer pistol"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Lord Exultant",
+            label: "Lord Exultant",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["bolt-pistol-lord-exultant", 1], ["close-combat-weapon", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["master-crafted-power-sword", 1]], [["phoenix-power-spear", 1]], [["screamer-pistol", 1]]]
+              },
+              { picks: 1, repeats: false, choices: [[["plasma-pistol", 1]], [["power-fist-lord-exultant", 1]], [["rapture-lash", 1]]] }
+            ],
+            alternate: [],
+            template: [["bolt-pistol-lord-exultant", 1], ["close-combat-weapon", 1], ["phoenix-power-spear", 1], ["plasma-pistol", 1]],
+            bare: 0,
+            caps: [
+              ["bolt-pistol-lord-exultant", 1],
+              ["close-combat-weapon", 1],
+              ["master-crafted-power-sword", 1],
+              ["phoenix-power-spear", 1],
+              ["plasma-pistol", 1],
+              ["power-fist-lord-exultant", 1],
+              ["rapture-lash", 1],
+              ["screamer-pistol", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [1], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["infractors", "tormentors"], groups: [] }
+    },
+    {
+      id: "lord-kakophonist",
+      name: "Lord Kakophonist",
+      aliases: [],
+      bsdata: ["ee50-955a-0a81-41f1"],
+      itemRefs: {
+        "03ba-a2e9-ba7a-6023": "close-combat-weapon",
+        "d5fe-026f-1f46-e9c5": "close-combat-weapon",
+        "827e-b138-4935-e78a": "power-sword",
+        "c0fe-28ad-5f83-e1d1": "screamer-pistol"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Grenades", "Chaos", "Slaanesh", "Lord Kakophonist"],
+      factionKeywords: ["Emperor\u2019s Children"],
+      owned: ["Infantry", "Character", "Grenades", "Chaos", "Slaanesh", "Lord Kakophonist", "Emperor\u2019s Children"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 70, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["doom-siren-emperors-children", "leader", "obsessive-annunciation-emperors-children", "thrill-seekers-emperors-children"],
+      profiles: [{ name: "Lord Kakophonist", stats: { M: "6\"", T: "6", SV: "2+", W: "6", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "close-combat-weapon",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "6", skill: "2+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "power-sword",
+          name: "Power sword",
+          type: "melee",
+          profiles: [{ name: "Power sword", range: "Melee", a: "6", skill: "2+", s: "5", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "screamer-pistol",
+          name: "Screamer pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Screamer pistol",
+              range: "12\"",
+              a: "3",
+              skill: "2+",
+              s: "5",
+              ap: "-1",
+              d: "2",
+              abilities: ["Ignores Cover", "Pistol"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "doom-siren-emperors-children",
+          name: "Doom Siren",
+          label: "Doom Siren",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "After this unit resolves its attacks, during your Shooting phase:\n  - Select one enemy INFANTRY unit that was hit by an attack made by the triggering unit during that shooting sequence:\n    - Roll 3 D6: for each 4+, that unit suffers 1 mortal wound.\n    - If the selected unit lost one or more wounds from the triggering mortal attacks, that unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "obsessive-annunciation-emperors-children",
+          name: "Obsessive Annunciation",
+          label: "Obsessive Annunciation",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While this model is leading a unit, ranged weapons equipped by models in this unit gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "thrill-seekers-emperors-children",
+          name: "Thrill Seekers",
+          label: "Thrill Seekers",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Lord Kakophonist",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "close-combat-weapon": "Close combat weapon", "power-sword": "Power sword", "screamer-pistol": "Screamer pistol" },
+      loadout: {
+        rows: [
+          {
+            name: "Lord Kakophonist",
+            label: "Lord Kakophonist",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["close-combat-weapon", 1], ["screamer-pistol", 2]], [["power-sword", 1], ["screamer-pistol", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["power-sword", 1], ["screamer-pistol", 1]],
+            bare: 0,
+            caps: [["close-combat-weapon", 1], ["power-sword", 1], ["screamer-pistol", 2]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["chaos-terminators", "noise-marines"], groups: [] }
+    },
+    {
+      id: "lucius-the-eternal",
+      name: "Lucius the Eternal",
+      aliases: [],
+      bsdata: ["e390-b58b-db9-816"],
+      itemRefs: { "cd60-e6ca-4de4-bf07": "blade-of-the-laer", "23e2-6d93-5012-304d": "lash-of-torment" },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Chaos", "Slaanesh", "Lucius the Eternal"],
+      factionKeywords: ["Emperor\u2019s Children"],
+      owned: ["Infantry", "Character", "Epic Hero", "Chaos", "Slaanesh", "Lucius the Eternal", "Emperor\u2019s Children"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 130, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "a-challenge-worthy-of-skill-emperors-children",
+        "duellists-hubris-emperors-children",
+        "leader",
+        "lone-operative",
+        "feel-no-pain",
+        "thrill-seekers-emperors-children"
+      ],
+      profiles: [{ name: "Lucius the Eternal", stats: { M: "8\"", T: "6", SV: "2+", W: "6", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "50mm",
+      weapons: [
+        {
+          id: "blade-of-the-laer",
+          name: "Blade of the Laer",
+          type: "melee",
+          profiles: [{ name: "Blade of the Laer", range: "Melee", a: "6", skill: "2+", s: "8", ap: "-3", d: "3", abilities: ["Precision"] }]
+        },
+        {
+          id: "lash-of-torment",
+          name: "Lash of Torment",
+          type: "melee",
+          profiles: [
+            { name: "Lash of Torment", range: "Melee", a: "10", skill: "2+", s: "4", ap: "-1", d: "1", abilities: ["Sustained Hits 1"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "a-challenge-worthy-of-skill-emperors-children",
+          name: "A Challenge Worthy of Skill",
+          label: "A Challenge Worthy of Skill",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "Against CHARACTER, MONSTER or WALKER targets:\n  - You can re-roll Hit rolls for attacks made by this model.\n  - You can re-roll Wound rolls for attacks made by this model.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "duellists-hubris-emperors-children",
+          name: "Duellist\u2019s Hubris",
+          label: "Duellist\u2019s Hubris",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "At the start of the Fight phase, unless this model is leading a unit, until the end of the phase, this unit gains the Fights First ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "lone-operative",
+          name: "Lone Operative",
+          label: "Lone Operative",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 5+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "thrill-seekers-emperors-children",
+          name: "Thrill Seekers",
+          label: "Thrill Seekers",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Lucius the Eternal",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "blade-of-the-laer": "Blade of the Laer", "lash-of-torment": "Lash of Torment" },
+      loadout: {
+        rows: [
+          {
+            name: "Lucius the Eternal",
+            label: "Lucius the Eternal",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["blade-of-the-laer", 1], ["lash-of-torment", 1]]] }],
+            alternate: [],
+            template: [["blade-of-the-laer", 1], ["lash-of-torment", 1]],
+            bare: 0,
+            caps: [["blade-of-the-laer", 1], ["lash-of-torment", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["flawless-blades"], groups: [] }
+    },
+    {
+      id: "maulerfiend",
+      name: "Maulerfiend",
+      aliases: [],
+      bsdata: ["656c-8b78-8e59-0591"],
+      itemRefs: { "8dbf-9a87-47c4-fbd5": "lasher-tendrils", "167f-5eee-fb7b-a9a9": "maulerfiend-fists" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Chaos", "Slaanesh", "Daemon", "Maulerfiend"],
+      factionKeywords: ["Emperor\u2019s Children"],
+      owned: ["Vehicle", "Walker", "Chaos", "Slaanesh", "Daemon", "Maulerfiend", "Emperor\u2019s Children"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 120, 1, 2], [1, null, 130, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["glutton-for-punishment-emperors-children", "deadly-demise", "damaged", "thrill-seekers-emperors-children"],
+      profiles: [{ name: "Maulerfiend", stats: { M: "10\"", T: "10", SV: "3+", W: "12", LD: "6+", OC: "3", INV: "5+" }, notes: "" }],
+      base: "120 x 92mm",
+      weapons: [
+        {
+          id: "lasher-tendrils",
+          name: "Lasher tendrils",
+          type: "melee",
+          profiles: [
+            { name: "Lasher tendrils", range: "Melee", a: "6", skill: "3+", s: "7", ap: "-1", d: "1", abilities: ["Extra Attacks"] }
+          ]
+        },
+        {
+          id: "magma-cutters",
+          name: "Magma cutters",
+          type: "ranged",
+          profiles: [{ name: "Magma cutters", range: "6\"", a: "2", skill: "3+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2"] }]
+        },
+        {
+          id: "maulerfiend-fists",
+          name: "Maulerfiend fists",
+          type: "melee",
+          profiles: [{ name: "Maulerfiend fists", range: "Melee", a: "6", skill: "3+", s: "14", ap: "-2", d: "D6+1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "glutton-for-punishment-emperors-children",
+          name: "Glutton for Punishment",
+          label: "Glutton for Punishment",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While this unit is below its Starting Strength:\n  - Add 1 to this model's Hit rolls.\n  - While this unit is Below Half-strength, add 1 to this model's Wound rolls.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "thrill-seekers-emperors-children",
+          name: "Thrill Seekers",
+          label: "Thrill Seekers",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Maulerfiend",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "lasher-tendrils": "Lasher tendrils", "magma-cutters": "Magma cutters", "maulerfiend-fists": "Maulerfiend fists" },
+      loadout: {
+        rows: [
+          {
+            name: "Maulerfiend",
+            label: "Maulerfiend",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["lasher-tendrils", 1]], [["magma-cutters", 2]]] },
+              { picks: 1, repeats: false, choices: [[["maulerfiend-fists", 1]]] }
+            ],
+            alternate: [],
+            template: [["lasher-tendrils", 1], ["maulerfiend-fists", 1]],
+            bare: 0,
+            caps: [["lasher-tendrils", 1], ["maulerfiend-fists", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "noise-marines",
+      name: "Noise Marines",
+      aliases: [],
+      bsdata: ["5817-0d6c-973c-68f8"],
+      itemRefs: {
+        "bc5c-a180-faf7-1093": "blastmaster",
+        "ab80-e71b-5a84-2852": "close-combat-weapon-noise-marines",
+        "1792-519b-dfe5-3f85": "power-sword-noise-marines",
+        "add0-abed-7b9c-1400": "screamer-pistol-noise-marines",
+        "5086-e851-0cbc-3762": "sonic-blaster"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Chaos", "Slaanesh", "Noise Marines"],
+      factionKeywords: ["Emperor\u2019s Children"],
+      owned: ["Infantry", "Chaos", "Slaanesh", "Noise Marines", "Emperor\u2019s Children"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[6, null, 160, 1, 2], [6, null, 175, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["terrifying-crescendo-emperors-children", "thrill-seekers-emperors-children"],
+      profiles: [{ name: "Noise Marine", stats: { M: "6\"", T: "5", SV: "3+", W: "3", LD: "6+", OC: "1", INV: "-" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "blastmaster",
+          name: "Blastmaster",
+          type: "ranged",
+          profiles: [
+            { name: "Single frequency", range: "18\"", a: "3", skill: "3+", s: "10", ap: "-2", d: "3", abilities: ["Ignores Cover"] },
+            { name: "Varied frequency", range: "18\"", a: "6", skill: "3+", s: "6", ap: "-2", d: "1", abilities: ["Ignores Cover"] }
+          ]
+        },
+        {
+          id: "close-combat-weapon-noise-marines",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close Combat Weapon", range: "Melee", a: "3", skill: "3+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "power-sword-noise-marines",
+          name: "Power sword",
+          type: "melee",
+          profiles: [{ name: "Power sword", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "screamer-pistol-noise-marines",
+          name: "Screamer pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Screamer pistol",
+              range: "12\"",
+              a: "3",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "2",
+              abilities: ["Ignores Cover", "Pistol"]
+            }
+          ]
+        },
+        {
+          id: "sonic-blaster",
+          name: "Sonic blaster",
+          type: "ranged",
+          profiles: [{ name: "Sonic blaster", range: "18\"", a: "3", skill: "3+", s: "5", ap: "-1", d: "2", abilities: ["Ignores Cover"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "terrifying-crescendo-emperors-children",
+          name: "Terrifying Crescendo",
+          label: "Terrifying Crescendo",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "shooting"],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the start of your next Shooting phase:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence:\n    - Subtract 1 from that unit's Battle-shock rolls.\n    - Subtract 1 from that unit's Leadership rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "thrill-seekers-emperors-children",
+          name: "Thrill Seekers",
+          label: "Thrill Seekers",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Disharmonist",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Noise Marine",
+          min: 5,
+          max: 5,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        blastmaster: "Blastmaster",
+        "close-combat-weapon-noise-marines": "Close combat weapon",
+        "power-sword-noise-marines": "Power sword",
+        "screamer-pistol-noise-marines": "Screamer pistol",
+        "sonic-blaster": "Sonic blaster"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Disharmonist",
+            label: "Disharmonist",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon-noise-marines", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["power-sword-noise-marines", 1], ["screamer-pistol-noise-marines", 1]], [["sonic-blaster", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon-noise-marines", 1], ["sonic-blaster", 1]],
+            bare: 0,
+            caps: [
+              ["close-combat-weapon-noise-marines", 1],
+              ["power-sword-noise-marines", 1],
+              ["screamer-pistol-noise-marines", 1],
+              ["sonic-blaster", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Noise Marine",
+            label: "Noise Marine",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["blastmaster", 1]], [["sonic-blaster", 1]]] },
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon-noise-marines", 1]]] }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon-noise-marines", 1], ["sonic-blaster", 1]],
+            bare: 1,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [{ row: "Noise Marine", points: [[0, 2, null]], choices: [[["blastmaster", 1]]] }],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [1]] }],
+                  [
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "bare", picks: [] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "sorcerer",
+      name: "Sorcerer",
+      aliases: [],
+      bsdata: ["2cd1-13f5-d59d-cc7f"],
+      itemRefs: {
+        "f2f1-616b-c202-a071": "agonising-energies",
+        "3469-166f-44f3-51b8": "bolt-pistol-sorcerer",
+        "76d8-2228-b6cb-2d36": "force-weapon"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Psyker", "Grenades", "Chaos", "Slaanesh", "Sorcerer"],
+      factionKeywords: ["Emperor\u2019s Children"],
+      owned: ["Infantry", "Character", "Psyker", "Grenades", "Chaos", "Slaanesh", "Sorcerer", "Emperor\u2019s Children"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 55, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "leader",
+        "warped-interference-emperors-children",
+        "wracking-agonies-emperors-children",
+        "thrill-seekers-emperors-children"
+      ],
+      profiles: [{ name: "Sorcerer", stats: { M: "7\"", T: "5", SV: "3+", W: "4", LD: "6+", OC: "1", INV: "-" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "agonising-energies",
+          name: "Agonising Energies",
+          type: "ranged",
+          profiles: [
+            { name: "Witchfire", range: "18\"", a: "D6", skill: "3+", s: "5", ap: "-1", d: "D3", abilities: ["Psychic"] },
+            {
+              name: "Focused witchfire",
+              range: "18\"",
+              a: "D6",
+              skill: "3+",
+              s: "6",
+              ap: "-2",
+              d: "D3",
+              abilities: ["Devastating Wounds", "Hazardous", "Psychic"]
+            }
+          ]
+        },
+        {
+          id: "bolt-pistol-sorcerer",
+          name: "Bolt pistol",
+          type: "ranged",
+          profiles: [{ name: "Bolt pistol", range: "12\"", a: "1", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "force-weapon",
+          name: "Force weapon",
+          type: "melee",
+          profiles: [{ name: "Force weapon", range: "Melee", a: "4", skill: "3+", s: "6", ap: "-2", d: "D3", abilities: ["Psychic"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "warped-interference-emperors-children",
+          name: "Warped Interference (Psychic)",
+          label: "Warped Interference (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While this model is leading a unit, while making ranged attacks, this unit has the Benefit of Cover.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "wracking-agonies-emperors-children",
+          name: "Wracking Agonies (Psychic)",
+          label: "Wracking Agonies (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "shooting"],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the start of your next turn:\n  - Select one enemy INFANTRY unit that was hit by an attack made by the triggering unit by Agonising Energies during that shooting sequence:\n    - That unit is wracked with agonies.\n    - While the selected unit is wracked with agonies, subtract 2\" from that unit's Move characteristic.\n    - While the selected unit is wracked with agonies, subtract 2 from that unit's Charge rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "thrill-seekers-emperors-children",
+          name: "Thrill Seekers",
+          label: "Thrill Seekers",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Sorcerer",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "agonising-energies": "Agonising Energies", "bolt-pistol-sorcerer": "Bolt pistol", "force-weapon": "Force weapon" },
+      loadout: {
+        rows: [
+          {
+            name: "Sorcerer",
+            label: "Sorcerer",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["agonising-energies", 1], ["bolt-pistol-sorcerer", 1], ["force-weapon", 1]]] }
+            ],
+            alternate: [],
+            template: [["agonising-energies", 1], ["bolt-pistol-sorcerer", 1], ["force-weapon", 1]],
+            bare: 0,
+            caps: [["agonising-energies", 1], ["bolt-pistol-sorcerer", 1], ["force-weapon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: {
+        ids: ["infractors", "noise-marines", "tormentors"],
+        groups: [
+          {
+            role: "leader",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: null,
+            excludedDetachment: "pactbound-zealots",
+            sharedKeyword: null
+          },
+          {
+            role: "leader",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Chaos Undivided"
+          },
+          {
+            role: "leader",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Nurgle"
+          },
+          {
+            role: "leader",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Khorne"
+          },
+          {
+            role: "leader",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Tzeentch"
+          },
+          {
+            role: "leader",
+            ids: ["chosen", "legionaries", "nemesis-claw", "red-corsairs-raiders"],
+            requiredUnits: null,
+            excludedUnits: null,
+            requiredDetachment: "pactbound-zealots",
+            excludedDetachment: null,
+            sharedKeyword: "Slaanesh"
+          }
+        ]
+      }
+    },
+    {
+      id: "tormentors",
+      name: "Tormentors",
+      aliases: [],
+      bsdata: ["4494-dd7d-69f7-306c"],
+      itemRefs: {
+        "3469-166f-44f3-51b8": "bolt-pistol-tormentors",
+        "8ff6-03ed-5125-9b6d": "boltgun",
+        "ab80-e71b-5a84-2852": "close-combat-weapon-tormentors",
+        "b717-8754-263b-3a20": "meltagun",
+        "ebe3-d83b-5ea7-eed3": "plasma-gun",
+        "e13a-503d-72dc-f4ed": "plasma-pistol-tormentors",
+        "ea86-f483-33bb-182b": "power-sword-tormentors",
+        "7d60-17ec-c8ad-1ba4": "rapture-lash-tormentors"
+      },
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Battleline", "Grenades", "Chaos", "Slaanesh", "Tormentors"],
+      factionKeywords: ["Emperor\u2019s Children"],
+      owned: ["Infantry", "Battleline", "Grenades", "Chaos", "Slaanesh", "Tormentors", "Emperor\u2019s Children"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 85, null, null], [6, 10, 170, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "icon-of-excess-emperors-children",
+        "infiltrators",
+        "objective-defiled-emperors-children",
+        "thrill-seekers-emperors-children"
+      ],
+      profiles: [{ name: "Tormentor", stats: { M: "7\"", T: "5", SV: "3+", W: "2", LD: "6+", OC: "2", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "bolt-pistol-tormentors",
+          name: "Bolt pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Bolt pistol", range: "12\"", a: "1", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Pistol", "Precision"] }
+          ]
+        },
+        {
+          id: "boltgun",
+          name: "Boltgun",
+          type: "ranged",
+          profiles: [{ name: "Boltgun", range: "24\"", a: "2", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Precision"] }]
+        },
+        {
+          id: "close-combat-weapon-tormentors",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close Combat Weapon", range: "Melee", a: "3", skill: "3+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "meltagun",
+          name: "Meltagun",
+          type: "ranged",
+          profiles: [
+            { name: "Meltagun", range: "12\"", a: "1", skill: "3+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2", "Precision"] }
+          ]
+        },
+        {
+          id: "plasma-gun",
+          name: "Plasma gun",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "24\"", a: "1", skill: "3+", s: "7", ap: "-2", d: "1", abilities: ["Precision", "Rapid Fire 1"] },
+            {
+              name: "Supercharge",
+              range: "24\"",
+              a: "1",
+              skill: "3+",
+              s: "8",
+              ap: "-3",
+              d: "2",
+              abilities: ["Hazardous", "Precision", "Rapid Fire 1"]
+            }
+          ]
+        },
+        {
+          id: "plasma-pistol-tormentors",
+          name: "Plasma pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "12\"", a: "1", skill: "3+", s: "7", ap: "-2", d: "1", abilities: ["Pistol", "Precision"] },
+            {
+              name: "Supercharge",
+              range: "12\"",
+              a: "1",
+              skill: "3+",
+              s: "8",
+              ap: "-3",
+              d: "2",
+              abilities: ["Hazardous", "Pistol", "Precision"]
+            }
+          ]
+        },
+        {
+          id: "power-sword-tormentors",
+          name: "Power sword",
+          type: "melee",
+          profiles: [{ name: "Power sword", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "rapture-lash-tormentors",
+          name: "Rapture lash",
+          type: "melee",
+          profiles: [{ name: "Rapture lash", range: "Melee", a: "6", skill: "3+", s: "4", ap: "-1", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "icon-of-excess-emperors-children",
+          name: "Icon of Excess",
+          label: "Icon of Excess",
+          kind: "unit",
+          wargear: "icon-of-excess",
+          phases: ["shooting"],
+          text: "At the end of your Shooting phase or at the end of the Fight phase, if this unit has destroyed one or more enemy units this phase:\n  - This unit must take a Leadership test.\n  - If the triggering leadership roll succeeded, you gain 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "infiltrators",
+          name: "Infiltrators",
+          label: "Infiltrators",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "objective-defiled-emperors-children",
+          name: "Objective Defiled",
+          label: "Objective Defiled",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "At the end of your Command phase, while this unit is within range of an objective marker you control, objective markers this unit controls remain under your control until your opponent's Level of Control over them is greater than yours at the end of a phase.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "thrill-seekers-emperors-children",
+          name: "Thrill Seekers",
+          label: "Thrill Seekers",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Obsessionist",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Tormentor",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "bolt-pistol-tormentors": "Bolt pistol",
+        boltgun: "Boltgun",
+        "close-combat-weapon-tormentors": "Close combat weapon",
+        meltagun: "Meltagun",
+        "plasma-gun": "Plasma gun",
+        "plasma-pistol-tormentors": "Plasma pistol",
+        "power-sword-tormentors": "Power sword",
+        "rapture-lash-tormentors": "Rapture lash",
+        "icon-of-excess": "Icon of Excess"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Obsessionist",
+            label: "Obsessionist",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["bolt-pistol-tormentors", 1]], [["plasma-pistol-tormentors", 1]]] },
+              { picks: 1, repeats: false, choices: [[["power-sword-tormentors", 1]], [["rapture-lash-tormentors", 1]]] }
+            ],
+            alternate: [],
+            template: [["bolt-pistol-tormentors", 1], ["power-sword-tormentors", 1]],
+            bare: 0,
+            caps: [
+              ["bolt-pistol-tormentors", 1],
+              ["plasma-pistol-tormentors", 1],
+              ["power-sword-tormentors", 1],
+              ["rapture-lash-tormentors", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Tormentor",
+            label: "Tormentor",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["icon-of-excess", 1]]] },
+              { picks: 1, repeats: false, choices: [[["boltgun", 1]], [["meltagun", 1]], [["plasma-gun", 1]]] },
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon-tormentors", 1]]] }
+            ],
+            alternate: [],
+            template: [["boltgun", 1], ["close-combat-weapon-tormentors", 1]],
+            bare: 0,
+            caps: [["icon-of-excess", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: "Tormentor", points: [[0, 1, null]], choices: [[["icon-of-excess", 1]]] },
+          { row: "Tormentor", points: [[5, 1, null], [10, 2, null]], choices: [[["meltagun", 1]]] },
+          { row: "Tormentor", points: [[5, 1, null], [10, 2, null]], choices: [[["plasma-gun", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    }
+  ],
+  detachments: [
+    {
+      id: "carnival-of-excess",
+      name: "Carnival of Excess",
+      dp: 3,
+      forceDispositions: ["Priority Assets", "Disruption"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "daemonic-empowerment-emperors-children",
+          name: "Daemonic Empowerment",
+          phases: ["shooting", "fight"],
+          text: "If this unit has the EMPEROR'S CHILDREN keyword, while this unit is within 6\" of a friendly LEGIONS OF EXCESS unit, this unit's weapons gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "empyric-suffusion-carnival-of-excess-emperors-children",
+          name: "Empyric Suffusion",
+          cost: 15,
+          detachmentId: "carnival-of-excess",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Emperor\u2019s Children"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When you target this unit with the Heroic Intervention Stratagem, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dark-blessings-carnival-of-excess-emperors-children",
+          name: "Dark Blessings",
+          cost: 10,
+          detachmentId: "carnival-of-excess",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Emperor\u2019s Children", "Infantry"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When an enemy unit targets this unit, you can use this ability, once per battle per model, until the end of the phase, this model has a 3+ invulnerable save.\nApplies to: EMPEROR\u2019S CHILDREN INFANTRY units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "possessed-blade-carnival-of-excess-emperors-children",
+          name: "Possessed Blade",
+          cost: 35,
+          detachmentId: "carnival-of-excess",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Emperor\u2019s Children"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the start of the battle:\n  - Select one melee weapon equipped by this model; the effects below refer to it as the selected weapon.\n  - Add 1 to the Attacks characteristic of the selected weapon equipped by this model.\nWhen this model is selected to fight, you can use this ability, until the attacking unit finishes resolving its attacks:\n  - Add 1 to the Damage characteristic of the selected weapon equipped by this model.\n  - The selected melee weapon equipped by this model gains [DEVASTATING WOUNDS].\n  - The selected melee weapon equipped by this model gains [HAZARDOUS].\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "warp-walker-carnival-of-excess-emperors-children",
+          name: "Warp Walker",
+          cost: 35,
+          detachmentId: "carnival-of-excess",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Emperor\u2019s Children"], ["Keeper of Secrets"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When this unit ends an Advance move, until the end of the phase, this unit does not make an Advance roll; add 6\" to its Move characteristic instead.\nWhen this unit ends a Normal, Advance or Fall Back move:\n  - The triggering unit can move over enemy models as though they were not there.\n  - This model is eligible to move even if it is within Engagement Range of enemy units.\n  - This model cannot end a move within Engagement Range of any enemy unit, during its Normal, Advance and Fall Back moves.\n  - This unit automatically passes Desperate Escape tests.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "sustained-by-agony-carnival-of-excess-emperors-children",
+          name: "SUSTAINED BY AGONY",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Emperor\u2019s Children"],
+          text: "Each time a friendly EMPEROR'S CHILDREN unit destroys an enemy unit:\n  - Select one friendly LEGIONS OF EXCESS unit that is within 6\" of this unit:\n    - Unless the selected unit has the DAEMONETTES keyword, one model in that unit regains up to 3 lost wounds.\n    - If the selected unit has the DAEMONETTES keyword, return D3+3 destroyed models to that unit, each with its full wounds remaining.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "ecstatic-slaughter-carnival-of-excess-emperors-children",
+          name: "ECSTATIC SLAUGHTER",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Each time a friendly LEGIONS OF EXCESS unit destroys an enemy unit, until the end of the phase:\n  - You can:\n    - The second target is eligible to declare a charge.\n    - If the second target has fought this phase, the second target cannot fight.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "violent-crescendo-carnival-of-excess-emperors-children",
+          name: "VIOLENT CRESCENDO",
+          cp: 2,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Slaanesh"],
+          text: "When this unit ends a Pile-in or Consolidation move, until the end of the phase:\n  - Add 3\" to this unit's Pile-in and Consolidation moves.\n  - This unit must end its move either closer to the closest enemy model or as close as possible to the closest enemy unit, during its Pile-in and Consolidation moves.\nApplies to: SLAANESH units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "sycophantic-surge-carnival-of-excess-emperors-children",
+          name: "SYCOPHANTIC SURGE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["charge"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase:\n  - This unit is eligible to declare a charge in a turn in which it Advanced.\n  - This unit is eligible to declare a charge in a turn in which it Fell Back.\nApplies to: Legions of Excess units.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "uncanny-reactions-carnival-of-excess-emperors-children",
+          name: "UNCANNY REACTIONS",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Slaanesh"],
+          text: "When an enemy unit targets this unit, until the end of the phase, subtract 1 from the attacking unit's Hit rolls.\nApplies to: SLAANESH units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dark-apparitions-carnival-of-excess-emperors-children",
+          name: "DARK APPARITIONS",
+          cp: 2,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Daemonettes"],
+          text: "At the end of your opponent's Fight phase:\n  - This unit must be placed into Strategic Reserves.\n  - While this unit is wholly within 8\" of a friendly EMPEROR'S CHILDREN unit, this unit can be set up on the battlefield from Strategic Reserves using the Deep Strike rules in the Reinforcements step of your next Movement phase more than 6\" away from all enemy models.\nApplies to: DAEMONETTES units.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "coterie-of-the-conceited",
+      name: "Coterie of the Conceited",
+      dp: 3,
+      forceDispositions: ["Priority Assets", "Purge the Foe"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "pledges-to-the-dark-prince-emperors-children",
+          name: "Pledges to the Dark Prince",
+          phases: ["command", "shooting", "fight"],
+          text: "At the start of the battle round, while a friendly model that is the Warlord is on the battlefield, declare a number as your pledge.\nAt the end of the battle round:\n  - If you destroyed at least as many enemy units this battle round as your pledge, you gain a number of Pact points equal to your pledge.\n  - Unless you destroyed at least as many enemy units this battle round as your pledge, friendly models that are the Warlord suffer D3 mortal wounds.\nFriendly EMPEROR'S CHILDREN units gain the following rules:\n  - While you have one or more pact points, you can re-roll Hit rolls of 1.\n  - While you have 3 or more pact points, you can re-roll Wound rolls of 1.\n  - While you have 5 or more pact points, melee weapons equipped by models in this unit gain [LETHAL HITS] and [SUSTAINED HITS 1].\n  - While you have 7 or more pact points, this unit scores Critical Hits on Hit rolls of 5+.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "pledge-of-eternal-servitude-coterie-of-the-conceited-emperors-children",
+          name: "Pledge of Eternal Servitude",
+          cost: 25,
+          detachmentId: "coterie-of-the-conceited",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Emperor\u2019s Children"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "For the rest of the battle, this model takes a Leadership test; if passed, this model is set up again as close as possible to where it was destroyed with D6 wounds remaining.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "pledge-of-dark-glory-coterie-of-the-conceited-emperors-children",
+          name: "Pledge of Dark Glory",
+          cost: 25,
+          detachmentId: "coterie-of-the-conceited",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Emperor\u2019s Children"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this model is leading a unit:\n  - Improve this unit's Leadership characteristic by 1.\n  - Improve this unit's Objective Control characteristic by 1.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "pledge-of-mortal-pain-coterie-of-the-conceited-emperors-children",
+          name: "Pledge of Mortal Pain",
+          cost: 15,
+          detachmentId: "coterie-of-the-conceited",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Emperor\u2019s Children"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the start of your Shooting phase, until the end of the phase:\n  - Select one enemy unit that is within 12\" of this model and visible to this model:\n    - While the selected unit is Battle-shocked, that unit must take a Leadership test, applying -2 to that test.\n    - If the triggering leadership roll was a failure, that unit suffers 3 mortal wounds.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "pledge-of-unholy-fortune-coterie-of-the-conceited-emperors-children",
+          name: "Pledge of Unholy Fortune",
+          cost: 30,
+          detachmentId: "coterie-of-the-conceited",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Emperor\u2019s Children"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "After a Hit roll is made, you can use this ability or after a Wound roll is made, you can use this ability or after a saving throw is made, you can use this ability, once per turn per model, while this unit is not Battle-shocked:\n  Choose one of the following:\n    - One of this unit's Hit rolls counts as 6.\n    - One of this unit's Wound rolls counts as 6.\n    - One of this unit's saving throw rolls counts as 6.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "protection-of-the-dark-prince-coterie-of-the-conceited-emperors-children",
+          name: "PROTECTION OF THE DARK PRINCE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Emperor\u2019s Children"],
+          text: "When damage is allocated to a friendly EMPEROR'S CHILDREN unit, until the end of the phase:\n  - This unit has Feel No Pain 6+.\n  - This unit has Feel No Pain 4+ against mortal wounds.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "unshakeable-opponents-coterie-of-the-conceited-emperors-children",
+          name: "UNSHAKEABLE OPPONENTS",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["command"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Emperor\u2019s Children"],
+          text: "Until the end of the turn:\n  - This unit ignores any modifiers to its Weapon Skill and Ballistic Skill characteristics.\n  - This unit ignores any modifiers to its Hit and Wound rolls.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "embrace-the-pain-coterie-of-the-conceited-emperors-children",
+          name: "EMBRACE THE PAIN",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Emperor\u2019s Children", "Infantry"],
+          text: "At the start of the Fight phase, until the end of the phase:\n  - When an enemy model selects its targets, while the triggering model is within Engagement Range of this unit, the triggering model must target this unit with attacks.\nApplies to: EMPEROR\u2019S CHILDREN INFANTRY units.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "martial-perfection-coterie-of-the-conceited-emperors-children",
+          name: "MARTIAL PERFECTION",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Emperor\u2019s Children"],
+          text: "Until the end of the phase, you can re-roll Hit rolls.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "unbound-arrogance-coterie-of-the-conceited-emperors-children",
+          name: "UNBOUND ARROGANCE",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Each time a friendly EMPEROR'S CHILDREN unit destroys an enemy unit, if (during the Shooting phase and in your turn) or during the Fight phase, you can use this ability, once per battle round, until the end of the phase, you gain 1 Pact Pledge.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "armour-of-abhorrence-coterie-of-the-conceited-emperors-children",
+          name: "ARMOUR OF ABHORRENCE",
+          cp: 1,
+          type: "wargear",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Emperor\u2019s Children"],
+          text: "When an enemy unit targets this unit, until the attacking unit finishes resolving its attacks, worsen the Armour Penetration characteristic of the attacking unit's attacks by 1.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "court-of-the-phoenician",
+      name: "Court of the Phoenician",
+      dp: 2,
+      forceDispositions: ["Purge the Foe"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "sensational-performance-emperors-children",
+          name: "Sensational Performance",
+          phases: ["charge", "fight"],
+          text: "Friendly EMPEROR'S CHILDREN units gain the Sensational Performance ability.\nWhen this unit is selected to fight, if this unit charged this turn, you can use this ability, until the end of the phase:\n  - This unit cannot target enemy units with attacks if the target unit was engaged with this unit at the start of the turn.\n  - This unit cannot target enemy units with attacks if a unit other than this unit has selected the target unit as a target this phase.\n  - Improve the Strength characteristic of melee weapons equipped by models in this unit by 1.\n  - Improve the Armour Penetration characteristic of melee weapons equipped by models in this unit by 1.\nApplies to: EMPEROR'S CHILDREN units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "master-of-the-pageant-emperors-children",
+          name: "Master of the Pageant",
+          phases: ["command"],
+          text: "You gain 1 CP.",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "tears-of-the-phoenix-court-of-the-phoenician-emperors-children",
+          name: "Tears of the Phoenix",
+          cost: 25,
+          detachmentId: "court-of-the-phoenician",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Emperor\u2019s Children"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While making melee attacks, you can use this ability:\n  - This unit ignores any modifiers to its Weapon Skill characteristics with melee weapons.\n  - This unit ignores any modifiers to its Hit and Wound rolls with melee weapons.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "exalted-patron-court-of-the-phoenician-emperors-children",
+          name: "Exalted Patron",
+          cost: 15,
+          detachmentId: "court-of-the-phoenician",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Lord Exultant"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: ["flawless-blades"],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 1\" to this model's Move characteristic.\nApplies to: LORD EXULTANT units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "soulstain-made-manifest-court-of-the-phoenician-emperors-children",
+          name: "Soulstain Made Manifest",
+          cost: 15,
+          detachmentId: "court-of-the-phoenician",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Emperor\u2019s Children"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the start of the Fight phase, you can use this ability, select one enemy unit that is within Engagement Range of this model. That unit must take a Battle-shock test, applying -1 to that test.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "spiritsliver-court-of-the-phoenician-emperors-children",
+          name: "Spiritsliver",
+          cost: 20,
+          detachmentId: "court-of-the-phoenician",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Daemon Prince", "Emperor\u2019s Children"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 1 to the Attacks characteristic of melee weapons equipped by this model.\nAdd 1 to the Strength characteristic of melee weapons equipped by this model.\nApplies to: EMPEROR\u2019S CHILDREN DAEMON PRINCE units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "contemptuous-disregard-court-of-the-phoenician-emperors-children",
+          name: "CONTEMPTUOUS DISREGARD",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Emperor\u2019s Children"],
+          text: "When the attack's S is more than the target's T, until the end of the phase, subtract 1 from the attacking unit's Wound rolls.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "prideful-superiority-court-of-the-phoenician-emperors-children",
+          name: "PRIDEFUL SUPERIORITY",
+          cp: 2,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Emperor\u2019s Children"],
+          text: "Against CHARACTER targets, until the end of the phase:\n  - You can re-roll Hit rolls.\n  - You can re-roll Wound rolls.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "sinuous-breach-court-of-the-phoenician-emperors-children",
+          name: "SINUOUS BREACH",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["charge", "movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Daemon", "Emperor\u2019s Children"],
+          text: "When this unit ends a Normal, Advance or Charge move, until the end of the phase, this unit can move over terrain features as though they were not there; this unit ignores vertical distances when it moves.\nApplies to: EMPEROR\u2019S CHILDREN DAEMON units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "close-quarters-excruciation-court-of-the-phoenician-emperors-children",
+          name: "CLOSE-QUARTERS EXCRUCIATION",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Emperor\u2019s Children"],
+          text: "While the target is within 12\" of the attacking unit, until the end of the phase:\n  - Improve EMPEROR'S CHILDREN models in this unit's Strength characteristic by 1.\n  - Improve EMPEROR'S CHILDREN models in this unit's Armour Penetration characteristic by 1.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "euphoric-inspiration-court-of-the-phoenician-emperors-children",
+          name: "EUPHORIC INSPIRATION",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["charge"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Daemon", "Emperor\u2019s Children"],
+          text: "Until the end of the phase, while a friendly EMPEROR'S CHILDREN unit is within 6\" of this unit, you can re-roll the Charge roll for that unit.\nApplies to: EMPEROR\u2019S CHILDREN DAEMON units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "catalytic-stimulus-court-of-the-phoenician-emperors-children",
+          name: "CATALYTIC STIMULUS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Emperor\u2019s Children"],
+          text: "After an enemy unit shoots, this unit can make a Surge move of up to D6\".\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: "provisional"
+        }
+      ]
+    },
+    {
+      id: "elegant-brutes",
+      name: "Elegant Brutes",
+      dp: 1,
+      forceDispositions: ["Take and Hold"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "eager-to-kill-emperors-children",
+          name: "Eager to Kill",
+          phases: ["charge"],
+          text: "When a friendly EMPEROR'S CHILDREN TERMINATOR unit is set up, until the end of the turn, add 1 to that unit's Charge rolls.\nApplies to: EMPEROR\u2019S CHILDREN TERMINATOR units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "cacophonic-accompaniment-elegant-brutes-emperors-children",
+          name: "Cacophonic Accompaniment",
+          cost: 20,
+          detachmentId: "elegant-brutes",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["lord-kakophonist", ["Emperor\u2019s Children"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This model gains the Deep Strike ability.\nRanged weapons equipped by models in this unit gain [IGNORES COVER].\nApplies to: EMPEROR\u2019S CHILDREN LORD KAKOPHONIST units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "frenzied-ferocity-upgrade-elegant-brutes-emperors-children",
+          name: "Frenzied Ferocity (Upgrade)",
+          cost: 15,
+          detachmentId: "elegant-brutes",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Emperor\u2019s Children", "Terminator Squad"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit's weapons gain [SUSTAINED HITS 1].\nApplies to: EMPEROR\u2019S CHILDREN TERMINATOR SQUAD units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "delight-in-agony-elegant-brutes-emperors-children",
+          name: "DELIGHT IN AGONY",
+          cp: 1,
+          type: null,
+          phases: ["shooting", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Emperor\u2019s Children", "Terminator"],
+          text: "When an enemy unit targets a friendly EMPEROR'S CHILDREN TERMINATOR unit, when the attack's S is more than the target's T, until the end of the phase, subtract 1 from the attacking unit's Wound rolls.\nApplies to: EMPEROR\u2019S CHILDREN TERMINATOR units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "warp-plunge-elegant-brutes-emperors-children",
+          name: "WARP PLUNGE",
+          cp: 1,
+          type: null,
+          phases: ["fight"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Emperor\u2019s Children", "Terminator"],
+          text: "At the end of your opponent's Fight phase, this unit can be placed into Strategic Reserves.\nApplies to: EMPEROR\u2019S CHILDREN TERMINATOR units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "psychedelic-soulflame-elegant-brutes-emperors-children",
+          name: "PSYCHEDELIC SOULFLAME",
+          cp: 1,
+          type: null,
+          phases: ["shooting", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Emperor\u2019s Children", "Terminator"],
+          text: "When a friendly EMPEROR'S CHILDREN TERMINATOR unit is selected to shoot or fight, until the end of the phase, improve that unit's Strength characteristic by 2.\nApplies to: EMPEROR\u2019S CHILDREN TERMINATOR units.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "frenzied-host",
+      name: "Frenzied Host",
+      dp: 1,
+      forceDispositions: ["Reconnaissance"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "frantic-focus-emperors-children",
+          name: "Frantic Focus",
+          phases: ["movement", "shooting", "fight"],
+          text: "When a friendly BATTLELINE EMPEROR'S CHILDREN unit is selected to make an Advance or Fall Back move, until the end of the turn, the weapons of friendly BATTLELINE models in that unit gain [SUSTAINED HITS 1].\nApplies to: EMPEROR\u2019S CHILDREN BATTLELINE units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "euphoric-crown-frenzied-host-emperors-children",
+          name: "Euphoric Crown",
+          cost: 20,
+          detachmentId: "frenzied-host",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["lord-exultant", ["Emperor\u2019s Children"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Improve the Strength characteristic of melee weapons equipped by this model by 1.\nApplies to: EMPEROR\u2019S CHILDREN LORD EXULTANT units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "howling-plate-frenzied-host-emperors-children",
+          name: "Howling Plate",
+          cost: 20,
+          detachmentId: "frenzied-host",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["lord-exultant", ["Emperor\u2019s Children"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Improve the Armour Penetration characteristic of ranged weapons equipped by models in this unit by 1.\nApplies to: EMPEROR\u2019S CHILDREN LORD EXULTANT units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "agonised-cacophony-frenzied-host-emperors-children",
+          name: "AGONISED CACOPHONY",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Battleline", "Emperor\u2019s Children"],
+          text: "At the start of your Shooting phase, until the end of the phase, select one enemy unit visible to this model that is within 12\" of this unit. Add 6\" to that unit's detection range.\nApplies to: EMPEROR\u2019S CHILDREN BATTLELINE units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "absolute-sensory-overload-frenzied-host-emperors-children",
+          name: "ABSOLUTE SENSORY OVERLOAD",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Battleline", "Emperor\u2019s Children"],
+          text: "When a friendly BATTLELINE EMPEROR'S CHILDREN unit is selected to shoot, until the end of the phase, those attacks do not stop that unit from being hidden.\nApplies to: EMPEROR\u2019S CHILDREN BATTLELINE units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "possessive-mania-frenzied-host-emperors-children",
+          name: "POSSESSIVE MANIA",
+          cp: 1,
+          type: null,
+          phases: ["shooting", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Battleline", "Emperor\u2019s Children"],
+          text: "When an enemy unit targets a friendly BATTLELINE EMPEROR'S CHILDREN unit, while the target is within range of an objective marker, until the attacking unit finishes resolving its attacks, worsen the Armour Penetration characteristic of the attacking unit's attacks by 1.\nApplies to: EMPEROR\u2019S CHILDREN BATTLELINE units.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "mercurial-host",
+      name: "Mercurial Host",
+      dp: 2,
+      forceDispositions: ["Reconnaissance"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "quicksilver-grace-emperors-children",
+          name: "Quicksilver Grace",
+          phases: ["movement"],
+          text: "You can re-roll the Advance roll for friendly EMPEROR'S CHILDREN units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "steeped-in-suffering-mercurial-host-emperors-children",
+          name: "Steeped in Suffering",
+          cost: 20,
+          detachmentId: "mercurial-host",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Emperor\u2019s Children"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While the target unit is below its Starting Strength:\n  - Add 1 to this unit's Hit rolls.\n  - While the target unit is Below Half-strength, add 1 to this unit's Wound rolls.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "intoxicating-musk-mercurial-host-emperors-children",
+          name: "Intoxicating Musk",
+          cost: 20,
+          detachmentId: "mercurial-host",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Emperor\u2019s Children"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Against melee attacks, when the attack's S is more than the target's T, subtract 1 from the attacking unit's Wound rolls.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "tactical-perfection-mercurial-host-emperors-children",
+          name: "Tactical Perfection",
+          cost: 15,
+          detachmentId: "mercurial-host",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Emperor\u2019s Children"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "After deployment, you can use this ability:\n  - Select up to 2 friendly EMPEROR'S CHILDREN units:\n    - For each selected unit:\n      - That unit can be set up on the battlefield.\n      - That unit can be placed into Strategic Reserves, ignoring any limits on units in Strategic Reserves.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "loathsome-dexterity-mercurial-host-emperors-children",
+          name: "Loathsome Dexterity",
+          cost: 10,
+          detachmentId: "mercurial-host",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Emperor\u2019s Children"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When this unit ends a Normal, Advance or Fall Back move:\n  - The triggering unit can move over enemy models as though they were not there.\n  - This model is eligible to move even if it is within Engagement Range of enemy units.\n  - This model cannot end a move within Engagement Range of any enemy unit, during its Normal, Advance and Fall Back moves.\n  - This unit automatically passes Desperate Escape tests.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "violent-excess-mercurial-host-emperors-children",
+          name: "VIOLENT EXCESS",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Emperor\u2019s Children"],
+          text: "Until the end of the phase, melee weapons equipped by models in this unit gain [SUSTAINED HITS 1].\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "combat-stimms-mercurial-host-emperors-children",
+          name: "COMBAT STIMMS",
+          cp: 2,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Emperor\u2019s Children", "Infantry"],
+          text: "When an enemy unit targets this unit, until the end of the phase, subtract 1 from the attacking unit's Wound rolls.\nApplies to: EMPEROR\u2019S CHILDREN INFANTRY units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "honour-the-prince-mercurial-host-emperors-children",
+          name: "HONOUR THE PRINCE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Emperor\u2019s Children", "Infantry"],
+          text: "When this unit starts an Advance move, until the end of the phase, this unit does not make an Advance roll; add 6\" to its Move characteristic instead.\nApplies to: EMPEROR\u2019S CHILDREN INFANTRY units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dark-vigour-mercurial-host-emperors-children",
+          name: "DARK VIGOUR",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Emperor\u2019s Children"],
+          text: "Each time an enemy unit ends a Normal, Advance or Fall Back move, this unit can make a Normal move of up to 6\".\nApplies to: all units (excluding BEASTS or VEHICLE units).",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "capricious-reactions-mercurial-host-emperors-children",
+          name: "CAPRICIOUS REACTIONS",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Emperor\u2019s Children"],
+          text: "When an enemy unit targets this unit, until the end of the phase, subtract 1 from the attacking unit's Hit rolls.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "cruel-raiders-mercurial-host-emperors-children",
+          name: "CRUEL RAIDERS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Emperor\u2019s Children"],
+          text: "At the end of your opponent's Fight phase, this unit can be placed into Strategic Reserves.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "peerless-bladesmen",
+      name: "Peerless Bladesmen",
+      dp: 2,
+      forceDispositions: ["Priority Assets"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "exquisite-swordsmanship-emperors-children",
+          name: "Exquisite Swordsmanship",
+          phases: ["shooting", "charge", "fight"],
+          text: "When a friendly EMPEROR'S CHILDREN unit is selected to fight, if the triggering unit charged this turn, until the attacking unit finishes resolving its attacks:\n  Choose one of the following:\n    - Melee weapons equipped by that unit gain [LETHAL HITS].\n    - Melee weapons equipped by that unit gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "faultless-opportunist-peerless-bladesmen-emperors-children",
+          name: "Faultless Opportunist",
+          cost: 15,
+          detachmentId: "peerless-bladesmen",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Emperor\u2019s Children"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "You can use this ability: This unit is eligible to be targeted with the Heroic Intervention Stratagem even if it has already been targeted with that Stratagem this phase.\nReduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.\nThis unit's Heroic Intervention ability has no limit on its number of uses, and this use does not count toward that ability's limit for other units.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "blinding-speed-peerless-bladesmen-emperors-children",
+          name: "Blinding Speed",
+          cost: 25,
+          detachmentId: "peerless-bladesmen",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Emperor\u2019s Children"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the start of the Fight phase, you can use this ability, once per battle per model, until the end of the phase, this unit gains the Fights First ability.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "distortion-peerless-bladesmen-emperors-children",
+          name: "Distortion",
+          cost: 25,
+          detachmentId: "peerless-bladesmen",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Emperor\u2019s Children"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 1 to the Attacks characteristic of melee weapons equipped by this model.\nAdd 1 to the Damage characteristic of melee weapons equipped by this model.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "rise-to-the-challenge-peerless-bladesmen-emperors-children",
+          name: "Rise to the Challenge",
+          cost: 30,
+          detachmentId: "peerless-bladesmen",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Emperor\u2019s Children", "Infantry"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Once per battle per unit, while 3 or more models in this model are within Engagement Range of an enemy model, until the end of the phase:\n  - This model is eligible to fight even if it has already fought this phase.\n  - This model resolves the Exquisite Swordsmanship ability now.\nApplies to: EMPEROR\u2019S CHILDREN INFANTRY units.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      stratagems: [
+        {
+          id: "deft-parry-peerless-bladesmen-emperors-children",
+          name: "DEFT PARRY",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Emperor\u2019s Children"],
+          text: "When an enemy unit targets this unit, until the end of the phase, subtract 1 from the attacking unit's Hit rolls.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "death-ecstasy-peerless-bladesmen-emperors-children",
+          name: "DEATH ECSTASY",
+          cp: 2,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Emperor\u2019s Children"],
+          text: "When an enemy unit targets this unit, until the end of the phase:\n  - When a model in this unit is destroyed, unless the triggering unit has fought this phase, do not remove that model yet; after the attacking unit has finished making its attacks, it can fight; then remove it.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "incessant-violence-peerless-bladesmen-emperors-children",
+          name: "INCESSANT VIOLENCE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase, this unit can Consolidate up to 6\".\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "cruel-bladesman-peerless-bladesmen-emperors-children",
+          name: "CRUEL BLADESMAN",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Emperor\u2019s Children"],
+          text: "Until the end of the phase, improve the Armour Penetration characteristic of melee weapons equipped by models in this unit by 1.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "terrifying-spectacle-peerless-bladesmen-emperors-children",
+          name: "TERRIFYING SPECTACLE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase, enemy units within 6\" must take a Battle-shock test.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "cut-down-the-weak-peerless-bladesmen-emperors-children",
+          name: "CUT DOWN THE WEAK",
+          cp: 2,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Each time an enemy unit Falls Back during your opponent's Movement phase, you can use this ability, until the end of the phase, this unit can declare a charge.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: "provisional"
+        }
+      ]
+    },
+    {
+      id: "rapid-evisceration",
+      name: "Rapid Evisceration",
+      dp: 2,
+      forceDispositions: ["Disruption"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "mechanised-murder-emperors-children",
+          name: "Mechanised Murder",
+          phases: ["movement", "shooting", "fight"],
+          text: "If the attacking unit has the TRANSPORT keyword or if the attacking unit disembarked from a Transport this turn:\n  - You can re-roll Hit rolls of 1 for attacks made by friendly EMPEROR'S CHILDREN models.\n  - You can re-roll Wound rolls of 1 for attacks made by friendly EMPEROR'S CHILDREN models.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "sublime-prescience-rapid-evisceration-emperors-children",
+          name: "Sublime Prescience",
+          cost: 25,
+          detachmentId: "rapid-evisceration",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Emperor\u2019s Children", "Infantry"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Once per turn per model, during your Movement phase, until the end of the phase, you can use this ability:\n  - Select one friendly EMPEROR'S CHILDREN TRANSPORT unit that is in Strategic Reserves. That unit can be set up on the battlefield, treating the battle round as 1 higher than it is.\nApplies to: EMPEROR\u2019S CHILDREN INFANTRY units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "spearhead-striker-rapid-evisceration-emperors-children",
+          name: "Spearhead Striker",
+          cost: 20,
+          detachmentId: "rapid-evisceration",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Emperor\u2019s Children", "Infantry"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When this unit disembarks from a Transport, you can use this ability, until the end of the turn:\n  - You can re-roll the Charge roll.\n  - Enemy units cannot target this unit with the Fire Overwatch Stratagem.\nApplies to: EMPEROR\u2019S CHILDREN INFANTRY units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "accomplished-tactician-rapid-evisceration-emperors-children",
+          name: "Accomplished Tactician",
+          cost: 35,
+          detachmentId: "rapid-evisceration",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Emperor\u2019s Children", "Infantry"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "After an enemy unit shoots, you can use this ability, once per turn per model, during your opponent's Shooting phase, until the end of the phase:\n  - Select one friendly EMPEROR'S CHILDREN unit within 9\" of this model that was hit by an attack made by the triggering unit during that shooting sequence (referred to below as the outer):\n    - Select one friendly TRANSPORT unit if the chosen outer is wholly within 6\" of this unit and the chosen outer is able to embark within that Transport (referred to below as the inner). The chosen outer is eligible to embark into the chosen inner.\nApplies to: EMPEROR\u2019S CHILDREN INFANTRY units.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "heretek-adept-rapid-evisceration-emperors-children",
+          name: "Heretek Adept",
+          cost: 35,
+          detachmentId: "rapid-evisceration",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Emperor\u2019s Children", "Infantry"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "After a saving throw made for a friendly EMPEROR'S CHILDREN VEHICLE model is failed, you can use this ability, once per battle round per model, while the triggering model is within 6\" of this model, each time an attack is allocated to the triggering model, change the Damage of that attack to 0.\nApplies to: EMPEROR\u2019S CHILDREN INFANTRY units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "on-to-the-next-rapid-evisceration-emperors-children",
+          name: "ON TO THE NEXT",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "At the end of the Fight phase, while the first target is wholly within 6\" of the second target, until the end of the phase:\n  - The first target is eligible to embark into the second target.\n  - The first target is eligible to embark into the second target even if it disembarked this turn.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "advance-and-claim-rapid-evisceration-emperors-children",
+          name: "ADVANCE AND CLAIM",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Emperor\u2019s Children", "Transport"],
+          text: "Select one objective marker your unit controls (referred to below as the objective marker): objective markers this unit controls remain under your control until your opponent's Level of Control over them is greater than yours at the end of a phase.\nApplies to: EMPEROR\u2019S CHILDREN TRANSPORT units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dynamic-breakthrough-rapid-evisceration-emperors-children",
+          name: "DYNAMIC BREAKTHROUGH",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Emperor\u2019s Children", "Vehicle"],
+          text: "When this unit ends a move, until the end of the phase:\n  - This unit can move over enemy models (excluding MONSTER and VEHICLE models) as though they were not there, during its Normal, Advance, Fall Back and Charge moves.\n  - This model is eligible to move even if it is within Engagement Range of enemy units.\n  - This model cannot end a move within Engagement Range of any enemy unit.\n  - This unit automatically passes Desperate Escape tests.\nApplies to: EMPEROR\u2019S CHILDREN VEHICLE units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "ceaseless-onslaught-rapid-evisceration-emperors-children",
+          name: "CEASELESS ONSLAUGHT",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["charge"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase, this unit is eligible to declare a charge in a turn in which it disembarked.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "reactive-disembarkation-rapid-evisceration-emperors-children",
+          name: "REACTIVE DISEMBARKATION",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When an enemy unit targets this unit during your opponent's Shooting phase, you can use this ability, until the end of the phase, select one friendly EMPEROR\u2019S CHILDREN unit that is embarked with this unit. That unit can disembark, ending that move wholly within 6\" of this unit.\nApplies to: EMPEROR\u2019S CHILDREN TRANSPORT units.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "outflanking-strike-rapid-evisceration-emperors-children",
+          name: "OUTFLANKING STRIKE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "At the end of your opponent's Fight phase, you can use this ability, until the end of the phase, this unit can be placed into Strategic Reserves.\nApplies to: EMPEROR\u2019S CHILDREN TRANSPORT units.",
+          generated: true,
+          quality: "provisional"
+        }
+      ]
+    },
+    {
+      id: "slaaneshs-chosen",
+      name: "Slaanesh\u2019s Chosen",
+      dp: 1,
+      forceDispositions: ["Purge the Foe"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "internal-rivalries-emperors-children",
+          name: "Internal Rivalries",
+          phases: ["movement", "shooting", "charge", "fight"],
+          text: "If this unit has the EMPEROR'S CHILDREN keyword and this unit has the CHARACTER keyword:\n  - This unit ignores any modifiers to its characteristics.\n  - This unit ignores any modifiers to its Advance rolls.\n  - This unit ignores any modifiers to its Charge rolls.\n  - You can re-roll failed Wound rolls.",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "eager-to-prove-slaaneshs-chosen-emperors-children",
+          name: "Eager to Prove",
+          cost: 15,
+          detachmentId: "slaaneshs-chosen",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Emperor\u2019s Children"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "You can re-roll the Charge roll.\nWhile this unit is designated as Favoured Champions, add 2\" to this unit's Move characteristic.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "repulsed-by-weakness-slaaneshs-chosen-emperors-children",
+          name: "Repulsed by Weakness",
+          cost: 25,
+          detachmentId: "slaaneshs-chosen",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Emperor\u2019s Children"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Each time an enemy unit (excluding MONSTER or VEHICLE units) starts a Fall Back move, while the triggering unit is within Engagement Range of this unit:\n  - While this unit is designated as Favoured Champions, the triggering unit must take a Desperate Escape test, applying -1 to that test.\n  - While this unit is not designated as Favoured Champions, the triggering unit must take a Desperate Escape test.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "proud-and-vainglorious-slaaneshs-chosen-emperors-children",
+          name: "Proud and Vainglorious",
+          cost: 20,
+          detachmentId: "slaaneshs-chosen",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Emperor\u2019s Children"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Choose one of the following:\n  - You can re-roll the Leadership roll.\n  - You can re-roll the Battle-shock roll.\nWhile this unit is designated as Favoured Champions, add 1 to this unit's Objective Control characteristic.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "slayer-of-champions-slaaneshs-chosen-emperors-children",
+          name: "Slayer of Champions",
+          cost: 15,
+          detachmentId: "slaaneshs-chosen",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Emperor\u2019s Children"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Melee weapons equipped by this model gain [PRECISION].\nWhile making melee attacks against CHARACTER targets:\n  - Improve this model's Strength characteristic by 1.\n  - Improve this model's Armour Penetration characteristic by 1.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "devoted-duellists-slaaneshs-chosen-emperors-children",
+          name: "DEVOTED DUELLISTS",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Character", "Emperor\u2019s Children"],
+          text: "Select one enemy unit (your Devoted Duellists Target). Until the end of the phase, each time a friendly unit makes an attack against it, melee weapons equipped by models in this unit gain [SUSTAINED HITS 1].\nApplies to: EMPEROR\u2019S CHILDREN CHARACTER units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "beautiful-death-slaaneshs-chosen-emperors-children",
+          name: "BEAUTIFUL DEATH",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Character", "Emperor\u2019s Children"],
+          text: "When an enemy unit targets this unit, until the end of the phase:\n  - When a model in this unit is destroyed:\n    - Unless the triggering unit has fought this phase, while this unit is designated as Favoured Champions, roll one D6+1. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.\n    - Unless the triggering unit has fought this phase, while this unit is not designated as Favoured Champions, roll one D6. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.\nApplies to: EMPEROR\u2019S CHILDREN CHARACTER units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "heightened-jealousy-slaaneshs-chosen-emperors-children",
+          name: "HEIGHTENED JEALOUSY",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "If this unit has the CHARACTER keyword, until the end of the phase, add 1 to friendly units' Strength characteristic.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "diabolic-majesty-slaaneshs-chosen-emperors-children",
+          name: "DIABOLIC MAJESTY",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Emperor\u2019s Children"],
+          text: "Each time a friendly CHARACTER EMPEROR'S CHILDREN unit becomes favoured-champions, once per battle round per army, while an enemy unit is within 6\" of this unit, that unit must take a Battle-shock test, applying -1 to that test.\nApplies to: EMPEROR\u2019S CHILDREN units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "refusal-to-be-outdone-slaaneshs-chosen-emperors-children",
+          name: "REFUSAL TO BE OUTDONE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["charge"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase, you can re-roll the Charge roll.\nApplies to: EMPEROR\u2019S CHILDREN CHARACTER units.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "vengeful-surge-slaaneshs-chosen-emperors-children",
+          name: "VENGEFUL SURGE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "After an enemy unit shoots, if the triggering unit has selected the Stratagem's target as a target this phase and during the Shooting phase and in your opponent's turn and the Stratagem's target is a friendly CHARACTER EMPEROR'S CHILDREN unit that is unengaged, you can use this ability, until the end of the phase, this unit can make a Surge move of up to D6\".\nApplies to: EMPEROR\u2019S CHILDREN CHARACTER units.",
+          generated: true,
+          quality: "provisional"
+        }
+      ]
+    },
+    {
+      id: "spectacle-of-slaughter",
+      name: "Spectacle of Slaughter",
+      dp: 1,
+      forceDispositions: ["Disruption"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "entitled-to-victory-emperors-children",
+          name: "Entitled to Victory",
+          phases: ["fight"],
+          text: "Friendly FLAWLESS BLADES units gain the Fights First ability.\nApplies to: EMPEROR\u2019S CHILDREN FLAWLESS BLADES units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "eager-patrons-upgrade-spectacle-of-slaughter-emperors-children",
+          name: "Eager Patrons (Upgrade)",
+          cost: 20,
+          detachmentId: "spectacle-of-slaughter",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["flawless-blades", ["Emperor\u2019s Children"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 2\" to this unit's Move characteristic.\nApplies to: EMPEROR\u2019S CHILDREN FLAWLESS BLADES units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "beguiling-grotesquerie-upgrade-spectacle-of-slaughter-emperors-children",
+          name: "Beguiling Grotesquerie (Upgrade)",
+          cost: 15,
+          detachmentId: "spectacle-of-slaughter",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["flawless-blades", ["Emperor\u2019s Children"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Your opponent cannot target this unit with Overwatch.\nApplies to: EMPEROR\u2019S CHILDREN FLAWLESS BLADES units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "honour-is-for-fools-spectacle-of-slaughter-emperors-children",
+          name: "HONOUR IS FOR FOOLS",
+          cp: 1,
+          type: null,
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Flawless Blades"],
+          text: "When a friendly FLAWLESS BLADES unit is selected to fight, until the end of the phase, melee weapons equipped by models in that unit gain [PRECISION].\nApplies to: FLAWLESS BLADES units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "intoxicated-by-triumph-spectacle-of-slaughter-emperors-children",
+          name: "INTOXICATED BY TRIUMPH",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Flawless Blades"],
+          text: "Each time an enemy unit Falls Back, while the triggering unit was engaged with a friendly FLAWLESS BLADES unit at the start of the phase and this unit is unengaged, this unit can make a Normal move of up to D3+3\".\nApplies to: FLAWLESS BLADES units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "single-minded-strike-spectacle-of-slaughter-emperors-children",
+          name: "SINGLE-MINDED STRIKE",
+          cp: 1,
+          type: null,
+          phases: ["charge"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Flawless Blades"],
+          text: "Each time a friendly FLAWLESS BLADES unit ends a Charge move, until the end of the phase, that unit can move over models (excluding MONSTER and VEHICLE models) as though they were not there.\nApplies to: FLAWLESS BLADES units.",
+          generated: true,
+          quality: null
+        }
+      ]
+    }
+  ]
+});

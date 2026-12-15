@@ -4,6 +4,9 @@
   <script language="JScript" src="core-official.js"/>
   <script language="JScript" src="rules.js"/>
   <script language="JScript" src="play.js"/>
+  <script language="JScript" src="damage.js"/>
+  <script language="JScript" src="listimport.js"/>
   <script language="JScript" src="app.js"/>
+  <script language="JScript" src="tools/fixtures-import.js"/>
   <script language="JScript" src="rules.test.js"/>
 </job>

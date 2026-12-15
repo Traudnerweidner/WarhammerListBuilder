@@ -1,0 +1,40 @@
+{
+  "hinweis": "Eigene englische Regeltexte für Regeln ohne Text im Datensatz. 'text' ausfüllen und im Ordner tools/ 'npm run build-data' ausführen. Ausgefüllte Einträge haben Vorrang vor generierten Beschreibungen; ein Eintrag mit 'text' kann auch eine ungenaue generierte Beschreibung ersetzen, dazu den Eintrag mit dem Schlüssel (z. B. \"stratagem:<id>\") von Hand hinzufügen. Leere Einträge werden bei jedem Lauf neu erzeugt.",
+  "entries": {
+    "stratagem:irresistible-will-synaptic-nexus-tyranids": {
+      "name": "IRRESISTIBLE WILL",
+      "where": [
+        "Detachment Synaptic Nexus"
+      ],
+      "text": ""
+    },
+    "stratagem:replenishing-swarms-subterranean-assault-tyranids": {
+      "name": "REPLENISHING SWARMS",
+      "where": [
+        "Detachment Subterranean Assault"
+      ],
+      "text": ""
+    },
+    "stratagem:tunnel-network-subterranean-assault-tyranids": {
+      "name": "TUNNEL NETWORK",
+      "where": [
+        "Detachment Subterranean Assault"
+      ],
+      "text": ""
+    },
+    "stratagem:unending-waves-unending-swarm-tyranids": {
+      "name": "UNENDING WAVES",
+      "where": [
+        "Detachment Unending Swarm"
+      ],
+      "text": ""
+    },
+    "stratagem:unseen-lurkers-vanguard-onslaught-tyranids": {
+      "name": "UNSEEN LURKERS",
+      "where": [
+        "Detachment Vanguard Onslaught"
+      ],
+      "text": ""
+    }
+  }
+}

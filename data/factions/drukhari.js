@@ -1,1 +1,7131 @@
-FACTION_LIBRARY.register({"id":"drukhari","name":"Drukhari","parentId":null,"keywords":["Aeldari","Drukhari"],"alliance":"Xenos","armyRules":[{"id":"power-from-pain-drukhari","name":"Power From Pain","text":"","sections":[],"phases":[]},{"id":"corsairs-and-travelling-players-drukhari","name":"Corsairs and Travelling Players","text":"","sections":[],"phases":[]}],"keywordLimits":[{"keywords":["Death Jester"],"max":1,"mode":"units","exempt":[]},{"keywords":["Shadowseer"],"max":1,"mode":"units","exempt":[]},{"keywords":["Troupe Master"],"max":1,"mode":"units","exempt":[]}],"choiceGroups":[],"units":[{"id":"archon","name":"Archon","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Kabal","Character","Aeldari","Archon"],"factionKeywords":["Drukhari"],"owned":["Infantry","Kabal","Character","Aeldari","Archon","Drukhari"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,80,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["devious-mastermind-drukhari","hatred-eternal-drukhari","leader","overlord-drukhari","shadowfield-drukhari","soul-trap-drukhari","power-from-pain-drukhari"],"profiles":[{"name":"Archon","stats":{"M":"7\"","T":"3","SV":"4+","W":"4","LD":"6+","OC":"1","INV":"2+"},"notes":""}],"base":"32mm","weapons":[{"id":"agoniser","name":"Agoniser","type":"melee","profiles":[{"name":"Agoniser","range":"Melee","a":"6","skill":"2+","s":"3","ap":"-2","d":"1","abilities":["Anti-Infantry 3+"]}]},{"id":"blast-pistol-archon","name":"Blast pistol","type":"ranged","profiles":[{"name":"Blast pistol","range":"6\"","a":"1","skill":"2+","s":"8","ap":"-3","d":"D3","abilities":["Pistol"]}]},{"id":"huskblade","name":"Huskblade","type":"melee","profiles":[{"name":"Huskblade","range":"Melee","a":"4","skill":"2+","s":"3","ap":"-2","d":"3","abilities":["Devastating Wounds"]}]},{"id":"master-crafted-power-weapon","name":"Master\u2011crafted power weapon","type":"melee","profiles":[{"name":"Master\u2011crafted power weapon","range":"Melee","a":"5","skill":"2+","s":"4","ap":"-2","d":"2","abilities":[]}]},{"id":"splinter-pistol-archon","name":"Splinter pistol","type":"ranged","profiles":[{"name":"Splinter pistol","range":"12\"","a":"1","skill":"2+","s":"2","ap":"0","d":"1","abilities":["Anti-Infantry 3+","Assault","Pistol"]}]}],"abilities":[{"id":"devious-mastermind-drukhari","name":"Devious Mastermind","label":"Devious Mastermind","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"hatred-eternal-drukhari","name":"Hatred Eternal","label":"Hatred Eternal","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"overlord-drukhari","name":"Overlord","label":"Overlord","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"shadowfield-drukhari","name":"Shadowfield","label":"Shadowfield","kind":"unit","wargear":"shadowfield","phases":[],"text":""},{"id":"soul-trap-drukhari","name":"Soul Trap","label":"Soul Trap","kind":"unit","wargear":"soul-trap","phases":["shooting","fight"],"text":""},{"id":"power-from-pain-drukhari","name":"Power From Pain","label":"Power From Pain","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Archon","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"agoniser":"Agoniser","blast-pistol-archon":"Blast pistol","huskblade":"Huskblade","master-crafted-power-weapon":"Master\u2011crafted power weapon","splinter-pistol-archon":"Splinter pistol","shadowfield":"Shadowfield","soul-trap":"Soul trap"},"loadout":{"rows":[{"name":"Archon","label":"Archon","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["agoniser",1]],[["huskblade",1]],[["master-crafted-power-weapon",1]]]},{"picks":1,"repeats":false,"choices":[[["blast-pistol-archon",1]],[["soul-trap",1]],[["splinter-pistol-archon",1]]]},{"picks":1,"repeats":false,"choices":[[["shadowfield",1]]]}],"alternate":[],"template":[["huskblade",1],["splinter-pistol-archon",1]],"bare":0,"caps":[["agoniser",1],["blast-pistol-archon",1],["huskblade",1],["master-crafted-power-weapon",1],["shadowfield",1],["soul-trap",1],["splinter-pistol-archon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[2],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["hand-of-the-archon","incubi","kabalite-warriors"],"groups":[]}},{"id":"cronos","name":"Cronos","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Haemonculus Covens","Fly","Aeldari","Cronos"],"factionKeywords":["Drukhari"],"owned":["Monster","Haemonculus Covens","Fly","Aeldari","Cronos","Drukhari"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,55,null,null],[2,null,100,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","feel-no-pain","pain-engine-drukhari","pain-parasite-drukhari","power-from-pain-drukhari"],"profiles":[{"name":"Cronos","stats":{"M":"7\"","T":"7","SV":"3+","W":"7","LD":"7+","OC":"2","INV":"6+"},"notes":""}],"base":"Flying base (large)","weapons":[{"id":"spirit-leech-tentacles","name":"Spirit-leech tentacles","type":"melee","profiles":[{"name":"Spirit-leech tentacles","range":"Melee","a":"6","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Anti-Infantry 2+"]}]},{"id":"spirit-syphon","name":"Spirit syphon","type":"ranged","profiles":[{"name":"Spirit syphon","range":"12\"","a":"D6","skill":"N/A","s":"5","ap":"-1","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"spirit-vortex","name":"Spirit vortex","type":"ranged","profiles":[{"name":"Spirit vortex","range":"18\"","a":"D6","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Blast","Ignores Cover"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 1","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 5+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"pain-engine-drukhari","name":"Pain Engine (Aura)","label":"Pain Engine (Aura)","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"pain-parasite-drukhari","name":"Pain Parasite","label":"Pain Parasite","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"power-from-pain-drukhari","name":"Power From Pain","label":"Power From Pain","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Cronos","min":1,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"spirit-leech-tentacles":"Spirit-leech tentacles","spirit-syphon":"Spirit syphon","spirit-vortex":"Spirit vortex"},"loadout":{"rows":[{"name":"Cronos","label":"Cronos","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["spirit-vortex",1]]]},{"picks":1,"repeats":false,"choices":[[["spirit-leech-tentacles",1],["spirit-syphon",1]]]}],"alternate":[],"template":[["spirit-leech-tentacles",1],["spirit-syphon",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"drazhar","name":"Drazhar","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Aeldari","Blades for Hire","Drazhar"],"factionKeywords":["Drukhari"],"owned":["Infantry","Character","Epic Hero","Aeldari","Blades for Hire","Drazhar","Drukhari"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,85,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["leader","master-of-blades-drukhari","onslaught-drukhari","silent-executioner-drukhari","power-from-pain-drukhari"],"profiles":[{"name":"Drazhar","stats":{"M":"7\"","T":"3","SV":"2+","W":"5","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"40mm","weapons":[{"id":"executioners-demiklaives","name":"Executioner\u2019s demiklaives","type":"melee","profiles":[{"name":"Single blade","range":"Melee","a":"6","skill":"2+","s":"6","ap":"-2","d":"3","abilities":["Devastating Wounds"]},{"name":"Dual blade","range":"Melee","a":"8","skill":"2+","s":"5","ap":"-2","d":"2","abilities":["Devastating Wounds"]}]}],"abilities":[{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"master-of-blades-drukhari","name":"Master of Blades","label":"Master of Blades","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"onslaught-drukhari","name":"Onslaught","label":"Onslaught","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"silent-executioner-drukhari","name":"Silent Executioner","label":"Silent Executioner","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"power-from-pain-drukhari","name":"Power From Pain","label":"Power From Pain","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Drazhar","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"executioners-demiklaives":"Executioner\u2019s demiklaives"},"loadout":{"rows":[{"name":"Drazhar","label":"Drazhar","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["executioners-demiklaives",1]]]}],"alternate":[],"template":[["executioners-demiklaives",1]],"bare":0,"caps":[["executioners-demiklaives",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["incubi"],"groups":[]}},{"id":"haemonculus","name":"Haemonculus","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Haemonculus Covens","Character","Aeldari","Haemonculus"],"factionKeywords":["Drukhari"],"owned":["Infantry","Haemonculus Covens","Character","Aeldari","Haemonculus","Drukhari"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,50,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["fear-incarnate-drukhari","fleshcraft-drukhari","leader","pain-adept-drukhari","feel-no-pain","power-from-pain-drukhari"],"profiles":[{"name":"Haemonculus","stats":{"M":"7\"","T":"4","SV":"5+","W":"5","LD":"7+","OC":"1","INV":"6+"},"notes":""}],"base":"25mm","weapons":[{"id":"haemonculus-tools-and-scissorhands","name":"Haemonculus tools and scissorhands","type":"melee","profiles":[{"name":"Haemonculus tools and scissorhands","range":"Melee","a":"5","skill":"2+","s":"3","ap":"-1","d":"D3","abilities":["Anti-Infantry 2+","Precision"]}]},{"id":"stinger-pistol-haemonculus","name":"Stinger pistol","type":"ranged","profiles":[{"name":"Stinger pistol","range":"12\"","a":"1","skill":"2+","s":"2","ap":"-1","d":"D3","abilities":["Anti-Infantry 2+","Pistol","Precision"]}]}],"abilities":[{"id":"fear-incarnate-drukhari","name":"Fear Incarnate (Aura)","label":"Fear Incarnate (Aura)","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"fleshcraft-drukhari","name":"Fleshcraft","label":"Fleshcraft","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"pain-adept-drukhari","name":"Pain Adept","label":"Pain Adept","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 5+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"power-from-pain-drukhari","name":"Power From Pain","label":"Power From Pain","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Haemonculus","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"haemonculus-tools-and-scissorhands":"Haemonculus tools and scissorhands","stinger-pistol-haemonculus":"Stinger pistol"},"loadout":{"rows":[{"name":"Haemonculus","label":"Haemonculus","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["haemonculus-tools-and-scissorhands",1],["stinger-pistol-haemonculus",1]]]}],"alternate":[],"template":[["haemonculus-tools-and-scissorhands",1],["stinger-pistol-haemonculus",1]],"bare":0,"caps":[["haemonculus-tools-and-scissorhands",1],["stinger-pistol-haemonculus",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["wracks"],"groups":[]}},{"id":"hand-of-the-archon","name":"Hand of the Archon","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Kabal","Aeldari","Grenades","Hand of the Archon"],"factionKeywords":["Drukhari"],"owned":["Infantry","Kabal","Aeldari","Grenades","Hand of the Archon","Drukhari"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[10,null,115,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["archons-retinue-drukhari","archons-will-drukhari","assassins-poisons-drukhari","scouts","stimm-needler-drukhari","kabalite-icon-drukhari","phantasm-grenade-launcher-hand-of-the-archon-drukhari","power-from-pain-drukhari"],"profiles":[{"name":"Kabalite Agents","stats":{"M":"7\"","T":"3","SV":"4+","W":"1","LD":"7+","OC":"1","INV":"6+"},"notes":""}],"base":"25mm","weapons":[{"id":"blast-pistol","name":"Blast pistol","type":"ranged","profiles":[{"name":"Blast pistol","range":"6\"","a":"1","skill":"3+","s":"8","ap":"-3","d":"D3","abilities":["Pistol"]}]},{"id":"blaster","name":"Blaster","type":"ranged","profiles":[{"name":"Blaster","range":"18\"","a":"1","skill":"3+","s":"8","ap":"-4","d":"D6+1","abilities":["Assault"]}]},{"id":"close-combat-weapon","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"3+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"dark-lance","name":"Dark lance","type":"ranged","profiles":[{"name":"Dark lance","range":"36\"","a":"1","skill":"4+","s":"12","ap":"-3","d":"D6+2","abilities":["Heavy"]}]},{"id":"pain-sculptors","name":"Pain sculptors","type":"melee","profiles":[{"name":"Pain sculptors","range":"Melee","a":"3","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Anti-Infantry 4+","Twin-linked"]}]},{"id":"power-weapon-hand-of-the-archon","name":"Power weapon","type":"melee","profiles":[{"name":"Power weapon","range":"Melee","a":"4","skill":"3+","s":"3","ap":"-2","d":"1","abilities":["Anti-Infantry 3+"]}]},{"id":"razorflail","name":"Razorflail","type":"melee","profiles":[{"name":"Razorflail","range":"Melee","a":"4","skill":"3+","s":"4","ap":"-2","d":"1","abilities":[]}]},{"id":"shardcarbine","name":"Shardcarbine","type":"ranged","profiles":[{"name":"Shardcarbine","range":"18\"","a":"3","skill":"3+","s":"2","ap":"0","d":"1","abilities":["Anti-Infantry 3+","Assault"]}]},{"id":"shredder","name":"Shredder","type":"ranged","profiles":[{"name":"Shredder","range":"18\"","a":"D6","skill":"N/A","s":"6","ap":"0","d":"1","abilities":["Assault","Torrent"]}]},{"id":"splinter-cannon-hand-of-the-archon","name":"Splinter cannon","type":"ranged","profiles":[{"name":"Splinter cannon","range":"36\"","a":"3","skill":"4+","s":"3","ap":"-1","d":"2","abilities":["Anti-Infantry 3+","Heavy","Sustained Hits 1"]}]},{"id":"splinter-pistol","name":"Splinter pistol","type":"ranged","profiles":[{"name":"Splinter pistol","range":"12\"","a":"1","skill":"3+","s":"2","ap":"0","d":"1","abilities":["Anti-Infantry 3+","Assault","Pistol"]}]},{"id":"splinter-rifle","name":"Splinter rifle","type":"ranged","profiles":[{"name":"Splinter rifle","range":"24\"","a":"2","skill":"3+","s":"2","ap":"0","d":"1","abilities":["Anti-Infantry 3+","Assault"]}]},{"id":"stinger-pistol","name":"Stinger pistol","type":"ranged","profiles":[{"name":"Stinger pistol","range":"12\"","a":"1","skill":"3+","s":"2","ap":"0","d":"1","abilities":["Anti-Infantry 2+","Pistol"]}]}],"abilities":[{"id":"archons-retinue-drukhari","name":"Archon\u2019s Retinue","label":"Archon\u2019s Retinue","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"archons-will-drukhari","name":"Archon\u2019s Will","label":"Archon\u2019s Will","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"assassins-poisons-drukhari","name":"Assassins\u2019 Poisons","label":"Assassins\u2019 Poisons","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 7\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"stimm-needler-drukhari","name":"Stimm-needler","label":"Stimm-needler","kind":"unit","wargear":"stimm-needler","phases":[],"text":""},{"id":"kabalite-icon-drukhari","name":"Kabalite Icon","label":"Kabalite Icon","kind":"unit","wargear":"kabalite-icon","phases":["command"],"text":""},{"id":"phantasm-grenade-launcher-hand-of-the-archon-drukhari","name":"Phantasm Grenade Launcher","label":"Phantasm Grenade Launcher","kind":"unit","wargear":"phantasm-grenade-launcher","phases":[],"text":""},{"id":"power-from-pain-drukhari","name":"Power From Pain","label":"Power From Pain","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Kabalite Archsybarite","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Kabalite Agents","min":9,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"blast-pistol":"Blast pistol","blaster":"Blaster","close-combat-weapon":"Close combat weapon","dark-lance":"Dark lance","pain-sculptors":"Pain sculptors","power-weapon-hand-of-the-archon":"Power weapon","razorflail":"Razorflail","shardcarbine":"Shardcarbine","shredder":"Shredder","splinter-cannon-hand-of-the-archon":"Splinter cannon","splinter-pistol":"Splinter pistol","splinter-rifle":"Splinter rifle","stinger-pistol":"Stinger pistol","stimm-needler":"Stimm-needler","kabalite-icon":"Kabalite icon","phantasm-grenade-launcher":"Phantasm grenade launcher"},"loadout":{"rows":[{"name":"Kabalite Archsybarite","label":"Kabalite Archsybarite","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["kabalite-icon",1]],[["phantasm-grenade-launcher",1]]]},{"picks":1,"repeats":false,"choices":[[["blast-pistol",1]],[["splinter-pistol",1]],[["splinter-rifle",1]]]},{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1]],[["power-weapon-hand-of-the-archon",1]]]}],"alternate":[],"template":[["close-combat-weapon",1],["splinter-rifle",1]],"bare":0,"caps":[["blast-pistol",1],["close-combat-weapon",1],["kabalite-icon",1],["phantasm-grenade-launcher",1],["power-weapon-hand-of-the-archon",1],["splinter-pistol",1],["splinter-rifle",1]],"individual":false},{"name":"Kabalite Agents","label":"Kabalite Agents","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["blaster",1]],[["dark-lance",1]],[["pain-sculptors",1]],[["razorflail",1],["splinter-pistol",1]],[["shardcarbine",1]],[["shredder",1]],[["splinter-cannon-hand-of-the-archon",1]],[["splinter-rifle",1],["stimm-needler",1]],[["splinter-rifle",1]],[["stinger-pistol",1]]]},{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1]]]}],"alternate":[],"template":[["close-combat-weapon",1],["splinter-rifle",1]],"bare":0,"caps":[["blaster",1],["dark-lance",1],["pain-sculptors",1],["razorflail",1],["shardcarbine",1],["shredder",1],["splinter-cannon-hand-of-the-archon",1],["splinter-pistol",1],["stimm-needler",1],["stinger-pistol",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Kabalite Agents","points":[[0,1,null]],"choices":[[["blaster",1]],[["shredder",1]]]},{"row":"Kabalite Agents","points":[[0,1,null]],"choices":[[["dark-lance",1]],[["splinter-cannon-hand-of-the-archon",1]]]}],"uniform":[]},"sizes":[{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[2],[0]]}],[{"mode":"regular","picks":[[8],[0]]},{"mode":"regular","picks":[[8],[0]]},{"mode":"regular","picks":[[8],[0]]},{"mode":"regular","picks":[[8],[0]]},{"mode":"regular","picks":[[8],[0]]},{"mode":"regular","picks":[[8],[0]]},{"mode":"regular","picks":[[8],[0]]},{"mode":"regular","picks":[[8],[0]]},{"mode":"regular","picks":[[8],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"hellions","name":"Hellions","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Fly","Aeldari","Wych Cult","Hellions"],"factionKeywords":["Drukhari"],"owned":["Mounted","Fly","Aeldari","Wych Cult","Hellions","Drukhari"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,90,1,2],[6,10,180,1,2],[5,null,100,3,null],[6,10,190,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["battlefield-butchery-drukhari","deep-strike","phantasm-grenade-launcher-drukhari","skyboard-evasion-drukhari","power-from-pain-drukhari"],"profiles":[{"name":"Hellion","stats":{"M":"14\"","T":"4","SV":"4+","W":"2","LD":"7+","OC":"1","INV":"6+"},"notes":""}],"base":"Flying base (small)","weapons":[{"id":"hellglaive","name":"Hellglaive","type":"melee","profiles":[{"name":"Hellglaive","range":"Melee","a":"3","skill":"3+","s":"4","ap":"-1","d":"2","abilities":["Lance","Sustained Hits 1"]}]},{"id":"power-weapon","name":"Power weapon","type":"melee","profiles":[{"name":"Power weapon","range":"Melee","a":"4","skill":"3+","s":"3","ap":"-2","d":"1","abilities":["Anti-Infantry 3+","Lance","Sustained Hits 1"]}]},{"id":"splinter-pistol","name":"Splinter pistol","type":"ranged","profiles":[{"name":"Splinter pistol","range":"12\"","a":"1","skill":"3+","s":"2","ap":"0","d":"1","abilities":["Anti-Infantry 3+","Assault","Pistol"]}]},{"id":"splinter-pods","name":"Splinter pods","type":"ranged","profiles":[{"name":"Splinter pods","range":"18\"","a":"2","skill":"3+","s":"2","ap":"0","d":"1","abilities":["Anti-Infantry 3+","Assault","Twin-linked"]}]},{"id":"stunclaw","name":"Stunclaw","type":"melee","profiles":[{"name":"Stunclaw","range":"Melee","a":"4","skill":"3+","s":"3","ap":"-1","d":"1","abilities":["Devastating Wounds","Lance","Precision"]}]}],"abilities":[{"id":"battlefield-butchery-drukhari","name":"Battlefield Butchery","label":"Battlefield Butchery","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"phantasm-grenade-launcher-drukhari","name":"Phantasm Grenade Launcher","label":"Phantasm Grenade Launcher","kind":"unit","wargear":"phantasm-grenade-launcher","phases":["shooting"],"text":""},{"id":"skyboard-evasion-drukhari","name":"Skyboard Evasion","label":"Skyboard Evasion","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"power-from-pain-drukhari","name":"Power From Pain","label":"Power From Pain","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Helliarch","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Hellion","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"hellglaive":"Hellglaive","power-weapon":"Power weapon","splinter-pistol":"Splinter pistol","splinter-pods":"Splinter pods","stunclaw":"Stunclaw","phantasm-grenade-launcher":"Phantasm grenade launcher"},"loadout":{"rows":[{"name":"Helliarch","label":"Helliarch","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["phantasm-grenade-launcher",1]]]},{"picks":1,"repeats":false,"choices":[[["hellglaive",1],["power-weapon",1],["splinter-pistol",1]],[["hellglaive",1],["splinter-pistol",1],["stunclaw",1]],[["hellglaive",1]],[["power-weapon",1],["splinter-pistol",1]],[["splinter-pistol",1],["stunclaw",1]]]},{"picks":1,"repeats":false,"choices":[[["splinter-pods",1]]]}],"alternate":[],"template":[["hellglaive",1],["splinter-pods",1]],"bare":0,"caps":[["hellglaive",2],["phantasm-grenade-launcher",1],["power-weapon",1],["splinter-pistol",1],["splinter-pods",1],["stunclaw",1]],"individual":false},{"name":"Hellion","label":"Hellion","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["hellglaive",1],["splinter-pods",1]]]}],"alternate":[],"template":[["hellglaive",1],["splinter-pods",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[2],[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[2],[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[2],[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[2],[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[2],[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[2],[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"incubi","name":"Incubi","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Aeldari","Blades for Hire","Incubi"],"factionKeywords":["Drukhari"],"owned":["Infantry","Aeldari","Blades for Hire","Incubi","Drukhari"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,90,1,2],[6,10,180,1,2],[5,null,100,3,null],[6,10,190,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["decapitating-strikes-drukhari","incubi-shrine-token-drukhari","tormentors-drukhari","power-from-pain-drukhari"],"profiles":[{"name":"Klaivex","stats":{"M":"7\"","T":"3","SV":"3+","W":"2","LD":"6+","OC":"1","INV":"5+"},"notes":""},{"name":"Incubi","stats":{"M":"7\"","T":"3","SV":"3+","W":"1","LD":"6+","OC":"1","INV":"5+"},"notes":""}],"base":"28.5mm","weapons":[{"id":"demiklaives","name":"Demiklaives","type":"melee","profiles":[{"name":"Single blade","range":"Melee","a":"4","skill":"3+","s":"5","ap":"-2","d":"2","abilities":[]},{"name":"Dual blades","range":"Melee","a":"6","skill":"3+","s":"4","ap":"-2","d":"1","abilities":[]}]},{"id":"klaive","name":"Klaive","type":"melee","profiles":[{"name":"Klaive","range":"Melee","a":"3","skill":"3+","s":"5","ap":"-2","d":"2","abilities":[]}]}],"abilities":[{"id":"decapitating-strikes-drukhari","name":"Decapitating Strikes","label":"Decapitating Strikes","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"incubi-shrine-token-drukhari","name":"Incubi Shrine Token","label":"Incubi Shrine Token","kind":"unit","wargear":"incubi-shrine-token","phases":[],"text":""},{"id":"tormentors-drukhari","name":"Tormentors","label":"Tormentors","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"power-from-pain-drukhari","name":"Power From Pain","label":"Power From Pain","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Klaivex","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Incubi","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"demiklaives":"Demiklaives","klaive":"Klaive","incubi-shrine-token":"Incubi Shrine token"},"loadout":{"rows":[{"name":"Klaivex","label":"Klaivex","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["demiklaives",1]],[["klaive",1]]]}],"alternate":[],"template":[["klaive",1]],"bare":0,"caps":[["demiklaives",1],["klaive",1]],"individual":false},{"name":"Incubi","label":"Incubi","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["klaive",1]]]}],"alternate":[],"template":[["klaive",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[{"picks":1,"repeats":false,"choices":[[],[["incubi-shrine-token",1]],[["incubi-shrine-token",2]]]}],"unitCaps":[],"limits":[{"row":null,"points":[[5,1,null],[10,2,null]],"choices":[[["incubi-shrine-token",1]]]}],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0]]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0]]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0]]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0]]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0]]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0]]}}]}],"attachChanges":[],"attach":null},{"id":"kabalite-warriors","name":"Kabalite Warriors","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Kabal","Battleline","Aeldari","Kabalite Warriors"],"factionKeywords":["Drukhari"],"owned":["Infantry","Kabal","Battleline","Aeldari","Kabalite Warriors","Drukhari"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[10,null,110,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["cruel-enforcers-drukhari","kabalite-icon-drukhari","sadistic-raiders-drukhari","phantasm-grenade-launcher-drukhari","power-from-pain-drukhari"],"profiles":[{"name":"Kabalite Warrior","stats":{"M":"7\"","T":"3","SV":"4+","W":"1","LD":"7+","OC":"2","INV":"6+"},"notes":""}],"base":"25mm","weapons":[{"id":"blast-pistol","name":"Blast pistol","type":"ranged","profiles":[{"name":"Blast pistol","range":"6\"","a":"1","skill":"3+","s":"8","ap":"-3","d":"D3","abilities":["Pistol"]}]},{"id":"blaster","name":"Blaster","type":"ranged","profiles":[{"name":"Blaster","range":"18\"","a":"1","skill":"3+","s":"8","ap":"-4","d":"D6+1","abilities":["Assault"]}]},{"id":"close-combat-weapon","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"3+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"dark-lance","name":"Dark lance","type":"ranged","profiles":[{"name":"Dark lance","range":"36\"","a":"1","skill":"4+","s":"12","ap":"-3","d":"D6+2","abilities":["Heavy"]}]},{"id":"power-weapon-kabalite-warriors","name":"Power weapon","type":"melee","profiles":[{"name":"Power weapon","range":"Melee","a":"3","skill":"3+","s":"3","ap":"-2","d":"1","abilities":["Anti-Infantry 3+"]}]},{"id":"shredder","name":"Shredder","type":"ranged","profiles":[{"name":"Shredder","range":"18\"","a":"D6","skill":"N/A","s":"6","ap":"0","d":"1","abilities":["Assault","Torrent"]}]},{"id":"splinter-cannon-kabalite-warriors","name":"Splinter cannon","type":"ranged","profiles":[{"name":"Splinter cannon","range":"36\"","a":"3","skill":"4+","s":"3","ap":"-1","d":"2","abilities":["Anti-Infantry 3+","Heavy","Sustained Hits 1"]}]},{"id":"splinter-pistol","name":"Splinter pistol","type":"ranged","profiles":[{"name":"Splinter pistol","range":"12\"","a":"1","skill":"3+","s":"2","ap":"0","d":"1","abilities":["Anti-Infantry 3+","Assault","Pistol"]}]},{"id":"splinter-rifle","name":"Splinter rifle","type":"ranged","profiles":[{"name":"Splinter rifle","range":"24\"","a":"2","skill":"3+","s":"2","ap":"0","d":"1","abilities":["Anti-Infantry 3+","Assault"]}]}],"abilities":[{"id":"cruel-enforcers-drukhari","name":"Cruel Enforcers","label":"Cruel Enforcers","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"kabalite-icon-drukhari","name":"Kabalite Icon","label":"Kabalite Icon","kind":"unit","wargear":"kabalite-icon","phases":["command"],"text":""},{"id":"sadistic-raiders-drukhari","name":"Sadistic Raiders","label":"Sadistic Raiders","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"phantasm-grenade-launcher-drukhari","name":"Phantasm Grenade Launcher","label":"Phantasm Grenade Launcher","kind":"unit","wargear":"phantasm-grenade-launcher","phases":["shooting"],"text":""},{"id":"power-from-pain-drukhari","name":"Power From Pain","label":"Power From Pain","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Sybarite","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Kabalite Warrior","min":9,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"blast-pistol":"Blast pistol","blaster":"Blaster","close-combat-weapon":"Close combat weapon","dark-lance":"Dark lance","power-weapon-kabalite-warriors":"Power weapon","shredder":"Shredder","splinter-cannon-kabalite-warriors":"Splinter cannon","splinter-pistol":"Splinter pistol","splinter-rifle":"Splinter rifle","kabalite-icon":"Kabalite icon","phantasm-grenade-launcher":"Phantasm grenade launcher"},"loadout":{"rows":[{"name":"Sybarite","label":"Sybarite","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["kabalite-icon",1]],[["phantasm-grenade-launcher",1]]]},{"picks":1,"repeats":false,"choices":[[["blast-pistol",1]],[["splinter-pistol",1]],[["splinter-rifle",1]]]},{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1]],[["power-weapon-kabalite-warriors",1]]]}],"alternate":[],"template":[["close-combat-weapon",1],["splinter-rifle",1]],"bare":0,"caps":[["blast-pistol",1],["close-combat-weapon",1],["kabalite-icon",1],["phantasm-grenade-launcher",1],["power-weapon-kabalite-warriors",1],["splinter-pistol",1],["splinter-rifle",1]],"individual":false},{"name":"Kabalite Warrior","label":"Kabalite Warrior","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["blaster",1]],[["dark-lance",1]],[["shredder",1]],[["splinter-cannon-kabalite-warriors",1]],[["splinter-rifle",1]]]},{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1]]]}],"alternate":[],"template":[["close-combat-weapon",1],["splinter-rifle",1]],"bare":0,"caps":[["blaster",1],["dark-lance",1],["shredder",1],["splinter-cannon-kabalite-warriors",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Kabalite Warrior","points":[[0,1,null]],"choices":[[["blaster",1]]]},{"row":"Kabalite Warrior","points":[[0,1,null]],"choices":[[["dark-lance",1]]]},{"row":"Kabalite Warrior","points":[[0,1,null]],"choices":[[["shredder",1]]]},{"row":"Kabalite Warrior","points":[[0,1,null]],"choices":[[["splinter-cannon-kabalite-warriors",1]]]}],"uniform":[]},"sizes":[{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[2],[0]]}],[{"mode":"regular","picks":[[4],[0]]},{"mode":"regular","picks":[[4],[0]]},{"mode":"regular","picks":[[4],[0]]},{"mode":"regular","picks":[[4],[0]]},{"mode":"regular","picks":[[4],[0]]},{"mode":"regular","picks":[[4],[0]]},{"mode":"regular","picks":[[4],[0]]},{"mode":"regular","picks":[[4],[0]]},{"mode":"regular","picks":[[4],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"lady-malys","name":"Lady Malys","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Kabal","Character","Aeldari","Archon","Epic Hero","Lady Malys"],"factionKeywords":["Drukhari"],"owned":["Infantry","Kabal","Character","Aeldari","Archon","Epic Hero","Lady Malys","Drukhari"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,100,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["archon-of-the-poisoned-tongue-drukhari","leader","mind-like-a-steel-trap-drukhari","precognisant-drukhari","feel-no-pain"],"profiles":[{"name":"Lady Malys","stats":{"M":"7\"","T":"3","SV":"4+","W":"5","LD":"6+","OC":"2","INV":"4+"},"notes":""}],"base":"32mm","weapons":[{"id":"ladys-blade","name":"Lady\u2019s Blade","type":"melee","profiles":[{"name":"Lady\u2019s Blade","range":"Melee","a":"6","skill":"2+","s":"5","ap":"-3","d":"3","abilities":["Devastating Wounds","Hazardous"]}]},{"id":"razor-fan","name":"Razor fan","type":"melee","profiles":[{"name":"Razor fan","range":"Melee","a":"6","skill":"2+","s":"3","ap":"0","d":"1","abilities":["Extra Attacks"]}]}],"abilities":[{"id":"archon-of-the-poisoned-tongue-drukhari","name":"Archon of the Poisoned Tongue","label":"Archon of the Poisoned Tongue","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"mind-like-a-steel-trap-drukhari","name":"Mind like a Steel Trap (Aura)","label":"Mind like a Steel Trap (Aura)","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"precognisant-drukhari","name":"Precognisant","label":"Precognisant","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 5+","kind":"core","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Lady Malys","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"ladys-blade":"Lady\u2019s Blade","razor-fan":"Razor fan"},"loadout":{"rows":[{"name":"Lady Malys","label":"Lady Malys","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["ladys-blade",1],["razor-fan",1]]]}],"alternate":[],"template":[],"bare":0,"caps":[["ladys-blade",1],["razor-fan",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["hand-of-the-archon","incubi","kabalite-warriors"],"groups":[]}},{"id":"lelith-hesperax","name":"Lelith Hesperax","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Wych Cult","Character","Epic Hero","Aeldari","Succubus","Lelith Hesperax"],"factionKeywords":["Drukhari"],"owned":["Infantry","Wych Cult","Character","Epic Hero","Aeldari","Succubus","Lelith Hesperax","Drukhari"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,80,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["blur-of-blades-drukhari","brides-of-death-drukhari","fights-first","leader","thrilling-spectacle-drukhari","power-from-pain-drukhari"],"profiles":[{"name":"Lelith Hesperax","stats":{"M":"8\"","T":"3","SV":"6+","W":"4","LD":"6+","OC":"1","INV":"4+"},"notes":""}],"base":"32mm","weapons":[{"id":"leliths-blades","name":"Lelith\u2019s blades","type":"melee","profiles":[{"name":"Lelith\u2019s blades","range":"Melee","a":"8","skill":"2+","s":"3","ap":"-2","d":"1","abilities":["Anti-Infantry 2+","Precision","Sustained Hits 2"]}]}],"abilities":[{"id":"blur-of-blades-drukhari","name":"Blur of Blades","label":"Blur of Blades","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"brides-of-death-drukhari","name":"Brides of Death","label":"Brides of Death","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"fights-first","name":"Fights First","label":"Fights First","kind":"core","wargear":null,"phases":["fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"thrilling-spectacle-drukhari","name":"Thrilling Spectacle","label":"Thrilling Spectacle","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"power-from-pain-drukhari","name":"Power From Pain","label":"Power From Pain","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Lelith Hesperax","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"leliths-blades":"Lelith\u2019s blades"},"loadout":{"rows":[{"name":"Lelith Hesperax","label":"Lelith Hesperax","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["leliths-blades",1]]]}],"alternate":[],"template":[["leliths-blades",1]],"bare":0,"caps":[["leliths-blades",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["wyches"],"groups":[]}},{"id":"mandrakes","name":"Mandrakes","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Aeldari","Blades for Hire","Mandrakes"],"factionKeywords":["Drukhari"],"owned":["Infantry","Aeldari","Blades for Hire","Mandrakes","Drukhari"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,80,1,2],[6,10,160,1,2],[5,null,90,3,null],[6,10,170,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["fade-away-drukhari","infiltrators","shade-weavers-drukhari","deep-strike","stealth","power-from-pain-drukhari"],"profiles":[{"name":"Mandrake","stats":{"M":"8\"","T":"3","SV":"7+","W":"1","LD":"7+","OC":"1","INV":"5+"},"notes":""}],"base":"28.5mm","weapons":[{"id":"baleblast","name":"Baleblast","type":"ranged","profiles":[{"name":"Baleblast","range":"18\"","a":"2","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Assault","Devastating Wounds","Ignores Cover"]}]},{"id":"glimmersteel-blade","name":"Glimmersteel blade","type":"melee","profiles":[{"name":"Glimmersteel blade","range":"Melee","a":"3","skill":"3+","s":"5","ap":"-1","d":"1","abilities":["Devastating Wounds"]}]}],"abilities":[{"id":"fade-away-drukhari","name":"Fade Away","label":"Fade Away","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"infiltrators","name":"Infiltrators","label":"Infiltrators","kind":"core","wargear":null,"phases":[],"text":""},{"id":"shade-weavers-drukhari","name":"Shade Weavers","label":"Shade Weavers","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"power-from-pain-drukhari","name":"Power From Pain","label":"Power From Pain","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Nightfiend","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Mandrake","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"baleblast":"Baleblast","glimmersteel-blade":"Glimmersteel blade"},"loadout":{"rows":[{"name":"Nightfiend","label":"Nightfiend","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["baleblast",1],["glimmersteel-blade",1]]]}],"alternate":[],"template":[["baleblast",1],["glimmersteel-blade",1]],"bare":0,"caps":[["baleblast",1],["glimmersteel-blade",1]],"individual":false},{"name":"Mandrake","label":"Mandrake","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["baleblast",1],["glimmersteel-blade",1]]]}],"alternate":[],"template":[["baleblast",1],["glimmersteel-blade",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"raider","name":"Raider","role":"dedicated-transport","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Transport","Dedicated Transport","Fly","Aeldari","Raider","Frame"],"factionKeywords":["Drukhari"],"owned":["Vehicle","Transport","Dedicated Transport","Fly","Aeldari","Raider","Frame","Drukhari"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,75,1,3],[1,null,85,4,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","firing-deck","splinter-racks-drukhari","vanguard-of-the-dark-city-drukhari","deep-strike","power-from-pain-drukhari"],"profiles":[{"name":"Raider","stats":{"M":"14\"","T":"8","SV":"4+","W":"10","LD":"7+","OC":"2","INV":"6+"},"notes":""}],"base":"Flying base (large)","weapons":[{"id":"bladevanes-and-chainsnares","name":"Bladevanes and chainsnares","type":"melee","profiles":[{"name":"Bladevanes and chainsnares","range":"Melee","a":"D3+3","skill":"4+","s":"6","ap":"-1","d":"1","abilities":[]}]},{"id":"dark-lance-raider","name":"Dark lance","type":"ranged","profiles":[{"name":"Dark lance","range":"36\"","a":"1","skill":"3+","s":"12","ap":"-3","d":"D6+2","abilities":[]}]},{"id":"disintegrator-cannon","name":"Disintegrator cannon","type":"ranged","profiles":[{"name":"Disintegrator cannon","range":"36\"","a":"3","skill":"3+","s":"6","ap":"-3","d":"2","abilities":[]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"firing-deck","name":"Firing Deck","label":"Firing Deck 11","kind":"core","wargear":null,"phases":["movement","shooting"],"text":""},{"id":"splinter-racks-drukhari","name":"Splinter Racks","label":"Splinter Racks","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"vanguard-of-the-dark-city-drukhari","name":"Vanguard of the Dark City","label":"Vanguard of the Dark City","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"power-from-pain-drukhari","name":"Power From Pain","label":"Power From Pain","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":{"capacity":11,"excluded":[]},"rows":[{"name":"Raider","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"bladevanes-and-chainsnares":"Bladevanes and chainsnares","dark-lance-raider":"Dark lance","disintegrator-cannon":"Disintegrator cannon"},"loadout":{"rows":[{"name":"Raider","label":"Raider","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bladevanes-and-chainsnares",1]]]},{"picks":1,"repeats":false,"choices":[[["dark-lance-raider",1]],[["disintegrator-cannon",1]]]}],"alternate":[],"template":[["bladevanes-and-chainsnares",1],["dark-lance-raider",1]],"bare":0,"caps":[["bladevanes-and-chainsnares",1],["dark-lance-raider",1],["disintegrator-cannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"ravager","name":"Ravager","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Kabal","Fly","Aeldari","Ravager","Frame"],"factionKeywords":["Drukhari"],"owned":["Vehicle","Kabal","Fly","Aeldari","Ravager","Frame","Drukhari"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,110,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[["dark-lance-ravager",5]],"abilityIds":["agonising-suppression-drukhari","eradicate-the-foe-drukhari","deep-strike","deadly-demise","damaged","power-from-pain-drukhari"],"profiles":[{"name":"Ravager","stats":{"M":"14\"","T":"9","SV":"4+","W":"11","LD":"7+","OC":"3","INV":"6+"},"notes":""}],"base":"Flying base (large)","weapons":[{"id":"bladevanes-ravager","name":"Bladevanes","type":"melee","profiles":[{"name":"Bladevanes","range":"Melee","a":"3","skill":"4+","s":"6","ap":"-1","d":"1","abilities":[]}]},{"id":"dark-lance-ravager","name":"Dark lance","type":"ranged","profiles":[{"name":"Dark lance","range":"36\"","a":"1","skill":"3+","s":"12","ap":"-3","d":"D6+2","abilities":[]}]},{"id":"disintegrator-cannon","name":"Disintegrator cannon","type":"ranged","profiles":[{"name":"Disintegrator cannon","range":"36\"","a":"3","skill":"3+","s":"6","ap":"-3","d":"2","abilities":[]}]}],"abilities":[{"id":"agonising-suppression-drukhari","name":"Agonising Suppression","label":"Agonising Suppression","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"eradicate-the-foe-drukhari","name":"Eradicate the Foe","label":"Eradicate the Foe","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"power-from-pain-drukhari","name":"Power From Pain","label":"Power From Pain","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Ravager","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"bladevanes-ravager":"Bladevanes","dark-lance-ravager":"Dark lance","disintegrator-cannon":"Disintegrator cannon"},"loadout":{"rows":[{"name":"Ravager","label":"Ravager","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bladevanes-ravager",1]]]},{"picks":3,"repeats":true,"choices":[[["dark-lance-ravager",1]],[["disintegrator-cannon",1]]]}],"alternate":[],"template":[["bladevanes-ravager",1],["dark-lance-ravager",3]],"bare":0,"caps":[["bladevanes-ravager",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0,0,0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"razorwing-jetfighter","name":"Razorwing Jetfighter","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Fly","Aircraft","Aeldari","Razorwing Jetfighter"],"factionKeywords":["Drukhari"],"owned":["Vehicle","Fly","Aircraft","Aeldari","Razorwing Jetfighter","Drukhari"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,170,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["ground-attack-craft-drukhari","nowhere-to-run-drukhari","stealth","deadly-demise","power-from-pain-drukhari"],"profiles":[{"name":"Razorwing Jetfighter","stats":{"M":"-","T":"8","SV":"4+","W":"10","LD":"7+","OC":"-","INV":"6+"},"notes":""}],"base":"120 x 92mm","weapons":[{"id":"bladed-wings","name":"Bladed wings","type":"melee","profiles":[{"name":"Bladed wings","range":"Melee","a":"3","skill":"4+","s":"6","ap":"-1","d":"1","abilities":[]}]},{"id":"dark-lance-razorwing-jetfighter","name":"Dark lance","type":"ranged","profiles":[{"name":"Dark lance","range":"36\"","a":"1","skill":"3+","s":"12","ap":"-3","d":"D6+2","abilities":[]}]},{"id":"disintegrator-cannon","name":"Disintegrator cannon","type":"ranged","profiles":[{"name":"Disintegrator cannon","range":"36\"","a":"3","skill":"3+","s":"6","ap":"-3","d":"2","abilities":[]}]},{"id":"razorwing-missiles","name":"Razorwing missiles","type":"ranged","profiles":[{"name":"Monoscythe missiles","range":"48\"","a":"D6","skill":"3+","s":"6","ap":"-1","d":"2","abilities":["Blast"]},{"name":"Shatterfield missiles","range":"48\"","a":"D6","skill":"3+","s":"7","ap":"-2","d":"1","abilities":["Blast"]},{"name":"Necrotoxin missiles","range":"48\"","a":"D6+3","skill":"3+","s":"2","ap":"0","d":"1","abilities":["Anti-Infantry 2+","Blast"]}]},{"id":"splinter-cannon","name":"Splinter cannon","type":"ranged","profiles":[{"name":"Splinter cannon","range":"36\"","a":"3","skill":"3+","s":"3","ap":"-1","d":"2","abilities":["Anti-Infantry 3+","Sustained Hits 1"]}]},{"id":"twin-splinter-rifle","name":"Twin splinter rifle","type":"ranged","profiles":[{"name":"Twin splinter rifle","range":"24\"","a":"2","skill":"3+","s":"2","ap":"0","d":"1","abilities":["Anti-Infantry 3+","Assault","Rapid Fire 2","Twin-linked"]}]}],"abilities":[{"id":"ground-attack-craft-drukhari","name":"Ground-attack Craft","label":"Ground-attack Craft","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"nowhere-to-run-drukhari","name":"Nowhere to Run","label":"Nowhere to Run","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"power-from-pain-drukhari","name":"Power From Pain","label":"Power From Pain","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Razorwing Jetfighter","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"bladed-wings":"Bladed wings","dark-lance-razorwing-jetfighter":"Dark lance","disintegrator-cannon":"Disintegrator cannon","razorwing-missiles":"Razorwing missiles","splinter-cannon":"Splinter cannon","twin-splinter-rifle":"Twin splinter rifle"},"loadout":{"rows":[{"name":"Razorwing Jetfighter","label":"Razorwing Jetfighter","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bladed-wings",1],["razorwing-missiles",1]]]},{"picks":1,"repeats":false,"choices":[[["dark-lance-razorwing-jetfighter",2]],[["disintegrator-cannon",2]]]},{"picks":1,"repeats":false,"choices":[[["splinter-cannon",1]],[["twin-splinter-rifle",1]]]}],"alternate":[],"template":[["bladed-wings",1],["dark-lance-razorwing-jetfighter",2],["razorwing-missiles",1],["twin-splinter-rifle",1]],"bare":0,"caps":[["bladed-wings",1],["razorwing-missiles",1],["splinter-cannon",1],["twin-splinter-rifle",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"reavers","name":"Reavers","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Wych Cult","Fly","Aeldari","Reavers"],"factionKeywords":["Drukhari"],"owned":["Mounted","Wych Cult","Fly","Aeldari","Reavers","Drukhari"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,75,1,2],[4,6,150,1,2],[3,null,85,3,null],[4,6,160,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["cluster-caltrops-drukhari","eviscerating-fly-by-drukhari","grav-talon-drukhari","matchless-swiftness-drukhari","power-from-pain-drukhari"],"profiles":[{"name":"Reaver","stats":{"M":"16\"","T":"4","SV":"4+","W":"2","LD":"7+","OC":"2","INV":"6+"},"notes":""}],"base":"Flying base (small)","weapons":[{"id":"bladevanes","name":"Bladevanes","type":"melee","profiles":[{"name":"Bladevanes","range":"Melee","a":"4","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Lance"]}]},{"id":"blaster","name":"Blaster","type":"ranged","profiles":[{"name":"Blaster","range":"18\"","a":"1","skill":"3+","s":"8","ap":"-4","d":"D6+1","abilities":["Assault"]}]},{"id":"heat-lance","name":"Heat lance","type":"ranged","profiles":[{"name":"Heat lance","range":"18\"","a":"1","skill":"3+","s":"14","ap":"-4","d":"D6","abilities":["Assault","Melta 3"]}]},{"id":"splinter-pistol","name":"Splinter pistol","type":"ranged","profiles":[{"name":"Splinter pistol","range":"12\"","a":"1","skill":"3+","s":"2","ap":"0","d":"1","abilities":["Anti-Infantry 3+","Assault","Pistol"]}]},{"id":"splinter-rifle","name":"Splinter rifle","type":"ranged","profiles":[{"name":"Splinter rifle","range":"24\"","a":"2","skill":"3+","s":"2","ap":"0","d":"1","abilities":["Anti-Infantry 3+","Assault"]}]}],"abilities":[{"id":"cluster-caltrops-drukhari","name":"Cluster caltrops","label":"Cluster caltrops","kind":"unit","wargear":"cluster-caltrops","phases":["movement"],"text":""},{"id":"eviscerating-fly-by-drukhari","name":"Eviscerating Fly\u2011by","label":"Eviscerating Fly\u2011by","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"grav-talon-drukhari","name":"Grav-talon","label":"Grav-talon","kind":"unit","wargear":"grav-talon","phases":["fight"],"text":""},{"id":"matchless-swiftness-drukhari","name":"Matchless Swiftness","label":"Matchless Swiftness","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"power-from-pain-drukhari","name":"Power From Pain","label":"Power From Pain","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Arena Champion","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Reaver","min":2,"max":5,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"bladevanes":"Bladevanes","blaster":"Blaster","heat-lance":"Heat lance","splinter-pistol":"Splinter pistol","splinter-rifle":"Splinter rifle","cluster-caltrops":"Cluster caltrops","grav-talon":"Grav-talon"},"loadout":{"rows":[{"name":"Arena Champion","label":"Arena Champion","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["cluster-caltrops",1]],[["grav-talon",1]]]},{"picks":1,"repeats":false,"choices":[[["bladevanes",1],["splinter-pistol",1]]]},{"picks":1,"repeats":false,"choices":[[["blaster",1]],[["heat-lance",1]],[["splinter-rifle",1]]]}],"alternate":[],"template":[["bladevanes",1],["splinter-pistol",1],["splinter-rifle",1]],"bare":0,"caps":[["bladevanes",1],["blaster",1],["cluster-caltrops",1],["grav-talon",1],["heat-lance",1],["splinter-pistol",1],["splinter-rifle",1]],"individual":false},{"name":"Reaver","label":"Reaver","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["cluster-caltrops",1]],[["grav-talon",1]]]},{"picks":1,"repeats":false,"choices":[[["bladevanes",1],["splinter-pistol",1]]]},{"picks":1,"repeats":false,"choices":[[["blaster",1]],[["heat-lance",1]],[["splinter-rifle",1]]]}],"alternate":[],"template":[["bladevanes",1],["splinter-pistol",1],["splinter-rifle",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":null,"points":[[3,1,null],[6,2,null]],"choices":[[["blaster",1]],[["heat-lance",1]]]},{"row":null,"points":[[3,1,null],[6,2,null]],"choices":[[["cluster-caltrops",1]],[["grav-talon",1]]]}],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[1,2],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[2]]}],[{"mode":"regular","picks":[[0],[0],[2]]},{"mode":"regular","picks":[[0],[0],[2]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[1,3],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[2]]}],[{"mode":"regular","picks":[[0],[0],[2]]},{"mode":"regular","picks":[[0],[0],[2]]},{"mode":"regular","picks":[[0],[0],[2]]}]],"unit":[]}}]},{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[2]]}],[{"mode":"regular","picks":[[0],[0],[2]]},{"mode":"regular","picks":[[0],[0],[2]]},{"mode":"regular","picks":[[0],[0],[2]]},{"mode":"regular","picks":[[0],[0],[2]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[2]]}],[{"mode":"regular","picks":[[0],[0],[2]]},{"mode":"regular","picks":[[0],[0],[2]]},{"mode":"regular","picks":[[0],[0],[2]]},{"mode":"regular","picks":[[0],[0],[2]]},{"mode":"regular","picks":[[0],[0],[2]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"scourges-with-heavy-weapons","name":"Scourges with Heavy Weapons","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Fly","Grenades","Jump Pack","Aeldari","Blades for Hire","Scourges","Scourges with Heavy Weapons"],"factionKeywords":["Drukhari"],"owned":["Infantry","Fly","Grenades","Jump Pack","Aeldari","Blades for Hire","Scourges","Scourges with Heavy Weapons","Drukhari"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,110,1,2],[5,null,120,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[["dark-lance",5],["haywire-blaster",5]],"abilityIds":["airborne-evasion-drukhari","winged-strike-drukhari","deep-strike","power-from-pain-drukhari"],"profiles":[{"name":"Scourge","stats":{"M":"14\"","T":"3","SV":"4+","W":"1","LD":"7+","OC":"1","INV":"5+"},"notes":""}],"base":"32mm","weapons":[{"id":"blast-pistol","name":"Blast pistol","type":"ranged","profiles":[{"name":"Blast pistol","range":"6\"","a":"1","skill":"3+","s":"8","ap":"-3","d":"D3","abilities":["Pistol"]}]},{"id":"blaster","name":"Blaster","type":"ranged","profiles":[{"name":"Blaster","range":"18\"","a":"1","skill":"3+","s":"8","ap":"-4","d":"D6+1","abilities":["Assault"]}]},{"id":"close-combat-weapon","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"3+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"dark-lance","name":"Dark lance","type":"ranged","profiles":[{"name":"Dark lance","range":"36\"","a":"1","skill":"4+","s":"12","ap":"-3","d":"D6+2","abilities":["Heavy"]}]},{"id":"haywire-blaster","name":"Haywire blaster","type":"ranged","profiles":[{"name":"Haywire blaster","range":"24\"","a":"2","skill":"4+","s":"3","ap":"-1","d":"3","abilities":["Anti-Vehicle 4+","Devastating Wounds","Heavy"]}]},{"id":"heat-lance-scourges-with-heavy-weapons","name":"Heat lance","type":"ranged","profiles":[{"name":"Heat lance","range":"18\"","a":"1","skill":"4+","s":"14","ap":"-4","d":"D6","abilities":["Assault","Heavy","Melta 3"]}]},{"id":"power-weapon-scourges-with-heavy-weapons","name":"Power weapon","type":"melee","profiles":[{"name":"Power weapon","range":"Melee","a":"3","skill":"3+","s":"3","ap":"-2","d":"1","abilities":["Anti-Infantry 3+"]}]},{"id":"shardcarbine","name":"Shardcarbine","type":"ranged","profiles":[{"name":"Shardcarbine","range":"18\"","a":"3","skill":"3+","s":"2","ap":"0","d":"1","abilities":["Anti-Infantry 3+","Assault"]}]},{"id":"shredder","name":"Shredder","type":"ranged","profiles":[{"name":"Shredder","range":"18\"","a":"D6","skill":"N/A","s":"6","ap":"0","d":"1","abilities":["Assault","Torrent"]}]},{"id":"splinter-cannon-scourges-with-heavy-weapons","name":"Splinter cannon","type":"ranged","profiles":[{"name":"Splinter cannon","range":"36\"","a":"3","skill":"4+","s":"3","ap":"-1","d":"2","abilities":["Anti-Infantry 3+","Heavy","Sustained Hits 1"]}]},{"id":"splinter-pistol","name":"Splinter pistol","type":"ranged","profiles":[{"name":"Splinter pistol","range":"12\"","a":"1","skill":"3+","s":"2","ap":"0","d":"1","abilities":["Anti-Infantry 3+","Assault","Pistol"]}]}],"abilities":[{"id":"airborne-evasion-drukhari","name":"Airborne Evasion","label":"Airborne Evasion","kind":"unit","wargear":null,"phases":["movement","shooting","charge"],"text":""},{"id":"winged-strike-drukhari","name":"Winged Strike","label":"Winged Strike","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"power-from-pain-drukhari","name":"Power From Pain","label":"Power From Pain","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Solarite","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Scourge","min":4,"max":4,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"blast-pistol":"Blast pistol","blaster":"Blaster","close-combat-weapon":"Close combat weapon","dark-lance":"Dark lance","haywire-blaster":"Haywire blaster","heat-lance-scourges-with-heavy-weapons":"Heat lance","power-weapon-scourges-with-heavy-weapons":"Power weapon","shardcarbine":"Shardcarbine","shredder":"Shredder","splinter-cannon-scourges-with-heavy-weapons":"Splinter cannon","splinter-pistol":"Splinter pistol"},"loadout":{"rows":[{"name":"Solarite","label":"Solarite","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["blast-pistol",1],["power-weapon-scourges-with-heavy-weapons",1]],[["power-weapon-scourges-with-heavy-weapons",1],["splinter-pistol",1]],[["shardcarbine",1]]]},{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1]]]}],"alternate":[],"template":[["close-combat-weapon",1],["shardcarbine",1]],"bare":0,"caps":[["blast-pistol",1],["close-combat-weapon",1],["power-weapon-scourges-with-heavy-weapons",1],["shardcarbine",1],["splinter-pistol",1]],"individual":false},{"name":"Scourge","label":"Scourge","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["blaster",1]],[["dark-lance",1]],[["haywire-blaster",1]],[["heat-lance-scourges-with-heavy-weapons",1]],[["shredder",1]],[["splinter-cannon-scourges-with-heavy-weapons",1]]]},{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1]]]}],"alternate":[],"template":[["close-combat-weapon",1],["splinter-cannon-scourges-with-heavy-weapons",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[2],[0]]}],[{"mode":"regular","picks":[[5],[0]]},{"mode":"regular","picks":[[5],[0]]},{"mode":"regular","picks":[[5],[0]]},{"mode":"regular","picks":[[5],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"scourges-with-shardcarbines","name":"Scourges with Shardcarbines","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Fly","Grenades","Jump Pack","Aeldari","Blades for Hire","Scourges","Scourges with Shardcarbines"],"factionKeywords":["Drukhari"],"owned":["Infantry","Fly","Grenades","Jump Pack","Aeldari","Blades for Hire","Scourges","Scourges with Shardcarbines","Drukhari"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,75,1,2],[5,null,85,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["murderous-crossfire-drukhari","swooping-descent-drukhari","deep-strike","power-from-pain-drukhari"],"profiles":[{"name":"Scourge","stats":{"M":"14\"","T":"3","SV":"4+","W":"1","LD":"7+","OC":"1","INV":"5+"},"notes":""}],"base":"32mm","weapons":[{"id":"blast-pistol","name":"Blast pistol","type":"ranged","profiles":[{"name":"Blast pistol","range":"6\"","a":"1","skill":"3+","s":"8","ap":"-3","d":"D3","abilities":["Pistol"]}]},{"id":"blaster","name":"Blaster","type":"ranged","profiles":[{"name":"Blaster","range":"18\"","a":"1","skill":"3+","s":"8","ap":"-4","d":"D6+1","abilities":["Assault"]}]},{"id":"close-combat-weapon","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"3+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"power-weapon-scourges-with-shardcarbines","name":"Power weapon","type":"melee","profiles":[{"name":"Power weapon","range":"Melee","a":"3","skill":"3+","s":"3","ap":"-2","d":"1","abilities":["Anti-Infantry 3+"]}]},{"id":"shardcarbine","name":"Shardcarbine","type":"ranged","profiles":[{"name":"Shardcarbine","range":"18\"","a":"3","skill":"3+","s":"2","ap":"0","d":"1","abilities":["Anti-Infantry 3+","Assault"]}]},{"id":"shredder","name":"Shredder","type":"ranged","profiles":[{"name":"Shredder","range":"18\"","a":"D6","skill":"N/A","s":"6","ap":"0","d":"1","abilities":["Assault","Torrent"]}]},{"id":"splinter-pistol","name":"Splinter pistol","type":"ranged","profiles":[{"name":"Splinter pistol","range":"12\"","a":"1","skill":"3+","s":"2","ap":"0","d":"1","abilities":["Anti-Infantry 3+","Assault","Pistol"]}]}],"abilities":[{"id":"murderous-crossfire-drukhari","name":"Murderous Crossfire","label":"Murderous Crossfire","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"swooping-descent-drukhari","name":"Swooping Descent","label":"Swooping Descent","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"power-from-pain-drukhari","name":"Power From Pain","label":"Power From Pain","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Solarite","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Scourge","min":4,"max":4,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"blast-pistol":"Blast pistol","blaster":"Blaster","close-combat-weapon":"Close combat weapon","power-weapon-scourges-with-shardcarbines":"Power weapon","shardcarbine":"Shardcarbine","shredder":"Shredder","splinter-pistol":"Splinter pistol"},"loadout":{"rows":[{"name":"Solarite","label":"Solarite","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["blast-pistol",1],["power-weapon-scourges-with-shardcarbines",1]],[["power-weapon-scourges-with-shardcarbines",1],["splinter-pistol",1]],[["shardcarbine",1]]]},{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1]]]}],"alternate":[],"template":[["close-combat-weapon",1],["shardcarbine",1]],"bare":0,"caps":[["blast-pistol",1],["close-combat-weapon",1],["power-weapon-scourges-with-shardcarbines",1],["shardcarbine",1],["splinter-pistol",1]],"individual":false},{"name":"Scourge","label":"Scourge","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["blaster",1]],[["shardcarbine",1]],[["shredder",1]]]},{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1]]]}],"alternate":[],"template":[["close-combat-weapon",1],["shardcarbine",1]],"bare":0,"caps":[["blaster",1],["shredder",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Scourge","points":[[0,1,null]],"choices":[[["blaster",1]],[["shredder",1]]]}],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[2],[0]]}],[{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]},{"mode":"regular","picks":[[1],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"succubus","name":"Succubus","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Wych Cult","Character","Aeldari","Succubus"],"factionKeywords":["Drukhari"],"owned":["Infantry","Wych Cult","Character","Aeldari","Succubus","Drukhari"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,50,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["bloody-spectacle-drukhari","leader","lithe-agility-drukhari","storm-of-blades-drukhari","power-from-pain-drukhari"],"profiles":[{"name":"Succubus","stats":{"M":"8\"","T":"3","SV":"6+","W":"4","LD":"7+","OC":"1","INV":"4+"},"notes":""}],"base":"25mm","weapons":[{"id":"archite-glaive-and-agoniser","name":"Archite glaive and agoniser","type":"melee","profiles":[{"name":"Archite glaive and agoniser","range":"Melee","a":"7","skill":"2+","s":"3","ap":"-2","d":"1","abilities":["Anti-Infantry 3+","Precision"]}]}],"abilities":[{"id":"bloody-spectacle-drukhari","name":"Bloody Spectacle","label":"Bloody Spectacle","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"lithe-agility-drukhari","name":"Lithe Agility","label":"Lithe Agility","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"storm-of-blades-drukhari","name":"Storm of Blades","label":"Storm of Blades","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"power-from-pain-drukhari","name":"Power From Pain","label":"Power From Pain","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Succubus","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"archite-glaive-and-agoniser":"Archite glaive and agoniser"},"loadout":{"rows":[{"name":"Succubus","label":"Succubus","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["archite-glaive-and-agoniser",1]]]}],"alternate":[],"template":[["archite-glaive-and-agoniser",1]],"bare":0,"caps":[["archite-glaive-and-agoniser",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["wyches"],"groups":[]}},{"id":"talos","name":"Talos","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Monster","Haemonculus Covens","Fly","Aeldari","Talos"],"factionKeywords":["Drukhari"],"owned":["Monster","Haemonculus Covens","Fly","Aeldari","Talos","Drukhari"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,70,1,2],[2,null,140,1,2],[1,null,80,3,null],[2,null,150,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[["twin-haywire-blaster",5]],"abilityIds":["devoted-to-pain-drukhari","mindless-killing-machines-drukhari","torture-device-drukhari","deadly-demise","feel-no-pain","power-from-pain-drukhari"],"profiles":[{"name":"Talos","stats":{"M":"7\"","T":"7","SV":"3+","W":"7","LD":"7+","OC":"2","INV":"6+"},"notes":""}],"base":"Flying base (large)","weapons":[{"id":"chain-flails","name":"Chain flails","type":"melee","profiles":[{"name":"Chain flails","range":"Melee","a":"8","skill":"3+","s":"6","ap":"-1","d":"1","abilities":[]}]},{"id":"maco-scalpel","name":"Macro-scalpel","type":"melee","profiles":[{"name":"Macro-scalpel","range":"Melee","a":"5","skill":"3+","s":"7","ap":"-2","d":"2","abilities":[]}]},{"id":"stinger-pod","name":"Stinger pod","type":"ranged","profiles":[{"name":"Stinger pod","range":"24\"","a":"2D6","skill":"3+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"talos-gauntlet","name":"Talos gauntlet","type":"melee","profiles":[{"name":"Talos gauntlet","range":"Melee","a":"5","skill":"4+","s":"9","ap":"-2","d":"3","abilities":[]}]},{"id":"talos-ichor-injector","name":"Talos ichor injector","type":"melee","profiles":[{"name":"Talos ichor injector","range":"Melee","a":"1","skill":"2+","s":"8","ap":"-2","d":"D6","abilities":["Extra Attacks"]}]},{"id":"twin-haywire-blaster","name":"Twin haywire blaster","type":"ranged","profiles":[{"name":"Twin haywire blaster","range":"24\"","a":"2","skill":"3+","s":"3","ap":"-1","d":"3","abilities":["Anti-Vehicle 4+","Devastating Wounds","Twin-linked"]}]},{"id":"twin-heat-lance","name":"Twin heat lance","type":"ranged","profiles":[{"name":"Twin heat lance","range":"18\"","a":"1","skill":"3+","s":"14","ap":"-4","d":"D6","abilities":["Assault","Melta 3","Twin-linked"]}]},{"id":"twin-liquifier-gun","name":"Twin liquifier gun","type":"ranged","profiles":[{"name":"Twin liquifier gun","range":"12\"","a":"D6","skill":"N/A","s":"4","ap":"-1","d":"1","abilities":["Anti-Infantry 3+","Torrent","Twin-linked"]}]},{"id":"twin-splinter-cannon","name":"Twin splinter cannon","type":"ranged","profiles":[{"name":"Twin splinter cannon","range":"36\"","a":"3","skill":"3+","s":"3","ap":"-1","d":"2","abilities":["Anti-Infantry 3+","Sustained Hits 1","Twin-linked"]}]}],"abilities":[{"id":"devoted-to-pain-drukhari","name":"Devoted to Pain","label":"Devoted to Pain","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"mindless-killing-machines-drukhari","name":"Mindless Killing Machines","label":"Mindless Killing Machines","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"torture-device-drukhari","name":"Torture Device","label":"Torture Device","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 1","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"feel-no-pain","name":"Feel No Pain","label":"Feel No Pain 5+","kind":"core","wargear":null,"phases":[],"text":""},{"id":"power-from-pain-drukhari","name":"Power From Pain","label":"Power From Pain","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Talos","min":1,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"chain-flails":"Chain flails","maco-scalpel":"Macro-scalpel","stinger-pod":"Stinger pod","talos-gauntlet":"Talos gauntlet","talos-ichor-injector":"Talos ichor injector","twin-haywire-blaster":"Twin haywire blaster","twin-heat-lance":"Twin heat lance","twin-liquifier-gun":"Twin liquifier gun","twin-splinter-cannon":"Twin splinter cannon"},"loadout":{"rows":[{"name":"Talos","label":"Talos","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["chain-flails",1],["maco-scalpel",1]],[["chain-flails",1],["talos-ichor-injector",1]],[["chain-flails",1],["twin-liquifier-gun",1]],[["maco-scalpel",1],["talos-gauntlet",1]],[["maco-scalpel",1],["talos-ichor-injector",1]],[["maco-scalpel",1],["twin-liquifier-gun",1]],[["maco-scalpel",2]],[["talos-gauntlet",1],["talos-ichor-injector",1]],[["talos-gauntlet",1],["twin-liquifier-gun",1]]]},{"picks":1,"repeats":false,"choices":[[["stinger-pod",1]],[["twin-haywire-blaster",1]],[["twin-heat-lance",1]],[["twin-splinter-cannon",1]]]}],"alternate":[],"template":[["maco-scalpel",2],["twin-splinter-cannon",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[6],[3]]}]],"unit":[]}}]},{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[6],[3]]},{"mode":"regular","picks":[[6],[3]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"venom","name":"Venom","role":"dedicated-transport","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Transport","Dedicated Transport","Fly","Aeldari","Venom","Frame"],"factionKeywords":["Drukhari"],"owned":["Vehicle","Transport","Dedicated Transport","Fly","Aeldari","Venom","Frame","Drukhari"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,65,1,3],[1,null,75,4,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["aerialists-drukhari","firing-deck","rapid-deployment-drukhari","stealth","deep-strike","deadly-demise","power-from-pain-drukhari"],"profiles":[{"name":"Venom","stats":{"M":"14\"","T":"6","SV":"4+","W":"6","LD":"7+","OC":"1","INV":"6+"},"notes":""}],"base":"Flying base (large)","weapons":[{"id":"bladevanes-venom","name":"Bladevanes","type":"melee","profiles":[{"name":"Bladevanes","range":"Melee","a":"3","skill":"4+","s":"5","ap":"-1","d":"1","abilities":[]}]},{"id":"splinter-cannon","name":"Splinter cannon","type":"ranged","profiles":[{"name":"Splinter cannon","range":"36\"","a":"3","skill":"3+","s":"3","ap":"-1","d":"2","abilities":["Anti-Infantry 3+","Sustained Hits 1"]}]},{"id":"twin-splinter-rifle","name":"Twin splinter rifle","type":"ranged","profiles":[{"name":"Twin splinter rifle","range":"24\"","a":"2","skill":"3+","s":"2","ap":"0","d":"1","abilities":["Anti-Infantry 3+","Assault","Rapid Fire 2","Twin-linked"]}]}],"abilities":[{"id":"aerialists-drukhari","name":"Aerialists","label":"Aerialists","kind":"unit","wargear":null,"phases":["movement","fight"],"text":""},{"id":"firing-deck","name":"Firing Deck","label":"Firing Deck 6","kind":"core","wargear":null,"phases":["movement","shooting"],"text":""},{"id":"rapid-deployment-drukhari","name":"Rapid Deployment","label":"Rapid Deployment","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 1","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"power-from-pain-drukhari","name":"Power From Pain","label":"Power From Pain","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":{"capacity":6,"excluded":[]},"rows":[{"name":"Venom","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"bladevanes-venom":"Bladevanes","splinter-cannon":"Splinter cannon","twin-splinter-rifle":"Twin splinter rifle"},"loadout":{"rows":[{"name":"Venom","label":"Venom","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bladevanes-venom",1],["splinter-cannon",1],["twin-splinter-rifle",1]],[["bladevanes-venom",1],["splinter-cannon",2]]]}],"alternate":[],"template":[["bladevanes-venom",1],["splinter-cannon",1],["twin-splinter-rifle",1]],"bare":0,"caps":[["bladevanes-venom",1],["splinter-cannon",2],["twin-splinter-rifle",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"voidraven-bomber","name":"Voidraven Bomber","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Aircraft","Fly","Aeldari","Voidraven Bomber"],"factionKeywords":["Drukhari"],"owned":["Vehicle","Aircraft","Fly","Aeldari","Voidraven Bomber","Drukhari"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,245,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["nowhere-to-hide-drukhari","void-mine-drukhari","stealth","deadly-demise","damaged","power-from-pain-drukhari"],"profiles":[{"name":"Voidraven Bomber","stats":{"M":"-","T":"9","SV":"4+","W":"12","LD":"7+","OC":"-","INV":"6+"},"notes":""}],"base":"120 x 92mm","weapons":[{"id":"bladed-wings","name":"Bladed wings","type":"melee","profiles":[{"name":"Bladed wings","range":"Melee","a":"3","skill":"4+","s":"6","ap":"-1","d":"1","abilities":[]}]},{"id":"dark-scythe","name":"Dark scythe","type":"ranged","profiles":[{"name":"Dark scythe","range":"24\"","a":"6","skill":"3+","s":"8","ap":"-4","d":"2","abilities":[]}]},{"id":"void-lance","name":"Void lance","type":"ranged","profiles":[{"name":"Void lance","range":"36\"","a":"2","skill":"3+","s":"14","ap":"-4","d":"D6+2","abilities":[]}]},{"id":"voidraven-missiles","name":"Voidraven missiles","type":"ranged","profiles":[{"name":"Shatterfield missiles","range":"48\"","a":"D6","skill":"3+","s":"7","ap":"-1","d":"1","abilities":["Blast"]},{"name":"Implosion missiles","range":"48\"","a":"D3","skill":"3+","s":"9","ap":"-2","d":"3","abilities":["Blast"]}]}],"abilities":[{"id":"nowhere-to-hide-drukhari","name":"Nowhere to Hide","label":"Nowhere to Hide","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"void-mine-drukhari","name":"Void Mine","label":"Void Mine","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"power-from-pain-drukhari","name":"Power From Pain","label":"Power From Pain","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Voidraven Bomber","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"bladed-wings":"Bladed wings","dark-scythe":"Dark scythe","void-lance":"Void lance","voidraven-missiles":"Voidraven missiles"},"loadout":{"rows":[{"name":"Voidraven Bomber","label":"Voidraven Bomber","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["voidraven-missiles",1]]]},{"picks":1,"repeats":false,"choices":[[["bladed-wings",1]]]},{"picks":1,"repeats":false,"choices":[[["dark-scythe",2]],[["void-lance",2]]]}],"alternate":[],"template":[["bladed-wings",1],["void-lance",2]],"bare":0,"caps":[["bladed-wings",1],["voidraven-missiles",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"wracks","name":"Wracks","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Battleline","Haemonculus Covens","Aeldari","Wracks"],"factionKeywords":["Drukhari"],"owned":["Infantry","Battleline","Haemonculus Covens","Aeldari","Wracks","Drukhari"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,55,null,null],[6,8,90,null,null],[9,10,110,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["experimental-enhancements-drukhari","torturers-craft-drukhari","power-from-pain-drukhari"],"profiles":[{"name":"Wrack","stats":{"M":"7\"","T":"4","SV":"5+","W":"2","LD":"7+","OC":"2","INV":"6+"},"notes":""}],"base":"25mm","weapons":[{"id":"hexrifle","name":"Hexrifle","type":"ranged","profiles":[{"name":"Hexrifle","range":"36\"","a":"1","skill":"3+","s":"8","ap":"-2","d":"3","abilities":["Heavy","Precision"]}]},{"id":"liquifier-gun","name":"Liquifier gun","type":"ranged","profiles":[{"name":"Liquifier gun","range":"12\"","a":"D6","skill":"N/A","s":"4","ap":"-1","d":"1","abilities":["Anti-Infantry 3+","Torrent"]}]},{"id":"ossefactor","name":"Ossefactor","type":"ranged","profiles":[{"name":"Ossefactor","range":"24\"","a":"1","skill":"3+","s":"2","ap":"-2","d":"2","abilities":["Anti-Infantry 4+","Devastating Wounds"]}]},{"id":"power-weapon-wracks","name":"Power weapon","type":"melee","profiles":[{"name":"Power weapon","range":"Melee","a":"3","skill":"3+","s":"5","ap":"-2","d":"1","abilities":["Anti-Infantry 3+"]}]},{"id":"stinger-pistol","name":"Stinger pistol","type":"ranged","profiles":[{"name":"Stinger pistol","range":"12\"","a":"1","skill":"3+","s":"2","ap":"0","d":"1","abilities":["Anti-Infantry 2+","Pistol"]}]},{"id":"torturers-tool","name":"Torturer\u2019s tool","type":"melee","profiles":[{"name":"Torturer\u2019s tool","range":"Melee","a":"2","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Anti-Infantry 4+"]}]},{"id":"twin-torturers-tools","name":"Twin torturer\u2019s tools","type":"melee","profiles":[{"name":"Twin torturer\u2019s tools","range":"Melee","a":"2","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Anti-Infantry 4+","Twin-linked"]}]}],"abilities":[{"id":"experimental-enhancements-drukhari","name":"Experimental Enhancements","label":"Experimental Enhancements","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"torturers-craft-drukhari","name":"Torturer\u2019s Craft","label":"Torturer\u2019s Craft","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"power-from-pain-drukhari","name":"Power From Pain","label":"Power From Pain","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Acothyst","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Wrack","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"hexrifle":"Hexrifle","liquifier-gun":"Liquifier gun","ossefactor":"Ossefactor","power-weapon-wracks":"Power weapon","stinger-pistol":"Stinger pistol","torturers-tool":"Torturer\u2019s tool","twin-torturers-tools":"Twin torturer\u2019s tools"},"loadout":{"rows":[{"name":"Acothyst","label":"Acothyst","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["hexrifle",1],["power-weapon-wracks",1]],[["hexrifle",1],["torturers-tool",1]],[["liquifier-gun",1],["power-weapon-wracks",1]],[["liquifier-gun",1],["torturers-tool",1]],[["ossefactor",1],["power-weapon-wracks",1]],[["ossefactor",1],["torturers-tool",1]],[["power-weapon-wracks",1],["stinger-pistol",1]],[["power-weapon-wracks",1],["torturers-tool",1]],[["stinger-pistol",1],["torturers-tool",1]],[["twin-torturers-tools",1]]]}],"alternate":[],"template":[["twin-torturers-tools",1]],"bare":0,"caps":[["hexrifle",1],["liquifier-gun",1],["ossefactor",1],["power-weapon-wracks",2],["stinger-pistol",1],["torturers-tool",2],["twin-torturers-tools",1]],"individual":false},{"name":"Wrack","label":"Wrack","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["hexrifle",1],["torturers-tool",1]],[["liquifier-gun",1],["torturers-tool",1]],[["ossefactor",1],["torturers-tool",1]],[["stinger-pistol",1],["torturers-tool",1]],[["twin-torturers-tools",1]]]}],"alternate":[],"template":[["twin-torturers-tools",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":null,"points":[[5,1,null],[10,2,null]],"choices":[[["hexrifle",1]]]},{"row":null,"points":[[5,1,null],[10,2,null]],"choices":[[["liquifier-gun",1]]]},{"row":null,"points":[[5,1,null],[10,2,null]],"choices":[[["ossefactor",1]]]},{"row":null,"points":[[5,1,null],[10,2,null]],"choices":[[["stinger-pistol",1]]]}],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[9]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[9]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[9]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[9]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[9]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[9]]}],[{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]},{"mode":"regular","picks":[[4]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"wyches","name":"Wyches","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Battleline","Grenades","Wych Cult","Aeldari","Wyches"],"factionKeywords":["Drukhari"],"owned":["Infantry","Battleline","Grenades","Wych Cult","Aeldari","Wyches","Drukhari"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[10,null,90,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["acrobatic-gladiators-drukhari","no-escape-drukhari","power-from-pain-drukhari"],"profiles":[{"name":"Wych","stats":{"M":"8\"","T":"3","SV":"6+","W":"1","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"25mm","weapons":[{"id":"blast-pistol-wyches","name":"Blast pistol","type":"ranged","profiles":[{"name":"Blast pistol","range":"6\"","a":"1","skill":"3+","s":"8","ap":"-4","d":"D3","abilities":["Pistol"]}]},{"id":"gladiatorial-weapons","name":"Gladiatorial weapons","type":"melee","profiles":[{"name":"Gladiatorial weapons","range":"Melee","a":"5","skill":"3+","s":"4","ap":"-2","d":"1","abilities":[]}]},{"id":"hekatarii-blade","name":"Hekatarii blade","type":"melee","profiles":[{"name":"Hekatarii blade","range":"Melee","a":"4","skill":"3+","s":"3","ap":"-1","d":"1","abilities":[]}]},{"id":"power-weapon-wyches","name":"Power weapon","type":"melee","profiles":[{"name":"Power weapon","range":"Melee","a":"5","skill":"3+","s":"3","ap":"-2","d":"1","abilities":["Anti-Infantry 3+"]}]},{"id":"splinter-pistol","name":"Splinter pistol","type":"ranged","profiles":[{"name":"Splinter pistol","range":"12\"","a":"1","skill":"3+","s":"2","ap":"0","d":"1","abilities":["Anti-Infantry 3+","Assault","Pistol"]}]}],"abilities":[{"id":"acrobatic-gladiators-drukhari","name":"Acrobatic Gladiators","label":"Acrobatic Gladiators","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"no-escape-drukhari","name":"No Escape","label":"No Escape","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"power-from-pain-drukhari","name":"Power From Pain","label":"Power From Pain","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Hekatrix","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Wych","min":9,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"blast-pistol-wyches":"Blast pistol","gladiatorial-weapons":"Gladiatorial weapons","hekatarii-blade":"Hekatarii blade","power-weapon-wyches":"Power weapon","splinter-pistol":"Splinter pistol"},"loadout":{"rows":[{"name":"Hekatrix","label":"Hekatrix","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["blast-pistol-wyches",1]],[["splinter-pistol",1]]]},{"picks":1,"repeats":false,"choices":[[["hekatarii-blade",1]],[["power-weapon-wyches",1]]]}],"alternate":[],"template":[["hekatarii-blade",1],["splinter-pistol",1]],"bare":0,"caps":[["blast-pistol-wyches",1],["hekatarii-blade",1],["power-weapon-wyches",1],["splinter-pistol",1]],"individual":false},{"name":"Wych","label":"Wych","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["gladiatorial-weapons",1]],[["hekatarii-blade",1],["splinter-pistol",1]]]}],"alternate":[],"template":[["hekatarii-blade",1],["splinter-pistol",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Wych","points":[[0,3,null]],"choices":[[["gladiatorial-weapons",1]]]}],"uniform":[]},"sizes":[{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0]]}],[{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]},{"mode":"regular","picks":[[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null}],"detachments":[{"id":"covenite-coterie","name":"Covenite Coterie","dp":2,"forceDispositions":["Take and Hold"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"stitchflesh-abominations-drukhari","name":"Stitchflesh Abominations","text":"","phases":[]}],"enhancements":[{"id":"master-regenesist-covenite-coterie-drukhari","name":"Master Regenesist","cost":25,"detachmentId":"covenite-coterie","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Haemonculus"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"master-nemesine-covenite-coterie-drukhari","name":"Master Nemesine","cost":5,"detachmentId":"covenite-coterie","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Haemonculus"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"master-artisan-covenite-coterie-drukhari","name":"Master Artisan","cost":20,"detachmentId":"covenite-coterie","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Haemonculus"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"master-repugnomancer-aura-covenite-coterie-drukhari","name":"Master Repugnomancer (Aura)","cost":15,"detachmentId":"covenite-coterie","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Haemonculus"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"postmortality-covenite-coterie-drukhari","name":"POSTMORTALITY","cp":1,"type":"epic-deed","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Haemonculus"],"text":""},{"id":"symphony-of-suffering-covenite-coterie-drukhari","name":"SYMPHONY OF SUFFERING","cp":1,"type":"epic-deed","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Drukhari"],"text":""},{"id":"poisoners-art-covenite-coterie-drukhari","name":"POISONER\u2019S ART","cp":1,"type":"epic-deed","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Haemonculus Covens"],"text":""},{"id":"distillers-of-fear-covenite-coterie-drukhari","name":"DISTILLERS OF FEAR","cp":2,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Haemonculus Covens"],"text":""},{"id":"connoisseurs-of-pain-covenite-coterie-drukhari","name":"CONNOISSEURS OF PAIN","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Drukhari"],"text":""},{"id":"enfolding-nightmare-covenite-coterie-drukhari","name":"ENFOLDING NIGHTMARE","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Haemonculus Covens"],"text":""}]},{"id":"exhibition-of-slaughter","name":"Exhibition of Slaughter","dp":1,"forceDispositions":["Reconnaissance"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"exacting-cruelty-drukhari","name":"Exacting Cruelty","text":"","phases":[]}],"enhancements":[{"id":"periapt-of-torments-exhibition-of-slaughter-drukhari","name":"Periapt of Torments","cost":20,"detachmentId":"exhibition-of-slaughter","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["succubus",["Drukhari"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"hyperstimm-trafficker-exhibition-of-slaughter-drukhari","name":"Hyperstimm Trafficker","cost":20,"detachmentId":"exhibition-of-slaughter","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["succubus",["Drukhari"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"planned-strikes-exhibition-of-slaughter-drukhari","name":"Planned Strikes","cp":1,"type":null,"phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Wych Cult"],"text":""},{"id":"acrobatic-display-exhibition-of-slaughter-drukhari","name":"Acrobatic Display","cp":1,"type":null,"phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Wych Cult"],"text":""},{"id":"sculpting-the-stage-exhibition-of-slaughter-drukhari","name":"Sculpting the Stage","cp":1,"type":null,"phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Wych Cult"],"text":""}]},{"id":"kabalite-agonysts","name":"Kabalite Agonysts","dp":1,"forceDispositions":["Disruption"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"contracted-harvest-drukhari","name":"Contracted Harvest","text":"","phases":[]}],"enhancements":[{"id":"towering-arrogance-kabalite-agonysts-drukhari","name":"Towering Arrogance","cost":15,"detachmentId":"kabalite-agonysts","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["archon",["Drukhari"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"contempt-for-rivals-kabalite-agonysts-drukhari","name":"Contempt for Rivals","cost":20,"detachmentId":"kabalite-agonysts","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["archon",["Drukhari"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"shadows-reach-kabalite-agonysts-drukhari","name":"Shadows\u2019 Reach","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"prioritised-victim-kabalite-agonysts-drukhari","name":"Prioritised Victim","cp":1,"type":null,"phases":["shooting","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"killers-from-the-dark-spires-kabalite-agonysts-drukhari","name":"Killers From the Dark Spires","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Kabalite Warriors"],"text":""}]},{"id":"kabalite-cartel","name":"Kabalite Cartel","dp":2,"forceDispositions":["Disruption"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"murderous-agenda-drukhari","name":"Murderous Agenda","text":"","phases":["command","movement","shooting","charge","fight"]}],"enhancements":[{"id":"leechbite-plate-kabalite-cartel-drukhari","name":"Leechbite Plate","cost":5,"detachmentId":"kabalite-cartel","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Archon"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"webway-awl-kabalite-cartel-drukhari","name":"Webway Awl","cost":25,"detachmentId":"kabalite-cartel","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Archon"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"informant-network-kabalite-cartel-drukhari","name":"Informant Network","cost":30,"detachmentId":"kabalite-cartel","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Archon"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"towering-arrogance-kabalite-cartel-drukhari","name":"Towering Arrogance","cost":20,"detachmentId":"kabalite-cartel","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Archon"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"double-cross-kabalite-cartel-drukhari","name":"DOUBLE-CROSS","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"taken-alive-kabalite-cartel-drukhari","name":"TAKEN ALIVE","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Drukhari"],"text":""},{"id":"tailored-toxins-kabalite-cartel-drukhari","name":"TAILORED TOXINS","cp":1,"type":"epic-deed","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"enemies-without-number-kabalite-cartel-drukhari","name":"ENEMIES WITHOUT NUMBER","cp":1,"type":"epic-deed","phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"making-a-point-kabalite-cartel-drukhari","name":"MAKING A POINT","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"deadly-deceivers-kabalite-cartel-drukhari","name":"DEADLY DECEIVERS","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"realspace-raiders","name":"Realspace Raiders","dp":2,"forceDispositions":["Priority Assets"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"alliance-of-agony-drukhari","name":"Alliance of Agony","text":"","phases":["command","movement","shooting","charge","fight"]}],"enhancements":[{"id":"dark-vitality-realspace-raiders-drukhari","name":"Dark Vitality","cost":20,"detachmentId":"realspace-raiders","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Drukhari"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"labyrinthine-cunning-realspace-raiders-drukhari","name":"Labyrinthine Cunning","cost":25,"detachmentId":"realspace-raiders","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Archon"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"eye-of-spite-realspace-raiders-drukhari","name":"Eye of Spite","cost":15,"detachmentId":"realspace-raiders","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Succubus"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"crucible-of-malediction-realspace-raiders-drukhari","name":"Crucible of Malediction","cost":15,"detachmentId":"realspace-raiders","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Haemonculus"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"insensible-to-pain-realspace-raiders-drukhari","name":"INSENSIBLE TO PAIN","cp":2,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Haemonculus Covens"],"text":""},{"id":"fighting-shadows-realspace-raiders-drukhari","name":"FIGHTING SHADOWS","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Drukhari"],"text":""},{"id":"instinctive-spite-realspace-raiders-drukhari","name":"INSTINCTIVE SPITE","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"dark-harvest-realspace-raiders-drukhari","name":"DARK HARVEST","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"eager-for-the-kill-realspace-raiders-drukhari","name":"EAGER FOR THE KILL","cp":1,"type":"battle-tactic","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"raid-and-fade-realspace-raiders-drukhari","name":"RAID AND FADE","cp":2,"type":"strategic-ploy","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"reapers-wager","name":"Reaper\u2019s Wager","dp":3,"forceDispositions":["Purge the Foe","Priority Assets"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"callous-competition-drukhari","name":"Callous Competition","text":"","phases":["shooting","fight"]}],"enhancements":[{"id":"archraider-reapers-wager-drukhari","name":"Archraider","cost":15,"detachmentId":"reapers-wager","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Drukhari"],["Harlequins"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"webway-walker-reapers-wager-drukhari","name":"Webway Walker","cost":15,"detachmentId":"reapers-wager","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Drukhari"],["Harlequins"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"reapers-cowl-reapers-wager-drukhari","name":"Reaper\u2019s Cowl","cost":25,"detachmentId":"reapers-wager","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Harlequins"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"conductor-of-torment-reapers-wager-drukhari","name":"Conductor of Torment","cost":20,"detachmentId":"reapers-wager","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Drukhari"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"malicious-frenzy-reapers-wager-drukhari","name":"MALICIOUS FRENZY","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"fateful-role-reapers-wager-drukhari","name":"FATEFUL ROLE","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"murderers-circus-reapers-wager-drukhari","name":"MURDERER\u2019S CIRCUS","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"shorten-the-odds-reapers-wager-drukhari","name":"SHORTEN THE ODDS","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"scintillating-tempo-reapers-wager-drukhari","name":"SCINTILLATING TEMPO","cp":1,"type":"strategic-ploy","phases":["charge","movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"dance-macabre-reapers-wager-drukhari","name":"DANCE MACABRE","cp":2,"type":"strategic-ploy","phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Infantry"],"text":""}]},{"id":"skysplinter-assault","name":"Skysplinter Assault","dp":2,"forceDispositions":["Reconnaissance"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"rain-of-cruelty-drukhari","name":"Rain of Cruelty","text":"","phases":["movement","shooting","fight"]}],"enhancements":[{"id":"phantasmal-smoke-skysplinter-assault-drukhari","name":"Phantasmal Smoke","cost":15,"detachmentId":"skysplinter-assault","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Drukhari"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"sadistic-fulcrum-skysplinter-assault-drukhari","name":"Sadistic Fulcrum","cost":15,"detachmentId":"skysplinter-assault","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Drukhari"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"spiteful-raider-skysplinter-assault-drukhari","name":"Spiteful Raider","cost":10,"detachmentId":"skysplinter-assault","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Drukhari"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"nightmare-shroud-skysplinter-assault-drukhari","name":"Nightmare Shroud","cost":20,"detachmentId":"skysplinter-assault","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Drukhari"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"vicious-blades-skysplinter-assault-drukhari","name":"VICIOUS BLADES","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"wraithlike-retreat-skysplinter-assault-drukhari","name":"WRAITHLIKE RETREAT","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"pounce-on-the-prey-skysplinter-assault-drukhari","name":"POUNCE ON THE PREY","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Infantry"],"text":""},{"id":"skyborne-annihilation-skysplinter-assault-drukhari","name":"SKYBORNE ANNIHILATION","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Drukhari"],"text":""},{"id":"swooping-mockery-skysplinter-assault-drukhari","name":"SWOOPING MOCKERY","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Drukhari","Transport"],"text":""},{"id":"night-shield-skysplinter-assault-drukhari","name":"NIGHT SHIELD","cp":1,"type":"wargear","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Drukhari","Vehicle"],"text":""}]},{"id":"spectacle-of-spite","name":"Spectacle of Spite","dp":2,"forceDispositions":["Purge the Foe"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"combat-drugs-drukhari","name":"Combat Drugs","text":"","phases":["command","movement","shooting","fight"]}],"enhancements":[{"id":"pharmacophex-spectacle-of-spite-drukhari","name":"Pharmacophex","cost":15,"detachmentId":"spectacle-of-spite","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Succubus"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"chronoshard-spectacle-of-spite-drukhari","name":"Chronoshard","cost":15,"detachmentId":"spectacle-of-spite","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Succubus"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"periapt-of-torments-spectacle-of-spite-drukhari","name":"Periapt of Torments","cost":25,"detachmentId":"spectacle-of-spite","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Succubus"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"morghennas-curse-spectacle-of-spite-drukhari","name":"Morghenna\u2019s Curse","cost":20,"detachmentId":"spectacle-of-spite","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Succubus"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"berserk-fugue-spectacle-of-spite-drukhari","name":"BERSERK FUGUE","cp":2,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Wych Cult"],"text":""},{"id":"deadly-debut-spectacle-of-spite-drukhari","name":"DEADLY DEBUT","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Drukhari"],"text":""},{"id":"feigned-weakness-spectacle-of-spite-drukhari","name":"FEIGNED WEAKNESS","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Drukhari"],"text":""},{"id":"preternatural-agility-spectacle-of-spite-drukhari","name":"PRETERNATURAL AGILITY","cp":1,"type":"strategic-ploy","phases":["charge","movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Wych Cult"],"text":""},{"id":"a-challenge-met-spectacle-of-spite-drukhari","name":"A CHALLENGE MET","cp":2,"type":"battle-tactic","phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Wych Cult"],"text":""},{"id":"acrobatic-display-spectacle-of-spite-drukhari","name":"ACROBATIC DISPLAY","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Wych Cult"],"text":""}]},{"id":"tools-of-torment","name":"Tools of Torment","dp":1,"forceDispositions":["Take and Hold"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"darkest-artifice-drukhari","name":"Darkest Artifice","text":"","phases":[]}],"enhancements":[{"id":"gnarlskin-experimentor-tools-of-torment-drukhari","name":"Gnarlskin Experimentor","cost":20,"detachmentId":"tools-of-torment","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["haemonculus",["Drukhari"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"elixir-of-the-corpse-courts-upgrade-tools-of-torment-drukhari","name":"Elixir of the Corpse Courts (Upgrade)","cost":15,"detachmentId":"tools-of-torment","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["cronos",["Drukhari"]],["talos",["Drukhari"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"urgent-metamorphosis-tools-of-torment-drukhari","name":"Urgent Metamorphosis","cp":1,"type":null,"phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Haemonculus Covens"],"text":""},{"id":"salting-the-wound-tools-of-torment-drukhari","name":"Salting the Wound","cp":1,"type":null,"phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"dividends-of-agony-tools-of-torment-drukhari","name":"Dividends of Agony","cp":1,"type":null,"phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Haemonculus Covens"],"text":""}]}]});
+// Generated by tools/build-data.mjs from @alpaca-software/40kdc-data@1.5.5. Do not edit by hand.
+// Compact tuples:
+//   points:           [models, modelsMax|null, cost, firstCopy|null, lastCopy|null]
+//   detachmentPoints: [detachmentId, models, modelsMax|null, cost, firstCopy|null, lastCopy|null]
+//   wargearCosts:     [itemId, cost per copy]
+//   loadout items:    [itemId, count]; limit points: [fromModels, maxChoices, maxPerChoice|null]; caps: [itemId, max]
+//   sizes[].splits[]: rows = models per loadout row; loadout.rows[r][m] = { mode, picks: [slot][pick] = choice index }
+
+FACTION_LIBRARY.register({
+  id: "drukhari",
+  name: "Drukhari",
+  parentId: null,
+  keywords: ["Aeldari", "Drukhari"],
+  alliance: "Xenos",
+  armyRules: [
+    {
+      id: "power-from-pain-drukhari",
+      name: "Power From Pain",
+      sections: [],
+      phases: [],
+      text: "Pain abilities only apply to a unit while it is Empowered. While an Attached unit is Empowered, the Pain abilities of all its Leader and Bodyguard units take effect, with no additional spend.\nIf your Army Faction is DRUKHARI:\n  - At the start of your Command phase, you gain 1 Pain token.\n  - Each time an enemy unit is destroyed, you gain 1 Pain token.\n  - When an enemy unit fails a Battle-shock test, you gain 1 Pain token.\n  - Each time you spend Pain tokens to Empower a friendly unit, you can use this ability, until the end of the phase, the triggering unit is Empowered.",
+      generated: true,
+      quality: null
+    },
+    {
+      id: "corsairs-and-travelling-players-drukhari",
+      name: "Corsairs and Travelling Players",
+      sections: [],
+      phases: [],
+      text: "Your army can include at most 500 units with the HARLEQUINS or ANHRATHE keyword.\nFriendly units cannot be your Warlord.\nFriendly units cannot be given Enhancements.",
+      generated: true,
+      quality: "provisional"
+    }
+  ],
+  keywordLimits: [
+    { keywords: ["Death Jester"], max: 1, mode: "units", exempt: [] },
+    { keywords: ["Shadowseer"], max: 1, mode: "units", exempt: [] },
+    { keywords: ["Troupe Master"], max: 1, mode: "units", exempt: [] }
+  ],
+  choiceGroups: [],
+  units: [
+    {
+      id: "archon",
+      name: "Archon",
+      aliases: [],
+      bsdata: ["5c1c-fa4a-3234-c711"],
+      itemRefs: {},
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Kabal", "Character", "Aeldari", "Archon"],
+      factionKeywords: ["Drukhari"],
+      owned: ["Infantry", "Kabal", "Character", "Aeldari", "Archon", "Drukhari"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 80, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "devious-mastermind-drukhari",
+        "hatred-eternal-drukhari",
+        "leader",
+        "overlord-drukhari",
+        "shadowfield-drukhari",
+        "soul-trap-drukhari",
+        "power-from-pain-drukhari"
+      ],
+      profiles: [{ name: "Archon", stats: { M: "7\"", T: "3", SV: "4+", W: "4", LD: "6+", OC: "1", INV: "2+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "agoniser",
+          name: "Agoniser",
+          type: "melee",
+          profiles: [{ name: "Agoniser", range: "Melee", a: "6", skill: "2+", s: "3", ap: "-2", d: "1", abilities: ["Anti-Infantry 3+"] }]
+        },
+        {
+          id: "blast-pistol-archon",
+          name: "Blast pistol",
+          type: "ranged",
+          profiles: [{ name: "Blast pistol", range: "6\"", a: "1", skill: "2+", s: "8", ap: "-3", d: "D3", abilities: ["Pistol"] }]
+        },
+        {
+          id: "huskblade",
+          name: "Huskblade",
+          type: "melee",
+          profiles: [
+            { name: "Huskblade", range: "Melee", a: "4", skill: "2+", s: "3", ap: "-2", d: "3", abilities: ["Devastating Wounds"] }
+          ]
+        },
+        {
+          id: "master-crafted-power-weapon",
+          name: "Master\u2011crafted power weapon",
+          type: "melee",
+          profiles: [
+            { name: "Master\u2011crafted power weapon", range: "Melee", a: "5", skill: "2+", s: "4", ap: "-2", d: "2", abilities: [] }
+          ]
+        },
+        {
+          id: "splinter-pistol-archon",
+          name: "Splinter pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Splinter pistol",
+              range: "12\"",
+              a: "1",
+              skill: "2+",
+              s: "2",
+              ap: "0",
+              d: "1",
+              abilities: ["Anti-Infantry 3+", "Assault", "Pistol"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "devious-mastermind-drukhari",
+          name: "Devious Mastermind",
+          label: "Devious Mastermind",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "Each time you target this unit with a Stratagem, you can use this ability, once per battle round per army, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "hatred-eternal-drukhari",
+          name: "Hatred Eternal",
+          label: "Hatred Eternal",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "When this unit is selected to shoot or fight, you can use this ability, during your Shooting phase or during the Fight phase, until the end of the phase:\n  - Spend 1 Pain token.\n  - This unit is Empowered.\n  - While this unit is Empowered, you can re-roll Hit rolls for attacks made by the triggering unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "overlord-drukhari",
+          name: "Overlord",
+          label: "Overlord",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "At the start of each phase, you can use this ability, once per battle per unit, select one friendly DRUKHARI unit that is Battle-shocked and within 12\" of this model. That unit is no longer Battle-shocked.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "shadowfield-drukhari",
+          name: "Shadowfield",
+          label: "Shadowfield",
+          kind: "unit",
+          wargear: "shadowfield",
+          phases: [],
+          text: "This model has a 4+ invulnerable save.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "soul-trap-drukhari",
+          name: "Soul Trap",
+          label: "Soul Trap",
+          kind: "unit",
+          wargear: "soul-trap",
+          phases: ["shooting", "fight"],
+          text: "Add 1 to the Attacks characteristic of melee weapons equipped by this model.\nAdd 1 to the Strength characteristic of melee weapons equipped by this model.\nAfter this model resolves its attacks, if this model has destroyed one or more enemy models with those melee attacks, the first time this battle per model, for the rest of the battle:\n  - Add 1 to the Attacks characteristic of melee weapons equipped by this model.\n  - Add 1 to the Strength characteristic of melee weapons equipped by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "power-from-pain-drukhari",
+          name: "Power From Pain",
+          label: "Power From Pain",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Archon",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        agoniser: "Agoniser",
+        "blast-pistol-archon": "Blast pistol",
+        huskblade: "Huskblade",
+        "master-crafted-power-weapon": "Master\u2011crafted power weapon",
+        "splinter-pistol-archon": "Splinter pistol",
+        shadowfield: "Shadowfield",
+        "soul-trap": "Soul trap"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Archon",
+            label: "Archon",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["agoniser", 1]], [["huskblade", 1]], [["master-crafted-power-weapon", 1]]] },
+              { picks: 1, repeats: false, choices: [[["blast-pistol-archon", 1]], [["soul-trap", 1]], [["splinter-pistol-archon", 1]]] },
+              { picks: 1, repeats: false, choices: [[["shadowfield", 1]]] }
+            ],
+            alternate: [],
+            template: [["huskblade", 1], ["splinter-pistol-archon", 1]],
+            bare: 0,
+            caps: [
+              ["agoniser", 1],
+              ["blast-pistol-archon", 1],
+              ["huskblade", 1],
+              ["master-crafted-power-weapon", 1],
+              ["shadowfield", 1],
+              ["soul-trap", 1],
+              ["splinter-pistol-archon", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1], [2], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["hand-of-the-archon", "incubi", "kabalite-warriors"], groups: [] }
+    },
+    {
+      id: "cronos",
+      name: "Cronos",
+      aliases: [],
+      bsdata: ["a5d3-e21b-bf13-a952", "f79-710f-8626-e3a8"],
+      itemRefs: {},
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Haemonculus Covens", "Fly", "Aeldari", "Cronos"],
+      factionKeywords: ["Drukhari"],
+      owned: ["Monster", "Haemonculus Covens", "Fly", "Aeldari", "Cronos", "Drukhari"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 55, null, null], [2, null, 100, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["deadly-demise", "feel-no-pain", "pain-engine-drukhari", "pain-parasite-drukhari", "power-from-pain-drukhari"],
+      profiles: [{ name: "Cronos", stats: { M: "7\"", T: "7", SV: "3+", W: "7", LD: "7+", OC: "2", INV: "6+" }, notes: "" }],
+      base: "Flying base (large)",
+      weapons: [
+        {
+          id: "spirit-leech-tentacles",
+          name: "Spirit-leech tentacles",
+          type: "melee",
+          profiles: [
+            {
+              name: "Spirit-leech tentacles",
+              range: "Melee",
+              a: "6",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Infantry 2+"]
+            }
+          ]
+        },
+        {
+          id: "spirit-syphon",
+          name: "Spirit syphon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Spirit syphon",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "spirit-vortex",
+          name: "Spirit vortex",
+          type: "ranged",
+          profiles: [
+            { name: "Spirit vortex", range: "18\"", a: "D6", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Blast", "Ignores Cover"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 1",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 5+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "pain-engine-drukhari",
+          name: "Pain Engine (Aura)",
+          label: "Pain Engine (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "Each time you spend Pain tokens to Empower a friendly unit within 9\" of this unit:\n  - If one or more models in this unit have no weapon named \"Spirit vortex\":\n    - Roll one D6+1: on a 5+, you gain 1 Pain token.\n  - Unless one or more models in this unit have no weapon named \"Spirit vortex\":\n    - Roll one D6: on a 5+, you gain 1 Pain token.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "pain-parasite-drukhari",
+          name: "Pain Parasite",
+          label: "Pain Parasite",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "During the Fight phase, while this unit is below its Starting Strength:\n  - Each time this model is destroyed, it can fight before being removed from play.\n  - Each time this model is destroyed, it can shoot before being removed from play.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "power-from-pain-drukhari",
+          name: "Power From Pain",
+          label: "Power From Pain",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Cronos",
+          min: 1,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "spirit-leech-tentacles": "Spirit-leech tentacles", "spirit-syphon": "Spirit syphon", "spirit-vortex": "Spirit vortex" },
+      loadout: {
+        rows: [
+          {
+            name: "Cronos",
+            label: "Cronos",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["spirit-vortex", 1]]] },
+              { picks: 1, repeats: false, choices: [[["spirit-leech-tentacles", 1], ["spirit-syphon", 1]]] }
+            ],
+            alternate: [],
+            template: [["spirit-leech-tentacles", 1], ["spirit-syphon", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        { models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0]] }]], unit: [] } }] },
+        {
+          models: 2,
+          splits: [
+            { rows: [2], loadout: { rows: [[{ mode: "regular", picks: [[0], [0]] }, { mode: "regular", picks: [[0], [0]] }]], unit: [] } }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "drazhar",
+      name: "Drazhar",
+      aliases: [],
+      bsdata: ["a30b-b966-d264-e935"],
+      itemRefs: {},
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Aeldari", "Blades for Hire", "Drazhar"],
+      factionKeywords: ["Drukhari"],
+      owned: ["Infantry", "Character", "Epic Hero", "Aeldari", "Blades for Hire", "Drazhar", "Drukhari"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 85, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["leader", "master-of-blades-drukhari", "onslaught-drukhari", "silent-executioner-drukhari", "power-from-pain-drukhari"],
+      profiles: [{ name: "Drazhar", stats: { M: "7\"", T: "3", SV: "2+", W: "5", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "executioners-demiklaives",
+          name: "Executioner\u2019s demiklaives",
+          type: "melee",
+          profiles: [
+            { name: "Single blade", range: "Melee", a: "6", skill: "2+", s: "6", ap: "-2", d: "3", abilities: ["Devastating Wounds"] },
+            { name: "Dual blade", range: "Melee", a: "8", skill: "2+", s: "5", ap: "-2", d: "2", abilities: ["Devastating Wounds"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "master-of-blades-drukhari",
+          name: "Master of Blades",
+          label: "Master of Blades",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "When this unit is selected to fight, you can use this ability, during the Fight phase, until the end of the phase:\n  - Spend 1 Pain token.\n  - This unit is Empowered.\n  - While this unit is Empowered, while making melee attacks, add 1 to the triggering unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "onslaught-drukhari",
+          name: "Onslaught",
+          label: "Onslaught",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "When this unit ends a Pile-in or Consolidation move, while this model is leading a unit, add 3\" to this unit's Pile-in and Consolidation moves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "silent-executioner-drukhari",
+          name: "Silent Executioner",
+          label: "Silent Executioner",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While the target unit is below its Starting Strength:\n  - You can re-roll Hit rolls for attacks made by this model.\n  - While the target unit is Below Half-strength, you can re-roll Wound rolls for attacks made by this model.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "power-from-pain-drukhari",
+          name: "Power From Pain",
+          label: "Power From Pain",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Drazhar",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "executioners-demiklaives": "Executioner\u2019s demiklaives" },
+      loadout: {
+        rows: [
+          {
+            name: "Drazhar",
+            label: "Drazhar",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["executioners-demiklaives", 1]]] }],
+            alternate: [],
+            template: [["executioners-demiklaives", 1]],
+            bare: 0,
+            caps: [["executioners-demiklaives", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["incubi"], groups: [] }
+    },
+    {
+      id: "haemonculus",
+      name: "Haemonculus",
+      aliases: [],
+      bsdata: ["32ff-aec4-9669-c8a2"],
+      itemRefs: {},
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Haemonculus Covens", "Character", "Aeldari", "Haemonculus"],
+      factionKeywords: ["Drukhari"],
+      owned: ["Infantry", "Haemonculus Covens", "Character", "Aeldari", "Haemonculus", "Drukhari"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 50, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "fear-incarnate-drukhari",
+        "fleshcraft-drukhari",
+        "leader",
+        "pain-adept-drukhari",
+        "feel-no-pain",
+        "power-from-pain-drukhari"
+      ],
+      profiles: [{ name: "Haemonculus", stats: { M: "7\"", T: "4", SV: "5+", W: "5", LD: "7+", OC: "1", INV: "6+" }, notes: "" }],
+      base: "25mm",
+      weapons: [
+        {
+          id: "haemonculus-tools-and-scissorhands",
+          name: "Haemonculus tools and scissorhands",
+          type: "melee",
+          profiles: [
+            {
+              name: "Haemonculus tools and scissorhands",
+              range: "Melee",
+              a: "5",
+              skill: "2+",
+              s: "3",
+              ap: "-1",
+              d: "D3",
+              abilities: ["Anti-Infantry 2+", "Precision"]
+            }
+          ]
+        },
+        {
+          id: "stinger-pistol-haemonculus",
+          name: "Stinger pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Stinger pistol",
+              range: "12\"",
+              a: "1",
+              skill: "2+",
+              s: "2",
+              ap: "-1",
+              d: "D3",
+              abilities: ["Anti-Infantry 2+", "Pistol", "Precision"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "fear-incarnate-drukhari",
+          name: "Fear Incarnate (Aura)",
+          label: "Fear Incarnate (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "While an enemy unit is within 6\" of this model, worsen that unit's Leadership characteristic by 1.\nAt the start of the Battle Shock step in your opponent's turn, while an enemy unit is within 6\" of this model, while this unit is below its Starting Strength, that unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "fleshcraft-drukhari",
+          name: "Fleshcraft",
+          label: "Fleshcraft",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "During your Command phase, you can use this ability:\n  - Spend 1 Pain token.\n  - This unit is Empowered.\n  - Return D3+1 destroyed BODYGUARD models to this unit, each with its full wounds remaining.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "pain-adept-drukhari",
+          name: "Pain Adept",
+          label: "Pain Adept",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "Once per phase per army, during your Command phase, while a friendly model with the Pain Adept ability is on the battlefield:\n  - Roll one D6: on a 4+, you gain 1 Pain token.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 5+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "power-from-pain-drukhari",
+          name: "Power From Pain",
+          label: "Power From Pain",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Haemonculus",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "haemonculus-tools-and-scissorhands": "Haemonculus tools and scissorhands", "stinger-pistol-haemonculus": "Stinger pistol" },
+      loadout: {
+        rows: [
+          {
+            name: "Haemonculus",
+            label: "Haemonculus",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["haemonculus-tools-and-scissorhands", 1], ["stinger-pistol-haemonculus", 1]]] }
+            ],
+            alternate: [],
+            template: [["haemonculus-tools-and-scissorhands", 1], ["stinger-pistol-haemonculus", 1]],
+            bare: 0,
+            caps: [["haemonculus-tools-and-scissorhands", 1], ["stinger-pistol-haemonculus", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["wracks"], groups: [] }
+    },
+    {
+      id: "hand-of-the-archon",
+      name: "Hand of the Archon",
+      aliases: [],
+      bsdata: ["76ab-197c-bd41-181b"],
+      itemRefs: {},
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Kabal", "Aeldari", "Grenades", "Hand of the Archon"],
+      factionKeywords: ["Drukhari"],
+      owned: ["Infantry", "Kabal", "Aeldari", "Grenades", "Hand of the Archon", "Drukhari"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[10, null, 115, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "archons-retinue-drukhari",
+        "archons-will-drukhari",
+        "assassins-poisons-drukhari",
+        "scouts",
+        "stimm-needler-drukhari",
+        "kabalite-icon-drukhari",
+        "phantasm-grenade-launcher-hand-of-the-archon-drukhari",
+        "power-from-pain-drukhari"
+      ],
+      profiles: [{ name: "Kabalite Agents", stats: { M: "7\"", T: "3", SV: "4+", W: "1", LD: "7+", OC: "1", INV: "6+" }, notes: "" }],
+      base: "25mm",
+      weapons: [
+        {
+          id: "blast-pistol",
+          name: "Blast pistol",
+          type: "ranged",
+          profiles: [{ name: "Blast pistol", range: "6\"", a: "1", skill: "3+", s: "8", ap: "-3", d: "D3", abilities: ["Pistol"] }]
+        },
+        {
+          id: "blaster",
+          name: "Blaster",
+          type: "ranged",
+          profiles: [{ name: "Blaster", range: "18\"", a: "1", skill: "3+", s: "8", ap: "-4", d: "D6+1", abilities: ["Assault"] }]
+        },
+        {
+          id: "close-combat-weapon",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "3+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "dark-lance",
+          name: "Dark lance",
+          type: "ranged",
+          profiles: [{ name: "Dark lance", range: "36\"", a: "1", skill: "4+", s: "12", ap: "-3", d: "D6+2", abilities: ["Heavy"] }]
+        },
+        {
+          id: "pain-sculptors",
+          name: "Pain sculptors",
+          type: "melee",
+          profiles: [
+            {
+              name: "Pain sculptors",
+              range: "Melee",
+              a: "3",
+              skill: "3+",
+              s: "4",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Infantry 4+", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "power-weapon-hand-of-the-archon",
+          name: "Power weapon",
+          type: "melee",
+          profiles: [
+            { name: "Power weapon", range: "Melee", a: "4", skill: "3+", s: "3", ap: "-2", d: "1", abilities: ["Anti-Infantry 3+"] }
+          ]
+        },
+        {
+          id: "razorflail",
+          name: "Razorflail",
+          type: "melee",
+          profiles: [{ name: "Razorflail", range: "Melee", a: "4", skill: "3+", s: "4", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "shardcarbine",
+          name: "Shardcarbine",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Shardcarbine",
+              range: "18\"",
+              a: "3",
+              skill: "3+",
+              s: "2",
+              ap: "0",
+              d: "1",
+              abilities: ["Anti-Infantry 3+", "Assault"]
+            }
+          ]
+        },
+        {
+          id: "shredder",
+          name: "Shredder",
+          type: "ranged",
+          profiles: [{ name: "Shredder", range: "18\"", a: "D6", skill: "N/A", s: "6", ap: "0", d: "1", abilities: ["Assault", "Torrent"] }]
+        },
+        {
+          id: "splinter-cannon-hand-of-the-archon",
+          name: "Splinter cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Splinter cannon",
+              range: "36\"",
+              a: "3",
+              skill: "4+",
+              s: "3",
+              ap: "-1",
+              d: "2",
+              abilities: ["Anti-Infantry 3+", "Heavy", "Sustained Hits 1"]
+            }
+          ]
+        },
+        {
+          id: "splinter-pistol",
+          name: "Splinter pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Splinter pistol",
+              range: "12\"",
+              a: "1",
+              skill: "3+",
+              s: "2",
+              ap: "0",
+              d: "1",
+              abilities: ["Anti-Infantry 3+", "Assault", "Pistol"]
+            }
+          ]
+        },
+        {
+          id: "splinter-rifle",
+          name: "Splinter rifle",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Splinter rifle",
+              range: "24\"",
+              a: "2",
+              skill: "3+",
+              s: "2",
+              ap: "0",
+              d: "1",
+              abilities: ["Anti-Infantry 3+", "Assault"]
+            }
+          ]
+        },
+        {
+          id: "stinger-pistol",
+          name: "Stinger pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Stinger pistol",
+              range: "12\"",
+              a: "1",
+              skill: "3+",
+              s: "2",
+              ap: "0",
+              d: "1",
+              abilities: ["Anti-Infantry 2+", "Pistol"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "archons-retinue-drukhari",
+          name: "Archon\u2019s Retinue",
+          label: "Archon\u2019s Retinue",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When declaring Battle Formations, while this unit is being led by a model, friendly Leader models in this unit gain the Scouts 7\" ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "archons-will-drukhari",
+          name: "Archon\u2019s Will",
+          label: "Archon\u2019s Will",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "At the start of the battle round, during the first battle round:\n  - Select one objective marker:\n    - For the rest of the battle, while this unit is within range of an objective marker and this unit is not Battle-shocked, this unit has a 5+ invulnerable save; set this unit's Objective Control characteristic to 3.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "assassins-poisons-drukhari",
+          name: "Assassins\u2019 Poisons",
+          label: "Assassins\u2019 Poisons",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "During the Fight phase:\n  - This unit's weapons gain [LETHAL HITS].\n  - This unit's weapons gain [PRECISION].",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 7\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "stimm-needler-drukhari",
+          name: "Stimm-needler",
+          label: "Stimm-needler",
+          kind: "unit",
+          wargear: "stimm-needler",
+          phases: [],
+          text: "After a saving throw is failed, once per turn per unit, each time an attack is allocated to this unit, change the Damage of that attack to 0.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "kabalite-icon-drukhari",
+          name: "Kabalite Icon",
+          label: "Kabalite Icon",
+          kind: "unit",
+          wargear: "kabalite-icon",
+          phases: ["command"],
+          text: "While this unit is not Battle-shocked, add 1 to this model's Objective Control characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "phantasm-grenade-launcher-hand-of-the-archon-drukhari",
+          name: "Phantasm Grenade Launcher",
+          label: "Phantasm Grenade Launcher",
+          kind: "unit",
+          wargear: "phantasm-grenade-launcher",
+          phases: [],
+          text: "This unit gains the SMOKE keyword.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "power-from-pain-drukhari",
+          name: "Power From Pain",
+          label: "Power From Pain",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Kabalite Archsybarite",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Kabalite Agents",
+          min: 9,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "blast-pistol": "Blast pistol",
+        blaster: "Blaster",
+        "close-combat-weapon": "Close combat weapon",
+        "dark-lance": "Dark lance",
+        "pain-sculptors": "Pain sculptors",
+        "power-weapon-hand-of-the-archon": "Power weapon",
+        razorflail: "Razorflail",
+        shardcarbine: "Shardcarbine",
+        shredder: "Shredder",
+        "splinter-cannon-hand-of-the-archon": "Splinter cannon",
+        "splinter-pistol": "Splinter pistol",
+        "splinter-rifle": "Splinter rifle",
+        "stinger-pistol": "Stinger pistol",
+        "stimm-needler": "Stimm-needler",
+        "kabalite-icon": "Kabalite icon",
+        "phantasm-grenade-launcher": "Phantasm grenade launcher"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Kabalite Archsybarite",
+            label: "Kabalite Archsybarite",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["kabalite-icon", 1]], [["phantasm-grenade-launcher", 1]]] },
+              { picks: 1, repeats: false, choices: [[["blast-pistol", 1]], [["splinter-pistol", 1]], [["splinter-rifle", 1]]] },
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon", 1]], [["power-weapon-hand-of-the-archon", 1]]] }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon", 1], ["splinter-rifle", 1]],
+            bare: 0,
+            caps: [
+              ["blast-pistol", 1],
+              ["close-combat-weapon", 1],
+              ["kabalite-icon", 1],
+              ["phantasm-grenade-launcher", 1],
+              ["power-weapon-hand-of-the-archon", 1],
+              ["splinter-pistol", 1],
+              ["splinter-rifle", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Kabalite Agents",
+            label: "Kabalite Agents",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["blaster", 1]],
+                  [["dark-lance", 1]],
+                  [["pain-sculptors", 1]],
+                  [["razorflail", 1], ["splinter-pistol", 1]],
+                  [["shardcarbine", 1]],
+                  [["shredder", 1]],
+                  [["splinter-cannon-hand-of-the-archon", 1]],
+                  [["splinter-rifle", 1], ["stimm-needler", 1]],
+                  [["splinter-rifle", 1]],
+                  [["stinger-pistol", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon", 1]]] }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon", 1], ["splinter-rifle", 1]],
+            bare: 0,
+            caps: [
+              ["blaster", 1],
+              ["dark-lance", 1],
+              ["pain-sculptors", 1],
+              ["razorflail", 1],
+              ["shardcarbine", 1],
+              ["shredder", 1],
+              ["splinter-cannon-hand-of-the-archon", 1],
+              ["splinter-pistol", 1],
+              ["stimm-needler", 1],
+              ["stinger-pistol", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: "Kabalite Agents", points: [[0, 1, null]], choices: [[["blaster", 1]], [["shredder", 1]]] },
+          { row: "Kabalite Agents", points: [[0, 1, null]], choices: [[["dark-lance", 1]], [["splinter-cannon-hand-of-the-archon", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [2], [0]] }],
+                  [
+                    { mode: "regular", picks: [[8], [0]] },
+                    { mode: "regular", picks: [[8], [0]] },
+                    { mode: "regular", picks: [[8], [0]] },
+                    { mode: "regular", picks: [[8], [0]] },
+                    { mode: "regular", picks: [[8], [0]] },
+                    { mode: "regular", picks: [[8], [0]] },
+                    { mode: "regular", picks: [[8], [0]] },
+                    { mode: "regular", picks: [[8], [0]] },
+                    { mode: "regular", picks: [[8], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "hellions",
+      name: "Hellions",
+      aliases: [],
+      bsdata: ["2311-9feb-9d0a-8154"],
+      itemRefs: {},
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Fly", "Aeldari", "Wych Cult", "Hellions"],
+      factionKeywords: ["Drukhari"],
+      owned: ["Mounted", "Fly", "Aeldari", "Wych Cult", "Hellions", "Drukhari"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 90, 1, 2], [6, 10, 180, 1, 2], [5, null, 100, 3, null], [6, 10, 190, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "battlefield-butchery-drukhari",
+        "deep-strike",
+        "phantasm-grenade-launcher-drukhari",
+        "skyboard-evasion-drukhari",
+        "power-from-pain-drukhari"
+      ],
+      profiles: [{ name: "Hellion", stats: { M: "14\"", T: "4", SV: "4+", W: "2", LD: "7+", OC: "1", INV: "6+" }, notes: "" }],
+      base: "Flying base (small)",
+      weapons: [
+        {
+          id: "hellglaive",
+          name: "Hellglaive",
+          type: "melee",
+          profiles: [
+            { name: "Hellglaive", range: "Melee", a: "3", skill: "3+", s: "4", ap: "-1", d: "2", abilities: ["Lance", "Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "power-weapon",
+          name: "Power weapon",
+          type: "melee",
+          profiles: [
+            {
+              name: "Power weapon",
+              range: "Melee",
+              a: "4",
+              skill: "3+",
+              s: "3",
+              ap: "-2",
+              d: "1",
+              abilities: ["Anti-Infantry 3+", "Lance", "Sustained Hits 1"]
+            }
+          ]
+        },
+        {
+          id: "splinter-pistol",
+          name: "Splinter pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Splinter pistol",
+              range: "12\"",
+              a: "1",
+              skill: "3+",
+              s: "2",
+              ap: "0",
+              d: "1",
+              abilities: ["Anti-Infantry 3+", "Assault", "Pistol"]
+            }
+          ]
+        },
+        {
+          id: "splinter-pods",
+          name: "Splinter pods",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Splinter pods",
+              range: "18\"",
+              a: "2",
+              skill: "3+",
+              s: "2",
+              ap: "0",
+              d: "1",
+              abilities: ["Anti-Infantry 3+", "Assault", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "stunclaw",
+          name: "Stunclaw",
+          type: "melee",
+          profiles: [
+            {
+              name: "Stunclaw",
+              range: "Melee",
+              a: "4",
+              skill: "3+",
+              s: "3",
+              ap: "-1",
+              d: "1",
+              abilities: ["Devastating Wounds", "Lance", "Precision"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "battlefield-butchery-drukhari",
+          name: "Battlefield Butchery",
+          label: "Battlefield Butchery",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "When this unit is selected to fight, you can use this ability, during the Fight phase, until the end of the phase:\n  - Spend 1 Pain token.\n  - This unit is Empowered.\n  - While this unit is Empowered:\n    - Add 1 to the Attacks characteristic of melee weapons equipped by models in this unit.\n    - Add 1 to the Strength characteristic of melee weapons equipped by models in this unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "phantasm-grenade-launcher-drukhari",
+          name: "Phantasm Grenade Launcher",
+          label: "Phantasm Grenade Launcher",
+          kind: "unit",
+          wargear: "phantasm-grenade-launcher",
+          phases: ["shooting"],
+          text: "This unit gains the SMOKE and GRENADES keywords.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "skyboard-evasion-drukhari",
+          name: "Skyboard Evasion",
+          label: "Skyboard Evasion",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "Each time an enemy unit ends a move, during your opponent's Movement phase, while the triggering unit is within 8\" of this unit and this unit is unengaged, this unit can make a Normal move of up to D6\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "power-from-pain-drukhari",
+          name: "Power From Pain",
+          label: "Power From Pain",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Helliarch",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Hellion",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        hellglaive: "Hellglaive",
+        "power-weapon": "Power weapon",
+        "splinter-pistol": "Splinter pistol",
+        "splinter-pods": "Splinter pods",
+        stunclaw: "Stunclaw",
+        "phantasm-grenade-launcher": "Phantasm grenade launcher"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Helliarch",
+            label: "Helliarch",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["phantasm-grenade-launcher", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["hellglaive", 1], ["power-weapon", 1], ["splinter-pistol", 1]],
+                  [["hellglaive", 1], ["splinter-pistol", 1], ["stunclaw", 1]],
+                  [["hellglaive", 1]],
+                  [["power-weapon", 1], ["splinter-pistol", 1]],
+                  [["splinter-pistol", 1], ["stunclaw", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["splinter-pods", 1]]] }
+            ],
+            alternate: [],
+            template: [["hellglaive", 1], ["splinter-pods", 1]],
+            bare: 0,
+            caps: [
+              ["hellglaive", 2],
+              ["phantasm-grenade-launcher", 1],
+              ["power-weapon", 1],
+              ["splinter-pistol", 1],
+              ["splinter-pods", 1],
+              ["stunclaw", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Hellion",
+            label: "Hellion",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["hellglaive", 1], ["splinter-pods", 1]]] }],
+            alternate: [],
+            template: [["hellglaive", 1], ["splinter-pods", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [2], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [2], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [2], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [2], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [2], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [2], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "incubi",
+      name: "Incubi",
+      aliases: [],
+      bsdata: ["1529-793d-481b-82bf", "a783-f14f-4278-c2a3"],
+      itemRefs: {},
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Aeldari", "Blades for Hire", "Incubi"],
+      factionKeywords: ["Drukhari"],
+      owned: ["Infantry", "Aeldari", "Blades for Hire", "Incubi", "Drukhari"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 90, 1, 2], [6, 10, 180, 1, 2], [5, null, 100, 3, null], [6, 10, 190, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["decapitating-strikes-drukhari", "incubi-shrine-token-drukhari", "tormentors-drukhari", "power-from-pain-drukhari"],
+      profiles: [
+        { name: "Klaivex", stats: { M: "7\"", T: "3", SV: "3+", W: "2", LD: "6+", OC: "1", INV: "5+" }, notes: "" },
+        { name: "Incubi", stats: { M: "7\"", T: "3", SV: "3+", W: "1", LD: "6+", OC: "1", INV: "5+" }, notes: "" }
+      ],
+      base: "28.5mm",
+      weapons: [
+        {
+          id: "demiklaives",
+          name: "Demiklaives",
+          type: "melee",
+          profiles: [
+            { name: "Single blade", range: "Melee", a: "4", skill: "3+", s: "5", ap: "-2", d: "2", abilities: [] },
+            { name: "Dual blades", range: "Melee", a: "6", skill: "3+", s: "4", ap: "-2", d: "1", abilities: [] }
+          ]
+        },
+        {
+          id: "klaive",
+          name: "Klaive",
+          type: "melee",
+          profiles: [{ name: "Klaive", range: "Melee", a: "3", skill: "3+", s: "5", ap: "-2", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "decapitating-strikes-drukhari",
+          name: "Decapitating Strikes",
+          label: "Decapitating Strikes",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "When this unit is selected to fight, you can use this ability, during the Fight phase, until the end of the phase:\n  - Spend 1 Pain token.\n  - This unit is Empowered.\n  - While this unit is Empowered, while making melee attacks against INFANTRY targets, melee weapons equipped by models in this unit gain [DEVASTATING WOUNDS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "incubi-shrine-token-drukhari",
+          name: "Incubi Shrine Token",
+          label: "Incubi Shrine Token",
+          kind: "unit",
+          wargear: "incubi-shrine-token",
+          phases: [],
+          text: "Choose one of the following:\n  - This unit's Hit rolls count as 6.\n  - This unit's Wound rolls count as 6.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "tormentors-drukhari",
+          name: "Tormentors",
+          label: "Tormentors",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "At the start of the Fight phase, once per phase per army:\n  For each enemy unit: While this unit is within Engagement Range of a friendly unit with the Tormentors ability, that unit must take a Battle-shock test.\nWhile making melee attacks, while the target is Battle-shocked, add 1 to this unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "power-from-pain-drukhari",
+          name: "Power From Pain",
+          label: "Power From Pain",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Klaivex",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Incubi",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { demiklaives: "Demiklaives", klaive: "Klaive", "incubi-shrine-token": "Incubi Shrine token" },
+      loadout: {
+        rows: [
+          {
+            name: "Klaivex",
+            label: "Klaivex",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["demiklaives", 1]], [["klaive", 1]]] }],
+            alternate: [],
+            template: [["klaive", 1]],
+            bare: 0,
+            caps: [["demiklaives", 1], ["klaive", 1]],
+            individual: false
+          },
+          {
+            name: "Incubi",
+            label: "Incubi",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["klaive", 1]]] }],
+            alternate: [],
+            template: [["klaive", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [{ picks: 1, repeats: false, choices: [[], [["incubi-shrine-token", 1]], [["incubi-shrine-token", 2]]] }],
+        unitCaps: [],
+        limits: [{ row: null, points: [[5, 1, null], [10, 2, null]], choices: [[["incubi-shrine-token", 1]]] }],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0]]
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0]]
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "kabalite-warriors",
+      name: "Kabalite Warriors",
+      aliases: [],
+      bsdata: ["d20b-783-ccf6-b29d"],
+      itemRefs: {},
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Kabal", "Battleline", "Aeldari", "Kabalite Warriors"],
+      factionKeywords: ["Drukhari"],
+      owned: ["Infantry", "Kabal", "Battleline", "Aeldari", "Kabalite Warriors", "Drukhari"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[10, null, 110, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "cruel-enforcers-drukhari",
+        "kabalite-icon-drukhari",
+        "sadistic-raiders-drukhari",
+        "phantasm-grenade-launcher-drukhari",
+        "power-from-pain-drukhari"
+      ],
+      profiles: [{ name: "Kabalite Warrior", stats: { M: "7\"", T: "3", SV: "4+", W: "1", LD: "7+", OC: "2", INV: "6+" }, notes: "" }],
+      base: "25mm",
+      weapons: [
+        {
+          id: "blast-pistol",
+          name: "Blast pistol",
+          type: "ranged",
+          profiles: [{ name: "Blast pistol", range: "6\"", a: "1", skill: "3+", s: "8", ap: "-3", d: "D3", abilities: ["Pistol"] }]
+        },
+        {
+          id: "blaster",
+          name: "Blaster",
+          type: "ranged",
+          profiles: [{ name: "Blaster", range: "18\"", a: "1", skill: "3+", s: "8", ap: "-4", d: "D6+1", abilities: ["Assault"] }]
+        },
+        {
+          id: "close-combat-weapon",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "3+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "dark-lance",
+          name: "Dark lance",
+          type: "ranged",
+          profiles: [{ name: "Dark lance", range: "36\"", a: "1", skill: "4+", s: "12", ap: "-3", d: "D6+2", abilities: ["Heavy"] }]
+        },
+        {
+          id: "power-weapon-kabalite-warriors",
+          name: "Power weapon",
+          type: "melee",
+          profiles: [
+            { name: "Power weapon", range: "Melee", a: "3", skill: "3+", s: "3", ap: "-2", d: "1", abilities: ["Anti-Infantry 3+"] }
+          ]
+        },
+        {
+          id: "shredder",
+          name: "Shredder",
+          type: "ranged",
+          profiles: [{ name: "Shredder", range: "18\"", a: "D6", skill: "N/A", s: "6", ap: "0", d: "1", abilities: ["Assault", "Torrent"] }]
+        },
+        {
+          id: "splinter-cannon-kabalite-warriors",
+          name: "Splinter cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Splinter cannon",
+              range: "36\"",
+              a: "3",
+              skill: "4+",
+              s: "3",
+              ap: "-1",
+              d: "2",
+              abilities: ["Anti-Infantry 3+", "Heavy", "Sustained Hits 1"]
+            }
+          ]
+        },
+        {
+          id: "splinter-pistol",
+          name: "Splinter pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Splinter pistol",
+              range: "12\"",
+              a: "1",
+              skill: "3+",
+              s: "2",
+              ap: "0",
+              d: "1",
+              abilities: ["Anti-Infantry 3+", "Assault", "Pistol"]
+            }
+          ]
+        },
+        {
+          id: "splinter-rifle",
+          name: "Splinter rifle",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Splinter rifle",
+              range: "24\"",
+              a: "2",
+              skill: "3+",
+              s: "2",
+              ap: "0",
+              d: "1",
+              abilities: ["Anti-Infantry 3+", "Assault"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "cruel-enforcers-drukhari",
+          name: "Cruel Enforcers",
+          label: "Cruel Enforcers",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "At the end of your Command phase, while this unit is within range of an objective marker you control, objective markers this unit controls remain under your control until your opponent's Level of Control over them is greater than yours at the end of a phase.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "kabalite-icon-drukhari",
+          name: "Kabalite Icon",
+          label: "Kabalite Icon",
+          kind: "unit",
+          wargear: "kabalite-icon",
+          phases: ["command"],
+          text: "While this unit is not Battle-shocked, add 1 to this model's Objective Control characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "sadistic-raiders-drukhari",
+          name: "Sadistic Raiders",
+          label: "Sadistic Raiders",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "When this unit is selected to shoot, you can use this ability or when this unit is selected to fight, you can use this ability, during your Shooting phase or during the Fight phase, until the end of the phase:\n  - Spend 1 Pain token.\n  - This unit is Empowered.\n  - While this unit is Empowered and the target is not within range of an objective marker, you can re-roll Wound rolls of 1.\n  - While the target is within range of an objective marker, you can re-roll Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "phantasm-grenade-launcher-drukhari",
+          name: "Phantasm Grenade Launcher",
+          label: "Phantasm Grenade Launcher",
+          kind: "unit",
+          wargear: "phantasm-grenade-launcher",
+          phases: ["shooting"],
+          text: "This unit gains the SMOKE and GRENADES keywords.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "power-from-pain-drukhari",
+          name: "Power From Pain",
+          label: "Power From Pain",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Sybarite",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Kabalite Warrior",
+          min: 9,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "blast-pistol": "Blast pistol",
+        blaster: "Blaster",
+        "close-combat-weapon": "Close combat weapon",
+        "dark-lance": "Dark lance",
+        "power-weapon-kabalite-warriors": "Power weapon",
+        shredder: "Shredder",
+        "splinter-cannon-kabalite-warriors": "Splinter cannon",
+        "splinter-pistol": "Splinter pistol",
+        "splinter-rifle": "Splinter rifle",
+        "kabalite-icon": "Kabalite icon",
+        "phantasm-grenade-launcher": "Phantasm grenade launcher"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Sybarite",
+            label: "Sybarite",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["kabalite-icon", 1]], [["phantasm-grenade-launcher", 1]]] },
+              { picks: 1, repeats: false, choices: [[["blast-pistol", 1]], [["splinter-pistol", 1]], [["splinter-rifle", 1]]] },
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon", 1]], [["power-weapon-kabalite-warriors", 1]]] }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon", 1], ["splinter-rifle", 1]],
+            bare: 0,
+            caps: [
+              ["blast-pistol", 1],
+              ["close-combat-weapon", 1],
+              ["kabalite-icon", 1],
+              ["phantasm-grenade-launcher", 1],
+              ["power-weapon-kabalite-warriors", 1],
+              ["splinter-pistol", 1],
+              ["splinter-rifle", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Kabalite Warrior",
+            label: "Kabalite Warrior",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["blaster", 1]],
+                  [["dark-lance", 1]],
+                  [["shredder", 1]],
+                  [["splinter-cannon-kabalite-warriors", 1]],
+                  [["splinter-rifle", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon", 1]]] }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon", 1], ["splinter-rifle", 1]],
+            bare: 0,
+            caps: [["blaster", 1], ["dark-lance", 1], ["shredder", 1], ["splinter-cannon-kabalite-warriors", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: "Kabalite Warrior", points: [[0, 1, null]], choices: [[["blaster", 1]]] },
+          { row: "Kabalite Warrior", points: [[0, 1, null]], choices: [[["dark-lance", 1]]] },
+          { row: "Kabalite Warrior", points: [[0, 1, null]], choices: [[["shredder", 1]]] },
+          { row: "Kabalite Warrior", points: [[0, 1, null]], choices: [[["splinter-cannon-kabalite-warriors", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [2], [0]] }],
+                  [
+                    { mode: "regular", picks: [[4], [0]] },
+                    { mode: "regular", picks: [[4], [0]] },
+                    { mode: "regular", picks: [[4], [0]] },
+                    { mode: "regular", picks: [[4], [0]] },
+                    { mode: "regular", picks: [[4], [0]] },
+                    { mode: "regular", picks: [[4], [0]] },
+                    { mode: "regular", picks: [[4], [0]] },
+                    { mode: "regular", picks: [[4], [0]] },
+                    { mode: "regular", picks: [[4], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "lady-malys",
+      name: "Lady Malys",
+      aliases: [],
+      bsdata: ["a223-234b-7886-fccc"],
+      itemRefs: {},
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Kabal", "Character", "Aeldari", "Archon", "Epic Hero", "Lady Malys"],
+      factionKeywords: ["Drukhari"],
+      owned: ["Infantry", "Kabal", "Character", "Aeldari", "Archon", "Epic Hero", "Lady Malys", "Drukhari"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 100, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "archon-of-the-poisoned-tongue-drukhari",
+        "leader",
+        "mind-like-a-steel-trap-drukhari",
+        "precognisant-drukhari",
+        "feel-no-pain"
+      ],
+      profiles: [{ name: "Lady Malys", stats: { M: "7\"", T: "3", SV: "4+", W: "5", LD: "6+", OC: "2", INV: "4+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "ladys-blade",
+          name: "Lady\u2019s Blade",
+          type: "melee",
+          profiles: [
+            {
+              name: "Lady\u2019s Blade",
+              range: "Melee",
+              a: "6",
+              skill: "2+",
+              s: "5",
+              ap: "-3",
+              d: "3",
+              abilities: ["Devastating Wounds", "Hazardous"]
+            }
+          ]
+        },
+        {
+          id: "razor-fan",
+          name: "Razor fan",
+          type: "melee",
+          profiles: [{ name: "Razor fan", range: "Melee", a: "6", skill: "2+", s: "3", ap: "0", d: "1", abilities: ["Extra Attacks"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "archon-of-the-poisoned-tongue-drukhari",
+          name: "Archon of the Poisoned Tongue",
+          label: "Archon of the Poisoned Tongue",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "When this unit is selected to shoot or fight, you can use this ability, during your Shooting phase or during the Fight phase, until the end of the phase:\n  - Spend 1 Pain token.\n  - This unit is Empowered.\n  - While this unit is Empowered:\n    Choose one of the following:\n      - This unit's weapons gain [SUSTAINED HITS 1].\n      - This unit's weapons gain [LETHAL HITS].",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "mind-like-a-steel-trap-drukhari",
+          name: "Mind like a Steel Trap (Aura)",
+          label: "Mind like a Steel Trap (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "When an enemy unit within 12\" of this model is targeted with a Stratagem, you can use this ability, once per turn per model, increase the CP cost of that use of the Stratagem by 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "precognisant-drukhari",
+          name: "Precognisant",
+          label: "Precognisant",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "After deployment, you can use this ability:\n  - Select up to 3 friendly DRUKHARI units:\n    - For each selected unit:\n      Choose one of the following:\n        - That unit can be set up on the battlefield.\n        - That unit can be placed into Strategic Reserves, ignoring any limits on units in Strategic Reserves.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 5+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Lady Malys",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "ladys-blade": "Lady\u2019s Blade", "razor-fan": "Razor fan" },
+      loadout: {
+        rows: [
+          {
+            name: "Lady Malys",
+            label: "Lady Malys",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["ladys-blade", 1], ["razor-fan", 1]]] }],
+            alternate: [],
+            template: [],
+            bare: 0,
+            caps: [["ladys-blade", 1], ["razor-fan", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["hand-of-the-archon", "incubi", "kabalite-warriors"], groups: [] }
+    },
+    {
+      id: "lelith-hesperax",
+      name: "Lelith Hesperax",
+      aliases: [],
+      bsdata: ["ae1b-1a96-5b4c-cecc"],
+      itemRefs: {},
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Wych Cult", "Character", "Epic Hero", "Aeldari", "Succubus", "Lelith Hesperax"],
+      factionKeywords: ["Drukhari"],
+      owned: ["Infantry", "Wych Cult", "Character", "Epic Hero", "Aeldari", "Succubus", "Lelith Hesperax", "Drukhari"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 80, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "blur-of-blades-drukhari",
+        "brides-of-death-drukhari",
+        "fights-first",
+        "leader",
+        "thrilling-spectacle-drukhari",
+        "power-from-pain-drukhari"
+      ],
+      profiles: [{ name: "Lelith Hesperax", stats: { M: "8\"", T: "3", SV: "6+", W: "4", LD: "6+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "leliths-blades",
+          name: "Lelith\u2019s blades",
+          type: "melee",
+          profiles: [
+            {
+              name: "Lelith\u2019s blades",
+              range: "Melee",
+              a: "8",
+              skill: "2+",
+              s: "3",
+              ap: "-2",
+              d: "1",
+              abilities: ["Anti-Infantry 2+", "Precision", "Sustained Hits 2"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "blur-of-blades-drukhari",
+          name: "Blur of Blades",
+          label: "Blur of Blades",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "While this model is leading a unit, this unit gains the Fights First ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "brides-of-death-drukhari",
+          name: "Brides of Death",
+          label: "Brides of Death",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "When this unit is selected to fight, you can use this ability, during the Fight phase, until the end of the phase:\n  - Spend 1 Pain token.\n  - This unit is Empowered.\n  - While this unit is Empowered, while making melee attacks:\n    - Improve the triggering unit's Strength characteristic by 1.\n    - Improve the triggering unit's Armour Penetration characteristic by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "fights-first",
+          name: "Fights First",
+          label: "Fights First",
+          kind: "core",
+          wargear: null,
+          phases: ["fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "thrilling-spectacle-drukhari",
+          name: "Thrilling Spectacle",
+          label: "Thrilling Spectacle",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "At the start of the Fight phase, you can use this ability, once per battle per unit, until the end of the phase:\n  - This model has a 3+ invulnerable save.\n  - Set the Attacks characteristic of melee weapons equipped by this model to 12.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "power-from-pain-drukhari",
+          name: "Power From Pain",
+          label: "Power From Pain",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Lelith Hesperax",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "leliths-blades": "Lelith\u2019s blades" },
+      loadout: {
+        rows: [
+          {
+            name: "Lelith Hesperax",
+            label: "Lelith Hesperax",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["leliths-blades", 1]]] }],
+            alternate: [],
+            template: [["leliths-blades", 1]],
+            bare: 0,
+            caps: [["leliths-blades", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["wyches"], groups: [] }
+    },
+    {
+      id: "mandrakes",
+      name: "Mandrakes",
+      aliases: [],
+      bsdata: ["6a3a-7973-b509-532e"],
+      itemRefs: {},
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Aeldari", "Blades for Hire", "Mandrakes"],
+      factionKeywords: ["Drukhari"],
+      owned: ["Infantry", "Aeldari", "Blades for Hire", "Mandrakes", "Drukhari"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 80, 1, 2], [6, 10, 160, 1, 2], [5, null, 90, 3, null], [6, 10, 170, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["fade-away-drukhari", "infiltrators", "shade-weavers-drukhari", "deep-strike", "stealth", "power-from-pain-drukhari"],
+      profiles: [{ name: "Mandrake", stats: { M: "8\"", T: "3", SV: "7+", W: "1", LD: "7+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "28.5mm",
+      weapons: [
+        {
+          id: "baleblast",
+          name: "Baleblast",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Baleblast",
+              range: "18\"",
+              a: "2",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Assault", "Devastating Wounds", "Ignores Cover"]
+            }
+          ]
+        },
+        {
+          id: "glimmersteel-blade",
+          name: "Glimmersteel blade",
+          type: "melee",
+          profiles: [
+            { name: "Glimmersteel blade", range: "Melee", a: "3", skill: "3+", s: "5", ap: "-1", d: "1", abilities: ["Devastating Wounds"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "fade-away-drukhari",
+          name: "Fade Away",
+          label: "Fade Away",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "At the end of your opponent's Fight phase, you can use this ability, while this unit is unengaged:\n  - Spend 1 Pain token.\n  - This unit is Empowered.\n  - This unit can be placed into Strategic Reserves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "infiltrators",
+          name: "Infiltrators",
+          label: "Infiltrators",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "shade-weavers-drukhari",
+          name: "Shade Weavers",
+          label: "Shade Weavers",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While the attacking unit is not within 18\" of this unit, this unit cannot be targeted with ranged weapons.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "power-from-pain-drukhari",
+          name: "Power From Pain",
+          label: "Power From Pain",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Nightfiend",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Mandrake",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { baleblast: "Baleblast", "glimmersteel-blade": "Glimmersteel blade" },
+      loadout: {
+        rows: [
+          {
+            name: "Nightfiend",
+            label: "Nightfiend",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["baleblast", 1], ["glimmersteel-blade", 1]]] }],
+            alternate: [],
+            template: [["baleblast", 1], ["glimmersteel-blade", 1]],
+            bare: 0,
+            caps: [["baleblast", 1], ["glimmersteel-blade", 1]],
+            individual: false
+          },
+          {
+            name: "Mandrake",
+            label: "Mandrake",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["baleblast", 1], ["glimmersteel-blade", 1]]] }],
+            alternate: [],
+            template: [["baleblast", 1], ["glimmersteel-blade", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "raider",
+      name: "Raider",
+      aliases: [],
+      bsdata: ["635b-21f4-f801-453"],
+      itemRefs: {},
+      role: "dedicated-transport",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Transport", "Dedicated Transport", "Fly", "Aeldari", "Raider", "Frame"],
+      factionKeywords: ["Drukhari"],
+      owned: ["Vehicle", "Transport", "Dedicated Transport", "Fly", "Aeldari", "Raider", "Frame", "Drukhari"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 75, 1, 3], [1, null, 85, 4, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deadly-demise",
+        "firing-deck",
+        "splinter-racks-drukhari",
+        "vanguard-of-the-dark-city-drukhari",
+        "deep-strike",
+        "power-from-pain-drukhari"
+      ],
+      profiles: [{ name: "Raider", stats: { M: "14\"", T: "8", SV: "4+", W: "10", LD: "7+", OC: "2", INV: "6+" }, notes: "" }],
+      base: "Flying base (large)",
+      weapons: [
+        {
+          id: "bladevanes-and-chainsnares",
+          name: "Bladevanes and chainsnares",
+          type: "melee",
+          profiles: [
+            { name: "Bladevanes and chainsnares", range: "Melee", a: "D3+3", skill: "4+", s: "6", ap: "-1", d: "1", abilities: [] }
+          ]
+        },
+        {
+          id: "dark-lance-raider",
+          name: "Dark lance",
+          type: "ranged",
+          profiles: [{ name: "Dark lance", range: "36\"", a: "1", skill: "3+", s: "12", ap: "-3", d: "D6+2", abilities: [] }]
+        },
+        {
+          id: "disintegrator-cannon",
+          name: "Disintegrator cannon",
+          type: "ranged",
+          profiles: [{ name: "Disintegrator cannon", range: "36\"", a: "3", skill: "3+", s: "6", ap: "-3", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "firing-deck",
+          name: "Firing Deck",
+          label: "Firing Deck 11",
+          kind: "core",
+          wargear: null,
+          phases: ["movement", "shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "splinter-racks-drukhari",
+          name: "Splinter Racks",
+          label: "Splinter Racks",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "When this unit is selected to shoot, you can use this ability, during your Shooting phase, until the end of the phase:\n  - Spend 1 Pain token.\n  - This model is Empowered.\n  - While this model is Empowered and a unit embarked within this unit is embarked, while making ranged attacks made with [ANTI] weapons, you can re-roll Hit rolls for attacks made by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "vanguard-of-the-dark-city-drukhari",
+          name: "Vanguard of the Dark City",
+          label: "Vanguard of the Dark City",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "fight"],
+          text: "During the Command phase, until the end of the battle round:\n  - At the start of your Command phase:\n    - Select one:\n      - Masters of the Shadowed Sky: While this unit is within range of an objective marker you control, if a friendly KABALITE WARRIORS unit that is embarked has the KABALITE WARRIORS keyword, objective markers this model controls remain under your control until your opponent's Level of Control over them is greater than yours at the end of a phase.\n      - Speed of the Kill: Friendly WYCHES units that are embarked can disembark, ending that move wholly within 6\" of this model.\n      - Visions of Butchery: Add 1 to the Attacks characteristic of bladevanes weapons equipped by this model for every 1 models in or embarked within this model; add 1 to the Attacks characteristic of chainsnares weapons equipped by this model for every 1 models in or embarked within this model.\n      - Aethersails: If a friendly DRUKHARI unit that is embarked has the DRUKHARI keyword, you can re-roll the Advance roll for this model; you can re-roll the Charge roll for this model.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "power-from-pain-drukhari",
+          name: "Power From Pain",
+          label: "Power From Pain",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 11, excluded: [] },
+      rows: [
+        {
+          name: "Raider",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "bladevanes-and-chainsnares": "Bladevanes and chainsnares",
+        "dark-lance-raider": "Dark lance",
+        "disintegrator-cannon": "Disintegrator cannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Raider",
+            label: "Raider",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["bladevanes-and-chainsnares", 1]]] },
+              { picks: 1, repeats: false, choices: [[["dark-lance-raider", 1]], [["disintegrator-cannon", 1]]] }
+            ],
+            alternate: [],
+            template: [["bladevanes-and-chainsnares", 1], ["dark-lance-raider", 1]],
+            bare: 0,
+            caps: [["bladevanes-and-chainsnares", 1], ["dark-lance-raider", 1], ["disintegrator-cannon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "ravager",
+      name: "Ravager",
+      aliases: [],
+      bsdata: ["3376-d337-6a33-4bca"],
+      itemRefs: {},
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Kabal", "Fly", "Aeldari", "Ravager", "Frame"],
+      factionKeywords: ["Drukhari"],
+      owned: ["Vehicle", "Kabal", "Fly", "Aeldari", "Ravager", "Frame", "Drukhari"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 110, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [["dark-lance-ravager", 5]],
+      abilityIds: [
+        "agonising-suppression-drukhari",
+        "eradicate-the-foe-drukhari",
+        "deep-strike",
+        "deadly-demise",
+        "damaged",
+        "power-from-pain-drukhari"
+      ],
+      profiles: [{ name: "Ravager", stats: { M: "14\"", T: "9", SV: "4+", W: "11", LD: "7+", OC: "3", INV: "6+" }, notes: "" }],
+      base: "Flying base (large)",
+      weapons: [
+        {
+          id: "bladevanes-ravager",
+          name: "Bladevanes",
+          type: "melee",
+          profiles: [{ name: "Bladevanes", range: "Melee", a: "3", skill: "4+", s: "6", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "dark-lance-ravager",
+          name: "Dark lance",
+          type: "ranged",
+          profiles: [{ name: "Dark lance", range: "36\"", a: "1", skill: "3+", s: "12", ap: "-3", d: "D6+2", abilities: [] }]
+        },
+        {
+          id: "disintegrator-cannon",
+          name: "Disintegrator cannon",
+          type: "ranged",
+          profiles: [{ name: "Disintegrator cannon", range: "36\"", a: "3", skill: "3+", s: "6", ap: "-3", d: "2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "agonising-suppression-drukhari",
+          name: "Agonising Suppression",
+          label: "Agonising Suppression",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "During your Shooting phase:\n  - When this unit is selected to shoot, you can use this ability:\n    - Spend 1 Pain token.\n    - This model is Empowered.\n  - After this unit resolves its attacks, until the start of your next turn:\n    - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence:\n      - While this model is Empowered, that unit is Suppressed.\n      - While this unit is Suppressed, subtract 1 from that unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "eradicate-the-foe-drukhari",
+          name: "Eradicate the Foe",
+          label: "Eradicate the Foe",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "Unless the target unit is below its Starting Strength, you can re-roll Hit rolls for attacks made by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "power-from-pain-drukhari",
+          name: "Power From Pain",
+          label: "Power From Pain",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Ravager",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "bladevanes-ravager": "Bladevanes", "dark-lance-ravager": "Dark lance", "disintegrator-cannon": "Disintegrator cannon" },
+      loadout: {
+        rows: [
+          {
+            name: "Ravager",
+            label: "Ravager",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["bladevanes-ravager", 1]]] },
+              { picks: 3, repeats: true, choices: [[["dark-lance-ravager", 1]], [["disintegrator-cannon", 1]]] }
+            ],
+            alternate: [],
+            template: [["bladevanes-ravager", 1], ["dark-lance-ravager", 3]],
+            bare: 0,
+            caps: [["bladevanes-ravager", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0, 0, 0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "razorwing-jetfighter",
+      name: "Razorwing Jetfighter",
+      aliases: [],
+      bsdata: ["fbc4-c7d0-db5b-91c"],
+      itemRefs: {},
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Fly", "Aircraft", "Aeldari", "Razorwing Jetfighter"],
+      factionKeywords: ["Drukhari"],
+      owned: ["Vehicle", "Fly", "Aircraft", "Aeldari", "Razorwing Jetfighter", "Drukhari"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 170, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["ground-attack-craft-drukhari", "nowhere-to-run-drukhari", "stealth", "deadly-demise", "power-from-pain-drukhari"],
+      profiles: [{ name: "Razorwing Jetfighter", stats: { M: "-", T: "8", SV: "4+", W: "10", LD: "7+", OC: "-", INV: "6+" }, notes: "" }],
+      base: "120 x 92mm",
+      weapons: [
+        {
+          id: "bladed-wings",
+          name: "Bladed wings",
+          type: "melee",
+          profiles: [{ name: "Bladed wings", range: "Melee", a: "3", skill: "4+", s: "6", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "dark-lance-razorwing-jetfighter",
+          name: "Dark lance",
+          type: "ranged",
+          profiles: [{ name: "Dark lance", range: "36\"", a: "1", skill: "3+", s: "12", ap: "-3", d: "D6+2", abilities: [] }]
+        },
+        {
+          id: "disintegrator-cannon",
+          name: "Disintegrator cannon",
+          type: "ranged",
+          profiles: [{ name: "Disintegrator cannon", range: "36\"", a: "3", skill: "3+", s: "6", ap: "-3", d: "2", abilities: [] }]
+        },
+        {
+          id: "razorwing-missiles",
+          name: "Razorwing missiles",
+          type: "ranged",
+          profiles: [
+            { name: "Monoscythe missiles", range: "48\"", a: "D6", skill: "3+", s: "6", ap: "-1", d: "2", abilities: ["Blast"] },
+            { name: "Shatterfield missiles", range: "48\"", a: "D6", skill: "3+", s: "7", ap: "-2", d: "1", abilities: ["Blast"] },
+            {
+              name: "Necrotoxin missiles",
+              range: "48\"",
+              a: "D6+3",
+              skill: "3+",
+              s: "2",
+              ap: "0",
+              d: "1",
+              abilities: ["Anti-Infantry 2+", "Blast"]
+            }
+          ]
+        },
+        {
+          id: "splinter-cannon",
+          name: "Splinter cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Splinter cannon",
+              range: "36\"",
+              a: "3",
+              skill: "3+",
+              s: "3",
+              ap: "-1",
+              d: "2",
+              abilities: ["Anti-Infantry 3+", "Sustained Hits 1"]
+            }
+          ]
+        },
+        {
+          id: "twin-splinter-rifle",
+          name: "Twin splinter rifle",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin splinter rifle",
+              range: "24\"",
+              a: "2",
+              skill: "3+",
+              s: "2",
+              ap: "0",
+              d: "1",
+              abilities: ["Anti-Infantry 3+", "Assault", "Rapid Fire 2", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "ground-attack-craft-drukhari",
+          name: "Ground-attack Craft",
+          label: "Ground-attack Craft",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While making ranged attacks, while the target does not have the FLY keyword, add 1 to this unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "nowhere-to-run-drukhari",
+          name: "Nowhere to Run",
+          label: "Nowhere to Run",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "During your Shooting phase:\n  - When this unit is selected to shoot, you can use this ability:\n    - Spend 1 Pain token.\n    - This unit is Empowered.\n  - After this unit resolves its attacks, until the start of your next turn:\n    - Select one enemy unit without the MONSTER or VEHICLE keyword and that was hit by an attack made by the triggering unit during that shooting sequence:\n      - While this unit is Empowered, that unit is Pinned.\n      - While the selected unit is Pinned, subtract 2\" from that unit's Move characteristic.\n      - While the selected unit is Pinned, subtract 2 from this unit's Charge rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "power-from-pain-drukhari",
+          name: "Power From Pain",
+          label: "Power From Pain",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Razorwing Jetfighter",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "bladed-wings": "Bladed wings",
+        "dark-lance-razorwing-jetfighter": "Dark lance",
+        "disintegrator-cannon": "Disintegrator cannon",
+        "razorwing-missiles": "Razorwing missiles",
+        "splinter-cannon": "Splinter cannon",
+        "twin-splinter-rifle": "Twin splinter rifle"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Razorwing Jetfighter",
+            label: "Razorwing Jetfighter",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["bladed-wings", 1], ["razorwing-missiles", 1]]] },
+              { picks: 1, repeats: false, choices: [[["dark-lance-razorwing-jetfighter", 2]], [["disintegrator-cannon", 2]]] },
+              { picks: 1, repeats: false, choices: [[["splinter-cannon", 1]], [["twin-splinter-rifle", 1]]] }
+            ],
+            alternate: [],
+            template: [["bladed-wings", 1], ["dark-lance-razorwing-jetfighter", 2], ["razorwing-missiles", 1], ["twin-splinter-rifle", 1]],
+            bare: 0,
+            caps: [["bladed-wings", 1], ["razorwing-missiles", 1], ["splinter-cannon", 1], ["twin-splinter-rifle", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "reavers",
+      name: "Reavers",
+      aliases: [],
+      bsdata: ["2c3a-9752-2516-69ab"],
+      itemRefs: {},
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Wych Cult", "Fly", "Aeldari", "Reavers"],
+      factionKeywords: ["Drukhari"],
+      owned: ["Mounted", "Wych Cult", "Fly", "Aeldari", "Reavers", "Drukhari"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 75, 1, 2], [4, 6, 150, 1, 2], [3, null, 85, 3, null], [4, 6, 160, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "cluster-caltrops-drukhari",
+        "eviscerating-fly-by-drukhari",
+        "grav-talon-drukhari",
+        "matchless-swiftness-drukhari",
+        "power-from-pain-drukhari"
+      ],
+      profiles: [{ name: "Reaver", stats: { M: "16\"", T: "4", SV: "4+", W: "2", LD: "7+", OC: "2", INV: "6+" }, notes: "" }],
+      base: "Flying base (small)",
+      weapons: [
+        {
+          id: "bladevanes",
+          name: "Bladevanes",
+          type: "melee",
+          profiles: [{ name: "Bladevanes", range: "Melee", a: "4", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Lance"] }]
+        },
+        {
+          id: "blaster",
+          name: "Blaster",
+          type: "ranged",
+          profiles: [{ name: "Blaster", range: "18\"", a: "1", skill: "3+", s: "8", ap: "-4", d: "D6+1", abilities: ["Assault"] }]
+        },
+        {
+          id: "heat-lance",
+          name: "Heat lance",
+          type: "ranged",
+          profiles: [
+            { name: "Heat lance", range: "18\"", a: "1", skill: "3+", s: "14", ap: "-4", d: "D6", abilities: ["Assault", "Melta 3"] }
+          ]
+        },
+        {
+          id: "splinter-pistol",
+          name: "Splinter pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Splinter pistol",
+              range: "12\"",
+              a: "1",
+              skill: "3+",
+              s: "2",
+              ap: "0",
+              d: "1",
+              abilities: ["Anti-Infantry 3+", "Assault", "Pistol"]
+            }
+          ]
+        },
+        {
+          id: "splinter-rifle",
+          name: "Splinter rifle",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Splinter rifle",
+              range: "24\"",
+              a: "2",
+              skill: "3+",
+              s: "2",
+              ap: "0",
+              d: "1",
+              abilities: ["Anti-Infantry 3+", "Assault"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "cluster-caltrops-drukhari",
+          name: "Cluster caltrops",
+          label: "Cluster caltrops",
+          kind: "unit",
+          wargear: "cluster-caltrops",
+          phases: ["movement"],
+          text: "When you use Eviscerating Fly By, you can use this ability, you can re-roll a number of Eviscerating Fly By rolls equal to the number of models in this unit equipped with Cluster Caltrops.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "eviscerating-fly-by-drukhari",
+          name: "Eviscerating Fly\u2011by",
+          label: "Eviscerating Fly\u2011by",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "When this unit ends a Normal or Advance move, you can use this ability, select one enemy unit without the MONSTER or VEHICLE keyword and that was moved over by this model during that move. Roll one D6 for each model in this unit: for each 4+, that unit suffers 1 mortal wound.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "grav-talon-drukhari",
+          name: "Grav-talon",
+          label: "Grav-talon",
+          kind: "unit",
+          wargear: "grav-talon",
+          phases: ["fight"],
+          text: "Set the Armour Penetration characteristic of melee weapons equipped by this model to -2.\nMelee weapons equipped by this model gain [LETHAL HITS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "matchless-swiftness-drukhari",
+          name: "Matchless Swiftness",
+          label: "Matchless Swiftness",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "During your Movement phase:\n  - When this unit is selected to make an Advance move, you can use this ability:\n    - Spend 1 Pain token.\n    - This unit is Empowered.\n  - When this unit ends an Advance move, until the end of the phase, while this unit is Empowered, this unit does not make an Advance roll; add 8\" to its Move characteristic instead.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "power-from-pain-drukhari",
+          name: "Power From Pain",
+          label: "Power From Pain",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Arena Champion",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Reaver",
+          min: 2,
+          max: 5,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        bladevanes: "Bladevanes",
+        blaster: "Blaster",
+        "heat-lance": "Heat lance",
+        "splinter-pistol": "Splinter pistol",
+        "splinter-rifle": "Splinter rifle",
+        "cluster-caltrops": "Cluster caltrops",
+        "grav-talon": "Grav-talon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Arena Champion",
+            label: "Arena Champion",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["cluster-caltrops", 1]], [["grav-talon", 1]]] },
+              { picks: 1, repeats: false, choices: [[["bladevanes", 1], ["splinter-pistol", 1]]] },
+              { picks: 1, repeats: false, choices: [[["blaster", 1]], [["heat-lance", 1]], [["splinter-rifle", 1]]] }
+            ],
+            alternate: [],
+            template: [["bladevanes", 1], ["splinter-pistol", 1], ["splinter-rifle", 1]],
+            bare: 0,
+            caps: [
+              ["bladevanes", 1],
+              ["blaster", 1],
+              ["cluster-caltrops", 1],
+              ["grav-talon", 1],
+              ["heat-lance", 1],
+              ["splinter-pistol", 1],
+              ["splinter-rifle", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Reaver",
+            label: "Reaver",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["cluster-caltrops", 1]], [["grav-talon", 1]]] },
+              { picks: 1, repeats: false, choices: [[["bladevanes", 1], ["splinter-pistol", 1]]] },
+              { picks: 1, repeats: false, choices: [[["blaster", 1]], [["heat-lance", 1]], [["splinter-rifle", 1]]] }
+            ],
+            alternate: [],
+            template: [["bladevanes", 1], ["splinter-pistol", 1], ["splinter-rifle", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: null, points: [[3, 1, null], [6, 2, null]], choices: [[["blaster", 1]], [["heat-lance", 1]]] },
+          { row: null, points: [[3, 1, null], [6, 2, null]], choices: [[["cluster-caltrops", 1]], [["grav-talon", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [1, 2],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0], [2]] }],
+                  [{ mode: "regular", picks: [[0], [0], [2]] }, { mode: "regular", picks: [[0], [0], [2]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [1, 3],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0], [2]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0], [2]] },
+                    { mode: "regular", picks: [[0], [0], [2]] },
+                    { mode: "regular", picks: [[0], [0], [2]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0], [2]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0], [2]] },
+                    { mode: "regular", picks: [[0], [0], [2]] },
+                    { mode: "regular", picks: [[0], [0], [2]] },
+                    { mode: "regular", picks: [[0], [0], [2]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0], [2]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0], [2]] },
+                    { mode: "regular", picks: [[0], [0], [2]] },
+                    { mode: "regular", picks: [[0], [0], [2]] },
+                    { mode: "regular", picks: [[0], [0], [2]] },
+                    { mode: "regular", picks: [[0], [0], [2]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "scourges-with-heavy-weapons",
+      name: "Scourges with Heavy Weapons",
+      aliases: [],
+      bsdata: ["7c93-baac-e65f-58bd"],
+      itemRefs: {},
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Fly", "Grenades", "Jump Pack", "Aeldari", "Blades for Hire", "Scourges", "Scourges with Heavy Weapons"],
+      factionKeywords: ["Drukhari"],
+      owned: [
+        "Infantry",
+        "Fly",
+        "Grenades",
+        "Jump Pack",
+        "Aeldari",
+        "Blades for Hire",
+        "Scourges",
+        "Scourges with Heavy Weapons",
+        "Drukhari"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 110, 1, 2], [5, null, 120, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [["dark-lance", 5], ["haywire-blaster", 5]],
+      abilityIds: ["airborne-evasion-drukhari", "winged-strike-drukhari", "deep-strike", "power-from-pain-drukhari"],
+      profiles: [{ name: "Scourge", stats: { M: "14\"", T: "3", SV: "4+", W: "1", LD: "7+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "blast-pistol",
+          name: "Blast pistol",
+          type: "ranged",
+          profiles: [{ name: "Blast pistol", range: "6\"", a: "1", skill: "3+", s: "8", ap: "-3", d: "D3", abilities: ["Pistol"] }]
+        },
+        {
+          id: "blaster",
+          name: "Blaster",
+          type: "ranged",
+          profiles: [{ name: "Blaster", range: "18\"", a: "1", skill: "3+", s: "8", ap: "-4", d: "D6+1", abilities: ["Assault"] }]
+        },
+        {
+          id: "close-combat-weapon",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "3+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "dark-lance",
+          name: "Dark lance",
+          type: "ranged",
+          profiles: [{ name: "Dark lance", range: "36\"", a: "1", skill: "4+", s: "12", ap: "-3", d: "D6+2", abilities: ["Heavy"] }]
+        },
+        {
+          id: "haywire-blaster",
+          name: "Haywire blaster",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Haywire blaster",
+              range: "24\"",
+              a: "2",
+              skill: "4+",
+              s: "3",
+              ap: "-1",
+              d: "3",
+              abilities: ["Anti-Vehicle 4+", "Devastating Wounds", "Heavy"]
+            }
+          ]
+        },
+        {
+          id: "heat-lance-scourges-with-heavy-weapons",
+          name: "Heat lance",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Heat lance",
+              range: "18\"",
+              a: "1",
+              skill: "4+",
+              s: "14",
+              ap: "-4",
+              d: "D6",
+              abilities: ["Assault", "Heavy", "Melta 3"]
+            }
+          ]
+        },
+        {
+          id: "power-weapon-scourges-with-heavy-weapons",
+          name: "Power weapon",
+          type: "melee",
+          profiles: [
+            { name: "Power weapon", range: "Melee", a: "3", skill: "3+", s: "3", ap: "-2", d: "1", abilities: ["Anti-Infantry 3+"] }
+          ]
+        },
+        {
+          id: "shardcarbine",
+          name: "Shardcarbine",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Shardcarbine",
+              range: "18\"",
+              a: "3",
+              skill: "3+",
+              s: "2",
+              ap: "0",
+              d: "1",
+              abilities: ["Anti-Infantry 3+", "Assault"]
+            }
+          ]
+        },
+        {
+          id: "shredder",
+          name: "Shredder",
+          type: "ranged",
+          profiles: [{ name: "Shredder", range: "18\"", a: "D6", skill: "N/A", s: "6", ap: "0", d: "1", abilities: ["Assault", "Torrent"] }]
+        },
+        {
+          id: "splinter-cannon-scourges-with-heavy-weapons",
+          name: "Splinter cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Splinter cannon",
+              range: "36\"",
+              a: "3",
+              skill: "4+",
+              s: "3",
+              ap: "-1",
+              d: "2",
+              abilities: ["Anti-Infantry 3+", "Heavy", "Sustained Hits 1"]
+            }
+          ]
+        },
+        {
+          id: "splinter-pistol",
+          name: "Splinter pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Splinter pistol",
+              range: "12\"",
+              a: "1",
+              skill: "3+",
+              s: "2",
+              ap: "0",
+              d: "1",
+              abilities: ["Anti-Infantry 3+", "Assault", "Pistol"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "airborne-evasion-drukhari",
+          name: "Airborne Evasion",
+          label: "Airborne Evasion",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "shooting", "charge"],
+          text: "After this unit resolves its attacks, you can use this ability, during your Shooting phase, while this unit is unengaged, until the end of the turn:\n  - This unit can make a Normal move of up to 6\".\n  - This unit cannot declare a charge.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "winged-strike-drukhari",
+          name: "Winged Strike",
+          label: "Winged Strike",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "When this unit is selected to shoot, you can use this ability, during your Shooting phase, until the end of the phase:\n  - Spend 1 Pain token.\n  - This unit is Empowered.\n  - While this unit is Empowered, while making ranged attacks, you can re-roll Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "power-from-pain-drukhari",
+          name: "Power From Pain",
+          label: "Power From Pain",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Solarite",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Scourge",
+          min: 4,
+          max: 4,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "blast-pistol": "Blast pistol",
+        blaster: "Blaster",
+        "close-combat-weapon": "Close combat weapon",
+        "dark-lance": "Dark lance",
+        "haywire-blaster": "Haywire blaster",
+        "heat-lance-scourges-with-heavy-weapons": "Heat lance",
+        "power-weapon-scourges-with-heavy-weapons": "Power weapon",
+        shardcarbine: "Shardcarbine",
+        shredder: "Shredder",
+        "splinter-cannon-scourges-with-heavy-weapons": "Splinter cannon",
+        "splinter-pistol": "Splinter pistol"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Solarite",
+            label: "Solarite",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["blast-pistol", 1], ["power-weapon-scourges-with-heavy-weapons", 1]],
+                  [["power-weapon-scourges-with-heavy-weapons", 1], ["splinter-pistol", 1]],
+                  [["shardcarbine", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon", 1]]] }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon", 1], ["shardcarbine", 1]],
+            bare: 0,
+            caps: [
+              ["blast-pistol", 1],
+              ["close-combat-weapon", 1],
+              ["power-weapon-scourges-with-heavy-weapons", 1],
+              ["shardcarbine", 1],
+              ["splinter-pistol", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Scourge",
+            label: "Scourge",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["blaster", 1]],
+                  [["dark-lance", 1]],
+                  [["haywire-blaster", 1]],
+                  [["heat-lance-scourges-with-heavy-weapons", 1]],
+                  [["shredder", 1]],
+                  [["splinter-cannon-scourges-with-heavy-weapons", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon", 1]]] }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon", 1], ["splinter-cannon-scourges-with-heavy-weapons", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[2], [0]] }],
+                  [
+                    { mode: "regular", picks: [[5], [0]] },
+                    { mode: "regular", picks: [[5], [0]] },
+                    { mode: "regular", picks: [[5], [0]] },
+                    { mode: "regular", picks: [[5], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "scourges-with-shardcarbines",
+      name: "Scourges with Shardcarbines",
+      aliases: [],
+      bsdata: ["f2d1-4574-223f-998f"],
+      itemRefs: {},
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Fly", "Grenades", "Jump Pack", "Aeldari", "Blades for Hire", "Scourges", "Scourges with Shardcarbines"],
+      factionKeywords: ["Drukhari"],
+      owned: [
+        "Infantry",
+        "Fly",
+        "Grenades",
+        "Jump Pack",
+        "Aeldari",
+        "Blades for Hire",
+        "Scourges",
+        "Scourges with Shardcarbines",
+        "Drukhari"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 75, 1, 2], [5, null, 85, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["murderous-crossfire-drukhari", "swooping-descent-drukhari", "deep-strike", "power-from-pain-drukhari"],
+      profiles: [{ name: "Scourge", stats: { M: "14\"", T: "3", SV: "4+", W: "1", LD: "7+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "blast-pistol",
+          name: "Blast pistol",
+          type: "ranged",
+          profiles: [{ name: "Blast pistol", range: "6\"", a: "1", skill: "3+", s: "8", ap: "-3", d: "D3", abilities: ["Pistol"] }]
+        },
+        {
+          id: "blaster",
+          name: "Blaster",
+          type: "ranged",
+          profiles: [{ name: "Blaster", range: "18\"", a: "1", skill: "3+", s: "8", ap: "-4", d: "D6+1", abilities: ["Assault"] }]
+        },
+        {
+          id: "close-combat-weapon",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "3+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "power-weapon-scourges-with-shardcarbines",
+          name: "Power weapon",
+          type: "melee",
+          profiles: [
+            { name: "Power weapon", range: "Melee", a: "3", skill: "3+", s: "3", ap: "-2", d: "1", abilities: ["Anti-Infantry 3+"] }
+          ]
+        },
+        {
+          id: "shardcarbine",
+          name: "Shardcarbine",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Shardcarbine",
+              range: "18\"",
+              a: "3",
+              skill: "3+",
+              s: "2",
+              ap: "0",
+              d: "1",
+              abilities: ["Anti-Infantry 3+", "Assault"]
+            }
+          ]
+        },
+        {
+          id: "shredder",
+          name: "Shredder",
+          type: "ranged",
+          profiles: [{ name: "Shredder", range: "18\"", a: "D6", skill: "N/A", s: "6", ap: "0", d: "1", abilities: ["Assault", "Torrent"] }]
+        },
+        {
+          id: "splinter-pistol",
+          name: "Splinter pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Splinter pistol",
+              range: "12\"",
+              a: "1",
+              skill: "3+",
+              s: "2",
+              ap: "0",
+              d: "1",
+              abilities: ["Anti-Infantry 3+", "Assault", "Pistol"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "murderous-crossfire-drukhari",
+          name: "Murderous Crossfire",
+          label: "Murderous Crossfire",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "After this unit resolves its attacks, once per turn per unit:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence (your Murderous Crossfire Target). Until the end of the phase, each time a friendly unit makes an attack against it, while making ranged attacks, improve the Armour Penetration characteristic of that attack by 1 if it is made by a friendly DRUKHARI unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "swooping-descent-drukhari",
+          name: "Swooping Descent",
+          label: "Swooping Descent",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "During your Movement phase:\n  - Spend 1 Pain token.\n  - This unit is Empowered.\n  - When this unit is set up, if this unit is using Deep Strike, you can use this ability, until the end of the turn:\n    - While this unit is Empowered, this unit can be set up on the battlefield more than 6\" away from all enemy models.\n    - While this unit is within 8\" of an enemy unit, the triggering unit cannot declare a charge.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "power-from-pain-drukhari",
+          name: "Power From Pain",
+          label: "Power From Pain",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Solarite",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Scourge",
+          min: 4,
+          max: 4,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "blast-pistol": "Blast pistol",
+        blaster: "Blaster",
+        "close-combat-weapon": "Close combat weapon",
+        "power-weapon-scourges-with-shardcarbines": "Power weapon",
+        shardcarbine: "Shardcarbine",
+        shredder: "Shredder",
+        "splinter-pistol": "Splinter pistol"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Solarite",
+            label: "Solarite",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["blast-pistol", 1], ["power-weapon-scourges-with-shardcarbines", 1]],
+                  [["power-weapon-scourges-with-shardcarbines", 1], ["splinter-pistol", 1]],
+                  [["shardcarbine", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon", 1]]] }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon", 1], ["shardcarbine", 1]],
+            bare: 0,
+            caps: [
+              ["blast-pistol", 1],
+              ["close-combat-weapon", 1],
+              ["power-weapon-scourges-with-shardcarbines", 1],
+              ["shardcarbine", 1],
+              ["splinter-pistol", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Scourge",
+            label: "Scourge",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["blaster", 1]], [["shardcarbine", 1]], [["shredder", 1]]] },
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon", 1]]] }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon", 1], ["shardcarbine", 1]],
+            bare: 0,
+            caps: [["blaster", 1], ["shredder", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [{ row: "Scourge", points: [[0, 1, null]], choices: [[["blaster", 1]], [["shredder", 1]]] }],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[2], [0]] }],
+                  [
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] },
+                    { mode: "regular", picks: [[1], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "succubus",
+      name: "Succubus",
+      aliases: [],
+      bsdata: ["b5a9-c802-10f0-6768"],
+      itemRefs: {},
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Wych Cult", "Character", "Aeldari", "Succubus"],
+      factionKeywords: ["Drukhari"],
+      owned: ["Infantry", "Wych Cult", "Character", "Aeldari", "Succubus", "Drukhari"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 50, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["bloody-spectacle-drukhari", "leader", "lithe-agility-drukhari", "storm-of-blades-drukhari", "power-from-pain-drukhari"],
+      profiles: [{ name: "Succubus", stats: { M: "8\"", T: "3", SV: "6+", W: "4", LD: "7+", OC: "1", INV: "4+" }, notes: "" }],
+      base: "25mm",
+      weapons: [
+        {
+          id: "archite-glaive-and-agoniser",
+          name: "Archite glaive and agoniser",
+          type: "melee",
+          profiles: [
+            {
+              name: "Archite glaive and agoniser",
+              range: "Melee",
+              a: "7",
+              skill: "2+",
+              s: "3",
+              ap: "-2",
+              d: "1",
+              abilities: ["Anti-Infantry 3+", "Precision"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "bloody-spectacle-drukhari",
+          name: "Bloody Spectacle",
+          label: "Bloody Spectacle",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "While making melee attacks against CHARACTER targets:\n  - You can re-roll Hit rolls for attacks made by this model.\n  - You can re-roll Wound rolls for attacks made by this model.\nEach time this unit destroys a CHARACTER model, you gain 1 CP.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "lithe-agility-drukhari",
+          name: "Lithe Agility",
+          label: "Lithe Agility",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "When this unit is selected to make an Advance move, you can use this ability or before a Charge roll is made, you can use this ability, during your Movement phase, during the Charge phase, in your turn, until the end of the phase:\n  - Spend 1 Pain token.\n  - This unit is Empowered.\n  - While this unit is Empowered:\n    Choose one of the following:\n      - You can re-roll the Charge roll.\n      - You can re-roll the Advance roll.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "storm-of-blades-drukhari",
+          name: "Storm of Blades",
+          label: "Storm of Blades",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While this model is leading a unit, melee weapons equipped by models in this unit gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "power-from-pain-drukhari",
+          name: "Power From Pain",
+          label: "Power From Pain",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Succubus",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "archite-glaive-and-agoniser": "Archite glaive and agoniser" },
+      loadout: {
+        rows: [
+          {
+            name: "Succubus",
+            label: "Succubus",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["archite-glaive-and-agoniser", 1]]] }],
+            alternate: [],
+            template: [["archite-glaive-and-agoniser", 1]],
+            bare: 0,
+            caps: [["archite-glaive-and-agoniser", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["wyches"], groups: [] }
+    },
+    {
+      id: "talos",
+      name: "Talos",
+      aliases: [],
+      bsdata: ["5c5f-b70b-f6ee-a81e", "6065-abbb-b1a0-4800"],
+      itemRefs: {},
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Monster", "Haemonculus Covens", "Fly", "Aeldari", "Talos"],
+      factionKeywords: ["Drukhari"],
+      owned: ["Monster", "Haemonculus Covens", "Fly", "Aeldari", "Talos", "Drukhari"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 70, 1, 2], [2, null, 140, 1, 2], [1, null, 80, 3, null], [2, null, 150, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [["twin-haywire-blaster", 5]],
+      abilityIds: [
+        "devoted-to-pain-drukhari",
+        "mindless-killing-machines-drukhari",
+        "torture-device-drukhari",
+        "deadly-demise",
+        "feel-no-pain",
+        "power-from-pain-drukhari"
+      ],
+      profiles: [{ name: "Talos", stats: { M: "7\"", T: "7", SV: "3+", W: "7", LD: "7+", OC: "2", INV: "6+" }, notes: "" }],
+      base: "Flying base (large)",
+      weapons: [
+        {
+          id: "chain-flails",
+          name: "Chain flails",
+          type: "melee",
+          profiles: [{ name: "Chain flails", range: "Melee", a: "8", skill: "3+", s: "6", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "maco-scalpel",
+          name: "Macro-scalpel",
+          type: "melee",
+          profiles: [{ name: "Macro-scalpel", range: "Melee", a: "5", skill: "3+", s: "7", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "stinger-pod",
+          name: "Stinger pod",
+          type: "ranged",
+          profiles: [{ name: "Stinger pod", range: "24\"", a: "2D6", skill: "3+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "talos-gauntlet",
+          name: "Talos gauntlet",
+          type: "melee",
+          profiles: [{ name: "Talos gauntlet", range: "Melee", a: "5", skill: "4+", s: "9", ap: "-2", d: "3", abilities: [] }]
+        },
+        {
+          id: "talos-ichor-injector",
+          name: "Talos ichor injector",
+          type: "melee",
+          profiles: [
+            { name: "Talos ichor injector", range: "Melee", a: "1", skill: "2+", s: "8", ap: "-2", d: "D6", abilities: ["Extra Attacks"] }
+          ]
+        },
+        {
+          id: "twin-haywire-blaster",
+          name: "Twin haywire blaster",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin haywire blaster",
+              range: "24\"",
+              a: "2",
+              skill: "3+",
+              s: "3",
+              ap: "-1",
+              d: "3",
+              abilities: ["Anti-Vehicle 4+", "Devastating Wounds", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "twin-heat-lance",
+          name: "Twin heat lance",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin heat lance",
+              range: "18\"",
+              a: "1",
+              skill: "3+",
+              s: "14",
+              ap: "-4",
+              d: "D6",
+              abilities: ["Assault", "Melta 3", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "twin-liquifier-gun",
+          name: "Twin liquifier gun",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin liquifier gun",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "4",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Infantry 3+", "Torrent", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "twin-splinter-cannon",
+          name: "Twin splinter cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin splinter cannon",
+              range: "36\"",
+              a: "3",
+              skill: "3+",
+              s: "3",
+              ap: "-1",
+              d: "2",
+              abilities: ["Anti-Infantry 3+", "Sustained Hits 1", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "devoted-to-pain-drukhari",
+          name: "Devoted to Pain",
+          label: "Devoted to Pain",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Macro Scalpel weapons equipped by a model in this unit gain [TWIN LINKED].",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "mindless-killing-machines-drukhari",
+          name: "Mindless Killing Machines",
+          label: "Mindless Killing Machines",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "At the start of the Fight phase, you can use this ability:\n  - Spend 1 Pain token.\n  - This unit is Empowered.\nWhen a model in this unit is destroyed, while this unit is Empowered, unless the triggering unit has fought this phase, roll one D6. On a 2+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "torture-device-drukhari",
+          name: "Torture Device",
+          label: "Torture Device",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "Each time this unit destroys an enemy unit, you gain 1 Pain token.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 1",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "feel-no-pain",
+          name: "Feel No Pain",
+          label: "Feel No Pain 5+",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "power-from-pain-drukhari",
+          name: "Power From Pain",
+          label: "Power From Pain",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Talos",
+          min: 1,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "chain-flails": "Chain flails",
+        "maco-scalpel": "Macro-scalpel",
+        "stinger-pod": "Stinger pod",
+        "talos-gauntlet": "Talos gauntlet",
+        "talos-ichor-injector": "Talos ichor injector",
+        "twin-haywire-blaster": "Twin haywire blaster",
+        "twin-heat-lance": "Twin heat lance",
+        "twin-liquifier-gun": "Twin liquifier gun",
+        "twin-splinter-cannon": "Twin splinter cannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Talos",
+            label: "Talos",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["chain-flails", 1], ["maco-scalpel", 1]],
+                  [["chain-flails", 1], ["talos-ichor-injector", 1]],
+                  [["chain-flails", 1], ["twin-liquifier-gun", 1]],
+                  [["maco-scalpel", 1], ["talos-gauntlet", 1]],
+                  [["maco-scalpel", 1], ["talos-ichor-injector", 1]],
+                  [["maco-scalpel", 1], ["twin-liquifier-gun", 1]],
+                  [["maco-scalpel", 2]],
+                  [["talos-gauntlet", 1], ["talos-ichor-injector", 1]],
+                  [["talos-gauntlet", 1], ["twin-liquifier-gun", 1]]
+                ]
+              },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["stinger-pod", 1]], [["twin-haywire-blaster", 1]], [["twin-heat-lance", 1]], [["twin-splinter-cannon", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["maco-scalpel", 2], ["twin-splinter-cannon", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        { models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[6], [3]] }]], unit: [] } }] },
+        {
+          models: 2,
+          splits: [
+            { rows: [2], loadout: { rows: [[{ mode: "regular", picks: [[6], [3]] }, { mode: "regular", picks: [[6], [3]] }]], unit: [] } }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "venom",
+      name: "Venom",
+      aliases: [],
+      bsdata: ["ee2c-6ca0-5e29-37a6"],
+      itemRefs: {},
+      role: "dedicated-transport",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Transport", "Dedicated Transport", "Fly", "Aeldari", "Venom", "Frame"],
+      factionKeywords: ["Drukhari"],
+      owned: ["Vehicle", "Transport", "Dedicated Transport", "Fly", "Aeldari", "Venom", "Frame", "Drukhari"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 65, 1, 3], [1, null, 75, 4, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "aerialists-drukhari",
+        "firing-deck",
+        "rapid-deployment-drukhari",
+        "stealth",
+        "deep-strike",
+        "deadly-demise",
+        "power-from-pain-drukhari"
+      ],
+      profiles: [{ name: "Venom", stats: { M: "14\"", T: "6", SV: "4+", W: "6", LD: "7+", OC: "1", INV: "6+" }, notes: "" }],
+      base: "Flying base (large)",
+      weapons: [
+        {
+          id: "bladevanes-venom",
+          name: "Bladevanes",
+          type: "melee",
+          profiles: [{ name: "Bladevanes", range: "Melee", a: "3", skill: "4+", s: "5", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "splinter-cannon",
+          name: "Splinter cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Splinter cannon",
+              range: "36\"",
+              a: "3",
+              skill: "3+",
+              s: "3",
+              ap: "-1",
+              d: "2",
+              abilities: ["Anti-Infantry 3+", "Sustained Hits 1"]
+            }
+          ]
+        },
+        {
+          id: "twin-splinter-rifle",
+          name: "Twin splinter rifle",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin splinter rifle",
+              range: "24\"",
+              a: "2",
+              skill: "3+",
+              s: "2",
+              ap: "0",
+              d: "1",
+              abilities: ["Anti-Infantry 3+", "Assault", "Rapid Fire 2", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "aerialists-drukhari",
+          name: "Aerialists",
+          label: "Aerialists",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "fight"],
+          text: "At the end of the Fight phase, you can use this ability, while a unit embarked within this unit is not embarked:\n  - Select one friendly DRUKHARI INFANTRY unit (excluding FLY units) that contains at most 6 models and is wholly within 6\" of this unit and unengaged:\n    - That unit is eligible to embark into this unit.\n    - That unit is eligible to embark even if it disembarked this turn.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "firing-deck",
+          name: "Firing Deck",
+          label: "Firing Deck 6",
+          kind: "core",
+          wargear: null,
+          phases: ["movement", "shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "rapid-deployment-drukhari",
+          name: "Rapid Deployment",
+          label: "Rapid Deployment",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "When this unit is selected to make an Advance move, you can use this ability, during your Movement phase, until the end of the phase:\n  - Spend 1 Pain token.\n  - This model is Empowered.\n  - While this model is Empowered, friendly units embarked within this model are eligible to disembark even if their Transport Advanced this turn; if they do, they count as having made a Normal move that phase, and cannot declare a charge this turn.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 1",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "power-from-pain-drukhari",
+          name: "Power From Pain",
+          label: "Power From Pain",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 6, excluded: [] },
+      rows: [
+        {
+          name: "Venom",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "bladevanes-venom": "Bladevanes", "splinter-cannon": "Splinter cannon", "twin-splinter-rifle": "Twin splinter rifle" },
+      loadout: {
+        rows: [
+          {
+            name: "Venom",
+            label: "Venom",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["bladevanes-venom", 1], ["splinter-cannon", 1], ["twin-splinter-rifle", 1]],
+                  [["bladevanes-venom", 1], ["splinter-cannon", 2]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["bladevanes-venom", 1], ["splinter-cannon", 1], ["twin-splinter-rifle", 1]],
+            bare: 0,
+            caps: [["bladevanes-venom", 1], ["splinter-cannon", 2], ["twin-splinter-rifle", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "voidraven-bomber",
+      name: "Voidraven Bomber",
+      aliases: [],
+      bsdata: ["71e1-7d54-4856-4ce1"],
+      itemRefs: {},
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Aircraft", "Fly", "Aeldari", "Voidraven Bomber"],
+      factionKeywords: ["Drukhari"],
+      owned: ["Vehicle", "Aircraft", "Fly", "Aeldari", "Voidraven Bomber", "Drukhari"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 245, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["nowhere-to-hide-drukhari", "void-mine-drukhari", "stealth", "deadly-demise", "damaged", "power-from-pain-drukhari"],
+      profiles: [{ name: "Voidraven Bomber", stats: { M: "-", T: "9", SV: "4+", W: "12", LD: "7+", OC: "-", INV: "6+" }, notes: "" }],
+      base: "120 x 92mm",
+      weapons: [
+        {
+          id: "bladed-wings",
+          name: "Bladed wings",
+          type: "melee",
+          profiles: [{ name: "Bladed wings", range: "Melee", a: "3", skill: "4+", s: "6", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "dark-scythe",
+          name: "Dark scythe",
+          type: "ranged",
+          profiles: [{ name: "Dark scythe", range: "24\"", a: "6", skill: "3+", s: "8", ap: "-4", d: "2", abilities: [] }]
+        },
+        {
+          id: "void-lance",
+          name: "Void lance",
+          type: "ranged",
+          profiles: [{ name: "Void lance", range: "36\"", a: "2", skill: "3+", s: "14", ap: "-4", d: "D6+2", abilities: [] }]
+        },
+        {
+          id: "voidraven-missiles",
+          name: "Voidraven missiles",
+          type: "ranged",
+          profiles: [
+            { name: "Shatterfield missiles", range: "48\"", a: "D6", skill: "3+", s: "7", ap: "-1", d: "1", abilities: ["Blast"] },
+            { name: "Implosion missiles", range: "48\"", a: "D3", skill: "3+", s: "9", ap: "-2", d: "3", abilities: ["Blast"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "nowhere-to-hide-drukhari",
+          name: "Nowhere to Hide",
+          label: "Nowhere to Hide",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "During your Shooting phase:\n  - When this unit is selected to shoot, you can use this ability:\n    - Spend 1 Pain token.\n    - This unit is Empowered.\n  - After this unit resolves its attacks, until the end of the phase:\n    - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence. While this unit is Empowered, that unit cannot benefit from Cover.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "void-mine-drukhari",
+          name: "Void Mine",
+          label: "Void Mine",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "At the end of your opponent's Fight phase:\n  - Select one enemy model without the Lone Operative ability visible to this model that is within 24\" of this unit:\n    For each enemy unit within D6\" of the selected unit:\n      - Roll one D6: on a 4+, that unit suffers D6 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "power-from-pain-drukhari",
+          name: "Power From Pain",
+          label: "Power From Pain",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Voidraven Bomber",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "bladed-wings": "Bladed wings",
+        "dark-scythe": "Dark scythe",
+        "void-lance": "Void lance",
+        "voidraven-missiles": "Voidraven missiles"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Voidraven Bomber",
+            label: "Voidraven Bomber",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["voidraven-missiles", 1]]] },
+              { picks: 1, repeats: false, choices: [[["bladed-wings", 1]]] },
+              { picks: 1, repeats: false, choices: [[["dark-scythe", 2]], [["void-lance", 2]]] }
+            ],
+            alternate: [],
+            template: [["bladed-wings", 1], ["void-lance", 2]],
+            bare: 0,
+            caps: [["bladed-wings", 1], ["voidraven-missiles", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "wracks",
+      name: "Wracks",
+      aliases: [],
+      bsdata: ["2659-7a1b-3ce6-8e4b"],
+      itemRefs: {},
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Battleline", "Haemonculus Covens", "Aeldari", "Wracks"],
+      factionKeywords: ["Drukhari"],
+      owned: ["Infantry", "Battleline", "Haemonculus Covens", "Aeldari", "Wracks", "Drukhari"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 55, null, null], [6, 8, 90, null, null], [9, 10, 110, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["experimental-enhancements-drukhari", "torturers-craft-drukhari", "power-from-pain-drukhari"],
+      profiles: [{ name: "Wrack", stats: { M: "7\"", T: "4", SV: "5+", W: "2", LD: "7+", OC: "2", INV: "6+" }, notes: "" }],
+      base: "25mm",
+      weapons: [
+        {
+          id: "hexrifle",
+          name: "Hexrifle",
+          type: "ranged",
+          profiles: [{ name: "Hexrifle", range: "36\"", a: "1", skill: "3+", s: "8", ap: "-2", d: "3", abilities: ["Heavy", "Precision"] }]
+        },
+        {
+          id: "liquifier-gun",
+          name: "Liquifier gun",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Liquifier gun",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "4",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Infantry 3+", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "ossefactor",
+          name: "Ossefactor",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Ossefactor",
+              range: "24\"",
+              a: "1",
+              skill: "3+",
+              s: "2",
+              ap: "-2",
+              d: "2",
+              abilities: ["Anti-Infantry 4+", "Devastating Wounds"]
+            }
+          ]
+        },
+        {
+          id: "power-weapon-wracks",
+          name: "Power weapon",
+          type: "melee",
+          profiles: [
+            { name: "Power weapon", range: "Melee", a: "3", skill: "3+", s: "5", ap: "-2", d: "1", abilities: ["Anti-Infantry 3+"] }
+          ]
+        },
+        {
+          id: "stinger-pistol",
+          name: "Stinger pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Stinger pistol",
+              range: "12\"",
+              a: "1",
+              skill: "3+",
+              s: "2",
+              ap: "0",
+              d: "1",
+              abilities: ["Anti-Infantry 2+", "Pistol"]
+            }
+          ]
+        },
+        {
+          id: "torturers-tool",
+          name: "Torturer\u2019s tool",
+          type: "melee",
+          profiles: [
+            { name: "Torturer\u2019s tool", range: "Melee", a: "2", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Anti-Infantry 4+"] }
+          ]
+        },
+        {
+          id: "twin-torturers-tools",
+          name: "Twin torturer\u2019s tools",
+          type: "melee",
+          profiles: [
+            {
+              name: "Twin torturer\u2019s tools",
+              range: "Melee",
+              a: "2",
+              skill: "3+",
+              s: "4",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Infantry 4+", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "experimental-enhancements-drukhari",
+          name: "Experimental Enhancements",
+          label: "Experimental Enhancements",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "When this unit is selected to fight, you can use this ability, during the Fight phase, until the end of the phase:\n  - Spend 1 Pain token.\n  - This unit is Empowered.\n  Choose one of the following:\n    - Set the Attacks characteristic of melee weapons equipped by friendly models (excluding CHARACTER models) in this unit to 3.\n    - Set the Attacks characteristic of melee weapons equipped by friendly models (excluding CHARACTER models) in this unit to 4; melee weapons equipped by friendly models (excluding CHARACTER models) in this unit gain [HAZARDOUS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "torturers-craft-drukhari",
+          name: "Torturer\u2019s Craft",
+          label: "Torturer\u2019s Craft",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "After this unit resolves its attacks, during your Shooting phase or during the Fight phase:\n  - Select one enemy unit (excluding VEHICLE units) that was hit by an attack made by the triggering unit during that shooting sequence. That unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "power-from-pain-drukhari",
+          name: "Power From Pain",
+          label: "Power From Pain",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Acothyst",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Wrack",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        hexrifle: "Hexrifle",
+        "liquifier-gun": "Liquifier gun",
+        ossefactor: "Ossefactor",
+        "power-weapon-wracks": "Power weapon",
+        "stinger-pistol": "Stinger pistol",
+        "torturers-tool": "Torturer\u2019s tool",
+        "twin-torturers-tools": "Twin torturer\u2019s tools"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Acothyst",
+            label: "Acothyst",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["hexrifle", 1], ["power-weapon-wracks", 1]],
+                  [["hexrifle", 1], ["torturers-tool", 1]],
+                  [["liquifier-gun", 1], ["power-weapon-wracks", 1]],
+                  [["liquifier-gun", 1], ["torturers-tool", 1]],
+                  [["ossefactor", 1], ["power-weapon-wracks", 1]],
+                  [["ossefactor", 1], ["torturers-tool", 1]],
+                  [["power-weapon-wracks", 1], ["stinger-pistol", 1]],
+                  [["power-weapon-wracks", 1], ["torturers-tool", 1]],
+                  [["stinger-pistol", 1], ["torturers-tool", 1]],
+                  [["twin-torturers-tools", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["twin-torturers-tools", 1]],
+            bare: 0,
+            caps: [
+              ["hexrifle", 1],
+              ["liquifier-gun", 1],
+              ["ossefactor", 1],
+              ["power-weapon-wracks", 2],
+              ["stinger-pistol", 1],
+              ["torturers-tool", 2],
+              ["twin-torturers-tools", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Wrack",
+            label: "Wrack",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["hexrifle", 1], ["torturers-tool", 1]],
+                  [["liquifier-gun", 1], ["torturers-tool", 1]],
+                  [["ossefactor", 1], ["torturers-tool", 1]],
+                  [["stinger-pistol", 1], ["torturers-tool", 1]],
+                  [["twin-torturers-tools", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["twin-torturers-tools", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: null, points: [[5, 1, null], [10, 2, null]], choices: [[["hexrifle", 1]]] },
+          { row: null, points: [[5, 1, null], [10, 2, null]], choices: [[["liquifier-gun", 1]]] },
+          { row: null, points: [[5, 1, null], [10, 2, null]], choices: [[["ossefactor", 1]]] },
+          { row: null, points: [[5, 1, null], [10, 2, null]], choices: [[["stinger-pistol", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[9]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[9]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[9]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[9]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[9]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[9]] }],
+                  [
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] },
+                    { mode: "regular", picks: [[4]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "wyches",
+      name: "Wyches",
+      aliases: [],
+      bsdata: ["edca-1a1b-902d-421a"],
+      itemRefs: {},
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Battleline", "Grenades", "Wych Cult", "Aeldari", "Wyches"],
+      factionKeywords: ["Drukhari"],
+      owned: ["Infantry", "Battleline", "Grenades", "Wych Cult", "Aeldari", "Wyches", "Drukhari"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[10, null, 90, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["acrobatic-gladiators-drukhari", "no-escape-drukhari", "power-from-pain-drukhari"],
+      profiles: [{ name: "Wych", stats: { M: "8\"", T: "3", SV: "6+", W: "1", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "25mm",
+      weapons: [
+        {
+          id: "blast-pistol-wyches",
+          name: "Blast pistol",
+          type: "ranged",
+          profiles: [{ name: "Blast pistol", range: "6\"", a: "1", skill: "3+", s: "8", ap: "-4", d: "D3", abilities: ["Pistol"] }]
+        },
+        {
+          id: "gladiatorial-weapons",
+          name: "Gladiatorial weapons",
+          type: "melee",
+          profiles: [{ name: "Gladiatorial weapons", range: "Melee", a: "5", skill: "3+", s: "4", ap: "-2", d: "1", abilities: [] }]
+        },
+        {
+          id: "hekatarii-blade",
+          name: "Hekatarii blade",
+          type: "melee",
+          profiles: [{ name: "Hekatarii blade", range: "Melee", a: "4", skill: "3+", s: "3", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "power-weapon-wyches",
+          name: "Power weapon",
+          type: "melee",
+          profiles: [
+            { name: "Power weapon", range: "Melee", a: "5", skill: "3+", s: "3", ap: "-2", d: "1", abilities: ["Anti-Infantry 3+"] }
+          ]
+        },
+        {
+          id: "splinter-pistol",
+          name: "Splinter pistol",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Splinter pistol",
+              range: "12\"",
+              a: "1",
+              skill: "3+",
+              s: "2",
+              ap: "0",
+              d: "1",
+              abilities: ["Anti-Infantry 3+", "Assault", "Pistol"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "acrobatic-gladiators-drukhari",
+          name: "Acrobatic Gladiators",
+          label: "Acrobatic Gladiators",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "At the start of your Charge phase, you can use this ability, until the end of the phase:\n  - Spend 1 Pain token.\n  - This unit is Empowered.\n  - While this unit is Empowered:\n    - This unit is eligible to declare a charge in a turn in which it Advanced.\n    - This unit is eligible to declare a charge in a turn in which it Fell Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "no-escape-drukhari",
+          name: "No Escape",
+          label: "No Escape",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Each time an enemy unit (excluding MONSTER or VEHICLE units) starts a Fall Back move, while the triggering unit is within Engagement Range of a friendly unit with the No Escape ability:\n  - While the triggering unit is Battle-shocked, the triggering unit must take a Desperate Escape test, applying -1 to that test.\n  - While the triggering unit is not Battle-shocked, the triggering unit must take a Desperate Escape test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "power-from-pain-drukhari",
+          name: "Power From Pain",
+          label: "Power From Pain",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Hekatrix",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Wych",
+          min: 9,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "blast-pistol-wyches": "Blast pistol",
+        "gladiatorial-weapons": "Gladiatorial weapons",
+        "hekatarii-blade": "Hekatarii blade",
+        "power-weapon-wyches": "Power weapon",
+        "splinter-pistol": "Splinter pistol"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Hekatrix",
+            label: "Hekatrix",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["blast-pistol-wyches", 1]], [["splinter-pistol", 1]]] },
+              { picks: 1, repeats: false, choices: [[["hekatarii-blade", 1]], [["power-weapon-wyches", 1]]] }
+            ],
+            alternate: [],
+            template: [["hekatarii-blade", 1], ["splinter-pistol", 1]],
+            bare: 0,
+            caps: [["blast-pistol-wyches", 1], ["hekatarii-blade", 1], ["power-weapon-wyches", 1], ["splinter-pistol", 1]],
+            individual: false
+          },
+          {
+            name: "Wych",
+            label: "Wych",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["gladiatorial-weapons", 1]], [["hekatarii-blade", 1], ["splinter-pistol", 1]]] }
+            ],
+            alternate: [],
+            template: [["hekatarii-blade", 1], ["splinter-pistol", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [{ row: "Wych", points: [[0, 3, null]], choices: [[["gladiatorial-weapons", 1]]] }],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1], [0]] }],
+                  [
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] },
+                    { mode: "regular", picks: [[1]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    }
+  ],
+  detachments: [
+    {
+      id: "covenite-coterie",
+      name: "Covenite Coterie",
+      dp: 2,
+      forceDispositions: ["Take and Hold"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "stitchflesh-abominations-drukhari",
+          name: "Stitchflesh Abominations",
+          phases: [],
+          text: "Against HAEMONCULUS COVENS targets, when the attack's S is more than the target's T, subtract 1 from the attacking unit's Wound rolls.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "master-regenesist-covenite-coterie-drukhari",
+          name: "Master Regenesist",
+          cost: 25,
+          detachmentId: "covenite-coterie",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Haemonculus"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "master-nemesine-covenite-coterie-drukhari",
+          name: "Master Nemesine",
+          cost: 5,
+          detachmentId: "covenite-coterie",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Haemonculus"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This model's weapons gain [ANTI-BEAST 2+] and [ANTI-MONSTER 4+].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "master-artisan-covenite-coterie-drukhari",
+          name: "Master Artisan",
+          cost: 20,
+          detachmentId: "covenite-coterie",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Haemonculus"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 1 to this model's Wounds characteristic.\nAdd 1 to this unit's Toughness characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "master-repugnomancer-aura-covenite-coterie-drukhari",
+          name: "Master Repugnomancer (Aura)",
+          cost: 15,
+          detachmentId: "covenite-coterie",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Haemonculus"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Increase the range of this model's Fear Incarnate ability by 3\".\nWhen a friendly DRUKHARI unit fails a Battle-shock test within 9\" of this model or each time a friendly DRUKHARI unit is destroyed within 9\" of this model:\n  - Roll one D6: on a 4+, you gain 1 Pain token.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "postmortality-covenite-coterie-drukhari",
+          name: "POSTMORTALITY",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Haemonculus"],
+          text: "When a model in this unit is destroyed, once per battle per model, until the end of the phase:\n  - This model is eligible to be targeted with Stratagems even if it has just been destroyed.\n  - Spend 1-3 Pain tokens.\n  - While you have 0 Pain tokens, you cannot use this Stratagem.\n  - At the end of the phase, this model must be set up on the battlefield as close as possible to where it was destroyed and not within Engagement Range of any enemy units, with a number of wounds equal to the amount you spent remaining, as a separate unit with a Starting Strength of 1 (it is no longer part of its attached unit).",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "symphony-of-suffering-covenite-coterie-drukhari",
+          name: "SYMPHONY OF SUFFERING",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Drukhari"],
+          text: "Each time a friendly DRUKHARI unit destroys an enemy unit, until the end of the phase:\n  For each enemy unit: While this unit is within 9\" of this unit and this unit is visible to this unit, if this unit has the HAEMONCULUS COVENS keyword, that unit must take a Battle-shock test, applying -1 to that test; unless this unit has the HAEMONCULUS COVENS keyword, that unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "poisoners-art-covenite-coterie-drukhari",
+          name: "POISONER\u2019S ART",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Haemonculus Covens"],
+          text: "After a friendly HAEMONCULUS COVENS unit fights, for the rest of the battle:\n  - Select one enemy unit (excluding VEHICLE units) that was hit by an attack made by the triggering unit this phase. That unit is poisoned.\nAt the start of the Command phase, if this unit has the HAEMONCULUS COVENS keyword:\n  For each enemy unit that is poisoned that is on the battlefield:\n    - Roll one D6: on a 4+, that unit suffers D3 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "distillers-of-fear-covenite-coterie-drukhari",
+          name: "DISTILLERS OF FEAR",
+          cp: 2,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Haemonculus Covens"],
+          text: "While the target is Battle-shocked, until the end of the phase, this unit's weapons gain [DEVASTATING WOUNDS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "connoisseurs-of-pain-covenite-coterie-drukhari",
+          name: "CONNOISSEURS OF PAIN",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Drukhari"],
+          text: "Until the end of the phase:\n  - When an enemy unit targets this unit:\n    - Until the attacking unit finishes resolving its attacks:\n      - Spend 1 Pain token.\n      - Worsen the Armour Penetration characteristic of the attacking unit's attacks by 1.\n    - At the end of the phase, while this unit is on the battlefield, if this unit has the HAEMONCULUS COVENS keyword, you gain 1 Pain token.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "enfolding-nightmare-covenite-coterie-drukhari",
+          name: "ENFOLDING NIGHTMARE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Haemonculus Covens"],
+          text: "After an enemy unit shoots, this unit can make a Surge move of up to D6\".",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "exhibition-of-slaughter",
+      name: "Exhibition of Slaughter",
+      dp: 1,
+      forceDispositions: ["Reconnaissance"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "exacting-cruelty-drukhari",
+          name: "Exacting Cruelty",
+          phases: [],
+          text: "Against a unit that is not a MONSTER or VEHICLE, melee weapons equipped by friendly WYCH CULT units gain [LETHAL HITS].\nYou cannot select this Detachment together with another WYCH CULT Detachment.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "periapt-of-torments-exhibition-of-slaughter-drukhari",
+          name: "Periapt of Torments",
+          cost: 20,
+          detachmentId: "exhibition-of-slaughter",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["succubus", ["Drukhari"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Your opponent cannot target this unit with Overwatch.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "hyperstimm-trafficker-exhibition-of-slaughter-drukhari",
+          name: "Hyperstimm Trafficker",
+          cost: 20,
+          detachmentId: "exhibition-of-slaughter",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["succubus", ["Drukhari"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 1 to this unit's Toughness characteristic.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "planned-strikes-exhibition-of-slaughter-drukhari",
+          name: "Planned Strikes",
+          cp: 1,
+          type: null,
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Wych Cult"],
+          text: "When a friendly WYCH CULT unit is selected to fight, until the end of the phase, melee weapons equipped by models in that unit gain [LETHAL HITS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "acrobatic-display-exhibition-of-slaughter-drukhari",
+          name: "Acrobatic Display",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Wych Cult"],
+          text: "When an enemy unit targets a friendly WYCH CULT unit, until the end of the phase, this unit has a 5+ invulnerable save.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "sculpting-the-stage-exhibition-of-slaughter-drukhari",
+          name: "Sculpting the Stage",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Wych Cult"],
+          text: "When a friendly WYCH CULT unit is selected to make an Advance or Fall Back move, until the end of the phase, that unit is eligible to start an Action.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "kabalite-agonysts",
+      name: "Kabalite Agonysts",
+      dp: 1,
+      forceDispositions: ["Disruption"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "contracted-harvest-drukhari",
+          name: "Contracted Harvest",
+          phases: [],
+          text: "Against a unit that is not a MONSTER or VEHICLE, ranged weapons equipped by friendly units with the BLADES FOR HIRE or KABAL keyword gain [SUSTAINED HITS 1].\nYou cannot select this Detachment together with another KABAL Detachment.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "towering-arrogance-kabalite-agonysts-drukhari",
+          name: "Towering Arrogance",
+          cost: 15,
+          detachmentId: "kabalite-agonysts",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["archon", ["Drukhari"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 1 to this unit's Leadership characteristic.\nAdd 1 to this unit's Objective Control characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "contempt-for-rivals-kabalite-agonysts-drukhari",
+          name: "Contempt for Rivals",
+          cost: 20,
+          detachmentId: "kabalite-agonysts",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["archon", ["Drukhari"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit's weapons gain [PRECISION].",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "shadows-reach-kabalite-agonysts-drukhari",
+          name: "Shadows\u2019 Reach",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "After a friendly BLADES FOR HIRE or KABAL unit shoots, until the end of the phase, those attacks do not stop that unit from being hidden.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "prioritised-victim-kabalite-agonysts-drukhari",
+          name: "Prioritised Victim",
+          cp: 1,
+          type: null,
+          phases: ["shooting", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When a friendly BLADES FOR HIRE or KABAL unit targets an enemy CHARACTER unit, against CHARACTER targets, until the end of the phase:\n  - You can re-roll Hit rolls of 1.\n  - You can re-roll Wound rolls of 1.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "killers-from-the-dark-spires-kabalite-agonysts-drukhari",
+          name: "Killers From the Dark Spires",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Kabalite Warriors"],
+          text: "When a friendly KABALITE WARRIORS unit is selected to shoot, until the end of the phase, ranged weapons equipped by models in that unit gain [IGNORES COVER].",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "kabalite-cartel",
+      name: "Kabalite Cartel",
+      dp: 2,
+      forceDispositions: ["Disruption"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "murderous-agenda-drukhari",
+          name: "Murderous Agenda",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "For the rest of the battle:\n  - At the start of the first battle round:\n    - Select one enemy unit (your Contract Unit target). For the rest of the battle, each time a friendly unit makes an attack against it, this unit's weapons gain [PRECISION].",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "leechbite-plate-kabalite-cartel-drukhari",
+          name: "Leechbite Plate",
+          cost: 5,
+          detachmentId: "kabalite-cartel",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Archon"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Set this model's Save characteristic to 3+.\nAt the start of the Command phase, you can use this ability:\n  - Spend 1 Pain token.\n  - This model regains all its lost wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "webway-awl-kabalite-cartel-drukhari",
+          name: "Webway Awl",
+          cost: 25,
+          detachmentId: "kabalite-cartel",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Archon"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "You can use this ability: This unit gains the Deep Strike ability.\nThe Rapid Ingress Stratagem that targets this unit costs 0 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "informant-network-kabalite-cartel-drukhari",
+          name: "Informant Network",
+          cost: 30,
+          detachmentId: "kabalite-cartel",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Archon"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When declaring Battle Formations, select up to 3 friendly units with the HAND OF THE ARCHON or KABALITE WARRIORS keyword. Those units gain the Infiltrators ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "towering-arrogance-kabalite-cartel-drukhari",
+          name: "Towering Arrogance",
+          cost: 20,
+          detachmentId: "kabalite-cartel",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Archon"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this model is leading a unit:\n  - Improve this unit's Leadership characteristic by 1.\n  - Improve this unit's Objective Control characteristic by 1.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "double-cross-kabalite-cartel-drukhari",
+          name: "DOUBLE-CROSS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "taken-alive-kabalite-cartel-drukhari",
+          name: "TAKEN ALIVE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Drukhari"],
+          text: "Until the end of the phase:\n  - Add 1 to this unit's Hit rolls.\n  - Each time this unit destroys a unit that is designated as Contract Unit:\n    For each enemy unit: That unit must take a Battle-shock test.\n    - You cannot gain more than 3 Pain tokens from failed Battle-shock tests this ability causes.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "tailored-toxins-kabalite-cartel-drukhari",
+          name: "TAILORED TOXINS",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "While this unit is designated as Contract Unit, until the end of the phase, this unit scores Critical Hits on Hit rolls of 5+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "enemies-without-number-kabalite-cartel-drukhari",
+          name: "ENEMIES WITHOUT NUMBER",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "making-a-point-kabalite-cartel-drukhari",
+          name: "MAKING A POINT",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase:\n  - Improve the Ballistic Skill characteristic of ranged weapons equipped by models in this unit by 1.\n  - Improve the Armour Penetration characteristic of ranged weapons equipped by models in this unit by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-deceivers-kabalite-cartel-drukhari",
+          name: "DEADLY DECEIVERS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When an enemy unit targets this unit, while the attacking unit is within 18\" of this unit, until the end of the phase, enemy units can target this unit with ranged weapons.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "realspace-raiders",
+      name: "Realspace Raiders",
+      dp: 2,
+      forceDispositions: ["Priority Assets"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "alliance-of-agony-drukhari",
+          name: "Alliance of Agony",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "At the start of the battle, for the rest of the battle:\n  - If this unit is an ARCHON KABALITE WARRIORS unit, you gain 2 Pain tokens.\n  - If this unit is a SUCCUBUS WYCHES unit, you gain 2 Pain tokens.\n  - If this unit is a HAEMONCULUS WRACKS unit, you gain 2 Pain tokens.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      enhancements: [
+        {
+          id: "dark-vitality-realspace-raiders-drukhari",
+          name: "Dark Vitality",
+          cost: 20,
+          detachmentId: "realspace-raiders",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Drukhari"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit is Empowered.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "labyrinthine-cunning-realspace-raiders-drukhari",
+          name: "Labyrinthine Cunning",
+          cost: 25,
+          detachmentId: "realspace-raiders",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Archon"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the start of your Command phase, you can use this ability, while this model is on the battlefield:\n  Choose one of the following:\n    - Spend 1 Pain token; you gain 1 CP.\n    - Roll one D6: on a 4+, you gain 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "eye-of-spite-realspace-raiders-drukhari",
+          name: "Eye of Spite",
+          cost: 15,
+          detachmentId: "realspace-raiders",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Succubus"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "crucible-of-malediction-realspace-raiders-drukhari",
+          name: "Crucible of Malediction",
+          cost: 15,
+          detachmentId: "realspace-raiders",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Haemonculus"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "insensible-to-pain-realspace-raiders-drukhari",
+          name: "INSENSIBLE TO PAIN",
+          cp: 2,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Haemonculus Covens"],
+          text: "When an enemy unit targets this unit, until the end of the phase:\n  - When damage is allocated, subtract 1 from the Damage characteristic of that attack.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "fighting-shadows-realspace-raiders-drukhari",
+          name: "FIGHTING SHADOWS",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Drukhari"],
+          text: "When an enemy unit targets this unit, until the end of the phase, subtract 1 from the attacking unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "instinctive-spite-realspace-raiders-drukhari",
+          name: "INSTINCTIVE SPITE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "dark-harvest-realspace-raiders-drukhari",
+          name: "DARK HARVEST",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "At the start of the Fight phase, until the end of the phase:\n  - Melee weapons equipped by the first target gain [LETHAL HITS].\n  - Melee weapons equipped by the second target gain [LETHAL HITS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "eager-for-the-kill-realspace-raiders-drukhari",
+          name: "EAGER FOR THE KILL",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "At the start of your Movement phase, until the end of the phase:\n  - Each time the first target starts an Advance move or each time the second target starts an Advance move, the triggering unit does not make an Advance roll; add 6\" to its Move characteristic instead (this is not cumulative with the Matchless Swiftness ability).",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "raid-and-fade-realspace-raiders-drukhari",
+          name: "RAID AND FADE",
+          cp: 2,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "At the end of your Shooting phase, until the end of the turn:\n  - The first target can make a Normal move of up to 6\".\n  - The second target can make a Normal move of up to 6\".\n  - The first target cannot declare a charge.\n  - The second target cannot declare a charge.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "reapers-wager",
+      name: "Reaper\u2019s Wager",
+      dp: 3,
+      forceDispositions: ["Purge the Foe", "Priority Assets"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "callous-competition-drukhari",
+          name: "Callous Competition",
+          phases: ["shooting", "fight"],
+          text: "At the start of the battle:\n  - Friendly DRUKHARI units are designated as Winning the Wager.\n  - Friendly DRUKHARI units are no longer designated as Losing the Wager.\n  - Friendly HARLEQUINS units are designated as Losing the Wager.\n  - Friendly HARLEQUINS units are no longer designated as Winning the Wager.\nEach time a friendly DRUKHARI unit destroys an enemy unit:\n  - Friendly DRUKHARI units are designated as Winning the Wager.\n  - Friendly DRUKHARI units are no longer designated as Losing the Wager.\n  - Friendly HARLEQUINS units are designated as Losing the Wager.\n  - Friendly HARLEQUINS units are no longer designated as Winning the Wager.\nEach time a friendly HARLEQUINS unit destroys an enemy unit:\n  - Friendly HARLEQUINS units are designated as Winning the Wager.\n  - Friendly HARLEQUINS units are no longer designated as Losing the Wager.\n  - Friendly DRUKHARI units are designated as Losing the Wager.\n  - Friendly DRUKHARI units are no longer designated as Winning the Wager.\nWhile the attacking unit is designated as Winning the Wager and the attacking unit is not designated as Losing the Wager, you can re-roll Hit rolls of 1 for attacks made by friendly models with the DRUKHARI or HARLEQUINS keyword.\nWhile the attacking unit is designated as Losing the Wager, you can re-roll Hit rolls of 1 for attacks made by friendly models with the DRUKHARI or HARLEQUINS keyword.\nWhile the attacking unit is designated as Losing the Wager, you can re-roll Wound rolls of 1 for attacks made by friendly models with the DRUKHARI or HARLEQUINS keyword.",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "archraider-reapers-wager-drukhari",
+          name: "Archraider",
+          cost: 15,
+          detachmentId: "reapers-wager",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Drukhari"], ["Harlequins"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When declaring Battle Formations, while this model is embarked, if the Transport this unit is embarked within has the DEDICATED TRANSPORT keyword, the Transport this unit is embarked within gains the Scouts 9\" ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "webway-walker-reapers-wager-drukhari",
+          name: "Webway Walker",
+          cost: 15,
+          detachmentId: "reapers-wager",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Drukhari"], ["Harlequins"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit gains the Deep Strike ability.\nWhen this unit is set up, if this unit is using Deep Strike, until the end of the turn, while this unit is designated as Losing the Wager, you can re-roll the Charge roll.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "reapers-cowl-reapers-wager-drukhari",
+          name: "Reaper\u2019s Cowl",
+          cost: 25,
+          detachmentId: "reapers-wager",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Harlequins"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit gains the Stealth ability.\nThis unit gains the Infiltrators ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "conductor-of-torment-reapers-wager-drukhari",
+          name: "Conductor of Torment",
+          cost: 20,
+          detachmentId: "reapers-wager",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Drukhari"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "malicious-frenzy-reapers-wager-drukhari",
+          name: "MALICIOUS FRENZY",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase:\n  Choose one of the following (Weapon Ability):\n    - This unit's weapons gain [LETHAL HITS].\n    - This unit's weapons gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "fateful-role-reapers-wager-drukhari",
+          name: "FATEFUL ROLE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When an enemy unit targets this unit, until the end of the phase:\n  - When a model in this unit is destroyed:\n    - Unless the triggering unit has fought this phase, while this unit is designated as Losing the Wager, roll one D6+1. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.\n    - Unless the triggering unit has fought this phase, while this unit is not designated as Losing the Wager, roll one D6. On a 4+, leave that model on the battlefield; after the attacking unit has finished making its attacks, it can fight. Remove it after it has fought.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "murderers-circus-reapers-wager-drukhari",
+          name: "MURDERER\u2019S CIRCUS",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When an enemy unit targets this unit, until the end of the phase, subtract 1 from the attacking unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "shorten-the-odds-reapers-wager-drukhari",
+          name: "SHORTEN THE ODDS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Each time a friendly DRUKHARI or HARLEQUINS unit ends an Advance move, until the end of the turn:\n  - Ranged weapons equipped by models in that unit gain [ASSAULT].\n  - That unit is eligible to declare a charge in a turn in which it Advanced.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "scintillating-tempo-reapers-wager-drukhari",
+          name: "SCINTILLATING TEMPO",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["charge", "movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When a friendly DRUKHARI or HARLEQUINS unit is selected to make a Normal, Advance or Fall Back move or when a friendly unit is set up or after a friendly unit selects targets for its charge but before it makes a Charge move, until the end of the turn, enemy units cannot target that unit with the Fire Overwatch Stratagem.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dance-macabre-reapers-wager-drukhari",
+          name: "DANCE MACABRE",
+          cp: 2,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Infantry"],
+          text: "Each time an enemy unit ends a Normal, Advance or Fall Back move:\n  - While this unit is not designated as Losing the Wager, this unit can make a Normal move of up to D6\".\n  - While this unit is designated as Losing the Wager, this unit can make a Normal move of up to 6\".",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "skysplinter-assault",
+      name: "Skysplinter Assault",
+      dp: 2,
+      forceDispositions: ["Reconnaissance"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "rain-of-cruelty-drukhari",
+          name: "Rain of Cruelty",
+          phases: ["movement", "shooting", "fight"],
+          text: "When a friendly DRUKHARI unit disembarks from a Transport, until the end of the turn:\n  - Ranged weapons equipped by that unit gain [IGNORES COVER].\n  - Melee weapons equipped by that unit gain [LANCE].",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "phantasmal-smoke-skysplinter-assault-drukhari",
+          name: "Phantasmal Smoke",
+          cost: 15,
+          detachmentId: "skysplinter-assault",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Drukhari"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this unit is wholly within 6\" of a friendly DRUKHARI TRANSPORT unit:\n  - This unit gains the Stealth ability.\n  - While making ranged attacks, this unit has the Benefit of Cover.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "sadistic-fulcrum-skysplinter-assault-drukhari",
+          name: "Sadistic Fulcrum",
+          cost: 15,
+          detachmentId: "skysplinter-assault",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Drukhari"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Each time pain token pool is spent, until the end of the phase:\n  - Select one friendly DRUKHARI TRANSPORT unit that is within 6\" of this unit:\n    - During the Shooting phase, this unit is Empowered.\n    - You can re-roll Hit rolls for attacks made by that unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "spiteful-raider-skysplinter-assault-drukhari",
+          name: "Spiteful Raider",
+          cost: 10,
+          detachmentId: "skysplinter-assault",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Drukhari"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Each time this unit destroys an enemy unit or when this unit is selected to fight, during the Fight phase, while the triggering unit is within range of an objective marker, you gain 1 Pain token.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "nightmare-shroud-skysplinter-assault-drukhari",
+          name: "Nightmare Shroud",
+          cost: 20,
+          detachmentId: "skysplinter-assault",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Drukhari"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When this unit disembarks from a Transport, until the end of the turn, enemy units cannot target this unit with the Fire Overwatch Stratagem.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "vicious-blades-skysplinter-assault-drukhari",
+          name: "VICIOUS BLADES",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "wraithlike-retreat-skysplinter-assault-drukhari",
+          name: "WRAITHLIKE RETREAT",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "pounce-on-the-prey-skysplinter-assault-drukhari",
+          name: "POUNCE ON THE PREY",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Infantry"],
+          text: "When a friendly DRUKHARI INFANTRY unit disembarks from a Transport, if the Transport made a Normal move this phase, until the end of the turn, that unit is eligible to declare a charge.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "skyborne-annihilation-skysplinter-assault-drukhari",
+          name: "SKYBORNE ANNIHILATION",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Drukhari"],
+          text: "If this unit has the HAND OF THE ARCHON or KABALITE WARRIORS keywords, until the end of the phase:\n  Choose one of the following:\n    - Ranged weapons equipped by models in this unit gain [SUSTAINED HITS 1].\n    - Ranged weapons equipped by models in this unit gain [SUSTAINED HITS 2].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "swooping-mockery-skysplinter-assault-drukhari",
+          name: "SWOOPING MOCKERY",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Drukhari", "Transport"],
+          text: "Each time an enemy unit ends a Normal, Advance or Fall Back move, this unit can make a Normal move of up to 6\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "night-shield-skysplinter-assault-drukhari",
+          name: "NIGHT SHIELD",
+          cp: 1,
+          type: "wargear",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Drukhari", "Vehicle"],
+          text: "When an enemy unit targets this unit, until the end of the phase, this unit has a 4+ invulnerable save.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "spectacle-of-spite",
+      name: "Spectacle of Spite",
+      dp: 2,
+      forceDispositions: ["Purge the Foe"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "combat-drugs-drukhari",
+          name: "Combat Drugs",
+          phases: ["command", "movement", "shooting", "fight"],
+          text: "At the start of your Command phase, until the start of your next Command phase:\n  - Select one (each can be chosen once per battle):\n    - Adrenalight: Add 1 to the Attacks characteristic of melee weapons equipped by friendly WYCH CULT models.\n    - Hypex: Add 2\" to friendly WYCH CULT models' Move characteristic.\n    - Serpentin: Improve the Weapon Skill characteristic of melee weapons equipped by friendly WYCH CULT models by 1.\n    - Painbringer: Add 1 to friendly WYCH CULT models' Toughness characteristic.\n    - Grave Lotus: Add 1 to the Strength characteristic of melee weapons equipped by friendly WYCH CULT models.\n    - Splintermind: Improve friendly WYCH CULT models' Leadership characteristic by 1; improve the Ballistic Skill characteristic of ranged weapons equipped by friendly WYCH CULT models by 1.\n  - Or, instead of selecting, roll two D6: each result applies the option it numbers (1 Adrenalight, 2 Hypex, 3 Serpentin, 4 Painbringer, 5 Grave Lotus, 6 Splintermind); a result already active has no additional effect.",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "pharmacophex-spectacle-of-spite-drukhari",
+          name: "Pharmacophex",
+          cost: 15,
+          detachmentId: "spectacle-of-spite",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Succubus"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "chronoshard-spectacle-of-spite-drukhari",
+          name: "Chronoshard",
+          cost: 15,
+          detachmentId: "spectacle-of-spite",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Succubus"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the start of the Fight phase, you can use this ability, once per battle per model, until the end of the phase, this unit gains the Fights First ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "periapt-of-torments-spectacle-of-spite-drukhari",
+          name: "Periapt of Torments",
+          cost: 25,
+          detachmentId: "spectacle-of-spite",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Succubus"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Enemy units cannot target this unit with the Fire Overwatch Stratagem.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "morghennas-curse-spectacle-of-spite-drukhari",
+          name: "Morghenna\u2019s Curse",
+          cost: 20,
+          detachmentId: "spectacle-of-spite",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Succubus"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Improve the Armour Penetration characteristic of melee weapons equipped by this model by 1.\nImprove the Damage characteristic of melee weapons equipped by this model by 1.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "berserk-fugue-spectacle-of-spite-drukhari",
+          name: "BERSERK FUGUE",
+          cp: 2,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Wych Cult"],
+          text: "When an enemy unit targets this unit, until the end of the phase:\n  - When a model in this unit is destroyed, unless the triggering unit has fought this phase, do not remove that model yet; after the attacking unit has finished making its attacks, it can fight; then remove it.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-debut-spectacle-of-spite-drukhari",
+          name: "DEADLY DEBUT",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Drukhari"],
+          text: "Until the end of the phase:\n  - Melee weapons equipped by models in this unit gain [LETHAL HITS].\n  - If this unit has the WYCHES keyword, improve the Armour Penetration characteristic of melee weapons equipped by models in this unit by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "feigned-weakness-spectacle-of-spite-drukhari",
+          name: "FEIGNED WEAKNESS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Drukhari"],
+          text: "Each time a friendly DRUKHARI unit Falls Back, until the end of the turn:\n  - That unit is eligible to shoot in a turn in which it Fell Back.\n  - That unit is eligible to declare a charge in a turn in which it Fell Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "preternatural-agility-spectacle-of-spite-drukhari",
+          name: "PRETERNATURAL AGILITY",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["charge", "movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Wych Cult"],
+          text: "When this unit ends a Normal, Advance or Charge move, you can use this ability, until the end of the phase:\n  - This unit ignores any modifiers to its Move characteristics.\n  - This unit ignores any modifiers to its Charge and Advance rolls.\nWhen this unit ends a Normal, Advance or Charge move, you can use this ability, until the end of the turn:\n  - This unit can move over models as though they were not there.\n  - This unit is eligible to move even if it is within Engagement Range of enemy units.\n  - This unit cannot end a move within Engagement Range of any enemy unit, during its Normal and Advance moves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "a-challenge-met-spectacle-of-spite-drukhari",
+          name: "A CHALLENGE MET",
+          cp: 2,
+          type: "battle-tactic",
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Wych Cult"],
+          text: "Until the end of the phase:\n  - Each time an enemy unit Falls Back, this unit is eligible to declare a charge.\n  - When a Charge is declared, this unit must target enemy units with a charge if the target unit fell back this phase.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "acrobatic-display-spectacle-of-spite-drukhari",
+          name: "ACROBATIC DISPLAY",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Wych Cult"],
+          text: "When an enemy unit targets this unit, until the end of the phase, this unit has a 5+ invulnerable save.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "tools-of-torment",
+      name: "Tools of Torment",
+      dp: 1,
+      forceDispositions: ["Take and Hold"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "darkest-artifice-drukhari",
+          name: "Darkest Artifice",
+          phases: [],
+          text: "While the target is a friendly unit with the CRONOS or TALOS keyword, when the attack's S is more than the target's T, subtract 1 from the attacking unit's Wound rolls.\nYou cannot select this Detachment together with another COVENS Detachment.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "gnarlskin-experimentor-tools-of-torment-drukhari",
+          name: "Gnarlskin Experimentor",
+          cost: 20,
+          detachmentId: "tools-of-torment",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["haemonculus", ["Drukhari"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When the attack's S is more than the target's T, subtract 1 from the attacking unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "elixir-of-the-corpse-courts-upgrade-tools-of-torment-drukhari",
+          name: "Elixir of the Corpse Courts (Upgrade)",
+          cost: 15,
+          detachmentId: "tools-of-torment",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["cronos", ["Drukhari"]], ["talos", ["Drukhari"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This unit has a 5+ invulnerable save.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "urgent-metamorphosis-tools-of-torment-drukhari",
+          name: "Urgent Metamorphosis",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Haemonculus Covens"],
+          text: "When a friendly HAEMONCULUS COVENS unit is selected to make a Fall Back move, until the end of the phase, that unit is eligible to declare a charge.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "salting-the-wound-tools-of-torment-drukhari",
+          name: "Salting the Wound",
+          cp: 1,
+          type: null,
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When a friendly CRONOS or TALOS unit is selected to fight, while the target is Battle-shocked, until the end of the phase, that unit's weapons gain [DEVASTATING WOUNDS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dividends-of-agony-tools-of-torment-drukhari",
+          name: "Dividends of Agony",
+          cp: 1,
+          type: null,
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Haemonculus Covens"],
+          text: "Each time a friendly HAEMONCULUS COVENS unit destroys an enemy unit, select one enemy unit visible to this model that is within 12\" of this unit. That unit must take a Battle-shock test, applying -1 to that test.",
+          generated: true,
+          quality: "provisional"
+        }
+      ]
+    }
+  ]
+});

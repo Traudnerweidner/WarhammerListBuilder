@@ -1,0 +1,47 @@
+{
+  "hinweis": "Eigene englische Regeltexte für Regeln ohne Text im Datensatz. 'text' ausfüllen und im Ordner tools/ 'npm run build-data' ausführen. Ausgefüllte Einträge haben Vorrang vor generierten Beschreibungen; ein Eintrag mit 'text' kann auch eine ungenaue generierte Beschreibung ersetzen, dazu den Eintrag mit dem Schlüssel (z. B. \"stratagem:<id>\") von Hand hinzufügen. Leere Einträge werden bei jedem Lauf neu erzeugt.",
+  "entries": {
+    "enhancement:acquisitor-at-arms-gate-warden-lance-imperial-knights": {
+      "name": "Acquisitor-at-Arms",
+      "where": [
+        "Detachment Gate Warden Lance"
+      ],
+      "text": ""
+    },
+    "enhancement:magos-questoris-questor-forgepact-imperial-knights": {
+      "name": "Magos Questoris",
+      "where": [
+        "Detachment Questor Forgepact"
+      ],
+      "text": ""
+    },
+    "enhancement:martial-tuition-spearhead-at-arms-imperial-knights": {
+      "name": "Martial Tuition",
+      "where": [
+        "Detachment Spearhead-at-Arms"
+      ],
+      "text": ""
+    },
+    "enhancement:tales-of-heroism-spearhead-at-arms-imperial-knights": {
+      "name": "Tales of Heroism",
+      "where": [
+        "Detachment Spearhead-at-Arms"
+      ],
+      "text": ""
+    },
+    "stratagem:heros-tread-questoris-companions-imperial-knights": {
+      "name": "HERO’S TREAD",
+      "where": [
+        "Detachment Questoris Companions"
+      ],
+      "text": ""
+    },
+    "stratagem:squires-of-the-hunt-spearhead-at-arms-imperial-knights": {
+      "name": "SQUIRES OF THE HUNT",
+      "where": [
+        "Detachment Spearhead-at-Arms"
+      ],
+      "text": ""
+    }
+  }
+}

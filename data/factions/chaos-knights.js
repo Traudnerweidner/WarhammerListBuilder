@@ -1,1 +1,6047 @@
-FACTION_LIBRARY.register({"id":"chaos-knights","name":"Chaos Knights","parentId":null,"keywords":["Chaos","Chaos Knights"],"alliance":"Chaos","armyRules":[{"id":"harbingers-of-dread-chaos-knights","name":"Harbingers of Dread","text":"","sections":[],"phases":[]},{"id":"super-heavy-walker-chaos-knights","name":"Super-heavy Walker","text":"","sections":[],"phases":[]},{"id":"dreadblades-chaos-knights","name":"Dreadblades","text":"","sections":[],"phases":[]}],"keywordLimits":[],"choiceGroups":[{"id":"houndpack-lance-keyword-houndpack-lance","name":"Houndpack Lance Keyword","detachmentId":"houndpack-lance","mandatory":false,"minUnits":3,"maxUnits":3}],"units":[{"id":"chaos-acastus-knight-asterius","name":"Chaos Acastus Knight Asterius","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Titanic","Towering","Chaos","Acastus","Knight Asterius","Frame","Chaos Acastus Knight Asterius"],"factionKeywords":["Chaos Knights"],"owned":["Vehicle","Walker","Titanic","Towering","Chaos","Acastus","Knight Asterius","Frame","Chaos Acastus Knight Asterius","Chaos Knights"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,785,1,1],[1,null,860,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["sunderer-of-fortresses-chaos-knights","deadly-demise","damaged","damaged-objective-control","harbingers-of-dread-chaos-knights","super-heavy-walker-chaos-knights"],"profiles":[{"name":"Chaos Acastus Knight Asterius","stats":{"M":"8\"","T":"13","SV":"2+","W":"30","LD":"6+","OC":"10","INV":"-"},"notes":"Invulnerable save 5+ against ranged attacks"}],"base":"Hull","weapons":[{"id":"asterius-volkite-culverin","name":"Asterius volkite culverin","type":"ranged","profiles":[{"name":"Asterius volkite culverin","range":"24\"","a":"6","skill":"3+","s":"6","ap":"0","d":"2","abilities":["Devastating Wounds"]}]},{"id":"karacnos-mortar-battery","name":"Karacnos mortar battery","type":"ranged","profiles":[{"name":"Karacnos mortar battery","range":"48\"","a":"D6+3","skill":"3+","s":"6","ap":"-1","d":"1","abilities":["Anti-Infantry 2+","Blast","Ignores Cover","Indirect Fire"]}]},{"id":"titanic-feet-chaos-acastus-knight-asterius","name":"Titanic feet","type":"melee","profiles":[{"name":"Titanic feet","range":"Melee","a":"6","skill":"4+","s":"10","ap":"-1","d":"2","abilities":[]}]},{"id":"twin-conversion-beam-cannon","name":"Twin conversion beam cannon","type":"ranged","profiles":[{"name":"Twin conversion beam cannon","range":"48\"","a":"3","skill":"3+","s":"16","ap":"-2","d":"6","abilities":["Conversion","Sustained Hits D3","Twin-linked"]}]}],"abilities":[{"id":"sunderer-of-fortresses-chaos-knights","name":"Sunderer of Fortresses","label":"Sunderer of Fortresses","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 2D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-10 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"harbingers-of-dread-chaos-knights","name":"Harbingers of Dread","label":"Harbingers of Dread","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker-chaos-knights","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Chaos Acastus Knight Asterius","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"asterius-volkite-culverin":"Asterius volkite culverin","karacnos-mortar-battery":"Karacnos mortar battery","titanic-feet-chaos-acastus-knight-asterius":"Titanic feet","twin-conversion-beam-cannon":"Twin conversion beam cannon"},"loadout":{"rows":[{"name":"Chaos Acastus Knight Asterius","label":"Chaos Acastus Knight Asterius","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["asterius-volkite-culverin",2],["karacnos-mortar-battery",1],["titanic-feet-chaos-acastus-knight-asterius",1],["twin-conversion-beam-cannon",2]]]}],"alternate":[],"template":[["asterius-volkite-culverin",2],["karacnos-mortar-battery",1],["titanic-feet-chaos-acastus-knight-asterius",1],["twin-conversion-beam-cannon",2]],"bare":0,"caps":[["karacnos-mortar-battery",1],["titanic-feet-chaos-acastus-knight-asterius",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"chaos-acastus-knight-porphyrion","name":"Chaos Acastus Knight Porphyrion","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Titanic","Towering","Chaos","Acastus","Knight Porphyrion","Frame","Chaos Acastus Knight Porphyrion"],"factionKeywords":["Chaos Knights"],"owned":["Vehicle","Walker","Titanic","Towering","Chaos","Acastus","Knight Porphyrion","Frame","Chaos Acastus Knight Porphyrion","Chaos Knights"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,725,1,1],[1,null,800,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["bastion-of-firepower-chaos-knights","deadly-demise","damaged","damaged-objective-control","harbingers-of-dread-chaos-knights","super-heavy-walker-chaos-knights"],"profiles":[{"name":"Chaos Acastus Knight Porphyrion","stats":{"M":"8\"","T":"13","SV":"2+","W":"30","LD":"6+","OC":"10","INV":"-"},"notes":"Invulnerable save 5+ against ranged attacks"}],"base":"Hull","weapons":[{"id":"acastus-autocannon","name":"Acastus autocannon","type":"ranged","profiles":[{"name":"Acastus autocannon","range":"48\"","a":"2","skill":"3+","s":"9","ap":"-1","d":"3","abilities":[]}]},{"id":"acastus-ironstorm-missile-pod","name":"Acastus ironstorm missile pod","type":"ranged","profiles":[{"name":"Acastus ironstorm missile pod","range":"48\"","a":"D6+6","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Blast","Heavy","Indirect Fire"]}]},{"id":"helios-defence-missiles","name":"Helios defence missiles","type":"ranged","profiles":[{"name":"Helios defence missiles","range":"48\"","a":"3","skill":"3+","s":"10","ap":"-2","d":"D6","abilities":["Anti-Fly 2+","Heavy"]}]},{"id":"lascannon","name":"Lascannon","type":"ranged","profiles":[{"name":"Lascannon","range":"48\"","a":"1","skill":"3+","s":"12","ap":"-3","d":"D6+1","abilities":[]}]},{"id":"titanic-feet-chaos-acastus-knight-porphyrion","name":"Titanic feet","type":"melee","profiles":[{"name":"Titanic feet","range":"Melee","a":"6","skill":"4+","s":"10","ap":"-1","d":"2","abilities":[]}]},{"id":"twin-magna-lascannon","name":"Twin magna lascannon","type":"ranged","profiles":[{"name":"Twin magna lascannon","range":"72\"","a":"D6","skill":"3+","s":"18","ap":"-4","d":"D6+6","abilities":["Blast","Twin-linked"]}]}],"abilities":[{"id":"bastion-of-firepower-chaos-knights","name":"Bastion of Firepower","label":"Bastion of Firepower","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 2D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-10 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"harbingers-of-dread-chaos-knights","name":"Harbingers of Dread","label":"Harbingers of Dread","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker-chaos-knights","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Chaos Acastus Knight Porphyrion","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"acastus-autocannon":"Acastus autocannon","acastus-ironstorm-missile-pod":"Acastus ironstorm missile pod","helios-defence-missiles":"Helios defence missiles","lascannon":"Lascannon","titanic-feet-chaos-acastus-knight-porphyrion":"Titanic feet","twin-magna-lascannon":"Twin magna lascannon"},"loadout":{"rows":[{"name":"Chaos Acastus Knight Porphyrion","label":"Chaos Acastus Knight Porphyrion","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["acastus-autocannon",1],["lascannon",1]],[["acastus-autocannon",2]],[["lascannon",2]]]},{"picks":1,"repeats":false,"choices":[[["acastus-ironstorm-missile-pod",1]],[["helios-defence-missiles",1]]]},{"picks":1,"repeats":false,"choices":[[["titanic-feet-chaos-acastus-knight-porphyrion",1],["twin-magna-lascannon",2]]]}],"alternate":[],"template":[["acastus-autocannon",2],["acastus-ironstorm-missile-pod",1],["titanic-feet-chaos-acastus-knight-porphyrion",1],["twin-magna-lascannon",2]],"bare":0,"caps":[["acastus-ironstorm-missile-pod",1],["helios-defence-missiles",1],["titanic-feet-chaos-acastus-knight-porphyrion",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"chaos-cerastus-knight-acheron","name":"Chaos Cerastus Knight Acheron","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Character","Titanic","Towering","Chaos","Cerastus","Knight Acheron","Chaos Cerastus Knight Acheron"],"factionKeywords":["Chaos Knights"],"owned":["Vehicle","Walker","Character","Titanic","Towering","Chaos","Cerastus","Knight Acheron","Chaos Cerastus Knight Acheron","Chaos Knights"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,370,1,1],[1,null,385,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","searing-flames-chaos-knights","unrestrained-terror-chaos-knights","damaged","damaged-objective-control","harbingers-of-dread-chaos-knights","super-heavy-walker-chaos-knights"],"profiles":[{"name":"Chaos Cerastus Knight Acheron","stats":{"M":"12\"","T":"11","SV":"3+","W":"28","LD":"6+","OC":"10","INV":"-"},"notes":"Invulnerable save 5+ against ranged attacks"}],"base":"170 x 109mm","weapons":[{"id":"acheron-flame-cannon","name":"Acheron flame cannon","type":"ranged","profiles":[{"name":"Acheron flame cannon","range":"18\"","a":"2D6","skill":"N/A","s":"8","ap":"-1","d":"2","abilities":["Ignores Cover","Torrent"]}]},{"id":"reaper-chainfist","name":"Reaper chainfist","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"12","skill":"3+","s":"9","ap":"-3","d":"2","abilities":[]},{"name":"Strike","range":"Melee","a":"4","skill":"3+","s":"14","ap":"-4","d":"6","abilities":[]}]},{"id":"twin-heavy-bolter","name":"Twin heavy bolter","type":"ranged","profiles":[{"name":"Twin heavy bolter","range":"36\"","a":"3","skill":"3+","s":"5","ap":"-1","d":"2","abilities":["Sustained Hits 1","Twin-linked"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6+2","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"searing-flames-chaos-knights","name":"Searing Flames","label":"Searing Flames","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"unrestrained-terror-chaos-knights","name":"Unrestrained Terror (Aura)","label":"Unrestrained Terror (Aura)","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-10 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"harbingers-of-dread-chaos-knights","name":"Harbingers of Dread","label":"Harbingers of Dread","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker-chaos-knights","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Chaos Cerastus Knight Acheron","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"acheron-flame-cannon":"Acheron flame cannon","reaper-chainfist":"Reaper chainfist","twin-heavy-bolter":"Twin heavy bolter"},"loadout":{"rows":[{"name":"Chaos Cerastus Knight Acheron","label":"Chaos Cerastus Knight Acheron","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["acheron-flame-cannon",1],["reaper-chainfist",1],["twin-heavy-bolter",1]]]}],"alternate":[],"template":[["acheron-flame-cannon",1],["reaper-chainfist",1],["twin-heavy-bolter",1]],"bare":0,"caps":[["acheron-flame-cannon",1],["reaper-chainfist",1],["twin-heavy-bolter",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"chaos-cerastus-knight-atrapos","name":"Chaos Cerastus Knight Atrapos","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Character","Titanic","Towering","Chaos","Cerastus","Knight Atrapos","Chaos Cerastus Knight Atrapos"],"factionKeywords":["Chaos Knights"],"owned":["Vehicle","Walker","Character","Titanic","Towering","Chaos","Cerastus","Knight Atrapos","Chaos Cerastus Knight Atrapos","Chaos Knights"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,385,1,1],[1,null,415,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["consumed-with-hunger-chaos-knights","macro-extinction-protocols-chaos-knights","deadly-demise","damaged","damaged-objective-control","harbingers-of-dread-chaos-knights","super-heavy-walker-chaos-knights"],"profiles":[{"name":"Chaos Cerastus Knight Atrapos","stats":{"M":"12\"","T":"11","SV":"3+","W":"28","LD":"6+","OC":"10","INV":"5+"},"notes":""}],"base":"170 x 109mm","weapons":[{"id":"atrapos-lascutter","name":"Atrapos lascutter","type":"ranged","profiles":[{"name":"Low intensity","range":"36\"","a":"2D6","skill":"3+","s":"7","ap":"-1","d":"2","abilities":["Sustained Hits 1"]},{"name":"High intensity","range":"24\"","a":"D6","skill":"3+","s":"14","ap":"-3","d":"4","abilities":["Sustained Hits 1"]},{"name":"Low intensity","range":"Melee","a":"12","skill":"3+","s":"7","ap":"-1","d":"2","abilities":["Sustained Hits 1"]},{"name":"High intensity","range":"Melee","a":"6","skill":"3+","s":"14","ap":"-3","d":"4","abilities":["Sustained Hits 1"]}]},{"id":"graviton-singularity-cannon","name":"Graviton singularity cannon","type":"ranged","profiles":[{"name":"Contained","range":"24\"","a":"D3","skill":"3+","s":"16","ap":"-4","d":"D6+1","abilities":["Blast"]},{"name":"Singularity","range":"24\"","a":"D3","skill":"3+","s":"16","ap":"-4","d":"D6+1","abilities":["Blast","Devastating Wounds","Hazardous"]}]}],"abilities":[{"id":"consumed-with-hunger-chaos-knights","name":"Consumed with Hunger (Aura)","label":"Consumed with Hunger (Aura)","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"macro-extinction-protocols-chaos-knights","name":"Macro-extinction Protocols","label":"Macro-extinction Protocols","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6+2","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-10 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"harbingers-of-dread-chaos-knights","name":"Harbingers of Dread","label":"Harbingers of Dread","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker-chaos-knights","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Chaos Cerastus Knight Atrapos","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"atrapos-lascutter":"Atrapos lascutter","graviton-singularity-cannon":"Graviton singularity cannon"},"loadout":{"rows":[{"name":"Chaos Cerastus Knight Atrapos","label":"Chaos Cerastus Knight Atrapos","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["atrapos-lascutter",1],["graviton-singularity-cannon",1]]]}],"alternate":[],"template":[["atrapos-lascutter",1],["graviton-singularity-cannon",1]],"bare":0,"caps":[["atrapos-lascutter",1],["graviton-singularity-cannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"chaos-cerastus-knight-castigator","name":"Chaos Cerastus Knight Castigator","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Character","Titanic","Towering","Chaos","Cerastus","Knight Castigator","Chaos Cerastus Knight Castigator"],"factionKeywords":["Chaos Knights"],"owned":["Vehicle","Walker","Character","Titanic","Towering","Chaos","Cerastus","Knight Castigator","Chaos Cerastus Knight Castigator","Chaos Knights"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,370,1,1],[1,null,385,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["offerings-for-the-dark-gods-chaos-knights","storm-of-bolts-chaos-knights","deadly-demise","damaged","damaged-objective-control","harbingers-of-dread-chaos-knights","super-heavy-walker-chaos-knights"],"profiles":[{"name":"Chaos Cerastus Knight Castigator","stats":{"M":"12\"","T":"11","SV":"3+","W":"28","LD":"6+","OC":"10","INV":"-"},"notes":"Invulnerable save 5+ against ranged attacks"}],"base":"170 x 109mm","weapons":[{"id":"castigator-bolt-cannon","name":"Castigator bolt cannon","type":"ranged","profiles":[{"name":"Castigator bolt cannon","range":"36\"","a":"18","skill":"3+","s":"6","ap":"-2","d":"2","abilities":["Twin-linked"]}]},{"id":"tempest-warblade","name":"Tempest warblade","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"12","skill":"3+","s":"9","ap":"-3","d":"2","abilities":[]},{"name":"Strike","range":"Melee","a":"4","skill":"3+","s":"14","ap":"-4","d":"6","abilities":[]}]}],"abilities":[{"id":"offerings-for-the-dark-gods-chaos-knights","name":"Offerings for the Dark Gods (Aura)","label":"Offerings for the Dark Gods (Aura)","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"storm-of-bolts-chaos-knights","name":"Storm of Bolts","label":"Storm of Bolts","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6+2","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-10 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"harbingers-of-dread-chaos-knights","name":"Harbingers of Dread","label":"Harbingers of Dread","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker-chaos-knights","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Chaos Cerastus Knight Castigator","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"castigator-bolt-cannon":"Castigator bolt cannon","tempest-warblade":"Tempest warblade"},"loadout":{"rows":[{"name":"Chaos Cerastus Knight Castigator","label":"Chaos Cerastus Knight Castigator","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["castigator-bolt-cannon",1],["tempest-warblade",1]]]}],"alternate":[],"template":[["castigator-bolt-cannon",1],["tempest-warblade",1]],"bare":0,"caps":[["castigator-bolt-cannon",1],["tempest-warblade",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"chaos-cerastus-knight-lancer","name":"Chaos Cerastus Knight Lancer","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Character","Titanic","Towering","Chaos","Cerastus","Knight Lancer","Chaos Cerastus Knight Lancer"],"factionKeywords":["Chaos Knights"],"owned":["Vehicle","Walker","Character","Titanic","Towering","Chaos","Cerastus","Knight Lancer","Chaos Cerastus Knight Lancer","Chaos Knights"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,385,1,1],[1,null,415,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["dark-fervour-chaos-knights","shock-charge-chaos-knights","deadly-demise","damaged","damaged-objective-control","harbingers-of-dread-chaos-knights","super-heavy-walker-chaos-knights"],"profiles":[{"name":"Chaos Cerastus Knight Lancer","stats":{"M":"14\"","T":"11","SV":"3+","W":"28","LD":"6+","OC":"10","INV":"4+"},"notes":""}],"base":"170 x 109mm","weapons":[{"id":"cerastus-shock-lance","name":"Cerastus shock lance","type":"ranged","profiles":[{"name":"Cerastus shock lance","range":"12\"","a":"6","skill":"3+","s":"6","ap":"0","d":"2","abilities":["Assault","Sustained Hits 2"]},{"name":"Sweep","range":"Melee","a":"10","skill":"2+","s":"10","ap":"-2","d":"3","abilities":[]},{"name":"Strike","range":"Melee","a":"5","skill":"2+","s":"20","ap":"-3","d":"8","abilities":["Lance"]}]}],"abilities":[{"id":"dark-fervour-chaos-knights","name":"Dark Fervour (Aura)","label":"Dark Fervour (Aura)","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"shock-charge-chaos-knights","name":"Shock Charge","label":"Shock Charge","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6+2","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-10 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"harbingers-of-dread-chaos-knights","name":"Harbingers of Dread","label":"Harbingers of Dread","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker-chaos-knights","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Chaos Cerastus Knight Lancer","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"cerastus-shock-lance":"Cerastus shock lance"},"loadout":{"rows":[{"name":"Chaos Cerastus Knight Lancer","label":"Chaos Cerastus Knight Lancer","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["cerastus-shock-lance",1]]]}],"alternate":[],"template":[["cerastus-shock-lance",1]],"bare":0,"caps":[["cerastus-shock-lance",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"chaos-questoris-knight-magaera","name":"Chaos Questoris Knight Magaera","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Character","Titanic","Towering","Chaos","Abhorrent","Knight Magaera","Chaos Questoris Knight Magaera"],"factionKeywords":["Chaos Knights"],"owned":["Vehicle","Walker","Character","Titanic","Towering","Chaos","Abhorrent","Knight Magaera","Chaos Questoris Knight Magaera","Chaos Knights"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,375,1,1],[1,null,390,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["huntmaster-chaos-knights","repair-auto-simulacra-chaos-knights","deadly-demise","damaged","damaged-objective-control","harbingers-of-dread-chaos-knights","super-heavy-walker-chaos-knights"],"profiles":[{"name":"Chaos Questoris Knight Magaera","stats":{"M":"10\"","T":"11","SV":"3+","W":"26","LD":"6+","OC":"10","INV":"5+"},"notes":""}],"base":"170 x 109mm","weapons":[{"id":"hekaton-siege-claw","name":"Hekaton siege claw","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"8","skill":"3+","s":"10","ap":"-2","d":"3","abilities":[]},{"name":"Strike","range":"Melee","a":"4","skill":"3+","s":"20","ap":"-3","d":"8","abilities":[]}]},{"id":"lightning-cannon","name":"Lightning cannon","type":"ranged","profiles":[{"name":"Lightning cannon","range":"48\"","a":"12","skill":"3+","s":"9","ap":"0","d":"2","abilities":["Sustained Hits 2"]}]},{"id":"phased-plasma-fusil","name":"Phased plasma-fusil","type":"ranged","profiles":[{"name":"Phased plasma-fusil","range":"24\"","a":"2","skill":"3+","s":"8","ap":"-3","d":"2","abilities":["Rapid Fire 2"]}]},{"id":"reaper-chainsword","name":"Reaper chainsword","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"12","skill":"3+","s":"9","ap":"-3","d":"2","abilities":[]},{"name":"Strike","range":"Melee","a":"4","skill":"3+","s":"14","ap":"-4","d":"6","abilities":[]}]},{"id":"twin-rad-cleanser","name":"Twin rad cleanser","type":"ranged","profiles":[{"name":"Twin rad cleanser","range":"12\"","a":"D6","skill":"N/A","s":"2","ap":"0","d":"1","abilities":["Anti-Infantry 2+","Ignores Cover","Torrent","Twin-linked"]}]}],"abilities":[{"id":"huntmaster-chaos-knights","name":"Huntmaster (Aura)","label":"Huntmaster (Aura)","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"repair-auto-simulacra-chaos-knights","name":"Repair Auto-simulacra","label":"Repair Auto-simulacra","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-9 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"harbingers-of-dread-chaos-knights","name":"Harbingers of Dread","label":"Harbingers of Dread","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker-chaos-knights","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Chaos Questoris Knight Magaera","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"hekaton-siege-claw":"Hekaton siege claw","lightning-cannon":"Lightning cannon","phased-plasma-fusil":"Phased plasma-fusil","reaper-chainsword":"Reaper chainsword","twin-rad-cleanser":"Twin rad cleanser"},"loadout":{"rows":[{"name":"Chaos Questoris Knight Magaera","label":"Chaos Questoris Knight Magaera","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["hekaton-siege-claw",1],["twin-rad-cleanser",1]],[["reaper-chainsword",1]]]},{"picks":1,"repeats":false,"choices":[[["lightning-cannon",1],["phased-plasma-fusil",1]]]}],"alternate":[],"template":[["lightning-cannon",1],["phased-plasma-fusil",1],["reaper-chainsword",1]],"bare":0,"caps":[["hekaton-siege-claw",1],["lightning-cannon",1],["phased-plasma-fusil",1],["reaper-chainsword",1],["twin-rad-cleanser",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"chaos-questoris-knight-styrix","name":"Chaos Questoris Knight Styrix","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Character","Titanic","Towering","Chaos","Abhorrent","Knight Styrix","Chaos Questoris Knight Styrix"],"factionKeywords":["Chaos Knights"],"owned":["Vehicle","Walker","Character","Titanic","Towering","Chaos","Abhorrent","Knight Styrix","Chaos Questoris Knight Styrix","Chaos Knights"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,365,1,1],[1,null,380,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["grav-pinned-chaos-knights","preysight-chaos-knights","deadly-demise","damaged","damaged-objective-control","harbingers-of-dread-chaos-knights","super-heavy-walker-chaos-knights"],"profiles":[{"name":"Chaos Questoris Knight Styrix","stats":{"M":"10\"","T":"11","SV":"3+","W":"26","LD":"6+","OC":"10","INV":"5+"},"notes":""}],"base":"170 x 109mm","weapons":[{"id":"graviton-crusher","name":"Graviton crusher","type":"ranged","profiles":[{"name":"Graviton crusher","range":"18\"","a":"3","skill":"3+","s":"6","ap":"-1","d":"2","abilities":["Anti-Vehicle 2+","Blast"]}]},{"id":"hekaton-siege-claw","name":"Hekaton siege claw","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"8","skill":"3+","s":"10","ap":"-2","d":"3","abilities":[]},{"name":"Strike","range":"Melee","a":"4","skill":"3+","s":"20","ap":"-3","d":"8","abilities":[]}]},{"id":"reaper-chainsword","name":"Reaper chainsword","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"12","skill":"3+","s":"9","ap":"-3","d":"2","abilities":[]},{"name":"Strike","range":"Melee","a":"4","skill":"3+","s":"14","ap":"-4","d":"6","abilities":[]}]},{"id":"twin-rad-cleanser","name":"Twin rad cleanser","type":"ranged","profiles":[{"name":"Twin rad cleanser","range":"12\"","a":"D6","skill":"N/A","s":"2","ap":"0","d":"1","abilities":["Anti-Infantry 2+","Ignores Cover","Torrent","Twin-linked"]}]},{"id":"volkite-chierovile","name":"Volkite chierovile","type":"ranged","profiles":[{"name":"Volkite chierovile","range":"30\"","a":"12","skill":"3+","s":"12","ap":"0","d":"3","abilities":["Devastating Wounds"]}]}],"abilities":[{"id":"grav-pinned-chaos-knights","name":"Grav-pinned","label":"Grav-pinned","kind":"unit","wargear":null,"phases":["movement","shooting"],"text":""},{"id":"preysight-chaos-knights","name":"Preysight (Aura)","label":"Preysight (Aura)","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-9 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"harbingers-of-dread-chaos-knights","name":"Harbingers of Dread","label":"Harbingers of Dread","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker-chaos-knights","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Chaos Questoris Knight Styrix","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"graviton-crusher":"Graviton crusher","hekaton-siege-claw":"Hekaton siege claw","reaper-chainsword":"Reaper chainsword","twin-rad-cleanser":"Twin rad cleanser","volkite-chierovile":"Volkite chierovile"},"loadout":{"rows":[{"name":"Chaos Questoris Knight Styrix","label":"Chaos Questoris Knight Styrix","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["graviton-crusher",1],["volkite-chierovile",1]]]},{"picks":1,"repeats":false,"choices":[[["hekaton-siege-claw",1],["twin-rad-cleanser",1]],[["reaper-chainsword",1]]]}],"alternate":[],"template":[["graviton-crusher",1],["reaper-chainsword",1],["volkite-chierovile",1]],"bare":0,"caps":[["graviton-crusher",1],["hekaton-siege-claw",1],["reaper-chainsword",1],["twin-rad-cleanser",1],["volkite-chierovile",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"knight-abominant","name":"Knight Abominant","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Titanic","Towering","Abhorrent","Psyker","Character","Chaos","Knight Abominant"],"factionKeywords":["Chaos Knights"],"owned":["Vehicle","Walker","Titanic","Towering","Abhorrent","Psyker","Character","Chaos","Knight Abominant","Chaos Knights"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,350,1,2],[1,null,370,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["vortex-terrors-chaos-knights","warp-storms-chaos-knights","deadly-demise","damaged","damaged-objective-control","harbingers-of-dread-chaos-knights","super-heavy-walker-chaos-knights"],"profiles":[{"name":"Knight Abominant","stats":{"M":"10\"","T":"11","SV":"3+","W":"26","LD":"6+","OC":"10","INV":"-"},"notes":"Invulnerable save 5+ against ranged attacks"}],"base":"170 x 109mm","weapons":[{"id":"balemace","name":"Balemace","type":"melee","profiles":[{"name":"Balemace","range":"Melee","a":"3","skill":"3+","s":"8","ap":"-1","d":"2","abilities":["Extra Attacks"]}]},{"id":"diabolus-heavy-stubber","name":"Diabolus heavy stubber","type":"ranged","profiles":[{"name":"Diabolus heavy stubber","range":"36\"","a":"3","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Rapid Fire 3"]}]},{"id":"electroscourge","name":"Electroscourge","type":"melee","profiles":[{"name":"Electroscourge","range":"Melee","a":"9","skill":"3+","s":"10","ap":"-2","d":"3","abilities":["Sustained Hits 1"]}]},{"id":"volkite-combustor","name":"Volkite combustor","type":"ranged","profiles":[{"name":"Volkite combustor","range":"30\"","a":"12","skill":"3+","s":"12","ap":"0","d":"3","abilities":["Ignores Cover","Devastating Wounds"]}]}],"abilities":[{"id":"vortex-terrors-chaos-knights","name":"Vortex Terrors (Psychic)","label":"Vortex Terrors (Psychic)","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"warp-storms-chaos-knights","name":"Warp Storms (Psychic)","label":"Warp Storms (Psychic)","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-9 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"harbingers-of-dread-chaos-knights","name":"Harbingers of Dread","label":"Harbingers of Dread","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker-chaos-knights","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Knight Abominant","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"balemace":"Balemace","diabolus-heavy-stubber":"Diabolus heavy stubber","electroscourge":"Electroscourge","volkite-combustor":"Volkite combustor"},"loadout":{"rows":[{"name":"Knight Abominant","label":"Knight Abominant","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["balemace",1],["diabolus-heavy-stubber",1],["electroscourge",1],["volkite-combustor",1]]]}],"alternate":[],"template":[["balemace",1],["diabolus-heavy-stubber",1],["electroscourge",1],["volkite-combustor",1]],"bare":0,"caps":[["balemace",1],["diabolus-heavy-stubber",1],["electroscourge",1],["volkite-combustor",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"knight-desecrator","name":"Knight Desecrator","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Titanic","Towering","Abhorrent","Character","Chaos","Knight Desecrator"],"factionKeywords":["Chaos Knights"],"owned":["Vehicle","Walker","Titanic","Towering","Abhorrent","Character","Chaos","Knight Desecrator","Chaos Knights"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,350,1,2],[1,null,370,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["obsessive-ruthlessness-chaos-knights","taskmaster-chaos-knights","deadly-demise","damaged","damaged-objective-control","harbingers-of-dread-chaos-knights","super-heavy-walker-chaos-knights"],"profiles":[{"name":"Knight Desecrator","stats":{"M":"10\"","T":"11","SV":"3+","W":"26","LD":"6+","OC":"10","INV":"-"},"notes":"Invulnerable save 5+ against ranged attacks"}],"base":"170 x 109mm","weapons":[{"id":"desecrator-laser-destructor","name":"Desecrator laser destructor","type":"ranged","profiles":[{"name":"Desecrator laser destructor","range":"72\"","a":"3","skill":"2+","s":"18","ap":"-4","d":"D6+3","abilities":["Devastating Wounds (vs Monster / Vehicle)"]}]},{"id":"diabolus-heavy-stubber-knight-desecrator","name":"Diabolus heavy stubber","type":"ranged","profiles":[{"name":"Diabolus heavy stubber","range":"36\"","a":"3","skill":"2+","s":"5","ap":"0","d":"1","abilities":["Rapid Fire 3"]}]},{"id":"reaper-chainsword","name":"Reaper chainsword","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"12","skill":"3+","s":"9","ap":"-3","d":"2","abilities":[]},{"name":"Strike","range":"Melee","a":"4","skill":"3+","s":"14","ap":"-4","d":"6","abilities":[]}]},{"id":"warpstrike-claw","name":"Warpstrike claw","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"8","skill":"3+","s":"10","ap":"-2","d":"3","abilities":[]},{"name":"Strike","range":"Melee","a":"4","skill":"3+","s":"20","ap":"-3","d":"8","abilities":[]}]}],"abilities":[{"id":"obsessive-ruthlessness-chaos-knights","name":"Obsessive Ruthlessness","label":"Obsessive Ruthlessness","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"taskmaster-chaos-knights","name":"Taskmaster (Aura)","label":"Taskmaster (Aura)","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-9 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"harbingers-of-dread-chaos-knights","name":"Harbingers of Dread","label":"Harbingers of Dread","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker-chaos-knights","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Knight Desecrator","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"desecrator-laser-destructor":"Desecrator laser destructor","diabolus-heavy-stubber-knight-desecrator":"Diabolus heavy stubber","reaper-chainsword":"Reaper chainsword","warpstrike-claw":"Warpstrike claw"},"loadout":{"rows":[{"name":"Knight Desecrator","label":"Knight Desecrator","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["desecrator-laser-destructor",1],["diabolus-heavy-stubber-knight-desecrator",1]]]},{"picks":1,"repeats":false,"choices":[[["reaper-chainsword",1]],[["warpstrike-claw",1]]]}],"alternate":[],"template":[["desecrator-laser-destructor",1],["diabolus-heavy-stubber-knight-desecrator",1],["reaper-chainsword",1]],"bare":0,"caps":[["desecrator-laser-destructor",1],["diabolus-heavy-stubber-knight-desecrator",1],["reaper-chainsword",1],["warpstrike-claw",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"knight-despoiler","name":"Knight Despoiler","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Titanic","Towering","Abhorrent","Character","Chaos","Knight Despoiler"],"factionKeywords":["Chaos Knights"],"owned":["Vehicle","Walker","Titanic","Towering","Abhorrent","Character","Chaos","Knight Despoiler","Chaos Knights"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,360,1,1],[1,null,390,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[["despoiler-battle-cannon",10],["despoiler-gatling-cannon",25]],"abilityIds":["deadly-demise","dread-dominion-chaos-knights","seething-hatred-chaos-knights","damaged","damaged-objective-control","harbingers-of-dread-chaos-knights","super-heavy-walker-chaos-knights"],"profiles":[{"name":"Knight Despoiler","stats":{"M":"10\"","T":"11","SV":"3+","W":"26","LD":"6+","OC":"10","INV":"-"},"notes":"Invulnerable save 5+ against ranged attacks"}],"base":"170 x 109mm","weapons":[{"id":"daemonbreath-meltagun","name":"Daemonbreath meltagun","type":"ranged","profiles":[{"name":"Daemonbreath meltagun","range":"12\"","a":"1","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2"]}]},{"id":"daemonbreath-thermal-cannon","name":"Daemonbreath thermal cannon","type":"ranged","profiles":[{"name":"Daemonbreath thermal cannon","range":"24\"","a":"2D3","skill":"3+","s":"12","ap":"-4","d":"D6","abilities":["Blast","Melta 6"]}]},{"id":"despoiler-battle-cannon","name":"Despoiler battle cannon","type":"ranged","profiles":[{"name":"Despoiler battle cannon","range":"72\"","a":"D6+3","skill":"3+","s":"10","ap":"-1","d":"3","abilities":["Blast","Rapid Fire D6+3"]}]},{"id":"despoiler-gatling-cannon","name":"Despoiler gatling cannon","type":"ranged","profiles":[{"name":"Despoiler gatling cannon","range":"36\"","a":"18","skill":"3+","s":"6","ap":"-2","d":"2","abilities":[]}]},{"id":"diabolus-heavy-stubber","name":"Diabolus heavy stubber","type":"ranged","profiles":[{"name":"Diabolus heavy stubber","range":"36\"","a":"3","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Rapid Fire 3"]}]},{"id":"havoc-missile-pod","name":"Havoc missile pod","type":"ranged","profiles":[{"name":"Havoc missile pod","range":"48\"","a":"D6+1","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Blast","Indirect Fire"]}]},{"id":"heavy-darkflamer","name":"Heavy darkflamer","type":"ranged","profiles":[{"name":"Heavy darkflamer","range":"12\"","a":"D6","skill":"N/A","s":"5","ap":"-1","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"hellstorm-autocannons","name":"Hellstorm autocannons","type":"ranged","profiles":[{"name":"Hellstorm autocannons","range":"48\"","a":"3","skill":"3+","s":"7","ap":"-1","d":"2","abilities":["Anti-Fly 2+","Twin-linked"]}]},{"id":"reaper-chainsword","name":"Reaper chainsword","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"12","skill":"3+","s":"9","ap":"-3","d":"2","abilities":[]},{"name":"Strike","range":"Melee","a":"4","skill":"3+","s":"14","ap":"-4","d":"6","abilities":[]}]},{"id":"ruinspear-rocket-pod","name":"Ruinspear rocket pod","type":"ranged","profiles":[{"name":"Ruinspear rocket pod","range":"48\"","a":"3","skill":"3+","s":"8","ap":"-2","d":"D6","abilities":[]}]},{"id":"titanic-feet","name":"Titanic feet","type":"melee","profiles":[{"name":"Titanic feet","range":"Melee","a":"4","skill":"4+","s":"8","ap":"-1","d":"2","abilities":[]}]},{"id":"warpstrike-claw","name":"Warpstrike claw","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"8","skill":"3+","s":"10","ap":"-2","d":"3","abilities":[]},{"name":"Strike","range":"Melee","a":"4","skill":"3+","s":"20","ap":"-3","d":"8","abilities":[]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"dread-dominion-chaos-knights","name":"Dread Dominion (Aura)","label":"Dread Dominion (Aura)","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"seething-hatred-chaos-knights","name":"Seething Hatred","label":"Seething Hatred","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-9 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"harbingers-of-dread-chaos-knights","name":"Harbingers of Dread","label":"Harbingers of Dread","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker-chaos-knights","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Knight Despoiler","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"daemonbreath-meltagun":"Daemonbreath meltagun","daemonbreath-thermal-cannon":"Daemonbreath thermal cannon","despoiler-battle-cannon":"Despoiler battle cannon","despoiler-gatling-cannon":"Despoiler gatling cannon","diabolus-heavy-stubber":"Diabolus heavy stubber","havoc-missile-pod":"Havoc missile pod","heavy-darkflamer":"Heavy darkflamer","hellstorm-autocannons":"Hellstorm autocannons","reaper-chainsword":"Reaper chainsword","ruinspear-rocket-pod":"Ruinspear rocket pod","titanic-feet":"Titanic feet","warpstrike-claw":"Warpstrike claw"},"loadout":{"rows":[{"name":"Knight Despoiler","label":"Knight Despoiler","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["havoc-missile-pod",1]],[["hellstorm-autocannons",1]],[["ruinspear-rocket-pod",1]]]},{"picks":1,"repeats":false,"choices":[[["daemonbreath-meltagun",1]],[["diabolus-heavy-stubber",1]]]},{"picks":1,"repeats":false,"choices":[[["daemonbreath-thermal-cannon",1]],[["despoiler-battle-cannon",1],["diabolus-heavy-stubber",1]],[["despoiler-gatling-cannon",1],["heavy-darkflamer",1]],[["reaper-chainsword",1]]]},{"picks":1,"repeats":false,"choices":[[["daemonbreath-thermal-cannon",1]],[["despoiler-battle-cannon",1],["diabolus-heavy-stubber",1]],[["despoiler-gatling-cannon",1],["heavy-darkflamer",1]],[["warpstrike-claw",1]]]},{"picks":1,"repeats":false,"choices":[[["titanic-feet",1]]]}],"alternate":[],"template":[["daemonbreath-meltagun",1],["reaper-chainsword",1],["titanic-feet",1],["warpstrike-claw",1]],"bare":0,"caps":[["daemonbreath-meltagun",1],["daemonbreath-thermal-cannon",2],["despoiler-battle-cannon",2],["despoiler-gatling-cannon",2],["diabolus-heavy-stubber",3],["havoc-missile-pod",1],["heavy-darkflamer",2],["hellstorm-autocannons",1],["reaper-chainsword",1],["ruinspear-rocket-pod",1],["titanic-feet",1],["warpstrike-claw",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[3],[3],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"knight-rampager","name":"Knight Rampager","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Titanic","Towering","Abhorrent","Character","Chaos","Knight Rampager"],"factionKeywords":["Chaos Knights"],"owned":["Vehicle","Walker","Titanic","Towering","Abhorrent","Character","Chaos","Knight Rampager","Chaos Knights"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,350,1,2],[1,null,370,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["bloodlust-chaos-knights","frenzied-rampage-chaos-knights","deadly-demise","damaged","damaged-objective-control","harbingers-of-dread-chaos-knights","super-heavy-walker-chaos-knights"],"profiles":[{"name":"Knight Rampager","stats":{"M":"12\"","T":"11","SV":"3+","W":"26","LD":"6+","OC":"10","INV":"-"},"notes":"Invulnerable save 5+ against ranged attacks"}],"base":"170 x 109mm","weapons":[{"id":"diabolus-heavy-stubber","name":"Diabolus heavy stubber","type":"ranged","profiles":[{"name":"Diabolus heavy stubber","range":"36\"","a":"3","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Rapid Fire 3"]}]},{"id":"reaper-chainsword-knight-rampager","name":"Reaper chainsword","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"18","skill":"2+","s":"9","ap":"-3","d":"2","abilities":["Sustained Hits 1"]},{"name":"Strike","range":"Melee","a":"6","skill":"2+","s":"14","ap":"-4","d":"6","abilities":["Sustained Hits 1"]}]},{"id":"warpstrike-claw-knight-rampager","name":"Warpstrike claw","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"12","skill":"2+","s":"10","ap":"-2","d":"3","abilities":["Sustained Hits 1"]},{"name":"Strike","range":"Melee","a":"6","skill":"2+","s":"20","ap":"-3","d":"8","abilities":["Sustained Hits 1"]}]}],"abilities":[{"id":"bloodlust-chaos-knights","name":"Bloodlust","label":"Bloodlust","kind":"unit","wargear":null,"phases":["shooting","charge","fight"],"text":""},{"id":"frenzied-rampage-chaos-knights","name":"Frenzied Rampage (Aura)","label":"Frenzied Rampage (Aura)","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-9 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"harbingers-of-dread-chaos-knights","name":"Harbingers of Dread","label":"Harbingers of Dread","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker-chaos-knights","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Knight Rampager","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"diabolus-heavy-stubber":"Diabolus heavy stubber","reaper-chainsword-knight-rampager":"Reaper chainsword","warpstrike-claw-knight-rampager":"Warpstrike claw"},"loadout":{"rows":[{"name":"Knight Rampager","label":"Knight Rampager","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["diabolus-heavy-stubber",1],["reaper-chainsword-knight-rampager",1],["warpstrike-claw-knight-rampager",1]]]}],"alternate":[],"template":[["diabolus-heavy-stubber",1],["reaper-chainsword-knight-rampager",1],["warpstrike-claw-knight-rampager",1]],"bare":0,"caps":[["diabolus-heavy-stubber",1],["reaper-chainsword-knight-rampager",1],["warpstrike-claw-knight-rampager",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"knight-ruinator","name":"Knight Ruinator","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Titanic","Towering","Abhorrent","Character","Chaos","Knight Ruinator"],"factionKeywords":["Chaos Knights"],"owned":["Vehicle","Walker","Titanic","Towering","Abhorrent","Character","Chaos","Knight Ruinator","Chaos Knights"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,325,1,2],[1,null,345,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["close-range-killers-chaos-knights","methodical-destruction-chaos-knights","deadly-demise","damaged","damaged-objective-control","harbingers-of-dread-chaos-knights","super-heavy-walker-chaos-knights"],"profiles":[{"name":"Knight Ruinator","stats":{"M":"10\"","T":"11","SV":"3+","W":"26","LD":"6+","OC":"10","INV":"-"},"notes":"Invulnerable save 5+ against ranged attacks"}],"base":"170 x 109mm","weapons":[{"id":"darkflame-lance","name":"Darkflame lance","type":"ranged","profiles":[{"name":"Darkflame lance","range":"18\"","a":"D6+6","skill":"N/A","s":"8","ap":"-1","d":"2","abilities":["Torrent","Ignores Cover"]}]},{"id":"fellbore","name":"Fellbore","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"10","skill":"3+","s":"9","ap":"-2","d":"2","abilities":[]},{"name":"Strike","range":"Melee","a":"4","skill":"3+","s":"14","ap":"-3","d":"6","abilities":["Anti-Monster 2+","Anti-Vehicle 2+"]}]},{"id":"terrorpulse-missiles","name":"Terrorpulse missiles","type":"ranged","profiles":[{"name":"Terrorpulse missiles","range":"36\"","a":"D6+6","skill":"3+","s":"8","ap":"-2","d":"2","abilities":["Blast"]}]}],"abilities":[{"id":"close-range-killers-chaos-knights","name":"Close-range Killers (Aura)","label":"Close-range Killers (Aura)","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"methodical-destruction-chaos-knights","name":"Methodical Destruction","label":"Methodical Destruction","kind":"unit","wargear":null,"phases":["command","shooting","fight"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-9 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"harbingers-of-dread-chaos-knights","name":"Harbingers of Dread","label":"Harbingers of Dread","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker-chaos-knights","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Knight Ruinator","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"darkflame-lance":"Darkflame lance","fellbore":"Fellbore","terrorpulse-missiles":"Terrorpulse missiles"},"loadout":{"rows":[{"name":"Knight Ruinator","label":"Knight Ruinator","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["darkflame-lance",1],["fellbore",1],["terrorpulse-missiles",1]]]}],"alternate":[],"template":[["darkflame-lance",1],["fellbore",1],["terrorpulse-missiles",1]],"bare":0,"caps":[["darkflame-lance",1],["fellbore",1],["terrorpulse-missiles",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"knight-tyrant","name":"Knight Tyrant","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Titanic","Towering","Character","Chaos","Knight Tyrant"],"factionKeywords":["Chaos Knights"],"owned":["Vehicle","Walker","Titanic","Towering","Character","Chaos","Knight Tyrant","Chaos Knights"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,390,1,1],[1,null,410,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["bastion-of-corruption-chaos-knights","infernal-aegis-chaos-knights","deadly-demise","damaged","damaged-objective-control","harbingers-of-dread-chaos-knights","super-heavy-walker-chaos-knights"],"profiles":[{"name":"Knight Tyrant","stats":{"M":"8\"","T":"12","SV":"3+","W":"28","LD":"6+","OC":"10","INV":"-"},"notes":"Invulnerable save 5+ against ranged attacks"}],"base":"170 x 109mm","weapons":[{"id":"brimstone-volcano-lance","name":"Brimstone volcano lance","type":"ranged","profiles":[{"name":"Brimstone volcano lance","range":"60\"","a":"D3","skill":"3+","s":"20","ap":"-5","d":"D6+8","abilities":["Blast"]}]},{"id":"darkflame-cannon","name":"Darkflame cannon","type":"ranged","profiles":[{"name":"Darkflame cannon","range":"18\"","a":"3D6","skill":"N/A","s":"8","ap":"-1","d":"2","abilities":["Ignores Cover","Torrent"]}]},{"id":"ectoplasma-decimator","name":"Ectoplasma decimator","type":"ranged","profiles":[{"name":"Standard","range":"36\"","a":"D6+3","skill":"3+","s":"8","ap":"-3","d":"2","abilities":["Blast"]},{"name":"Supercharge","range":"36\"","a":"D6+3","skill":"3+","s":"9","ap":"-4","d":"3","abilities":["Blast","Hazardous"]}]},{"id":"gheiststrike-missile-launcher","name":"Gheiststrike missile launcher","type":"ranged","profiles":[{"name":"Gheiststrike missile launcher","range":"72\"","a":"1","skill":"3+","s":"12","ap":"-6","d":"D6+1","abilities":["Anti-Titanic 4+","Devastating Wounds"]}]},{"id":"titanic-feet","name":"Titanic feet","type":"melee","profiles":[{"name":"Titanic feet","range":"Melee","a":"4","skill":"4+","s":"8","ap":"-1","d":"2","abilities":[]}]},{"id":"twin-daemonbreath-meltagun","name":"Twin daemonbreath meltagun","type":"ranged","profiles":[{"name":"Twin daemonbreath meltagun","range":"12\"","a":"1","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2","Twin-linked"]}]},{"id":"twin-desecrator-cannon","name":"Twin Desecrator cannon","type":"ranged","profiles":[{"name":"Twin Desecrator cannon","range":"36\"","a":"D6","skill":"3+","s":"6","ap":"0","d":"1","abilities":["Blast","Twin-linked"]}]},{"id":"warpshock-harpoon","name":"Warpshock harpoon","type":"ranged","profiles":[{"name":"Warpshock harpoon","range":"12\"","a":"D3","skill":"3+","s":"24","ap":"-6","d":"12","abilities":["Blast","Devastating Wounds"]}]}],"abilities":[{"id":"bastion-of-corruption-chaos-knights","name":"Bastion of Corruption","label":"Bastion of Corruption","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"infernal-aegis-chaos-knights","name":"Infernal Aegis (Aura)","label":"Infernal Aegis (Aura)","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6+2","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-10 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"harbingers-of-dread-chaos-knights","name":"Harbingers of Dread","label":"Harbingers of Dread","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker-chaos-knights","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Knight Tyrant","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"brimstone-volcano-lance":"Brimstone volcano lance","darkflame-cannon":"Darkflame cannon","ectoplasma-decimator":"Ectoplasma decimator","gheiststrike-missile-launcher":"Gheiststrike missile launcher","titanic-feet":"Titanic feet","twin-daemonbreath-meltagun":"Twin daemonbreath meltagun","twin-desecrator-cannon":"Twin Desecrator cannon","warpshock-harpoon":"Warpshock harpoon"},"loadout":{"rows":[{"name":"Knight Tyrant","label":"Knight Tyrant","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["brimstone-volcano-lance",1],["ectoplasma-decimator",1]],[["darkflame-cannon",1],["warpshock-harpoon",1]]]},{"picks":1,"repeats":false,"choices":[[["gheiststrike-missile-launcher",1],["twin-desecrator-cannon",2]],[["gheiststrike-missile-launcher",2],["twin-desecrator-cannon",1]]]},{"picks":1,"repeats":false,"choices":[[["titanic-feet",1],["twin-daemonbreath-meltagun",2]]]}],"alternate":[],"template":[["brimstone-volcano-lance",1],["ectoplasma-decimator",1],["gheiststrike-missile-launcher",2],["titanic-feet",1],["twin-daemonbreath-meltagun",2],["twin-desecrator-cannon",1]],"bare":0,"caps":[["brimstone-volcano-lance",1],["darkflame-cannon",1],["ectoplasma-decimator",1],["titanic-feet",1],["warpshock-harpoon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"war-dog-brigand","name":"War Dog Brigand","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Chaos","War Dog","Brigand","War Dog Brigand"],"factionKeywords":["Chaos Knights"],"owned":["Vehicle","Walker","Chaos","War Dog","Brigand","War Dog Brigand","Chaos Knights"],"detachmentKeywords":[["Battleline","houndpack-lance"]],"choiceKeywords":[["Character","houndpack-lance-keyword-houndpack-lance"]],"characterBase":false,"points":[[1,null,135,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["brigand-chaos-knights","deadly-demise","damaged","damaged-objective-control","harbingers-of-dread-chaos-knights"],"profiles":[{"name":"War Dog Brigand","stats":{"M":"12\"","T":"9","SV":"3+","W":"14","LD":"7+","OC":"6","INV":"-"},"notes":"Invulnerable save 5+ against ranged attacks"}],"base":"100mm","weapons":[{"id":"armoured-feet","name":"Armoured feet","type":"melee","profiles":[{"name":"Armoured feet","range":"Melee","a":"4","skill":"3+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"avenger-chaincannon","name":"Avenger chaincannon","type":"ranged","profiles":[{"name":"Avenger chaincannon","range":"24\"","a":"12","skill":"3+","s":"6","ap":"-1","d":"1","abilities":[]}]},{"id":"daemonbreath-spear","name":"Daemonbreath spear","type":"ranged","profiles":[{"name":"Daemonbreath spear","range":"18\"","a":"2","skill":"3+","s":"12","ap":"-4","d":"D6","abilities":["Melta 4"]}]},{"id":"diabolus-heavy-stubber","name":"Diabolus heavy stubber","type":"ranged","profiles":[{"name":"Diabolus heavy stubber","range":"36\"","a":"3","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Rapid Fire 3"]}]},{"id":"havoc-multi-launcher","name":"Havoc multi-launcher","type":"ranged","profiles":[{"name":"Havoc multi-launcher","range":"48\"","a":"D6","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Blast","Indirect Fire"]}]}],"abilities":[{"id":"brigand-chaos-knights","name":"Brigand","label":"Brigand","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-5 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -3 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"harbingers-of-dread-chaos-knights","name":"Harbingers of Dread","label":"Harbingers of Dread","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"War Dog Brigand","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-feet":"Armoured feet","avenger-chaincannon":"Avenger chaincannon","daemonbreath-spear":"Daemonbreath spear","diabolus-heavy-stubber":"Diabolus heavy stubber","havoc-multi-launcher":"Havoc multi-launcher"},"loadout":{"rows":[{"name":"War Dog Brigand","label":"War Dog Brigand","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-feet",1],["avenger-chaincannon",1],["daemonbreath-spear",1]]]},{"picks":1,"repeats":false,"choices":[[["diabolus-heavy-stubber",1]],[["havoc-multi-launcher",1]]]}],"alternate":[],"template":[["armoured-feet",1],["avenger-chaincannon",1],["daemonbreath-spear",1],["diabolus-heavy-stubber",1]],"bare":0,"caps":[["armoured-feet",1],["avenger-chaincannon",1],["daemonbreath-spear",1],["diabolus-heavy-stubber",1],["havoc-multi-launcher",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"war-dog-executioner","name":"War Dog Executioner","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Chaos","War Dog","Executioner","War Dog Executioner"],"factionKeywords":["Chaos Knights"],"owned":["Vehicle","Walker","Chaos","War Dog","Executioner","War Dog Executioner","Chaos Knights"],"detachmentKeywords":[["Battleline","houndpack-lance"]],"choiceKeywords":[["Character","houndpack-lance-keyword-houndpack-lance"]],"characterBase":false,"points":[[1,null,130,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["executioner-chaos-knights","deadly-demise","damaged","damaged-objective-control","harbingers-of-dread-chaos-knights"],"profiles":[{"name":"War Dog Executioner","stats":{"M":"12\"","T":"9","SV":"3+","W":"14","LD":"7+","OC":"6","INV":"-"},"notes":"Invulnerable save 5+ against ranged attacks"}],"base":"100mm","weapons":[{"id":"armoured-feet","name":"Armoured feet","type":"melee","profiles":[{"name":"Armoured feet","range":"Melee","a":"4","skill":"3+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"daemonbreath-meltagun","name":"Daemonbreath meltagun","type":"ranged","profiles":[{"name":"Daemonbreath meltagun","range":"12\"","a":"1","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2"]}]},{"id":"diabolus-heavy-stubber","name":"Diabolus heavy stubber","type":"ranged","profiles":[{"name":"Diabolus heavy stubber","range":"36\"","a":"3","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Rapid Fire 3"]}]},{"id":"war-dog-autocannon","name":"War Dog autocannon","type":"ranged","profiles":[{"name":"War Dog autocannon","range":"48\"","a":"4","skill":"3+","s":"9","ap":"-1","d":"3","abilities":[]}]},{"id":"war-dog-autocannon","name":"War Dog autocannon","type":"ranged","profiles":[{"name":"War Dog autocannon","range":"48\"","a":"4","skill":"3+","s":"9","ap":"-1","d":"3","abilities":[]}]}],"abilities":[{"id":"executioner-chaos-knights","name":"Executioner","label":"Executioner","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-5 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -3 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"harbingers-of-dread-chaos-knights","name":"Harbingers of Dread","label":"Harbingers of Dread","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"War Dog Executioner","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-feet":"Armoured feet","daemonbreath-meltagun":"Daemonbreath meltagun","diabolus-heavy-stubber":"Diabolus heavy stubber","war-dog-autocannon":"War Dog autocannon"},"loadout":{"rows":[{"name":"War Dog Executioner","label":"War Dog Executioner","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-feet",1],["war-dog-autocannon",2]]]},{"picks":1,"repeats":false,"choices":[[["daemonbreath-meltagun",1]],[["diabolus-heavy-stubber",1]]]}],"alternate":[],"template":[["armoured-feet",1],["diabolus-heavy-stubber",1],["war-dog-autocannon",2]],"bare":0,"caps":[["armoured-feet",1],["daemonbreath-meltagun",1],["diabolus-heavy-stubber",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"war-dog-huntsman","name":"War Dog Huntsman","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Chaos","War Dog","Huntsman","War Dog Huntsman"],"factionKeywords":["Chaos Knights"],"owned":["Vehicle","Walker","Chaos","War Dog","Huntsman","War Dog Huntsman","Chaos Knights"],"detachmentKeywords":[["Battleline","houndpack-lance"]],"choiceKeywords":[["Character","houndpack-lance-keyword-houndpack-lance"]],"characterBase":false,"points":[[1,null,135,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","huntsman-chaos-knights","damaged","damaged-objective-control","harbingers-of-dread-chaos-knights"],"profiles":[{"name":"War Dog Huntsman","stats":{"M":"12\"","T":"9","SV":"3+","W":"14","LD":"7+","OC":"6","INV":"-"},"notes":"Invulnerable save 5+ against ranged attacks"}],"base":"100mm","weapons":[{"id":"daemonbreath-meltagun","name":"Daemonbreath meltagun","type":"ranged","profiles":[{"name":"Daemonbreath meltagun","range":"12\"","a":"1","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2"]}]},{"id":"daemonbreath-spear","name":"Daemonbreath spear","type":"ranged","profiles":[{"name":"Daemonbreath spear","range":"18\"","a":"2","skill":"3+","s":"12","ap":"-4","d":"D6","abilities":["Melta 4"]}]},{"id":"diabolus-heavy-stubber","name":"Diabolus heavy stubber","type":"ranged","profiles":[{"name":"Diabolus heavy stubber","range":"36\"","a":"3","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Rapid Fire 3"]}]},{"id":"reaper-chaintalon","name":"Reaper chaintalon","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"8","skill":"3+","s":"8","ap":"-2","d":"1","abilities":[]},{"name":"Strike","range":"Melee","a":"4","skill":"3+","s":"10","ap":"-3","d":"3","abilities":[]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"huntsman-chaos-knights","name":"Huntsman","label":"Huntsman","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-5 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -3 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"harbingers-of-dread-chaos-knights","name":"Harbingers of Dread","label":"Harbingers of Dread","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"War Dog Huntsman","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"daemonbreath-meltagun":"Daemonbreath meltagun","daemonbreath-spear":"Daemonbreath spear","diabolus-heavy-stubber":"Diabolus heavy stubber","reaper-chaintalon":"Reaper chaintalon"},"loadout":{"rows":[{"name":"War Dog Huntsman","label":"War Dog Huntsman","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["daemonbreath-meltagun",1]],[["diabolus-heavy-stubber",1]]]},{"picks":1,"repeats":false,"choices":[[["daemonbreath-spear",1],["reaper-chaintalon",1]]]}],"alternate":[],"template":[["daemonbreath-spear",1],["diabolus-heavy-stubber",1],["reaper-chaintalon",1]],"bare":0,"caps":[["daemonbreath-meltagun",1],["daemonbreath-spear",1],["diabolus-heavy-stubber",1],["reaper-chaintalon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"war-dog-karnivore","name":"War Dog Karnivore","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Chaos","War Dog","Karnivore","War Dog Karnivore"],"factionKeywords":["Chaos Knights"],"owned":["Vehicle","Walker","Chaos","War Dog","Karnivore","War Dog Karnivore","Chaos Knights"],"detachmentKeywords":[["Battleline","houndpack-lance"]],"choiceKeywords":[["Character","houndpack-lance-keyword-houndpack-lance"]],"characterBase":false,"points":[[1,null,145,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["karnivore-chaos-knights","deadly-demise","damaged","damaged-objective-control","harbingers-of-dread-chaos-knights"],"profiles":[{"name":"War Dog Karnivore","stats":{"M":"14\"","T":"9","SV":"3+","W":"14","LD":"7+","OC":"6","INV":"-"},"notes":"Invulnerable save 5+ against ranged attacks"}],"base":"100mm","weapons":[{"id":"diabolus-heavy-stubber","name":"Diabolus heavy stubber","type":"ranged","profiles":[{"name":"Diabolus heavy stubber","range":"36\"","a":"3","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Rapid Fire 3"]}]},{"id":"havoc-multi-launcher","name":"Havoc multi-launcher","type":"ranged","profiles":[{"name":"Havoc multi-launcher","range":"48\"","a":"D6","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Blast","Indirect Fire"]}]},{"id":"reaper-chaintalon-war-dog-karnivore","name":"Reaper chaintalon","type":"melee","profiles":[{"name":"Reaper chaintalon","range":"Melee","a":"12","skill":"3+","s":"8","ap":"-2","d":"1","abilities":["Sustained Hits 1"]}]},{"id":"slaughterclaw-war-dog-karnivore","name":"Slaughterclaw","type":"melee","profiles":[{"name":"Slaughterclaw","range":"Melee","a":"6","skill":"3+","s":"12","ap":"-3","d":"D6+2","abilities":["Sustained Hits 1"]}]}],"abilities":[{"id":"karnivore-chaos-knights","name":"Karnivore","label":"Karnivore","kind":"unit","wargear":null,"phases":["movement","charge"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-5 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -3 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"harbingers-of-dread-chaos-knights","name":"Harbingers of Dread","label":"Harbingers of Dread","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"War Dog Karnivore","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"diabolus-heavy-stubber":"Diabolus heavy stubber","havoc-multi-launcher":"Havoc multi-launcher","reaper-chaintalon-war-dog-karnivore":"Reaper chaintalon","slaughterclaw-war-dog-karnivore":"Slaughterclaw"},"loadout":{"rows":[{"name":"War Dog Karnivore","label":"War Dog Karnivore","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["diabolus-heavy-stubber",1]],[["havoc-multi-launcher",1]]]},{"picks":1,"repeats":false,"choices":[[["reaper-chaintalon-war-dog-karnivore",1],["slaughterclaw-war-dog-karnivore",1]]]}],"alternate":[],"template":[["diabolus-heavy-stubber",1],["reaper-chaintalon-war-dog-karnivore",1],["slaughterclaw-war-dog-karnivore",1]],"bare":0,"caps":[["diabolus-heavy-stubber",1],["havoc-multi-launcher",1],["reaper-chaintalon-war-dog-karnivore",1],["slaughterclaw-war-dog-karnivore",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"war-dog-moirax","name":"War Dog Moirax","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Chaos","War Dog","Moirax","War Dog Moirax"],"factionKeywords":["Chaos Knights"],"owned":["Vehicle","Walker","Chaos","War Dog","Moirax","War Dog Moirax","Chaos Knights"],"detachmentKeywords":[["Battleline","houndpack-lance"]],"choiceKeywords":[["Character","houndpack-lance-keyword-houndpack-lance"]],"characterBase":false,"points":[[1,null,150,1,2],[1,null,160,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["protection-protocols-chaos-knights","deadly-demise","damaged","damaged-objective-control","harbingers-of-dread-chaos-knights"],"profiles":[{"name":"War Dog Moirax","stats":{"M":"12\"","T":"9","SV":"3+","W":"14","LD":"7+","OC":"6","INV":"-"},"notes":"Invulnerable save 5+ against ranged attacks"}],"base":"100mm","weapons":[{"id":"armoured-feet","name":"Armoured feet","type":"melee","profiles":[{"name":"Armoured feet","range":"Melee","a":"4","skill":"3+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"conversion-beam-cannon","name":"Conversion beam cannon","type":"ranged","profiles":[{"name":"Conversion beam cannon","range":"24\"","a":"1","skill":"3+","s":"10","ap":"-2","d":"3","abilities":["Conversion","Sustained Hits D3"]}]},{"id":"graviton-pulsar","name":"Graviton pulsar","type":"ranged","profiles":[{"name":"Graviton pulsar","range":"24\"","a":"D6","skill":"3+","s":"7","ap":"-1","d":"2","abilities":["Anti-Vehicle 2+","Blast"]}]},{"id":"lightning-lock","name":"Lightning lock","type":"ranged","profiles":[{"name":"Lightning lock","range":"36\"","a":"6","skill":"3+","s":"8","ap":"0","d":"1","abilities":["Sustained Hits 2"]}]},{"id":"rad-cleanser","name":"Rad cleanser","type":"ranged","profiles":[{"name":"Rad cleanser","range":"12\"","a":"D6","skill":"N/A","s":"2","ap":"0","d":"1","abilities":["Anti-Infantry 2+","Ignores Cover","Torrent"]}]},{"id":"siege-claw","name":"Siege claw","type":"melee","profiles":[{"name":"Siege claw","range":"Melee","a":"4","skill":"3+","s":"12","ap":"-3","d":"D6+2","abilities":[]}]},{"id":"volkite-veuglaire","name":"Volkite veuglaire","type":"ranged","profiles":[{"name":"Volkite veuglaire","range":"36\"","a":"4","skill":"3+","s":"8","ap":"0","d":"2","abilities":["Devastating Wounds"]}]}],"abilities":[{"id":"protection-protocols-chaos-knights","name":"Protection Protocols","label":"Protection Protocols","kind":"unit","wargear":null,"phases":["command","fight"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-5 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -3 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"harbingers-of-dread-chaos-knights","name":"Harbingers of Dread","label":"Harbingers of Dread","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"War Dog Moirax","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-feet":"Armoured feet","conversion-beam-cannon":"Conversion beam cannon","graviton-pulsar":"Graviton pulsar","lightning-lock":"Lightning lock","rad-cleanser":"Rad cleanser","siege-claw":"Siege claw","volkite-veuglaire":"Volkite veuglaire"},"loadout":{"rows":[{"name":"War Dog Moirax","label":"War Dog Moirax","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-feet",1]]]},{"picks":2,"repeats":true,"choices":[[["conversion-beam-cannon",1]],[["graviton-pulsar",1]],[["lightning-lock",1]],[["rad-cleanser",1],["siege-claw",1]],[["volkite-veuglaire",1]]]}],"alternate":[],"template":[["armoured-feet",1],["graviton-pulsar",1],["volkite-veuglaire",1]],"bare":0,"caps":[["armoured-feet",1],["conversion-beam-cannon",2],["graviton-pulsar",2],["lightning-lock",2],["rad-cleanser",2],["siege-claw",2],["volkite-veuglaire",2]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1,4]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"war-dog-stalker","name":"War Dog Stalker","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Chaos","War Dog","Stalker","War Dog Stalker"],"factionKeywords":["Chaos Knights"],"owned":["Vehicle","Walker","Chaos","War Dog","Stalker","War Dog Stalker","Chaos Knights"],"detachmentKeywords":[["Battleline","houndpack-lance"]],"choiceKeywords":[["Character","houndpack-lance-keyword-houndpack-lance"]],"characterBase":false,"points":[[1,null,135,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["scouts","stalker-chaos-knights","deadly-demise","damaged","damaged-objective-control","harbingers-of-dread-chaos-knights"],"profiles":[{"name":"War Dog Stalker","stats":{"M":"12\"","T":"9","SV":"3+","W":"14","LD":"7+","OC":"6","INV":"-"},"notes":"Invulnerable save 5+ against ranged attacks"}],"base":"100mm","weapons":[{"id":"avenger-chaincannon","name":"Avenger chaincannon","type":"ranged","profiles":[{"name":"Avenger chaincannon","range":"24\"","a":"12","skill":"3+","s":"6","ap":"-1","d":"1","abilities":[]}]},{"id":"daemonbreath-spear","name":"Daemonbreath spear","type":"ranged","profiles":[{"name":"Daemonbreath spear","range":"18\"","a":"2","skill":"3+","s":"12","ap":"-4","d":"D6","abilities":["Melta 4"]}]},{"id":"diabolus-heavy-stubber","name":"Diabolus heavy stubber","type":"ranged","profiles":[{"name":"Diabolus heavy stubber","range":"36\"","a":"3","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Rapid Fire 3"]}]},{"id":"havoc-multi-launcher","name":"Havoc multi-launcher","type":"ranged","profiles":[{"name":"Havoc multi-launcher","range":"48\"","a":"D6","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Blast","Indirect Fire"]}]},{"id":"reaper-chaintalon","name":"Reaper chaintalon","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"8","skill":"3+","s":"8","ap":"-2","d":"1","abilities":[]},{"name":"Strike","range":"Melee","a":"4","skill":"3+","s":"10","ap":"-3","d":"3","abilities":[]}]},{"id":"slaughterclaw","name":"Slaughterclaw","type":"melee","profiles":[{"name":"Slaughterclaw","range":"Melee","a":"4","skill":"3+","s":"12","ap":"-3","d":"D6+2","abilities":[]}]}],"abilities":[{"id":"scouts","name":"Scouts","label":"Scouts 6\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"stalker-chaos-knights","name":"Stalker","label":"Stalker","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-5 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -3 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"harbingers-of-dread-chaos-knights","name":"Harbingers of Dread","label":"Harbingers of Dread","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"War Dog Stalker","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"avenger-chaincannon":"Avenger chaincannon","daemonbreath-spear":"Daemonbreath spear","diabolus-heavy-stubber":"Diabolus heavy stubber","havoc-multi-launcher":"Havoc multi-launcher","reaper-chaintalon":"Reaper chaintalon","slaughterclaw":"Slaughterclaw"},"loadout":{"rows":[{"name":"War Dog Stalker","label":"War Dog Stalker","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["avenger-chaincannon",1]],[["daemonbreath-spear",1]]]},{"picks":1,"repeats":false,"choices":[[["diabolus-heavy-stubber",1]],[["havoc-multi-launcher",1]]]},{"picks":1,"repeats":false,"choices":[[["reaper-chaintalon",1]],[["slaughterclaw",1]]]}],"alternate":[],"template":[["avenger-chaincannon",1],["diabolus-heavy-stubber",1],["slaughterclaw",1]],"bare":0,"caps":[["avenger-chaincannon",1],["daemonbreath-spear",1],["diabolus-heavy-stubber",1],["havoc-multi-launcher",1],["reaper-chaintalon",1],["slaughterclaw",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null}],"detachments":[{"id":"bastions-of-tyranny","name":"Bastions of Tyranny","dp":1,"forceDispositions":["Priority Assets"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"annihilate-the-unworthy-chaos-knights","name":"Annihilate the Unworthy","text":"","phases":["shooting","fight"]}],"enhancements":[{"id":"pterrorshade-rookery-bastions-of-tyranny-chaos-knights","name":"Pterrorshade Rookery","cost":20,"detachmentId":"bastions-of-tyranny","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["knight-tyrant",["Chaos Knights"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"hate-filled-dominion-bastions-of-tyranny-chaos-knights","name":"Hate-filled Dominion","cost":20,"detachmentId":"bastions-of-tyranny","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["knight-tyrant",["Chaos Knights"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"pitiless-focus-bastions-of-tyranny-chaos-knights","name":"PITILESS FOCUS","cp":1,"type":null,"phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Knight Tyrant"],"text":""},{"id":"intimidating-reminder-bastions-of-tyranny-chaos-knights","name":"INTIMIDATING REMINDER","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Knight Tyrant"],"text":""},{"id":"rune-cursed-stronghold-bastions-of-tyranny-chaos-knights","name":"RUNE-CURSED STRONGHOLD","cp":1,"type":null,"phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Knight Tyrant"],"text":""}]},{"id":"helhunt-lance","name":"Helhunt Lance","dp":2,"forceDispositions":["Disruption"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"masters-of-the-pack-chaos-knights","name":"Masters of the Pack","text":"","phases":["command","movement","shooting","charge","fight"]}],"enhancements":[{"id":"hunters-helm-helhunt-lance-chaos-knights","name":"Hunter\u2019s Helm","cost":15,"detachmentId":"helhunt-lance","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Chaos Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"octagram-of-conjuration-helhunt-lance-chaos-knights","name":"Octagram of Conjuration","cost":40,"detachmentId":"helhunt-lance","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Knight Abominant"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"aspect-of-the-beast-helhunt-lance-chaos-knights","name":"Aspect of the Beast","cost":30,"detachmentId":"helhunt-lance","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Chaos Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"throne-tyrannicus-helhunt-lance-chaos-knights","name":"Throne Tyrannicus","cost":25,"detachmentId":"helhunt-lance","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Chaos Knights","Titanic"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"feral-arrogance-helhunt-lance-chaos-knights","name":"FERAL ARROGANCE","cp":1,"type":"strategic-ploy","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Chaos Knights"],"text":""},{"id":"merciless-fusillade-helhunt-lance-chaos-knights","name":"MERCILESS FUSILLADE","cp":1,"type":"battle-tactic","phases":["shooting","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"beasthide-manifestation-helhunt-lance-chaos-knights","name":"BEASTHIDE MANIFESTATION","cp":1,"type":"battle-tactic","phases":["shooting","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Chaos Knights"],"text":""},{"id":"flush-the-quarry-helhunt-lance-chaos-knights","name":"FLUSH THE QUARRY","cp":1,"type":"battle-tactic","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"contemptuous-volleys-helhunt-lance-chaos-knights","name":"CONTEMPTUOUS VOLLEYS","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Chaos Knights"],"text":""},{"id":"goaded-beast-helhunt-lance-chaos-knights","name":"GOADED BEAST","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Chaos Knights"],"text":""}]},{"id":"houndpack-lance","name":"Houndpack Lance","dp":2,"forceDispositions":["Reconnaissance"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[["War Dog",3]],"keywordLimitOverrides":[],"rules":[{"id":"marked-prey-chaos-knights","name":"Marked Prey","text":"","phases":["command","shooting","fight"]}],"enhancements":[{"id":"preyslayers-mantle-houndpack-lance-chaos-knights","name":"Preyslayer\u2019s Mantle","cost":15,"detachmentId":"houndpack-lance","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["War Dog"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"final-howl-aura-houndpack-lance-chaos-knights","name":"Final Howl (Aura)","cost":20,"detachmentId":"houndpack-lance","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["War Dog"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"loping-predator-houndpack-lance-chaos-knights","name":"Loping Predator","cost":10,"detachmentId":"houndpack-lance","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["War Dog"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"panoply-of-the-cursed-knights-houndpack-lance-chaos-knights","name":"Panoply of the Cursed Knights","cost":15,"detachmentId":"houndpack-lance","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["War Dog"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"vox-howl-houndpack-lance-chaos-knights","name":"VOX-HOWL","cp":2,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"hungry-for-combat-houndpack-lance-chaos-knights","name":"HUNGRY FOR COMBAT","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"cunning-hunter-houndpack-lance-chaos-knights","name":"CUNNING HUNTER","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["War Dog"],"text":""},{"id":"animalistic-rage-houndpack-lance-chaos-knights","name":"ANIMALISTIC RAGE","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"harrying-hounds-houndpack-lance-chaos-knights","name":"HARRYING HOUNDS","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["War Dog"],"text":""},{"id":"encircling-pack-houndpack-lance-chaos-knights","name":"ENCIRCLING PACK","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["War Dog"],"text":""}]},{"id":"hunting-warpack","name":"Hunting Warpack","dp":1,"forceDispositions":["Reconnaissance"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"scenting-fear-chaos-knights","name":"Scenting Fear","text":"","phases":["shooting"]}],"enhancements":[{"id":"soul-spoor-auspicator-upgrade-hunting-warpack-chaos-knights","name":"Soul-spoor Auspicator (Upgrade)","cost":15,"detachmentId":"hunting-warpack","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Huntsman"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"snarling-rivalry-upgrade-hunting-warpack-chaos-knights","name":"Snarling Rivalry (Upgrade)","cost":10,"detachmentId":"hunting-warpack","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Executioner"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"insensate-bloodthirst-hunting-warpack-chaos-knights","name":"INSENSATE BLOODTHIRST","cp":1,"type":null,"phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["War Dog"],"text":""},{"id":"leash-of-the-masters-hunting-warpack-chaos-knights","name":"LEASH OF THE MASTERS","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["War Dog"],"text":""},{"id":"stalking-focus-hunting-warpack-chaos-knights","name":"STALKING FOCUS","cp":1,"type":null,"phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["War Dog"],"text":""}]},{"id":"iconoclast-fiefdom","name":"Iconoclast Fiefdom","dp":1,"forceDispositions":["Take and Hold"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"wretched-thralls-chaos-knights","name":"Wretched Thralls","text":"","phases":["command"]}],"enhancements":[{"id":"cruel-lashmaster-aura-iconoclast-fiefdom-chaos-knights","name":"Cruel Lashmaster (Aura)","cost":25,"detachmentId":"iconoclast-fiefdom","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Chaos Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"iconoclast-idol-aura-iconoclast-fiefdom-chaos-knights","name":"Iconoclast Idol (Aura)","cost":20,"detachmentId":"iconoclast-fiefdom","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Chaos Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"avenge-the-masters-iconoclast-fiefdom-chaos-knights","name":"AVENGE THE MASTERS!","cp":1,"type":"strategic-ploy","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"coursing-thralls-iconoclast-fiefdom-chaos-knights","name":"COURSING THRALLS","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Damned"],"text":""},{"id":"dark-sacrifice-iconoclast-fiefdom-chaos-knights","name":"DARK SACRIFICE","cp":1,"type":null,"phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Damned"],"text":""}]},{"id":"infernal-lance","name":"Infernal Lance","dp":3,"forceDispositions":["Purge the Foe","Priority Assets"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"malefic-surge-chaos-knights","name":"Malefic Surge","text":"","phases":["command","movement","shooting","fight"]}],"enhancements":[{"id":"knight-diabolus-infernal-lance-chaos-knights","name":"Knight Diabolus","cost":25,"detachmentId":"infernal-lance","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Chaos Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"blasphemous-engine-infernal-lance-chaos-knights","name":"Blasphemous Engine","cost":35,"detachmentId":"infernal-lance","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Chaos Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"fleshmetal-fusion-infernal-lance-chaos-knights","name":"Fleshmetal Fusion","cost":35,"detachmentId":"infernal-lance","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Chaos Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"bestial-aspect-infernal-lance-chaos-knights","name":"Bestial Aspect","cost":30,"detachmentId":"infernal-lance","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Chaos Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"profane-symbiosis-infernal-lance-chaos-knights","name":"PROFANE SYMBIOSIS","cp":1,"type":"battle-tactic","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Chaos Knights"],"text":""},{"id":"hellforged-construction-infernal-lance-chaos-knights","name":"HELLFORGED CONSTRUCTION","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Chaos Knights"],"text":""},{"id":"corrupting-taint-infernal-lance-chaos-knights","name":"CORRUPTING TAINT","cp":1,"type":"epic-deed","phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Chaos Knights","Character"],"text":""},{"id":"unleash-balefire-infernal-lance-chaos-knights","name":"UNLEASH BALEFIRE","cp":1,"type":"wargear","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Chaos Knights"],"text":""},{"id":"warp-vision-infernal-lance-chaos-knights","name":"WARP VISION","cp":1,"type":"wargear","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Chaos Knights"],"text":""},{"id":"diabolic-bulwark-infernal-lance-chaos-knights","name":"DIABOLIC BULWARK","cp":1,"type":"wargear","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Chaos Knights"],"text":""}]},{"id":"lords-of-dread","name":"Lords of Dread","dp":2,"forceDispositions":["Take and Hold"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"tyrannical-court-chaos-knights","name":"Tyrannical Court","text":"","phases":["command"]}],"enhancements":[{"id":"throne-mechanicum-of-skulls-lords-of-dread-chaos-knights","name":"Throne Mechanicum of Skulls","cost":25,"detachmentId":"lords-of-dread","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Chaos Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"blade-of-celerity-lords-of-dread-chaos-knights","name":"Blade of Celerity","cost":35,"detachmentId":"lords-of-dread","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Chaos Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"warp-borne-stalker-lords-of-dread-chaos-knights","name":"Warp-borne Stalker","cost":25,"detachmentId":"lords-of-dread","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Chaos Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"putrid-carapace-lords-of-dread-chaos-knights","name":"Putrid Carapace","cost":30,"detachmentId":"lords-of-dread","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Chaos Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"mirror-of-fates-lords-of-dread-chaos-knights","name":"Mirror of Fates","cost":30,"detachmentId":"lords-of-dread","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Chaos Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"blessing-of-the-dark-master-lords-of-dread-chaos-knights","name":"Blessing of the Dark Master","cost":20,"detachmentId":"lords-of-dread","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Chaos Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"claimed-for-the-dark-gods-lords-of-dread-chaos-knights","name":"CLAIMED FOR THE DARK GODS","cp":1,"type":"epic-deed","phases":["command"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"spiteful-demise-lords-of-dread-chaos-knights","name":"SPITEFUL DEMISE","cp":1,"type":"epic-deed","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Chaos Knights","Character"],"text":""},{"id":"runes-of-disdain-lords-of-dread-chaos-knights","name":"RUNES OF DISDAIN","cp":2,"type":"epic-deed","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Chaos Knights","Character"],"text":""},{"id":"titanic-duel-lords-of-dread-chaos-knights","name":"TITANIC DUEL","cp":1,"type":"epic-deed","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Chaos Knights","Character"],"text":""},{"id":"trophy-hunter-lords-of-dread-chaos-knights","name":"TROPHY HUNTER","cp":1,"type":"epic-deed","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Chaos Knights","Character"],"text":""},{"id":"crushed-like-vermin-lords-of-dread-chaos-knights","name":"CRUSHED LIKE VERMIN","cp":1,"type":"epic-deed","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Chaos Knights","Character"],"text":""}]},{"id":"traitoris-lance","name":"Traitoris Lance","dp":2,"forceDispositions":["Purge the Foe"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"paragons-of-terror-chaos-knights","name":"Paragons of Terror","text":"","phases":["command"]}],"enhancements":[{"id":"nightmares-master-traitoris-lance-chaos-knights","name":"Nightmare\u2019s Master","cost":20,"detachmentId":"traitoris-lance","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Chaos Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"tyrants-shadow-traitoris-lance-chaos-knights","name":"Tyrant\u2019s Shadow","cost":25,"detachmentId":"traitoris-lance","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Chaos Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"malevolent-heraldry-traitoris-lance-chaos-knights","name":"Malevolent Heraldry","cost":30,"detachmentId":"traitoris-lance","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Chaos Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"veil-of-medrengard-traitoris-lance-chaos-knights","name":"Veil of Medrengard","cost":35,"detachmentId":"traitoris-lance","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Chaos Knights"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"pterrorshades-traitoris-lance-chaos-knights","name":"PTERRORSHADES","cp":1,"type":"wargear","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Chaos Knights"],"text":""},{"id":"conquerors-without-mercy-traitoris-lance-chaos-knights","name":"CONQUERORS WITHOUT MERCY","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"disdain-for-the-weak-traitoris-lance-chaos-knights","name":"DISDAIN FOR THE WEAK","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"a-long-leash-traitoris-lance-chaos-knights","name":"A LONG LEASH","cp":1,"type":"strategic-ploy","phases":["command"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"imperious-advance-traitoris-lance-chaos-knights","name":"IMPERIOUS ADVANCE","cp":1,"type":"epic-deed","phases":["charge","movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"storm-of-darkness-traitoris-lance-chaos-knights","name":"STORM OF DARKNESS","cp":1,"type":"strategic-ploy","phases":["shooting","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Chaos Knights"],"text":""}]}]});
+// Generated by tools/build-data.mjs from @alpaca-software/40kdc-data@1.5.5. Do not edit by hand.
+// Compact tuples:
+//   points:           [models, modelsMax|null, cost, firstCopy|null, lastCopy|null]
+//   detachmentPoints: [detachmentId, models, modelsMax|null, cost, firstCopy|null, lastCopy|null]
+//   wargearCosts:     [itemId, cost per copy]
+//   loadout items:    [itemId, count]; limit points: [fromModels, maxChoices, maxPerChoice|null]; caps: [itemId, max]
+//   sizes[].splits[]: rows = models per loadout row; loadout.rows[r][m] = { mode, picks: [slot][pick] = choice index }
+
+FACTION_LIBRARY.register({
+  id: "chaos-knights",
+  name: "Chaos Knights",
+  parentId: null,
+  keywords: ["Chaos", "Chaos Knights"],
+  alliance: "Chaos",
+  armyRules: [
+    {
+      id: "harbingers-of-dread-chaos-knights",
+      name: "Harbingers of Dread",
+      sections: [],
+      phases: [],
+      text: "At the start of the battle round, you can use this ability, if your Army Faction is CHAOS KNIGHTS, during the first battle round or during the third battle round or during the fifth battle round, for the rest of the battle:\n  - At the start of the battle, Deathly Terror is active.\n  - Select one (each can be chosen once per battle) (in addition to any already active):\n    - Deathly Terror: While an enemy unit is within 9\" of this model, worsen that unit's Leadership characteristic by 1.\n    - Despair: While an enemy unit is within 9\" of this model, worsen that unit's Leadership characteristic by 1.\n    - Doom: While the target is Battle-shocked, add 1 to this model's Wound rolls.\n    - Darkness: This model gains the Stealth ability.\n    - Dismay: At the start of the Battle Shock step in your opponent's turn, for each enemy unit: while this unit is below its Starting Strength and this unit is within 9\" of this model, that unit must take a Battle-shock test.\n    - Delirium: When an enemy unit within 9\" of this model fails a Battle-shock test, while an enemy unit is within 9\" of this model, while this unit is Below Half-strength, that unit suffers D3 mortal wounds.\n    - Dominion: Increase the range of each AURA ability of this model by 3\".\n  - Or, instead of selecting, roll two D6: each result applies the option it numbers (1 Despair, 2 Doom, 3 Darkness, 4 Dismay, 5 Delirium, 6 Dominion); a result already active has no additional effect.",
+      generated: true,
+      quality: null
+    },
+    {
+      id: "super-heavy-walker-chaos-knights",
+      name: "Super-heavy Walker",
+      sections: [],
+      phases: [],
+      text: "When this model ends a Normal, Advance or Fall Back move:\n  - The triggering unit can move over non-Titanic models as though they were not there.\n  - The triggering unit can move over terrain features 4\" or lower as though they were not there.\n  - The triggering unit is eligible to move even if it is within Engagement Range of enemy units.\n  - The triggering unit cannot end a move within Engagement Range of any enemy unit, during its Normal, Advance and Fall Back moves.\n  - The triggering unit can move over terrain features over 4\" as though they were not there.\nWhen this model moves through terrain over 4\" tall:\n  - Roll one D6:\n    - On 1: This unit is Battle-shocked.\n    - On 2-6: Nothing happens.",
+      generated: true,
+      quality: null
+    },
+    {
+      id: "dreadblades-chaos-knights",
+      name: "Dreadblades",
+      sections: [],
+      phases: [],
+      text: "If every model in your army has the CHAOS keyword, you can use this ability:\n  Choose one of the following:\n    - Your army can include at most 1 models from TITANIC CHAOS KNIGHTS units.\n    - Your army can include at most 3 models from WAR DOG units.\n  - Friendly TITANIC CHAOS KNIGHTS or WAR DOG units cannot be your Warlord.\n  - Friendly TITANIC CHAOS KNIGHTS or WAR DOG units cannot be given Enhancements.",
+      generated: true,
+      quality: null
+    }
+  ],
+  keywordLimits: [],
+  choiceGroups: [
+    {
+      id: "houndpack-lance-keyword-houndpack-lance",
+      name: "Houndpack Lance Keyword",
+      detachmentId: "houndpack-lance",
+      mandatory: false,
+      minUnits: 3,
+      maxUnits: 3
+    }
+  ],
+  units: [
+    {
+      id: "chaos-acastus-knight-asterius",
+      name: "Chaos Acastus Knight Asterius",
+      aliases: [],
+      bsdata: ["e289-ad32-c78a-e055"],
+      itemRefs: {
+        "a895-55eb-d2ea-6b87": "asterius-volkite-culverin",
+        "506b-fe3c-9d9f-1d55": "karacnos-mortar-battery",
+        "28a-8545-4104-4ffa": "titanic-feet-chaos-acastus-knight-asterius",
+        "1e7e-f373-3db1-a768": "twin-conversion-beam-cannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: [
+        "Vehicle",
+        "Walker",
+        "Titanic",
+        "Towering",
+        "Chaos",
+        "Acastus",
+        "Knight Asterius",
+        "Frame",
+        "Chaos Acastus Knight Asterius"
+      ],
+      factionKeywords: ["Chaos Knights"],
+      owned: [
+        "Vehicle",
+        "Walker",
+        "Titanic",
+        "Towering",
+        "Chaos",
+        "Acastus",
+        "Knight Asterius",
+        "Frame",
+        "Chaos Acastus Knight Asterius",
+        "Chaos Knights"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 785, 1, 1], [1, null, 860, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "sunderer-of-fortresses-chaos-knights",
+        "deadly-demise",
+        "damaged",
+        "damaged-objective-control",
+        "harbingers-of-dread-chaos-knights",
+        "super-heavy-walker-chaos-knights"
+      ],
+      profiles: [
+        {
+          name: "Chaos Acastus Knight Asterius",
+          stats: { M: "8\"", T: "13", SV: "2+", W: "30", LD: "6+", OC: "10", INV: "-" },
+          notes: "Invulnerable save 5+ against ranged attacks"
+        }
+      ],
+      base: "Hull",
+      weapons: [
+        {
+          id: "asterius-volkite-culverin",
+          name: "Asterius volkite culverin",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Asterius volkite culverin",
+              range: "24\"",
+              a: "6",
+              skill: "3+",
+              s: "6",
+              ap: "0",
+              d: "2",
+              abilities: ["Devastating Wounds"]
+            }
+          ]
+        },
+        {
+          id: "karacnos-mortar-battery",
+          name: "Karacnos mortar battery",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Karacnos mortar battery",
+              range: "48\"",
+              a: "D6+3",
+              skill: "3+",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Infantry 2+", "Blast", "Ignores Cover", "Indirect Fire"]
+            }
+          ]
+        },
+        {
+          id: "titanic-feet-chaos-acastus-knight-asterius",
+          name: "Titanic feet",
+          type: "melee",
+          profiles: [{ name: "Titanic feet", range: "Melee", a: "6", skill: "4+", s: "10", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "twin-conversion-beam-cannon",
+          name: "Twin conversion beam cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin conversion beam cannon",
+              range: "48\"",
+              a: "3",
+              skill: "3+",
+              s: "16",
+              ap: "-2",
+              d: "6",
+              abilities: ["Conversion", "Sustained Hits D3", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "sunderer-of-fortresses-chaos-knights",
+          name: "Sunderer of Fortresses",
+          label: "Sunderer of Fortresses",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "Against VEHICLE targets:\n  - Against a unit that is not a FORTIFICATION:\n    - Improve this model's Strength characteristic by 1.\n    - Improve this model's Damage characteristic by 1.\n  - Against FORTIFICATION targets:\n    - Improve this model's Strength characteristic by 2.\n    - Improve this model's Damage characteristic by 2.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 2D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-10 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "harbingers-of-dread-chaos-knights",
+          name: "Harbingers of Dread",
+          label: "Harbingers of Dread",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker-chaos-knights",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Chaos Acastus Knight Asterius",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "asterius-volkite-culverin": "Asterius volkite culverin",
+        "karacnos-mortar-battery": "Karacnos mortar battery",
+        "titanic-feet-chaos-acastus-knight-asterius": "Titanic feet",
+        "twin-conversion-beam-cannon": "Twin conversion beam cannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Chaos Acastus Knight Asterius",
+            label: "Chaos Acastus Knight Asterius",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [
+                    ["asterius-volkite-culverin", 2],
+                    ["karacnos-mortar-battery", 1],
+                    ["titanic-feet-chaos-acastus-knight-asterius", 1],
+                    ["twin-conversion-beam-cannon", 2]
+                  ]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [
+              ["asterius-volkite-culverin", 2],
+              ["karacnos-mortar-battery", 1],
+              ["titanic-feet-chaos-acastus-knight-asterius", 1],
+              ["twin-conversion-beam-cannon", 2]
+            ],
+            bare: 0,
+            caps: [["karacnos-mortar-battery", 1], ["titanic-feet-chaos-acastus-knight-asterius", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "chaos-acastus-knight-porphyrion",
+      name: "Chaos Acastus Knight Porphyrion",
+      aliases: [],
+      bsdata: ["fe77-6f85-5ddb-65bf"],
+      itemRefs: {
+        "ba14-8cac-6b19-4318": "acastus-autocannon",
+        "2bd3-2771-a737-adee": "acastus-ironstorm-missile-pod",
+        "e5d0-2359-8a2a-3601": "helios-defence-missiles",
+        "1561-195a-c202-2f45": "lascannon",
+        "28a-8545-4104-4ffa": "titanic-feet-chaos-acastus-knight-porphyrion",
+        "ab22-ae06-7c8c-48c5": "twin-magna-lascannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: [
+        "Vehicle",
+        "Walker",
+        "Titanic",
+        "Towering",
+        "Chaos",
+        "Acastus",
+        "Knight Porphyrion",
+        "Frame",
+        "Chaos Acastus Knight Porphyrion"
+      ],
+      factionKeywords: ["Chaos Knights"],
+      owned: [
+        "Vehicle",
+        "Walker",
+        "Titanic",
+        "Towering",
+        "Chaos",
+        "Acastus",
+        "Knight Porphyrion",
+        "Frame",
+        "Chaos Acastus Knight Porphyrion",
+        "Chaos Knights"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 725, 1, 1], [1, null, 800, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "bastion-of-firepower-chaos-knights",
+        "deadly-demise",
+        "damaged",
+        "damaged-objective-control",
+        "harbingers-of-dread-chaos-knights",
+        "super-heavy-walker-chaos-knights"
+      ],
+      profiles: [
+        {
+          name: "Chaos Acastus Knight Porphyrion",
+          stats: { M: "8\"", T: "13", SV: "2+", W: "30", LD: "6+", OC: "10", INV: "-" },
+          notes: "Invulnerable save 5+ against ranged attacks"
+        }
+      ],
+      base: "Hull",
+      weapons: [
+        {
+          id: "acastus-autocannon",
+          name: "Acastus autocannon",
+          type: "ranged",
+          profiles: [{ name: "Acastus autocannon", range: "48\"", a: "2", skill: "3+", s: "9", ap: "-1", d: "3", abilities: [] }]
+        },
+        {
+          id: "acastus-ironstorm-missile-pod",
+          name: "Acastus ironstorm missile pod",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Acastus ironstorm missile pod",
+              range: "48\"",
+              a: "D6+6",
+              skill: "3+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Blast", "Heavy", "Indirect Fire"]
+            }
+          ]
+        },
+        {
+          id: "helios-defence-missiles",
+          name: "Helios defence missiles",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Helios defence missiles",
+              range: "48\"",
+              a: "3",
+              skill: "3+",
+              s: "10",
+              ap: "-2",
+              d: "D6",
+              abilities: ["Anti-Fly 2+", "Heavy"]
+            }
+          ]
+        },
+        {
+          id: "lascannon",
+          name: "Lascannon",
+          type: "ranged",
+          profiles: [{ name: "Lascannon", range: "48\"", a: "1", skill: "3+", s: "12", ap: "-3", d: "D6+1", abilities: [] }]
+        },
+        {
+          id: "titanic-feet-chaos-acastus-knight-porphyrion",
+          name: "Titanic feet",
+          type: "melee",
+          profiles: [{ name: "Titanic feet", range: "Melee", a: "6", skill: "4+", s: "10", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "twin-magna-lascannon",
+          name: "Twin magna lascannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin magna lascannon",
+              range: "72\"",
+              a: "D6",
+              skill: "3+",
+              s: "18",
+              ap: "-4",
+              d: "D6+6",
+              abilities: ["Blast", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "bastion-of-firepower-chaos-knights",
+          name: "Bastion of Firepower",
+          label: "Bastion of Firepower",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "If this model remained stationary this turn, until the end of the turn, ranged weapons equipped by this model gain [LETHAL HITS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 2D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-10 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "harbingers-of-dread-chaos-knights",
+          name: "Harbingers of Dread",
+          label: "Harbingers of Dread",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker-chaos-knights",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Chaos Acastus Knight Porphyrion",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "acastus-autocannon": "Acastus autocannon",
+        "acastus-ironstorm-missile-pod": "Acastus ironstorm missile pod",
+        "helios-defence-missiles": "Helios defence missiles",
+        lascannon: "Lascannon",
+        "titanic-feet-chaos-acastus-knight-porphyrion": "Titanic feet",
+        "twin-magna-lascannon": "Twin magna lascannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Chaos Acastus Knight Porphyrion",
+            label: "Chaos Acastus Knight Porphyrion",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["acastus-autocannon", 1], ["lascannon", 1]], [["acastus-autocannon", 2]], [["lascannon", 2]]]
+              },
+              { picks: 1, repeats: false, choices: [[["acastus-ironstorm-missile-pod", 1]], [["helios-defence-missiles", 1]]] },
+              { picks: 1, repeats: false, choices: [[["titanic-feet-chaos-acastus-knight-porphyrion", 1], ["twin-magna-lascannon", 2]]] }
+            ],
+            alternate: [],
+            template: [
+              ["acastus-autocannon", 2],
+              ["acastus-ironstorm-missile-pod", 1],
+              ["titanic-feet-chaos-acastus-knight-porphyrion", 1],
+              ["twin-magna-lascannon", 2]
+            ],
+            bare: 0,
+            caps: [
+              ["acastus-ironstorm-missile-pod", 1],
+              ["helios-defence-missiles", 1],
+              ["titanic-feet-chaos-acastus-knight-porphyrion", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1], [0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "chaos-cerastus-knight-acheron",
+      name: "Chaos Cerastus Knight Acheron",
+      aliases: [],
+      bsdata: ["ec6e-d1d6-f7c6-d008"],
+      itemRefs: {
+        "eab7-2fd-1641-4f4": "acheron-flame-cannon",
+        "b4e0-25f1-54a4-4308": "reaper-chainfist",
+        "6423-b7ff-a468-7e6a": "twin-heavy-bolter"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: [
+        "Vehicle",
+        "Walker",
+        "Character",
+        "Titanic",
+        "Towering",
+        "Chaos",
+        "Cerastus",
+        "Knight Acheron",
+        "Chaos Cerastus Knight Acheron"
+      ],
+      factionKeywords: ["Chaos Knights"],
+      owned: [
+        "Vehicle",
+        "Walker",
+        "Character",
+        "Titanic",
+        "Towering",
+        "Chaos",
+        "Cerastus",
+        "Knight Acheron",
+        "Chaos Cerastus Knight Acheron",
+        "Chaos Knights"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 370, 1, 1], [1, null, 385, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "deadly-demise",
+        "searing-flames-chaos-knights",
+        "unrestrained-terror-chaos-knights",
+        "damaged",
+        "damaged-objective-control",
+        "harbingers-of-dread-chaos-knights",
+        "super-heavy-walker-chaos-knights"
+      ],
+      profiles: [
+        {
+          name: "Chaos Cerastus Knight Acheron",
+          stats: { M: "12\"", T: "11", SV: "3+", W: "28", LD: "6+", OC: "10", INV: "-" },
+          notes: "Invulnerable save 5+ against ranged attacks"
+        }
+      ],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "acheron-flame-cannon",
+          name: "Acheron flame cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Acheron flame cannon",
+              range: "18\"",
+              a: "2D6",
+              skill: "N/A",
+              s: "8",
+              ap: "-1",
+              d: "2",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "reaper-chainfist",
+          name: "Reaper chainfist",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "12", skill: "3+", s: "9", ap: "-3", d: "2", abilities: [] },
+            { name: "Strike", range: "Melee", a: "4", skill: "3+", s: "14", ap: "-4", d: "6", abilities: [] }
+          ]
+        },
+        {
+          id: "twin-heavy-bolter",
+          name: "Twin heavy bolter",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin heavy bolter",
+              range: "36\"",
+              a: "3",
+              skill: "3+",
+              s: "5",
+              ap: "-1",
+              d: "2",
+              abilities: ["Sustained Hits 1", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6+2",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "searing-flames-chaos-knights",
+          name: "Searing Flames",
+          label: "Searing Flames",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the end of the phase:\n  - Select one enemy unit that was hit by an attack made by the triggering unit by Acheron flame cannon during that shooting sequence. That unit cannot benefit from Cover.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "unrestrained-terror-chaos-knights",
+          name: "Unrestrained Terror (Aura)",
+          label: "Unrestrained Terror (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "During the Fight phase, enemy units within 6\" must take a Battle-shock test.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-10 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "harbingers-of-dread-chaos-knights",
+          name: "Harbingers of Dread",
+          label: "Harbingers of Dread",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker-chaos-knights",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Chaos Cerastus Knight Acheron",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "acheron-flame-cannon": "Acheron flame cannon",
+        "reaper-chainfist": "Reaper chainfist",
+        "twin-heavy-bolter": "Twin heavy bolter"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Chaos Cerastus Knight Acheron",
+            label: "Chaos Cerastus Knight Acheron",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["acheron-flame-cannon", 1], ["reaper-chainfist", 1], ["twin-heavy-bolter", 1]]] }
+            ],
+            alternate: [],
+            template: [["acheron-flame-cannon", 1], ["reaper-chainfist", 1], ["twin-heavy-bolter", 1]],
+            bare: 0,
+            caps: [["acheron-flame-cannon", 1], ["reaper-chainfist", 1], ["twin-heavy-bolter", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "chaos-cerastus-knight-atrapos",
+      name: "Chaos Cerastus Knight Atrapos",
+      aliases: [],
+      bsdata: ["8b1d-9029-f9e1-42d9"],
+      itemRefs: { "f57d-be6e-77e4-bfe3": "atrapos-lascutter", "7546-5742-581c-9e8b": "graviton-singularity-cannon" },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: [
+        "Vehicle",
+        "Walker",
+        "Character",
+        "Titanic",
+        "Towering",
+        "Chaos",
+        "Cerastus",
+        "Knight Atrapos",
+        "Chaos Cerastus Knight Atrapos"
+      ],
+      factionKeywords: ["Chaos Knights"],
+      owned: [
+        "Vehicle",
+        "Walker",
+        "Character",
+        "Titanic",
+        "Towering",
+        "Chaos",
+        "Cerastus",
+        "Knight Atrapos",
+        "Chaos Cerastus Knight Atrapos",
+        "Chaos Knights"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 385, 1, 1], [1, null, 415, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "consumed-with-hunger-chaos-knights",
+        "macro-extinction-protocols-chaos-knights",
+        "deadly-demise",
+        "damaged",
+        "damaged-objective-control",
+        "harbingers-of-dread-chaos-knights",
+        "super-heavy-walker-chaos-knights"
+      ],
+      profiles: [
+        {
+          name: "Chaos Cerastus Knight Atrapos",
+          stats: { M: "12\"", T: "11", SV: "3+", W: "28", LD: "6+", OC: "10", INV: "5+" },
+          notes: ""
+        }
+      ],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "atrapos-lascutter",
+          name: "Atrapos lascutter",
+          type: "ranged",
+          profiles: [
+            { name: "Low intensity", range: "36\"", a: "2D6", skill: "3+", s: "7", ap: "-1", d: "2", abilities: ["Sustained Hits 1"] },
+            { name: "High intensity", range: "24\"", a: "D6", skill: "3+", s: "14", ap: "-3", d: "4", abilities: ["Sustained Hits 1"] },
+            { name: "Low intensity", range: "Melee", a: "12", skill: "3+", s: "7", ap: "-1", d: "2", abilities: ["Sustained Hits 1"] },
+            { name: "High intensity", range: "Melee", a: "6", skill: "3+", s: "14", ap: "-3", d: "4", abilities: ["Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "graviton-singularity-cannon",
+          name: "Graviton singularity cannon",
+          type: "ranged",
+          profiles: [
+            { name: "Contained", range: "24\"", a: "D3", skill: "3+", s: "16", ap: "-4", d: "D6+1", abilities: ["Blast"] },
+            {
+              name: "Singularity",
+              range: "24\"",
+              a: "D3",
+              skill: "3+",
+              s: "16",
+              ap: "-4",
+              d: "D6+1",
+              abilities: ["Blast", "Devastating Wounds", "Hazardous"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "consumed-with-hunger-chaos-knights",
+          name: "Consumed with Hunger (Aura)",
+          label: "Consumed with Hunger (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "Against TITANIC or TOWERING targets, you can re-roll Hit rolls for attacks made by friendly WAR DOG models within 6\" of this model.\nApplies to: WAR DOG units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "macro-extinction-protocols-chaos-knights",
+          name: "Macro-extinction Protocols",
+          label: "Macro-extinction Protocols",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "Against MONSTER or VEHICLE targets:\n  - Add 1 to this model's Hit rolls.\n  - Against TITANIC or TOWERING targets, add 1 to this model's Wound rolls.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6+2",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-10 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "harbingers-of-dread-chaos-knights",
+          name: "Harbingers of Dread",
+          label: "Harbingers of Dread",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker-chaos-knights",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Chaos Cerastus Knight Atrapos",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "atrapos-lascutter": "Atrapos lascutter", "graviton-singularity-cannon": "Graviton singularity cannon" },
+      loadout: {
+        rows: [
+          {
+            name: "Chaos Cerastus Knight Atrapos",
+            label: "Chaos Cerastus Knight Atrapos",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["atrapos-lascutter", 1], ["graviton-singularity-cannon", 1]]] }],
+            alternate: [],
+            template: [["atrapos-lascutter", 1], ["graviton-singularity-cannon", 1]],
+            bare: 0,
+            caps: [["atrapos-lascutter", 1], ["graviton-singularity-cannon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "chaos-cerastus-knight-castigator",
+      name: "Chaos Cerastus Knight Castigator",
+      aliases: [],
+      bsdata: ["b6e5-911b-93f-476"],
+      itemRefs: { "8860-55c6-5ee9-227b": "castigator-bolt-cannon", "fb4f-9321-e4de-99da": "tempest-warblade" },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: [
+        "Vehicle",
+        "Walker",
+        "Character",
+        "Titanic",
+        "Towering",
+        "Chaos",
+        "Cerastus",
+        "Knight Castigator",
+        "Chaos Cerastus Knight Castigator"
+      ],
+      factionKeywords: ["Chaos Knights"],
+      owned: [
+        "Vehicle",
+        "Walker",
+        "Character",
+        "Titanic",
+        "Towering",
+        "Chaos",
+        "Cerastus",
+        "Knight Castigator",
+        "Chaos Cerastus Knight Castigator",
+        "Chaos Knights"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 370, 1, 1], [1, null, 385, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "offerings-for-the-dark-gods-chaos-knights",
+        "storm-of-bolts-chaos-knights",
+        "deadly-demise",
+        "damaged",
+        "damaged-objective-control",
+        "harbingers-of-dread-chaos-knights",
+        "super-heavy-walker-chaos-knights"
+      ],
+      profiles: [
+        {
+          name: "Chaos Cerastus Knight Castigator",
+          stats: { M: "12\"", T: "11", SV: "3+", W: "28", LD: "6+", OC: "10", INV: "-" },
+          notes: "Invulnerable save 5+ against ranged attacks"
+        }
+      ],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "castigator-bolt-cannon",
+          name: "Castigator bolt cannon",
+          type: "ranged",
+          profiles: [
+            { name: "Castigator bolt cannon", range: "36\"", a: "18", skill: "3+", s: "6", ap: "-2", d: "2", abilities: ["Twin-linked"] }
+          ]
+        },
+        {
+          id: "tempest-warblade",
+          name: "Tempest warblade",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "12", skill: "3+", s: "9", ap: "-3", d: "2", abilities: [] },
+            { name: "Strike", range: "Melee", a: "4", skill: "3+", s: "14", ap: "-4", d: "6", abilities: [] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "offerings-for-the-dark-gods-chaos-knights",
+          name: "Offerings for the Dark Gods (Aura)",
+          label: "Offerings for the Dark Gods (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "Ranged weapons equipped by friendly WAR DOG models within 6\" of this model gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "storm-of-bolts-chaos-knights",
+          name: "Storm of Bolts",
+          label: "Storm of Bolts",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the start of your next turn:\n  - Select one enemy unit (excluding MONSTER or VEHICLE units) that was hit by an attack made by the triggering unit during that shooting sequence:\n    - While this model is on the battlefield, that unit is Suppressed.\n    - While this unit is Suppressed, subtract 1 from that unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6+2",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-10 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "harbingers-of-dread-chaos-knights",
+          name: "Harbingers of Dread",
+          label: "Harbingers of Dread",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker-chaos-knights",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Chaos Cerastus Knight Castigator",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "castigator-bolt-cannon": "Castigator bolt cannon", "tempest-warblade": "Tempest warblade" },
+      loadout: {
+        rows: [
+          {
+            name: "Chaos Cerastus Knight Castigator",
+            label: "Chaos Cerastus Knight Castigator",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["castigator-bolt-cannon", 1], ["tempest-warblade", 1]]] }],
+            alternate: [],
+            template: [["castigator-bolt-cannon", 1], ["tempest-warblade", 1]],
+            bare: 0,
+            caps: [["castigator-bolt-cannon", 1], ["tempest-warblade", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "chaos-cerastus-knight-lancer",
+      name: "Chaos Cerastus Knight Lancer",
+      aliases: [],
+      bsdata: ["4175-82c6-8e96-bef8"],
+      itemRefs: { "545a-eead-e216-5939": "cerastus-shock-lance" },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: [
+        "Vehicle",
+        "Walker",
+        "Character",
+        "Titanic",
+        "Towering",
+        "Chaos",
+        "Cerastus",
+        "Knight Lancer",
+        "Chaos Cerastus Knight Lancer"
+      ],
+      factionKeywords: ["Chaos Knights"],
+      owned: [
+        "Vehicle",
+        "Walker",
+        "Character",
+        "Titanic",
+        "Towering",
+        "Chaos",
+        "Cerastus",
+        "Knight Lancer",
+        "Chaos Cerastus Knight Lancer",
+        "Chaos Knights"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 385, 1, 1], [1, null, 415, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "dark-fervour-chaos-knights",
+        "shock-charge-chaos-knights",
+        "deadly-demise",
+        "damaged",
+        "damaged-objective-control",
+        "harbingers-of-dread-chaos-knights",
+        "super-heavy-walker-chaos-knights"
+      ],
+      profiles: [
+        { name: "Chaos Cerastus Knight Lancer", stats: { M: "14\"", T: "11", SV: "3+", W: "28", LD: "6+", OC: "10", INV: "4+" }, notes: "" }
+      ],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "cerastus-shock-lance",
+          name: "Cerastus shock lance",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Cerastus shock lance",
+              range: "12\"",
+              a: "6",
+              skill: "3+",
+              s: "6",
+              ap: "0",
+              d: "2",
+              abilities: ["Assault", "Sustained Hits 2"]
+            },
+            { name: "Sweep", range: "Melee", a: "10", skill: "2+", s: "10", ap: "-2", d: "3", abilities: [] },
+            { name: "Strike", range: "Melee", a: "5", skill: "2+", s: "20", ap: "-3", d: "8", abilities: ["Lance"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "dark-fervour-chaos-knights",
+          name: "Dark Fervour (Aura)",
+          label: "Dark Fervour (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "Ranged weapons equipped by friendly WAR DOG models within 6\" of this model gain [ASSAULT].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "shock-charge-chaos-knights",
+          name: "Shock Charge",
+          label: "Shock Charge",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "You can use this ability: The Crushing Impact Stratagem that targets this unit costs 0 CP.\nThis model's Crushing Impact ability has no limit on its number of uses, and this use does not count toward that ability's limit for other units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6+2",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-10 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "harbingers-of-dread-chaos-knights",
+          name: "Harbingers of Dread",
+          label: "Harbingers of Dread",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker-chaos-knights",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Chaos Cerastus Knight Lancer",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "cerastus-shock-lance": "Cerastus shock lance" },
+      loadout: {
+        rows: [
+          {
+            name: "Chaos Cerastus Knight Lancer",
+            label: "Chaos Cerastus Knight Lancer",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["cerastus-shock-lance", 1]]] }],
+            alternate: [],
+            template: [["cerastus-shock-lance", 1]],
+            bare: 0,
+            caps: [["cerastus-shock-lance", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "chaos-questoris-knight-magaera",
+      name: "Chaos Questoris Knight Magaera",
+      aliases: [],
+      bsdata: ["2d0e-5b83-b678-56dc"],
+      itemRefs: {
+        "795a-95e5-de03-395e": "hekaton-siege-claw",
+        "a32a-21fc-0560-b29a": "hekaton-siege-claw",
+        "7152-d126-5030-8aaa": "lightning-cannon",
+        "49da-529d-d89f-71e3": "phased-plasma-fusil",
+        "5eca-c264-36cf-172e": "reaper-chainsword",
+        "14e9-35eb-c8f8-d4bf": "twin-rad-cleanser",
+        "6739-55ab-95a5-823b": "twin-rad-cleanser"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: [
+        "Vehicle",
+        "Walker",
+        "Character",
+        "Titanic",
+        "Towering",
+        "Chaos",
+        "Abhorrent",
+        "Knight Magaera",
+        "Chaos Questoris Knight Magaera"
+      ],
+      factionKeywords: ["Chaos Knights"],
+      owned: [
+        "Vehicle",
+        "Walker",
+        "Character",
+        "Titanic",
+        "Towering",
+        "Chaos",
+        "Abhorrent",
+        "Knight Magaera",
+        "Chaos Questoris Knight Magaera",
+        "Chaos Knights"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 375, 1, 1], [1, null, 390, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "huntmaster-chaos-knights",
+        "repair-auto-simulacra-chaos-knights",
+        "deadly-demise",
+        "damaged",
+        "damaged-objective-control",
+        "harbingers-of-dread-chaos-knights",
+        "super-heavy-walker-chaos-knights"
+      ],
+      profiles: [
+        {
+          name: "Chaos Questoris Knight Magaera",
+          stats: { M: "10\"", T: "11", SV: "3+", W: "26", LD: "6+", OC: "10", INV: "5+" },
+          notes: ""
+        }
+      ],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "hekaton-siege-claw",
+          name: "Hekaton siege claw",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "8", skill: "3+", s: "10", ap: "-2", d: "3", abilities: [] },
+            { name: "Strike", range: "Melee", a: "4", skill: "3+", s: "20", ap: "-3", d: "8", abilities: [] }
+          ]
+        },
+        {
+          id: "lightning-cannon",
+          name: "Lightning cannon",
+          type: "ranged",
+          profiles: [
+            { name: "Lightning cannon", range: "48\"", a: "12", skill: "3+", s: "9", ap: "0", d: "2", abilities: ["Sustained Hits 2"] }
+          ]
+        },
+        {
+          id: "phased-plasma-fusil",
+          name: "Phased plasma-fusil",
+          type: "ranged",
+          profiles: [
+            { name: "Phased plasma-fusil", range: "24\"", a: "2", skill: "3+", s: "8", ap: "-3", d: "2", abilities: ["Rapid Fire 2"] }
+          ]
+        },
+        {
+          id: "reaper-chainsword",
+          name: "Reaper chainsword",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "12", skill: "3+", s: "9", ap: "-3", d: "2", abilities: [] },
+            { name: "Strike", range: "Melee", a: "4", skill: "3+", s: "14", ap: "-4", d: "6", abilities: [] }
+          ]
+        },
+        {
+          id: "twin-rad-cleanser",
+          name: "Twin rad cleanser",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin rad cleanser",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "2",
+              ap: "0",
+              d: "1",
+              abilities: ["Anti-Infantry 2+", "Ignores Cover", "Torrent", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "huntmaster-chaos-knights",
+          name: "Huntmaster (Aura)",
+          label: "Huntmaster (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "Ranged weapons equipped by friendly WAR DOG models within 6\" of this model gain [ASSAULT].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "repair-auto-simulacra-chaos-knights",
+          name: "Repair Auto-simulacra",
+          label: "Repair Auto-simulacra",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "At the end of your Command phase, this model regains up to D3 lost wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-9 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "harbingers-of-dread-chaos-knights",
+          name: "Harbingers of Dread",
+          label: "Harbingers of Dread",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker-chaos-knights",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Chaos Questoris Knight Magaera",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "hekaton-siege-claw": "Hekaton siege claw",
+        "lightning-cannon": "Lightning cannon",
+        "phased-plasma-fusil": "Phased plasma-fusil",
+        "reaper-chainsword": "Reaper chainsword",
+        "twin-rad-cleanser": "Twin rad cleanser"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Chaos Questoris Knight Magaera",
+            label: "Chaos Questoris Knight Magaera",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["hekaton-siege-claw", 1], ["twin-rad-cleanser", 1]], [["reaper-chainsword", 1]]] },
+              { picks: 1, repeats: false, choices: [[["lightning-cannon", 1], ["phased-plasma-fusil", 1]]] }
+            ],
+            alternate: [],
+            template: [["lightning-cannon", 1], ["phased-plasma-fusil", 1], ["reaper-chainsword", 1]],
+            bare: 0,
+            caps: [
+              ["hekaton-siege-claw", 1],
+              ["lightning-cannon", 1],
+              ["phased-plasma-fusil", 1],
+              ["reaper-chainsword", 1],
+              ["twin-rad-cleanser", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "chaos-questoris-knight-styrix",
+      name: "Chaos Questoris Knight Styrix",
+      aliases: [],
+      bsdata: ["106c-4bdf-79a4-1c70"],
+      itemRefs: {
+        "b2f6-fda6-d756-f8e4": "graviton-crusher",
+        "795a-95e5-de03-395e": "hekaton-siege-claw",
+        "a32a-21fc-0560-b29a": "hekaton-siege-claw",
+        "5eca-c264-36cf-172e": "reaper-chainsword",
+        "14e9-35eb-c8f8-d4bf": "twin-rad-cleanser",
+        "6739-55ab-95a5-823b": "twin-rad-cleanser",
+        "bb21-f914-ecd0-f2b8": "volkite-chierovile"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: [
+        "Vehicle",
+        "Walker",
+        "Character",
+        "Titanic",
+        "Towering",
+        "Chaos",
+        "Abhorrent",
+        "Knight Styrix",
+        "Chaos Questoris Knight Styrix"
+      ],
+      factionKeywords: ["Chaos Knights"],
+      owned: [
+        "Vehicle",
+        "Walker",
+        "Character",
+        "Titanic",
+        "Towering",
+        "Chaos",
+        "Abhorrent",
+        "Knight Styrix",
+        "Chaos Questoris Knight Styrix",
+        "Chaos Knights"
+      ],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 365, 1, 1], [1, null, 380, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "grav-pinned-chaos-knights",
+        "preysight-chaos-knights",
+        "deadly-demise",
+        "damaged",
+        "damaged-objective-control",
+        "harbingers-of-dread-chaos-knights",
+        "super-heavy-walker-chaos-knights"
+      ],
+      profiles: [
+        {
+          name: "Chaos Questoris Knight Styrix",
+          stats: { M: "10\"", T: "11", SV: "3+", W: "26", LD: "6+", OC: "10", INV: "5+" },
+          notes: ""
+        }
+      ],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "graviton-crusher",
+          name: "Graviton crusher",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Graviton crusher",
+              range: "18\"",
+              a: "3",
+              skill: "3+",
+              s: "6",
+              ap: "-1",
+              d: "2",
+              abilities: ["Anti-Vehicle 2+", "Blast"]
+            }
+          ]
+        },
+        {
+          id: "hekaton-siege-claw",
+          name: "Hekaton siege claw",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "8", skill: "3+", s: "10", ap: "-2", d: "3", abilities: [] },
+            { name: "Strike", range: "Melee", a: "4", skill: "3+", s: "20", ap: "-3", d: "8", abilities: [] }
+          ]
+        },
+        {
+          id: "reaper-chainsword",
+          name: "Reaper chainsword",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "12", skill: "3+", s: "9", ap: "-3", d: "2", abilities: [] },
+            { name: "Strike", range: "Melee", a: "4", skill: "3+", s: "14", ap: "-4", d: "6", abilities: [] }
+          ]
+        },
+        {
+          id: "twin-rad-cleanser",
+          name: "Twin rad cleanser",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin rad cleanser",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "2",
+              ap: "0",
+              d: "1",
+              abilities: ["Anti-Infantry 2+", "Ignores Cover", "Torrent", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "volkite-chierovile",
+          name: "Volkite chierovile",
+          type: "ranged",
+          profiles: [
+            { name: "Volkite chierovile", range: "30\"", a: "12", skill: "3+", s: "12", ap: "0", d: "3", abilities: ["Devastating Wounds"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "grav-pinned-chaos-knights",
+          name: "Grav-pinned",
+          label: "Grav-pinned",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "shooting"],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the end of your opponent's next turn:\n  For each enemy INFANTRY unit that was hit by an attack made by the triggering unit by graviton crusher during that shooting sequence:\n    - That unit is grav-pinned.\n    - While the Grav Pinned is active, subtract 2\" from that unit's Move characteristic.\n    - While the Grav Pinned is active, subtract 2 from that unit's Charge rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "preysight-chaos-knights",
+          name: "Preysight (Aura)",
+          label: "Preysight (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "Ranged weapons equipped by friendly WAR DOG models within 6\" of this model gain [IGNORES COVER].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-9 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "harbingers-of-dread-chaos-knights",
+          name: "Harbingers of Dread",
+          label: "Harbingers of Dread",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker-chaos-knights",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Chaos Questoris Knight Styrix",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "graviton-crusher": "Graviton crusher",
+        "hekaton-siege-claw": "Hekaton siege claw",
+        "reaper-chainsword": "Reaper chainsword",
+        "twin-rad-cleanser": "Twin rad cleanser",
+        "volkite-chierovile": "Volkite chierovile"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Chaos Questoris Knight Styrix",
+            label: "Chaos Questoris Knight Styrix",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["graviton-crusher", 1], ["volkite-chierovile", 1]]] },
+              { picks: 1, repeats: false, choices: [[["hekaton-siege-claw", 1], ["twin-rad-cleanser", 1]], [["reaper-chainsword", 1]]] }
+            ],
+            alternate: [],
+            template: [["graviton-crusher", 1], ["reaper-chainsword", 1], ["volkite-chierovile", 1]],
+            bare: 0,
+            caps: [
+              ["graviton-crusher", 1],
+              ["hekaton-siege-claw", 1],
+              ["reaper-chainsword", 1],
+              ["twin-rad-cleanser", 1],
+              ["volkite-chierovile", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "knight-abominant",
+      name: "Knight Abominant",
+      aliases: [],
+      bsdata: ["a78d-828b-302b-1bec"],
+      itemRefs: {
+        "bd23-9709-8dba-312e": "balemace",
+        "dfe8-cea0-8d16-db95": "diabolus-heavy-stubber",
+        "f738-4e10-b894-f056": "electroscourge",
+        "7f9d-c996-4304-d9ab": "volkite-combustor"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Titanic", "Towering", "Abhorrent", "Psyker", "Character", "Chaos", "Knight Abominant"],
+      factionKeywords: ["Chaos Knights"],
+      owned: ["Vehicle", "Walker", "Titanic", "Towering", "Abhorrent", "Psyker", "Character", "Chaos", "Knight Abominant", "Chaos Knights"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 350, 1, 2], [1, null, 370, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "vortex-terrors-chaos-knights",
+        "warp-storms-chaos-knights",
+        "deadly-demise",
+        "damaged",
+        "damaged-objective-control",
+        "harbingers-of-dread-chaos-knights",
+        "super-heavy-walker-chaos-knights"
+      ],
+      profiles: [
+        {
+          name: "Knight Abominant",
+          stats: { M: "10\"", T: "11", SV: "3+", W: "26", LD: "6+", OC: "10", INV: "-" },
+          notes: "Invulnerable save 5+ against ranged attacks"
+        }
+      ],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "balemace",
+          name: "Balemace",
+          type: "melee",
+          profiles: [{ name: "Balemace", range: "Melee", a: "3", skill: "3+", s: "8", ap: "-1", d: "2", abilities: ["Extra Attacks"] }]
+        },
+        {
+          id: "diabolus-heavy-stubber",
+          name: "Diabolus heavy stubber",
+          type: "ranged",
+          profiles: [
+            { name: "Diabolus heavy stubber", range: "36\"", a: "3", skill: "3+", s: "5", ap: "0", d: "1", abilities: ["Rapid Fire 3"] }
+          ]
+        },
+        {
+          id: "electroscourge",
+          name: "Electroscourge",
+          type: "melee",
+          profiles: [
+            { name: "Electroscourge", range: "Melee", a: "9", skill: "3+", s: "10", ap: "-2", d: "3", abilities: ["Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "volkite-combustor",
+          name: "Volkite combustor",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Volkite combustor",
+              range: "30\"",
+              a: "12",
+              skill: "3+",
+              s: "12",
+              ap: "0",
+              d: "3",
+              abilities: ["Ignores Cover", "Devastating Wounds"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "vortex-terrors-chaos-knights",
+          name: "Vortex Terrors (Psychic)",
+          label: "Vortex Terrors (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "At the start of your Shooting phase, select one enemy unit that is within 24\" of this model and visible to this model. That unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "warp-storms-chaos-knights",
+          name: "Warp Storms (Psychic)",
+          label: "Warp Storms (Psychic)",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "At the end of your Movement phase, once per phase per army:\n  For each enemy unit: While this unit is within 9\" of a friendly model with the Warp Storms ability, roll one D6: on a 3+, that unit suffers D3 mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-9 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "harbingers-of-dread-chaos-knights",
+          name: "Harbingers of Dread",
+          label: "Harbingers of Dread",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker-chaos-knights",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Knight Abominant",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        balemace: "Balemace",
+        "diabolus-heavy-stubber": "Diabolus heavy stubber",
+        electroscourge: "Electroscourge",
+        "volkite-combustor": "Volkite combustor"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Knight Abominant",
+            label: "Knight Abominant",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["balemace", 1], ["diabolus-heavy-stubber", 1], ["electroscourge", 1], ["volkite-combustor", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["balemace", 1], ["diabolus-heavy-stubber", 1], ["electroscourge", 1], ["volkite-combustor", 1]],
+            bare: 0,
+            caps: [["balemace", 1], ["diabolus-heavy-stubber", 1], ["electroscourge", 1], ["volkite-combustor", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "knight-desecrator",
+      name: "Knight Desecrator",
+      aliases: [],
+      bsdata: ["7a51-8f1f-7290-d9d2"],
+      itemRefs: {
+        "d6a1-5530-317a-4686": "desecrator-laser-destructor",
+        "2b80-b811-01a8-1562": "diabolus-heavy-stubber-knight-desecrator",
+        "5eca-c264-36cf-172e": "reaper-chainsword",
+        "5623-efa6-bed8-fa42": "warpstrike-claw"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Titanic", "Towering", "Abhorrent", "Character", "Chaos", "Knight Desecrator"],
+      factionKeywords: ["Chaos Knights"],
+      owned: ["Vehicle", "Walker", "Titanic", "Towering", "Abhorrent", "Character", "Chaos", "Knight Desecrator", "Chaos Knights"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 350, 1, 2], [1, null, 370, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "obsessive-ruthlessness-chaos-knights",
+        "taskmaster-chaos-knights",
+        "deadly-demise",
+        "damaged",
+        "damaged-objective-control",
+        "harbingers-of-dread-chaos-knights",
+        "super-heavy-walker-chaos-knights"
+      ],
+      profiles: [
+        {
+          name: "Knight Desecrator",
+          stats: { M: "10\"", T: "11", SV: "3+", W: "26", LD: "6+", OC: "10", INV: "-" },
+          notes: "Invulnerable save 5+ against ranged attacks"
+        }
+      ],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "desecrator-laser-destructor",
+          name: "Desecrator laser destructor",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Desecrator laser destructor",
+              range: "72\"",
+              a: "3",
+              skill: "2+",
+              s: "18",
+              ap: "-4",
+              d: "D6+3",
+              abilities: ["Devastating Wounds (vs Monster / Vehicle)"]
+            }
+          ]
+        },
+        {
+          id: "diabolus-heavy-stubber-knight-desecrator",
+          name: "Diabolus heavy stubber",
+          type: "ranged",
+          profiles: [
+            { name: "Diabolus heavy stubber", range: "36\"", a: "3", skill: "2+", s: "5", ap: "0", d: "1", abilities: ["Rapid Fire 3"] }
+          ]
+        },
+        {
+          id: "reaper-chainsword",
+          name: "Reaper chainsword",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "12", skill: "3+", s: "9", ap: "-3", d: "2", abilities: [] },
+            { name: "Strike", range: "Melee", a: "4", skill: "3+", s: "14", ap: "-4", d: "6", abilities: [] }
+          ]
+        },
+        {
+          id: "warpstrike-claw",
+          name: "Warpstrike claw",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "8", skill: "3+", s: "10", ap: "-2", d: "3", abilities: [] },
+            { name: "Strike", range: "Melee", a: "4", skill: "3+", s: "20", ap: "-3", d: "8", abilities: [] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "obsessive-ruthlessness-chaos-knights",
+          name: "Obsessive Ruthlessness",
+          label: "Obsessive Ruthlessness",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While making ranged attacks against MONSTER or VEHICLE targets:\n  - This unit ignores any modifiers to its Ballistic Skill characteristics.\n  - This unit ignores any modifiers to its Hit and Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "taskmaster-chaos-knights",
+          name: "Taskmaster (Aura)",
+          label: "Taskmaster (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While making ranged attacks, you can re-roll Hit rolls of 1 for attacks made by friendly WAR DOG models within 9\" of this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-9 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "harbingers-of-dread-chaos-knights",
+          name: "Harbingers of Dread",
+          label: "Harbingers of Dread",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker-chaos-knights",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Knight Desecrator",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "desecrator-laser-destructor": "Desecrator laser destructor",
+        "diabolus-heavy-stubber-knight-desecrator": "Diabolus heavy stubber",
+        "reaper-chainsword": "Reaper chainsword",
+        "warpstrike-claw": "Warpstrike claw"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Knight Desecrator",
+            label: "Knight Desecrator",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["desecrator-laser-destructor", 1], ["diabolus-heavy-stubber-knight-desecrator", 1]]] },
+              { picks: 1, repeats: false, choices: [[["reaper-chainsword", 1]], [["warpstrike-claw", 1]]] }
+            ],
+            alternate: [],
+            template: [["desecrator-laser-destructor", 1], ["diabolus-heavy-stubber-knight-desecrator", 1], ["reaper-chainsword", 1]],
+            bare: 0,
+            caps: [
+              ["desecrator-laser-destructor", 1],
+              ["diabolus-heavy-stubber-knight-desecrator", 1],
+              ["reaper-chainsword", 1],
+              ["warpstrike-claw", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "knight-despoiler",
+      name: "Knight Despoiler",
+      aliases: [],
+      bsdata: ["0119-8c04-435e-c782"],
+      itemRefs: {
+        "e0dc-e414-aa41-8ebd": "daemonbreath-meltagun",
+        "3f43-5865-ddd8-ea87": "daemonbreath-thermal-cannon",
+        "a0e9-d24d-0927-8670": "despoiler-battle-cannon",
+        "89c4-132e-6ad6-2a08": "despoiler-gatling-cannon",
+        "dfe8-cea0-8d16-db95": "diabolus-heavy-stubber",
+        "a37b-438f-7e62-486e": "havoc-missile-pod",
+        "f4a1-7f17-ec57-6c69": "heavy-darkflamer",
+        "08ba-94c4-8833-a27d": "hellstorm-autocannons",
+        "5eca-c264-36cf-172e": "reaper-chainsword",
+        "005c-b2d1-4432-415a": "ruinspear-rocket-pod",
+        "3f41-4b71-a07b-506a": "titanic-feet",
+        "52fe-84a1-27cf-c9ce": "titanic-feet",
+        "5623-efa6-bed8-fa42": "warpstrike-claw"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Titanic", "Towering", "Abhorrent", "Character", "Chaos", "Knight Despoiler"],
+      factionKeywords: ["Chaos Knights"],
+      owned: ["Vehicle", "Walker", "Titanic", "Towering", "Abhorrent", "Character", "Chaos", "Knight Despoiler", "Chaos Knights"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 360, 1, 1], [1, null, 390, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [["despoiler-battle-cannon", 10], ["despoiler-gatling-cannon", 25]],
+      abilityIds: [
+        "deadly-demise",
+        "dread-dominion-chaos-knights",
+        "seething-hatred-chaos-knights",
+        "damaged",
+        "damaged-objective-control",
+        "harbingers-of-dread-chaos-knights",
+        "super-heavy-walker-chaos-knights"
+      ],
+      profiles: [
+        {
+          name: "Knight Despoiler",
+          stats: { M: "10\"", T: "11", SV: "3+", W: "26", LD: "6+", OC: "10", INV: "-" },
+          notes: "Invulnerable save 5+ against ranged attacks"
+        }
+      ],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "daemonbreath-meltagun",
+          name: "Daemonbreath meltagun",
+          type: "ranged",
+          profiles: [
+            { name: "Daemonbreath meltagun", range: "12\"", a: "1", skill: "3+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2"] }
+          ]
+        },
+        {
+          id: "daemonbreath-thermal-cannon",
+          name: "Daemonbreath thermal cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Daemonbreath thermal cannon",
+              range: "24\"",
+              a: "2D3",
+              skill: "3+",
+              s: "12",
+              ap: "-4",
+              d: "D6",
+              abilities: ["Blast", "Melta 6"]
+            }
+          ]
+        },
+        {
+          id: "despoiler-battle-cannon",
+          name: "Despoiler battle cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Despoiler battle cannon",
+              range: "72\"",
+              a: "D6+3",
+              skill: "3+",
+              s: "10",
+              ap: "-1",
+              d: "3",
+              abilities: ["Blast", "Rapid Fire D6+3"]
+            }
+          ]
+        },
+        {
+          id: "despoiler-gatling-cannon",
+          name: "Despoiler gatling cannon",
+          type: "ranged",
+          profiles: [{ name: "Despoiler gatling cannon", range: "36\"", a: "18", skill: "3+", s: "6", ap: "-2", d: "2", abilities: [] }]
+        },
+        {
+          id: "diabolus-heavy-stubber",
+          name: "Diabolus heavy stubber",
+          type: "ranged",
+          profiles: [
+            { name: "Diabolus heavy stubber", range: "36\"", a: "3", skill: "3+", s: "5", ap: "0", d: "1", abilities: ["Rapid Fire 3"] }
+          ]
+        },
+        {
+          id: "havoc-missile-pod",
+          name: "Havoc missile pod",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Havoc missile pod",
+              range: "48\"",
+              a: "D6+1",
+              skill: "3+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Blast", "Indirect Fire"]
+            }
+          ]
+        },
+        {
+          id: "heavy-darkflamer",
+          name: "Heavy darkflamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Heavy darkflamer",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "5",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "hellstorm-autocannons",
+          name: "Hellstorm autocannons",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Hellstorm autocannons",
+              range: "48\"",
+              a: "3",
+              skill: "3+",
+              s: "7",
+              ap: "-1",
+              d: "2",
+              abilities: ["Anti-Fly 2+", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "reaper-chainsword",
+          name: "Reaper chainsword",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "12", skill: "3+", s: "9", ap: "-3", d: "2", abilities: [] },
+            { name: "Strike", range: "Melee", a: "4", skill: "3+", s: "14", ap: "-4", d: "6", abilities: [] }
+          ]
+        },
+        {
+          id: "ruinspear-rocket-pod",
+          name: "Ruinspear rocket pod",
+          type: "ranged",
+          profiles: [{ name: "Ruinspear rocket pod", range: "48\"", a: "3", skill: "3+", s: "8", ap: "-2", d: "D6", abilities: [] }]
+        },
+        {
+          id: "titanic-feet",
+          name: "Titanic feet",
+          type: "melee",
+          profiles: [{ name: "Titanic feet", range: "Melee", a: "4", skill: "4+", s: "8", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "warpstrike-claw",
+          name: "Warpstrike claw",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "8", skill: "3+", s: "10", ap: "-2", d: "3", abilities: [] },
+            { name: "Strike", range: "Melee", a: "4", skill: "3+", s: "20", ap: "-3", d: "8", abilities: [] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "dread-dominion-chaos-knights",
+          name: "Dread Dominion (Aura)",
+          label: "Dread Dominion (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "Improve the Leadership characteristic of friendly WAR DOG models within 9\" of this model by 1.\nImprove the Objective Control characteristic of friendly WAR DOG models within 9\" of this model by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "seething-hatred-chaos-knights",
+          name: "Seething Hatred",
+          label: "Seething Hatred",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "When this unit is selected to shoot, you can use this ability or when this unit is selected to fight, you can use this ability, until the attacking unit finishes resolving its attacks:\n  Choose one of the following:\n    - You can re-roll one Hit roll.\n    - You can re-roll one Wound roll.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-9 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "harbingers-of-dread-chaos-knights",
+          name: "Harbingers of Dread",
+          label: "Harbingers of Dread",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker-chaos-knights",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Knight Despoiler",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "daemonbreath-meltagun": "Daemonbreath meltagun",
+        "daemonbreath-thermal-cannon": "Daemonbreath thermal cannon",
+        "despoiler-battle-cannon": "Despoiler battle cannon",
+        "despoiler-gatling-cannon": "Despoiler gatling cannon",
+        "diabolus-heavy-stubber": "Diabolus heavy stubber",
+        "havoc-missile-pod": "Havoc missile pod",
+        "heavy-darkflamer": "Heavy darkflamer",
+        "hellstorm-autocannons": "Hellstorm autocannons",
+        "reaper-chainsword": "Reaper chainsword",
+        "ruinspear-rocket-pod": "Ruinspear rocket pod",
+        "titanic-feet": "Titanic feet",
+        "warpstrike-claw": "Warpstrike claw"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Knight Despoiler",
+            label: "Knight Despoiler",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[], [["havoc-missile-pod", 1]], [["hellstorm-autocannons", 1]], [["ruinspear-rocket-pod", 1]]]
+              },
+              { picks: 1, repeats: false, choices: [[["daemonbreath-meltagun", 1]], [["diabolus-heavy-stubber", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["daemonbreath-thermal-cannon", 1]],
+                  [["despoiler-battle-cannon", 1], ["diabolus-heavy-stubber", 1]],
+                  [["despoiler-gatling-cannon", 1], ["heavy-darkflamer", 1]],
+                  [["reaper-chainsword", 1]]
+                ]
+              },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["daemonbreath-thermal-cannon", 1]],
+                  [["despoiler-battle-cannon", 1], ["diabolus-heavy-stubber", 1]],
+                  [["despoiler-gatling-cannon", 1], ["heavy-darkflamer", 1]],
+                  [["warpstrike-claw", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["titanic-feet", 1]]] }
+            ],
+            alternate: [],
+            template: [["daemonbreath-meltagun", 1], ["reaper-chainsword", 1], ["titanic-feet", 1], ["warpstrike-claw", 1]],
+            bare: 0,
+            caps: [
+              ["daemonbreath-meltagun", 1],
+              ["daemonbreath-thermal-cannon", 2],
+              ["despoiler-battle-cannon", 2],
+              ["despoiler-gatling-cannon", 2],
+              ["diabolus-heavy-stubber", 3],
+              ["havoc-missile-pod", 1],
+              ["heavy-darkflamer", 2],
+              ["hellstorm-autocannons", 1],
+              ["reaper-chainsword", 1],
+              ["ruinspear-rocket-pod", 1],
+              ["titanic-feet", 1],
+              ["warpstrike-claw", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        { models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [3], [3], [0]] }]], unit: [] } }] }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "knight-rampager",
+      name: "Knight Rampager",
+      aliases: [],
+      bsdata: ["61e0-e55b-1926-44df"],
+      itemRefs: {
+        "dfe8-cea0-8d16-db95": "diabolus-heavy-stubber",
+        "e420-9e00-9c96-ce4a": "reaper-chainsword-knight-rampager",
+        "fe5b-e66a-4aa7-62e": "warpstrike-claw-knight-rampager"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Titanic", "Towering", "Abhorrent", "Character", "Chaos", "Knight Rampager"],
+      factionKeywords: ["Chaos Knights"],
+      owned: ["Vehicle", "Walker", "Titanic", "Towering", "Abhorrent", "Character", "Chaos", "Knight Rampager", "Chaos Knights"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 350, 1, 2], [1, null, 370, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "bloodlust-chaos-knights",
+        "frenzied-rampage-chaos-knights",
+        "deadly-demise",
+        "damaged",
+        "damaged-objective-control",
+        "harbingers-of-dread-chaos-knights",
+        "super-heavy-walker-chaos-knights"
+      ],
+      profiles: [
+        {
+          name: "Knight Rampager",
+          stats: { M: "12\"", T: "11", SV: "3+", W: "26", LD: "6+", OC: "10", INV: "-" },
+          notes: "Invulnerable save 5+ against ranged attacks"
+        }
+      ],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "diabolus-heavy-stubber",
+          name: "Diabolus heavy stubber",
+          type: "ranged",
+          profiles: [
+            { name: "Diabolus heavy stubber", range: "36\"", a: "3", skill: "3+", s: "5", ap: "0", d: "1", abilities: ["Rapid Fire 3"] }
+          ]
+        },
+        {
+          id: "reaper-chainsword-knight-rampager",
+          name: "Reaper chainsword",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "18", skill: "2+", s: "9", ap: "-3", d: "2", abilities: ["Sustained Hits 1"] },
+            { name: "Strike", range: "Melee", a: "6", skill: "2+", s: "14", ap: "-4", d: "6", abilities: ["Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "warpstrike-claw-knight-rampager",
+          name: "Warpstrike claw",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "12", skill: "2+", s: "10", ap: "-2", d: "3", abilities: ["Sustained Hits 1"] },
+            { name: "Strike", range: "Melee", a: "6", skill: "2+", s: "20", ap: "-3", d: "8", abilities: ["Sustained Hits 1"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "bloodlust-chaos-knights",
+          name: "Bloodlust",
+          label: "Bloodlust",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "charge", "fight"],
+          text: "When this unit ends a Charge move, until the end of the turn, melee weapons equipped by this model gain [DEVASTATING WOUNDS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "frenzied-rampage-chaos-knights",
+          name: "Frenzied Rampage (Aura)",
+          label: "Frenzied Rampage (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "While making melee attacks, you can re-roll Hit rolls of 1 for attacks made by friendly WAR DOG models within 9\" of this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-9 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "harbingers-of-dread-chaos-knights",
+          name: "Harbingers of Dread",
+          label: "Harbingers of Dread",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker-chaos-knights",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Knight Rampager",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "diabolus-heavy-stubber": "Diabolus heavy stubber",
+        "reaper-chainsword-knight-rampager": "Reaper chainsword",
+        "warpstrike-claw-knight-rampager": "Warpstrike claw"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Knight Rampager",
+            label: "Knight Rampager",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["diabolus-heavy-stubber", 1], ["reaper-chainsword-knight-rampager", 1], ["warpstrike-claw-knight-rampager", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["diabolus-heavy-stubber", 1], ["reaper-chainsword-knight-rampager", 1], ["warpstrike-claw-knight-rampager", 1]],
+            bare: 0,
+            caps: [["diabolus-heavy-stubber", 1], ["reaper-chainsword-knight-rampager", 1], ["warpstrike-claw-knight-rampager", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "knight-ruinator",
+      name: "Knight Ruinator",
+      aliases: [],
+      bsdata: ["c0a2-eb65-6d34-5bc6"],
+      itemRefs: {
+        "b4ca-3419-c219-f429": "darkflame-lance",
+        "f075-4ccc-9a91-5e6d": "fellbore",
+        "9e94-b7d4-ec7f-9163": "terrorpulse-missiles"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Titanic", "Towering", "Abhorrent", "Character", "Chaos", "Knight Ruinator"],
+      factionKeywords: ["Chaos Knights"],
+      owned: ["Vehicle", "Walker", "Titanic", "Towering", "Abhorrent", "Character", "Chaos", "Knight Ruinator", "Chaos Knights"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 325, 1, 2], [1, null, 345, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "close-range-killers-chaos-knights",
+        "methodical-destruction-chaos-knights",
+        "deadly-demise",
+        "damaged",
+        "damaged-objective-control",
+        "harbingers-of-dread-chaos-knights",
+        "super-heavy-walker-chaos-knights"
+      ],
+      profiles: [
+        {
+          name: "Knight Ruinator",
+          stats: { M: "10\"", T: "11", SV: "3+", W: "26", LD: "6+", OC: "10", INV: "-" },
+          notes: "Invulnerable save 5+ against ranged attacks"
+        }
+      ],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "darkflame-lance",
+          name: "Darkflame lance",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Darkflame lance",
+              range: "18\"",
+              a: "D6+6",
+              skill: "N/A",
+              s: "8",
+              ap: "-1",
+              d: "2",
+              abilities: ["Torrent", "Ignores Cover"]
+            }
+          ]
+        },
+        {
+          id: "fellbore",
+          name: "Fellbore",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "10", skill: "3+", s: "9", ap: "-2", d: "2", abilities: [] },
+            {
+              name: "Strike",
+              range: "Melee",
+              a: "4",
+              skill: "3+",
+              s: "14",
+              ap: "-3",
+              d: "6",
+              abilities: ["Anti-Monster 2+", "Anti-Vehicle 2+"]
+            }
+          ]
+        },
+        {
+          id: "terrorpulse-missiles",
+          name: "Terrorpulse missiles",
+          type: "ranged",
+          profiles: [
+            { name: "Terrorpulse missiles", range: "36\"", a: "D6+6", skill: "3+", s: "8", ap: "-2", d: "2", abilities: ["Blast"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "close-range-killers-chaos-knights",
+          name: "Close-range Killers (Aura)",
+          label: "Close-range Killers (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "If the target is the closest eligible target, improve the Armour Penetration characteristic of friendly WAR DOG models within 9\" of this model by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "methodical-destruction-chaos-knights",
+          name: "Methodical Destruction",
+          label: "Methodical Destruction",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "shooting", "fight"],
+          text: "At the start of the first battle round:\n  - Select one enemy unit (referred to below as the victim selection) (your Victim target). When your Victim target is destroyed, you must select one enemy unit (referred to below as the victim selection) to replace it. Only one such designation can be active for this unit. For the rest of the battle, each time this model makes an attack against it, while this unit is a victim, you can re-roll Wound rolls for attacks made by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-9 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "harbingers-of-dread-chaos-knights",
+          name: "Harbingers of Dread",
+          label: "Harbingers of Dread",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker-chaos-knights",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Knight Ruinator",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "darkflame-lance": "Darkflame lance", fellbore: "Fellbore", "terrorpulse-missiles": "Terrorpulse missiles" },
+      loadout: {
+        rows: [
+          {
+            name: "Knight Ruinator",
+            label: "Knight Ruinator",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["darkflame-lance", 1], ["fellbore", 1], ["terrorpulse-missiles", 1]]] }],
+            alternate: [],
+            template: [["darkflame-lance", 1], ["fellbore", 1], ["terrorpulse-missiles", 1]],
+            bare: 0,
+            caps: [["darkflame-lance", 1], ["fellbore", 1], ["terrorpulse-missiles", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "knight-tyrant",
+      name: "Knight Tyrant",
+      aliases: [],
+      bsdata: ["87ea-c7bd-6df0-f056"],
+      itemRefs: {
+        "da60-a5c3-ed49-2cc9": "brimstone-volcano-lance",
+        "daf1-6516-6b59-4ce4": "darkflame-cannon",
+        "066b-50ed-3045-b896": "ectoplasma-decimator",
+        "fb24-d907-e7e7-04f7": "gheiststrike-missile-launcher",
+        "3f41-4b71-a07b-506a": "titanic-feet",
+        "52fe-84a1-27cf-c9ce": "titanic-feet",
+        "65a3-e04c-fa08-2a01": "twin-daemonbreath-meltagun",
+        "6a8b-6d2e-fd7b-5e12": "twin-desecrator-cannon",
+        "a924-08dd-fd49-8121": "warpshock-harpoon"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Titanic", "Towering", "Character", "Chaos", "Knight Tyrant"],
+      factionKeywords: ["Chaos Knights"],
+      owned: ["Vehicle", "Walker", "Titanic", "Towering", "Character", "Chaos", "Knight Tyrant", "Chaos Knights"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 390, 1, 1], [1, null, 410, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "bastion-of-corruption-chaos-knights",
+        "infernal-aegis-chaos-knights",
+        "deadly-demise",
+        "damaged",
+        "damaged-objective-control",
+        "harbingers-of-dread-chaos-knights",
+        "super-heavy-walker-chaos-knights"
+      ],
+      profiles: [
+        {
+          name: "Knight Tyrant",
+          stats: { M: "8\"", T: "12", SV: "3+", W: "28", LD: "6+", OC: "10", INV: "-" },
+          notes: "Invulnerable save 5+ against ranged attacks"
+        }
+      ],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "brimstone-volcano-lance",
+          name: "Brimstone volcano lance",
+          type: "ranged",
+          profiles: [
+            { name: "Brimstone volcano lance", range: "60\"", a: "D3", skill: "3+", s: "20", ap: "-5", d: "D6+8", abilities: ["Blast"] }
+          ]
+        },
+        {
+          id: "darkflame-cannon",
+          name: "Darkflame cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Darkflame cannon",
+              range: "18\"",
+              a: "3D6",
+              skill: "N/A",
+              s: "8",
+              ap: "-1",
+              d: "2",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "ectoplasma-decimator",
+          name: "Ectoplasma decimator",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "36\"", a: "D6+3", skill: "3+", s: "8", ap: "-3", d: "2", abilities: ["Blast"] },
+            { name: "Supercharge", range: "36\"", a: "D6+3", skill: "3+", s: "9", ap: "-4", d: "3", abilities: ["Blast", "Hazardous"] }
+          ]
+        },
+        {
+          id: "gheiststrike-missile-launcher",
+          name: "Gheiststrike missile launcher",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Gheiststrike missile launcher",
+              range: "72\"",
+              a: "1",
+              skill: "3+",
+              s: "12",
+              ap: "-6",
+              d: "D6+1",
+              abilities: ["Anti-Titanic 4+", "Devastating Wounds"]
+            }
+          ]
+        },
+        {
+          id: "titanic-feet",
+          name: "Titanic feet",
+          type: "melee",
+          profiles: [{ name: "Titanic feet", range: "Melee", a: "4", skill: "4+", s: "8", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "twin-daemonbreath-meltagun",
+          name: "Twin daemonbreath meltagun",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin daemonbreath meltagun",
+              range: "12\"",
+              a: "1",
+              skill: "3+",
+              s: "9",
+              ap: "-4",
+              d: "D6",
+              abilities: ["Melta 2", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "twin-desecrator-cannon",
+          name: "Twin Desecrator cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin Desecrator cannon",
+              range: "36\"",
+              a: "D6",
+              skill: "3+",
+              s: "6",
+              ap: "0",
+              d: "1",
+              abilities: ["Blast", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "warpshock-harpoon",
+          name: "Warpshock harpoon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Warpshock harpoon",
+              range: "12\"",
+              a: "D3",
+              skill: "3+",
+              s: "24",
+              ap: "-6",
+              d: "12",
+              abilities: ["Blast", "Devastating Wounds"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "bastion-of-corruption-chaos-knights",
+          name: "Bastion of Corruption",
+          label: "Bastion of Corruption",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Enemy units cannot be set up on the battlefield from Strategic Reserves within 12\" of this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "infernal-aegis-chaos-knights",
+          name: "Infernal Aegis (Aura)",
+          label: "Infernal Aegis (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this unit selects its targets, while a friendly WAR DOG unit is within 6\" of this model, that unit has the Benefit of Cover.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6+2",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-10 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "harbingers-of-dread-chaos-knights",
+          name: "Harbingers of Dread",
+          label: "Harbingers of Dread",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker-chaos-knights",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Knight Tyrant",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "brimstone-volcano-lance": "Brimstone volcano lance",
+        "darkflame-cannon": "Darkflame cannon",
+        "ectoplasma-decimator": "Ectoplasma decimator",
+        "gheiststrike-missile-launcher": "Gheiststrike missile launcher",
+        "titanic-feet": "Titanic feet",
+        "twin-daemonbreath-meltagun": "Twin daemonbreath meltagun",
+        "twin-desecrator-cannon": "Twin Desecrator cannon",
+        "warpshock-harpoon": "Warpshock harpoon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Knight Tyrant",
+            label: "Knight Tyrant",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["brimstone-volcano-lance", 1], ["ectoplasma-decimator", 1]],
+                  [["darkflame-cannon", 1], ["warpshock-harpoon", 1]]
+                ]
+              },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["gheiststrike-missile-launcher", 1], ["twin-desecrator-cannon", 2]],
+                  [["gheiststrike-missile-launcher", 2], ["twin-desecrator-cannon", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["titanic-feet", 1], ["twin-daemonbreath-meltagun", 2]]] }
+            ],
+            alternate: [],
+            template: [
+              ["brimstone-volcano-lance", 1],
+              ["ectoplasma-decimator", 1],
+              ["gheiststrike-missile-launcher", 2],
+              ["titanic-feet", 1],
+              ["twin-daemonbreath-meltagun", 2],
+              ["twin-desecrator-cannon", 1]
+            ],
+            bare: 0,
+            caps: [
+              ["brimstone-volcano-lance", 1],
+              ["darkflame-cannon", 1],
+              ["ectoplasma-decimator", 1],
+              ["titanic-feet", 1],
+              ["warpshock-harpoon", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [1], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "war-dog-brigand",
+      name: "War Dog Brigand",
+      aliases: [],
+      bsdata: ["753d-4e02-eda3-4809"],
+      itemRefs: {
+        "6638-278a-5331-d1ff": "armoured-feet",
+        "a30d-6752-d912-315e": "avenger-chaincannon",
+        "0b63-2988-ec78-7913": "daemonbreath-spear",
+        "dfe8-cea0-8d16-db95": "diabolus-heavy-stubber",
+        "773c-c2e1-0261-d8f4": "havoc-multi-launcher"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Chaos", "War Dog", "Brigand", "War Dog Brigand"],
+      factionKeywords: ["Chaos Knights"],
+      owned: ["Vehicle", "Walker", "Chaos", "War Dog", "Brigand", "War Dog Brigand", "Chaos Knights"],
+      detachmentKeywords: [["Battleline", "houndpack-lance"]],
+      choiceKeywords: [["Character", "houndpack-lance-keyword-houndpack-lance"]],
+      characterBase: false,
+      points: [[1, null, 135, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["brigand-chaos-knights", "deadly-demise", "damaged", "damaged-objective-control", "harbingers-of-dread-chaos-knights"],
+      profiles: [
+        {
+          name: "War Dog Brigand",
+          stats: { M: "12\"", T: "9", SV: "3+", W: "14", LD: "7+", OC: "6", INV: "-" },
+          notes: "Invulnerable save 5+ against ranged attacks"
+        }
+      ],
+      base: "100mm",
+      weapons: [
+        {
+          id: "armoured-feet",
+          name: "Armoured feet",
+          type: "melee",
+          profiles: [{ name: "Armoured feet", range: "Melee", a: "4", skill: "3+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "avenger-chaincannon",
+          name: "Avenger chaincannon",
+          type: "ranged",
+          profiles: [{ name: "Avenger chaincannon", range: "24\"", a: "12", skill: "3+", s: "6", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "daemonbreath-spear",
+          name: "Daemonbreath spear",
+          type: "ranged",
+          profiles: [{ name: "Daemonbreath spear", range: "18\"", a: "2", skill: "3+", s: "12", ap: "-4", d: "D6", abilities: ["Melta 4"] }]
+        },
+        {
+          id: "diabolus-heavy-stubber",
+          name: "Diabolus heavy stubber",
+          type: "ranged",
+          profiles: [
+            { name: "Diabolus heavy stubber", range: "36\"", a: "3", skill: "3+", s: "5", ap: "0", d: "1", abilities: ["Rapid Fire 3"] }
+          ]
+        },
+        {
+          id: "havoc-multi-launcher",
+          name: "Havoc multi-launcher",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Havoc multi-launcher",
+              range: "48\"",
+              a: "D6",
+              skill: "3+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Blast", "Indirect Fire"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "brigand-chaos-knights",
+          name: "Brigand",
+          label: "Brigand",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While making ranged attacks, while the target is within range of an objective marker, ranged weapons equipped by this model gain [IGNORES COVER].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-5 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -3 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "harbingers-of-dread-chaos-knights",
+          name: "Harbingers of Dread",
+          label: "Harbingers of Dread",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "War Dog Brigand",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-feet": "Armoured feet",
+        "avenger-chaincannon": "Avenger chaincannon",
+        "daemonbreath-spear": "Daemonbreath spear",
+        "diabolus-heavy-stubber": "Diabolus heavy stubber",
+        "havoc-multi-launcher": "Havoc multi-launcher"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "War Dog Brigand",
+            label: "War Dog Brigand",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["armoured-feet", 1], ["avenger-chaincannon", 1], ["daemonbreath-spear", 1]]] },
+              { picks: 1, repeats: false, choices: [[["diabolus-heavy-stubber", 1]], [["havoc-multi-launcher", 1]]] }
+            ],
+            alternate: [],
+            template: [["armoured-feet", 1], ["avenger-chaincannon", 1], ["daemonbreath-spear", 1], ["diabolus-heavy-stubber", 1]],
+            bare: 0,
+            caps: [
+              ["armoured-feet", 1],
+              ["avenger-chaincannon", 1],
+              ["daemonbreath-spear", 1],
+              ["diabolus-heavy-stubber", 1],
+              ["havoc-multi-launcher", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "war-dog-executioner",
+      name: "War Dog Executioner",
+      aliases: [],
+      bsdata: ["8df0-fc3c-8ced-ffce"],
+      itemRefs: {
+        "6638-278a-5331-d1ff": "armoured-feet",
+        "e0dc-e414-aa41-8ebd": "daemonbreath-meltagun",
+        "dfe8-cea0-8d16-db95": "diabolus-heavy-stubber",
+        "7193-1dfe-7721-ecbd": "war-dog-autocannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Chaos", "War Dog", "Executioner", "War Dog Executioner"],
+      factionKeywords: ["Chaos Knights"],
+      owned: ["Vehicle", "Walker", "Chaos", "War Dog", "Executioner", "War Dog Executioner", "Chaos Knights"],
+      detachmentKeywords: [["Battleline", "houndpack-lance"]],
+      choiceKeywords: [["Character", "houndpack-lance-keyword-houndpack-lance"]],
+      characterBase: false,
+      points: [[1, null, 130, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "executioner-chaos-knights",
+        "deadly-demise",
+        "damaged",
+        "damaged-objective-control",
+        "harbingers-of-dread-chaos-knights"
+      ],
+      profiles: [
+        {
+          name: "War Dog Executioner",
+          stats: { M: "12\"", T: "9", SV: "3+", W: "14", LD: "7+", OC: "6", INV: "-" },
+          notes: "Invulnerable save 5+ against ranged attacks"
+        }
+      ],
+      base: "100mm",
+      weapons: [
+        {
+          id: "armoured-feet",
+          name: "Armoured feet",
+          type: "melee",
+          profiles: [{ name: "Armoured feet", range: "Melee", a: "4", skill: "3+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "daemonbreath-meltagun",
+          name: "Daemonbreath meltagun",
+          type: "ranged",
+          profiles: [
+            { name: "Daemonbreath meltagun", range: "12\"", a: "1", skill: "3+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2"] }
+          ]
+        },
+        {
+          id: "diabolus-heavy-stubber",
+          name: "Diabolus heavy stubber",
+          type: "ranged",
+          profiles: [
+            { name: "Diabolus heavy stubber", range: "36\"", a: "3", skill: "3+", s: "5", ap: "0", d: "1", abilities: ["Rapid Fire 3"] }
+          ]
+        },
+        {
+          id: "war-dog-autocannon",
+          name: "War Dog autocannon",
+          type: "ranged",
+          profiles: [{ name: "War Dog autocannon", range: "48\"", a: "4", skill: "3+", s: "9", ap: "-1", d: "3", abilities: [] }]
+        },
+        {
+          id: "war-dog-autocannon",
+          name: "War Dog autocannon",
+          type: "ranged",
+          profiles: [{ name: "War Dog autocannon", range: "48\"", a: "4", skill: "3+", s: "9", ap: "-1", d: "3", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "executioner-chaos-knights",
+          name: "Executioner",
+          label: "Executioner",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While the target unit is Below Half-strength, add 1 to this unit's Hit rolls.\nIf this model has destroyed one or more enemy units with those attacks, enemy units within 3\" of that unit must take a Battle-shock test.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-5 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -3 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "harbingers-of-dread-chaos-knights",
+          name: "Harbingers of Dread",
+          label: "Harbingers of Dread",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "War Dog Executioner",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-feet": "Armoured feet",
+        "daemonbreath-meltagun": "Daemonbreath meltagun",
+        "diabolus-heavy-stubber": "Diabolus heavy stubber",
+        "war-dog-autocannon": "War Dog autocannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "War Dog Executioner",
+            label: "War Dog Executioner",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["armoured-feet", 1], ["war-dog-autocannon", 2]]] },
+              { picks: 1, repeats: false, choices: [[["daemonbreath-meltagun", 1]], [["diabolus-heavy-stubber", 1]]] }
+            ],
+            alternate: [],
+            template: [["armoured-feet", 1], ["diabolus-heavy-stubber", 1], ["war-dog-autocannon", 2]],
+            bare: 0,
+            caps: [["armoured-feet", 1], ["daemonbreath-meltagun", 1], ["diabolus-heavy-stubber", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "war-dog-huntsman",
+      name: "War Dog Huntsman",
+      aliases: [],
+      bsdata: ["6e6d-7950-ce6d-4cd4"],
+      itemRefs: {
+        "e0dc-e414-aa41-8ebd": "daemonbreath-meltagun",
+        "0b63-2988-ec78-7913": "daemonbreath-spear",
+        "dfe8-cea0-8d16-db95": "diabolus-heavy-stubber",
+        "34bd-d83f-3753-d642": "reaper-chaintalon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Chaos", "War Dog", "Huntsman", "War Dog Huntsman"],
+      factionKeywords: ["Chaos Knights"],
+      owned: ["Vehicle", "Walker", "Chaos", "War Dog", "Huntsman", "War Dog Huntsman", "Chaos Knights"],
+      detachmentKeywords: [["Battleline", "houndpack-lance"]],
+      choiceKeywords: [["Character", "houndpack-lance-keyword-houndpack-lance"]],
+      characterBase: false,
+      points: [[1, null, 135, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["deadly-demise", "huntsman-chaos-knights", "damaged", "damaged-objective-control", "harbingers-of-dread-chaos-knights"],
+      profiles: [
+        {
+          name: "War Dog Huntsman",
+          stats: { M: "12\"", T: "9", SV: "3+", W: "14", LD: "7+", OC: "6", INV: "-" },
+          notes: "Invulnerable save 5+ against ranged attacks"
+        }
+      ],
+      base: "100mm",
+      weapons: [
+        {
+          id: "daemonbreath-meltagun",
+          name: "Daemonbreath meltagun",
+          type: "ranged",
+          profiles: [
+            { name: "Daemonbreath meltagun", range: "12\"", a: "1", skill: "3+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2"] }
+          ]
+        },
+        {
+          id: "daemonbreath-spear",
+          name: "Daemonbreath spear",
+          type: "ranged",
+          profiles: [{ name: "Daemonbreath spear", range: "18\"", a: "2", skill: "3+", s: "12", ap: "-4", d: "D6", abilities: ["Melta 4"] }]
+        },
+        {
+          id: "diabolus-heavy-stubber",
+          name: "Diabolus heavy stubber",
+          type: "ranged",
+          profiles: [
+            { name: "Diabolus heavy stubber", range: "36\"", a: "3", skill: "3+", s: "5", ap: "0", d: "1", abilities: ["Rapid Fire 3"] }
+          ]
+        },
+        {
+          id: "reaper-chaintalon",
+          name: "Reaper chaintalon",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "8", skill: "3+", s: "8", ap: "-2", d: "1", abilities: [] },
+            { name: "Strike", range: "Melee", a: "4", skill: "3+", s: "10", ap: "-3", d: "3", abilities: [] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "huntsman-chaos-knights",
+          name: "Huntsman",
+          label: "Huntsman",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "Against MONSTER or VEHICLE targets, you can re-roll Wound rolls for attacks made by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-5 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -3 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "harbingers-of-dread-chaos-knights",
+          name: "Harbingers of Dread",
+          label: "Harbingers of Dread",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "War Dog Huntsman",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "daemonbreath-meltagun": "Daemonbreath meltagun",
+        "daemonbreath-spear": "Daemonbreath spear",
+        "diabolus-heavy-stubber": "Diabolus heavy stubber",
+        "reaper-chaintalon": "Reaper chaintalon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "War Dog Huntsman",
+            label: "War Dog Huntsman",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["daemonbreath-meltagun", 1]], [["diabolus-heavy-stubber", 1]]] },
+              { picks: 1, repeats: false, choices: [[["daemonbreath-spear", 1], ["reaper-chaintalon", 1]]] }
+            ],
+            alternate: [],
+            template: [["daemonbreath-spear", 1], ["diabolus-heavy-stubber", 1], ["reaper-chaintalon", 1]],
+            bare: 0,
+            caps: [["daemonbreath-meltagun", 1], ["daemonbreath-spear", 1], ["diabolus-heavy-stubber", 1], ["reaper-chaintalon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "war-dog-karnivore",
+      name: "War Dog Karnivore",
+      aliases: [],
+      bsdata: ["e96b-ac98-7fd2-a155"],
+      itemRefs: {
+        "dfe8-cea0-8d16-db95": "diabolus-heavy-stubber",
+        "773c-c2e1-0261-d8f4": "havoc-multi-launcher",
+        "efec-643e-117d-a977": "reaper-chaintalon-war-dog-karnivore",
+        "2a1d-e15f-408e-7660": "slaughterclaw-war-dog-karnivore"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Chaos", "War Dog", "Karnivore", "War Dog Karnivore"],
+      factionKeywords: ["Chaos Knights"],
+      owned: ["Vehicle", "Walker", "Chaos", "War Dog", "Karnivore", "War Dog Karnivore", "Chaos Knights"],
+      detachmentKeywords: [["Battleline", "houndpack-lance"]],
+      choiceKeywords: [["Character", "houndpack-lance-keyword-houndpack-lance"]],
+      characterBase: false,
+      points: [[1, null, 145, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["karnivore-chaos-knights", "deadly-demise", "damaged", "damaged-objective-control", "harbingers-of-dread-chaos-knights"],
+      profiles: [
+        {
+          name: "War Dog Karnivore",
+          stats: { M: "14\"", T: "9", SV: "3+", W: "14", LD: "7+", OC: "6", INV: "-" },
+          notes: "Invulnerable save 5+ against ranged attacks"
+        }
+      ],
+      base: "100mm",
+      weapons: [
+        {
+          id: "diabolus-heavy-stubber",
+          name: "Diabolus heavy stubber",
+          type: "ranged",
+          profiles: [
+            { name: "Diabolus heavy stubber", range: "36\"", a: "3", skill: "3+", s: "5", ap: "0", d: "1", abilities: ["Rapid Fire 3"] }
+          ]
+        },
+        {
+          id: "havoc-multi-launcher",
+          name: "Havoc multi-launcher",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Havoc multi-launcher",
+              range: "48\"",
+              a: "D6",
+              skill: "3+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Blast", "Indirect Fire"]
+            }
+          ]
+        },
+        {
+          id: "reaper-chaintalon-war-dog-karnivore",
+          name: "Reaper chaintalon",
+          type: "melee",
+          profiles: [
+            { name: "Reaper chaintalon", range: "Melee", a: "12", skill: "3+", s: "8", ap: "-2", d: "1", abilities: ["Sustained Hits 1"] }
+          ]
+        },
+        {
+          id: "slaughterclaw-war-dog-karnivore",
+          name: "Slaughterclaw",
+          type: "melee",
+          profiles: [
+            { name: "Slaughterclaw", range: "Melee", a: "6", skill: "3+", s: "12", ap: "-3", d: "D6+2", abilities: ["Sustained Hits 1"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "karnivore-chaos-knights",
+          name: "Karnivore",
+          label: "Karnivore",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "charge"],
+          text: "You can re-roll the Charge roll.\nYou can re-roll the Advance roll.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-5 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -3 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "harbingers-of-dread-chaos-knights",
+          name: "Harbingers of Dread",
+          label: "Harbingers of Dread",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "War Dog Karnivore",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "diabolus-heavy-stubber": "Diabolus heavy stubber",
+        "havoc-multi-launcher": "Havoc multi-launcher",
+        "reaper-chaintalon-war-dog-karnivore": "Reaper chaintalon",
+        "slaughterclaw-war-dog-karnivore": "Slaughterclaw"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "War Dog Karnivore",
+            label: "War Dog Karnivore",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["diabolus-heavy-stubber", 1]], [["havoc-multi-launcher", 1]]] },
+              { picks: 1, repeats: false, choices: [[["reaper-chaintalon-war-dog-karnivore", 1], ["slaughterclaw-war-dog-karnivore", 1]]] }
+            ],
+            alternate: [],
+            template: [["diabolus-heavy-stubber", 1], ["reaper-chaintalon-war-dog-karnivore", 1], ["slaughterclaw-war-dog-karnivore", 1]],
+            bare: 0,
+            caps: [
+              ["diabolus-heavy-stubber", 1],
+              ["havoc-multi-launcher", 1],
+              ["reaper-chaintalon-war-dog-karnivore", 1],
+              ["slaughterclaw-war-dog-karnivore", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "war-dog-moirax",
+      name: "War Dog Moirax",
+      aliases: [],
+      bsdata: ["ae7c-3679-a88-6895"],
+      itemRefs: {
+        "6638-278a-5331-d1ff": "armoured-feet",
+        "cf3a-bab9-317c-17d6": "conversion-beam-cannon",
+        "6721-d47f-74bf-6ffc": "graviton-pulsar",
+        "3909-f5fb-f7d7-8f": "lightning-lock",
+        "f3c3-7f5f-1a31-2776": "rad-cleanser",
+        "81e2-5b55-6050-ab88": "siege-claw",
+        "82bb-5188-3701-a846": "volkite-veuglaire"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Chaos", "War Dog", "Moirax", "War Dog Moirax"],
+      factionKeywords: ["Chaos Knights"],
+      owned: ["Vehicle", "Walker", "Chaos", "War Dog", "Moirax", "War Dog Moirax", "Chaos Knights"],
+      detachmentKeywords: [["Battleline", "houndpack-lance"]],
+      choiceKeywords: [["Character", "houndpack-lance-keyword-houndpack-lance"]],
+      characterBase: false,
+      points: [[1, null, 150, 1, 2], [1, null, 160, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "protection-protocols-chaos-knights",
+        "deadly-demise",
+        "damaged",
+        "damaged-objective-control",
+        "harbingers-of-dread-chaos-knights"
+      ],
+      profiles: [
+        {
+          name: "War Dog Moirax",
+          stats: { M: "12\"", T: "9", SV: "3+", W: "14", LD: "7+", OC: "6", INV: "-" },
+          notes: "Invulnerable save 5+ against ranged attacks"
+        }
+      ],
+      base: "100mm",
+      weapons: [
+        {
+          id: "armoured-feet",
+          name: "Armoured feet",
+          type: "melee",
+          profiles: [{ name: "Armoured feet", range: "Melee", a: "4", skill: "3+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "conversion-beam-cannon",
+          name: "Conversion beam cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Conversion beam cannon",
+              range: "24\"",
+              a: "1",
+              skill: "3+",
+              s: "10",
+              ap: "-2",
+              d: "3",
+              abilities: ["Conversion", "Sustained Hits D3"]
+            }
+          ]
+        },
+        {
+          id: "graviton-pulsar",
+          name: "Graviton pulsar",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Graviton pulsar",
+              range: "24\"",
+              a: "D6",
+              skill: "3+",
+              s: "7",
+              ap: "-1",
+              d: "2",
+              abilities: ["Anti-Vehicle 2+", "Blast"]
+            }
+          ]
+        },
+        {
+          id: "lightning-lock",
+          name: "Lightning lock",
+          type: "ranged",
+          profiles: [
+            { name: "Lightning lock", range: "36\"", a: "6", skill: "3+", s: "8", ap: "0", d: "1", abilities: ["Sustained Hits 2"] }
+          ]
+        },
+        {
+          id: "rad-cleanser",
+          name: "Rad cleanser",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Rad cleanser",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "2",
+              ap: "0",
+              d: "1",
+              abilities: ["Anti-Infantry 2+", "Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "siege-claw",
+          name: "Siege claw",
+          type: "melee",
+          profiles: [{ name: "Siege claw", range: "Melee", a: "4", skill: "3+", s: "12", ap: "-3", d: "D6+2", abilities: [] }]
+        },
+        {
+          id: "volkite-veuglaire",
+          name: "Volkite veuglaire",
+          type: "ranged",
+          profiles: [
+            { name: "Volkite veuglaire", range: "36\"", a: "4", skill: "3+", s: "8", ap: "0", d: "2", abilities: ["Devastating Wounds"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "protection-protocols-chaos-knights",
+          name: "Protection Protocols",
+          label: "Protection Protocols",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "fight"],
+          text: "You can use this ability: This unit is eligible to be targeted with the Heroic Intervention Stratagem even if it has already been targeted with that Stratagem this phase.\nReduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.\nThis unit's Heroic Intervention ability has no limit on its number of uses, and this use does not count toward that ability's limit for other units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-5 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -3 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "harbingers-of-dread-chaos-knights",
+          name: "Harbingers of Dread",
+          label: "Harbingers of Dread",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "War Dog Moirax",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-feet": "Armoured feet",
+        "conversion-beam-cannon": "Conversion beam cannon",
+        "graviton-pulsar": "Graviton pulsar",
+        "lightning-lock": "Lightning lock",
+        "rad-cleanser": "Rad cleanser",
+        "siege-claw": "Siege claw",
+        "volkite-veuglaire": "Volkite veuglaire"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "War Dog Moirax",
+            label: "War Dog Moirax",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["armoured-feet", 1]]] },
+              {
+                picks: 2,
+                repeats: true,
+                choices: [
+                  [["conversion-beam-cannon", 1]],
+                  [["graviton-pulsar", 1]],
+                  [["lightning-lock", 1]],
+                  [["rad-cleanser", 1], ["siege-claw", 1]],
+                  [["volkite-veuglaire", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["armoured-feet", 1], ["graviton-pulsar", 1], ["volkite-veuglaire", 1]],
+            bare: 0,
+            caps: [
+              ["armoured-feet", 1],
+              ["conversion-beam-cannon", 2],
+              ["graviton-pulsar", 2],
+              ["lightning-lock", 2],
+              ["rad-cleanser", 2],
+              ["siege-claw", 2],
+              ["volkite-veuglaire", 2]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [1, 4]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "war-dog-stalker",
+      name: "War Dog Stalker",
+      aliases: [],
+      bsdata: ["bbc6-c0ed-24e8-86b7"],
+      itemRefs: {
+        "a30d-6752-d912-315e": "avenger-chaincannon",
+        "0b63-2988-ec78-7913": "daemonbreath-spear",
+        "dfe8-cea0-8d16-db95": "diabolus-heavy-stubber",
+        "773c-c2e1-0261-d8f4": "havoc-multi-launcher",
+        "34bd-d83f-3753-d642": "reaper-chaintalon",
+        "c4a1-e0b1-20c1-7092": "slaughterclaw"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Chaos", "War Dog", "Stalker", "War Dog Stalker"],
+      factionKeywords: ["Chaos Knights"],
+      owned: ["Vehicle", "Walker", "Chaos", "War Dog", "Stalker", "War Dog Stalker", "Chaos Knights"],
+      detachmentKeywords: [["Battleline", "houndpack-lance"]],
+      choiceKeywords: [["Character", "houndpack-lance-keyword-houndpack-lance"]],
+      characterBase: false,
+      points: [[1, null, 135, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "scouts",
+        "stalker-chaos-knights",
+        "deadly-demise",
+        "damaged",
+        "damaged-objective-control",
+        "harbingers-of-dread-chaos-knights"
+      ],
+      profiles: [
+        {
+          name: "War Dog Stalker",
+          stats: { M: "12\"", T: "9", SV: "3+", W: "14", LD: "7+", OC: "6", INV: "-" },
+          notes: "Invulnerable save 5+ against ranged attacks"
+        }
+      ],
+      base: "100mm",
+      weapons: [
+        {
+          id: "avenger-chaincannon",
+          name: "Avenger chaincannon",
+          type: "ranged",
+          profiles: [{ name: "Avenger chaincannon", range: "24\"", a: "12", skill: "3+", s: "6", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "daemonbreath-spear",
+          name: "Daemonbreath spear",
+          type: "ranged",
+          profiles: [{ name: "Daemonbreath spear", range: "18\"", a: "2", skill: "3+", s: "12", ap: "-4", d: "D6", abilities: ["Melta 4"] }]
+        },
+        {
+          id: "diabolus-heavy-stubber",
+          name: "Diabolus heavy stubber",
+          type: "ranged",
+          profiles: [
+            { name: "Diabolus heavy stubber", range: "36\"", a: "3", skill: "3+", s: "5", ap: "0", d: "1", abilities: ["Rapid Fire 3"] }
+          ]
+        },
+        {
+          id: "havoc-multi-launcher",
+          name: "Havoc multi-launcher",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Havoc multi-launcher",
+              range: "48\"",
+              a: "D6",
+              skill: "3+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Blast", "Indirect Fire"]
+            }
+          ]
+        },
+        {
+          id: "reaper-chaintalon",
+          name: "Reaper chaintalon",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "8", skill: "3+", s: "8", ap: "-2", d: "1", abilities: [] },
+            { name: "Strike", range: "Melee", a: "4", skill: "3+", s: "10", ap: "-3", d: "3", abilities: [] }
+          ]
+        },
+        {
+          id: "slaughterclaw",
+          name: "Slaughterclaw",
+          type: "melee",
+          profiles: [{ name: "Slaughterclaw", range: "Melee", a: "4", skill: "3+", s: "12", ap: "-3", d: "D6+2", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 6\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "stalker-chaos-knights",
+          name: "Stalker",
+          label: "Stalker",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While the target is not within 6\" of an enemy unit other than the target unit, add 1 to this model's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-5 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -3 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "harbingers-of-dread-chaos-knights",
+          name: "Harbingers of Dread",
+          label: "Harbingers of Dread",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "War Dog Stalker",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "avenger-chaincannon": "Avenger chaincannon",
+        "daemonbreath-spear": "Daemonbreath spear",
+        "diabolus-heavy-stubber": "Diabolus heavy stubber",
+        "havoc-multi-launcher": "Havoc multi-launcher",
+        "reaper-chaintalon": "Reaper chaintalon",
+        slaughterclaw: "Slaughterclaw"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "War Dog Stalker",
+            label: "War Dog Stalker",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["avenger-chaincannon", 1]], [["daemonbreath-spear", 1]]] },
+              { picks: 1, repeats: false, choices: [[["diabolus-heavy-stubber", 1]], [["havoc-multi-launcher", 1]]] },
+              { picks: 1, repeats: false, choices: [[["reaper-chaintalon", 1]], [["slaughterclaw", 1]]] }
+            ],
+            alternate: [],
+            template: [["avenger-chaincannon", 1], ["diabolus-heavy-stubber", 1], ["slaughterclaw", 1]],
+            bare: 0,
+            caps: [
+              ["avenger-chaincannon", 1],
+              ["daemonbreath-spear", 1],
+              ["diabolus-heavy-stubber", 1],
+              ["havoc-multi-launcher", 1],
+              ["reaper-chaintalon", 1],
+              ["slaughterclaw", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    }
+  ],
+  detachments: [
+    {
+      id: "bastions-of-tyranny",
+      name: "Bastions of Tyranny",
+      dp: 1,
+      forceDispositions: ["Priority Assets"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "annihilate-the-unworthy-chaos-knights",
+          name: "Annihilate the Unworthy",
+          phases: ["shooting", "fight"],
+          text: "While the target is Battle-shocked, add 1 to friendly KNIGHT TYRANT units' Hit rolls.\nApplies to: KNIGHT TYRANT units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "pterrorshade-rookery-bastions-of-tyranny-chaos-knights",
+          name: "Pterrorshade Rookery",
+          cost: 20,
+          detachmentId: "bastions-of-tyranny",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["knight-tyrant", ["Chaos Knights"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When this unit is selected to shoot, until this unit has resolved its ranged attacks, select one enemy unit that is within 24\" of this unit. Add 6\" to that unit's detection range.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "hate-filled-dominion-bastions-of-tyranny-chaos-knights",
+          name: "Hate-filled Dominion",
+          cost: 20,
+          detachmentId: "bastions-of-tyranny",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["knight-tyrant", ["Chaos Knights"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "You can re-roll the Attacks roll.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "pitiless-focus-bastions-of-tyranny-chaos-knights",
+          name: "PITILESS FOCUS",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Knight Tyrant"],
+          text: "When a friendly KNIGHT TYRANT unit is selected to make a Fall Back move, until the end of the phase, that unit is eligible to shoot.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "intimidating-reminder-bastions-of-tyranny-chaos-knights",
+          name: "INTIMIDATING REMINDER",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Knight Tyrant"],
+          text: "After a friendly KNIGHT TYRANT unit shoots, until the start of your next Command phase:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence:\n    - That unit is Suppressed.\n    - While this unit is Suppressed, subtract 1 from this unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "rune-cursed-stronghold-bastions-of-tyranny-chaos-knights",
+          name: "RUNE-CURSED STRONGHOLD",
+          cp: 1,
+          type: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Knight Tyrant"],
+          text: "When damage is allocated to a friendly KNIGHT TYRANT unit, until the end of the phase, this unit has Feel No Pain 5+ against mortal wounds.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "helhunt-lance",
+      name: "Helhunt Lance",
+      dp: 2,
+      forceDispositions: ["Disruption"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "masters-of-the-pack-chaos-knights",
+          name: "Masters of the Pack",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "Each ability of friendly TITANIC CHAOS KNIGHTS units that affects WAR DOG units can also affect friendly TITANIC CHAOS KNIGHTS units.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      enhancements: [
+        {
+          id: "hunters-helm-helhunt-lance-chaos-knights",
+          name: "Hunter\u2019s Helm",
+          cost: 15,
+          detachmentId: "helhunt-lance",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Chaos Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Choose one of the following:\n  - You can re-roll the Charge roll.\n  - You can re-roll the Advance roll.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "octagram-of-conjuration-helhunt-lance-chaos-knights",
+          name: "Octagram of Conjuration",
+          cost: 40,
+          detachmentId: "helhunt-lance",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Knight Abominant"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "After a friendly WAR DOG model shoots, you can use this ability, while the triggering model is within 9\" of this model:\n  - Select one enemy unit that was hit by an attack made by the triggering model during that shooting sequence. That unit must take a Battle-shock test.\nApplies to: KNIGHT ABOMINANT units.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "aspect-of-the-beast-helhunt-lance-chaos-knights",
+          name: "Aspect of the Beast",
+          cost: 30,
+          detachmentId: "helhunt-lance",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Chaos Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Until the start of your next Command phase, increase the number of selections of this model's Harbingers of Dread ability by 1.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "throne-tyrannicus-helhunt-lance-chaos-knights",
+          name: "Throne Tyrannicus",
+          cost: 25,
+          detachmentId: "helhunt-lance",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Chaos Knights", "Titanic"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Until the start of your next Command phase:\n  - Select one friendly CHAOS KNIGHTS CHARACTER unit within 9\" of this model other than this unit. That unit is designated as Throne Tyrannicus.\n  - Each ability of this model that affects WAR DOG units can also affect friendly units that are designated as Throne Tyrannicus.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      stratagems: [
+        {
+          id: "feral-arrogance-helhunt-lance-chaos-knights",
+          name: "FERAL ARROGANCE",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Chaos Knights"],
+          text: "When damage is allocated to a friendly CHAOS KNIGHTS unit, until the end of the phase, this unit has Feel No Pain 5+ against mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "merciless-fusillade-helhunt-lance-chaos-knights",
+          name: "MERCILESS FUSILLADE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase, this unit's weapons gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "beasthide-manifestation-helhunt-lance-chaos-knights",
+          name: "BEASTHIDE MANIFESTATION",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Chaos Knights"],
+          text: "When an enemy unit targets this unit, until the attacking unit finishes resolving its attacks, worsen the Armour Penetration characteristic of the attacking unit's attacks by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "flush-the-quarry-helhunt-lance-chaos-knights",
+          name: "FLUSH THE QUARRY",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "At the start of your Movement phase, until the end of the phase:\n  - Each time the second target ends a Normal, Advance or Fall Back move:\n    - The triggering unit can move over terrain features and models as though they were not there, during its Normal, Advance and Fall Back moves.\n    - The triggering unit is eligible to move even if it is within Engagement Range of enemy units.\n    - The triggering unit cannot end a move within Engagement Range of any enemy unit, during its Normal, Advance and Fall Back moves.\n    - The triggering unit automatically passes Desperate Escape tests.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "contemptuous-volleys-helhunt-lance-chaos-knights",
+          name: "CONTEMPTUOUS VOLLEYS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Chaos Knights"],
+          text: "Each time a friendly CHAOS KNIGHTS unit Falls Back, until the end of the turn:\n  - That unit is eligible to shoot in a turn in which it Fell Back.\n  - That unit is eligible to declare a charge in a turn in which it Fell Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "goaded-beast-helhunt-lance-chaos-knights",
+          name: "GOADED BEAST",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Chaos Knights"],
+          text: "After an enemy unit shoots, this unit can make a Surge move of up to D6\".",
+          generated: true,
+          quality: "provisional"
+        }
+      ]
+    },
+    {
+      id: "houndpack-lance",
+      name: "Houndpack Lance",
+      dp: 2,
+      forceDispositions: ["Reconnaissance"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [["War Dog", 3]],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "marked-prey-chaos-knights",
+          name: "Marked Prey",
+          phases: ["command", "shooting", "fight"],
+          text: "At the start of your Command phase:\n  - Select one enemy unit that is visible to the attacking model (your Marked Prey target). Until the start of your next Command phase, each time a friendly unit makes an attack against it, friendly WAR DOG models' weapons gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "preyslayers-mantle-houndpack-lance-chaos-knights",
+          name: "Preyslayer\u2019s Mantle",
+          cost: 15,
+          detachmentId: "houndpack-lance",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["War Dog"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This model gains the Super Heavy Walker ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "final-howl-aura-houndpack-lance-chaos-knights",
+          name: "Final Howl (Aura)",
+          cost: 20,
+          detachmentId: "houndpack-lance",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["War Dog"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "You can re-roll Wound rolls of 1 for attacks made by friendly WAR DOG models within 6\" of this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "loping-predator-houndpack-lance-chaos-knights",
+          name: "Loping Predator",
+          cost: 10,
+          detachmentId: "houndpack-lance",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["War Dog"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Ranged weapons equipped by this model gain [ASSAULT].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "panoply-of-the-cursed-knights-houndpack-lance-chaos-knights",
+          name: "Panoply of the Cursed Knights",
+          cost: 15,
+          detachmentId: "houndpack-lance",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["War Dog"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Worsen the Armour Penetration characteristic of the attacking unit's attacks by 1.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "vox-howl-houndpack-lance-chaos-knights",
+          name: "VOX-HOWL",
+          cp: 2,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase, enemy units within 6\" must take a Battle-shock test.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "hungry-for-combat-houndpack-lance-chaos-knights",
+          name: "HUNGRY FOR COMBAT",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase, this unit scores Critical Hits on Hit rolls of 5+.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "cunning-hunter-houndpack-lance-chaos-knights",
+          name: "CUNNING HUNTER",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["War Dog"],
+          text: "Each time a friendly WAR DOG unit Falls Back, until the end of the turn:\n  - That unit is eligible to shoot in a turn in which it Fell Back.\n  - That unit is eligible to declare a charge in a turn in which it Fell Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "animalistic-rage-houndpack-lance-chaos-knights",
+          name: "ANIMALISTIC RAGE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Each time a friendly WAR DOG unit is destroyed, if ((during the Shooting phase and in your opponent's turn) or during the Fight phase) and not (that unit has fought this phase or that unit has been selected to shoot this phase), you can use this ability, until the end of the phase:\n  Choose one of the following (Rage Attack):\n    - That model can shoot before being removed from play.\n    - That model can fight before being removed from play.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "harrying-hounds-houndpack-lance-chaos-knights",
+          name: "HARRYING HOUNDS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["War Dog"],
+          text: "Each time an enemy unit ends a Normal, Advance or Fall Back move, this unit can make a Normal move of up to 6\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "encircling-pack-houndpack-lance-chaos-knights",
+          name: "ENCIRCLING PACK",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["War Dog"],
+          text: "At the end of your opponent's Fight phase, this unit can be placed into Strategic Reserves.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "hunting-warpack",
+      name: "Hunting Warpack",
+      dp: 1,
+      forceDispositions: ["Reconnaissance"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "scenting-fear-chaos-knights",
+          name: "Scenting Fear",
+          phases: ["shooting"],
+          text: "Once per battle round per army, until the end of the phase, during your Shooting phase, select one enemy unit visible to this model that is within 12\" of a friendly WAR DOG unit; add 6\" to that unit's detection range.\nYou cannot select this Detachment together with another WAR DOGS Detachment.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "soul-spoor-auspicator-upgrade-hunting-warpack-chaos-knights",
+          name: "Soul-spoor Auspicator (Upgrade)",
+          cost: 15,
+          detachmentId: "hunting-warpack",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Huntsman"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 6\" to the Range characteristic of ranged weapons equipped by models in this unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "snarling-rivalry-upgrade-hunting-warpack-chaos-knights",
+          name: "Snarling Rivalry (Upgrade)",
+          cost: 10,
+          detachmentId: "hunting-warpack",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Executioner"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Ranged weapons equipped by models in this unit gain [IGNORES COVER].",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "insensate-bloodthirst-hunting-warpack-chaos-knights",
+          name: "INSENSATE BLOODTHIRST",
+          cp: 1,
+          type: null,
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["War Dog"],
+          text: "When an enemy unit targets a friendly WAR DOG unit, until the end of the phase, this unit has Feel No Pain 5+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leash-of-the-masters-hunting-warpack-chaos-knights",
+          name: "LEASH OF THE MASTERS",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["War Dog"],
+          text: "After a friendly WAR DOG unit shoots, until the end of the phase, that unit is eligible to start an Action even if it has already shot this phase.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "stalking-focus-hunting-warpack-chaos-knights",
+          name: "STALKING FOCUS",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["War Dog"],
+          text: "When an enemy unit targets a friendly WAR DOG unit, against ranged attacks, until the attacking unit finishes resolving its attacks, worsen the Armour Penetration characteristic of the attacking unit's attacks by 1.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "iconoclast-fiefdom",
+      name: "Iconoclast Fiefdom",
+      dp: 1,
+      forceDispositions: ["Take and Hold"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "wretched-thralls-chaos-knights",
+          name: "Wretched Thralls",
+          phases: ["command"],
+          text: "Your army can include at most 500 points of Damned units.\nYou can re-roll the Leadership roll for friendly DAMNED units.\nApplies to: DAMNED units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "cruel-lashmaster-aura-iconoclast-fiefdom-chaos-knights",
+          name: "Cruel Lashmaster (Aura)",
+          cost: 25,
+          detachmentId: "iconoclast-fiefdom",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Chaos Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When a friendly DAMNED unit within 6\" of this model is selected to make a Normal, Advance or Fall Back move, until the end of the phase, while a friendly DAMNED unit is within 6\" of this model, add 2\" to that unit's Move characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "iconoclast-idol-aura-iconoclast-fiefdom-chaos-knights",
+          name: "Iconoclast Idol (Aura)",
+          cost: 20,
+          detachmentId: "iconoclast-fiefdom",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Chaos Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Each time you use a Stratagem, while a friendly DAMNED unit is within 6\" of this model, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "avenge-the-masters-iconoclast-fiefdom-chaos-knights",
+          name: "AVENGE THE MASTERS!",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Each time an enemy unit destroys a friendly CHAOS KNIGHTS unit, for the rest of the battle:\n  - The triggering unit is Marked.\n  - Against MARKED targets, friendly DAMNED units' weapons gain [LETHAL HITS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "coursing-thralls-iconoclast-fiefdom-chaos-knights",
+          name: "COURSING THRALLS",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Damned"],
+          text: "At the start of your Shooting phase, until the end of the phase:\n  - Select one enemy unit visible to this model that is within 12\" of this unit:\n    - That unit is Hunted.\n    - While the selected unit is Hunted, add 6\" to that unit's detection range.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "dark-sacrifice-iconoclast-fiefdom-chaos-knights",
+          name: "DARK SACRIFICE",
+          cp: 1,
+          type: null,
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Damned"],
+          text: "Select one friendly CHAOS KNIGHTS model within 9\" of this unit:\n  - Roll D3+3, then:\n    - This unit suffers a number of mortal wounds equal to the result of that roll.\n    - That model regains up to a number of lost wounds equal to the result of that roll.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "infernal-lance",
+      name: "Infernal Lance",
+      dp: 3,
+      forceDispositions: ["Purge the Foe", "Priority Assets"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "malefic-surge-chaos-knights",
+          name: "Malefic Surge",
+          phases: ["command", "movement", "shooting", "fight"],
+          text: "During your Command phase, until the start of your next Command phase, you can use this ability:\n  - Select one or more friendly CHAOS KNIGHTS units:\n    - For each selected unit:\n      - This unit must take a Leadership test.\n      - If the triggering leadership roll was a failure, that unit suffers D3 mortal wounds.\n      - That unit is Empowered.\n      - While this unit is Empowered:\n        - Select one:\n          - Unholy Hunger: When this unit ends a Normal, Advance or Fall Back move, until the end of the phase, this unit is no longer Empowered; add 3\" to this unit's Move characteristic.\n          - Diabolic Power: When this unit is selected to shoot or when this unit is selected to fight, until the end of the phase, this unit is no longer Empowered; choose one of the following: this unit's weapons gain [LETHAL HITS] / this unit's weapons gain [SUSTAINED HITS 1].\n          - Unnatural Fortitude: When an enemy unit targets this unit, until the end of the phase, this unit is no longer Empowered; choose one of the following: this unit has a 5+ invulnerable save / this unit has Feel No Pain 6+.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "knight-diabolus-infernal-lance-chaos-knights",
+          name: "Knight Diabolus",
+          cost: 25,
+          detachmentId: "infernal-lance",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Chaos Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Improve the Weapon Skill characteristic of melee weapons equipped by this model by 1.\nWhile this model has the Diabolic Power ability, melee weapons equipped by this model gain [LANCE].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "blasphemous-engine-infernal-lance-chaos-knights",
+          name: "Blasphemous Engine",
+          cost: 35,
+          detachmentId: "infernal-lance",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Chaos Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 2 to this model's Wounds characteristic.\nEach time this unit uses ability, you can use this ability: you can re-roll the Leadership roll.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "fleshmetal-fusion-infernal-lance-chaos-knights",
+          name: "Fleshmetal Fusion",
+          cost: 35,
+          detachmentId: "infernal-lance",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Chaos Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Add 1 to this model's Toughness characteristic.\nWhen damage is allocated, while the Unnatural Fortitude option of Malefic Surge is active, add 1 to this unit's saving throw rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "bestial-aspect-infernal-lance-chaos-knights",
+          name: "Bestial Aspect",
+          cost: 30,
+          detachmentId: "infernal-lance",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Chaos Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Ranged weapons equipped by this model gain [ASSAULT].\nWhile this model has the Unholy Hunger ability, this model ignores any modifiers to its Move characteristics.\nWhile this model has the Unholy Hunger ability, this model ignores any modifiers to its Advance rolls.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "profane-symbiosis-infernal-lance-chaos-knights",
+          name: "PROFANE SYMBIOSIS",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Chaos Knights"],
+          text: "At the end of each phase, once per battle round per unit, this unit resolves the Malefic Surge ability now.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "hellforged-construction-infernal-lance-chaos-knights",
+          name: "HELLFORGED CONSTRUCTION",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Chaos Knights"],
+          text: "When an enemy unit targets this unit, until the attacking unit finishes resolving its attacks, worsen the Armour Penetration characteristic of the attacking unit's attacks by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "corrupting-taint-infernal-lance-chaos-knights",
+          name: "CORRUPTING TAINT",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Chaos Knights", "Character"],
+          text: "Each time a friendly CHAOS KNIGHTS CHARACTER unit uses ability:\n  - Select one objective marker you control: objective markers that unit controls remain under your control until your opponent's Level of Control over them is greater than yours at the end of a phase.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "unleash-balefire-infernal-lance-chaos-knights",
+          name: "UNLEASH BALEFIRE",
+          cp: 1,
+          type: "wargear",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Chaos Knights"],
+          text: "After this unit resolves its attacks, until the end of your opponent's next turn:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence:\n    - That unit must take a Battle-shock test.\n    - If the triggering battle shock roll was a failure, that unit is Aflame.\n    - While the selected unit is Aflame, subtract 2\" from that unit's Move characteristic.\n    - While the selected unit is Aflame, subtract 2 from that unit's Charge rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "warp-vision-infernal-lance-chaos-knights",
+          name: "WARP VISION",
+          cp: 1,
+          type: "wargear",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Chaos Knights"],
+          text: "Until the end of the phase, ranged weapons equipped by models in this unit gain [IGNORES COVER].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "diabolic-bulwark-infernal-lance-chaos-knights",
+          name: "DIABOLIC BULWARK",
+          cp: 1,
+          type: "wargear",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Chaos Knights"],
+          text: "When an enemy unit targets this unit, until the end of the phase, this unit has a 4+ invulnerable save.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "lords-of-dread",
+      name: "Lords of Dread",
+      dp: 2,
+      forceDispositions: ["Take and Hold"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "tyrannical-court-chaos-knights",
+          name: "Tyrannical Court",
+          phases: ["command"],
+          text: "Add 2 to friendly units' Objective Control characteristic.\nThe Claimed for the Dark Gods Lords of Dread Stratagem that targets this model costs 0 CP.\nApplies to: CHAOS KNIGHTS CHARACTER units.",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      enhancements: [
+        {
+          id: "throne-mechanicum-of-skulls-lords-of-dread-chaos-knights",
+          name: "Throne Mechanicum of Skulls",
+          cost: 25,
+          detachmentId: "lords-of-dread",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Chaos Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "You can re-roll the Charge roll.\nOnce per battle per model, until the end of the phase, during your Charge phase, this unit is eligible to declare a charge in a turn in which it Advanced.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "blade-of-celerity-lords-of-dread-chaos-knights",
+          name: "Blade of Celerity",
+          cost: 35,
+          detachmentId: "lords-of-dread",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Chaos Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Ranged weapons equipped by this model gain [ASSAULT].\nOnce per battle per model, until the end of the phase, during the Fight phase, this unit gains the Fights First ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "warp-borne-stalker-lords-of-dread-chaos-knights",
+          name: "Warp-borne Stalker",
+          cost: 25,
+          detachmentId: "lords-of-dread",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Chaos Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This model gains the Deep Strike ability.\nAt the end of your opponent's turn, you can use this ability, once per battle per model, while this unit is unengaged, this unit can be placed into Strategic Reserves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "putrid-carapace-lords-of-dread-chaos-knights",
+          name: "Putrid Carapace",
+          cost: 30,
+          detachmentId: "lords-of-dread",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Chaos Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Set this model's Save characteristic to 2+.\nAt the start of the Command phase, you can use this ability, once per battle per model, this model regains up to D6 lost wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "mirror-of-fates-lords-of-dread-chaos-knights",
+          name: "Mirror of Fates",
+          cost: 30,
+          detachmentId: "lords-of-dread",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Chaos Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When an enemy unit within 12\" of this model is targeted with a Stratagem, you can use this ability, once per turn per model, increase the CP cost of that use of the Stratagem by 1 CP.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "blessing-of-the-dark-master-lords-of-dread-chaos-knights",
+          name: "Blessing of the Dark Master",
+          cost: 20,
+          detachmentId: "lords-of-dread",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Chaos Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This model gains the Stealth ability.\nAfter a saving throw is made, you can use this ability, once per battle per model, each time an attack is allocated to this unit, change the Damage of that attack to 0.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "claimed-for-the-dark-gods-lords-of-dread-chaos-knights",
+          name: "CLAIMED FOR THE DARK GODS",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["command"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "For the rest of the battle, objective markers this unit controls remain under your control until your opponent's Level of Control over them is greater than yours at the end of a phase.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "spiteful-demise-lords-of-dread-chaos-knights",
+          name: "SPITEFUL DEMISE",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Chaos Knights", "Character"],
+          text: "Until the end of the phase:\n  - Each time a friendly CHAOS KNIGHTS CHARACTER unit is destroyed, this unit is eligible to be targeted with Stratagems even if it has just been destroyed.\n  - Before a Deadly Demise roll is made, if this unit has the CHAOS KNIGHTS and CHARACTER keywords, this unit's Deadly Demise rolls succeed only on an unmodified 4+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "runes-of-disdain-lords-of-dread-chaos-knights",
+          name: "RUNES OF DISDAIN",
+          cp: 2,
+          type: "epic-deed",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Chaos Knights", "Character"],
+          text: "When an enemy unit targets this unit, until the end of the phase:\n  - When damage is allocated, subtract 1 from the Damage characteristic of that attack.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "titanic-duel-lords-of-dread-chaos-knights",
+          name: "TITANIC DUEL",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Chaos Knights", "Character"],
+          text: "Select one enemy unit with the MONSTER or VEHICLE keyword (your Titanic Duel Target). Until the end of the phase, each time a friendly unit makes an attack against it:\n  - Unless the selected unit has the TITANIC keyword, you can re-roll Hit rolls of 1.\n  - Unless the selected unit has the TITANIC keyword, you can re-roll Wound rolls of 1.\n  - If the selected unit has the TITANIC keyword, you can re-roll Hit rolls.\n  - If the selected unit has the TITANIC keyword, you can re-roll Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "trophy-hunter-lords-of-dread-chaos-knights",
+          name: "TROPHY HUNTER",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Chaos Knights", "Character"],
+          text: "Each time a friendly CHAOS KNIGHTS CHARACTER unit starts a Consolidation move, until the end of the phase:\n  - When this unit ends a Consolidation move, add 3\" to that unit's Consolidation moves; the extra distance applies only if that unit can end its move where this unit is engaged, and must end it there.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "crushed-like-vermin-lords-of-dread-chaos-knights",
+          name: "CRUSHED LIKE VERMIN",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Chaos Knights", "Character"],
+          text: "Each time a friendly CHAOS KNIGHTS CHARACTER unit ends a Normal move:\n  - Select one enemy unit without the MONSTER or VEHICLE keyword and that was moved over by this unit this phase:\n    - Roll 6 D6: for each 4+, that unit suffers 1 mortal wound.\n    - If one or more enemy models destroyed, that unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "traitoris-lance",
+      name: "Traitoris Lance",
+      dp: 2,
+      forceDispositions: ["Purge the Foe"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "paragons-of-terror-chaos-knights",
+          name: "Paragons of Terror",
+          phases: ["command"],
+          text: "At the start of the first battle round, for the rest of the battle, increase the number of selections of friendly units' Harbingers of Dread ability by 1.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      enhancements: [
+        {
+          id: "nightmares-master-traitoris-lance-chaos-knights",
+          name: "Nightmare\u2019s Master",
+          cost: 20,
+          detachmentId: "traitoris-lance",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Chaos Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the start of the Fight phase:\n  For each enemy unit within Engagement Range of this model: That unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "tyrants-shadow-traitoris-lance-chaos-knights",
+          name: "Tyrant\u2019s Shadow",
+          cost: 25,
+          detachmentId: "traitoris-lance",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Chaos Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Objective markers this unit controls remain under your control until your opponent's Level of Control over them is greater than yours at the end of a phase.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "malevolent-heraldry-traitoris-lance-chaos-knights",
+          name: "Malevolent Heraldry",
+          cost: 30,
+          detachmentId: "traitoris-lance",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Chaos Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this model is on the battlefield, you can re-roll any roll for this model by spending a die from your Harbingers of Dread.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "veil-of-medrengard-traitoris-lance-chaos-knights",
+          name: "Veil of Medrengard",
+          cost: 35,
+          detachmentId: "traitoris-lance",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Chaos Knights"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This model has a 4+ invulnerable save against ranged attacks.\nThis model has a 5+ invulnerable save against melee attacks.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      stratagems: [
+        {
+          id: "pterrorshades-traitoris-lance-chaos-knights",
+          name: "PTERRORSHADES",
+          cp: 1,
+          type: "wargear",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Chaos Knights"],
+          text: "When an enemy unit fails a Battle-shock test, once per battle round per army:\n  - Roll 6D6, then:\n    - The triggering unit suffers a number of mortal wounds equal to the number of those dice that rolled a 4+.\n    - One model in this unit regains up to a number of lost wounds equal to the number of those dice that rolled a 4+.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "conquerors-without-mercy-traitoris-lance-chaos-knights",
+          name: "CONQUERORS WITHOUT MERCY",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the end of the phase:\n  - Improve the Armour Penetration characteristic of melee weapons equipped by this model by 1.\n  - Enemy units within 6\" of this model must take a Battle-shock test.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "disdain-for-the-weak-traitoris-lance-chaos-knights",
+          name: "DISDAIN FOR THE WEAK",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When an enemy unit targets this unit during the Fight phase, you can use this ability, until the end of the phase:\n  - This unit has Feel No Pain 6+.\n  - While the attacking unit is Battle-shocked, this unit has Feel No Pain 5+.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "a-long-leash-traitoris-lance-chaos-knights",
+          name: "A LONG LEASH",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["command"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Until the start of your next Command phase, select up to 2 friendly WAR DOG units. Those units count as being within its aura range of friendly ABHORRENT units.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "imperious-advance-traitoris-lance-chaos-knights",
+          name: "IMPERIOUS ADVANCE",
+          cp: 1,
+          type: "epic-deed",
+          phases: ["charge", "movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "During the Movement phase, until the end of the phase:\n  - This unit can move over terrain features 4\" or lower and terrain features over 4\" as though they were not there.\n  - This unit can move over non-Titanic models as though they were not there.\n  - Unless this unit charged this turn, this unit can move over models as though they were not there.\n  - This unit automatically passes Desperate Escape tests.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "storm-of-darkness-traitoris-lance-chaos-knights",
+          name: "STORM OF DARKNESS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Chaos Knights"],
+          text: "When an enemy unit targets this unit, until the end of the phase:\n  - This unit gains the Stealth ability.\n  - Against melee attacks, subtract 1 from the attacking unit's Hit rolls.",
+          generated: true,
+          quality: "provisional"
+        }
+      ]
+    }
+  ]
+});

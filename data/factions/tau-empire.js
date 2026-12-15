@@ -1,1 +1,11024 @@
-FACTION_LIBRARY.register({"id":"tau-empire","name":"T\u2019au Empire","parentId":null,"keywords":["T\u2019au Empire"],"alliance":"Xenos","armyRules":[{"id":"drones-tau-empire","name":"Drones","text":"","sections":[],"phases":[]},{"id":"for-the-greater-good-tau-empire","name":"For the Greater Good","text":"","sections":[],"phases":[]}],"keywordLimits":[{"keywords":["Commander Farsight","Ethereal"],"max":1,"mode":"alternatives","exempt":[]}],"choiceGroups":[],"units":[{"id":"ax-1-0-tiger-shark","name":"AX-1-0 Tiger Shark","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Aircraft","Fly","AX-1-0 Tiger Shark"],"factionKeywords":["T\u2019au Empire"],"owned":["Vehicle","Aircraft","Fly","AX-1-0 Tiger Shark","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,315,1,1],[1,null,375,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["titan-hunter-tau-empire","deadly-demise","damaged","for-the-greater-good-tau-empire"],"profiles":[{"name":"AX-1-0 Tiger Shark","stats":{"M":"-","T":"11","SV":"3+","W":"18","LD":"7+","OC":"-","INV":"5+"},"notes":""}],"base":"160mm","weapons":[{"id":"armoured-hull-ax-1-0-tiger-shark","name":"Armoured hull","type":"melee","profiles":[{"name":"Armoured hull","range":"Melee","a":"3","skill":"5+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"burst-cannon","name":"Burst cannon","type":"ranged","profiles":[{"name":"Burst cannon","range":"18\"","a":"4","skill":"4+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"cyclic-ion-blaster","name":"Cyclic ion blaster","type":"ranged","profiles":[{"name":"Standard","range":"18\"","a":"3","skill":"4+","s":"7","ap":"-1","d":"1","abilities":[]},{"name":"Overcharge","range":"18\"","a":"3","skill":"4+","s":"8","ap":"-2","d":"2","abilities":["Hazardous"]}]},{"id":"missile-pod","name":"Missile pod","type":"ranged","profiles":[{"name":"Missile pod","range":"30\"","a":"2","skill":"4+","s":"7","ap":"-1","d":"2","abilities":[]}]},{"id":"seeker-missile","name":"Seeker missile","type":"ranged","profiles":[{"name":"Seeker missile","range":"48\"","a":"1","skill":"4+","s":"14","ap":"-3","d":"D6+1","abilities":["One Shot"]}]},{"id":"twin-heavy-rail-cannon","name":"Twin heavy rail cannon","type":"ranged","profiles":[{"name":"Twin heavy rail cannon","range":"120\"","a":"1","skill":"4+","s":"26","ap":"-5","d":"12","abilities":["Devastating Wounds","Twin-linked"]}]}],"abilities":[{"id":"titan-hunter-tau-empire","name":"Titan Hunter","label":"Titan Hunter","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6+2","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-6 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"for-the-greater-good-tau-empire","name":"For the Greater Good","label":"For the Greater Good","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"AX-1-0 Tiger Shark","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-hull-ax-1-0-tiger-shark":"Armoured hull","burst-cannon":"Burst cannon","cyclic-ion-blaster":"Cyclic ion blaster","missile-pod":"Missile pod","seeker-missile":"Seeker missile","twin-heavy-rail-cannon":"Twin heavy rail cannon"},"loadout":{"rows":[{"name":"AX-1-0 Tiger Shark","label":"AX-1-0 Tiger Shark","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-hull-ax-1-0-tiger-shark",1],["missile-pod",2],["twin-heavy-rail-cannon",1]]]},{"picks":1,"repeats":false,"choices":[[["burst-cannon",2]],[["cyclic-ion-blaster",2]]]},{"picks":6,"repeats":true,"choices":[[],[["seeker-missile",1]]]}],"alternate":[],"template":[["armoured-hull-ax-1-0-tiger-shark",1],["burst-cannon",2],["missile-pod",2],["twin-heavy-rail-cannon",1]],"bare":0,"caps":[["armoured-hull-ax-1-0-tiger-shark",1],["twin-heavy-rail-cannon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0,0,0,0,0,0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"breacher-team","name":"Breacher Team","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Battleline","Grenades","Markerlight","Fire Warrior","Breacher Team"],"factionKeywords":["T\u2019au Empire"],"owned":["Infantry","Battleline","Grenades","Markerlight","Fire Warrior","Breacher Team","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[10,null,80,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["breach-and-clear-tau-empire","ds8-support-turret-tau-empire","guardian-drone-tau-empire","gun-drone-tau-empire","marker-drone-tau-empire","shield-drone-tau-empire","for-the-greater-good-tau-empire"],"profiles":[{"name":"Breacher Fire Warrior","stats":{"M":"6\"","T":"3","SV":"4+","W":"1","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"25mm","weapons":[{"id":"close-combat-weapon-breacher-team","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"1","skill":"5+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"pulse-blaster","name":"Pulse blaster","type":"ranged","profiles":[{"name":"Pulse blaster","range":"10\"","a":"2","skill":"3+","s":"6","ap":"-1","d":"1","abilities":["Assault"]}]},{"id":"pulse-pistol","name":"Pulse pistol","type":"ranged","profiles":[{"name":"Pulse pistol","range":"12\"","a":"1","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"support-turret","name":"Support turret","type":"ranged","profiles":[{"name":"Support turret","range":"30\"","a":"2","skill":"5+","s":"5","ap":"0","d":"1","abilities":["Indirect Fire","Twin-linked"]}]}],"abilities":[{"id":"breach-and-clear-tau-empire","name":"Breach and Clear","label":"Breach and Clear","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"ds8-support-turret-tau-empire","name":"DS8 Support Turret","label":"DS8 Support Turret","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"guardian-drone-tau-empire","name":"Guardian Drone","label":"Guardian Drone","kind":"unit","wargear":"guardian-drone","phases":["shooting"],"text":""},{"id":"gun-drone-tau-empire","name":"Gun Drone","label":"Gun Drone","kind":"unit","wargear":"gun-drone","phases":["shooting"],"text":""},{"id":"marker-drone-tau-empire","name":"Marker Drone","label":"Marker Drone","kind":"unit","wargear":"marker-drone","phases":["shooting"],"text":""},{"id":"shield-drone-tau-empire","name":"Shield Drone","label":"Shield Drone","kind":"unit","wargear":"shield-drone","phases":[],"text":""},{"id":"for-the-greater-good-tau-empire","name":"For the Greater Good","label":"For the Greater Good","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Breacher Fire Warrior Shas\u2019ui","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Breacher Fire Warrior","min":9,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon-breacher-team":"Close combat weapon","pulse-blaster":"Pulse blaster","pulse-pistol":"Pulse pistol","support-turret":"Support turret","guardian-drone":"Guardian Drone","gun-drone":"Gun drone","marker-drone":"Marker drone","shield-drone":"Shield Drone"},"loadout":{"rows":[{"name":"Breacher Fire Warrior Shas\u2019ui","label":"Breacher Fire Warrior Shas\u2019ui","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-breacher-team",1],["pulse-blaster",1],["pulse-pistol",1]]]},{"picks":2,"repeats":true,"choices":[[],[["guardian-drone",1]],[["gun-drone",1]],[["marker-drone",1]],[["shield-drone",1]]]}],"alternate":[],"template":[["close-combat-weapon-breacher-team",1],["pulse-blaster",1],["pulse-pistol",1]],"bare":0,"caps":[["close-combat-weapon-breacher-team",1],["guardian-drone",1],["pulse-blaster",1],["pulse-pistol",1]],"individual":false},{"name":"Breacher Fire Warrior","label":"Breacher Fire Warrior","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-breacher-team",1],["pulse-blaster",1],["pulse-pistol",1]]]}],"alternate":[],"template":[["close-combat-weapon-breacher-team",1],["pulse-blaster",1],["pulse-pistol",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[{"picks":1,"repeats":false,"choices":[[["support-turret",1]]]}],"unitCaps":[["support-turret",1]],"limits":[{"row":"Breacher Fire Warrior Shas\u2019ui","points":[[0,1,null]],"choices":[[["guardian-drone",1]]]}],"uniform":[]},"sizes":[{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0,0]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[[0]]}}]}],"attachChanges":[],"attach":null},{"id":"broadside-battlesuits","name":"Broadside Battlesuits","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Battlesuit","Broadside","Broadside Battlesuits"],"factionKeywords":["T\u2019au Empire"],"owned":["Vehicle","Walker","Battlesuit","Broadside","Broadside Battlesuits","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,75,1,2],[2,null,150,1,2],[3,null,255,1,2],[1,null,95,3,null],[2,null,170,3,null],[3,null,275,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[["high-yield-missile-pods",5]],"abilityIds":["advanced-armour-tau-empire","gun-drone-tau-empire","marker-drone-tau-empire","missile-drone-tau-empire","shield-drone-tau-empire","weapon-support-system-tau-empire","for-the-greater-good-tau-empire"],"profiles":[{"name":"Broadside Shas\u2019vre","stats":{"M":"5\"","T":"6","SV":"2+","W":"8","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"60mm","weapons":[{"id":"crushing-bulk","name":"Crushing bulk","type":"melee","profiles":[{"name":"Crushing bulk","range":"Melee","a":"3","skill":"5+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"heavy-rail-rifle","name":"Heavy rail rifle","type":"ranged","profiles":[{"name":"Heavy rail rifle","range":"60\"","a":"2","skill":"4+","s":"12","ap":"-4","d":"D6+1","abilities":["Devastating Wounds","Heavy"]}]},{"id":"high-yield-missile-pods","name":"High-yield missile pods","type":"ranged","profiles":[{"name":"High-yield missile pods","range":"30\"","a":"6","skill":"4+","s":"7","ap":"-1","d":"2","abilities":["Twin-linked"]}]},{"id":"seeker-missile","name":"Seeker missile","type":"ranged","profiles":[{"name":"Seeker missile","range":"48\"","a":"1","skill":"4+","s":"14","ap":"-3","d":"D6+1","abilities":["One Shot"]}]},{"id":"twin-plasma-rifle","name":"Twin plasma rifle","type":"ranged","profiles":[{"name":"Twin plasma rifle","range":"18\"","a":"1","skill":"4+","s":"8","ap":"-3","d":"3","abilities":["Twin-linked"]}]},{"id":"twin-smart-missile-system-broadside-battlesuits","name":"Twin smart missile system","type":"ranged","profiles":[{"name":"Twin smart missile system","range":"30\"","a":"4","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Indirect Fire","Twin-linked"]}]}],"abilities":[{"id":"advanced-armour-tau-empire","name":"Advanced Armour","label":"Advanced Armour","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"gun-drone-tau-empire","name":"Gun Drone","label":"Gun Drone","kind":"unit","wargear":"gun-drone","phases":["shooting"],"text":""},{"id":"marker-drone-tau-empire","name":"Marker Drone","label":"Marker Drone","kind":"unit","wargear":"marker-drone","phases":["shooting"],"text":""},{"id":"missile-drone-tau-empire","name":"Missile Drone","label":"Missile Drone","kind":"unit","wargear":"missile-drone","phases":["shooting"],"text":""},{"id":"shield-drone-tau-empire","name":"Shield Drone","label":"Shield Drone","kind":"unit","wargear":"shield-drone","phases":[],"text":""},{"id":"weapon-support-system-tau-empire","name":"Weapon Support System","label":"Weapon Support System","kind":"unit","wargear":"weapon-support-system","phases":[],"text":""},{"id":"for-the-greater-good-tau-empire","name":"For the Greater Good","label":"For the Greater Good","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Broadside Shas\u2019vre","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Broadside Shas\u2019ui","min":0,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"crushing-bulk":"Crushing bulk","heavy-rail-rifle":"Heavy rail rifle","high-yield-missile-pods":"High-yield missile pods","seeker-missile":"Seeker missile","twin-plasma-rifle":"Twin plasma rifle","twin-smart-missile-system-broadside-battlesuits":"Twin smart missile system","weapon-support-system":"Weapon support system","gun-drone":"Gun drone","marker-drone":"Marker drone","missile-drone":"Missile Drone","shield-drone":"Shield Drone"},"loadout":{"rows":[{"name":"Broadside Shas\u2019vre","label":"Broadside Shas\u2019vre","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["seeker-missile",1],["twin-plasma-rifle",1]],[["seeker-missile",1],["twin-smart-missile-system-broadside-battlesuits",1]],[["seeker-missile",1],["weapon-support-system",1]],[["seeker-missile",1]],[["twin-plasma-rifle",1],["weapon-support-system",1]],[["twin-plasma-rifle",1]],[["twin-smart-missile-system-broadside-battlesuits",1],["weapon-support-system",1]],[["twin-smart-missile-system-broadside-battlesuits",1]],[["weapon-support-system",1]]]},{"picks":1,"repeats":false,"choices":[[["crushing-bulk",1]]]},{"picks":1,"repeats":false,"choices":[[["heavy-rail-rifle",1]],[["high-yield-missile-pods",1]]]},{"picks":2,"repeats":true,"choices":[[],[["gun-drone",1]],[["marker-drone",1]],[["missile-drone",1]],[["shield-drone",1]]]}],"alternate":[],"template":[["crushing-bulk",1],["heavy-rail-rifle",1]],"bare":0,"caps":[["crushing-bulk",1],["heavy-rail-rifle",1],["high-yield-missile-pods",1],["seeker-missile",1],["twin-plasma-rifle",1],["twin-smart-missile-system-broadside-battlesuits",1],["weapon-support-system",1]],"individual":false},{"name":"Broadside Shas\u2019ui","label":"Broadside Shas\u2019ui","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["seeker-missile",1],["twin-plasma-rifle",1]],[["seeker-missile",1],["twin-smart-missile-system-broadside-battlesuits",1]],[["seeker-missile",1],["weapon-support-system",1]],[["seeker-missile",1]],[["twin-plasma-rifle",1],["weapon-support-system",1]],[["twin-plasma-rifle",1]],[["twin-smart-missile-system-broadside-battlesuits",1],["weapon-support-system",1]],[["twin-smart-missile-system-broadside-battlesuits",1]],[["weapon-support-system",1]]]},{"picks":1,"repeats":false,"choices":[[["crushing-bulk",1]]]},{"picks":1,"repeats":false,"choices":[[["heavy-rail-rifle",1]],[["high-yield-missile-pods",1]]]},{"picks":2,"repeats":true,"choices":[[],[["gun-drone",1]],[["marker-drone",1]],[["missile-drone",1]],[["shield-drone",1]]]}],"alternate":[],"template":[["crushing-bulk",1],["heavy-rail-rifle",1]],"bare":0,"caps":[["seeker-missile",1],["twin-plasma-rifle",1],["twin-smart-missile-system-broadside-battlesuits",1],["weapon-support-system",1]],"individual":true}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1,0],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0],[0,0]]}],[]],"unit":[]}}]},{"models":2,"splits":[{"rows":[1,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0],[0,0]]}],[{"mode":"regular","picks":[[0],[0],[0],[0,0]]}]],"unit":[]}}]},{"models":3,"splits":[{"rows":[1,2],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0],[0,0]]}],[{"mode":"regular","picks":[[0],[0],[0],[0,0]]},{"mode":"regular","picks":[[0],[0],[0],[0,0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"cadre-fireblade","name":"Cadre Fireblade","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Grenades","Cadre Fireblade"],"factionKeywords":["T\u2019au Empire"],"owned":["Infantry","Character","Grenades","Cadre Fireblade","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,50,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["crack-shot-tau-empire","leader","volley-fire-tau-empire","gun-drone-tau-empire","marker-drone-tau-empire","shield-drone-tau-empire","for-the-greater-good-tau-empire"],"profiles":[{"name":"Cadre Fireblade","stats":{"M":"6\"","T":"3","SV":"4+","W":"3","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"25mm","weapons":[{"id":"close-combat-weapon-cadre-fireblade","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"3","skill":"4+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"fireblade-pulse-rifle","name":"Fireblade pulse rifle","type":"ranged","profiles":[{"name":"Fireblade pulse rifle","range":"30\"","a":"1","skill":"3+","s":"5","ap":"0","d":"2","abilities":["Rapid Fire 1"]}]}],"abilities":[{"id":"crack-shot-tau-empire","name":"Crack Shot","label":"Crack Shot","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"volley-fire-tau-empire","name":"Volley Fire","label":"Volley Fire","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"gun-drone-tau-empire","name":"Gun Drone","label":"Gun Drone","kind":"unit","wargear":"gun-drone","phases":["shooting"],"text":""},{"id":"marker-drone-tau-empire","name":"Marker Drone","label":"Marker Drone","kind":"unit","wargear":"marker-drone","phases":["shooting"],"text":""},{"id":"shield-drone-tau-empire","name":"Shield Drone","label":"Shield Drone","kind":"unit","wargear":"shield-drone","phases":[],"text":""},{"id":"for-the-greater-good-tau-empire","name":"For the Greater Good","label":"For the Greater Good","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Cadre Fireblade","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon-cadre-fireblade":"Close combat weapon","fireblade-pulse-rifle":"Fireblade pulse rifle","gun-drone":"Gun drone","marker-drone":"Marker drone","shield-drone":"Shield Drone"},"loadout":{"rows":[{"name":"Cadre Fireblade","label":"Cadre Fireblade","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-cadre-fireblade",1],["fireblade-pulse-rifle",1]]]},{"picks":2,"repeats":true,"choices":[[],[["gun-drone",1]],[["marker-drone",1]],[["shield-drone",1]]]}],"alternate":[],"template":[["close-combat-weapon-cadre-fireblade",1],["fireblade-pulse-rifle",1]],"bare":0,"caps":[["close-combat-weapon-cadre-fireblade",1],["fireblade-pulse-rifle",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0,0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["breacher-team","strike-team"],"groups":[]}},{"id":"commander-farsight","name":"Commander Farsight","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Fly","Character","Epic Hero","Battlesuit","Commander Farsight"],"factionKeywords":["T\u2019au Empire"],"owned":["Vehicle","Walker","Fly","Character","Epic Hero","Battlesuit","Commander Farsight","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,70,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["independent-power-tau-empire","leader","puretides-teachings-tau-empire","way-of-the-short-blade-tau-empire","deep-strike","for-the-greater-good-tau-empire"],"profiles":[{"name":"Commander Farsight","stats":{"M":"10\"","T":"5","SV":"2+","W":"8","LD":"6+","OC":"2","INV":"4+"},"notes":""}],"base":"60mm","weapons":[{"id":"dawn-blade","name":"Dawn Blade","type":"melee","profiles":[{"name":"Sweep","range":"Melee","a":"8","skill":"2+","s":"6","ap":"-1","d":"1","abilities":[]},{"name":"Strike","range":"Melee","a":"4","skill":"2+","s":"10","ap":"-2","d":"3","abilities":[]}]},{"id":"high-intensity-plasma-rifle","name":"High-intensity plasma rifle","type":"ranged","profiles":[{"name":"High-intensity plasma rifle","range":"24\"","a":"2","skill":"2+","s":"8","ap":"-3","d":"3","abilities":[]}]}],"abilities":[{"id":"independent-power-tau-empire","name":"Independent Power","label":"Independent Power","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"puretides-teachings-tau-empire","name":"Puretide\u2019s Teachings","label":"Puretide\u2019s Teachings","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"way-of-the-short-blade-tau-empire","name":"Way of the Short Blade","label":"Way of the Short Blade","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"for-the-greater-good-tau-empire","name":"For the Greater Good","label":"For the Greater Good","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Commander Farsight","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"dawn-blade":"Dawn Blade","high-intensity-plasma-rifle":"High-intensity plasma rifle"},"loadout":{"rows":[{"name":"Commander Farsight","label":"Commander Farsight","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["dawn-blade",1],["high-intensity-plasma-rifle",1]]]}],"alternate":[],"template":[["dawn-blade",1],["high-intensity-plasma-rifle",1]],"bare":0,"caps":[["dawn-blade",1],["high-intensity-plasma-rifle",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["crisis-fireknife-battlesuits","crisis-starscythe-battlesuits","crisis-sunforge-battlesuits"],"groups":[]}},{"id":"commander-in-coldstar-battlesuit","name":"Commander in Coldstar Battlesuit","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Fly","Character","Battlesuit","Commander in Coldstar Battlesuit"],"factionKeywords":["T\u2019au Empire"],"owned":["Vehicle","Walker","Fly","Character","Battlesuit","Commander in Coldstar Battlesuit","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,95,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["coldstar-commander-tau-empire","leader","shield-generator-tau-empire","deep-strike","battlesuit-support-system-tau-empire","gun-drone-tau-empire","marker-drone-tau-empire","shield-drone-tau-empire","weapon-support-system-tau-empire","for-the-greater-good-tau-empire"],"profiles":[{"name":"Commander in Coldstar Battlesuit","stats":{"M":"12\"","T":"5","SV":"3+","W":"6","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"60mm","weapons":[{"id":"airbursting-fragmentation-projector","name":"Airbursting fragmentation projector","type":"ranged","profiles":[{"name":"Airbursting fragmentation projector","range":"24\"","a":"D6","skill":"3+","s":"3","ap":"0","d":"1","abilities":["Blast","Indirect Fire"]}]},{"id":"battlesuit-fists-commander-in-coldstar-battlesuit","name":"Battlesuit fists","type":"melee","profiles":[{"name":"Battlesuit fists","range":"Melee","a":"3","skill":"4+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"burst-cannon-commander-in-coldstar-battlesuit","name":"Burst cannon","type":"ranged","profiles":[{"name":"Burst cannon","range":"18\"","a":"4","skill":"3+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"cyclic-ion-blaster-commander-in-coldstar-battlesuit","name":"Cyclic ion blaster","type":"ranged","profiles":[{"name":"Standard","range":"18\"","a":"3","skill":"3+","s":"7","ap":"-1","d":"1","abilities":[]},{"name":"Overcharge","range":"18\"","a":"3","skill":"3+","s":"8","ap":"-2","d":"2","abilities":["Hazardous"]}]},{"id":"fusion-blaster-commander-in-coldstar-battlesuit","name":"Fusion blaster","type":"ranged","profiles":[{"name":"Fusion blaster","range":"12\"","a":"1","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2"]}]},{"id":"high-output-burst-cannon","name":"High-output burst cannon","type":"ranged","profiles":[{"name":"High-output burst cannon","range":"18\"","a":"8","skill":"3+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"missile-pod-commander-in-coldstar-battlesuit","name":"Missile pod","type":"ranged","profiles":[{"name":"Missile pod","range":"30\"","a":"2","skill":"3+","s":"7","ap":"-1","d":"2","abilities":[]}]},{"id":"plasma-rifle-commander-in-coldstar-battlesuit","name":"Plasma rifle","type":"ranged","profiles":[{"name":"Plasma rifle","range":"18\"","a":"1","skill":"3+","s":"8","ap":"-3","d":"3","abilities":[]}]},{"id":"tau-flamer","name":"T\u2019au flamer","type":"ranged","profiles":[{"name":"T\u2019au flamer","range":"12\"","a":"D6","skill":"N/A","s":"4","ap":"0","d":"1","abilities":["Ignores Cover","Torrent"]}]}],"abilities":[{"id":"coldstar-commander-tau-empire","name":"Coldstar Commander","label":"Coldstar Commander","kind":"unit","wargear":null,"phases":["movement","shooting"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"shield-generator-tau-empire","name":"Shield Generator","label":"Shield Generator","kind":"unit","wargear":"shield-generator","phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"battlesuit-support-system-tau-empire","name":"Battlesuit Support System","label":"Battlesuit Support System","kind":"unit","wargear":"battlesuit-support-system","phases":[],"text":""},{"id":"gun-drone-tau-empire","name":"Gun Drone","label":"Gun Drone","kind":"unit","wargear":"gun-drone","phases":["shooting"],"text":""},{"id":"marker-drone-tau-empire","name":"Marker Drone","label":"Marker Drone","kind":"unit","wargear":"marker-drone","phases":["shooting"],"text":""},{"id":"shield-drone-tau-empire","name":"Shield Drone","label":"Shield Drone","kind":"unit","wargear":"shield-drone","phases":[],"text":""},{"id":"weapon-support-system-tau-empire","name":"Weapon Support System","label":"Weapon Support System","kind":"unit","wargear":"weapon-support-system","phases":[],"text":""},{"id":"for-the-greater-good-tau-empire","name":"For the Greater Good","label":"For the Greater Good","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Commander in Coldstar Battlesuit","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"airbursting-fragmentation-projector":"Airbursting fragmentation projector","battlesuit-fists-commander-in-coldstar-battlesuit":"Battlesuit fists","burst-cannon-commander-in-coldstar-battlesuit":"Burst cannon","cyclic-ion-blaster-commander-in-coldstar-battlesuit":"Cyclic ion blaster","fusion-blaster-commander-in-coldstar-battlesuit":"Fusion blaster","high-output-burst-cannon":"High-output burst cannon","missile-pod-commander-in-coldstar-battlesuit":"Missile pod","plasma-rifle-commander-in-coldstar-battlesuit":"Plasma rifle","tau-flamer":"T\u2019au flamer","battlesuit-support-system":"Battlesuit support system","shield-generator":"Shield generator","weapon-support-system":"Weapon support system","gun-drone":"Gun drone","marker-drone":"Marker drone","shield-drone":"Shield Drone"},"loadout":{"rows":[{"name":"Commander in Coldstar Battlesuit","label":"Commander in Coldstar Battlesuit","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["airbursting-fragmentation-projector",1]],[["battlesuit-support-system",1]],[["burst-cannon-commander-in-coldstar-battlesuit",1]],[["cyclic-ion-blaster-commander-in-coldstar-battlesuit",1]],[["fusion-blaster-commander-in-coldstar-battlesuit",1]],[["high-output-burst-cannon",1]],[["missile-pod-commander-in-coldstar-battlesuit",1]],[["plasma-rifle-commander-in-coldstar-battlesuit",1]],[["shield-generator",1]],[["tau-flamer",1]],[["weapon-support-system",1]]]},{"picks":1,"repeats":false,"choices":[[["battlesuit-fists-commander-in-coldstar-battlesuit",1]]]},{"picks":2,"repeats":true,"choices":[[],[["gun-drone",1]],[["marker-drone",1]],[["shield-drone",1]]]},{"picks":3,"repeats":true,"choices":[[],[["airbursting-fragmentation-projector",1]],[["battlesuit-support-system",1]],[["burst-cannon-commander-in-coldstar-battlesuit",1]],[["cyclic-ion-blaster-commander-in-coldstar-battlesuit",1]],[["fusion-blaster-commander-in-coldstar-battlesuit",1]],[["missile-pod-commander-in-coldstar-battlesuit",1]],[["plasma-rifle-commander-in-coldstar-battlesuit",1]],[["shield-generator",1]],[["tau-flamer",1]],[["weapon-support-system",1]]]}],"alternate":[],"template":[["battlesuit-fists-commander-in-coldstar-battlesuit",1],["high-output-burst-cannon",1]],"bare":0,"caps":[["airbursting-fragmentation-projector",2],["battlesuit-fists-commander-in-coldstar-battlesuit",1],["battlesuit-support-system",2],["high-output-burst-cannon",1],["shield-generator",2],["weapon-support-system",2]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Commander in Coldstar Battlesuit","points":[[0,1,null]],"choices":[[["airbursting-fragmentation-projector",1]]]},{"row":"Commander in Coldstar Battlesuit","points":[[0,1,null]],"choices":[[["battlesuit-support-system",1]]]},{"row":"Commander in Coldstar Battlesuit","points":[[0,1,null]],"choices":[[["cyclic-ion-blaster-commander-in-coldstar-battlesuit",1]]]},{"row":"Commander in Coldstar Battlesuit","points":[[0,1,null]],"choices":[[["high-output-burst-cannon",1]]]},{"row":"Commander in Coldstar Battlesuit","points":[[0,1,null]],"choices":[[["shield-generator",1]]]},{"row":"Commander in Coldstar Battlesuit","points":[[0,1,null]],"choices":[[["weapon-support-system",1]]]}],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[5],[0],[0,0],[0,0,0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["crisis-fireknife-battlesuits","crisis-starscythe-battlesuits","crisis-sunforge-battlesuits"],"groups":[]}},{"id":"commander-in-enforcer-battlesuit","name":"Commander in Enforcer Battlesuit","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Fly","Character","Battlesuit","Commander in Enforcer Battlesuit"],"factionKeywords":["T\u2019au Empire"],"owned":["Vehicle","Walker","Fly","Character","Battlesuit","Commander in Enforcer Battlesuit","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,80,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["enforcer-commander-tau-empire","leader","deep-strike","battlesuit-support-system-tau-empire","gun-drone-tau-empire","marker-drone-tau-empire","shield-drone-tau-empire","shield-generator-tau-empire","weapon-support-system-tau-empire","for-the-greater-good-tau-empire"],"profiles":[{"name":"Commander in Enforcer Battlesuit","stats":{"M":"8\"","T":"5","SV":"2+","W":"6","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"60mm","weapons":[{"id":"airbursting-fragmentation-projector","name":"Airbursting fragmentation projector","type":"ranged","profiles":[{"name":"Airbursting fragmentation projector","range":"24\"","a":"D6","skill":"3+","s":"3","ap":"0","d":"1","abilities":["Blast","Indirect Fire"]}]},{"id":"battlesuit-fists-commander-in-enforcer-battlesuit","name":"Battlesuit fists","type":"melee","profiles":[{"name":"Battlesuit fists","range":"Melee","a":"3","skill":"4+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"burst-cannon-commander-in-enforcer-battlesuit","name":"Burst cannon","type":"ranged","profiles":[{"name":"Burst cannon","range":"18\"","a":"4","skill":"3+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"cyclic-ion-blaster-commander-in-enforcer-battlesuit","name":"Cyclic ion blaster","type":"ranged","profiles":[{"name":"Standard","range":"18\"","a":"3","skill":"3+","s":"7","ap":"-1","d":"1","abilities":[]},{"name":"Overcharge","range":"18\"","a":"3","skill":"3+","s":"8","ap":"-2","d":"2","abilities":["Hazardous"]}]},{"id":"fusion-blaster-commander-in-enforcer-battlesuit","name":"Fusion blaster","type":"ranged","profiles":[{"name":"Fusion blaster","range":"12\"","a":"1","skill":"3+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2"]}]},{"id":"missile-pod-commander-in-enforcer-battlesuit","name":"Missile pod","type":"ranged","profiles":[{"name":"Missile pod","range":"30\"","a":"2","skill":"3+","s":"7","ap":"-1","d":"2","abilities":[]}]},{"id":"plasma-rifle-commander-in-enforcer-battlesuit","name":"Plasma rifle","type":"ranged","profiles":[{"name":"Plasma rifle","range":"18\"","a":"1","skill":"3+","s":"8","ap":"-3","d":"3","abilities":[]}]},{"id":"tau-flamer","name":"T\u2019au flamer","type":"ranged","profiles":[{"name":"T\u2019au flamer","range":"12\"","a":"D6","skill":"N/A","s":"4","ap":"0","d":"1","abilities":["Ignores Cover","Torrent"]}]}],"abilities":[{"id":"enforcer-commander-tau-empire","name":"Enforcer Commander","label":"Enforcer Commander","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"battlesuit-support-system-tau-empire","name":"Battlesuit Support System","label":"Battlesuit Support System","kind":"unit","wargear":"battlesuit-support-system","phases":[],"text":""},{"id":"gun-drone-tau-empire","name":"Gun Drone","label":"Gun Drone","kind":"unit","wargear":"gun-drone","phases":["shooting"],"text":""},{"id":"marker-drone-tau-empire","name":"Marker Drone","label":"Marker Drone","kind":"unit","wargear":"marker-drone","phases":["shooting"],"text":""},{"id":"shield-drone-tau-empire","name":"Shield Drone","label":"Shield Drone","kind":"unit","wargear":"shield-drone","phases":[],"text":""},{"id":"shield-generator-tau-empire","name":"Shield Generator","label":"Shield Generator","kind":"unit","wargear":"shield-generator","phases":[],"text":""},{"id":"weapon-support-system-tau-empire","name":"Weapon Support System","label":"Weapon Support System","kind":"unit","wargear":"weapon-support-system","phases":[],"text":""},{"id":"for-the-greater-good-tau-empire","name":"For the Greater Good","label":"For the Greater Good","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Commander in Enforcer Battlesuit","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"airbursting-fragmentation-projector":"Airbursting fragmentation projector","battlesuit-fists-commander-in-enforcer-battlesuit":"Battlesuit fists","burst-cannon-commander-in-enforcer-battlesuit":"Burst cannon","cyclic-ion-blaster-commander-in-enforcer-battlesuit":"Cyclic ion blaster","fusion-blaster-commander-in-enforcer-battlesuit":"Fusion blaster","missile-pod-commander-in-enforcer-battlesuit":"Missile pod","plasma-rifle-commander-in-enforcer-battlesuit":"Plasma rifle","tau-flamer":"T\u2019au flamer","battlesuit-support-system":"Battlesuit support system","shield-generator":"Shield generator","weapon-support-system":"Weapon support system","gun-drone":"Gun drone","marker-drone":"Marker drone","shield-drone":"Shield Drone"},"loadout":{"rows":[{"name":"Commander in Enforcer Battlesuit","label":"Commander in Enforcer Battlesuit","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["airbursting-fragmentation-projector",1]],[["battlesuit-support-system",1]],[["burst-cannon-commander-in-enforcer-battlesuit",1]],[["cyclic-ion-blaster-commander-in-enforcer-battlesuit",1]],[["fusion-blaster-commander-in-enforcer-battlesuit",1]],[["missile-pod-commander-in-enforcer-battlesuit",1]],[["plasma-rifle-commander-in-enforcer-battlesuit",1]],[["shield-generator",1]],[["tau-flamer",1]],[["weapon-support-system",1]]]},{"picks":1,"repeats":false,"choices":[[["battlesuit-fists-commander-in-enforcer-battlesuit",1]]]},{"picks":2,"repeats":true,"choices":[[],[["gun-drone",1]],[["marker-drone",1]],[["shield-drone",1]]]},{"picks":3,"repeats":true,"choices":[[],[["airbursting-fragmentation-projector",1]],[["battlesuit-support-system",1]],[["burst-cannon-commander-in-enforcer-battlesuit",1]],[["cyclic-ion-blaster-commander-in-enforcer-battlesuit",1]],[["fusion-blaster-commander-in-enforcer-battlesuit",1]],[["missile-pod-commander-in-enforcer-battlesuit",1]],[["plasma-rifle-commander-in-enforcer-battlesuit",1]],[["shield-generator",1]],[["tau-flamer",1]],[["weapon-support-system",1]]]}],"alternate":[],"template":[["battlesuit-fists-commander-in-enforcer-battlesuit",1],["burst-cannon-commander-in-enforcer-battlesuit",1]],"bare":0,"caps":[["airbursting-fragmentation-projector",1],["battlesuit-fists-commander-in-enforcer-battlesuit",1],["battlesuit-support-system",2],["shield-generator",2],["weapon-support-system",2]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Commander in Enforcer Battlesuit","points":[[0,1,null]],"choices":[[["airbursting-fragmentation-projector",1]]]},{"row":"Commander in Enforcer Battlesuit","points":[[0,1,null]],"choices":[[["battlesuit-support-system",1]]]},{"row":"Commander in Enforcer Battlesuit","points":[[0,1,null]],"choices":[[["cyclic-ion-blaster-commander-in-enforcer-battlesuit",1]]]},{"row":"Commander in Enforcer Battlesuit","points":[[0,1,null]],"choices":[[["shield-generator",1]]]},{"row":"Commander in Enforcer Battlesuit","points":[[0,1,null]],"choices":[[["weapon-support-system",1]]]}],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[2],[0],[0,0],[0,0,0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["crisis-fireknife-battlesuits","crisis-starscythe-battlesuits","crisis-sunforge-battlesuits"],"groups":[]}},{"id":"commander-shadowsun","name":"Commander Shadowsun","role":"epic-hero","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Fly","Character","Epic Hero","Battlesuit","Commander Shadowsun"],"factionKeywords":["T\u2019au Empire"],"owned":["Infantry","Fly","Character","Epic Hero","Battlesuit","Commander Shadowsun","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,100,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["advanced-guardian-drone-tau-empire","agile-combatant-tau-empire","command-link-drone-tau-empire","hero-of-the-empire-tau-empire","lone-operative","supreme-commander-tau-empire","stealth","infiltrators","for-the-greater-good-tau-empire"],"profiles":[{"name":"Commander Shadowsun","stats":{"M":"10\"","T":"4","SV":"3+","W":"6","LD":"6+","OC":"1","INV":"5+"},"notes":""}],"base":"50mm","weapons":[{"id":"battlesuit-fists-commander-shadowsun","name":"Battlesuit fists","type":"melee","profiles":[{"name":"Battlesuit fists","range":"Melee","a":"3","skill":"4+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"flechette-launcher","name":"Flechette launcher","type":"ranged","profiles":[{"name":"Flechette launcher","range":"18\"","a":"5","skill":"2+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"high-energy-fusion-blaster","name":"High-energy fusion blaster","type":"ranged","profiles":[{"name":"High-energy fusion blaster","range":"18\"","a":"1","skill":"2+","s":"10","ap":"-4","d":"D6","abilities":["Melta 2"]}]},{"id":"light-missile-pod","name":"Light missile pod","type":"ranged","profiles":[{"name":"Light missile pod","range":"24\"","a":"2","skill":"2+","s":"7","ap":"0","d":"2","abilities":[]}]},{"id":"pulse-pistol-commander-shadowsun","name":"Pulse pistol","type":"ranged","profiles":[{"name":"Pulse pistol","range":"12\"","a":"1","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Pistol"]}]}],"abilities":[{"id":"advanced-guardian-drone-tau-empire","name":"Advanced Guardian Drone","label":"Advanced Guardian Drone","kind":"unit","wargear":"advanced-guardian-drone","phases":["shooting"],"text":""},{"id":"agile-combatant-tau-empire","name":"Agile Combatant","label":"Agile Combatant","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"command-link-drone-tau-empire","name":"Command-link Drone (Aura)","label":"Command-link Drone (Aura)","kind":"unit","wargear":"command-link-drone-aura","phases":["command"],"text":""},{"id":"hero-of-the-empire-tau-empire","name":"Hero of the Empire (Aura)","label":"Hero of the Empire (Aura)","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"lone-operative","name":"Lone Operative","label":"Lone Operative","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"supreme-commander-tau-empire","name":"Supreme Commander","label":"Supreme Commander","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"infiltrators","name":"Infiltrators","label":"Infiltrators","kind":"core","wargear":null,"phases":[],"text":""},{"id":"for-the-greater-good-tau-empire","name":"For the Greater Good","label":"For the Greater Good","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Commander Shadowsun","min":1,"max":1,"leader":false,"supreme":true,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"battlesuit-fists-commander-shadowsun":"Battlesuit fists","flechette-launcher":"Flechette launcher","high-energy-fusion-blaster":"High-energy fusion blaster","light-missile-pod":"Light missile pod","pulse-pistol-commander-shadowsun":"Pulse pistol","advanced-guardian-drone":"Advanced Guardian Drone","command-link-drone-aura":"Command-link Drone (Aura)"},"loadout":{"rows":[{"name":"Commander Shadowsun","label":"Commander Shadowsun","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["advanced-guardian-drone",1],["battlesuit-fists-commander-shadowsun",1],["command-link-drone-aura",1],["flechette-launcher",1],["high-energy-fusion-blaster",2],["light-missile-pod",1],["pulse-pistol-commander-shadowsun",1]]]}],"alternate":[],"template":[["advanced-guardian-drone",1],["battlesuit-fists-commander-shadowsun",1],["command-link-drone-aura",1],["flechette-launcher",1],["high-energy-fusion-blaster",2],["light-missile-pod",1],["pulse-pistol-commander-shadowsun",1]],"bare":0,"caps":[["advanced-guardian-drone",1],["battlesuit-fists-commander-shadowsun",1],["command-link-drone-aura",1],["flechette-launcher",1],["light-missile-pod",1],["pulse-pistol-commander-shadowsun",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"crisis-fireknife-battlesuits","name":"Crisis Fireknife Battlesuits","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Fly","Battlesuit","Crisis","Fireknife","Crisis Fireknife Battlesuits"],"factionKeywords":["T\u2019au Empire"],"owned":["Vehicle","Walker","Fly","Battlesuit","Crisis","Fireknife","Crisis Fireknife Battlesuits","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,100,1,2],[3,null,110,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[["missile-pod",5]],"abilityIds":["deep-strike","fireknife-tau-empire","gun-drone-tau-empire","marker-drone-tau-empire","shield-drone-tau-empire","weapon-support-systems-tau-empire","for-the-greater-good-tau-empire"],"profiles":[{"name":"Crisis Fireknife Shas\u2019ui","stats":{"M":"10\"","T":"5","SV":"3+","W":"4","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"50mm","weapons":[{"id":"battlesuit-fists","name":"Battlesuit fists","type":"melee","profiles":[{"name":"Battlesuit fists","range":"Melee","a":"3","skill":"5+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"missile-pod","name":"Missile pod","type":"ranged","profiles":[{"name":"Missile pod","range":"30\"","a":"2","skill":"4+","s":"7","ap":"-1","d":"2","abilities":[]}]},{"id":"plasma-rifle","name":"Plasma rifle","type":"ranged","profiles":[{"name":"Plasma rifle","range":"18\"","a":"1","skill":"4+","s":"8","ap":"-3","d":"3","abilities":[]}]}],"abilities":[{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"fireknife-tau-empire","name":"Fireknife","label":"Fireknife","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"gun-drone-tau-empire","name":"Gun Drone","label":"Gun Drone","kind":"unit","wargear":"gun-drone","phases":["shooting"],"text":""},{"id":"marker-drone-tau-empire","name":"Marker Drone","label":"Marker Drone","kind":"unit","wargear":"marker-drone","phases":["shooting"],"text":""},{"id":"shield-drone-tau-empire","name":"Shield Drone","label":"Shield Drone","kind":"unit","wargear":"shield-drone","phases":[],"text":""},{"id":"weapon-support-systems-tau-empire","name":"Weapon Support Systems","label":"Weapon Support Systems","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"for-the-greater-good-tau-empire","name":"For the Greater Good","label":"For the Greater Good","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Crisis Fireknife Shas\u2019vre","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Crisis Fireknife Shas\u2019ui","min":2,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"battlesuit-fists":"Battlesuit fists","missile-pod":"Missile pod","plasma-rifle":"Plasma rifle","gun-drone":"Gun drone","marker-drone":"Marker drone","shield-drone":"Shield Drone"},"loadout":{"rows":[{"name":"Crisis Fireknife Shas\u2019vre","label":"Crisis Fireknife Shas\u2019vre","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["battlesuit-fists",1]]]},{"picks":1,"repeats":false,"choices":[[["missile-pod",1],["plasma-rifle",1]],[["missile-pod",2]],[["plasma-rifle",2]]]},{"picks":2,"repeats":false,"choices":[[],[["gun-drone",1]],[["marker-drone",1]],[["shield-drone",1]]]}],"alternate":[],"template":[["battlesuit-fists",1],["missile-pod",1],["plasma-rifle",1]],"bare":0,"caps":[["battlesuit-fists",1],["gun-drone",1],["marker-drone",1],["missile-pod",2],["plasma-rifle",2],["shield-drone",1]],"individual":false},{"name":"Crisis Fireknife Shas\u2019ui","label":"Crisis Fireknife Shas\u2019ui","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["battlesuit-fists",1]]]},{"picks":1,"repeats":false,"choices":[[["missile-pod",1],["plasma-rifle",1]],[["missile-pod",2]],[["plasma-rifle",2]]]},{"picks":2,"repeats":false,"choices":[[],[["gun-drone",1]],[["marker-drone",1]],[["shield-drone",1]]]}],"alternate":[],"template":[["battlesuit-fists",1],["missile-pod",1],["plasma-rifle",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":null,"points":[[3,3,null]],"choices":[[["gun-drone",1]]]},{"row":null,"points":[[3,3,null]],"choices":[[["marker-drone",1]]]},{"row":null,"points":[[3,3,null]],"choices":[[["shield-drone",1]]]}],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[1,2],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0,0]]}],[{"mode":"regular","picks":[[0],[0],[0,0]]},{"mode":"regular","picks":[[0],[0],[0,0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"crisis-starscythe-battlesuits","name":"Crisis Starscythe Battlesuits","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Fly","Battlesuit","Crisis","Starscythe","Crisis Starscythe Battlesuits"],"factionKeywords":["T\u2019au Empire"],"owned":["Vehicle","Walker","Fly","Battlesuit","Crisis","Starscythe","Crisis Starscythe Battlesuits","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,100,1,2],[3,null,110,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[["tau-flamer",5]],"abilityIds":["battlesuit-support-systems-tau-empire","starscythe-tau-empire","deep-strike","gun-drone-tau-empire","marker-drone-tau-empire","shield-drone-tau-empire","for-the-greater-good-tau-empire"],"profiles":[{"name":"Crisis Starscythe Shas\u2019ui","stats":{"M":"10\"","T":"5","SV":"3+","W":"4","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"50mm","weapons":[{"id":"battlesuit-fists","name":"Battlesuit fists","type":"melee","profiles":[{"name":"Battlesuit fists","range":"Melee","a":"3","skill":"5+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"burst-cannon","name":"Burst cannon","type":"ranged","profiles":[{"name":"Burst cannon","range":"18\"","a":"4","skill":"4+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"tau-flamer","name":"T\u2019au flamer","type":"ranged","profiles":[{"name":"T\u2019au flamer","range":"12\"","a":"D6","skill":"N/A","s":"4","ap":"0","d":"1","abilities":["Ignores Cover","Torrent"]}]}],"abilities":[{"id":"battlesuit-support-systems-tau-empire","name":"Battlesuit Support Systems","label":"Battlesuit Support Systems","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"starscythe-tau-empire","name":"Starscythe","label":"Starscythe","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"gun-drone-tau-empire","name":"Gun Drone","label":"Gun Drone","kind":"unit","wargear":"gun-drone","phases":["shooting"],"text":""},{"id":"marker-drone-tau-empire","name":"Marker Drone","label":"Marker Drone","kind":"unit","wargear":"marker-drone","phases":["shooting"],"text":""},{"id":"shield-drone-tau-empire","name":"Shield Drone","label":"Shield Drone","kind":"unit","wargear":"shield-drone","phases":[],"text":""},{"id":"for-the-greater-good-tau-empire","name":"For the Greater Good","label":"For the Greater Good","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Crisis Starscythe Shas\u2019vre","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Crisis Starscythe Shas\u2019ui","min":2,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"battlesuit-fists":"Battlesuit fists","burst-cannon":"Burst cannon","tau-flamer":"T\u2019au flamer","gun-drone":"Gun drone","marker-drone":"Marker drone","shield-drone":"Shield Drone"},"loadout":{"rows":[{"name":"Crisis Starscythe Shas\u2019vre","label":"Crisis Starscythe Shas\u2019vre","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["battlesuit-fists",1]]]},{"picks":1,"repeats":false,"choices":[[["burst-cannon",1],["tau-flamer",1]],[["burst-cannon",2]],[["tau-flamer",2]]]},{"picks":2,"repeats":false,"choices":[[],[["gun-drone",1]],[["marker-drone",1]],[["shield-drone",1]]]}],"alternate":[],"template":[],"bare":0,"caps":[["battlesuit-fists",1],["burst-cannon",2],["gun-drone",1],["marker-drone",1],["shield-drone",1],["tau-flamer",2]],"individual":false},{"name":"Crisis Starscythe Shas\u2019ui","label":"Crisis Starscythe Shas\u2019ui","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["battlesuit-fists",1]]]},{"picks":1,"repeats":false,"choices":[[["burst-cannon",1],["tau-flamer",1]],[["burst-cannon",2]],[["tau-flamer",2]]]},{"picks":2,"repeats":false,"choices":[[],[["gun-drone",1]],[["marker-drone",1]],[["shield-drone",1]]]}],"alternate":[],"template":[],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":null,"points":[[3,3,null]],"choices":[[["gun-drone",1]]]},{"row":null,"points":[[3,3,null]],"choices":[[["marker-drone",1]]]},{"row":null,"points":[[3,3,null]],"choices":[[["shield-drone",1]]]}],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[1,2],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0,0]]}],[{"mode":"regular","picks":[[0],[0],[0,0]]},{"mode":"regular","picks":[[0],[0],[0,0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"crisis-sunforge-battlesuits","name":"Crisis Sunforge Battlesuits","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Fly","Battlesuit","Crisis","Sunforge","Crisis Sunforge Battlesuits"],"factionKeywords":["T\u2019au Empire"],"owned":["Vehicle","Walker","Fly","Battlesuit","Crisis","Sunforge","Crisis Sunforge Battlesuits","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,125,1,2],[3,null,135,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["sunforge-tau-empire","deep-strike","gun-drone-tau-empire","marker-drone-tau-empire","shield-drone-tau-empire","for-the-greater-good-tau-empire"],"profiles":[{"name":"Crisis Sunforge Shas\u2019ui","stats":{"M":"10\"","T":"5","SV":"3+","W":"4","LD":"7+","OC":"2","INV":"4+"},"notes":""}],"base":"50mm","weapons":[{"id":"battlesuit-fists","name":"Battlesuit fists","type":"melee","profiles":[{"name":"Battlesuit fists","range":"Melee","a":"3","skill":"5+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"fusion-blaster","name":"Fusion blaster","type":"ranged","profiles":[{"name":"Fusion blaster","range":"12\"","a":"1","skill":"4+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2"]}]}],"abilities":[{"id":"sunforge-tau-empire","name":"Sunforge","label":"Sunforge","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"gun-drone-tau-empire","name":"Gun Drone","label":"Gun Drone","kind":"unit","wargear":"gun-drone","phases":["shooting"],"text":""},{"id":"marker-drone-tau-empire","name":"Marker Drone","label":"Marker Drone","kind":"unit","wargear":"marker-drone","phases":["shooting"],"text":""},{"id":"shield-drone-tau-empire","name":"Shield Drone","label":"Shield Drone","kind":"unit","wargear":"shield-drone","phases":[],"text":""},{"id":"for-the-greater-good-tau-empire","name":"For the Greater Good","label":"For the Greater Good","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Crisis Sunforge Shas\u2019vre","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Crisis Sunforge Shas\u2019ui","min":2,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"battlesuit-fists":"Battlesuit fists","fusion-blaster":"Fusion blaster","gun-drone":"Gun drone","marker-drone":"Marker drone","shield-drone":"Shield Drone"},"loadout":{"rows":[{"name":"Crisis Sunforge Shas\u2019vre","label":"Crisis Sunforge Shas\u2019vre","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["battlesuit-fists",1],["fusion-blaster",2]]]},{"picks":2,"repeats":false,"choices":[[],[["gun-drone",1]],[["marker-drone",1]],[["shield-drone",1]]]}],"alternate":[],"template":[["battlesuit-fists",1],["fusion-blaster",2]],"bare":0,"caps":[["battlesuit-fists",1]],"individual":false},{"name":"Crisis Sunforge Shas\u2019ui","label":"Crisis Sunforge Shas\u2019ui","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["battlesuit-fists",1],["fusion-blaster",2]]]},{"picks":2,"repeats":false,"choices":[[],[["gun-drone",1]],[["marker-drone",1]],[["shield-drone",1]]]}],"alternate":[],"template":[["battlesuit-fists",1],["fusion-blaster",2]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":null,"points":[[3,3,null]],"choices":[[["gun-drone",1]]]},{"row":null,"points":[[3,3,null]],"choices":[[["marker-drone",1]]]},{"row":null,"points":[[3,3,null]],"choices":[[["shield-drone",1]]]}],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[1,2],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0,0]]}],[{"mode":"regular","picks":[[0],[0,0]]},{"mode":"regular","picks":[[0],[0,0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"darkstrider","name":"Darkstrider","role":"epic-hero","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Epic Hero","Markerlight","Darkstrider"],"factionKeywords":["T\u2019au Empire"],"owned":["Infantry","Character","Epic Hero","Markerlight","Darkstrider","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,60,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["jammer-array-tau-empire","leader","structural-analyser-tau-empire","infiltrators","scouts","for-the-greater-good-tau-empire"],"profiles":[{"name":"Darkstrider","stats":{"M":"7\"","T":"3","SV":"4+","W":"3","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"close-combat-weapon-darkstrider","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"3","skill":"4+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"shade","name":"Shade","type":"ranged","profiles":[{"name":"Shade","range":"18\"","a":"2","skill":"2+","s":"5","ap":"0","d":"2","abilities":["Assault"]}]}],"abilities":[{"id":"jammer-array-tau-empire","name":"Jammer Array","label":"Jammer Array","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"structural-analyser-tau-empire","name":"Structural Analyser","label":"Structural Analyser","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"infiltrators","name":"Infiltrators","label":"Infiltrators","kind":"core","wargear":null,"phases":[],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 7\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"for-the-greater-good-tau-empire","name":"For the Greater Good","label":"For the Greater Good","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Darkstrider","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon-darkstrider":"Close combat weapon","shade":"Shade"},"loadout":{"rows":[{"name":"Darkstrider","label":"Darkstrider","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-darkstrider",1],["shade",1]]]}],"alternate":[],"template":[["close-combat-weapon-darkstrider",1],["shade",1]],"bare":0,"caps":[["close-combat-weapon-darkstrider",1],["shade",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["pathfinder-team"],"groups":[]}},{"id":"devilfish","name":"Devilfish","role":"dedicated-transport","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Fly","Transport","Dedicated Transport","Devilfish","Frame"],"factionKeywords":["T\u2019au Empire"],"owned":["Vehicle","Fly","Transport","Dedicated Transport","Devilfish","Frame","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,75,1,3],[1,null,85,4,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["rapid-deployment-tau-empire","deadly-demise","for-the-greater-good-tau-empire"],"profiles":[{"name":"Devilfish","stats":{"M":"12\"","T":"9","SV":"3+","W":"13","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"Flying base (large)","weapons":[{"id":"accelerator-burst-cannon","name":"Accelerator burst cannon","type":"ranged","profiles":[{"name":"Accelerator burst cannon","range":"18\"","a":"4","skill":"4+","s":"6","ap":"-1","d":"1","abilities":[]}]},{"id":"armoured-hull-devilfish","name":"Armoured hull","type":"melee","profiles":[{"name":"Armoured hull","range":"Melee","a":"3","skill":"5+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"seeker-missile","name":"Seeker missile","type":"ranged","profiles":[{"name":"Seeker missile","range":"48\"","a":"1","skill":"4+","s":"14","ap":"-3","d":"D6+1","abilities":["One Shot"]}]},{"id":"smart-missile-system","name":"Smart missile system","type":"ranged","profiles":[{"name":"Smart missile system","range":"30\"","a":"3","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Indirect Fire"]}]},{"id":"twin-pulse-carbine","name":"Twin pulse carbine","type":"ranged","profiles":[{"name":"Twin pulse carbine","range":"20\"","a":"2","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Assault","Twin-linked"]}]}],"abilities":[{"id":"rapid-deployment-tau-empire","name":"Rapid Deployment","label":"Rapid Deployment","kind":"unit","wargear":null,"phases":["movement","charge"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"for-the-greater-good-tau-empire","name":"For the Greater Good","label":"For the Greater Good","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":{"capacity":12,"excluded":[]},"rows":[{"name":"Devilfish","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"accelerator-burst-cannon":"Accelerator burst cannon","armoured-hull-devilfish":"Armoured hull","seeker-missile":"Seeker missile","smart-missile-system":"Smart missile system","twin-pulse-carbine":"Twin pulse carbine"},"loadout":{"rows":[{"name":"Devilfish","label":"Devilfish","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["accelerator-burst-cannon",1],["armoured-hull-devilfish",1]]]},{"picks":1,"repeats":false,"choices":[[["smart-missile-system",2]],[["twin-pulse-carbine",2]]]},{"picks":2,"repeats":true,"choices":[[],[["seeker-missile",1]]]}],"alternate":[],"template":[["accelerator-burst-cannon",1],["armoured-hull-devilfish",1],["twin-pulse-carbine",2]],"bare":0,"caps":[["accelerator-burst-cannon",1],["armoured-hull-devilfish",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1],[0,0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"ethereal","name":"Ethereal","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Ethereal"],"factionKeywords":["T\u2019au Empire"],"owned":["Infantry","Character","Ethereal","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,50,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["coordinated-leadership-tau-empire","failure-is-not-an-option-tau-empire","hover-drone-tau-empire","leader","gun-drone-tau-empire","marker-drone-tau-empire","shield-drone-tau-empire","for-the-greater-good-tau-empire"],"profiles":[{"name":"Ethereal","stats":{"M":"6\"","T":"3","SV":"5+","W":"3","LD":"6+","OC":"1","INV":"5+"},"notes":""}],"base":"40mm","weapons":[{"id":"honour-stave","name":"Honour stave","type":"melee","profiles":[{"name":"Honour stave","range":"Melee","a":"2","skill":"4+","s":"5","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"coordinated-leadership-tau-empire","name":"Coordinated Leadership","label":"Coordinated Leadership","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"failure-is-not-an-option-tau-empire","name":"Failure Is Not an Option","label":"Failure Is Not an Option","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"hover-drone-tau-empire","name":"Hover Drone","label":"Hover Drone","kind":"unit","wargear":"hover-drone","phases":["movement"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"gun-drone-tau-empire","name":"Gun Drone","label":"Gun Drone","kind":"unit","wargear":"gun-drone","phases":["shooting"],"text":""},{"id":"marker-drone-tau-empire","name":"Marker Drone","label":"Marker Drone","kind":"unit","wargear":"marker-drone","phases":["shooting"],"text":""},{"id":"shield-drone-tau-empire","name":"Shield Drone","label":"Shield Drone","kind":"unit","wargear":"shield-drone","phases":[],"text":""},{"id":"for-the-greater-good-tau-empire","name":"For the Greater Good","label":"For the Greater Good","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Ethereal","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"honour-stave":"Honour stave","hover-drone":"Hover Drone","gun-drone":"Gun drone","marker-drone":"Marker drone","shield-drone":"Shield Drone"},"loadout":{"rows":[{"name":"Ethereal","label":"Ethereal","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["hover-drone",1]]]},{"picks":1,"repeats":false,"choices":[[["honour-stave",1]]]},{"picks":2,"repeats":true,"choices":[[],[["gun-drone",1]],[["marker-drone",1]],[["shield-drone",1]]]}],"alternate":[],"template":[["honour-stave",1]],"bare":0,"caps":[["honour-stave",1],["hover-drone",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0,0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["breacher-team","strike-team"],"groups":[]}},{"id":"firesight-team","name":"Firesight Team","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Markerlight","Firesight Team"],"factionKeywords":["T\u2019au Empire"],"owned":["Infantry","Character","Markerlight","Firesight Team","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,55,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["precise-targeting-tau-empire","stealth","infiltrators","lone-operative","for-the-greater-good-tau-empire"],"profiles":[{"name":"Firesight Team","stats":{"M":"6\"","T":"3","SV":"4+","W":"4","LD":"7+","OC":"3","INV":"-"},"notes":""}],"base":"40mm","weapons":[{"id":"close-combat-weapons","name":"Close combat weapons","type":"melee","profiles":[{"name":"Close combat weapons","range":"Melee","a":"4","skill":"5+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"longshot-pulse-rifles","name":"Longshot pulse rifles","type":"ranged","profiles":[{"name":"Longshot pulse rifles","range":"36\"","a":"3","skill":"4+","s":"5","ap":"-1","d":"2","abilities":["Heavy","Precision"]}]},{"id":"pulse-pistol-firesight-team","name":"Pulse pistol","type":"ranged","profiles":[{"name":"Pulse pistol","range":"12\"","a":"1","skill":"3+","s":"5","ap":"0","d":"1","abilities":["Pistol"]}]}],"abilities":[{"id":"precise-targeting-tau-empire","name":"Precise Targeting","label":"Precise Targeting","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"infiltrators","name":"Infiltrators","label":"Infiltrators","kind":"core","wargear":null,"phases":[],"text":""},{"id":"lone-operative","name":"Lone Operative","label":"Lone Operative","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"for-the-greater-good-tau-empire","name":"For the Greater Good","label":"For the Greater Good","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Firesight Marksman","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapons":"Close combat weapons","longshot-pulse-rifles":"Longshot pulse rifles","pulse-pistol-firesight-team":"Pulse pistol"},"loadout":{"rows":[{"name":"Firesight Marksman","label":"Firesight Marksman","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapons",1],["longshot-pulse-rifles",1],["pulse-pistol-firesight-team",1]]]}],"alternate":[],"template":[["close-combat-weapons",1],["longshot-pulse-rifles",1],["pulse-pistol-firesight-team",1]],"bare":0,"caps":[["close-combat-weapons",1],["longshot-pulse-rifles",1],["pulse-pistol-firesight-team",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"ghostkeel-battlesuit","name":"Ghostkeel Battlesuit","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Fly","Smoke","Battlesuit","Ghostkeel","Ghostkeel Battlesuit"],"factionKeywords":["T\u2019au Empire"],"owned":["Vehicle","Walker","Fly","Smoke","Battlesuit","Ghostkeel","Ghostkeel Battlesuit","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,150,1,2],[1,null,165,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[["cyclic-ion-raker",15]],"abilityIds":["stealth-drones-tau-empire","stealth","infiltrators","deadly-demise","lone-operative","battlesuit-support-system-ghostkeel-battlesuit-tau-empire","damaged","for-the-greater-good-tau-empire"],"profiles":[{"name":"Ghostkeel Battlesuit","stats":{"M":"10\"","T":"8","SV":"2+","W":"12","LD":"7+","OC":"3","INV":"-"},"notes":""}],"base":"105 x 70mm","weapons":[{"id":"cyclic-ion-raker","name":"Cyclic ion raker","type":"ranged","profiles":[{"name":"Standard","range":"36\"","a":"6","skill":"4+","s":"7","ap":"-1","d":"2","abilities":[]},{"name":"Overcharge","range":"36\"","a":"6","skill":"4+","s":"8","ap":"-2","d":"3","abilities":["Hazardous"]}]},{"id":"fusion-collider","name":"Fusion collider","type":"ranged","profiles":[{"name":"Fusion collider","range":"18\"","a":"2","skill":"4+","s":"12","ap":"-4","d":"D6","abilities":["Melta 2"]}]},{"id":"ghostkeel-fists","name":"Ghostkeel fists","type":"melee","profiles":[{"name":"Ghostkeel fists","range":"Melee","a":"3","skill":"5+","s":"6","ap":"0","d":"2","abilities":[]}]},{"id":"twin-burst-cannon-ghostkeel-battlesuit","name":"Twin burst cannon","type":"ranged","profiles":[{"name":"Twin burst cannon","range":"18\"","a":"4","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Twin-linked"]}]},{"id":"twin-fusion-blaster","name":"Twin fusion blaster","type":"ranged","profiles":[{"name":"Twin fusion blaster","range":"12\"","a":"1","skill":"4+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2","Twin-linked"]}]},{"id":"twin-tau-flamer","name":"Twin T\u2019au flamer","type":"ranged","profiles":[{"name":"Twin T\u2019au flamer","range":"12\"","a":"D6","skill":"N/A","s":"4","ap":"0","d":"1","abilities":["Ignores Cover","Torrent","Twin-linked"]}]}],"abilities":[{"id":"stealth-drones-tau-empire","name":"Stealth Drones","label":"Stealth Drones","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"infiltrators","name":"Infiltrators","label":"Infiltrators","kind":"core","wargear":null,"phases":[],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"lone-operative","name":"Lone Operative","label":"Lone Operative","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"battlesuit-support-system-ghostkeel-battlesuit-tau-empire","name":"Battlesuit Support System","label":"Battlesuit Support System","kind":"unit","wargear":"battlesuit-support-system","phases":[],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"for-the-greater-good-tau-empire","name":"For the Greater Good","label":"For the Greater Good","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Ghostkeel Battlesuit","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"cyclic-ion-raker":"Cyclic ion raker","fusion-collider":"Fusion collider","ghostkeel-fists":"Ghostkeel fists","twin-burst-cannon-ghostkeel-battlesuit":"Twin burst cannon","twin-fusion-blaster":"Twin fusion blaster","twin-tau-flamer":"Twin T\u2019au flamer","battlesuit-support-system":"Battlesuit support system"},"loadout":{"rows":[{"name":"Ghostkeel Battlesuit","label":"Ghostkeel Battlesuit","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["battlesuit-support-system",1]]]},{"picks":1,"repeats":false,"choices":[[["cyclic-ion-raker",1]],[["fusion-collider",1]]]},{"picks":1,"repeats":false,"choices":[[["ghostkeel-fists",1]]]},{"picks":1,"repeats":false,"choices":[[["twin-burst-cannon-ghostkeel-battlesuit",1]],[["twin-fusion-blaster",1]],[["twin-tau-flamer",1]]]}],"alternate":[],"template":[["fusion-collider",1],["ghostkeel-fists",1],["twin-tau-flamer",1]],"bare":0,"caps":[["battlesuit-support-system",1],["cyclic-ion-raker",1],["fusion-collider",1],["ghostkeel-fists",1],["twin-burst-cannon-ghostkeel-battlesuit",1],["twin-fusion-blaster",1],["twin-tau-flamer",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1],[0],[2]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"hammerhead-gunship","name":"Hammerhead Gunship","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Fly","Hammerhead Gunship","Frame"],"factionKeywords":["T\u2019au Empire"],"owned":["Vehicle","Fly","Hammerhead Gunship","Frame","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,150,1,2],[1,null,160,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["armour-hunter-tau-empire","deadly-demise","damaged","targeting-array-tau-empire","for-the-greater-good-tau-empire"],"profiles":[{"name":"Hammerhead Gunship","stats":{"M":"10\"","T":"10","SV":"3+","W":"14","LD":"7+","OC":"3","INV":"-"},"notes":""}],"base":"Flying base (large)","weapons":[{"id":"accelerator-burst-cannon","name":"Accelerator burst cannon","type":"ranged","profiles":[{"name":"Accelerator burst cannon","range":"18\"","a":"4","skill":"4+","s":"6","ap":"-1","d":"1","abilities":[]}]},{"id":"armoured-hull-hammerhead-gunship","name":"Armoured hull","type":"melee","profiles":[{"name":"Armoured hull","range":"Melee","a":"3","skill":"5+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"ion-cannon","name":"Ion cannon","type":"ranged","profiles":[{"name":"Standard","range":"60\"","a":"D6+3","skill":"4+","s":"7","ap":"-1","d":"2","abilities":["Blast"]},{"name":"Overcharge","range":"60\"","a":"D6+3","skill":"4+","s":"8","ap":"-2","d":"3","abilities":["Blast","Hazardous"]}]},{"id":"railgun","name":"Railgun","type":"ranged","profiles":[{"name":"Railgun","range":"72\"","a":"1","skill":"4+","s":"20","ap":"-5","d":"D6+6","abilities":["Devastating Wounds","Heavy"]}]},{"id":"seeker-missile","name":"Seeker missile","type":"ranged","profiles":[{"name":"Seeker missile","range":"48\"","a":"1","skill":"4+","s":"14","ap":"-3","d":"D6+1","abilities":["One Shot"]}]},{"id":"smart-missile-system","name":"Smart missile system","type":"ranged","profiles":[{"name":"Smart missile system","range":"30\"","a":"3","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Indirect Fire"]}]},{"id":"twin-pulse-carbine-hammerhead-gunship","name":"Twin pulse carbine","type":"ranged","profiles":[{"name":"Twin pulse carbine","range":"20\"","a":"2","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Twin-linked"]}]}],"abilities":[{"id":"armour-hunter-tau-empire","name":"Armour Hunter","label":"Armour Hunter","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-5 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"targeting-array-tau-empire","name":"Targeting Array","label":"Targeting Array","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"for-the-greater-good-tau-empire","name":"For the Greater Good","label":"For the Greater Good","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Hammerhead Gunship","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"accelerator-burst-cannon":"Accelerator burst cannon","armoured-hull-hammerhead-gunship":"Armoured hull","ion-cannon":"Ion cannon","railgun":"Railgun","seeker-missile":"Seeker missile","smart-missile-system":"Smart missile system","twin-pulse-carbine-hammerhead-gunship":"Twin pulse carbine"},"loadout":{"rows":[{"name":"Hammerhead Gunship","label":"Hammerhead Gunship","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["accelerator-burst-cannon",2]],[["smart-missile-system",2]],[["twin-pulse-carbine-hammerhead-gunship",2]]]},{"picks":1,"repeats":false,"choices":[[["armoured-hull-hammerhead-gunship",1]]]},{"picks":1,"repeats":false,"choices":[[["ion-cannon",1]],[["railgun",1]]]},{"picks":2,"repeats":true,"choices":[[],[["seeker-missile",1]]]}],"alternate":[],"template":[["armoured-hull-hammerhead-gunship",1],["railgun",1],["twin-pulse-carbine-hammerhead-gunship",2]],"bare":0,"caps":[["armoured-hull-hammerhead-gunship",1],["ion-cannon",1],["railgun",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[2],[0],[1],[0,0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"kroot-carnivores","name":"Kroot Carnivores","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Grenades","Kroot","Carnivores","Kroot Carnivores"],"factionKeywords":["T\u2019au Empire"],"owned":["Infantry","Grenades","Kroot","Carnivores","Kroot Carnivores","T\u2019au Empire"],"detachmentKeywords":[["Battleline","kroot-hunting-pack"]],"choiceKeywords":[],"characterBase":false,"points":[[10,null,65,null,null],[11,20,130,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["bodyguard-tau-empire","fieldcraft-tau-empire","stealth","scouts"],"profiles":[{"name":"Kroot Carnivore","stats":{"M":"7\"","T":"3","SV":"6+","W":"1","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"28.5mm","weapons":[{"id":"close-combat-weapon","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"3+","s":"4","ap":"0","d":"1","abilities":[]}]},{"id":"kroot-carbine","name":"Kroot carbine","type":"ranged","profiles":[{"name":"Kroot carbine","range":"18\"","a":"1","skill":"4+","s":"4","ap":"0","d":"2","abilities":[]}]},{"id":"kroot-pistol","name":"Kroot pistol","type":"ranged","profiles":[{"name":"Kroot pistol","range":"12\"","a":"1","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"kroot-rifle","name":"Kroot rifle","type":"ranged","profiles":[{"name":"Kroot rifle","range":"24\"","a":"1","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Rapid Fire 1"]}]},{"id":"tanglebomb-launcher","name":"Tanglebomb launcher","type":"ranged","profiles":[{"name":"Tanglebomb launcher","range":"24\"","a":"D3","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Blast"]}]}],"abilities":[{"id":"bodyguard-tau-empire","name":"Bodyguard","label":"Bodyguard","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"fieldcraft-tau-empire","name":"Fieldcraft","label":"Fieldcraft","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 7\"","kind":"core","wargear":null,"phases":["command"],"text":""}],"transport":null,"rows":[{"name":"Long-quill","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Kroot Carnivore","min":9,"max":19,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon":"Close combat weapon","kroot-carbine":"Kroot carbine","kroot-pistol":"Kroot pistol","kroot-rifle":"Kroot rifle","tanglebomb-launcher":"Tanglebomb launcher"},"loadout":{"rows":[{"name":"Long-quill","label":"Long-quill","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1],["kroot-carbine",1],["kroot-pistol",1]],[["close-combat-weapon",1],["kroot-pistol",1],["kroot-rifle",1]]]}],"alternate":[],"template":[["close-combat-weapon",1],["kroot-pistol",1],["kroot-rifle",1]],"bare":0,"caps":[["close-combat-weapon",1],["kroot-carbine",1],["kroot-pistol",1],["kroot-rifle",1]],"individual":false},{"name":"Kroot Carnivore","label":"Kroot Carnivore","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1],["kroot-rifle",1]],[["close-combat-weapon",1],["tanglebomb-launcher",1]]]}],"alternate":[],"template":[["close-combat-weapon",1],["kroot-rifle",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Kroot Carnivore","points":[[10,1,null],[20,2,null]],"choices":[[["tanglebomb-launcher",1]]]}],"uniform":[]},"sizes":[{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":11,"splits":[{"rows":[1,10],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":12,"splits":[{"rows":[1,11],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":13,"splits":[{"rows":[1,12],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":14,"splits":[{"rows":[1,13],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":15,"splits":[{"rows":[1,14],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":16,"splits":[{"rows":[1,15],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":17,"splits":[{"rows":[1,16],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":18,"splits":[{"rows":[1,17],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":19,"splits":[{"rows":[1,18],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":20,"splits":[{"rows":[1,19],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"kroot-farstalkers","name":"Kroot Farstalkers","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Grenades","Kroot","Farstalkers","Kroot Farstalkers"],"factionKeywords":["T\u2019au Empire"],"owned":["Infantry","Grenades","Kroot","Farstalkers","Kroot Farstalkers","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[12,null,75,1,2],[12,null,85,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["bounty-hunters-tau-empire","pechra-tau-empire","stealth","infiltrators"],"profiles":[{"name":"Kroot Farstalker","stats":{"M":"7\"","T":"3","SV":"6+","W":"1","LD":"7+","OC":"1","INV":"-"},"notes":""},{"name":"Kroot Hound","stats":{"M":"12\"","T":"3","SV":"6+","W":"1","LD":"7+","OC":"0","INV":"-"},"notes":""}],"base":"28.5mm","weapons":[{"id":"close-combat-weapon","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"3+","s":"4","ap":"0","d":"1","abilities":[]}]},{"id":"dvorgite-skinner","name":"Dvorgite skinner","type":"ranged","profiles":[{"name":"Dvorgite skinner","range":"12\"","a":"D6","skill":"N/A","s":"4","ap":"-1","d":"1","abilities":["Ignores Cover","Torrent"]}]},{"id":"farstalker-firearm","name":"Farstalker firearm","type":"ranged","profiles":[{"name":"Farstalker firearm","range":"24\"","a":"1","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Rapid Fire 1"]}]},{"id":"kroot-pistol","name":"Kroot pistol","type":"ranged","profiles":[{"name":"Kroot pistol","range":"12\"","a":"1","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"londaxi-tribalest","name":"Londaxi tribalest","type":"ranged","profiles":[{"name":"Londaxi tribalest","range":"18\"","a":"3","skill":"5+","s":"7","ap":"-1","d":"1","abilities":["Anti-Vehicle 4+","Devastating Wounds","Heavy"]}]},{"id":"ripping-fangs","name":"Ripping fangs","type":"melee","profiles":[{"name":"Ripping fangs","range":"Melee","a":"3","skill":"3+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"ritual-blade","name":"Ritual blade","type":"melee","profiles":[{"name":"Ritual blade","range":"Melee","a":"3","skill":"3+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"tau-tech-rifle","name":"T\u2019au-tech rifle","type":"ranged","profiles":[{"name":"T\u2019au-tech rifle","range":"30\"","a":"1","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Rapid Fire 1"]}]}],"abilities":[{"id":"bounty-hunters-tau-empire","name":"Bounty Hunters","label":"Bounty Hunters","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"pechra-tau-empire","name":"Pech\u2019ra","label":"Pech\u2019ra","kind":"unit","wargear":"pechra","phases":[],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"infiltrators","name":"Infiltrators","label":"Infiltrators","kind":"core","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Kroot Kill-broker","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Kroot Farstalker","min":9,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Kroot Hound","min":2,"max":2,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon":"Close combat weapon","dvorgite-skinner":"Dvorgite skinner","farstalker-firearm":"Farstalker firearm","kroot-pistol":"Kroot pistol","londaxi-tribalest":"Londaxi tribalest","ripping-fangs":"Ripping fangs","ritual-blade":"Ritual blade","tau-tech-rifle":"T\u2019au-tech rifle","pechra":"Pech\u2019ra"},"loadout":{"rows":[{"name":"Kroot Kill-broker","label":"Kroot Kill-broker","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["farstalker-firearm",1]],[["tau-tech-rifle",1]]]},{"picks":1,"repeats":false,"choices":[[["kroot-pistol",1],["ritual-blade",1]]]}],"alternate":[],"template":[["farstalker-firearm",1],["kroot-pistol",1],["ritual-blade",1]],"bare":0,"caps":[["farstalker-firearm",1],["kroot-pistol",1],["ritual-blade",1],["tau-tech-rifle",1]],"individual":false},{"name":"Kroot Farstalker","label":"Kroot Farstalker","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1],["kroot-pistol",1]]]},{"picks":1,"repeats":false,"choices":[[["dvorgite-skinner",1]],[["farstalker-firearm",1],["pechra",1]],[["farstalker-firearm",1]],[["londaxi-tribalest",1]]]}],"alternate":[],"template":[["close-combat-weapon",1],["farstalker-firearm",1],["kroot-pistol",1]],"bare":0,"caps":[["dvorgite-skinner",1],["londaxi-tribalest",1],["pechra",1]],"individual":false},{"name":"Kroot Hound","label":"Kroot Hound","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["ripping-fangs",1]]]}],"alternate":[],"template":[["ripping-fangs",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Kroot Farstalker","points":[[0,1,null]],"choices":[[["dvorgite-skinner",1]],[["londaxi-tribalest",1]]]},{"row":"Kroot Farstalker","points":[[0,1,null]],"choices":[[["pechra",1]]]}],"uniform":[]},"sizes":[{"models":12,"splits":[{"rows":[1,9,2],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[2]]},{"mode":"regular","picks":[[0],[2]]},{"mode":"regular","picks":[[0],[2]]},{"mode":"regular","picks":[[0],[2]]},{"mode":"regular","picks":[[0],[2]]},{"mode":"regular","picks":[[0],[2]]},{"mode":"regular","picks":[[0],[2]]},{"mode":"regular","picks":[[0],[2]]},{"mode":"regular","picks":[[0],[2]]}],[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"kroot-flesh-shaper","name":"Kroot Flesh Shaper","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Kroot","Shaper","Flesh Shaper","Kroot Flesh Shaper"],"factionKeywords":["T\u2019au Empire"],"owned":["Infantry","Character","Kroot","Shaper","Flesh Shaper","Kroot Flesh Shaper","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,45,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["leader","rites-of-feasting-tau-empire","ritual-butchery-tau-empire","stealth","infiltrators","scouts"],"profiles":[{"name":"Kroot Flesh Shaper","stats":{"M":"7\"","T":"3","SV":"6+","W":"3","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"kroot-scattergun","name":"Kroot scattergun","type":"ranged","profiles":[{"name":"Kroot scattergun","range":"12\"","a":"2","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Assault"]}]},{"id":"twin-ritualistic-blades","name":"Twin ritualistic blades","type":"melee","profiles":[{"name":"Twin ritualistic blades","range":"Melee","a":"4","skill":"2+","s":"5","ap":"-1","d":"1","abilities":["Twin-linked"]}]}],"abilities":[{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"rites-of-feasting-tau-empire","name":"Rites of Feasting","label":"Rites of Feasting","kind":"unit","wargear":null,"phases":["fight"],"text":""},{"id":"ritual-butchery-tau-empire","name":"Ritual Butchery","label":"Ritual Butchery","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"infiltrators","name":"Infiltrators","label":"Infiltrators","kind":"core","wargear":null,"phases":[],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 7\"","kind":"core","wargear":null,"phases":["command"],"text":""}],"transport":null,"rows":[{"name":"Kroot Flesh Shaper","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"kroot-scattergun":"Kroot scattergun","twin-ritualistic-blades":"Twin ritualistic blades"},"loadout":{"rows":[{"name":"Kroot Flesh Shaper","label":"Kroot Flesh Shaper","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["kroot-scattergun",1],["twin-ritualistic-blades",1]]]}],"alternate":[],"template":[["kroot-scattergun",1],["twin-ritualistic-blades",1]],"bare":0,"caps":[["kroot-scattergun",1],["twin-ritualistic-blades",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["kroot-carnivores","kroot-farstalkers"],"groups":[]}},{"id":"kroot-hounds","name":"Kroot Hounds","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Beasts","Kroot","Hounds","Kroot Hounds"],"factionKeywords":["T\u2019au Empire"],"owned":["Beasts","Kroot","Hounds","Kroot Hounds","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,45,null,null],[6,10,65,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["hunting-hounds-tau-empire","loping-pounce-tau-empire","stealth","scouts"],"profiles":[{"name":"Kroot Hounds","stats":{"M":"12\"","T":"3","SV":"6+","W":"1","LD":"8+","OC":"0","INV":"-"},"notes":""}],"base":"28.5mm","weapons":[{"id":"ripping-fangs","name":"Ripping fangs","type":"melee","profiles":[{"name":"Ripping fangs","range":"Melee","a":"3","skill":"3+","s":"3","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"hunting-hounds-tau-empire","name":"Hunting Hounds","label":"Hunting Hounds","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"loping-pounce-tau-empire","name":"Loping Pounce","label":"Loping Pounce","kind":"unit","wargear":null,"phases":["command","movement","charge"],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 7\"","kind":"core","wargear":null,"phases":["command"],"text":""}],"transport":null,"rows":[{"name":"Kroot Hound","min":5,"max":10,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"ripping-fangs":"Ripping fangs"},"loadout":{"rows":[{"name":"Kroot Hound","label":"Kroot Hound","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["ripping-fangs",1]]]}],"alternate":[],"template":[["ripping-fangs",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[7],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[8],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[9],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[10],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"kroot-lone-spear","name":"Kroot Lone-spear","role":"character","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Character","Kroot","Lone-spear","Kroot Lone-spear"],"factionKeywords":["T\u2019au Empire"],"owned":["Mounted","Character","Kroot","Lone-spear","Kroot Lone-spear","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,80,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["advanced-scouting-tau-empire","fire-and-fade-tau-empire","stealth","lone-operative","scouts"],"profiles":[{"name":"Kroot Lone-spear","stats":{"M":"12\"","T":"5","SV":"5+","W":"6","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"90 x 52.5mm","weapons":[{"id":"blast-javelin","name":"Blast javelin","type":"ranged","profiles":[{"name":"Blast javelin","range":"18\"","a":"D6","skill":"4+","s":"10","ap":"-2","d":"2","abilities":["Assault","Blast"]}]},{"id":"close-combat-weapon-kroot-lone-spear","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"3","skill":"3+","s":"4","ap":"0","d":"1","abilities":[]}]},{"id":"hunting-javelin","name":"Hunting javelin","type":"melee","profiles":[{"name":"Hunting javelin","range":"Melee","a":"3","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Lance"]}]},{"id":"kalamandras-bite","name":"Kalamandra\u2019s bite","type":"melee","profiles":[{"name":"Kalamandra\u2019s bite","range":"Melee","a":"4","skill":"4+","s":"5","ap":"-1","d":"1","abilities":["Extra Attacks"]}]},{"id":"kroot-long-gun","name":"Kroot long gun","type":"ranged","profiles":[{"name":"Kroot long gun","range":"36\"","a":"1","skill":"3+","s":"6","ap":"-2","d":"3","abilities":["Heavy","Precision"]}]}],"abilities":[{"id":"advanced-scouting-tau-empire","name":"Advanced Scouting","label":"Advanced Scouting","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"fire-and-fade-tau-empire","name":"Fire and Fade","label":"Fire and Fade","kind":"unit","wargear":null,"phases":["movement","shooting","charge"],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"lone-operative","name":"Lone Operative","label":"Lone Operative","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 7\"","kind":"core","wargear":null,"phases":["command"],"text":""}],"transport":null,"rows":[{"name":"Kroot Lone-spear","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"blast-javelin":"Blast javelin","close-combat-weapon-kroot-lone-spear":"Close combat weapon","hunting-javelin":"Hunting javelin","kalamandras-bite":"Kalamandra\u2019s bite","kroot-long-gun":"Kroot long gun"},"loadout":{"rows":[{"name":"Kroot Lone-spear","label":"Kroot Lone-spear","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["blast-javelin",1],["close-combat-weapon-kroot-lone-spear",1],["hunting-javelin",1],["kalamandras-bite",1]],[["close-combat-weapon-kroot-lone-spear",1],["kalamandras-bite",1],["kroot-long-gun",1]]]}],"alternate":[],"template":[["close-combat-weapon-kroot-lone-spear",1],["kalamandras-bite",1],["kroot-long-gun",1]],"bare":0,"caps":[["blast-javelin",1],["close-combat-weapon-kroot-lone-spear",1],["hunting-javelin",1],["kalamandras-bite",1],["kroot-long-gun",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"kroot-trail-shaper","name":"Kroot Trail Shaper","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Kroot","Shaper","Trail Shaper","Kroot Trail Shaper"],"factionKeywords":["T\u2019au Empire"],"owned":["Infantry","Character","Kroot","Shaper","Trail Shaper","Kroot Trail Shaper","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,50,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["kroot-ambush-tau-empire","leader","trail-finding-tau-empire","stealth","infiltrators","scouts"],"profiles":[{"name":"Kroot Trail Shaper","stats":{"M":"7\"","T":"3","SV":"6+","W":"3","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"kroot-rifle","name":"Kroot rifle","type":"ranged","profiles":[{"name":"Kroot rifle","range":"24\"","a":"1","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Rapid Fire 1"]}]},{"id":"shapers-blade","name":"Shaper\u2019s blade","type":"melee","profiles":[{"name":"Shaper\u2019s blade","range":"Melee","a":"4","skill":"2+","s":"5","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"kroot-ambush-tau-empire","name":"Kroot Ambush","label":"Kroot Ambush","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"trail-finding-tau-empire","name":"Trail Finding","label":"Trail Finding","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"infiltrators","name":"Infiltrators","label":"Infiltrators","kind":"core","wargear":null,"phases":[],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 7\"","kind":"core","wargear":null,"phases":["command"],"text":""}],"transport":null,"rows":[{"name":"Kroot Trail Shaper","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"kroot-rifle":"Kroot rifle","shapers-blade":"Shaper\u2019s blade"},"loadout":{"rows":[{"name":"Kroot Trail Shaper","label":"Kroot Trail Shaper","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["kroot-rifle",1],["shapers-blade",1]]]}],"alternate":[],"template":[["kroot-rifle",1],["shapers-blade",1]],"bare":0,"caps":[["kroot-rifle",1],["shapers-blade",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["kroot-carnivores","kroot-farstalkers"],"groups":[]}},{"id":"kroot-war-shaper","name":"Kroot War Shaper","role":"character","attachmentRole":"leader","hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Character","Kroot","Shaper","War Shaper","Kroot War Shaper"],"factionKeywords":["T\u2019au Empire"],"owned":["Infantry","Character","Kroot","Shaper","War Shaper","Kroot War Shaper","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[1,null,60,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["leader","root-of-honour-tau-empire","war-leader-tau-empire","stealth","infiltrators","scouts"],"profiles":[{"name":"Kroot War Shaper","stats":{"M":"7\"","T":"3","SV":"6+","W":"3","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"bladestave-and-prey-hook","name":"Bladestave and prey-hook","type":"melee","profiles":[{"name":"Bladestave and prey-hook","range":"Melee","a":"4","skill":"2+","s":"5","ap":"-1","d":"2","abilities":["Lethal Hits"]}]},{"id":"dart-bow-and-tri-blade","name":"Dart-bow and tri-blade","type":"ranged","profiles":[{"name":"Dart-bow and tri-blade","range":"24\"","a":"D3+1","skill":"4+","s":"4","ap":"0","d":"2","abilities":["Anti-Infantry 3+","Assault","Heavy"]}]},{"id":"kroot-pistol","name":"Kroot pistol","type":"ranged","profiles":[{"name":"Kroot pistol","range":"12\"","a":"1","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"shapers-blade","name":"Shaper\u2019s blade","type":"melee","profiles":[{"name":"Shaper\u2019s blade","range":"Melee","a":"4","skill":"2+","s":"5","ap":"0","d":"1","abilities":[]}]}],"abilities":[{"id":"leader","name":"Leader","label":"Leader","kind":"core","wargear":null,"phases":[],"text":""},{"id":"root-of-honour-tau-empire","name":"Root of Honour","label":"Root of Honour","kind":"unit","wargear":null,"phases":["command","movement","shooting","charge","fight"],"text":""},{"id":"war-leader-tau-empire","name":"War Leader","label":"War Leader","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"infiltrators","name":"Infiltrators","label":"Infiltrators","kind":"core","wargear":null,"phases":[],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 7\"","kind":"core","wargear":null,"phases":["command"],"text":""}],"transport":null,"rows":[{"name":"Kroot War Shaper","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"bladestave-and-prey-hook":"Bladestave and prey-hook","dart-bow-and-tri-blade":"Dart-bow and tri-blade","kroot-pistol":"Kroot pistol","shapers-blade":"Shaper\u2019s blade"},"loadout":{"rows":[{"name":"Kroot War Shaper","label":"Kroot War Shaper","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["bladestave-and-prey-hook",1],["kroot-pistol",1],["shapers-blade",1]],[["dart-bow-and-tri-blade",1],["kroot-pistol",1],["shapers-blade",1]]]}],"alternate":[],"template":[["dart-bow-and-tri-blade",1],["kroot-pistol",1],["shapers-blade",1]],"bare":0,"caps":[["bladestave-and-prey-hook",1],["dart-bow-and-tri-blade",1],["kroot-pistol",1],["shapers-blade",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":{"ids":["kroot-carnivores","kroot-farstalkers"],"groups":[]}},{"id":"krootox-rampagers","name":"Krootox Rampagers","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Grenades","Kroot","Krootox Rampagers"],"factionKeywords":["T\u2019au Empire"],"owned":["Mounted","Grenades","Kroot","Krootox Rampagers","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[3,null,85,1,2],[4,6,170,1,2],[3,null,95,3,null],[4,6,180,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["kroot-linebreakers-tau-empire","scouts"],"profiles":[{"name":"Krootox Rampagers","stats":{"M":"7\"","T":"6","SV":"5+","W":"5","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"50mm","weapons":[{"id":"hunting-blades","name":"Hunting blades","type":"melee","profiles":[{"name":"Hunting blades","range":"Melee","a":"3","skill":"3+","s":"4","ap":"-1","d":"1","abilities":["Lance"]}]},{"id":"kroot-pistol-and-hunting-javelins","name":"Kroot pistol and hunting javelins","type":"ranged","profiles":[{"name":"Kroot pistol and hunting javelins","range":"12\"","a":"2","skill":"4+","s":"4","ap":"0","d":"1","abilities":["Assault","Pistol"]}]},{"id":"rampager-fists","name":"Rampager fists","type":"melee","profiles":[{"name":"Rampager fists","range":"Melee","a":"4","skill":"3+","s":"6","ap":"-1","d":"2","abilities":["Extra Attacks","Sustained Hits 1"]}]}],"abilities":[{"id":"kroot-linebreakers-tau-empire","name":"Kroot Linebreakers","label":"Kroot Linebreakers","kind":"unit","wargear":null,"phases":["charge"],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 7\"","kind":"core","wargear":null,"phases":["command"],"text":""}],"transport":null,"rows":[{"name":"Krootox Rampagers","min":3,"max":6,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"hunting-blades":"Hunting blades","kroot-pistol-and-hunting-javelins":"Kroot pistol and hunting javelins","rampager-fists":"Rampager fists"},"loadout":{"rows":[{"name":"Krootox Rampagers","label":"Krootox Rampagers","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["hunting-blades",1],["kroot-pistol-and-hunting-javelins",1],["rampager-fists",1]]]}],"alternate":[],"template":[["hunting-blades",1],["kroot-pistol-and-hunting-javelins",1],["rampager-fists",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":4,"splits":[{"rows":[4],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":5,"splits":[{"rows":[5],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[6],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"krootox-riders","name":"Krootox Riders","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Mounted","Grenades","Kroot","Krootox Riders"],"factionKeywords":["T\u2019au Empire"],"owned":["Mounted","Grenades","Kroot","Krootox Riders","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,45,null,null],[2,null,60,null,null],[3,null,90,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["kroot-packmates-tau-empire","scouts"],"profiles":[{"name":"Krootox Riders","stats":{"M":"7\"","T":"6","SV":"5+","W":"5","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"50mm","weapons":[{"id":"close-combat-weapon","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"2","skill":"3+","s":"4","ap":"0","d":"1","abilities":[]}]},{"id":"krootox-fists","name":"Krootox fists","type":"melee","profiles":[{"name":"Krootox fists","range":"Melee","a":"4","skill":"3+","s":"6","ap":"-1","d":"2","abilities":["Extra Attacks"]}]},{"id":"repeater-cannon","name":"Repeater cannon","type":"ranged","profiles":[{"name":"Repeater cannon","range":"36\"","a":"2","skill":"4+","s":"7","ap":"-1","d":"2","abilities":["Rapid Fire 2"]}]},{"id":"tanglecannon","name":"Tanglecannon","type":"ranged","profiles":[{"name":"Tanglecannon","range":"36\"","a":"D6+1","skill":"4+","s":"6","ap":"0","d":"1","abilities":["Blast","Heavy"]}]}],"abilities":[{"id":"kroot-packmates-tau-empire","name":"Kroot Packmates","label":"Kroot Packmates","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 7\"","kind":"core","wargear":null,"phases":["command"],"text":""}],"transport":null,"rows":[{"name":"Krootox Rider","min":1,"max":3,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon":"Close combat weapon","krootox-fists":"Krootox fists","repeater-cannon":"Repeater cannon","tanglecannon":"Tanglecannon"},"loadout":{"rows":[{"name":"Krootox Rider","label":"Krootox Rider","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon",1],["krootox-fists",1],["repeater-cannon",1]],[["close-combat-weapon",1],["krootox-fists",1],["tanglecannon",1]]]}],"alternate":[],"template":[["close-combat-weapon",1],["krootox-fists",1],["repeater-cannon",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]},{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]},{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"manta","name":"Manta","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Aircraft","Fly","Titanic","Transport","Markerlight","Manta","Frame"],"factionKeywords":["T\u2019au Empire"],"owned":["Vehicle","Aircraft","Fly","Titanic","Transport","Markerlight","Manta","Frame","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,2100,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["aggressive-deployment-tau-empire","air-caste-colossus-tau-empire","deadly-demise","hover","damaged","for-the-greater-good-tau-empire"],"profiles":[{"name":"Manta","stats":{"M":"40\"","T":"14","SV":"2+","W":"60","LD":"7+","OC":"-","INV":"5+"},"notes":""}],"base":"Unique","weapons":[{"id":"armoured-hull","name":"Armoured hull","type":"melee","profiles":[{"name":"Armoured hull","range":"Melee","a":"8","skill":"5+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"heavy-rail-cannon","name":"Heavy rail cannon","type":"ranged","profiles":[{"name":"Heavy rail cannon","range":"120\"","a":"1","skill":"4+","s":"26","ap":"-5","d":"12","abilities":["Devastating Wounds"]}]},{"id":"ion-cannon","name":"Ion cannon","type":"ranged","profiles":[{"name":"Standard","range":"60\"","a":"D6+3","skill":"4+","s":"7","ap":"-1","d":"2","abilities":["Blast"]},{"name":"Overcharge","range":"60\"","a":"D6+3","skill":"4+","s":"8","ap":"-2","d":"3","abilities":["Blast","Hazardous"]}]},{"id":"long-barrelled-burst-cannon-array","name":"Long-barrelled burst cannon array","type":"ranged","profiles":[{"name":"Long-barrelled burst cannon array","range":"24\"","a":"32","skill":"4+","s":"6","ap":"-1","d":"1","abilities":[]}]},{"id":"missile-pod","name":"Missile pod","type":"ranged","profiles":[{"name":"Missile pod","range":"30\"","a":"2","skill":"4+","s":"7","ap":"-1","d":"2","abilities":[]}]},{"id":"seeker-missile","name":"Seeker missile","type":"ranged","profiles":[{"name":"Seeker missile","range":"48\"","a":"1","skill":"4+","s":"14","ap":"-3","d":"D6+1","abilities":["One Shot"]}]}],"abilities":[{"id":"aggressive-deployment-tau-empire","name":"Aggressive Deployment","label":"Aggressive Deployment","kind":"unit","wargear":null,"phases":["movement","shooting","fight"],"text":""},{"id":"air-caste-colossus-tau-empire","name":"Air Caste Colossus","label":"Air Caste Colossus","kind":"unit","wargear":null,"phases":["command"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 3D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"hover","name":"Hover","label":"Hover","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-20 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"for-the-greater-good-tau-empire","name":"For the Greater Good","label":"For the Greater Good","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":{"capacity":200,"excluded":[]},"rows":[{"name":"Manta","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-hull":"Armoured hull","heavy-rail-cannon":"Heavy rail cannon","ion-cannon":"Ion cannon","long-barrelled-burst-cannon-array":"Long-barrelled burst cannon array","missile-pod":"Missile pod","seeker-missile":"Seeker missile"},"loadout":{"rows":[{"name":"Manta","label":"Manta","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-hull",1],["heavy-rail-cannon",2],["ion-cannon",6],["long-barrelled-burst-cannon-array",2],["missile-pod",2],["seeker-missile",10]]]}],"alternate":[],"template":[["armoured-hull",1],["heavy-rail-cannon",2],["ion-cannon",6],["long-barrelled-burst-cannon-array",2],["missile-pod",2],["seeker-missile",10]],"bare":0,"caps":[["armoured-hull",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"pathfinder-team","name":"Pathfinder Team","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Grenades","Markerlight","Pathfinder Team"],"factionKeywords":["T\u2019au Empire"],"owned":["Infantry","Grenades","Markerlight","Pathfinder Team","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[10,null,85,1,2],[10,null,100,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[["ion-rifle",5]],"abilityIds":["grav-inhibitor-drone-tau-empire","pulse-accelerator-drone-tau-empire","recon-drone-tau-empire","target-uploaded-tau-empire","scouts","gun-drone-tau-empire","marker-drone-tau-empire","shield-drone-tau-empire","for-the-greater-good-tau-empire"],"profiles":[{"name":"Pathfinder","stats":{"M":"7\"","T":"3","SV":"4+","W":"1","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"25mm","weapons":[{"id":"close-combat-weapon-pathfinder-team","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"1","skill":"5+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"ion-rifle","name":"Ion rifle","type":"ranged","profiles":[{"name":"Standard","range":"30\"","a":"3","skill":"5+","s":"7","ap":"-1","d":"1","abilities":["Heavy"]},{"name":"Overcharge","range":"30\"","a":"3","skill":"5+","s":"8","ap":"-2","d":"2","abilities":["Hazardous","Heavy"]}]},{"id":"pulse-carbine","name":"Pulse carbine","type":"ranged","profiles":[{"name":"Pulse carbine","range":"20\"","a":"2","skill":"4+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"pulse-pistol","name":"Pulse pistol","type":"ranged","profiles":[{"name":"Pulse pistol","range":"12\"","a":"1","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"rail-rifle","name":"Rail rifle","type":"ranged","profiles":[{"name":"Rail rifle","range":"30\"","a":"1","skill":"5+","s":"10","ap":"-4","d":"3","abilities":["Devastating Wounds","Heavy"]}]},{"id":"semi-automatic-grenade-launcher","name":"Semi-automatic grenade launcher","type":"ranged","profiles":[{"name":"Fusion","range":"18\"","a":"1","skill":"4+","s":"6","ap":"-1","d":"3","abilities":[]},{"name":"EMP","range":"18\"","a":"1","skill":"4+","s":"3","ap":"0","d":"1","abilities":["Anti-Vehicle 4+","Devastating Wounds"]}]}],"abilities":[{"id":"grav-inhibitor-drone-tau-empire","name":"Grav-inhibitor Drone","label":"Grav-inhibitor Drone","kind":"unit","wargear":"grav-inhibitor-drone","phases":[],"text":""},{"id":"pulse-accelerator-drone-tau-empire","name":"Pulse Accelerator Drone","label":"Pulse Accelerator Drone","kind":"unit","wargear":"pulse-accelerator-drone","phases":["shooting"],"text":""},{"id":"recon-drone-tau-empire","name":"Recon Drone","label":"Recon Drone","kind":"unit","wargear":"drone-burst-cannon-drone","phases":["shooting"],"text":""},{"id":"target-uploaded-tau-empire","name":"Target Uploaded","label":"Target Uploaded","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 7\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"gun-drone-tau-empire","name":"Gun Drone","label":"Gun Drone","kind":"unit","wargear":"gun-drone","phases":["shooting"],"text":""},{"id":"marker-drone-tau-empire","name":"Marker Drone","label":"Marker Drone","kind":"unit","wargear":"marker-drone","phases":["shooting"],"text":""},{"id":"shield-drone-tau-empire","name":"Shield Drone","label":"Shield Drone","kind":"unit","wargear":"shield-drone","phases":[],"text":""},{"id":"for-the-greater-good-tau-empire","name":"For the Greater Good","label":"For the Greater Good","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Pathfinder Shas\u2019ui","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Pathfinder","min":9,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon-pathfinder-team":"Close combat weapon","ion-rifle":"Ion rifle","pulse-carbine":"Pulse carbine","pulse-pistol":"Pulse pistol","rail-rifle":"Rail rifle","semi-automatic-grenade-launcher":"Semi-automatic grenade launcher","grav-inhibitor-drone":"Grav-inhibitor drone","pulse-accelerator-drone":"Pulse accelerator drone","recon-drone":"Recon drone","gun-drone":"Gun drone","marker-drone":"Marker drone","shield-drone":"Shield Drone"},"loadout":{"rows":[{"name":"Pathfinder Shas\u2019ui","label":"Pathfinder Shas\u2019ui","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["grav-inhibitor-drone",1]],[["pulse-accelerator-drone",1]],[["recon-drone",1]]]},{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-pathfinder-team",1],["pulse-pistol",1]]]},{"picks":1,"repeats":false,"choices":[[["pulse-carbine",1],["semi-automatic-grenade-launcher",1]],[["pulse-carbine",1]]]},{"picks":2,"repeats":true,"choices":[[],[["gun-drone",1]],[["marker-drone",1]],[["shield-drone",1]]]}],"alternate":[],"template":[["close-combat-weapon-pathfinder-team",1],["pulse-carbine",1],["pulse-pistol",1]],"bare":0,"caps":[["close-combat-weapon-pathfinder-team",1],["grav-inhibitor-drone",1],["pulse-accelerator-drone",1],["pulse-carbine",1],["pulse-pistol",1],["recon-drone",1],["semi-automatic-grenade-launcher",1]],"individual":false},{"name":"Pathfinder","label":"Pathfinder","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-pathfinder-team",1],["pulse-pistol",1]]]},{"picks":1,"repeats":false,"choices":[[["ion-rifle",1]],[["pulse-carbine",1],["semi-automatic-grenade-launcher",1]],[["pulse-carbine",1]],[["rail-rifle",1]]]}],"alternate":[],"template":[["close-combat-weapon-pathfinder-team",1],["pulse-carbine",1],["pulse-pistol",1]],"bare":0,"caps":[["semi-automatic-grenade-launcher",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":null,"points":[[0,1,null]],"choices":[[["pulse-carbine",1],["semi-automatic-grenade-launcher",1]]]},{"row":null,"points":[[0,2,null]],"choices":[[["gun-drone",1]],[["marker-drone",1]],[["shield-drone",1]]]},{"row":"Pathfinder","points":[[0,3,null]],"choices":[[["ion-rifle",1]],[["rail-rifle",1]]]}],"uniform":[]},"sizes":[{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[1],[0,0]]}],[{"mode":"regular","picks":[[0],[2]]},{"mode":"regular","picks":[[0],[2]]},{"mode":"regular","picks":[[0],[2]]},{"mode":"regular","picks":[[0],[2]]},{"mode":"regular","picks":[[0],[2]]},{"mode":"regular","picks":[[0],[2]]},{"mode":"regular","picks":[[0],[2]]},{"mode":"regular","picks":[[0],[2]]},{"mode":"regular","picks":[[0],[2]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"piranhas","name":"Piranhas","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Fly","Piranhas","Frame"],"factionKeywords":["T\u2019au Empire"],"owned":["Vehicle","Fly","Piranhas","Frame","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,65,1,2],[2,null,110,1,2],[3,null,165,1,2],[1,null,75,3,null],[2,null,120,3,null],[3,null,175,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","drone-harassment-tactics-tau-empire","scouts","for-the-greater-good-tau-empire"],"profiles":[{"name":"Piranhas","stats":{"M":"14\"","T":"7","SV":"4+","W":"7","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"Flying base (large)","weapons":[{"id":"armoured-hull-piranhas","name":"Armoured hull","type":"melee","profiles":[{"name":"Armoured hull","range":"Melee","a":"2","skill":"5+","s":"4","ap":"0","d":"1","abilities":[]}]},{"id":"piranha-burst-cannon","name":"Piranha burst cannon","type":"ranged","profiles":[{"name":"Piranha burst cannon","range":"18\"","a":"4","skill":"4+","s":"6","ap":"-1","d":"1","abilities":[]}]},{"id":"piranha-fusion-blaster","name":"Piranha fusion blaster","type":"ranged","profiles":[{"name":"Piranha fusion blaster","range":"12\"","a":"1","skill":"4+","s":"9","ap":"-4","d":"D6","abilities":["Melta 4"]}]},{"id":"seeker-missile","name":"Seeker missile","type":"ranged","profiles":[{"name":"Seeker missile","range":"48\"","a":"1","skill":"4+","s":"14","ap":"-3","d":"D6+1","abilities":["One Shot"]}]},{"id":"twin-pulse-carbine","name":"Twin pulse carbine","type":"ranged","profiles":[{"name":"Twin pulse carbine","range":"20\"","a":"2","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Assault","Twin-linked"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise 1","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"drone-harassment-tactics-tau-empire","name":"Drone Harassment Tactics","label":"Drone Harassment Tactics","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 9\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"for-the-greater-good-tau-empire","name":"For the Greater Good","label":"For the Greater Good","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Piranha","min":1,"max":3,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-hull-piranhas":"Armoured hull","piranha-burst-cannon":"Piranha burst cannon","piranha-fusion-blaster":"Piranha fusion blaster","seeker-missile":"Seeker missile","twin-pulse-carbine":"Twin pulse carbine"},"loadout":{"rows":[{"name":"Piranha","label":"Piranha","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-hull-piranhas",1],["twin-pulse-carbine",2]]]},{"picks":1,"repeats":false,"choices":[[["piranha-burst-cannon",1]],[["piranha-fusion-blaster",1]]]},{"picks":2,"repeats":true,"choices":[[],[["seeker-missile",1]]]}],"alternate":[],"template":[["armoured-hull-piranhas",1],["piranha-burst-cannon",1],["twin-pulse-carbine",2]],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0,0]]}]],"unit":[]}}]},{"models":2,"splits":[{"rows":[2],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0,0]]},{"mode":"regular","picks":[[0],[0],[0,0]]}]],"unit":[]}}]},{"models":3,"splits":[{"rows":[3],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0,0]]},{"mode":"regular","picks":[[0],[0],[0,0]]},{"mode":"regular","picks":[[0],[0],[0,0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"razorshark-strike-fighter","name":"Razorshark Strike Fighter","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Aircraft","Fly","Razorshark Strike Fighter"],"factionKeywords":["T\u2019au Empire"],"owned":["Vehicle","Aircraft","Fly","Razorshark Strike Fighter","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,160,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["ground-strike-fighter-tau-empire","deadly-demise","damaged","for-the-greater-good-tau-empire"],"profiles":[{"name":"Razorshark Strike Fighter","stats":{"M":"-","T":"10","SV":"3+","W":"12","LD":"7+","OC":"-","INV":"-"},"notes":""}],"base":"120 x 92mm","weapons":[{"id":"accelerator-burst-cannon","name":"Accelerator burst cannon","type":"ranged","profiles":[{"name":"Accelerator burst cannon","range":"18\"","a":"4","skill":"4+","s":"6","ap":"-1","d":"1","abilities":[]}]},{"id":"armoured-hull-razorshark-strike-fighter","name":"Armoured hull","type":"melee","profiles":[{"name":"Armoured hull","range":"Melee","a":"3","skill":"5+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"missile-pod","name":"Missile pod","type":"ranged","profiles":[{"name":"Missile pod","range":"30\"","a":"2","skill":"4+","s":"7","ap":"-1","d":"2","abilities":[]}]},{"id":"quad-ion-turret","name":"Quad ion turret","type":"ranged","profiles":[{"name":"Standard","range":"30\"","a":"8","skill":"4+","s":"7","ap":"-1","d":"1","abilities":["Twin-linked"]},{"name":"Overcharge","range":"30\"","a":"8","skill":"4+","s":"8","ap":"-2","d":"2","abilities":["Hazardous","Twin-linked"]}]},{"id":"seeker-missile","name":"Seeker missile","type":"ranged","profiles":[{"name":"Seeker missile","range":"48\"","a":"1","skill":"4+","s":"14","ap":"-3","d":"D6+1","abilities":["One Shot"]}]}],"abilities":[{"id":"ground-strike-fighter-tau-empire","name":"Ground Strike Fighter","label":"Ground Strike Fighter","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"for-the-greater-good-tau-empire","name":"For the Greater Good","label":"For the Greater Good","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Razorshark Strike Fighter","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"accelerator-burst-cannon":"Accelerator burst cannon","armoured-hull-razorshark-strike-fighter":"Armoured hull","missile-pod":"Missile pod","quad-ion-turret":"Quad ion turret","seeker-missile":"Seeker missile"},"loadout":{"rows":[{"name":"Razorshark Strike Fighter","label":"Razorshark Strike Fighter","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["accelerator-burst-cannon",1]],[["missile-pod",1]]]},{"picks":1,"repeats":false,"choices":[[["armoured-hull-razorshark-strike-fighter",1],["quad-ion-turret",1],["seeker-missile",2]]]}],"alternate":[],"template":[["accelerator-burst-cannon",1],["armoured-hull-razorshark-strike-fighter",1],["quad-ion-turret",1],["seeker-missile",2]],"bare":0,"caps":[["accelerator-burst-cannon",1],["armoured-hull-razorshark-strike-fighter",1],["missile-pod",1],["quad-ion-turret",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"riptide-battlesuit","name":"Riptide Battlesuit","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Fly","Battlesuit","Riptide","Riptide Battlesuit"],"factionKeywords":["T\u2019au Empire"],"owned":["Vehicle","Walker","Fly","Battlesuit","Riptide","Riptide Battlesuit","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,190,1,2],[1,null,220,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[["ion-accelerator",25]],"abilityIds":["battlesuit-support-system-riptide-battlesuit-tau-empire","deadly-demise","missile-drone-tau-empire","nova-charge-tau-empire","weapon-support-system-riptide-battlesuit-tau-empire","damaged","for-the-greater-good-tau-empire"],"profiles":[{"name":"Riptide Battlesuit","stats":{"M":"10\"","T":"9","SV":"2+","W":"14","LD":"7+","OC":"4","INV":"4+"},"notes":""}],"base":"120 x 92mm","weapons":[{"id":"heavy-burst-cannon","name":"Heavy burst cannon","type":"ranged","profiles":[{"name":"Heavy burst cannon","range":"36\"","a":"12","skill":"4+","s":"6","ap":"-1","d":"2","abilities":[]}]},{"id":"ion-accelerator","name":"Ion accelerator","type":"ranged","profiles":[{"name":"Standard","range":"72\"","a":"6","skill":"4+","s":"9","ap":"-2","d":"3","abilities":[]},{"name":"Overcharge","range":"72\"","a":"6","skill":"4+","s":"10","ap":"-3","d":"4","abilities":["Hazardous"]}]},{"id":"riptide-fists","name":"Riptide fists","type":"melee","profiles":[{"name":"Riptide fists","range":"Melee","a":"6","skill":"5+","s":"6","ap":"0","d":"2","abilities":[]}]},{"id":"twin-fusion-blaster","name":"Twin fusion blaster","type":"ranged","profiles":[{"name":"Twin fusion blaster","range":"12\"","a":"1","skill":"4+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2","Twin-linked"]}]},{"id":"twin-plasma-rifle","name":"Twin plasma rifle","type":"ranged","profiles":[{"name":"Twin plasma rifle","range":"18\"","a":"1","skill":"4+","s":"8","ap":"-3","d":"3","abilities":["Twin-linked"]}]},{"id":"twin-smart-missile-system-riptide-battlesuit","name":"Twin smart missile system","type":"ranged","profiles":[{"name":"Twin smart missile system","range":"30\"","a":"3","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Indirect Fire","Twin-linked"]}]}],"abilities":[{"id":"battlesuit-support-system-riptide-battlesuit-tau-empire","name":"Battlesuit Support System","label":"Battlesuit Support System","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"missile-drone-tau-empire","name":"Missile Drone","label":"Missile Drone","kind":"unit","wargear":"missile-drone","phases":["shooting"],"text":""},{"id":"nova-charge-tau-empire","name":"Nova Charge","label":"Nova Charge","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"weapon-support-system-riptide-battlesuit-tau-empire","name":"Weapon Support System","label":"Weapon Support System","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"for-the-greater-good-tau-empire","name":"For the Greater Good","label":"For the Greater Good","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Riptide Battlesuit","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"heavy-burst-cannon":"Heavy burst cannon","ion-accelerator":"Ion accelerator","riptide-fists":"Riptide fists","twin-fusion-blaster":"Twin fusion blaster","twin-plasma-rifle":"Twin plasma rifle","twin-smart-missile-system-riptide-battlesuit":"Twin smart missile system","missile-drone":"Missile Drone"},"loadout":{"rows":[{"name":"Riptide Battlesuit","label":"Riptide Battlesuit","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["heavy-burst-cannon",1]],[["ion-accelerator",1]]]},{"picks":1,"repeats":false,"choices":[[["riptide-fists",1]]]},{"picks":1,"repeats":false,"choices":[[["twin-fusion-blaster",1]],[["twin-plasma-rifle",1]],[["twin-smart-missile-system-riptide-battlesuit",1]]]},{"picks":2,"repeats":true,"choices":[[],[["missile-drone",1]]]}],"alternate":[],"template":[["heavy-burst-cannon",1],["riptide-fists",1],["twin-plasma-rifle",1]],"bare":0,"caps":[["heavy-burst-cannon",1],["ion-accelerator",1],["riptide-fists",1],["twin-fusion-blaster",1],["twin-plasma-rifle",1],["twin-smart-missile-system-riptide-battlesuit",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[1],[0,0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"sky-ray-gunship","name":"Sky Ray Gunship","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Fly","Markerlight","Sky Ray Gunship","Frame"],"factionKeywords":["T\u2019au Empire"],"owned":["Vehicle","Fly","Markerlight","Sky Ray Gunship","Frame","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,140,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["targeting-array-tau-empire","velocity-tracker-tau-empire","deadly-demise","damaged","for-the-greater-good-tau-empire"],"profiles":[{"name":"Sky Ray Gunship","stats":{"M":"10\"","T":"10","SV":"3+","W":"14","LD":"7+","OC":"3","INV":"-"},"notes":""}],"base":"Flying base (large)","weapons":[{"id":"accelerator-burst-cannon","name":"Accelerator burst cannon","type":"ranged","profiles":[{"name":"Accelerator burst cannon","range":"18\"","a":"4","skill":"4+","s":"6","ap":"-1","d":"1","abilities":[]}]},{"id":"armoured-hull-sky-ray-gunship","name":"Armoured hull","type":"melee","profiles":[{"name":"Armoured hull","range":"Melee","a":"3","skill":"5+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"seeker-missile-rack","name":"Seeker missile rack","type":"ranged","profiles":[{"name":"Seeker missile rack","range":"48\"","a":"3","skill":"4+","s":"14","ap":"-3","d":"D6+1","abilities":["Twin-linked"]}]},{"id":"smart-missile-system","name":"Smart missile system","type":"ranged","profiles":[{"name":"Smart missile system","range":"30\"","a":"3","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Indirect Fire"]}]},{"id":"twin-pulse-carbine","name":"Twin pulse carbine","type":"ranged","profiles":[{"name":"Twin pulse carbine","range":"20\"","a":"2","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Assault","Twin-linked"]}]}],"abilities":[{"id":"targeting-array-tau-empire","name":"Targeting Array","label":"Targeting Array","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"velocity-tracker-tau-empire","name":"Velocity Tracker","label":"Velocity Tracker","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-5 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"for-the-greater-good-tau-empire","name":"For the Greater Good","label":"For the Greater Good","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Sky Ray Gunship","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"accelerator-burst-cannon":"Accelerator burst cannon","armoured-hull-sky-ray-gunship":"Armoured hull","seeker-missile-rack":"Seeker missile rack","smart-missile-system":"Smart missile system","twin-pulse-carbine":"Twin pulse carbine"},"loadout":{"rows":[{"name":"Sky Ray Gunship","label":"Sky Ray Gunship","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["accelerator-burst-cannon",2]],[["smart-missile-system",2]],[["twin-pulse-carbine",2]]]},{"picks":1,"repeats":false,"choices":[[["armoured-hull-sky-ray-gunship",1],["seeker-missile-rack",1]]]}],"alternate":[],"template":[["armoured-hull-sky-ray-gunship",1],["seeker-missile-rack",1],["twin-pulse-carbine",2]],"bare":0,"caps":[["armoured-hull-sky-ray-gunship",1],["seeker-missile-rack",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[2],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"stealth-battlesuits","name":"Stealth Battlesuits","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Fly","Battlesuit","Grenades","Markerlight","Stealth","Stealth Battlesuits"],"factionKeywords":["T\u2019au Empire"],"owned":["Infantry","Fly","Battlesuit","Grenades","Markerlight","Stealth","Stealth Battlesuits","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,100,1,2],[5,null,110,3,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["forward-observers-tau-empire","homing-beacon-tau-empire","infiltrators","stealth","gun-drone-tau-empire","marker-drone-tau-empire","for-the-greater-good-tau-empire"],"profiles":[{"name":"Stealth Shas\u2019ui","stats":{"M":"8\"","T":"4","SV":"3+","W":"2","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"32mm","weapons":[{"id":"battlesuit-fists-stealth-battlesuits","name":"Battlesuit fists","type":"melee","profiles":[{"name":"Battlesuit fists","range":"Melee","a":"2","skill":"5+","s":"4","ap":"0","d":"1","abilities":[]}]},{"id":"burst-cannon","name":"Burst cannon","type":"ranged","profiles":[{"name":"Burst cannon","range":"18\"","a":"4","skill":"4+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"fusion-blaster","name":"Fusion blaster","type":"ranged","profiles":[{"name":"Fusion blaster","range":"12\"","a":"1","skill":"4+","s":"9","ap":"-4","d":"D6","abilities":["Melta 2"]}]},{"id":"pulse-pistol","name":"Pulse pistol","type":"ranged","profiles":[{"name":"Pulse pistol","range":"12\"","a":"1","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Pistol"]}]}],"abilities":[{"id":"forward-observers-tau-empire","name":"Forward Observers","label":"Forward Observers","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"homing-beacon-tau-empire","name":"Homing Beacon","label":"Homing Beacon","kind":"unit","wargear":"homing-beacon","phases":["command"],"text":""},{"id":"infiltrators","name":"Infiltrators","label":"Infiltrators","kind":"core","wargear":null,"phases":[],"text":""},{"id":"stealth","name":"Stealth","label":"Stealth","kind":"core","wargear":null,"phases":["shooting"],"text":""},{"id":"gun-drone-tau-empire","name":"Gun Drone","label":"Gun Drone","kind":"unit","wargear":"gun-drone","phases":["shooting"],"text":""},{"id":"marker-drone-tau-empire","name":"Marker Drone","label":"Marker Drone","kind":"unit","wargear":"marker-drone","phases":["shooting"],"text":""},{"id":"for-the-greater-good-tau-empire","name":"For the Greater Good","label":"For the Greater Good","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Stealth Shas\u2019vre","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Stealth Shas\u2019ui","min":4,"max":4,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"battlesuit-fists-stealth-battlesuits":"Battlesuit fists","burst-cannon":"Burst cannon","fusion-blaster":"Fusion blaster","pulse-pistol":"Pulse pistol","homing-beacon":"Homing beacon","gun-drone":"Gun drone","marker-drone":"Marker drone"},"loadout":{"rows":[{"name":"Stealth Shas\u2019vre","label":"Stealth Shas\u2019vre","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["pulse-pistol",1]]]},{"picks":1,"repeats":false,"choices":[[["battlesuit-fists-stealth-battlesuits",1]]]},{"picks":1,"repeats":false,"choices":[[["burst-cannon",1]],[["fusion-blaster",1]]]},{"picks":2,"repeats":true,"choices":[[],[["gun-drone",1],["marker-drone",1]],[["gun-drone",1]],[["marker-drone",1]]]}],"alternate":[],"template":[["battlesuit-fists-stealth-battlesuits",1],["burst-cannon",1]],"bare":0,"caps":[["battlesuit-fists-stealth-battlesuits",1],["burst-cannon",1],["fusion-blaster",1],["gun-drone",1],["marker-drone",1],["pulse-pistol",1]],"individual":false},{"name":"Stealth Shas\u2019ui","label":"Stealth Shas\u2019ui","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["homing-beacon",1]]]},{"picks":1,"repeats":false,"choices":[[["battlesuit-fists-stealth-battlesuits",1]]]},{"picks":1,"repeats":false,"choices":[[["burst-cannon",1]],[["fusion-blaster",1]]]}],"alternate":[],"template":[["battlesuit-fists-stealth-battlesuits",1],["burst-cannon",1]],"bare":0,"caps":[["homing-beacon",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":null,"points":[[0,2,null]],"choices":[[["fusion-blaster",1]]]}],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0],[0,0]]}],[{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]},{"mode":"regular","picks":[[0],[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"stormsurge","name":"Stormsurge","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Titanic","Towering","Stormsurge"],"factionKeywords":["T\u2019au Empire"],"owned":["Vehicle","Walker","Titanic","Towering","Stormsurge","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,375,1,1],[1,null,400,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["heavy-walker-tau-empire","support-system-tau-empire","titan-killer-tau-empire","deadly-demise","damaged","damaged-objective-control","for-the-greater-good-tau-empire"],"profiles":[{"name":"Stormsurge","stats":{"M":"8\"","T":"11","SV":"2+","W":"20","LD":"7+","OC":"6","INV":"4+"},"notes":""}],"base":"170 x 109mm","weapons":[{"id":"cluster-rocket-system","name":"Cluster rocket system","type":"ranged","profiles":[{"name":"Cluster rocket system","range":"48\"","a":"4D6","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Blast","Heavy"]}]},{"id":"destroyer-missiles","name":"Destroyer missiles","type":"ranged","profiles":[{"name":"Destroyer missiles","range":"72\"","a":"1","skill":"4+","s":"16","ap":"-4","d":"D6+2","abilities":["Heavy"]}]},{"id":"pulse-blast-cannon","name":"Pulse blast cannon","type":"ranged","profiles":[{"name":"Dispersed","range":"48\"","a":"6","skill":"4+","s":"10","ap":"-2","d":"4","abilities":["Heavy"]},{"name":"Focused","range":"24\"","a":"2","skill":"4+","s":"24","ap":"-6","d":"12","abilities":["Heavy"]}]},{"id":"pulse-driver-cannon","name":"Pulse driver cannon","type":"ranged","profiles":[{"name":"Pulse driver cannon","range":"72\"","a":"D6+3","skill":"4+","s":"12","ap":"-3","d":"3","abilities":["Blast","Heavy"]}]},{"id":"thunderous-footfalls","name":"Thunderous footfalls","type":"melee","profiles":[{"name":"Thunderous footfalls","range":"Melee","a":"3","skill":"5+","s":"8","ap":"-1","d":"2","abilities":[]}]},{"id":"twin-airbursting-fragmentation-projector","name":"Twin airbursting fragmentation projector","type":"ranged","profiles":[{"name":"Twin airbursting fragmentation projector","range":"24\"","a":"D6","skill":"4+","s":"3","ap":"0","d":"1","abilities":["Blast","Heavy","Indirect Fire","Twin-linked"]}]},{"id":"twin-burst-cannon","name":"Twin burst cannon","type":"ranged","profiles":[{"name":"Twin burst cannon","range":"18\"","a":"4","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Heavy","Twin-linked"]}]},{"id":"twin-smart-missile-system","name":"Twin smart missile system","type":"ranged","profiles":[{"name":"Twin smart missile system","range":"30\"","a":"3","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Heavy","Indirect Fire","Twin-linked"]}]},{"id":"twin-tau-flamer","name":"Twin T\u2019au flamer","type":"ranged","profiles":[{"name":"Twin T\u2019au flamer","range":"12\"","a":"D6","skill":"N/A","s":"4","ap":"0","d":"1","abilities":["Ignores Cover","Torrent","Twin-linked"]}]}],"abilities":[{"id":"heavy-walker-tau-empire","name":"Heavy Walker","label":"Heavy Walker","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"support-system-tau-empire","name":"Support System","label":"Support System","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"titan-killer-tau-empire","name":"Titan-killer","label":"Titan-killer","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6+2","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-5 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -3 OC","kind":"core","wargear":null,"phases":[],"text":""},{"id":"for-the-greater-good-tau-empire","name":"For the Greater Good","label":"For the Greater Good","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Stormsurge","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"cluster-rocket-system":"Cluster rocket system","destroyer-missiles":"Destroyer missiles","pulse-blast-cannon":"Pulse blast cannon","pulse-driver-cannon":"Pulse driver cannon","thunderous-footfalls":"Thunderous footfalls","twin-airbursting-fragmentation-projector":"Twin airbursting fragmentation projector","twin-burst-cannon":"Twin burst cannon","twin-smart-missile-system":"Twin smart missile system","twin-tau-flamer":"Twin T\u2019au flamer"},"loadout":{"rows":[{"name":"Stormsurge","label":"Stormsurge","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["cluster-rocket-system",1],["destroyer-missiles",1],["thunderous-footfalls",1],["twin-smart-missile-system",2]]]},{"picks":1,"repeats":false,"choices":[[["pulse-blast-cannon",1]],[["pulse-driver-cannon",1]]]},{"picks":1,"repeats":false,"choices":[[["twin-airbursting-fragmentation-projector",1]],[["twin-burst-cannon",1]],[["twin-tau-flamer",1]]]}],"alternate":[],"template":[["cluster-rocket-system",1],["destroyer-missiles",1],["pulse-driver-cannon",1],["thunderous-footfalls",1],["twin-smart-missile-system",2],["twin-tau-flamer",1]],"bare":0,"caps":[["cluster-rocket-system",1],["destroyer-missiles",1],["pulse-blast-cannon",1],["pulse-driver-cannon",1],["thunderous-footfalls",1],["twin-airbursting-fragmentation-projector",1],["twin-burst-cannon",1],["twin-tau-flamer",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[1],[2]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"strike-team","name":"Strike Team","role":"battleline","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Battleline","Grenades","Markerlight","Fire Warrior","Strike Team"],"factionKeywords":["T\u2019au Empire"],"owned":["Infantry","Battleline","Grenades","Markerlight","Fire Warrior","Strike Team","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[10,null,70,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["ds8-support-turret-tau-empire","guardian-drone-tau-empire","suppression-volley-tau-empire","gun-drone-tau-empire","marker-drone-tau-empire","shield-drone-tau-empire","for-the-greater-good-tau-empire"],"profiles":[{"name":"Fire Warrior","stats":{"M":"6\"","T":"3","SV":"4+","W":"1","LD":"7+","OC":"2","INV":"-"},"notes":""}],"base":"25mm","weapons":[{"id":"close-combat-weapon-strike-team","name":"Close combat weapon","type":"melee","profiles":[{"name":"Close combat weapon","range":"Melee","a":"1","skill":"5+","s":"3","ap":"0","d":"1","abilities":[]}]},{"id":"pulse-carbine","name":"Pulse carbine","type":"ranged","profiles":[{"name":"Pulse carbine","range":"20\"","a":"2","skill":"4+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"pulse-pistol","name":"Pulse pistol","type":"ranged","profiles":[{"name":"Pulse pistol","range":"12\"","a":"1","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"pulse-rifle","name":"Pulse rifle","type":"ranged","profiles":[{"name":"Pulse rifle","range":"30\"","a":"1","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Rapid Fire 1"]}]},{"id":"support-turret","name":"Support turret","type":"ranged","profiles":[{"name":"Support turret","range":"30\"","a":"2","skill":"5+","s":"5","ap":"0","d":"1","abilities":["Indirect Fire","Twin-linked"]}]}],"abilities":[{"id":"ds8-support-turret-tau-empire","name":"DS8 Support Turret","label":"DS8 Support Turret","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"guardian-drone-tau-empire","name":"Guardian Drone","label":"Guardian Drone","kind":"unit","wargear":"guardian-drone","phases":["shooting"],"text":""},{"id":"suppression-volley-tau-empire","name":"Suppression Volley","label":"Suppression Volley","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"gun-drone-tau-empire","name":"Gun Drone","label":"Gun Drone","kind":"unit","wargear":"gun-drone","phases":["shooting"],"text":""},{"id":"marker-drone-tau-empire","name":"Marker Drone","label":"Marker Drone","kind":"unit","wargear":"marker-drone","phases":["shooting"],"text":""},{"id":"shield-drone-tau-empire","name":"Shield Drone","label":"Shield Drone","kind":"unit","wargear":"shield-drone","phases":[],"text":""},{"id":"for-the-greater-good-tau-empire","name":"For the Greater Good","label":"For the Greater Good","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Fire Warrior Shas\u2019ui","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Fire Warrior","min":9,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"close-combat-weapon-strike-team":"Close combat weapon","pulse-carbine":"Pulse carbine","pulse-pistol":"Pulse pistol","pulse-rifle":"Pulse rifle","support-turret":"Support turret","guardian-drone":"Guardian Drone","gun-drone":"Gun drone","marker-drone":"Marker drone","shield-drone":"Shield Drone"},"loadout":{"rows":[{"name":"Fire Warrior Shas\u2019ui","label":"Fire Warrior Shas\u2019ui","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-strike-team",1],["pulse-pistol",1],["pulse-rifle",1]]]},{"picks":2,"repeats":true,"choices":[[],[["guardian-drone",1]],[["gun-drone",1]],[["marker-drone",1]],[["shield-drone",1]]]}],"alternate":[],"template":[["close-combat-weapon-strike-team",1],["pulse-pistol",1],["pulse-rifle",1]],"bare":0,"caps":[["close-combat-weapon-strike-team",1],["guardian-drone",1],["pulse-pistol",1],["pulse-rifle",1]],"individual":false},{"name":"Fire Warrior","label":"Fire Warrior","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["close-combat-weapon-strike-team",1],["pulse-pistol",1]]]},{"picks":1,"repeats":false,"choices":[[["pulse-carbine",1]],[["pulse-rifle",1]]]}],"alternate":[],"template":[["close-combat-weapon-strike-team",1],["pulse-pistol",1],["pulse-rifle",1]],"bare":0,"caps":[],"individual":false}],"unitSlots":[{"picks":1,"repeats":false,"choices":[[["support-turret",1]]]}],"unitCaps":[["support-turret",1]],"limits":[{"row":"Fire Warrior Shas\u2019ui","points":[[0,1,null]],"choices":[[["guardian-drone",1]]]}],"uniform":[]},"sizes":[{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0,0]]}],[{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]},{"mode":"regular","picks":[[0],[1]]}]],"unit":[[0]]}}]}],"attachChanges":[],"attach":null},{"id":"sun-shark-bomber","name":"Sun Shark Bomber","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Aircraft","Fly","Sun Shark Bomber"],"factionKeywords":["T\u2019au Empire"],"owned":["Vehicle","Aircraft","Fly","Sun Shark Bomber","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,150,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","pulse-bombs-tau-empire","damaged","for-the-greater-good-tau-empire"],"profiles":[{"name":"Sun Shark Bomber","stats":{"M":"-","T":"9","SV":"3+","W":"12","LD":"7+","OC":"-","INV":"-"},"notes":""}],"base":"120 x 92mm","weapons":[{"id":"armoured-hull-sun-shark-bomber","name":"Armoured hull","type":"melee","profiles":[{"name":"Armoured hull","range":"Melee","a":"3","skill":"5+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"missile-pod","name":"Missile pod","type":"ranged","profiles":[{"name":"Missile pod","range":"30\"","a":"2","skill":"4+","s":"7","ap":"-1","d":"2","abilities":[]}]},{"id":"seeker-missile","name":"Seeker missile","type":"ranged","profiles":[{"name":"Seeker missile","range":"48\"","a":"1","skill":"4+","s":"14","ap":"-3","d":"D6+1","abilities":["One Shot"]}]},{"id":"twin-ion-rifle","name":"Twin ion rifle","type":"ranged","profiles":[{"name":"Standard","range":"30\"","a":"3","skill":"4+","s":"7","ap":"-1","d":"1","abilities":["Twin-linked"]},{"name":"Overcharge","range":"30\"","a":"3","skill":"4+","s":"8","ap":"-2","d":"2","abilities":["Hazardous","Twin-linked"]}]},{"id":"twin-missile-pod","name":"Twin missile pod","type":"ranged","profiles":[{"name":"Twin missile pod","range":"30\"","a":"2","skill":"4+","s":"7","ap":"-1","d":"2","abilities":["Twin-linked"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"pulse-bombs-tau-empire","name":"Pulse Bombs","label":"Pulse Bombs","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-4 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"for-the-greater-good-tau-empire","name":"For the Greater Good","label":"For the Greater Good","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Sun Shark Bomber","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-hull-sun-shark-bomber":"Armoured hull","missile-pod":"Missile pod","seeker-missile":"Seeker missile","twin-ion-rifle":"Twin ion rifle","twin-missile-pod":"Twin missile pod"},"loadout":{"rows":[{"name":"Sun Shark Bomber","label":"Sun Shark Bomber","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-hull-sun-shark-bomber",1],["seeker-missile",2],["twin-ion-rifle",2]]]},{"picks":1,"repeats":false,"choices":[[["missile-pod",1]],[["twin-missile-pod",1]]]}],"alternate":[],"template":[["armoured-hull-sun-shark-bomber",1],["missile-pod",1],["seeker-missile",2],["twin-ion-rifle",2]],"bare":0,"caps":[["armoured-hull-sun-shark-bomber",1],["missile-pod",1],["twin-missile-pod",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"taunar-supremacy-armour","name":"Ta\u2019unar Supremacy Armour","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Titanic","Towering","Ta\u2019unar Supremacy Armour","Frame"],"factionKeywords":["T\u2019au Empire"],"owned":["Vehicle","Walker","Titanic","Towering","Ta\u2019unar Supremacy Armour","Frame","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,790,1,1],[1,null,890,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["coordinated-strike-tau-empire","deadly-demise","for-the-greater-good-tau-empire","super-heavy-walker","damaged","damaged-objective-control"],"profiles":[{"name":"Ta\u2019unar Supremacy Armour","stats":{"M":"8\"","T":"13","SV":"2+","W":"30","LD":"7+","OC":"10","INV":"5+"},"notes":""}],"base":"160mm","weapons":[{"id":"burst-cannon","name":"Burst cannon","type":"ranged","profiles":[{"name":"Burst cannon","range":"18\"","a":"4","skill":"4+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"crushing-feet","name":"Crushing feet","type":"melee","profiles":[{"name":"Crushing feet","range":"Melee","a":"6","skill":"5+","s":"8","ap":"-1","d":"2","abilities":[]}]},{"id":"fragmentation-cluster-shell-launcher","name":"Fragmentation cluster shell launcher","type":"ranged","profiles":[{"name":"Fragmentation cluster shell launcher","range":"24\"","a":"2D6+6","skill":"4+","s":"6","ap":"-1","d":"1","abilities":["Blast"]}]},{"id":"fusion-eradicator","name":"Fusion eradicator","type":"ranged","profiles":[{"name":"Fusion eradicator","range":"24\"","a":"5","skill":"4+","s":"10","ap":"-4","d":"D6","abilities":["Melta 3"]}]},{"id":"heavy-rail-cannon-array","name":"Heavy rail cannon array","type":"ranged","profiles":[{"name":"Heavy rail cannon array","range":"120\"","a":"2","skill":"4+","s":"26","ap":"-5","d":"16","abilities":["Devastating Wounds","Heavy"]}]},{"id":"nexus-missile-launcher","name":"Nexus missile launcher","type":"ranged","profiles":[{"name":"Nexus missile launcher","range":"36\"","a":"8","skill":"4+","s":"8","ap":"-3","d":"2","abilities":[]}]},{"id":"pulse-ordnance-driver","name":"Pulse ordnance driver","type":"ranged","profiles":[{"name":"Pulse ordnance driver","range":"60\"","a":"8","skill":"4+","s":"5","ap":"-1","d":"3","abilities":["Anti-Infantry 2+"]}]},{"id":"smart-missile-system","name":"Smart missile system","type":"ranged","profiles":[{"name":"Smart missile system","range":"30\"","a":"3","skill":"4+","s":"5","ap":"0","d":"1","abilities":["Indirect Fire"]}]},{"id":"tri-axis-ion-cannon","name":"Tri-axis ion cannon","type":"ranged","profiles":[{"name":"Standard","range":"36\"","a":"D6+3","skill":"4+","s":"8","ap":"-2","d":"2","abilities":["Blast"]},{"name":"Supercharge","range":"36\"","a":"D6+3","skill":"4+","s":"9","ap":"-3","d":"3","abilities":["Blast","Hazardous"]}]}],"abilities":[{"id":"coordinated-strike-tau-empire","name":"Coordinated Strike","label":"Coordinated Strike","kind":"unit","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6+3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"for-the-greater-good-tau-empire","name":"For the Greater Good","label":"For the Greater Good","kind":"faction","wargear":null,"phases":[],"text":""},{"id":"super-heavy-walker","name":"Super-heavy Walker","label":"Super-heavy Walker","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-10 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"damaged-objective-control","name":"Damaged Objective Control","label":"Damaged: -5 OC","kind":"core","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Ta\u2019unar Supremacy Armour","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"burst-cannon":"Burst cannon","crushing-feet":"Crushing feet","fragmentation-cluster-shell-launcher":"Fragmentation cluster shell launcher","fusion-eradicator":"Fusion eradicator","heavy-rail-cannon-array":"Heavy rail cannon array","nexus-missile-launcher":"Nexus missile launcher","pulse-ordnance-driver":"Pulse ordnance driver","smart-missile-system":"Smart missile system","tri-axis-ion-cannon":"Tri-axis ion cannon"},"loadout":{"rows":[{"name":"Ta\u2019unar Supremacy Armour","label":"Ta\u2019unar Supremacy Armour","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["burst-cannon",4],["crushing-feet",1],["smart-missile-system",4]]]},{"picks":1,"repeats":false,"choices":[[["fragmentation-cluster-shell-launcher",1],["heavy-rail-cannon-array",1]],[["nexus-missile-launcher",2]],[["pulse-ordnance-driver",3]]]},{"picks":2,"repeats":true,"choices":[[["fusion-eradicator",1]],[["tri-axis-ion-cannon",1]]]}],"alternate":[],"template":[["burst-cannon",4],["crushing-feet",1],["fusion-eradicator",1],["pulse-ordnance-driver",3],["smart-missile-system",4],["tri-axis-ion-cannon",1]],"bare":0,"caps":[["crushing-feet",1],["fragmentation-cluster-shell-launcher",1],["fusion-eradicator",2],["heavy-rail-cannon-array",1],["tri-axis-ion-cannon",2]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[2],[0,1]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"the-twin-lance","name":"The Twin Lance","role":"epic-hero","attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Walker","Fly","Character","Epic Hero","Battlesuit","The Twin Lance"],"factionKeywords":["T\u2019au Empire"],"owned":["Vehicle","Walker","Fly","Character","Epic Hero","Battlesuit","The Twin Lance","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":true,"points":[[2,null,240,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["exemplars-of-montka-tau-empire","mv15-gun-drone-tau-empire","neocapacitor-shields-tau-empire","retro-thrusters-tau-empire","scouts","deep-strike","for-the-greater-good-tau-empire"],"profiles":[{"name":"Ri\u2019Locai","stats":{"M":"10\"","T":"6","SV":"2+","W":"8","LD":"6+","OC":"2","INV":"4+"},"notes":""}],"base":"60mm","weapons":[{"id":"fusion-eliminator","name":"Fusion eliminator","type":"ranged","profiles":[{"name":"Ranged","range":"18\"","a":"2","skill":"2+","s":"10","ap":"-4","d":"D6","abilities":["Melta 2"]},{"name":"Melee","range":"Melee","a":"1","skill":"4+","s":"10","ap":"-4","d":"D6+2","abilities":["Extra Attacks"]}]},{"id":"ion-scattercannon","name":"Ion scattercannon","type":"ranged","profiles":[{"name":"Standard","range":"18\"","a":"4","skill":"2+","s":"7","ap":"-2","d":"2","abilities":["Rapid Fire 2"]},{"name":"Overcharge","range":"18\"","a":"4","skill":"2+","s":"8","ap":"-3","d":"3","abilities":["Hazardous","Rapid Fire 2"]},{"name":"Melee","range":"Melee","a":"3","skill":"4+","s":"7","ap":"-2","d":"2","abilities":["Extra Attacks"]}]},{"id":"shardstorm-burst-system","name":"Shardstorm burst system","type":"ranged","profiles":[{"name":"Shardstorm burst system","range":"18\"","a":"D6","skill":"2+","s":"5","ap":"0","d":"1","abilities":["Pistol"]}]},{"id":"xv-pulse-pistol","name":"XV pulse pistol","type":"ranged","profiles":[{"name":"Ranged","range":"12\"","a":"2","skill":"2+","s":"6","ap":"-1","d":"2","abilities":["Rapid Fire 2"]},{"name":"Melee","range":"Melee","a":"4","skill":"3+","s":"6","ap":"-1","d":"2","abilities":[]}]}],"abilities":[{"id":"exemplars-of-montka-tau-empire","name":"Exemplars of Mont\u2019ka","label":"Exemplars of Mont\u2019ka","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"mv15-gun-drone-tau-empire","name":"MV15 Gun Drone","label":"MV15 Gun Drone","kind":"unit","wargear":"mv15-gun-drone","phases":[],"text":""},{"id":"neocapacitor-shields-tau-empire","name":"Neocapacitor Shields","label":"Neocapacitor Shields","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"retro-thrusters-tau-empire","name":"Retro-thrusters","label":"Retro-thrusters","kind":"unit","wargear":null,"phases":["movement","fight"],"text":""},{"id":"scouts","name":"Scouts","label":"Scouts 8\"","kind":"core","wargear":null,"phases":["command"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""},{"id":"for-the-greater-good-tau-empire","name":"For the Greater Good","label":"For the Greater Good","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Ri\u2019Lantar","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Ri\u2019Locai","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"fusion-eliminator":"Fusion eliminator","ion-scattercannon":"Ion scattercannon","shardstorm-burst-system":"Shardstorm burst system","xv-pulse-pistol":"XV pulse pistol","mv15-gun-drone":"MV15 Gun Drone"},"loadout":{"rows":[{"name":"Ri\u2019Lantar","label":"Ri\u2019Lantar","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["fusion-eliminator",1],["mv15-gun-drone",1],["shardstorm-burst-system",1],["xv-pulse-pistol",1]]]}],"alternate":[],"template":[["fusion-eliminator",1],["mv15-gun-drone",1],["shardstorm-burst-system",1],["xv-pulse-pistol",1]],"bare":0,"caps":[["fusion-eliminator",1],["mv15-gun-drone",1],["shardstorm-burst-system",1],["xv-pulse-pistol",1]],"individual":false},{"name":"Ri\u2019Locai","label":"Ri\u2019Locai","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["ion-scattercannon",1],["mv15-gun-drone",1],["shardstorm-burst-system",1],["xv-pulse-pistol",1]]]}],"alternate":[],"template":[["ion-scattercannon",1],["mv15-gun-drone",1],["shardstorm-burst-system",1],["xv-pulse-pistol",1]],"bare":0,"caps":[["ion-scattercannon",1],["mv15-gun-drone",1],["shardstorm-burst-system",1],["xv-pulse-pistol",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":2,"splits":[{"rows":[1,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"tidewall-droneport","name":"Tidewall Droneport","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Fortification","Vehicle","Transport","Fly","Tidewall Droneport","Frame"],"factionKeywords":["T\u2019au Empire"],"owned":["Fortification","Vehicle","Transport","Fly","Tidewall Droneport","Frame","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,85,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["droneport-tau-empire","deadly-demise","firing-deck","fortification-tau-empire","tidewall-cover-tau-empire"],"profiles":[{"name":"Tidewall Droneport","stats":{"M":"4\"","T":"8","SV":"3+","W":"10","LD":"7+","OC":"0","INV":"-"},"notes":""}],"base":"Hull","weapons":[{"id":"drone-defenders","name":"Drone defenders","type":"ranged","profiles":[{"name":"Drone defenders","range":"20\"","a":"8","skill":"5+","s":"5","ap":"0","d":"1","abilities":["Assault","Twin-linked"]}]}],"abilities":[{"id":"droneport-tau-empire","name":"Droneport","label":"Droneport","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"firing-deck","name":"Firing Deck","label":"Firing Deck 11","kind":"core","wargear":null,"phases":["movement","shooting"],"text":""},{"id":"fortification-tau-empire","name":"Fortification","label":"Fortification","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"tidewall-cover-tau-empire","name":"Tidewall Cover","label":"Tidewall Cover","kind":"unit","wargear":null,"phases":["shooting"],"text":""}],"transport":{"capacity":11,"excluded":[]},"rows":[{"name":"Tidewall Droneport","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"drone-defenders":"Drone defenders"},"loadout":{"rows":[{"name":"Tidewall Droneport","label":"Tidewall Droneport","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["drone-defenders",1]]]}],"alternate":[],"template":[["drone-defenders",1]],"bare":0,"caps":[["drone-defenders",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"tidewall-gunrig","name":"Tidewall Gunrig","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Fortification","Vehicle","Transport","Fly","Tidewall Gunrig","Frame"],"factionKeywords":["T\u2019au Empire"],"owned":["Fortification","Vehicle","Transport","Fly","Tidewall Gunrig","Frame","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,90,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["firing-deck","fortification-tau-empire","tidewall-cover-tau-empire","deadly-demise"],"profiles":[{"name":"Tidewall Gunrig","stats":{"M":"4\"","T":"8","SV":"3+","W":"14","LD":"7+","OC":"0","INV":"-"},"notes":""}],"base":"Hull","weapons":[{"id":"supremacy-railgun","name":"Supremacy railgun","type":"ranged","profiles":[{"name":"Supremacy railgun","range":"72\"","a":"1","skill":"5+","s":"20","ap":"-5","d":"D6+6","abilities":["Devastating Wounds","Twin-linked"]}]}],"abilities":[{"id":"firing-deck","name":"Firing Deck","label":"Firing Deck 11","kind":"core","wargear":null,"phases":["movement","shooting"],"text":""},{"id":"fortification-tau-empire","name":"Fortification","label":"Fortification","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"tidewall-cover-tau-empire","name":"Tidewall Cover","label":"Tidewall Cover","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""}],"transport":{"capacity":11,"excluded":[]},"rows":[{"name":"Tidewall Gunrig","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"supremacy-railgun":"Supremacy railgun"},"loadout":{"rows":[{"name":"Tidewall Gunrig","label":"Tidewall Gunrig","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["supremacy-railgun",1]]]}],"alternate":[],"template":[["supremacy-railgun",1]],"bare":0,"caps":[["supremacy-railgun",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"tidewall-shieldline","name":"Tidewall Shieldline","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Fortification","Vehicle","Transport","Fly","Tidewall Shieldline","Frame"],"factionKeywords":["T\u2019au Empire"],"owned":["Fortification","Vehicle","Transport","Fly","Tidewall Shieldline","Frame","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,85,null,null],[2,null,105,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["firing-deck","tidewall-defence-platform-tau-empire","deadly-demise","fortification-tau-empire","tidewall-cover-tau-empire"],"profiles":[{"name":"Tidewall Shieldline","stats":{"M":"4\"","T":"8","SV":"3+","W":"10","LD":"7+","OC":"0","INV":"5+"},"notes":""}],"base":"Hull","weapons":[],"abilities":[{"id":"firing-deck","name":"Firing Deck","label":"Firing Deck 20","kind":"core","wargear":null,"phases":["movement","shooting"],"text":""},{"id":"tidewall-defence-platform-tau-empire","name":"Tidewall Defence Platform","label":"Tidewall Defence Platform","kind":"unit","wargear":null,"phases":[],"text":""},{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D3","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"fortification-tau-empire","name":"Fortification","label":"Fortification","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"tidewall-cover-tau-empire","name":"Tidewall Cover","label":"Tidewall Cover","kind":"unit","wargear":null,"phases":["shooting"],"text":""}],"transport":{"capacity":11,"excluded":[]},"rows":[{"name":"Tidewall Shieldline","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Tidewall Defence Platform","min":0,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{},"loadout":{"rows":[{"name":"Tidewall Shieldline","label":"Tidewall Shieldline","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[]]}],"alternate":[],"template":[],"bare":0,"caps":[],"individual":false},{"name":"Tidewall Defence Platform","label":"Tidewall Defence Platform","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[]]}],"alternate":[],"template":[],"bare":0,"caps":[],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1,0],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[]],"unit":[]}}]},{"models":2,"splits":[{"rows":[1,1],"loadout":{"rows":[[{"mode":"regular","picks":[[0]]}],[{"mode":"regular","picks":[[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"tiger-shark","name":"Tiger Shark","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Vehicle","Aircraft","Fly","Tiger Shark"],"factionKeywords":["T\u2019au Empire"],"owned":["Vehicle","Aircraft","Fly","Tiger Shark","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[1,null,395,1,1],[1,null,445,2,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["deadly-demise","strafing-run-tau-empire","transport-bay-tau-empire","damaged","for-the-greater-good-tau-empire"],"profiles":[{"name":"Tiger Shark","stats":{"M":"-","T":"11","SV":"3+","W":"18","LD":"7+","OC":"-","INV":"5+"},"notes":""}],"base":"160mm","weapons":[{"id":"armoured-hull-tiger-shark","name":"Armoured hull","type":"melee","profiles":[{"name":"Armoured hull","range":"Melee","a":"3","skill":"5+","s":"6","ap":"0","d":"1","abilities":[]}]},{"id":"burst-cannon","name":"Burst cannon","type":"ranged","profiles":[{"name":"Burst cannon","range":"18\"","a":"4","skill":"4+","s":"5","ap":"0","d":"1","abilities":[]}]},{"id":"cyclic-ion-blaster","name":"Cyclic ion blaster","type":"ranged","profiles":[{"name":"Standard","range":"18\"","a":"3","skill":"4+","s":"7","ap":"-1","d":"1","abilities":[]},{"name":"Overcharge","range":"18\"","a":"3","skill":"4+","s":"8","ap":"-2","d":"2","abilities":["Hazardous"]}]},{"id":"ion-cannon","name":"Ion cannon","type":"ranged","profiles":[{"name":"Standard","range":"60\"","a":"D6+3","skill":"4+","s":"7","ap":"-1","d":"2","abilities":["Blast"]},{"name":"Overcharge","range":"60\"","a":"D6+3","skill":"4+","s":"8","ap":"-2","d":"3","abilities":["Blast","Hazardous"]}]},{"id":"missile-pod","name":"Missile pod","type":"ranged","profiles":[{"name":"Missile pod","range":"30\"","a":"2","skill":"4+","s":"7","ap":"-1","d":"2","abilities":[]}]},{"id":"seeker-missile","name":"Seeker missile","type":"ranged","profiles":[{"name":"Seeker missile","range":"48\"","a":"1","skill":"4+","s":"14","ap":"-3","d":"D6+1","abilities":["One Shot"]}]},{"id":"skyspear-missile-rack","name":"Skyspear missile rack","type":"ranged","profiles":[{"name":"Skyspear missile rack","range":"72\"","a":"D6+1","skill":"4+","s":"6","ap":"-1","d":"1","abilities":["Anti-Fly 3+","Blast"]}]},{"id":"swiftstrike-burst-cannon","name":"Swiftstrike burst cannon","type":"ranged","profiles":[{"name":"Swiftstrike burst cannon","range":"36\"","a":"16","skill":"4+","s":"6","ap":"-1","d":"1","abilities":[]}]},{"id":"swiftstrike-railgun","name":"Swiftstrike railgun","type":"ranged","profiles":[{"name":"Swiftstrike railgun","range":"72\"","a":"1","skill":"4+","s":"20","ap":"-5","d":"D6+6","abilities":["Devastating Wounds"]}]}],"abilities":[{"id":"deadly-demise","name":"Deadly Demise","label":"Deadly Demise D6+2","kind":"core","wargear":null,"phases":["shooting","fight"],"text":""},{"id":"strafing-run-tau-empire","name":"Strafing Run","label":"Strafing Run","kind":"unit","wargear":null,"phases":["shooting"],"text":""},{"id":"transport-bay-tau-empire","name":"Transport Bay","label":"Transport Bay","kind":"unit","wargear":"transport-bay","phases":["command","movement"],"text":""},{"id":"damaged","name":"Damaged","label":"Damaged: 1-6 Wounds Remaining","kind":"core","wargear":null,"phases":[],"text":""},{"id":"for-the-greater-good-tau-empire","name":"For the Greater Good","label":"For the Greater Good","kind":"faction","wargear":null,"phases":[],"text":""}],"transport":null,"rows":[{"name":"Tiger Shark","min":1,"max":1,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"armoured-hull-tiger-shark":"Armoured hull","burst-cannon":"Burst cannon","cyclic-ion-blaster":"Cyclic ion blaster","ion-cannon":"Ion cannon","missile-pod":"Missile pod","seeker-missile":"Seeker missile","skyspear-missile-rack":"Skyspear missile rack","swiftstrike-burst-cannon":"Swiftstrike burst cannon","swiftstrike-railgun":"Swiftstrike railgun","transport-bay":"Transport bay"},"loadout":{"rows":[{"name":"Tiger Shark","label":"Tiger Shark","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["armoured-hull-tiger-shark",1],["missile-pod",2]]]},{"picks":1,"repeats":false,"choices":[[["burst-cannon",2]],[["cyclic-ion-blaster",2]]]},{"picks":1,"repeats":false,"choices":[[["ion-cannon",2]],[["swiftstrike-burst-cannon",2]],[["swiftstrike-railgun",2]]]},{"picks":1,"repeats":false,"choices":[[["skyspear-missile-rack",2]],[["transport-bay",1]]]},{"picks":6,"repeats":true,"choices":[[],[["seeker-missile",1]]]}],"alternate":[],"template":[["armoured-hull-tiger-shark",1],["burst-cannon",2],["ion-cannon",2],["missile-pod",2],["transport-bay",1]],"bare":0,"caps":[["armoured-hull-tiger-shark",1],["transport-bay",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[],"uniform":[]},"sizes":[{"models":1,"splits":[{"rows":[1],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0],[0],[1],[0,0,0,0,0,0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null},{"id":"vespid-stingwings","name":"Vespid Stingwings","role":null,"attachmentRole":null,"hint":"","summary":"","wargearRules":[],"legends":false,"keywords":["Infantry","Fly","Vespid Stingwings"],"factionKeywords":["T\u2019au Empire"],"owned":["Infantry","Fly","Vespid Stingwings","T\u2019au Empire"],"detachmentKeywords":[],"choiceKeywords":[],"characterBase":false,"points":[[5,null,70,null,null],[6,10,115,null,null]],"detachmentPoints":[],"pointsProvisional":false,"wargearCosts":[],"abilityIds":["airborne-agility-tau-empire","oversight-drone-tau-empire","deep-strike"],"profiles":[{"name":"Vespid Stingwing","stats":{"M":"12\"","T":"4","SV":"4+","W":"1","LD":"7+","OC":"1","INV":"-"},"notes":""}],"base":"28.5mm","weapons":[{"id":"neutron-blaster","name":"Neutron blaster","type":"ranged","profiles":[{"name":"Neutron blaster","range":"18\"","a":"2","skill":"4+","s":"5","ap":"-2","d":"2","abilities":["Assault"]}]},{"id":"neutron-grenade-launcher","name":"Neutron grenade launcher","type":"ranged","profiles":[{"name":"Neutron grenade launcher","range":"18\"","a":"D6","skill":"4+","s":"4","ap":"-1","d":"2","abilities":["Anti-Infantry 3+","Blast"]}]},{"id":"neutron-rail-rifle","name":"Neutron rail rifle","type":"ranged","profiles":[{"name":"Neutron rail rifle","range":"30\"","a":"1","skill":"4+","s":"10","ap":"-4","d":"3","abilities":["Devastating Wounds"]}]},{"id":"stingwing-claws","name":"Stingwing claws","type":"melee","profiles":[{"name":"Stingwing claws","range":"Melee","a":"1","skill":"4+","s":"4","ap":"-1","d":"1","abilities":[]}]},{"id":"tau-flamer","name":"T\u2019au flamer","type":"ranged","profiles":[{"name":"T\u2019au flamer","range":"12\"","a":"D6","skill":"N/A","s":"4","ap":"0","d":"1","abilities":["Ignores Cover","Torrent"]}]}],"abilities":[{"id":"airborne-agility-tau-empire","name":"Airborne Agility","label":"Airborne Agility","kind":"unit","wargear":null,"phases":["movement"],"text":""},{"id":"oversight-drone-tau-empire","name":"Oversight Drone","label":"Oversight Drone","kind":"unit","wargear":"oversight-drone","phases":["shooting"],"text":""},{"id":"deep-strike","name":"Deep Strike","label":"Deep Strike","kind":"core","wargear":null,"phases":["movement"],"text":""}],"transport":null,"rows":[{"name":"Vespid Strain Leader","min":1,"max":1,"leader":true,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false},{"name":"Vespid Stingwing","min":4,"max":9,"leader":false,"supreme":false,"cannotWarlord":false,"nonCharacterWarlord":false,"noEnhancement":false}],"items":{"neutron-blaster":"Neutron blaster","neutron-grenade-launcher":"Neutron grenade launcher","neutron-rail-rifle":"Neutron rail rifle","stingwing-claws":"Stingwing claws","tau-flamer":"T\u2019au flamer","oversight-drone":"Oversight Drone"},"loadout":{"rows":[{"name":"Vespid Strain Leader","label":"Vespid Strain Leader","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[],[["oversight-drone",1]]]},{"picks":1,"repeats":false,"choices":[[["neutron-blaster",1],["stingwing-claws",1]]]}],"alternate":[],"template":[["neutron-blaster",1],["stingwing-claws",1]],"bare":0,"caps":[["neutron-blaster",1],["oversight-drone",1],["stingwing-claws",1]],"individual":false},{"name":"Vespid Stingwing","label":"Vespid Stingwing","plain":false,"regular":[{"picks":1,"repeats":false,"choices":[[["neutron-blaster",1]],[["neutron-grenade-launcher",1]],[["neutron-rail-rifle",1]],[["tau-flamer",1]]]},{"picks":1,"repeats":false,"choices":[[["stingwing-claws",1]]]}],"alternate":[],"template":[["neutron-blaster",1],["stingwing-claws",1]],"bare":0,"caps":[["neutron-grenade-launcher",1],["neutron-rail-rifle",1],["tau-flamer",1]],"individual":false}],"unitSlots":[],"unitCaps":[],"limits":[{"row":"Vespid Stingwing","points":[[10,1,null]],"choices":[[["neutron-grenade-launcher",1]]]},{"row":"Vespid Stingwing","points":[[10,1,null]],"choices":[[["neutron-rail-rifle",1]]]},{"row":"Vespid Stingwing","points":[[10,1,null]],"choices":[[["tau-flamer",1]]]},{"row":"Vespid Strain Leader","points":[[10,1,null]],"choices":[[["oversight-drone",1]]]}],"uniform":[]},"sizes":[{"models":5,"splits":[{"rows":[1,4],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":6,"splits":[{"rows":[1,5],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":7,"splits":[{"rows":[1,6],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":8,"splits":[{"rows":[1,7],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":9,"splits":[{"rows":[1,8],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]},{"models":10,"splits":[{"rows":[1,9],"loadout":{"rows":[[{"mode":"regular","picks":[[0],[0]]}],[{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]},{"mode":"regular","picks":[[0],[0]]}]],"unit":[]}}]}],"attachChanges":[],"attach":null}],"detachments":[{"id":"advanced-acquisition-cadre","name":"Advanced Acquisition Cadre","dp":1,"forceDispositions":["Reconnaissance"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"expert-fieldcraft-tau-empire","name":"Expert Fieldcraft","text":"","phases":[]}],"enhancements":[{"id":"negation-emitters-upgrade-advanced-acquisition-cadre-tau-empire","name":"Negation Emitters (Upgrade)","cost":15,"detachmentId":"advanced-acquisition-cadre","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[],"datasheetGroups":[["stealth-battlesuits",["T\u2019au Empire"]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"unmasking-suite-upgrade-advanced-acquisition-cadre-tau-empire","name":"Unmasking Suite (Upgrade)","cost":15,"detachmentId":"advanced-acquisition-cadre","upgrade":true,"maxTargets":3,"counts":true,"nonCharacter":true,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Pathfinder Team"],["Ghostkeel"]],"datasheetGroups":[["stealth-battlesuits",[]]],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"marker-beacon-advanced-acquisition-cadre-tau-empire","name":"Marker Beacon","cp":1,"type":null,"phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"microdrone-support-advanced-acquisition-cadre-tau-empire","name":"Microdrone Support","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"autoreactive-camouflage-advanced-acquisition-cadre-tau-empire","name":"Autoreactive Camouflage","cp":1,"type":null,"phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"auxiliary-cadre","name":"Auxiliary Cadre","dp":1,"forceDispositions":["Disruption"],"tags":["auxiliary"],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"integrated-command-structure-tau-empire","name":"Integrated Command Structure","text":"","phases":["shooting"]}],"enhancements":[{"id":"student-of-kauyon-auxiliary-cadre-tau-empire","name":"Student of Kauyon","cost":20,"detachmentId":"auxiliary-cadre","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Kroot","Shaper"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"admired-leader-auxiliary-cadre-tau-empire","name":"Admired Leader","cost":20,"detachmentId":"auxiliary-cadre","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["T\u2019au Empire"]],"datasheetGroups":[],"excluded":["Kroot"],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"alien-expertise-auxiliary-cadre-tau-empire","name":"ALIEN EXPERTISE","cp":1,"type":"battle-tactic","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"guided-by-unity-auxiliary-cadre-tau-empire","name":"Guided By Unity","cp":1,"type":null,"phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["T\u2019au Empire"],"text":""},{"id":"experimental-modifications-auxiliary-cadre-tau-empire","name":"EXPERIMENTAL MODIFICATIONS","cp":1,"type":"strategic-ploy","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"experimental-prototype-cadre","name":"Experimental Prototype Cadre","dp":1,"forceDispositions":["Priority Assets"],"tags":["battlesuit"],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"superior-craftsmanship-tau-empire","name":"Superior Craftsmanship","text":"","phases":["shooting"]}],"enhancements":[{"id":"thermoneutronic-projector-experimental-prototype-cadre-tau-empire","name":"Thermoneutronic Projector","cost":15,"detachmentId":"experimental-prototype-cadre","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Battlesuit"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"plasma-accelerator-rifle-experimental-prototype-cadre-tau-empire","name":"Plasma Accelerator Rifle","cost":20,"detachmentId":"experimental-prototype-cadre","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Battlesuit"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"supernova-launcher-experimental-prototype-cadre-tau-empire","name":"Supernova Launcher","cost":15,"detachmentId":"experimental-prototype-cadre","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Battlesuit"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"experimental-ammunition-experimental-prototype-cadre-tau-empire","name":"EXPERIMENTAL AMMUNITION","cp":1,"type":"wargear","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Battlesuit","Character"],"text":""}]},{"id":"kauyon","name":"Kauyon","dp":2,"forceDispositions":["Reconnaissance"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"patient-hunter-tau-empire","name":"Patient Hunter","text":"","phases":["shooting","fight"]}],"enhancements":[{"id":"exemplar-of-the-kauyon-kauyon-tau-empire","name":"Exemplar of the Kauyon","cost":20,"detachmentId":"kauyon","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["T\u2019au Empire"]],"datasheetGroups":[],"excluded":["Shaper"],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"precision-of-the-patient-hunter-kauyon-tau-empire","name":"Precision of the Patient Hunter","cost":15,"detachmentId":"kauyon","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["T\u2019au Empire"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"solid-image-projection-unit-kauyon-tau-empire","name":"Solid-image Projection Unit","cost":20,"detachmentId":"kauyon","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["T\u2019au Empire"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"through-unity-devastation-kauyon-tau-empire","name":"Through Unity, Devastation","cost":30,"detachmentId":"kauyon","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["T\u2019au Empire"]],"datasheetGroups":[],"excluded":["Shaper"],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"a-tempting-trap-kauyon-tau-empire","name":"A TEMPTING TRAP","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["T\u2019au Empire"],"text":""},{"id":"point-blank-ambush-kauyon-tau-empire","name":"POINT-BLANK AMBUSH","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["T\u2019au Empire"],"text":""},{"id":"coordinate-to-engage-kauyon-tau-empire","name":"COORDINATE TO ENGAGE","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["T\u2019au Empire"],"text":""},{"id":"combat-embarkation-kauyon-tau-empire","name":"COMBAT EMBARKATION","cp":1,"type":"wargear","phases":["charge"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"photon-grenades-kauyon-tau-empire","name":"PHOTON GRENADES","cp":1,"type":"wargear","phases":["charge"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Grenades","T\u2019au Empire"],"text":""},{"id":"wall-of-mirrors-kauyon-tau-empire","name":"WALL OF MIRRORS","cp":1,"type":"battle-tactic","phases":["fight"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":[],"text":""}]},{"id":"kroot-hunting-pack","name":"Kroot Hunting Pack","dp":2,"forceDispositions":["Take and Hold"],"tags":["auxiliary"],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"hunters-instincts-tau-empire","name":"Hunter\u2019s Instincts","text":"","phases":["shooting","fight"]},{"id":"skirmish-fighters-tau-empire","name":"Skirmish Fighters","text":"","phases":["shooting","fight"]}],"enhancements":[{"id":"kroothawk-flock-kroot-hunting-pack-tau-empire","name":"Kroothawk Flock","cost":10,"detachmentId":"kroot-hunting-pack","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Kroot"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"nomadic-hunter-kroot-hunting-pack-tau-empire","name":"Nomadic Hunter","cost":20,"detachmentId":"kroot-hunting-pack","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Trail Shaper"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"root-carved-weapons-kroot-hunting-pack-tau-empire","name":"Root-carved Weapons","cost":10,"detachmentId":"kroot-hunting-pack","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["War Shaper"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"borthrod-gland-kroot-hunting-pack-tau-empire","name":"Borthrod Gland","cost":15,"detachmentId":"kroot-hunting-pack","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Flesh Shaper"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"join-the-hunt-kroot-hunting-pack-tau-empire","name":"JOIN THE HUNT","cp":2,"type":"battle-tactic","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"a-trap-well-laid-kroot-hunting-pack-tau-empire","name":"A TRAP WELL LAID","cp":1,"type":"battle-tactic","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Kroot"],"text":""},{"id":"emp-grenades-kroot-hunting-pack-tau-empire","name":"EMP GRENADES","cp":1,"type":"wargear","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Grenades","Kroot"],"text":""},{"id":"the-grisly-feast-kroot-hunting-pack-tau-empire","name":"THE GRISLY FEAST","cp":1,"type":"strategic-ploy","phases":["fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["Kroot"],"text":""},{"id":"guerrilla-warriors-kroot-hunting-pack-tau-empire","name":"GUERRILLA WARRIORS","cp":1,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Kroot"],"text":""},{"id":"hidden-hunters-kroot-hunting-pack-tau-empire","name":"HIDDEN HUNTERS","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Kroot"],"text":""}]},{"id":"montka","name":"Mont\u2019ka","dp":3,"forceDispositions":["Priority Assets","Take and Hold"],"tags":[],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"killing-blow-tau-empire","name":"Killing Blow","text":"","phases":["shooting"]}],"enhancements":[{"id":"exemplar-of-the-montka-montka-tau-empire","name":"Exemplar of the Mont\u2019ka","cost":10,"detachmentId":"montka","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["T\u2019au Empire"]],"datasheetGroups":[],"excluded":["Shaper"],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"strike-swiftly-montka-tau-empire","name":"Strike Swiftly","cost":45,"detachmentId":"montka","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["T\u2019au Empire"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"strategic-conqueror-montka-tau-empire","name":"Strategic Conqueror","cost":15,"detachmentId":"montka","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["T\u2019au Empire"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"coordinated-exploitation-montka-tau-empire","name":"Coordinated Exploitation","cost":30,"detachmentId":"montka","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["T\u2019au Empire"]],"datasheetGroups":[],"excluded":["Shaper"],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"pinpoint-counter-offensive-montka-tau-empire","name":"PINPOINT COUNTER-OFFENSIVE","cp":1,"type":"battle-tactic","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":["T\u2019au Empire"],"text":""},{"id":"aggressive-mobility-montka-tau-empire","name":"AGGRESSIVE MOBILITY","cp":1,"type":"battle-tactic","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["T\u2019au Empire"],"text":""},{"id":"focused-fire-montka-tau-empire","name":"FOCUSED FIRE","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"combat-debarkation-montka-tau-empire","name":"COMBAT DEBARKATION","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"pulse-onslaught-montka-tau-empire","name":"PULSE ONSLAUGHT","cp":2,"type":"strategic-ploy","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"counterfire-defence-systems-montka-tau-empire","name":"COUNTERFIRE DEFENCE SYSTEMS","cp":2,"type":"wargear","phases":["shooting"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["T\u2019au Empire"],"text":""}]},{"id":"retaliation-cadre","name":"Retaliation Cadre","dp":3,"forceDispositions":["Purge the Foe","Reconnaissance"],"tags":["battlesuit"],"restrictions":null,"grantedWarlords":[],"mandatoryWarlords":[],"excludedUnits":[],"unitMinimums":[],"keywordLimitOverrides":[],"rules":[{"id":"bonded-heroes-tau-empire","name":"Bonded Heroes","text":"","phases":["shooting"]}],"enhancements":[{"id":"puretide-engram-neurochip-retaliation-cadre-tau-empire","name":"Puretide Engram Neurochip","cost":15,"detachmentId":"retaliation-cadre","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Battlesuit","T\u2019au Empire"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"starflare-ignition-system-retaliation-cadre-tau-empire","name":"Starflare Ignition System","cost":20,"detachmentId":"retaliation-cadre","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Battlesuit","T\u2019au Empire"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"internal-grenade-racks-retaliation-cadre-tau-empire","name":"Internal Grenade Racks","cost":20,"detachmentId":"retaliation-cadre","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Battlesuit","T\u2019au Empire"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]},{"id":"prototype-weapon-system-retaliation-cadre-tau-empire","name":"Prototype Weapon System","cost":15,"detachmentId":"retaliation-cadre","upgrade":false,"maxTargets":1,"counts":true,"nonCharacter":false,"epicHero":false,"notWarlord":false,"requiredWargear":[],"requiredAbilities":[],"keywordGroups":[["Battlesuit","T\u2019au Empire"]],"datasheetGroups":[],"excluded":[],"bodyguards":[],"provisional":false,"text":"","restriction":"","note":"","phases":[]}],"stratagems":[{"id":"fail-safe-detonator-retaliation-cadre-tau-empire","name":"FAIL-SAFE DETONATOR","cp":2,"type":"epic-deed","phases":["command","movement","shooting","charge","fight"],"turn":"either","timing":"once-per-phase","targetKeywords":[],"text":""},{"id":"stimm-injectors-retaliation-cadre-tau-empire","name":"STIMM INJECTORS","cp":1,"type":"wargear","phases":["fight","shooting"],"turn":"either","timing":"once-per-phase","targetKeywords":["Battlesuit","T\u2019au Empire"],"text":""},{"id":"the-shortened-blade-retaliation-cadre-tau-empire","name":"THE SHORTENED BLADE","cp":2,"type":"strategic-ploy","phases":["movement"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Battlesuit","T\u2019au Empire"],"text":""},{"id":"the-arrokon-protocol-retaliation-cadre-tau-empire","name":"THE ARRO\u2019KON PROTOCOL","cp":1,"type":"battle-tactic","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Battlesuit","T\u2019au Empire"],"text":""},{"id":"the-torchstar-gambit-retaliation-cadre-tau-empire","name":"THE TORCHSTAR GAMBIT","cp":1,"type":"strategic-ploy","phases":["shooting"],"turn":"your-turn","timing":"once-per-phase","targetKeywords":["Battlesuit","Fly","T\u2019au Empire"],"text":""},{"id":"grav-inhibitor-field-retaliation-cadre-tau-empire","name":"GRAV-INHIBITOR FIELD","cp":1,"type":"strategic-ploy","phases":["charge"],"turn":"opponent-turn","timing":"once-per-phase","targetKeywords":["Battlesuit","T\u2019au Empire"],"text":""}]}]});
+// Generated by tools/build-data.mjs from @alpaca-software/40kdc-data@1.5.5. Do not edit by hand.
+// Compact tuples:
+//   points:           [models, modelsMax|null, cost, firstCopy|null, lastCopy|null]
+//   detachmentPoints: [detachmentId, models, modelsMax|null, cost, firstCopy|null, lastCopy|null]
+//   wargearCosts:     [itemId, cost per copy]
+//   loadout items:    [itemId, count]; limit points: [fromModels, maxChoices, maxPerChoice|null]; caps: [itemId, max]
+//   sizes[].splits[]: rows = models per loadout row; loadout.rows[r][m] = { mode, picks: [slot][pick] = choice index }
+
+FACTION_LIBRARY.register({
+  id: "tau-empire",
+  name: "T\u2019au Empire",
+  parentId: null,
+  keywords: ["T\u2019au Empire"],
+  alliance: "Xenos",
+  armyRules: [
+    {
+      id: "drones-tau-empire",
+      name: "Drones",
+      sections: [],
+      phases: [],
+      text: "Place a Drone token marker.\nIf this unit has the Guardian Drone wargear, against ranged attacks, subtract 1 from the attacking unit's Wound rolls.\nIf this unit has the Gun Drone wargear, this model gains 1 Twin Pulse Carbine weapon.\nIf this unit has the Marker Drone wargear, this unit gains the MARKERLIGHT keyword.\nIf this unit has the Marker Drone wargear, this unit is eligible to act as an Observer even if it Advanced this turn.\nIf this unit has the Missile Drone wargear, this model gains 1 Missile Pod weapon.\nIf this unit has the Shield Drone wargear, add 1 to this model's Wounds characteristic.",
+      generated: true,
+      quality: null
+    },
+    {
+      id: "for-the-greater-good-tau-empire",
+      name: "For the Greater Good",
+      sections: [],
+      phases: [],
+      text: "At the start of your Shooting phase, you can use this ability, if your Army Faction is TAU EMPIRE:\n  - Select one or more friendly units with the For the Greater Good ability. Those units are an Observer.\n  - Until the end of the phase, during your Shooting phase, for each friendly unit that is Observers: select one enemy unit that is not Spotted and visible to this unit; unless this unit has been selected to shoot this phase, if this unit is eligible to shoot (excluding Fortification units), while this unit is not Battle-shocked, that unit is Spotted by that unit until the end of the phase; if the attacking unit is Guided, while the target is Spotted, improve friendly models' Ballistic Skill characteristic by 1; if the attacking unit is Guided, while the target is Spotted and the target is Spotted by a friendly MARKERLIGHT unit that is an Observer, friendly models' weapons gain [IGNORES COVER].",
+      generated: true,
+      quality: "approx"
+    }
+  ],
+  keywordLimits: [{ keywords: ["Commander Farsight", "Ethereal"], max: 1, mode: "alternatives", exempt: [] }],
+  choiceGroups: [],
+  units: [
+    {
+      id: "ax-1-0-tiger-shark",
+      name: "AX-1-0 Tiger Shark",
+      aliases: [],
+      bsdata: ["6a78-555-46c7-999b"],
+      itemRefs: {
+        "f2bd-0132-eee3-7311": "armoured-hull-ax-1-0-tiger-shark",
+        "1790-25b7-8264-f6ba": "burst-cannon",
+        "a61f-1cca-4962-c60b": "cyclic-ion-blaster",
+        "3535-5405-3607-1574": "missile-pod",
+        "8290-c852-cce9-d50e": "missile-pod",
+        "e77d-2117-f780-9f73": "missile-pod",
+        "3a30-cb51-c88c-255f": "seeker-missile",
+        "65a0-3c61-2bd3-6be4": "twin-heavy-rail-cannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Aircraft", "Fly", "AX-1-0 Tiger Shark"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Vehicle", "Aircraft", "Fly", "AX-1-0 Tiger Shark", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 315, 1, 1], [1, null, 375, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["titan-hunter-tau-empire", "deadly-demise", "damaged", "for-the-greater-good-tau-empire"],
+      profiles: [{ name: "AX-1-0 Tiger Shark", stats: { M: "-", T: "11", SV: "3+", W: "18", LD: "7+", OC: "-", INV: "5+" }, notes: "" }],
+      base: "160mm",
+      weapons: [
+        {
+          id: "armoured-hull-ax-1-0-tiger-shark",
+          name: "Armoured hull",
+          type: "melee",
+          profiles: [{ name: "Armoured hull", range: "Melee", a: "3", skill: "5+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "burst-cannon",
+          name: "Burst cannon",
+          type: "ranged",
+          profiles: [{ name: "Burst cannon", range: "18\"", a: "4", skill: "4+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "cyclic-ion-blaster",
+          name: "Cyclic ion blaster",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "18\"", a: "3", skill: "4+", s: "7", ap: "-1", d: "1", abilities: [] },
+            { name: "Overcharge", range: "18\"", a: "3", skill: "4+", s: "8", ap: "-2", d: "2", abilities: ["Hazardous"] }
+          ]
+        },
+        {
+          id: "missile-pod",
+          name: "Missile pod",
+          type: "ranged",
+          profiles: [{ name: "Missile pod", range: "30\"", a: "2", skill: "4+", s: "7", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "seeker-missile",
+          name: "Seeker missile",
+          type: "ranged",
+          profiles: [{ name: "Seeker missile", range: "48\"", a: "1", skill: "4+", s: "14", ap: "-3", d: "D6+1", abilities: ["One Shot"] }]
+        },
+        {
+          id: "twin-heavy-rail-cannon",
+          name: "Twin heavy rail cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin heavy rail cannon",
+              range: "120\"",
+              a: "1",
+              skill: "4+",
+              s: "26",
+              ap: "-5",
+              d: "12",
+              abilities: ["Devastating Wounds", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "titan-hunter-tau-empire",
+          name: "Titan Hunter",
+          label: "Titan Hunter",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While the target is within half the attacking weapon's range:\n  - Ranged Twin heavy rail cannon weapons equipped by this model gain [ANTI-TITANIC 3+].\n  - Ranged Seeker missile weapons equipped by this model gain [ANTI-TITANIC 3+].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6+2",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-6 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "for-the-greater-good-tau-empire",
+          name: "For the Greater Good",
+          label: "For the Greater Good",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "AX-1-0 Tiger Shark",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-hull-ax-1-0-tiger-shark": "Armoured hull",
+        "burst-cannon": "Burst cannon",
+        "cyclic-ion-blaster": "Cyclic ion blaster",
+        "missile-pod": "Missile pod",
+        "seeker-missile": "Seeker missile",
+        "twin-heavy-rail-cannon": "Twin heavy rail cannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "AX-1-0 Tiger Shark",
+            label: "AX-1-0 Tiger Shark",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["armoured-hull-ax-1-0-tiger-shark", 1], ["missile-pod", 2], ["twin-heavy-rail-cannon", 1]]]
+              },
+              { picks: 1, repeats: false, choices: [[["burst-cannon", 2]], [["cyclic-ion-blaster", 2]]] },
+              { picks: 6, repeats: true, choices: [[], [["seeker-missile", 1]]] }
+            ],
+            alternate: [],
+            template: [["armoured-hull-ax-1-0-tiger-shark", 1], ["burst-cannon", 2], ["missile-pod", 2], ["twin-heavy-rail-cannon", 1]],
+            bare: 0,
+            caps: [["armoured-hull-ax-1-0-tiger-shark", 1], ["twin-heavy-rail-cannon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        { models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [0, 0, 0, 0, 0, 0]] }]], unit: [] } }] }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "breacher-team",
+      name: "Breacher Team",
+      aliases: [],
+      bsdata: ["afc0-2b21-8ddc-3b2a"],
+      itemRefs: {
+        "de0b-0da1-d97e-8d59": "close-combat-weapon-breacher-team",
+        "13ec-4217-90b8-e270": "pulse-blaster",
+        "4310-a1ce-dde7-70e3": "pulse-pistol",
+        "25f4-4559-c056-0e4e": "support-turret"
+      },
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Battleline", "Grenades", "Markerlight", "Fire Warrior", "Breacher Team"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Infantry", "Battleline", "Grenades", "Markerlight", "Fire Warrior", "Breacher Team", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[10, null, 80, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "breach-and-clear-tau-empire",
+        "ds8-support-turret-tau-empire",
+        "guardian-drone-tau-empire",
+        "gun-drone-tau-empire",
+        "marker-drone-tau-empire",
+        "shield-drone-tau-empire",
+        "for-the-greater-good-tau-empire"
+      ],
+      profiles: [{ name: "Breacher Fire Warrior", stats: { M: "6\"", T: "3", SV: "4+", W: "1", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "25mm",
+      weapons: [
+        {
+          id: "close-combat-weapon-breacher-team",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "1", skill: "5+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "pulse-blaster",
+          name: "Pulse blaster",
+          type: "ranged",
+          profiles: [{ name: "Pulse blaster", range: "10\"", a: "2", skill: "3+", s: "6", ap: "-1", d: "1", abilities: ["Assault"] }]
+        },
+        {
+          id: "pulse-pistol",
+          name: "Pulse pistol",
+          type: "ranged",
+          profiles: [{ name: "Pulse pistol", range: "12\"", a: "1", skill: "4+", s: "5", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "support-turret",
+          name: "Support turret",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Support turret",
+              range: "30\"",
+              a: "2",
+              skill: "5+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Indirect Fire", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "breach-and-clear-tau-empire",
+          name: "Breach and Clear",
+          label: "Breach and Clear",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While making ranged attacks, while the target is within range of an objective marker, you can re-roll Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "ds8-support-turret-tau-empire",
+          name: "DS8 Support Turret",
+          label: "DS8 Support Turret",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "During the Movement phase, if this unit Remained Stationary this turn, until the start of your next Command phase, this model gains 1 Support Turret weapon.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "guardian-drone-tau-empire",
+          name: "Guardian Drone",
+          label: "Guardian Drone",
+          kind: "unit",
+          wargear: "guardian-drone",
+          phases: ["shooting"],
+          text: "Against ranged attacks, subtract 1 from the attacking unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "gun-drone-tau-empire",
+          name: "Gun Drone",
+          label: "Gun Drone",
+          kind: "unit",
+          wargear: "gun-drone",
+          phases: ["shooting"],
+          text: "This model gains 1 Twin Pulse Carbine weapon.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "marker-drone-tau-empire",
+          name: "Marker Drone",
+          label: "Marker Drone",
+          kind: "unit",
+          wargear: "marker-drone",
+          phases: ["shooting"],
+          text: "This unit gains the MARKERLIGHT keyword.\nThis unit is eligible to act as an Observer even if it Advanced this turn.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "shield-drone-tau-empire",
+          name: "Shield Drone",
+          label: "Shield Drone",
+          kind: "unit",
+          wargear: "shield-drone",
+          phases: [],
+          text: "Add 1 to this model's Wounds characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "for-the-greater-good-tau-empire",
+          name: "For the Greater Good",
+          label: "For the Greater Good",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Breacher Fire Warrior Shas\u2019ui",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Breacher Fire Warrior",
+          min: 9,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "close-combat-weapon-breacher-team": "Close combat weapon",
+        "pulse-blaster": "Pulse blaster",
+        "pulse-pistol": "Pulse pistol",
+        "support-turret": "Support turret",
+        "guardian-drone": "Guardian Drone",
+        "gun-drone": "Gun drone",
+        "marker-drone": "Marker drone",
+        "shield-drone": "Shield Drone"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Breacher Fire Warrior Shas\u2019ui",
+            label: "Breacher Fire Warrior Shas\u2019ui",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon-breacher-team", 1], ["pulse-blaster", 1], ["pulse-pistol", 1]]] },
+              {
+                picks: 2,
+                repeats: true,
+                choices: [[], [["guardian-drone", 1]], [["gun-drone", 1]], [["marker-drone", 1]], [["shield-drone", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon-breacher-team", 1], ["pulse-blaster", 1], ["pulse-pistol", 1]],
+            bare: 0,
+            caps: [["close-combat-weapon-breacher-team", 1], ["guardian-drone", 1], ["pulse-blaster", 1], ["pulse-pistol", 1]],
+            individual: false
+          },
+          {
+            name: "Breacher Fire Warrior",
+            label: "Breacher Fire Warrior",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon-breacher-team", 1], ["pulse-blaster", 1], ["pulse-pistol", 1]]] }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon-breacher-team", 1], ["pulse-blaster", 1], ["pulse-pistol", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [{ picks: 1, repeats: false, choices: [[["support-turret", 1]]] }],
+        unitCaps: [["support-turret", 1]],
+        limits: [{ row: "Breacher Fire Warrior Shas\u2019ui", points: [[0, 1, null]], choices: [[["guardian-drone", 1]]] }],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0, 0]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: [[0]]
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "broadside-battlesuits",
+      name: "Broadside Battlesuits",
+      aliases: [],
+      bsdata: ["a594-317-b90a-a226"],
+      itemRefs: {
+        "659c-0926-9ea4-8983": "crushing-bulk",
+        "f0e1-43ac-1c85-4430": "heavy-rail-rifle",
+        "57c5-a602-9f2e-bd7e": "high-yield-missile-pods",
+        "3a30-cb51-c88c-255f": "seeker-missile",
+        "8e14-cb42-28a4-0948": "twin-plasma-rifle",
+        "ae18-59e0-feaa-ccf5": "twin-smart-missile-system-broadside-battlesuits"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Battlesuit", "Broadside", "Broadside Battlesuits"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Vehicle", "Walker", "Battlesuit", "Broadside", "Broadside Battlesuits", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [
+        [1, null, 75, 1, 2],
+        [2, null, 150, 1, 2],
+        [3, null, 255, 1, 2],
+        [1, null, 95, 3, null],
+        [2, null, 170, 3, null],
+        [3, null, 275, 3, null]
+      ],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [["high-yield-missile-pods", 5]],
+      abilityIds: [
+        "advanced-armour-tau-empire",
+        "gun-drone-tau-empire",
+        "marker-drone-tau-empire",
+        "missile-drone-tau-empire",
+        "shield-drone-tau-empire",
+        "weapon-support-system-tau-empire",
+        "for-the-greater-good-tau-empire"
+      ],
+      profiles: [{ name: "Broadside Shas\u2019vre", stats: { M: "5\"", T: "6", SV: "2+", W: "8", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "60mm",
+      weapons: [
+        {
+          id: "crushing-bulk",
+          name: "Crushing bulk",
+          type: "melee",
+          profiles: [{ name: "Crushing bulk", range: "Melee", a: "3", skill: "5+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "heavy-rail-rifle",
+          name: "Heavy rail rifle",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Heavy rail rifle",
+              range: "60\"",
+              a: "2",
+              skill: "4+",
+              s: "12",
+              ap: "-4",
+              d: "D6+1",
+              abilities: ["Devastating Wounds", "Heavy"]
+            }
+          ]
+        },
+        {
+          id: "high-yield-missile-pods",
+          name: "High-yield missile pods",
+          type: "ranged",
+          profiles: [
+            { name: "High-yield missile pods", range: "30\"", a: "6", skill: "4+", s: "7", ap: "-1", d: "2", abilities: ["Twin-linked"] }
+          ]
+        },
+        {
+          id: "seeker-missile",
+          name: "Seeker missile",
+          type: "ranged",
+          profiles: [{ name: "Seeker missile", range: "48\"", a: "1", skill: "4+", s: "14", ap: "-3", d: "D6+1", abilities: ["One Shot"] }]
+        },
+        {
+          id: "twin-plasma-rifle",
+          name: "Twin plasma rifle",
+          type: "ranged",
+          profiles: [
+            { name: "Twin plasma rifle", range: "18\"", a: "1", skill: "4+", s: "8", ap: "-3", d: "3", abilities: ["Twin-linked"] }
+          ]
+        },
+        {
+          id: "twin-smart-missile-system-broadside-battlesuits",
+          name: "Twin smart missile system",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin smart missile system",
+              range: "30\"",
+              a: "4",
+              skill: "4+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Indirect Fire", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "advanced-armour-tau-empire",
+          name: "Advanced Armour",
+          label: "Advanced Armour",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "This unit has Feel No Pain 4+ against mortal wounds.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "gun-drone-tau-empire",
+          name: "Gun Drone",
+          label: "Gun Drone",
+          kind: "unit",
+          wargear: "gun-drone",
+          phases: ["shooting"],
+          text: "This model gains 1 Twin Pulse Carbine weapon.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "marker-drone-tau-empire",
+          name: "Marker Drone",
+          label: "Marker Drone",
+          kind: "unit",
+          wargear: "marker-drone",
+          phases: ["shooting"],
+          text: "This unit gains the MARKERLIGHT keyword.\nThis unit is eligible to act as an Observer even if it Advanced this turn.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "missile-drone-tau-empire",
+          name: "Missile Drone",
+          label: "Missile Drone",
+          kind: "unit",
+          wargear: "missile-drone",
+          phases: ["shooting"],
+          text: "This model gains 1 Missile Pod weapon.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "shield-drone-tau-empire",
+          name: "Shield Drone",
+          label: "Shield Drone",
+          kind: "unit",
+          wargear: "shield-drone",
+          phases: [],
+          text: "Add 1 to this model's Wounds characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "weapon-support-system-tau-empire",
+          name: "Weapon Support System",
+          label: "Weapon Support System",
+          kind: "unit",
+          wargear: "weapon-support-system",
+          phases: [],
+          text: "You can use this ability: While making ranged attacks, this unit ignores any modifiers to its Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "for-the-greater-good-tau-empire",
+          name: "For the Greater Good",
+          label: "For the Greater Good",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Broadside Shas\u2019vre",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Broadside Shas\u2019ui",
+          min: 0,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "crushing-bulk": "Crushing bulk",
+        "heavy-rail-rifle": "Heavy rail rifle",
+        "high-yield-missile-pods": "High-yield missile pods",
+        "seeker-missile": "Seeker missile",
+        "twin-plasma-rifle": "Twin plasma rifle",
+        "twin-smart-missile-system-broadside-battlesuits": "Twin smart missile system",
+        "weapon-support-system": "Weapon support system",
+        "gun-drone": "Gun drone",
+        "marker-drone": "Marker drone",
+        "missile-drone": "Missile Drone",
+        "shield-drone": "Shield Drone"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Broadside Shas\u2019vre",
+            label: "Broadside Shas\u2019vre",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [],
+                  [["seeker-missile", 1], ["twin-plasma-rifle", 1]],
+                  [["seeker-missile", 1], ["twin-smart-missile-system-broadside-battlesuits", 1]],
+                  [["seeker-missile", 1], ["weapon-support-system", 1]],
+                  [["seeker-missile", 1]],
+                  [["twin-plasma-rifle", 1], ["weapon-support-system", 1]],
+                  [["twin-plasma-rifle", 1]],
+                  [["twin-smart-missile-system-broadside-battlesuits", 1], ["weapon-support-system", 1]],
+                  [["twin-smart-missile-system-broadside-battlesuits", 1]],
+                  [["weapon-support-system", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["crushing-bulk", 1]]] },
+              { picks: 1, repeats: false, choices: [[["heavy-rail-rifle", 1]], [["high-yield-missile-pods", 1]]] },
+              {
+                picks: 2,
+                repeats: true,
+                choices: [[], [["gun-drone", 1]], [["marker-drone", 1]], [["missile-drone", 1]], [["shield-drone", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["crushing-bulk", 1], ["heavy-rail-rifle", 1]],
+            bare: 0,
+            caps: [
+              ["crushing-bulk", 1],
+              ["heavy-rail-rifle", 1],
+              ["high-yield-missile-pods", 1],
+              ["seeker-missile", 1],
+              ["twin-plasma-rifle", 1],
+              ["twin-smart-missile-system-broadside-battlesuits", 1],
+              ["weapon-support-system", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Broadside Shas\u2019ui",
+            label: "Broadside Shas\u2019ui",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [],
+                  [["seeker-missile", 1], ["twin-plasma-rifle", 1]],
+                  [["seeker-missile", 1], ["twin-smart-missile-system-broadside-battlesuits", 1]],
+                  [["seeker-missile", 1], ["weapon-support-system", 1]],
+                  [["seeker-missile", 1]],
+                  [["twin-plasma-rifle", 1], ["weapon-support-system", 1]],
+                  [["twin-plasma-rifle", 1]],
+                  [["twin-smart-missile-system-broadside-battlesuits", 1], ["weapon-support-system", 1]],
+                  [["twin-smart-missile-system-broadside-battlesuits", 1]],
+                  [["weapon-support-system", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["crushing-bulk", 1]]] },
+              { picks: 1, repeats: false, choices: [[["heavy-rail-rifle", 1]], [["high-yield-missile-pods", 1]]] },
+              {
+                picks: 2,
+                repeats: true,
+                choices: [[], [["gun-drone", 1]], [["marker-drone", 1]], [["missile-drone", 1]], [["shield-drone", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["crushing-bulk", 1], ["heavy-rail-rifle", 1]],
+            bare: 0,
+            caps: [
+              ["seeker-missile", 1],
+              ["twin-plasma-rifle", 1],
+              ["twin-smart-missile-system-broadside-battlesuits", 1],
+              ["weapon-support-system", 1]
+            ],
+            individual: true
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        { models: 1, splits: [{ rows: [1, 0], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [0], [0, 0]] }], []], unit: [] } }] },
+        {
+          models: 2,
+          splits: [
+            {
+              rows: [1, 1],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[0], [0], [0], [0, 0]] }], [{ mode: "regular", picks: [[0], [0], [0], [0, 0]] }]],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [1, 2],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0], [0], [0, 0]] }],
+                  [{ mode: "regular", picks: [[0], [0], [0], [0, 0]] }, { mode: "regular", picks: [[0], [0], [0], [0, 0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "cadre-fireblade",
+      name: "Cadre Fireblade",
+      aliases: [],
+      bsdata: ["8f32-9697-ed41-6e3"],
+      itemRefs: { "9723-19aa-cd65-d7d0": "close-combat-weapon-cadre-fireblade", "a840-cffd-5513-7ef5": "fireblade-pulse-rifle" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Grenades", "Cadre Fireblade"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Infantry", "Character", "Grenades", "Cadre Fireblade", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 50, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "crack-shot-tau-empire",
+        "leader",
+        "volley-fire-tau-empire",
+        "gun-drone-tau-empire",
+        "marker-drone-tau-empire",
+        "shield-drone-tau-empire",
+        "for-the-greater-good-tau-empire"
+      ],
+      profiles: [{ name: "Cadre Fireblade", stats: { M: "6\"", T: "3", SV: "4+", W: "3", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "25mm",
+      weapons: [
+        {
+          id: "close-combat-weapon-cadre-fireblade",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "3", skill: "4+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "fireblade-pulse-rifle",
+          name: "Fireblade pulse rifle",
+          type: "ranged",
+          profiles: [
+            { name: "Fireblade pulse rifle", range: "30\"", a: "1", skill: "3+", s: "5", ap: "0", d: "2", abilities: ["Rapid Fire 1"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "crack-shot-tau-empire",
+          name: "Crack Shot",
+          label: "Crack Shot",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "During the Shooting phase, if the triggering wound roll was a critical, set the Armour Penetration characteristic of ranged weapons equipped by models in this unit to -3.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "volley-fire-tau-empire",
+          name: "Volley Fire",
+          label: "Volley Fire",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While this model is leading a unit, add 1 to the Attacks characteristic of ranged weapons equipped by models in this unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "gun-drone-tau-empire",
+          name: "Gun Drone",
+          label: "Gun Drone",
+          kind: "unit",
+          wargear: "gun-drone",
+          phases: ["shooting"],
+          text: "This model gains 1 Twin Pulse Carbine weapon.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "marker-drone-tau-empire",
+          name: "Marker Drone",
+          label: "Marker Drone",
+          kind: "unit",
+          wargear: "marker-drone",
+          phases: ["shooting"],
+          text: "This unit gains the MARKERLIGHT keyword.\nThis unit is eligible to act as an Observer even if it Advanced this turn.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "shield-drone-tau-empire",
+          name: "Shield Drone",
+          label: "Shield Drone",
+          kind: "unit",
+          wargear: "shield-drone",
+          phases: [],
+          text: "Add 1 to this model's Wounds characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "for-the-greater-good-tau-empire",
+          name: "For the Greater Good",
+          label: "For the Greater Good",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Cadre Fireblade",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "close-combat-weapon-cadre-fireblade": "Close combat weapon",
+        "fireblade-pulse-rifle": "Fireblade pulse rifle",
+        "gun-drone": "Gun drone",
+        "marker-drone": "Marker drone",
+        "shield-drone": "Shield Drone"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Cadre Fireblade",
+            label: "Cadre Fireblade",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon-cadre-fireblade", 1], ["fireblade-pulse-rifle", 1]]] },
+              { picks: 2, repeats: true, choices: [[], [["gun-drone", 1]], [["marker-drone", 1]], [["shield-drone", 1]]] }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon-cadre-fireblade", 1], ["fireblade-pulse-rifle", 1]],
+            bare: 0,
+            caps: [["close-combat-weapon-cadre-fireblade", 1], ["fireblade-pulse-rifle", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0, 0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["breacher-team", "strike-team"], groups: [] }
+    },
+    {
+      id: "commander-farsight",
+      name: "Commander Farsight",
+      aliases: [],
+      bsdata: ["a67c-e2aa-41d7-e91e"],
+      itemRefs: { "fa8a-ad9e-79a2-2241": "dawn-blade", "9ef3-4c11-53ae-2ebc": "high-intensity-plasma-rifle" },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Fly", "Character", "Epic Hero", "Battlesuit", "Commander Farsight"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Vehicle", "Walker", "Fly", "Character", "Epic Hero", "Battlesuit", "Commander Farsight", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 70, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "independent-power-tau-empire",
+        "leader",
+        "puretides-teachings-tau-empire",
+        "way-of-the-short-blade-tau-empire",
+        "deep-strike",
+        "for-the-greater-good-tau-empire"
+      ],
+      profiles: [{ name: "Commander Farsight", stats: { M: "10\"", T: "5", SV: "2+", W: "8", LD: "6+", OC: "2", INV: "4+" }, notes: "" }],
+      base: "60mm",
+      weapons: [
+        {
+          id: "dawn-blade",
+          name: "Dawn Blade",
+          type: "melee",
+          profiles: [
+            { name: "Sweep", range: "Melee", a: "8", skill: "2+", s: "6", ap: "-1", d: "1", abilities: [] },
+            { name: "Strike", range: "Melee", a: "4", skill: "2+", s: "10", ap: "-2", d: "3", abilities: [] }
+          ]
+        },
+        {
+          id: "high-intensity-plasma-rifle",
+          name: "High-intensity plasma rifle",
+          type: "ranged",
+          profiles: [{ name: "High-intensity plasma rifle", range: "24\"", a: "2", skill: "2+", s: "8", ap: "-3", d: "3", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "independent-power-tau-empire",
+          name: "Independent Power",
+          label: "Independent Power",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "Your army cannot include friendly ETHEREAL units.\nIf your army includes an ETHEREAL unit, your army cannot include friendly COMMANDER FARSIGHT units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "puretides-teachings-tau-empire",
+          name: "Puretide\u2019s Teachings",
+          label: "Puretide\u2019s Teachings",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "When this model's unit is targeted with a Stratagem, you can use this ability, once per battle round per army, while this unit has the My Will Be Done ability, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "way-of-the-short-blade-tau-empire",
+          name: "Way of the Short Blade",
+          label: "Way of the Short Blade",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While this model is leading a unit and the target is within 9\" of the attacking unit, add 1 to this unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "for-the-greater-good-tau-empire",
+          name: "For the Greater Good",
+          label: "For the Greater Good",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Commander Farsight",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "dawn-blade": "Dawn Blade", "high-intensity-plasma-rifle": "High-intensity plasma rifle" },
+      loadout: {
+        rows: [
+          {
+            name: "Commander Farsight",
+            label: "Commander Farsight",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["dawn-blade", 1], ["high-intensity-plasma-rifle", 1]]] }],
+            alternate: [],
+            template: [["dawn-blade", 1], ["high-intensity-plasma-rifle", 1]],
+            bare: 0,
+            caps: [["dawn-blade", 1], ["high-intensity-plasma-rifle", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["crisis-fireknife-battlesuits", "crisis-starscythe-battlesuits", "crisis-sunforge-battlesuits"], groups: [] }
+    },
+    {
+      id: "commander-in-coldstar-battlesuit",
+      name: "Commander in Coldstar Battlesuit",
+      aliases: [],
+      bsdata: ["3a73-7255-c639-e89e"],
+      itemRefs: {
+        "437e-0e4a-5c90-dbef": "airbursting-fragmentation-projector",
+        "2529-ef4c-ea18-5964": "battlesuit-fists-commander-in-coldstar-battlesuit",
+        "3a5c-c8e4-823f-c18c": "burst-cannon-commander-in-coldstar-battlesuit",
+        "9e40-f25b-c5dd-6712": "cyclic-ion-blaster-commander-in-coldstar-battlesuit",
+        "a384-146f-1171-f49f": "fusion-blaster-commander-in-coldstar-battlesuit",
+        "9341-a5b8-1f4a-6c9f": "high-output-burst-cannon",
+        "6132-7ca7-58c5-0f8e": "missile-pod-commander-in-coldstar-battlesuit",
+        "e87a-3ab1-2834-bb10": "plasma-rifle-commander-in-coldstar-battlesuit",
+        "6e8-cf2e-cedd-9028": "tau-flamer"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Fly", "Character", "Battlesuit", "Commander in Coldstar Battlesuit"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Vehicle", "Walker", "Fly", "Character", "Battlesuit", "Commander in Coldstar Battlesuit", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 95, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "coldstar-commander-tau-empire",
+        "leader",
+        "shield-generator-tau-empire",
+        "deep-strike",
+        "battlesuit-support-system-tau-empire",
+        "gun-drone-tau-empire",
+        "marker-drone-tau-empire",
+        "shield-drone-tau-empire",
+        "weapon-support-system-tau-empire",
+        "for-the-greater-good-tau-empire"
+      ],
+      profiles: [
+        { name: "Commander in Coldstar Battlesuit", stats: { M: "12\"", T: "5", SV: "3+", W: "6", LD: "7+", OC: "2", INV: "-" }, notes: "" }
+      ],
+      base: "60mm",
+      weapons: [
+        {
+          id: "airbursting-fragmentation-projector",
+          name: "Airbursting fragmentation projector",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Airbursting fragmentation projector",
+              range: "24\"",
+              a: "D6",
+              skill: "3+",
+              s: "3",
+              ap: "0",
+              d: "1",
+              abilities: ["Blast", "Indirect Fire"]
+            }
+          ]
+        },
+        {
+          id: "battlesuit-fists-commander-in-coldstar-battlesuit",
+          name: "Battlesuit fists",
+          type: "melee",
+          profiles: [{ name: "Battlesuit fists", range: "Melee", a: "3", skill: "4+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "burst-cannon-commander-in-coldstar-battlesuit",
+          name: "Burst cannon",
+          type: "ranged",
+          profiles: [{ name: "Burst cannon", range: "18\"", a: "4", skill: "3+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "cyclic-ion-blaster-commander-in-coldstar-battlesuit",
+          name: "Cyclic ion blaster",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "18\"", a: "3", skill: "3+", s: "7", ap: "-1", d: "1", abilities: [] },
+            { name: "Overcharge", range: "18\"", a: "3", skill: "3+", s: "8", ap: "-2", d: "2", abilities: ["Hazardous"] }
+          ]
+        },
+        {
+          id: "fusion-blaster-commander-in-coldstar-battlesuit",
+          name: "Fusion blaster",
+          type: "ranged",
+          profiles: [{ name: "Fusion blaster", range: "12\"", a: "1", skill: "3+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2"] }]
+        },
+        {
+          id: "high-output-burst-cannon",
+          name: "High-output burst cannon",
+          type: "ranged",
+          profiles: [{ name: "High-output burst cannon", range: "18\"", a: "8", skill: "3+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "missile-pod-commander-in-coldstar-battlesuit",
+          name: "Missile pod",
+          type: "ranged",
+          profiles: [{ name: "Missile pod", range: "30\"", a: "2", skill: "3+", s: "7", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "plasma-rifle-commander-in-coldstar-battlesuit",
+          name: "Plasma rifle",
+          type: "ranged",
+          profiles: [{ name: "Plasma rifle", range: "18\"", a: "1", skill: "3+", s: "8", ap: "-3", d: "3", abilities: [] }]
+        },
+        {
+          id: "tau-flamer",
+          name: "T\u2019au flamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "T\u2019au flamer",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "coldstar-commander-tau-empire",
+          name: "Coldstar Commander",
+          label: "Coldstar Commander",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "shooting"],
+          text: "While this model is leading a unit:\n  - Set this unit's Move characteristic to 12\".\n  - Ranged weapons equipped by models in this unit gain [ASSAULT].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "shield-generator-tau-empire",
+          name: "Shield Generator",
+          label: "Shield Generator",
+          kind: "unit",
+          wargear: "shield-generator",
+          phases: [],
+          text: "This model has a 4+ invulnerable save.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "battlesuit-support-system-tau-empire",
+          name: "Battlesuit Support System",
+          label: "Battlesuit Support System",
+          kind: "unit",
+          wargear: "battlesuit-support-system",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "gun-drone-tau-empire",
+          name: "Gun Drone",
+          label: "Gun Drone",
+          kind: "unit",
+          wargear: "gun-drone",
+          phases: ["shooting"],
+          text: "This model gains 1 Twin Pulse Carbine weapon.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "marker-drone-tau-empire",
+          name: "Marker Drone",
+          label: "Marker Drone",
+          kind: "unit",
+          wargear: "marker-drone",
+          phases: ["shooting"],
+          text: "This unit gains the MARKERLIGHT keyword.\nThis unit is eligible to act as an Observer even if it Advanced this turn.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "shield-drone-tau-empire",
+          name: "Shield Drone",
+          label: "Shield Drone",
+          kind: "unit",
+          wargear: "shield-drone",
+          phases: [],
+          text: "Add 1 to this model's Wounds characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "weapon-support-system-tau-empire",
+          name: "Weapon Support System",
+          label: "Weapon Support System",
+          kind: "unit",
+          wargear: "weapon-support-system",
+          phases: [],
+          text: "You can use this ability: While making ranged attacks, this unit ignores any modifiers to its Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "for-the-greater-good-tau-empire",
+          name: "For the Greater Good",
+          label: "For the Greater Good",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Commander in Coldstar Battlesuit",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "airbursting-fragmentation-projector": "Airbursting fragmentation projector",
+        "battlesuit-fists-commander-in-coldstar-battlesuit": "Battlesuit fists",
+        "burst-cannon-commander-in-coldstar-battlesuit": "Burst cannon",
+        "cyclic-ion-blaster-commander-in-coldstar-battlesuit": "Cyclic ion blaster",
+        "fusion-blaster-commander-in-coldstar-battlesuit": "Fusion blaster",
+        "high-output-burst-cannon": "High-output burst cannon",
+        "missile-pod-commander-in-coldstar-battlesuit": "Missile pod",
+        "plasma-rifle-commander-in-coldstar-battlesuit": "Plasma rifle",
+        "tau-flamer": "T\u2019au flamer",
+        "battlesuit-support-system": "Battlesuit support system",
+        "shield-generator": "Shield generator",
+        "weapon-support-system": "Weapon support system",
+        "gun-drone": "Gun drone",
+        "marker-drone": "Marker drone",
+        "shield-drone": "Shield Drone"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Commander in Coldstar Battlesuit",
+            label: "Commander in Coldstar Battlesuit",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["airbursting-fragmentation-projector", 1]],
+                  [["battlesuit-support-system", 1]],
+                  [["burst-cannon-commander-in-coldstar-battlesuit", 1]],
+                  [["cyclic-ion-blaster-commander-in-coldstar-battlesuit", 1]],
+                  [["fusion-blaster-commander-in-coldstar-battlesuit", 1]],
+                  [["high-output-burst-cannon", 1]],
+                  [["missile-pod-commander-in-coldstar-battlesuit", 1]],
+                  [["plasma-rifle-commander-in-coldstar-battlesuit", 1]],
+                  [["shield-generator", 1]],
+                  [["tau-flamer", 1]],
+                  [["weapon-support-system", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["battlesuit-fists-commander-in-coldstar-battlesuit", 1]]] },
+              { picks: 2, repeats: true, choices: [[], [["gun-drone", 1]], [["marker-drone", 1]], [["shield-drone", 1]]] },
+              {
+                picks: 3,
+                repeats: true,
+                choices: [
+                  [],
+                  [["airbursting-fragmentation-projector", 1]],
+                  [["battlesuit-support-system", 1]],
+                  [["burst-cannon-commander-in-coldstar-battlesuit", 1]],
+                  [["cyclic-ion-blaster-commander-in-coldstar-battlesuit", 1]],
+                  [["fusion-blaster-commander-in-coldstar-battlesuit", 1]],
+                  [["missile-pod-commander-in-coldstar-battlesuit", 1]],
+                  [["plasma-rifle-commander-in-coldstar-battlesuit", 1]],
+                  [["shield-generator", 1]],
+                  [["tau-flamer", 1]],
+                  [["weapon-support-system", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["battlesuit-fists-commander-in-coldstar-battlesuit", 1], ["high-output-burst-cannon", 1]],
+            bare: 0,
+            caps: [
+              ["airbursting-fragmentation-projector", 2],
+              ["battlesuit-fists-commander-in-coldstar-battlesuit", 1],
+              ["battlesuit-support-system", 2],
+              ["high-output-burst-cannon", 1],
+              ["shield-generator", 2],
+              ["weapon-support-system", 2]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: "Commander in Coldstar Battlesuit", points: [[0, 1, null]], choices: [[["airbursting-fragmentation-projector", 1]]] },
+          { row: "Commander in Coldstar Battlesuit", points: [[0, 1, null]], choices: [[["battlesuit-support-system", 1]]] },
+          {
+            row: "Commander in Coldstar Battlesuit",
+            points: [[0, 1, null]],
+            choices: [[["cyclic-ion-blaster-commander-in-coldstar-battlesuit", 1]]]
+          },
+          { row: "Commander in Coldstar Battlesuit", points: [[0, 1, null]], choices: [[["high-output-burst-cannon", 1]]] },
+          { row: "Commander in Coldstar Battlesuit", points: [[0, 1, null]], choices: [[["shield-generator", 1]]] },
+          { row: "Commander in Coldstar Battlesuit", points: [[0, 1, null]], choices: [[["weapon-support-system", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        { models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[5], [0], [0, 0], [0, 0, 0]] }]], unit: [] } }] }
+      ],
+      attachChanges: [],
+      attach: { ids: ["crisis-fireknife-battlesuits", "crisis-starscythe-battlesuits", "crisis-sunforge-battlesuits"], groups: [] }
+    },
+    {
+      id: "commander-in-enforcer-battlesuit",
+      name: "Commander in Enforcer Battlesuit",
+      aliases: [],
+      bsdata: ["99fa-35-ba6e-5354"],
+      itemRefs: {
+        "437e-0e4a-5c90-dbef": "airbursting-fragmentation-projector",
+        "2529-ef4c-ea18-5964": "battlesuit-fists-commander-in-enforcer-battlesuit",
+        "3a5c-c8e4-823f-c18c": "burst-cannon-commander-in-enforcer-battlesuit",
+        "9e40-f25b-c5dd-6712": "cyclic-ion-blaster-commander-in-enforcer-battlesuit",
+        "a384-146f-1171-f49f": "fusion-blaster-commander-in-enforcer-battlesuit",
+        "6132-7ca7-58c5-0f8e": "missile-pod-commander-in-enforcer-battlesuit",
+        "e77d-2117-f780-9f73": "missile-pod-commander-in-enforcer-battlesuit",
+        "e87a-3ab1-2834-bb10": "plasma-rifle-commander-in-enforcer-battlesuit",
+        "6e8-cf2e-cedd-9028": "tau-flamer"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Fly", "Character", "Battlesuit", "Commander in Enforcer Battlesuit"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Vehicle", "Walker", "Fly", "Character", "Battlesuit", "Commander in Enforcer Battlesuit", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 80, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "enforcer-commander-tau-empire",
+        "leader",
+        "deep-strike",
+        "battlesuit-support-system-tau-empire",
+        "gun-drone-tau-empire",
+        "marker-drone-tau-empire",
+        "shield-drone-tau-empire",
+        "shield-generator-tau-empire",
+        "weapon-support-system-tau-empire",
+        "for-the-greater-good-tau-empire"
+      ],
+      profiles: [
+        { name: "Commander in Enforcer Battlesuit", stats: { M: "8\"", T: "5", SV: "2+", W: "6", LD: "7+", OC: "2", INV: "-" }, notes: "" }
+      ],
+      base: "60mm",
+      weapons: [
+        {
+          id: "airbursting-fragmentation-projector",
+          name: "Airbursting fragmentation projector",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Airbursting fragmentation projector",
+              range: "24\"",
+              a: "D6",
+              skill: "3+",
+              s: "3",
+              ap: "0",
+              d: "1",
+              abilities: ["Blast", "Indirect Fire"]
+            }
+          ]
+        },
+        {
+          id: "battlesuit-fists-commander-in-enforcer-battlesuit",
+          name: "Battlesuit fists",
+          type: "melee",
+          profiles: [{ name: "Battlesuit fists", range: "Melee", a: "3", skill: "4+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "burst-cannon-commander-in-enforcer-battlesuit",
+          name: "Burst cannon",
+          type: "ranged",
+          profiles: [{ name: "Burst cannon", range: "18\"", a: "4", skill: "3+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "cyclic-ion-blaster-commander-in-enforcer-battlesuit",
+          name: "Cyclic ion blaster",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "18\"", a: "3", skill: "3+", s: "7", ap: "-1", d: "1", abilities: [] },
+            { name: "Overcharge", range: "18\"", a: "3", skill: "3+", s: "8", ap: "-2", d: "2", abilities: ["Hazardous"] }
+          ]
+        },
+        {
+          id: "fusion-blaster-commander-in-enforcer-battlesuit",
+          name: "Fusion blaster",
+          type: "ranged",
+          profiles: [{ name: "Fusion blaster", range: "12\"", a: "1", skill: "3+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2"] }]
+        },
+        {
+          id: "missile-pod-commander-in-enforcer-battlesuit",
+          name: "Missile pod",
+          type: "ranged",
+          profiles: [{ name: "Missile pod", range: "30\"", a: "2", skill: "3+", s: "7", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "plasma-rifle-commander-in-enforcer-battlesuit",
+          name: "Plasma rifle",
+          type: "ranged",
+          profiles: [{ name: "Plasma rifle", range: "18\"", a: "1", skill: "3+", s: "8", ap: "-3", d: "3", abilities: [] }]
+        },
+        {
+          id: "tau-flamer",
+          name: "T\u2019au flamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "T\u2019au flamer",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "enforcer-commander-tau-empire",
+          name: "Enforcer Commander",
+          label: "Enforcer Commander",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While this model is leading a unit, against ranged attacks, worsen the Armour Penetration characteristic of the attacking unit's attacks by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "battlesuit-support-system-tau-empire",
+          name: "Battlesuit Support System",
+          label: "Battlesuit Support System",
+          kind: "unit",
+          wargear: "battlesuit-support-system",
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "gun-drone-tau-empire",
+          name: "Gun Drone",
+          label: "Gun Drone",
+          kind: "unit",
+          wargear: "gun-drone",
+          phases: ["shooting"],
+          text: "This model gains 1 Twin Pulse Carbine weapon.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "marker-drone-tau-empire",
+          name: "Marker Drone",
+          label: "Marker Drone",
+          kind: "unit",
+          wargear: "marker-drone",
+          phases: ["shooting"],
+          text: "This unit gains the MARKERLIGHT keyword.\nThis unit is eligible to act as an Observer even if it Advanced this turn.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "shield-drone-tau-empire",
+          name: "Shield Drone",
+          label: "Shield Drone",
+          kind: "unit",
+          wargear: "shield-drone",
+          phases: [],
+          text: "Add 1 to this model's Wounds characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "shield-generator-tau-empire",
+          name: "Shield Generator",
+          label: "Shield Generator",
+          kind: "unit",
+          wargear: "shield-generator",
+          phases: [],
+          text: "This model has a 4+ invulnerable save.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "weapon-support-system-tau-empire",
+          name: "Weapon Support System",
+          label: "Weapon Support System",
+          kind: "unit",
+          wargear: "weapon-support-system",
+          phases: [],
+          text: "You can use this ability: While making ranged attacks, this unit ignores any modifiers to its Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "for-the-greater-good-tau-empire",
+          name: "For the Greater Good",
+          label: "For the Greater Good",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Commander in Enforcer Battlesuit",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "airbursting-fragmentation-projector": "Airbursting fragmentation projector",
+        "battlesuit-fists-commander-in-enforcer-battlesuit": "Battlesuit fists",
+        "burst-cannon-commander-in-enforcer-battlesuit": "Burst cannon",
+        "cyclic-ion-blaster-commander-in-enforcer-battlesuit": "Cyclic ion blaster",
+        "fusion-blaster-commander-in-enforcer-battlesuit": "Fusion blaster",
+        "missile-pod-commander-in-enforcer-battlesuit": "Missile pod",
+        "plasma-rifle-commander-in-enforcer-battlesuit": "Plasma rifle",
+        "tau-flamer": "T\u2019au flamer",
+        "battlesuit-support-system": "Battlesuit support system",
+        "shield-generator": "Shield generator",
+        "weapon-support-system": "Weapon support system",
+        "gun-drone": "Gun drone",
+        "marker-drone": "Marker drone",
+        "shield-drone": "Shield Drone"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Commander in Enforcer Battlesuit",
+            label: "Commander in Enforcer Battlesuit",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["airbursting-fragmentation-projector", 1]],
+                  [["battlesuit-support-system", 1]],
+                  [["burst-cannon-commander-in-enforcer-battlesuit", 1]],
+                  [["cyclic-ion-blaster-commander-in-enforcer-battlesuit", 1]],
+                  [["fusion-blaster-commander-in-enforcer-battlesuit", 1]],
+                  [["missile-pod-commander-in-enforcer-battlesuit", 1]],
+                  [["plasma-rifle-commander-in-enforcer-battlesuit", 1]],
+                  [["shield-generator", 1]],
+                  [["tau-flamer", 1]],
+                  [["weapon-support-system", 1]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["battlesuit-fists-commander-in-enforcer-battlesuit", 1]]] },
+              { picks: 2, repeats: true, choices: [[], [["gun-drone", 1]], [["marker-drone", 1]], [["shield-drone", 1]]] },
+              {
+                picks: 3,
+                repeats: true,
+                choices: [
+                  [],
+                  [["airbursting-fragmentation-projector", 1]],
+                  [["battlesuit-support-system", 1]],
+                  [["burst-cannon-commander-in-enforcer-battlesuit", 1]],
+                  [["cyclic-ion-blaster-commander-in-enforcer-battlesuit", 1]],
+                  [["fusion-blaster-commander-in-enforcer-battlesuit", 1]],
+                  [["missile-pod-commander-in-enforcer-battlesuit", 1]],
+                  [["plasma-rifle-commander-in-enforcer-battlesuit", 1]],
+                  [["shield-generator", 1]],
+                  [["tau-flamer", 1]],
+                  [["weapon-support-system", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["battlesuit-fists-commander-in-enforcer-battlesuit", 1], ["burst-cannon-commander-in-enforcer-battlesuit", 1]],
+            bare: 0,
+            caps: [
+              ["airbursting-fragmentation-projector", 1],
+              ["battlesuit-fists-commander-in-enforcer-battlesuit", 1],
+              ["battlesuit-support-system", 2],
+              ["shield-generator", 2],
+              ["weapon-support-system", 2]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: "Commander in Enforcer Battlesuit", points: [[0, 1, null]], choices: [[["airbursting-fragmentation-projector", 1]]] },
+          { row: "Commander in Enforcer Battlesuit", points: [[0, 1, null]], choices: [[["battlesuit-support-system", 1]]] },
+          {
+            row: "Commander in Enforcer Battlesuit",
+            points: [[0, 1, null]],
+            choices: [[["cyclic-ion-blaster-commander-in-enforcer-battlesuit", 1]]]
+          },
+          { row: "Commander in Enforcer Battlesuit", points: [[0, 1, null]], choices: [[["shield-generator", 1]]] },
+          { row: "Commander in Enforcer Battlesuit", points: [[0, 1, null]], choices: [[["weapon-support-system", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        { models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[2], [0], [0, 0], [0, 0, 0]] }]], unit: [] } }] }
+      ],
+      attachChanges: [],
+      attach: { ids: ["crisis-fireknife-battlesuits", "crisis-starscythe-battlesuits", "crisis-sunforge-battlesuits"], groups: [] }
+    },
+    {
+      id: "commander-shadowsun",
+      name: "Commander Shadowsun",
+      aliases: [],
+      bsdata: ["4d0d-af9d-53c2-bc31"],
+      itemRefs: {
+        "89db-d5e9-481d-d6c6": "battlesuit-fists-commander-shadowsun",
+        "cc93-2b4c-bc20-79d2": "flechette-launcher",
+        "891-9245-4641-6e5a": "high-energy-fusion-blaster",
+        "ee6f-f3d5-5c7c-ca39": "light-missile-pod",
+        "ba81-87dc-de58-d901": "pulse-pistol-commander-shadowsun"
+      },
+      role: "epic-hero",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Fly", "Character", "Epic Hero", "Battlesuit", "Commander Shadowsun"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Infantry", "Fly", "Character", "Epic Hero", "Battlesuit", "Commander Shadowsun", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 100, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "advanced-guardian-drone-tau-empire",
+        "agile-combatant-tau-empire",
+        "command-link-drone-tau-empire",
+        "hero-of-the-empire-tau-empire",
+        "lone-operative",
+        "supreme-commander-tau-empire",
+        "stealth",
+        "infiltrators",
+        "for-the-greater-good-tau-empire"
+      ],
+      profiles: [{ name: "Commander Shadowsun", stats: { M: "10\"", T: "4", SV: "3+", W: "6", LD: "6+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "50mm",
+      weapons: [
+        {
+          id: "battlesuit-fists-commander-shadowsun",
+          name: "Battlesuit fists",
+          type: "melee",
+          profiles: [{ name: "Battlesuit fists", range: "Melee", a: "3", skill: "4+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "flechette-launcher",
+          name: "Flechette launcher",
+          type: "ranged",
+          profiles: [{ name: "Flechette launcher", range: "18\"", a: "5", skill: "2+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "high-energy-fusion-blaster",
+          name: "High-energy fusion blaster",
+          type: "ranged",
+          profiles: [
+            { name: "High-energy fusion blaster", range: "18\"", a: "1", skill: "2+", s: "10", ap: "-4", d: "D6", abilities: ["Melta 2"] }
+          ]
+        },
+        {
+          id: "light-missile-pod",
+          name: "Light missile pod",
+          type: "ranged",
+          profiles: [{ name: "Light missile pod", range: "24\"", a: "2", skill: "2+", s: "7", ap: "0", d: "2", abilities: [] }]
+        },
+        {
+          id: "pulse-pistol-commander-shadowsun",
+          name: "Pulse pistol",
+          type: "ranged",
+          profiles: [{ name: "Pulse pistol", range: "12\"", a: "1", skill: "3+", s: "5", ap: "0", d: "1", abilities: ["Pistol"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "advanced-guardian-drone-tau-empire",
+          name: "Advanced Guardian Drone",
+          label: "Advanced Guardian Drone",
+          kind: "unit",
+          wargear: "advanced-guardian-drone",
+          phases: ["shooting"],
+          text: "Against ranged attacks, subtract 1 from the attacking unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "agile-combatant-tau-empire",
+          name: "Agile Combatant",
+          label: "Agile Combatant",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "This model is eligible to shoot in a turn in which it Fell Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "command-link-drone-tau-empire",
+          name: "Command-link Drone (Aura)",
+          label: "Command-link Drone (Aura)",
+          kind: "unit",
+          wargear: "command-link-drone-aura",
+          phases: ["command"],
+          text: "When a friendly T'AU EMPIRE unit within 6\" of this model is targeted with a Stratagem, roll one D6: on a 5+, you gain 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "hero-of-the-empire-tau-empire",
+          name: "Hero of the Empire (Aura)",
+          label: "Hero of the Empire (Aura)",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While making ranged attacks, while a friendly T'AU EMPIRE unit is within 6\" of this model, you can re-roll Hit rolls of 1 for attacks made by that unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "lone-operative",
+          name: "Lone Operative",
+          label: "Lone Operative",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "supreme-commander-tau-empire",
+          name: "Supreme Commander",
+          label: "Supreme Commander",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is friendly, this unit must be your Warlord.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "infiltrators",
+          name: "Infiltrators",
+          label: "Infiltrators",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "for-the-greater-good-tau-empire",
+          name: "For the Greater Good",
+          label: "For the Greater Good",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Commander Shadowsun",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: true,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "battlesuit-fists-commander-shadowsun": "Battlesuit fists",
+        "flechette-launcher": "Flechette launcher",
+        "high-energy-fusion-blaster": "High-energy fusion blaster",
+        "light-missile-pod": "Light missile pod",
+        "pulse-pistol-commander-shadowsun": "Pulse pistol",
+        "advanced-guardian-drone": "Advanced Guardian Drone",
+        "command-link-drone-aura": "Command-link Drone (Aura)"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Commander Shadowsun",
+            label: "Commander Shadowsun",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [
+                    ["advanced-guardian-drone", 1],
+                    ["battlesuit-fists-commander-shadowsun", 1],
+                    ["command-link-drone-aura", 1],
+                    ["flechette-launcher", 1],
+                    ["high-energy-fusion-blaster", 2],
+                    ["light-missile-pod", 1],
+                    ["pulse-pistol-commander-shadowsun", 1]
+                  ]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [
+              ["advanced-guardian-drone", 1],
+              ["battlesuit-fists-commander-shadowsun", 1],
+              ["command-link-drone-aura", 1],
+              ["flechette-launcher", 1],
+              ["high-energy-fusion-blaster", 2],
+              ["light-missile-pod", 1],
+              ["pulse-pistol-commander-shadowsun", 1]
+            ],
+            bare: 0,
+            caps: [
+              ["advanced-guardian-drone", 1],
+              ["battlesuit-fists-commander-shadowsun", 1],
+              ["command-link-drone-aura", 1],
+              ["flechette-launcher", 1],
+              ["light-missile-pod", 1],
+              ["pulse-pistol-commander-shadowsun", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "crisis-fireknife-battlesuits",
+      name: "Crisis Fireknife Battlesuits",
+      aliases: [],
+      bsdata: ["9373-d0b3-94c9-e47"],
+      itemRefs: {
+        "d357-859f-3b61-42f1": "battlesuit-fists",
+        "3535-5405-3607-1574": "missile-pod",
+        "8290-c852-cce9-d50e": "missile-pod",
+        "e77d-2117-f780-9f73": "missile-pod",
+        "a9c5-8f1f-cbad-f1d3": "plasma-rifle"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Fly", "Battlesuit", "Crisis", "Fireknife", "Crisis Fireknife Battlesuits"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Vehicle", "Walker", "Fly", "Battlesuit", "Crisis", "Fireknife", "Crisis Fireknife Battlesuits", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 100, 1, 2], [3, null, 110, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [["missile-pod", 5]],
+      abilityIds: [
+        "deep-strike",
+        "fireknife-tau-empire",
+        "gun-drone-tau-empire",
+        "marker-drone-tau-empire",
+        "shield-drone-tau-empire",
+        "weapon-support-systems-tau-empire",
+        "for-the-greater-good-tau-empire"
+      ],
+      profiles: [
+        { name: "Crisis Fireknife Shas\u2019ui", stats: { M: "10\"", T: "5", SV: "3+", W: "4", LD: "7+", OC: "2", INV: "-" }, notes: "" }
+      ],
+      base: "50mm",
+      weapons: [
+        {
+          id: "battlesuit-fists",
+          name: "Battlesuit fists",
+          type: "melee",
+          profiles: [{ name: "Battlesuit fists", range: "Melee", a: "3", skill: "5+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "missile-pod",
+          name: "Missile pod",
+          type: "ranged",
+          profiles: [{ name: "Missile pod", range: "30\"", a: "2", skill: "4+", s: "7", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "plasma-rifle",
+          name: "Plasma rifle",
+          type: "ranged",
+          profiles: [{ name: "Plasma rifle", range: "18\"", a: "1", skill: "4+", s: "8", ap: "-3", d: "3", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "fireknife-tau-empire",
+          name: "Fireknife",
+          label: "Fireknife",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While making ranged attacks:\n  - While the target unit is below its Starting Strength, you can re-roll Hit rolls of 1.\n  - Unless the target unit is below its Starting Strength, you can re-roll Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "gun-drone-tau-empire",
+          name: "Gun Drone",
+          label: "Gun Drone",
+          kind: "unit",
+          wargear: "gun-drone",
+          phases: ["shooting"],
+          text: "This model gains 1 Twin Pulse Carbine weapon.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "marker-drone-tau-empire",
+          name: "Marker Drone",
+          label: "Marker Drone",
+          kind: "unit",
+          wargear: "marker-drone",
+          phases: ["shooting"],
+          text: "This unit gains the MARKERLIGHT keyword.\nThis unit is eligible to act as an Observer even if it Advanced this turn.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "shield-drone-tau-empire",
+          name: "Shield Drone",
+          label: "Shield Drone",
+          kind: "unit",
+          wargear: "shield-drone",
+          phases: [],
+          text: "Add 1 to this model's Wounds characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "weapon-support-systems-tau-empire",
+          name: "Weapon Support Systems",
+          label: "Weapon Support Systems",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "You can use this ability: While making ranged attacks, this unit ignores any modifiers to its Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "for-the-greater-good-tau-empire",
+          name: "For the Greater Good",
+          label: "For the Greater Good",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Crisis Fireknife Shas\u2019vre",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Crisis Fireknife Shas\u2019ui",
+          min: 2,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "battlesuit-fists": "Battlesuit fists",
+        "missile-pod": "Missile pod",
+        "plasma-rifle": "Plasma rifle",
+        "gun-drone": "Gun drone",
+        "marker-drone": "Marker drone",
+        "shield-drone": "Shield Drone"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Crisis Fireknife Shas\u2019vre",
+            label: "Crisis Fireknife Shas\u2019vre",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["battlesuit-fists", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["missile-pod", 1], ["plasma-rifle", 1]], [["missile-pod", 2]], [["plasma-rifle", 2]]]
+              },
+              { picks: 2, repeats: false, choices: [[], [["gun-drone", 1]], [["marker-drone", 1]], [["shield-drone", 1]]] }
+            ],
+            alternate: [],
+            template: [["battlesuit-fists", 1], ["missile-pod", 1], ["plasma-rifle", 1]],
+            bare: 0,
+            caps: [
+              ["battlesuit-fists", 1],
+              ["gun-drone", 1],
+              ["marker-drone", 1],
+              ["missile-pod", 2],
+              ["plasma-rifle", 2],
+              ["shield-drone", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Crisis Fireknife Shas\u2019ui",
+            label: "Crisis Fireknife Shas\u2019ui",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["battlesuit-fists", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["missile-pod", 1], ["plasma-rifle", 1]], [["missile-pod", 2]], [["plasma-rifle", 2]]]
+              },
+              { picks: 2, repeats: false, choices: [[], [["gun-drone", 1]], [["marker-drone", 1]], [["shield-drone", 1]]] }
+            ],
+            alternate: [],
+            template: [["battlesuit-fists", 1], ["missile-pod", 1], ["plasma-rifle", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: null, points: [[3, 3, null]], choices: [[["gun-drone", 1]]] },
+          { row: null, points: [[3, 3, null]], choices: [[["marker-drone", 1]]] },
+          { row: null, points: [[3, 3, null]], choices: [[["shield-drone", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [1, 2],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0], [0, 0]] }],
+                  [{ mode: "regular", picks: [[0], [0], [0, 0]] }, { mode: "regular", picks: [[0], [0], [0, 0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "crisis-starscythe-battlesuits",
+      name: "Crisis Starscythe Battlesuits",
+      aliases: [],
+      bsdata: ["fb32-c683-b38f-d339"],
+      itemRefs: { "d357-859f-3b61-42f1": "battlesuit-fists", "1790-25b7-8264-f6ba": "burst-cannon", "6e8-cf2e-cedd-9028": "tau-flamer" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Fly", "Battlesuit", "Crisis", "Starscythe", "Crisis Starscythe Battlesuits"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Vehicle", "Walker", "Fly", "Battlesuit", "Crisis", "Starscythe", "Crisis Starscythe Battlesuits", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 100, 1, 2], [3, null, 110, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [["tau-flamer", 5]],
+      abilityIds: [
+        "battlesuit-support-systems-tau-empire",
+        "starscythe-tau-empire",
+        "deep-strike",
+        "gun-drone-tau-empire",
+        "marker-drone-tau-empire",
+        "shield-drone-tau-empire",
+        "for-the-greater-good-tau-empire"
+      ],
+      profiles: [
+        { name: "Crisis Starscythe Shas\u2019ui", stats: { M: "10\"", T: "5", SV: "3+", W: "4", LD: "7+", OC: "2", INV: "-" }, notes: "" }
+      ],
+      base: "50mm",
+      weapons: [
+        {
+          id: "battlesuit-fists",
+          name: "Battlesuit fists",
+          type: "melee",
+          profiles: [{ name: "Battlesuit fists", range: "Melee", a: "3", skill: "5+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "burst-cannon",
+          name: "Burst cannon",
+          type: "ranged",
+          profiles: [{ name: "Burst cannon", range: "18\"", a: "4", skill: "4+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "tau-flamer",
+          name: "T\u2019au flamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "T\u2019au flamer",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "battlesuit-support-systems-tau-empire",
+          name: "Battlesuit Support Systems",
+          label: "Battlesuit Support Systems",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "This unit is eligible to shoot in a turn in which it Fell Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "starscythe-tau-empire",
+          name: "Starscythe",
+          label: "Starscythe",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While making ranged attacks, while the target does not have the MONSTER or VEHICLE keyword, improve this unit's Armour Penetration characteristic by 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "gun-drone-tau-empire",
+          name: "Gun Drone",
+          label: "Gun Drone",
+          kind: "unit",
+          wargear: "gun-drone",
+          phases: ["shooting"],
+          text: "This model gains 1 Twin Pulse Carbine weapon.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "marker-drone-tau-empire",
+          name: "Marker Drone",
+          label: "Marker Drone",
+          kind: "unit",
+          wargear: "marker-drone",
+          phases: ["shooting"],
+          text: "This unit gains the MARKERLIGHT keyword.\nThis unit is eligible to act as an Observer even if it Advanced this turn.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "shield-drone-tau-empire",
+          name: "Shield Drone",
+          label: "Shield Drone",
+          kind: "unit",
+          wargear: "shield-drone",
+          phases: [],
+          text: "Add 1 to this model's Wounds characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "for-the-greater-good-tau-empire",
+          name: "For the Greater Good",
+          label: "For the Greater Good",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Crisis Starscythe Shas\u2019vre",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Crisis Starscythe Shas\u2019ui",
+          min: 2,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "battlesuit-fists": "Battlesuit fists",
+        "burst-cannon": "Burst cannon",
+        "tau-flamer": "T\u2019au flamer",
+        "gun-drone": "Gun drone",
+        "marker-drone": "Marker drone",
+        "shield-drone": "Shield Drone"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Crisis Starscythe Shas\u2019vre",
+            label: "Crisis Starscythe Shas\u2019vre",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["battlesuit-fists", 1]]] },
+              { picks: 1, repeats: false, choices: [[["burst-cannon", 1], ["tau-flamer", 1]], [["burst-cannon", 2]], [["tau-flamer", 2]]] },
+              { picks: 2, repeats: false, choices: [[], [["gun-drone", 1]], [["marker-drone", 1]], [["shield-drone", 1]]] }
+            ],
+            alternate: [],
+            template: [],
+            bare: 0,
+            caps: [
+              ["battlesuit-fists", 1],
+              ["burst-cannon", 2],
+              ["gun-drone", 1],
+              ["marker-drone", 1],
+              ["shield-drone", 1],
+              ["tau-flamer", 2]
+            ],
+            individual: false
+          },
+          {
+            name: "Crisis Starscythe Shas\u2019ui",
+            label: "Crisis Starscythe Shas\u2019ui",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["battlesuit-fists", 1]]] },
+              { picks: 1, repeats: false, choices: [[["burst-cannon", 1], ["tau-flamer", 1]], [["burst-cannon", 2]], [["tau-flamer", 2]]] },
+              { picks: 2, repeats: false, choices: [[], [["gun-drone", 1]], [["marker-drone", 1]], [["shield-drone", 1]]] }
+            ],
+            alternate: [],
+            template: [],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: null, points: [[3, 3, null]], choices: [[["gun-drone", 1]]] },
+          { row: null, points: [[3, 3, null]], choices: [[["marker-drone", 1]]] },
+          { row: null, points: [[3, 3, null]], choices: [[["shield-drone", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [1, 2],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0], [0, 0]] }],
+                  [{ mode: "regular", picks: [[0], [0], [0, 0]] }, { mode: "regular", picks: [[0], [0], [0, 0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "crisis-sunforge-battlesuits",
+      name: "Crisis Sunforge Battlesuits",
+      aliases: [],
+      bsdata: ["e88f-bc7a-c3f5-8e47"],
+      itemRefs: { "d357-859f-3b61-42f1": "battlesuit-fists", "f836-d31-4688-d623": "fusion-blaster" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Fly", "Battlesuit", "Crisis", "Sunforge", "Crisis Sunforge Battlesuits"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Vehicle", "Walker", "Fly", "Battlesuit", "Crisis", "Sunforge", "Crisis Sunforge Battlesuits", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 125, 1, 2], [3, null, 135, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "sunforge-tau-empire",
+        "deep-strike",
+        "gun-drone-tau-empire",
+        "marker-drone-tau-empire",
+        "shield-drone-tau-empire",
+        "for-the-greater-good-tau-empire"
+      ],
+      profiles: [
+        { name: "Crisis Sunforge Shas\u2019ui", stats: { M: "10\"", T: "5", SV: "3+", W: "4", LD: "7+", OC: "2", INV: "4+" }, notes: "" }
+      ],
+      base: "50mm",
+      weapons: [
+        {
+          id: "battlesuit-fists",
+          name: "Battlesuit fists",
+          type: "melee",
+          profiles: [{ name: "Battlesuit fists", range: "Melee", a: "3", skill: "5+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "fusion-blaster",
+          name: "Fusion blaster",
+          type: "ranged",
+          profiles: [{ name: "Fusion blaster", range: "12\"", a: "1", skill: "4+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "sunforge-tau-empire",
+          name: "Sunforge",
+          label: "Sunforge",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While making ranged attacks against MONSTER or VEHICLE targets, you can use this ability:\n  - You can re-roll Wound rolls.\n  - You can re-roll Damage rolls.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "gun-drone-tau-empire",
+          name: "Gun Drone",
+          label: "Gun Drone",
+          kind: "unit",
+          wargear: "gun-drone",
+          phases: ["shooting"],
+          text: "This model gains 1 Twin Pulse Carbine weapon.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "marker-drone-tau-empire",
+          name: "Marker Drone",
+          label: "Marker Drone",
+          kind: "unit",
+          wargear: "marker-drone",
+          phases: ["shooting"],
+          text: "This unit gains the MARKERLIGHT keyword.\nThis unit is eligible to act as an Observer even if it Advanced this turn.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "shield-drone-tau-empire",
+          name: "Shield Drone",
+          label: "Shield Drone",
+          kind: "unit",
+          wargear: "shield-drone",
+          phases: [],
+          text: "Add 1 to this model's Wounds characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "for-the-greater-good-tau-empire",
+          name: "For the Greater Good",
+          label: "For the Greater Good",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Crisis Sunforge Shas\u2019vre",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Crisis Sunforge Shas\u2019ui",
+          min: 2,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "battlesuit-fists": "Battlesuit fists",
+        "fusion-blaster": "Fusion blaster",
+        "gun-drone": "Gun drone",
+        "marker-drone": "Marker drone",
+        "shield-drone": "Shield Drone"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Crisis Sunforge Shas\u2019vre",
+            label: "Crisis Sunforge Shas\u2019vre",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["battlesuit-fists", 1], ["fusion-blaster", 2]]] },
+              { picks: 2, repeats: false, choices: [[], [["gun-drone", 1]], [["marker-drone", 1]], [["shield-drone", 1]]] }
+            ],
+            alternate: [],
+            template: [["battlesuit-fists", 1], ["fusion-blaster", 2]],
+            bare: 0,
+            caps: [["battlesuit-fists", 1]],
+            individual: false
+          },
+          {
+            name: "Crisis Sunforge Shas\u2019ui",
+            label: "Crisis Sunforge Shas\u2019ui",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["battlesuit-fists", 1], ["fusion-blaster", 2]]] },
+              { picks: 2, repeats: false, choices: [[], [["gun-drone", 1]], [["marker-drone", 1]], [["shield-drone", 1]]] }
+            ],
+            alternate: [],
+            template: [["battlesuit-fists", 1], ["fusion-blaster", 2]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: null, points: [[3, 3, null]], choices: [[["gun-drone", 1]]] },
+          { row: null, points: [[3, 3, null]], choices: [[["marker-drone", 1]]] },
+          { row: null, points: [[3, 3, null]], choices: [[["shield-drone", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [1, 2],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0, 0]] }],
+                  [{ mode: "regular", picks: [[0], [0, 0]] }, { mode: "regular", picks: [[0], [0, 0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "darkstrider",
+      name: "Darkstrider",
+      aliases: [],
+      bsdata: ["a0f5-5934-1570-5a21"],
+      itemRefs: { "9723-19aa-cd65-d7d0": "close-combat-weapon-darkstrider", "235d-8799-cac1-b8b": "shade" },
+      role: "epic-hero",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Epic Hero", "Markerlight", "Darkstrider"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Infantry", "Character", "Epic Hero", "Markerlight", "Darkstrider", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 60, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "jammer-array-tau-empire",
+        "leader",
+        "structural-analyser-tau-empire",
+        "infiltrators",
+        "scouts",
+        "for-the-greater-good-tau-empire"
+      ],
+      profiles: [{ name: "Darkstrider", stats: { M: "7\"", T: "3", SV: "4+", W: "3", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "close-combat-weapon-darkstrider",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "3", skill: "4+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "shade",
+          name: "Shade",
+          type: "ranged",
+          profiles: [{ name: "Shade", range: "18\"", a: "2", skill: "2+", s: "5", ap: "0", d: "2", abilities: ["Assault"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "jammer-array-tau-empire",
+          name: "Jammer Array",
+          label: "Jammer Array",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "Enemy units cannot be set up on the battlefield from Strategic Reserves within 12\" of this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "structural-analyser-tau-empire",
+          name: "Structural Analyser",
+          label: "Structural Analyser",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While this model is leading a unit, while making ranged attacks, add 1 to this unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "infiltrators",
+          name: "Infiltrators",
+          label: "Infiltrators",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 7\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "for-the-greater-good-tau-empire",
+          name: "For the Greater Good",
+          label: "For the Greater Good",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Darkstrider",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "close-combat-weapon-darkstrider": "Close combat weapon", shade: "Shade" },
+      loadout: {
+        rows: [
+          {
+            name: "Darkstrider",
+            label: "Darkstrider",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["close-combat-weapon-darkstrider", 1], ["shade", 1]]] }],
+            alternate: [],
+            template: [["close-combat-weapon-darkstrider", 1], ["shade", 1]],
+            bare: 0,
+            caps: [["close-combat-weapon-darkstrider", 1], ["shade", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["pathfinder-team"], groups: [] }
+    },
+    {
+      id: "devilfish",
+      name: "Devilfish",
+      aliases: [],
+      bsdata: ["14f3-9aa6-21af-7fe3"],
+      itemRefs: {
+        "e5b9-7fe9-4792-3e31": "accelerator-burst-cannon",
+        "f2bd-0132-eee3-7311": "armoured-hull-devilfish",
+        "3a30-cb51-c88c-255f": "seeker-missile",
+        "0e88-5a0e-bf04-1937": "smart-missile-system",
+        "1ad0-be27-ab4c-3459": "twin-pulse-carbine",
+        "f532-7ffd-02fe-6af8": "twin-pulse-carbine"
+      },
+      role: "dedicated-transport",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Fly", "Transport", "Dedicated Transport", "Devilfish", "Frame"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Vehicle", "Fly", "Transport", "Dedicated Transport", "Devilfish", "Frame", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 75, 1, 3], [1, null, 85, 4, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["rapid-deployment-tau-empire", "deadly-demise", "for-the-greater-good-tau-empire"],
+      profiles: [{ name: "Devilfish", stats: { M: "12\"", T: "9", SV: "3+", W: "13", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "Flying base (large)",
+      weapons: [
+        {
+          id: "accelerator-burst-cannon",
+          name: "Accelerator burst cannon",
+          type: "ranged",
+          profiles: [{ name: "Accelerator burst cannon", range: "18\"", a: "4", skill: "4+", s: "6", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "armoured-hull-devilfish",
+          name: "Armoured hull",
+          type: "melee",
+          profiles: [{ name: "Armoured hull", range: "Melee", a: "3", skill: "5+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "seeker-missile",
+          name: "Seeker missile",
+          type: "ranged",
+          profiles: [{ name: "Seeker missile", range: "48\"", a: "1", skill: "4+", s: "14", ap: "-3", d: "D6+1", abilities: ["One Shot"] }]
+        },
+        {
+          id: "smart-missile-system",
+          name: "Smart missile system",
+          type: "ranged",
+          profiles: [
+            { name: "Smart missile system", range: "30\"", a: "3", skill: "4+", s: "5", ap: "0", d: "1", abilities: ["Indirect Fire"] }
+          ]
+        },
+        {
+          id: "twin-pulse-carbine",
+          name: "Twin pulse carbine",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin pulse carbine",
+              range: "20\"",
+              a: "2",
+              skill: "4+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Assault", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "rapid-deployment-tau-empire",
+          name: "Rapid Deployment",
+          label: "Rapid Deployment",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "charge"],
+          text: "Friendly units embarked within this unit are eligible to disembark even if their Transport Advanced this turn; if they do, they count as having made a Normal move that phase, and cannot declare a charge this turn.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "for-the-greater-good-tau-empire",
+          name: "For the Greater Good",
+          label: "For the Greater Good",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 12, excluded: [] },
+      rows: [
+        {
+          name: "Devilfish",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "accelerator-burst-cannon": "Accelerator burst cannon",
+        "armoured-hull-devilfish": "Armoured hull",
+        "seeker-missile": "Seeker missile",
+        "smart-missile-system": "Smart missile system",
+        "twin-pulse-carbine": "Twin pulse carbine"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Devilfish",
+            label: "Devilfish",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["accelerator-burst-cannon", 1], ["armoured-hull-devilfish", 1]]] },
+              { picks: 1, repeats: false, choices: [[["smart-missile-system", 2]], [["twin-pulse-carbine", 2]]] },
+              { picks: 2, repeats: true, choices: [[], [["seeker-missile", 1]]] }
+            ],
+            alternate: [],
+            template: [["accelerator-burst-cannon", 1], ["armoured-hull-devilfish", 1], ["twin-pulse-carbine", 2]],
+            bare: 0,
+            caps: [["accelerator-burst-cannon", 1], ["armoured-hull-devilfish", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [1], [0, 0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "ethereal",
+      name: "Ethereal",
+      aliases: [],
+      bsdata: ["5e66-6f0-a181-cc4d"],
+      itemRefs: { "e7b9-efe8-e0f-83f9": "honour-stave" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Ethereal"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Infantry", "Character", "Ethereal", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 50, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "coordinated-leadership-tau-empire",
+        "failure-is-not-an-option-tau-empire",
+        "hover-drone-tau-empire",
+        "leader",
+        "gun-drone-tau-empire",
+        "marker-drone-tau-empire",
+        "shield-drone-tau-empire",
+        "for-the-greater-good-tau-empire"
+      ],
+      profiles: [{ name: "Ethereal", stats: { M: "6\"", T: "3", SV: "5+", W: "3", LD: "6+", OC: "1", INV: "5+" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "honour-stave",
+          name: "Honour stave",
+          type: "melee",
+          profiles: [{ name: "Honour stave", range: "Melee", a: "2", skill: "4+", s: "5", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "coordinated-leadership-tau-empire",
+          name: "Coordinated Leadership",
+          label: "Coordinated Leadership",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "At the end of your Command phase, roll one D6: on a 4+, you gain 1 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "failure-is-not-an-option-tau-empire",
+          name: "Failure Is Not an Option",
+          label: "Failure Is Not an Option",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While this model is leading a unit, this unit has Feel No Pain 5+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "hover-drone-tau-empire",
+          name: "Hover Drone",
+          label: "Hover Drone",
+          kind: "unit",
+          wargear: "hover-drone",
+          phases: ["movement"],
+          text: "This model gains the FLY keyword.\nSet this model's Move characteristic to 10\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "gun-drone-tau-empire",
+          name: "Gun Drone",
+          label: "Gun Drone",
+          kind: "unit",
+          wargear: "gun-drone",
+          phases: ["shooting"],
+          text: "This model gains 1 Twin Pulse Carbine weapon.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "marker-drone-tau-empire",
+          name: "Marker Drone",
+          label: "Marker Drone",
+          kind: "unit",
+          wargear: "marker-drone",
+          phases: ["shooting"],
+          text: "This unit gains the MARKERLIGHT keyword.\nThis unit is eligible to act as an Observer even if it Advanced this turn.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "shield-drone-tau-empire",
+          name: "Shield Drone",
+          label: "Shield Drone",
+          kind: "unit",
+          wargear: "shield-drone",
+          phases: [],
+          text: "Add 1 to this model's Wounds characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "for-the-greater-good-tau-empire",
+          name: "For the Greater Good",
+          label: "For the Greater Good",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Ethereal",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "honour-stave": "Honour stave",
+        "hover-drone": "Hover Drone",
+        "gun-drone": "Gun drone",
+        "marker-drone": "Marker drone",
+        "shield-drone": "Shield Drone"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Ethereal",
+            label: "Ethereal",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["hover-drone", 1]]] },
+              { picks: 1, repeats: false, choices: [[["honour-stave", 1]]] },
+              { picks: 2, repeats: true, choices: [[], [["gun-drone", 1]], [["marker-drone", 1]], [["shield-drone", 1]]] }
+            ],
+            alternate: [],
+            template: [["honour-stave", 1]],
+            bare: 0,
+            caps: [["honour-stave", 1], ["hover-drone", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [0, 0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["breacher-team", "strike-team"], groups: [] }
+    },
+    {
+      id: "firesight-team",
+      name: "Firesight Team",
+      aliases: [],
+      bsdata: ["5fe4-86de-b88c-a47b"],
+      itemRefs: {
+        "4924-2228-1b87-5f24": "close-combat-weapons",
+        "efb2-9028-a1bd-37b2": "longshot-pulse-rifles",
+        "ba81-87dc-de58-d901": "pulse-pistol-firesight-team"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Markerlight", "Firesight Team"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Infantry", "Character", "Markerlight", "Firesight Team", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 55, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["precise-targeting-tau-empire", "stealth", "infiltrators", "lone-operative", "for-the-greater-good-tau-empire"],
+      profiles: [{ name: "Firesight Team", stats: { M: "6\"", T: "3", SV: "4+", W: "4", LD: "7+", OC: "3", INV: "-" }, notes: "" }],
+      base: "40mm",
+      weapons: [
+        {
+          id: "close-combat-weapons",
+          name: "Close combat weapons",
+          type: "melee",
+          profiles: [{ name: "Close combat weapons", range: "Melee", a: "4", skill: "5+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "longshot-pulse-rifles",
+          name: "Longshot pulse rifles",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Longshot pulse rifles",
+              range: "36\"",
+              a: "3",
+              skill: "4+",
+              s: "5",
+              ap: "-1",
+              d: "2",
+              abilities: ["Heavy", "Precision"]
+            }
+          ]
+        },
+        {
+          id: "pulse-pistol-firesight-team",
+          name: "Pulse pistol",
+          type: "ranged",
+          profiles: [{ name: "Pulse pistol", range: "12\"", a: "1", skill: "3+", s: "5", ap: "0", d: "1", abilities: ["Pistol"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "precise-targeting-tau-empire",
+          name: "Precise Targeting",
+          label: "Precise Targeting",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While the target is Spotted, you can re-roll Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "infiltrators",
+          name: "Infiltrators",
+          label: "Infiltrators",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "lone-operative",
+          name: "Lone Operative",
+          label: "Lone Operative",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "for-the-greater-good-tau-empire",
+          name: "For the Greater Good",
+          label: "For the Greater Good",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Firesight Marksman",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "close-combat-weapons": "Close combat weapons",
+        "longshot-pulse-rifles": "Longshot pulse rifles",
+        "pulse-pistol-firesight-team": "Pulse pistol"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Firesight Marksman",
+            label: "Firesight Marksman",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["close-combat-weapons", 1], ["longshot-pulse-rifles", 1], ["pulse-pistol-firesight-team", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["close-combat-weapons", 1], ["longshot-pulse-rifles", 1], ["pulse-pistol-firesight-team", 1]],
+            bare: 0,
+            caps: [["close-combat-weapons", 1], ["longshot-pulse-rifles", 1], ["pulse-pistol-firesight-team", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "ghostkeel-battlesuit",
+      name: "Ghostkeel Battlesuit",
+      aliases: [],
+      bsdata: ["5268-6e9-8f5c-c810"],
+      itemRefs: {
+        "607c-5de1-21e-96bf": "cyclic-ion-raker",
+        "7911-3c42-8875-13d4": "fusion-collider",
+        "5804-a3f4-b65a-4e32": "ghostkeel-fists",
+        "61d9-d495-5173-30fe": "twin-burst-cannon-ghostkeel-battlesuit",
+        "c166-1c3f-6109-269f": "twin-fusion-blaster",
+        "01e5-d685-1b0e-27d6": "twin-tau-flamer"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Fly", "Smoke", "Battlesuit", "Ghostkeel", "Ghostkeel Battlesuit"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Vehicle", "Walker", "Fly", "Smoke", "Battlesuit", "Ghostkeel", "Ghostkeel Battlesuit", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 150, 1, 2], [1, null, 165, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [["cyclic-ion-raker", 15]],
+      abilityIds: [
+        "stealth-drones-tau-empire",
+        "stealth",
+        "infiltrators",
+        "deadly-demise",
+        "lone-operative",
+        "battlesuit-support-system-ghostkeel-battlesuit-tau-empire",
+        "damaged",
+        "for-the-greater-good-tau-empire"
+      ],
+      profiles: [{ name: "Ghostkeel Battlesuit", stats: { M: "10\"", T: "8", SV: "2+", W: "12", LD: "7+", OC: "3", INV: "-" }, notes: "" }],
+      base: "105 x 70mm",
+      weapons: [
+        {
+          id: "cyclic-ion-raker",
+          name: "Cyclic ion raker",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "36\"", a: "6", skill: "4+", s: "7", ap: "-1", d: "2", abilities: [] },
+            { name: "Overcharge", range: "36\"", a: "6", skill: "4+", s: "8", ap: "-2", d: "3", abilities: ["Hazardous"] }
+          ]
+        },
+        {
+          id: "fusion-collider",
+          name: "Fusion collider",
+          type: "ranged",
+          profiles: [{ name: "Fusion collider", range: "18\"", a: "2", skill: "4+", s: "12", ap: "-4", d: "D6", abilities: ["Melta 2"] }]
+        },
+        {
+          id: "ghostkeel-fists",
+          name: "Ghostkeel fists",
+          type: "melee",
+          profiles: [{ name: "Ghostkeel fists", range: "Melee", a: "3", skill: "5+", s: "6", ap: "0", d: "2", abilities: [] }]
+        },
+        {
+          id: "twin-burst-cannon-ghostkeel-battlesuit",
+          name: "Twin burst cannon",
+          type: "ranged",
+          profiles: [{ name: "Twin burst cannon", range: "18\"", a: "4", skill: "4+", s: "5", ap: "0", d: "1", abilities: ["Twin-linked"] }]
+        },
+        {
+          id: "twin-fusion-blaster",
+          name: "Twin fusion blaster",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin fusion blaster",
+              range: "12\"",
+              a: "1",
+              skill: "4+",
+              s: "9",
+              ap: "-4",
+              d: "D6",
+              abilities: ["Melta 2", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "twin-tau-flamer",
+          name: "Twin T\u2019au flamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin T\u2019au flamer",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "stealth-drones-tau-empire",
+          name: "Stealth Drones",
+          label: "Stealth Drones",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "When damage is allocated, you can use this ability, twice per battle per unit, change the Damage of that attack to 0.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "infiltrators",
+          name: "Infiltrators",
+          label: "Infiltrators",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "lone-operative",
+          name: "Lone Operative",
+          label: "Lone Operative",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "battlesuit-support-system-ghostkeel-battlesuit-tau-empire",
+          name: "Battlesuit Support System",
+          label: "Battlesuit Support System",
+          kind: "unit",
+          wargear: "battlesuit-support-system",
+          phases: [],
+          text: "This model is eligible to shoot in a turn in which it Fell Back.\nThis model loses the SMOKE keyword.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "for-the-greater-good-tau-empire",
+          name: "For the Greater Good",
+          label: "For the Greater Good",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Ghostkeel Battlesuit",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "cyclic-ion-raker": "Cyclic ion raker",
+        "fusion-collider": "Fusion collider",
+        "ghostkeel-fists": "Ghostkeel fists",
+        "twin-burst-cannon-ghostkeel-battlesuit": "Twin burst cannon",
+        "twin-fusion-blaster": "Twin fusion blaster",
+        "twin-tau-flamer": "Twin T\u2019au flamer",
+        "battlesuit-support-system": "Battlesuit support system"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Ghostkeel Battlesuit",
+            label: "Ghostkeel Battlesuit",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["battlesuit-support-system", 1]]] },
+              { picks: 1, repeats: false, choices: [[["cyclic-ion-raker", 1]], [["fusion-collider", 1]]] },
+              { picks: 1, repeats: false, choices: [[["ghostkeel-fists", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["twin-burst-cannon-ghostkeel-battlesuit", 1]], [["twin-fusion-blaster", 1]], [["twin-tau-flamer", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["fusion-collider", 1], ["ghostkeel-fists", 1], ["twin-tau-flamer", 1]],
+            bare: 0,
+            caps: [
+              ["battlesuit-support-system", 1],
+              ["cyclic-ion-raker", 1],
+              ["fusion-collider", 1],
+              ["ghostkeel-fists", 1],
+              ["twin-burst-cannon-ghostkeel-battlesuit", 1],
+              ["twin-fusion-blaster", 1],
+              ["twin-tau-flamer", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [1], [0], [2]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "hammerhead-gunship",
+      name: "Hammerhead Gunship",
+      aliases: [],
+      bsdata: ["ca9-49ab-17c1-8556"],
+      itemRefs: {
+        "e5b9-7fe9-4792-3e31": "accelerator-burst-cannon",
+        "f2bd-0132-eee3-7311": "armoured-hull-hammerhead-gunship",
+        "00c8-825e-2bc4-bba5": "ion-cannon",
+        "c1d2-b6ec-202f-9aeb": "ion-cannon",
+        "fa79-3ad1-a29b-e16e": "ion-cannon",
+        "fc2c-78c4-4617-ec8d": "railgun",
+        "3a30-cb51-c88c-255f": "seeker-missile",
+        "0e88-5a0e-bf04-1937": "smart-missile-system",
+        "bbee-14d9-45a4-02d9": "twin-pulse-carbine-hammerhead-gunship"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Fly", "Hammerhead Gunship", "Frame"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Vehicle", "Fly", "Hammerhead Gunship", "Frame", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 150, 1, 2], [1, null, 160, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["armour-hunter-tau-empire", "deadly-demise", "damaged", "targeting-array-tau-empire", "for-the-greater-good-tau-empire"],
+      profiles: [{ name: "Hammerhead Gunship", stats: { M: "10\"", T: "10", SV: "3+", W: "14", LD: "7+", OC: "3", INV: "-" }, notes: "" }],
+      base: "Flying base (large)",
+      weapons: [
+        {
+          id: "accelerator-burst-cannon",
+          name: "Accelerator burst cannon",
+          type: "ranged",
+          profiles: [{ name: "Accelerator burst cannon", range: "18\"", a: "4", skill: "4+", s: "6", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "armoured-hull-hammerhead-gunship",
+          name: "Armoured hull",
+          type: "melee",
+          profiles: [{ name: "Armoured hull", range: "Melee", a: "3", skill: "5+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "ion-cannon",
+          name: "Ion cannon",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "60\"", a: "D6+3", skill: "4+", s: "7", ap: "-1", d: "2", abilities: ["Blast"] },
+            { name: "Overcharge", range: "60\"", a: "D6+3", skill: "4+", s: "8", ap: "-2", d: "3", abilities: ["Blast", "Hazardous"] }
+          ]
+        },
+        {
+          id: "railgun",
+          name: "Railgun",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Railgun",
+              range: "72\"",
+              a: "1",
+              skill: "4+",
+              s: "20",
+              ap: "-5",
+              d: "D6+6",
+              abilities: ["Devastating Wounds", "Heavy"]
+            }
+          ]
+        },
+        {
+          id: "seeker-missile",
+          name: "Seeker missile",
+          type: "ranged",
+          profiles: [{ name: "Seeker missile", range: "48\"", a: "1", skill: "4+", s: "14", ap: "-3", d: "D6+1", abilities: ["One Shot"] }]
+        },
+        {
+          id: "smart-missile-system",
+          name: "Smart missile system",
+          type: "ranged",
+          profiles: [
+            { name: "Smart missile system", range: "30\"", a: "3", skill: "4+", s: "5", ap: "0", d: "1", abilities: ["Indirect Fire"] }
+          ]
+        },
+        {
+          id: "twin-pulse-carbine-hammerhead-gunship",
+          name: "Twin pulse carbine",
+          type: "ranged",
+          profiles: [
+            { name: "Twin pulse carbine", range: "20\"", a: "2", skill: "4+", s: "5", ap: "0", d: "1", abilities: ["Twin-linked"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "armour-hunter-tau-empire",
+          name: "Armour Hunter",
+          label: "Armour Hunter",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "Against MONSTER or VEHICLE targets, add 1 to this model's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-5 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "targeting-array-tau-empire",
+          name: "Targeting Array",
+          label: "Targeting Array",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "When this model is selected to shoot, you can use this ability, until the end of the phase:\n  Choose one of the following:\n    - You can re-roll one Hit roll.\n    - You can re-roll one Wound roll.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "for-the-greater-good-tau-empire",
+          name: "For the Greater Good",
+          label: "For the Greater Good",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Hammerhead Gunship",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "accelerator-burst-cannon": "Accelerator burst cannon",
+        "armoured-hull-hammerhead-gunship": "Armoured hull",
+        "ion-cannon": "Ion cannon",
+        railgun: "Railgun",
+        "seeker-missile": "Seeker missile",
+        "smart-missile-system": "Smart missile system",
+        "twin-pulse-carbine-hammerhead-gunship": "Twin pulse carbine"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Hammerhead Gunship",
+            label: "Hammerhead Gunship",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["accelerator-burst-cannon", 2]], [["smart-missile-system", 2]], [["twin-pulse-carbine-hammerhead-gunship", 2]]]
+              },
+              { picks: 1, repeats: false, choices: [[["armoured-hull-hammerhead-gunship", 1]]] },
+              { picks: 1, repeats: false, choices: [[["ion-cannon", 1]], [["railgun", 1]]] },
+              { picks: 2, repeats: true, choices: [[], [["seeker-missile", 1]]] }
+            ],
+            alternate: [],
+            template: [["armoured-hull-hammerhead-gunship", 1], ["railgun", 1], ["twin-pulse-carbine-hammerhead-gunship", 2]],
+            bare: 0,
+            caps: [["armoured-hull-hammerhead-gunship", 1], ["ion-cannon", 1], ["railgun", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[2], [0], [1], [0, 0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "kroot-carnivores",
+      name: "Kroot Carnivores",
+      aliases: [],
+      bsdata: ["777-6211-bea1-526d", "d631-3ca5-e206-4e6a"],
+      itemRefs: {
+        "2b7a-8436-43c4-2378": "close-combat-weapon",
+        "4ee1-94ec-cc6e-64df": "kroot-carbine",
+        "591e-d6ae-6069-c203": "kroot-pistol",
+        "753f-f27b-6694-4def": "kroot-rifle",
+        "49e7-3666-8d29-6ca": "tanglebomb-launcher"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Grenades", "Kroot", "Carnivores", "Kroot Carnivores"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Infantry", "Grenades", "Kroot", "Carnivores", "Kroot Carnivores", "T\u2019au Empire"],
+      detachmentKeywords: [["Battleline", "kroot-hunting-pack"]],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[10, null, 65, null, null], [11, 20, 130, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["bodyguard-tau-empire", "fieldcraft-tau-empire", "stealth", "scouts"],
+      profiles: [{ name: "Kroot Carnivore", stats: { M: "7\"", T: "3", SV: "6+", W: "1", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "28.5mm",
+      weapons: [
+        {
+          id: "close-combat-weapon",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "3+", s: "4", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "kroot-carbine",
+          name: "Kroot carbine",
+          type: "ranged",
+          profiles: [{ name: "Kroot carbine", range: "18\"", a: "1", skill: "4+", s: "4", ap: "0", d: "2", abilities: [] }]
+        },
+        {
+          id: "kroot-pistol",
+          name: "Kroot pistol",
+          type: "ranged",
+          profiles: [{ name: "Kroot pistol", range: "12\"", a: "1", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "kroot-rifle",
+          name: "Kroot rifle",
+          type: "ranged",
+          profiles: [{ name: "Kroot rifle", range: "24\"", a: "1", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Rapid Fire 1"] }]
+        },
+        {
+          id: "tanglebomb-launcher",
+          name: "Tanglebomb launcher",
+          type: "ranged",
+          profiles: [{ name: "Tanglebomb launcher", range: "24\"", a: "D3", skill: "4+", s: "5", ap: "0", d: "1", abilities: ["Blast"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "bodyguard-tau-empire",
+          name: "Bodyguard",
+          label: "Bodyguard",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "At the start of the Declare Battle Formations step, this unit can join one friendly unit, becoming part of that Bodyguard unit.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "fieldcraft-tau-empire",
+          name: "Fieldcraft",
+          label: "Fieldcraft",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "At the end of your Command phase, while this unit is within range of an objective marker you control, objective markers this unit controls remain under your control until your opponent's Level of Control over them is greater than yours at the end of a phase.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 7\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Long-quill",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Kroot Carnivore",
+          min: 9,
+          max: 19,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "close-combat-weapon": "Close combat weapon",
+        "kroot-carbine": "Kroot carbine",
+        "kroot-pistol": "Kroot pistol",
+        "kroot-rifle": "Kroot rifle",
+        "tanglebomb-launcher": "Tanglebomb launcher"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Long-quill",
+            label: "Long-quill",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["close-combat-weapon", 1], ["kroot-carbine", 1], ["kroot-pistol", 1]],
+                  [["close-combat-weapon", 1], ["kroot-pistol", 1], ["kroot-rifle", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon", 1], ["kroot-pistol", 1], ["kroot-rifle", 1]],
+            bare: 0,
+            caps: [["close-combat-weapon", 1], ["kroot-carbine", 1], ["kroot-pistol", 1], ["kroot-rifle", 1]],
+            individual: false
+          },
+          {
+            name: "Kroot Carnivore",
+            label: "Kroot Carnivore",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["close-combat-weapon", 1], ["kroot-rifle", 1]], [["close-combat-weapon", 1], ["tanglebomb-launcher", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon", 1], ["kroot-rifle", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [{ row: "Kroot Carnivore", points: [[10, 1, null], [20, 2, null]], choices: [[["tanglebomb-launcher", 1]]] }],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 11,
+          splits: [
+            {
+              rows: [1, 10],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 12,
+          splits: [
+            {
+              rows: [1, 11],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 13,
+          splits: [
+            {
+              rows: [1, 12],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 14,
+          splits: [
+            {
+              rows: [1, 13],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 15,
+          splits: [
+            {
+              rows: [1, 14],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 16,
+          splits: [
+            {
+              rows: [1, 15],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 17,
+          splits: [
+            {
+              rows: [1, 16],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 18,
+          splits: [
+            {
+              rows: [1, 17],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 19,
+          splits: [
+            {
+              rows: [1, 18],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 20,
+          splits: [
+            {
+              rows: [1, 19],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[1]] }],
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "kroot-farstalkers",
+      name: "Kroot Farstalkers",
+      aliases: [],
+      bsdata: ["72f2-7d0b-80f9-43b7"],
+      itemRefs: {
+        "2b7a-8436-43c4-2378": "close-combat-weapon",
+        "705c-da9b-4fe1-fd47": "dvorgite-skinner",
+        "6c41-cf38-4a42-340": "farstalker-firearm",
+        "a230-c248-9983-658f": "farstalker-firearm",
+        "591e-d6ae-6069-c203": "kroot-pistol",
+        "7dd3-901a-45b8-8a99": "londaxi-tribalest",
+        "123a-9e5e-7c0a-5ca1": "ripping-fangs",
+        "2c1e-0108-e59d-16c0": "ripping-fangs",
+        "bae-1e17-3f5b-92c1": "ritual-blade",
+        "63cb-db48-f95d-c46": "tau-tech-rifle"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Grenades", "Kroot", "Farstalkers", "Kroot Farstalkers"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Infantry", "Grenades", "Kroot", "Farstalkers", "Kroot Farstalkers", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[12, null, 75, 1, 2], [12, null, 85, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["bounty-hunters-tau-empire", "pechra-tau-empire", "stealth", "infiltrators"],
+      profiles: [
+        { name: "Kroot Farstalker", stats: { M: "7\"", T: "3", SV: "6+", W: "1", LD: "7+", OC: "1", INV: "-" }, notes: "" },
+        { name: "Kroot Hound", stats: { M: "12\"", T: "3", SV: "6+", W: "1", LD: "7+", OC: "0", INV: "-" }, notes: "" }
+      ],
+      base: "28.5mm",
+      weapons: [
+        {
+          id: "close-combat-weapon",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "3+", s: "4", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "dvorgite-skinner",
+          name: "Dvorgite skinner",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Dvorgite skinner",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "4",
+              ap: "-1",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        },
+        {
+          id: "farstalker-firearm",
+          name: "Farstalker firearm",
+          type: "ranged",
+          profiles: [
+            { name: "Farstalker firearm", range: "24\"", a: "1", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Rapid Fire 1"] }
+          ]
+        },
+        {
+          id: "kroot-pistol",
+          name: "Kroot pistol",
+          type: "ranged",
+          profiles: [{ name: "Kroot pistol", range: "12\"", a: "1", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "londaxi-tribalest",
+          name: "Londaxi tribalest",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Londaxi tribalest",
+              range: "18\"",
+              a: "3",
+              skill: "5+",
+              s: "7",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Vehicle 4+", "Devastating Wounds", "Heavy"]
+            }
+          ]
+        },
+        {
+          id: "ripping-fangs",
+          name: "Ripping fangs",
+          type: "melee",
+          profiles: [{ name: "Ripping fangs", range: "Melee", a: "3", skill: "3+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "ritual-blade",
+          name: "Ritual blade",
+          type: "melee",
+          profiles: [{ name: "Ritual blade", range: "Melee", a: "3", skill: "3+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "tau-tech-rifle",
+          name: "T\u2019au-tech rifle",
+          type: "ranged",
+          profiles: [
+            { name: "T\u2019au-tech rifle", range: "30\"", a: "1", skill: "4+", s: "5", ap: "0", d: "1", abilities: ["Rapid Fire 1"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "bounty-hunters-tau-empire",
+          name: "Bounty Hunters",
+          label: "Bounty Hunters",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "At the start of the battle:\n  - Select one enemy unit (your Bounty Hunters Target). Each time a friendly unit makes an attack against it, this unit's weapons gain [LETHAL HITS] and [PRECISION].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "pechra-tau-empire",
+          name: "Pech\u2019ra",
+          label: "Pech\u2019ra",
+          kind: "unit",
+          wargear: "pechra",
+          phases: [],
+          text: "Ranged weapons equipped by models in this unit gain [IGNORES COVER].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "infiltrators",
+          name: "Infiltrators",
+          label: "Infiltrators",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Kroot Kill-broker",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Kroot Farstalker",
+          min: 9,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Kroot Hound",
+          min: 2,
+          max: 2,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "close-combat-weapon": "Close combat weapon",
+        "dvorgite-skinner": "Dvorgite skinner",
+        "farstalker-firearm": "Farstalker firearm",
+        "kroot-pistol": "Kroot pistol",
+        "londaxi-tribalest": "Londaxi tribalest",
+        "ripping-fangs": "Ripping fangs",
+        "ritual-blade": "Ritual blade",
+        "tau-tech-rifle": "T\u2019au-tech rifle",
+        pechra: "Pech\u2019ra"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Kroot Kill-broker",
+            label: "Kroot Kill-broker",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["farstalker-firearm", 1]], [["tau-tech-rifle", 1]]] },
+              { picks: 1, repeats: false, choices: [[["kroot-pistol", 1], ["ritual-blade", 1]]] }
+            ],
+            alternate: [],
+            template: [["farstalker-firearm", 1], ["kroot-pistol", 1], ["ritual-blade", 1]],
+            bare: 0,
+            caps: [["farstalker-firearm", 1], ["kroot-pistol", 1], ["ritual-blade", 1], ["tau-tech-rifle", 1]],
+            individual: false
+          },
+          {
+            name: "Kroot Farstalker",
+            label: "Kroot Farstalker",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon", 1], ["kroot-pistol", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["dvorgite-skinner", 1]],
+                  [["farstalker-firearm", 1], ["pechra", 1]],
+                  [["farstalker-firearm", 1]],
+                  [["londaxi-tribalest", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon", 1], ["farstalker-firearm", 1], ["kroot-pistol", 1]],
+            bare: 0,
+            caps: [["dvorgite-skinner", 1], ["londaxi-tribalest", 1], ["pechra", 1]],
+            individual: false
+          },
+          {
+            name: "Kroot Hound",
+            label: "Kroot Hound",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["ripping-fangs", 1]]] }],
+            alternate: [],
+            template: [["ripping-fangs", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: "Kroot Farstalker", points: [[0, 1, null]], choices: [[["dvorgite-skinner", 1]], [["londaxi-tribalest", 1]]] },
+          { row: "Kroot Farstalker", points: [[0, 1, null]], choices: [[["pechra", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 12,
+          splits: [
+            {
+              rows: [1, 9, 2],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [2]] },
+                    { mode: "regular", picks: [[0], [2]] },
+                    { mode: "regular", picks: [[0], [2]] },
+                    { mode: "regular", picks: [[0], [2]] },
+                    { mode: "regular", picks: [[0], [2]] },
+                    { mode: "regular", picks: [[0], [2]] },
+                    { mode: "regular", picks: [[0], [2]] },
+                    { mode: "regular", picks: [[0], [2]] },
+                    { mode: "regular", picks: [[0], [2]] }
+                  ],
+                  [{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "kroot-flesh-shaper",
+      name: "Kroot Flesh Shaper",
+      aliases: [],
+      bsdata: ["bb34-e371-33ee-397"],
+      itemRefs: { "7ff0-339a-6785-810d": "kroot-scattergun", "5112-d6ea-fced-68ae": "twin-ritualistic-blades" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Kroot", "Shaper", "Flesh Shaper", "Kroot Flesh Shaper"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Infantry", "Character", "Kroot", "Shaper", "Flesh Shaper", "Kroot Flesh Shaper", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 45, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["leader", "rites-of-feasting-tau-empire", "ritual-butchery-tau-empire", "stealth", "infiltrators", "scouts"],
+      profiles: [{ name: "Kroot Flesh Shaper", stats: { M: "7\"", T: "3", SV: "6+", W: "3", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "kroot-scattergun",
+          name: "Kroot scattergun",
+          type: "ranged",
+          profiles: [{ name: "Kroot scattergun", range: "12\"", a: "2", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Assault"] }]
+        },
+        {
+          id: "twin-ritualistic-blades",
+          name: "Twin ritualistic blades",
+          type: "melee",
+          profiles: [
+            { name: "Twin ritualistic blades", range: "Melee", a: "4", skill: "2+", s: "5", ap: "-1", d: "1", abilities: ["Twin-linked"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "rites-of-feasting-tau-empire",
+          name: "Rites of Feasting",
+          label: "Rites of Feasting",
+          kind: "unit",
+          wargear: null,
+          phases: ["fight"],
+          text: "While this model is leading a unit, for the rest of the battle:\n  - Unless this unit has destroyed one or more enemy units in the Fight phase this battle, this unit has Feel No Pain 6+.\n  - If this unit has destroyed one or more enemy units in the Fight phase this battle, this unit has Feel No Pain 5+.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "ritual-butchery-tau-empire",
+          name: "Ritual Butchery",
+          label: "Ritual Butchery",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While this model is leading a unit, melee weapons equipped by models in this unit gain [SUSTAINED HITS 1].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "infiltrators",
+          name: "Infiltrators",
+          label: "Infiltrators",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 7\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Kroot Flesh Shaper",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "kroot-scattergun": "Kroot scattergun", "twin-ritualistic-blades": "Twin ritualistic blades" },
+      loadout: {
+        rows: [
+          {
+            name: "Kroot Flesh Shaper",
+            label: "Kroot Flesh Shaper",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["kroot-scattergun", 1], ["twin-ritualistic-blades", 1]]] }],
+            alternate: [],
+            template: [["kroot-scattergun", 1], ["twin-ritualistic-blades", 1]],
+            bare: 0,
+            caps: [["kroot-scattergun", 1], ["twin-ritualistic-blades", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["kroot-carnivores", "kroot-farstalkers"], groups: [] }
+    },
+    {
+      id: "kroot-hounds",
+      name: "Kroot Hounds",
+      aliases: [],
+      bsdata: ["3587-6ac3-7b41-e37e", "44d8-4622-f488-dfc", "6883-85aa-b338-b88"],
+      itemRefs: { "123a-9e5e-7c0a-5ca1": "ripping-fangs", "2c1e-0108-e59d-16c0": "ripping-fangs" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Beasts", "Kroot", "Hounds", "Kroot Hounds"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Beasts", "Kroot", "Hounds", "Kroot Hounds", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 45, null, null], [6, 10, 65, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["hunting-hounds-tau-empire", "loping-pounce-tau-empire", "stealth", "scouts"],
+      profiles: [{ name: "Kroot Hounds", stats: { M: "12\"", T: "3", SV: "6+", W: "1", LD: "8+", OC: "0", INV: "-" }, notes: "" }],
+      base: "28.5mm",
+      weapons: [
+        {
+          id: "ripping-fangs",
+          name: "Ripping fangs",
+          type: "melee",
+          profiles: [{ name: "Ripping fangs", range: "Melee", a: "3", skill: "3+", s: "3", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "hunting-hounds-tau-empire",
+          name: "Hunting Hounds",
+          label: "Hunting Hounds",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "While this unit is within 12\" of a friendly CHARACTER KROOT unit, set this unit's Objective Control characteristic to 1.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "loping-pounce-tau-empire",
+          name: "Loping Pounce",
+          label: "Loping Pounce",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "charge"],
+          text: "At the start of your Command phase, while this unit is within 6\" of a friendly INFANTRY KROOT unit, until the end of the turn, this unit is eligible to declare a charge in a turn in which it Advanced.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 7\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Kroot Hound",
+          min: 5,
+          max: 10,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "ripping-fangs": "Ripping fangs" },
+      loadout: {
+        rows: [
+          {
+            name: "Kroot Hound",
+            label: "Kroot Hound",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["ripping-fangs", 1]]] }],
+            alternate: [],
+            template: [["ripping-fangs", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [6],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [7],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [8],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [9],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [10],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "kroot-lone-spear",
+      name: "Kroot Lone-spear",
+      aliases: [],
+      bsdata: ["4e8a-c3f4-e497-4901"],
+      itemRefs: {
+        "f8e6-8320-d704-b84c": "blast-javelin",
+        "430a-b9a3-10c2-ec0f": "close-combat-weapon-kroot-lone-spear",
+        "9046-4988-e8ca-7920": "hunting-javelin",
+        "d18c-6a8c-64b7-dfe": "kalamandras-bite",
+        "927c-e643-8875-419e": "kroot-long-gun"
+      },
+      role: "character",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Character", "Kroot", "Lone-spear", "Kroot Lone-spear"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Mounted", "Character", "Kroot", "Lone-spear", "Kroot Lone-spear", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 80, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["advanced-scouting-tau-empire", "fire-and-fade-tau-empire", "stealth", "lone-operative", "scouts"],
+      profiles: [{ name: "Kroot Lone-spear", stats: { M: "12\"", T: "5", SV: "5+", W: "6", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "90 x 52.5mm",
+      weapons: [
+        {
+          id: "blast-javelin",
+          name: "Blast javelin",
+          type: "ranged",
+          profiles: [
+            { name: "Blast javelin", range: "18\"", a: "D6", skill: "4+", s: "10", ap: "-2", d: "2", abilities: ["Assault", "Blast"] }
+          ]
+        },
+        {
+          id: "close-combat-weapon-kroot-lone-spear",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "3", skill: "3+", s: "4", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "hunting-javelin",
+          name: "Hunting javelin",
+          type: "melee",
+          profiles: [{ name: "Hunting javelin", range: "Melee", a: "3", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Lance"] }]
+        },
+        {
+          id: "kalamandras-bite",
+          name: "Kalamandra\u2019s bite",
+          type: "melee",
+          profiles: [
+            { name: "Kalamandra\u2019s bite", range: "Melee", a: "4", skill: "4+", s: "5", ap: "-1", d: "1", abilities: ["Extra Attacks"] }
+          ]
+        },
+        {
+          id: "kroot-long-gun",
+          name: "Kroot long gun",
+          type: "ranged",
+          profiles: [
+            { name: "Kroot long gun", range: "36\"", a: "1", skill: "3+", s: "6", ap: "-2", d: "3", abilities: ["Heavy", "Precision"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "advanced-scouting-tau-empire",
+          name: "Advanced Scouting",
+          label: "Advanced Scouting",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "During the Shooting phase, until the end of the turn, you can re-roll failed Hit rolls.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "fire-and-fade-tau-empire",
+          name: "Fire and Fade",
+          label: "Fire and Fade",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "shooting", "charge"],
+          text: "After this unit resolves its attacks, you can use this ability, during your Shooting phase, while this unit is unengaged, until the end of the turn:\n  - This unit can make a Normal move of up to 6\".\n  - This model cannot declare a charge.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "lone-operative",
+          name: "Lone Operative",
+          label: "Lone Operative",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 7\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Kroot Lone-spear",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "blast-javelin": "Blast javelin",
+        "close-combat-weapon-kroot-lone-spear": "Close combat weapon",
+        "hunting-javelin": "Hunting javelin",
+        "kalamandras-bite": "Kalamandra\u2019s bite",
+        "kroot-long-gun": "Kroot long gun"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Kroot Lone-spear",
+            label: "Kroot Lone-spear",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["blast-javelin", 1], ["close-combat-weapon-kroot-lone-spear", 1], ["hunting-javelin", 1], ["kalamandras-bite", 1]],
+                  [["close-combat-weapon-kroot-lone-spear", 1], ["kalamandras-bite", 1], ["kroot-long-gun", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon-kroot-lone-spear", 1], ["kalamandras-bite", 1], ["kroot-long-gun", 1]],
+            bare: 0,
+            caps: [
+              ["blast-javelin", 1],
+              ["close-combat-weapon-kroot-lone-spear", 1],
+              ["hunting-javelin", 1],
+              ["kalamandras-bite", 1],
+              ["kroot-long-gun", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "kroot-trail-shaper",
+      name: "Kroot Trail Shaper",
+      aliases: [],
+      bsdata: ["2ebe-a524-656d-7f0e"],
+      itemRefs: { "753f-f27b-6694-4def": "kroot-rifle", "88d1-1fe9-5428-1482": "shapers-blade" },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Kroot", "Shaper", "Trail Shaper", "Kroot Trail Shaper"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Infantry", "Character", "Kroot", "Shaper", "Trail Shaper", "Kroot Trail Shaper", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 50, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["kroot-ambush-tau-empire", "leader", "trail-finding-tau-empire", "stealth", "infiltrators", "scouts"],
+      profiles: [{ name: "Kroot Trail Shaper", stats: { M: "7\"", T: "3", SV: "6+", W: "3", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "kroot-rifle",
+          name: "Kroot rifle",
+          type: "ranged",
+          profiles: [{ name: "Kroot rifle", range: "24\"", a: "1", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Rapid Fire 1"] }]
+        },
+        {
+          id: "shapers-blade",
+          name: "Shaper\u2019s blade",
+          type: "melee",
+          profiles: [{ name: "Shaper\u2019s blade", range: "Melee", a: "4", skill: "2+", s: "5", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "kroot-ambush-tau-empire",
+          name: "Kroot Ambush",
+          label: "Kroot Ambush",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "Choose one of the following:\n  - This unit can be removed from the battlefield and set up again wholly within your deployment zone.\n  - This unit can be placed into Strategic Reserves, ignoring any limits on units in Strategic Reserves.\nSelect up to one friendly KROOT unit other than this unit:\n  Choose one of the following:\n    - That unit can be removed from the battlefield and set up again wholly within your deployment zone.\n    - That unit can be placed into Strategic Reserves, ignoring any limits on units in Strategic Reserves.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "trail-finding-tau-empire",
+          name: "Trail Finding",
+          label: "Trail Finding",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "Each time an enemy unit ends a move, during your opponent's Movement phase, while the triggering unit is within 8\" of this unit and this unit is unengaged, this unit can make a Normal move of up to D6\".",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "infiltrators",
+          name: "Infiltrators",
+          label: "Infiltrators",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 7\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Kroot Trail Shaper",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "kroot-rifle": "Kroot rifle", "shapers-blade": "Shaper\u2019s blade" },
+      loadout: {
+        rows: [
+          {
+            name: "Kroot Trail Shaper",
+            label: "Kroot Trail Shaper",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["kroot-rifle", 1], ["shapers-blade", 1]]] }],
+            alternate: [],
+            template: [["kroot-rifle", 1], ["shapers-blade", 1]],
+            bare: 0,
+            caps: [["kroot-rifle", 1], ["shapers-blade", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["kroot-carnivores", "kroot-farstalkers"], groups: [] }
+    },
+    {
+      id: "kroot-war-shaper",
+      name: "Kroot War Shaper",
+      aliases: [],
+      bsdata: ["e9bc-7a6e-322c-87fd"],
+      itemRefs: {
+        "e1f4-5129-6594-944c": "bladestave-and-prey-hook",
+        "11ae-fb31-f76d-a3bd": "dart-bow-and-tri-blade",
+        "591e-d6ae-6069-c203": "kroot-pistol",
+        "88d1-1fe9-5428-1482": "shapers-blade"
+      },
+      role: "character",
+      attachmentRole: "leader",
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Character", "Kroot", "Shaper", "War Shaper", "Kroot War Shaper"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Infantry", "Character", "Kroot", "Shaper", "War Shaper", "Kroot War Shaper", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[1, null, 60, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["leader", "root-of-honour-tau-empire", "war-leader-tau-empire", "stealth", "infiltrators", "scouts"],
+      profiles: [{ name: "Kroot War Shaper", stats: { M: "7\"", T: "3", SV: "6+", W: "3", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "bladestave-and-prey-hook",
+          name: "Bladestave and prey-hook",
+          type: "melee",
+          profiles: [
+            { name: "Bladestave and prey-hook", range: "Melee", a: "4", skill: "2+", s: "5", ap: "-1", d: "2", abilities: ["Lethal Hits"] }
+          ]
+        },
+        {
+          id: "dart-bow-and-tri-blade",
+          name: "Dart-bow and tri-blade",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Dart-bow and tri-blade",
+              range: "24\"",
+              a: "D3+1",
+              skill: "4+",
+              s: "4",
+              ap: "0",
+              d: "2",
+              abilities: ["Anti-Infantry 3+", "Assault", "Heavy"]
+            }
+          ]
+        },
+        {
+          id: "kroot-pistol",
+          name: "Kroot pistol",
+          type: "ranged",
+          profiles: [{ name: "Kroot pistol", range: "12\"", a: "1", skill: "4+", s: "4", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "shapers-blade",
+          name: "Shaper\u2019s blade",
+          type: "melee",
+          profiles: [{ name: "Shaper\u2019s blade", range: "Melee", a: "4", skill: "2+", s: "5", ap: "0", d: "1", abilities: [] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "leader",
+          name: "Leader",
+          label: "Leader",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "root-of-honour-tau-empire",
+          name: "Root of Honour",
+          label: "Root of Honour",
+          kind: "unit",
+          wargear: null,
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          text: "At the start of each phase, you can use this ability, once per battle per unit, select one friendly KROOT unit that is Battle-shocked and within 12\" of this model. That unit is no longer Battle-shocked.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "war-leader-tau-empire",
+          name: "War Leader",
+          label: "War Leader",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "When this model's unit is targeted with a Stratagem, you can use this ability, once per battle round per army, while this unit has the War Leader ability, reduce the CP cost of that use of the Stratagem by 1 CP, to a minimum of 0 CP.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "infiltrators",
+          name: "Infiltrators",
+          label: "Infiltrators",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 7\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Kroot War Shaper",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "bladestave-and-prey-hook": "Bladestave and prey-hook",
+        "dart-bow-and-tri-blade": "Dart-bow and tri-blade",
+        "kroot-pistol": "Kroot pistol",
+        "shapers-blade": "Shaper\u2019s blade"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Kroot War Shaper",
+            label: "Kroot War Shaper",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["bladestave-and-prey-hook", 1], ["kroot-pistol", 1], ["shapers-blade", 1]],
+                  [["dart-bow-and-tri-blade", 1], ["kroot-pistol", 1], ["shapers-blade", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["dart-bow-and-tri-blade", 1], ["kroot-pistol", 1], ["shapers-blade", 1]],
+            bare: 0,
+            caps: [["bladestave-and-prey-hook", 1], ["dart-bow-and-tri-blade", 1], ["kroot-pistol", 1], ["shapers-blade", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: { ids: ["kroot-carnivores", "kroot-farstalkers"], groups: [] }
+    },
+    {
+      id: "krootox-rampagers",
+      name: "Krootox Rampagers",
+      aliases: [],
+      bsdata: ["7f73-6728-df6f-1446", "f957-56b5-3a86-e923"],
+      itemRefs: {
+        "309-bb0b-4db9-b66a": "hunting-blades",
+        "f5bb-88e6-afd3-2ab": "kroot-pistol-and-hunting-javelins",
+        "7078-665d-6c11-2999": "rampager-fists"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Grenades", "Kroot", "Krootox Rampagers"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Mounted", "Grenades", "Kroot", "Krootox Rampagers", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[3, null, 85, 1, 2], [4, 6, 170, 1, 2], [3, null, 95, 3, null], [4, 6, 180, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["kroot-linebreakers-tau-empire", "scouts"],
+      profiles: [{ name: "Krootox Rampagers", stats: { M: "7\"", T: "6", SV: "5+", W: "5", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "50mm",
+      weapons: [
+        {
+          id: "hunting-blades",
+          name: "Hunting blades",
+          type: "melee",
+          profiles: [{ name: "Hunting blades", range: "Melee", a: "3", skill: "3+", s: "4", ap: "-1", d: "1", abilities: ["Lance"] }]
+        },
+        {
+          id: "kroot-pistol-and-hunting-javelins",
+          name: "Kroot pistol and hunting javelins",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Kroot pistol and hunting javelins",
+              range: "12\"",
+              a: "2",
+              skill: "4+",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Assault", "Pistol"]
+            }
+          ]
+        },
+        {
+          id: "rampager-fists",
+          name: "Rampager fists",
+          type: "melee",
+          profiles: [
+            {
+              name: "Rampager fists",
+              range: "Melee",
+              a: "4",
+              skill: "3+",
+              s: "6",
+              ap: "-1",
+              d: "2",
+              abilities: ["Extra Attacks", "Sustained Hits 1"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "kroot-linebreakers-tau-empire",
+          name: "Kroot Linebreakers",
+          label: "Kroot Linebreakers",
+          kind: "unit",
+          wargear: null,
+          phases: ["charge"],
+          text: "When this unit ends a Charge move:\n  - Select one enemy unit that is within Engagement Range of this unit:\n    - Roll one D6 for each friendly model in this unit that is within Engagement Range of the selected unit: for each 4+, that unit suffers D3 mortal wounds.\n    - If one or more enemy models destroyed, that unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 7\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Krootox Rampagers",
+          min: 3,
+          max: 6,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "hunting-blades": "Hunting blades",
+        "kroot-pistol-and-hunting-javelins": "Kroot pistol and hunting javelins",
+        "rampager-fists": "Rampager fists"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Krootox Rampagers",
+            label: "Krootox Rampagers",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["hunting-blades", 1], ["kroot-pistol-and-hunting-javelins", 1], ["rampager-fists", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["hunting-blades", 1], ["kroot-pistol-and-hunting-javelins", 1], ["rampager-fists", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 4,
+          splits: [
+            {
+              rows: [4],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [5],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [6],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] },
+                    { mode: "regular", picks: [[0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "krootox-riders",
+      name: "Krootox Riders",
+      aliases: [],
+      bsdata: ["c523-a2e2-a398-ea00"],
+      itemRefs: {
+        "2b7a-8436-43c4-2378": "close-combat-weapon",
+        "8f2d-16cf-222b-266d": "krootox-fists",
+        "c01e-d8bf-fe0d-11cc": "krootox-fists",
+        "2fb8-f39-4432-ff3d": "repeater-cannon",
+        "55a6-ac3b-f686-73a1": "tanglecannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Mounted", "Grenades", "Kroot", "Krootox Riders"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Mounted", "Grenades", "Kroot", "Krootox Riders", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 45, null, null], [2, null, 60, null, null], [3, null, 90, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["kroot-packmates-tau-empire", "scouts"],
+      profiles: [{ name: "Krootox Riders", stats: { M: "7\"", T: "6", SV: "5+", W: "5", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "50mm",
+      weapons: [
+        {
+          id: "close-combat-weapon",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "2", skill: "3+", s: "4", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "krootox-fists",
+          name: "Krootox fists",
+          type: "melee",
+          profiles: [{ name: "Krootox fists", range: "Melee", a: "4", skill: "3+", s: "6", ap: "-1", d: "2", abilities: ["Extra Attacks"] }]
+        },
+        {
+          id: "repeater-cannon",
+          name: "Repeater cannon",
+          type: "ranged",
+          profiles: [{ name: "Repeater cannon", range: "36\"", a: "2", skill: "4+", s: "7", ap: "-1", d: "2", abilities: ["Rapid Fire 2"] }]
+        },
+        {
+          id: "tanglecannon",
+          name: "Tanglecannon",
+          type: "ranged",
+          profiles: [
+            { name: "Tanglecannon", range: "36\"", a: "D6+1", skill: "4+", s: "6", ap: "0", d: "1", abilities: ["Blast", "Heavy"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "kroot-packmates-tau-empire",
+          name: "Kroot Packmates",
+          label: "Kroot Packmates",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "Once per turn, during your opponent's Shooting phase, if this unit has selected a friendly KROOT INFANTRY unit within 6\" other than this unit as a target:\n  - This unit is eligible to shoot as if it were your Shooting phase.\n  - This unit must target the triggering unit with ranged attacks.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 7\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Krootox Rider",
+          min: 1,
+          max: 3,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "close-combat-weapon": "Close combat weapon",
+        "krootox-fists": "Krootox fists",
+        "repeater-cannon": "Repeater cannon",
+        tanglecannon: "Tanglecannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Krootox Rider",
+            label: "Krootox Rider",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["close-combat-weapon", 1], ["krootox-fists", 1], ["repeater-cannon", 1]],
+                  [["close-combat-weapon", 1], ["krootox-fists", 1], ["tanglecannon", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon", 1], ["krootox-fists", 1], ["repeater-cannon", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        { models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] },
+        {
+          models: 2,
+          splits: [{ rows: [2], loadout: { rows: [[{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]], unit: [] } }]
+        },
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }, { mode: "regular", picks: [[0]] }]],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "manta",
+      name: "Manta",
+      aliases: [],
+      bsdata: ["8e75-7545-e43b-7c67"],
+      itemRefs: {
+        "c1a6-3a75-d0fb-ed95": "armoured-hull",
+        "d909-7fc2-da32-a4be": "heavy-rail-cannon",
+        "00c8-825e-2bc4-bba5": "ion-cannon",
+        "c1d2-b6ec-202f-9aeb": "ion-cannon",
+        "fa79-3ad1-a29b-e16e": "ion-cannon",
+        "150d-3afa-7676-a225": "long-barrelled-burst-cannon-array",
+        "3535-5405-3607-1574": "missile-pod",
+        "8290-c852-cce9-d50e": "missile-pod",
+        "e77d-2117-f780-9f73": "missile-pod",
+        "3a30-cb51-c88c-255f": "seeker-missile"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Aircraft", "Fly", "Titanic", "Transport", "Markerlight", "Manta", "Frame"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Vehicle", "Aircraft", "Fly", "Titanic", "Transport", "Markerlight", "Manta", "Frame", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 2100, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "aggressive-deployment-tau-empire",
+        "air-caste-colossus-tau-empire",
+        "deadly-demise",
+        "hover",
+        "damaged",
+        "for-the-greater-good-tau-empire"
+      ],
+      profiles: [{ name: "Manta", stats: { M: "40\"", T: "14", SV: "2+", W: "60", LD: "7+", OC: "-", INV: "5+" }, notes: "" }],
+      base: "Unique",
+      weapons: [
+        {
+          id: "armoured-hull",
+          name: "Armoured hull",
+          type: "melee",
+          profiles: [{ name: "Armoured hull", range: "Melee", a: "8", skill: "5+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "heavy-rail-cannon",
+          name: "Heavy rail cannon",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Heavy rail cannon",
+              range: "120\"",
+              a: "1",
+              skill: "4+",
+              s: "26",
+              ap: "-5",
+              d: "12",
+              abilities: ["Devastating Wounds"]
+            }
+          ]
+        },
+        {
+          id: "ion-cannon",
+          name: "Ion cannon",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "60\"", a: "D6+3", skill: "4+", s: "7", ap: "-1", d: "2", abilities: ["Blast"] },
+            { name: "Overcharge", range: "60\"", a: "D6+3", skill: "4+", s: "8", ap: "-2", d: "3", abilities: ["Blast", "Hazardous"] }
+          ]
+        },
+        {
+          id: "long-barrelled-burst-cannon-array",
+          name: "Long-barrelled burst cannon array",
+          type: "ranged",
+          profiles: [
+            { name: "Long-barrelled burst cannon array", range: "24\"", a: "32", skill: "4+", s: "6", ap: "-1", d: "1", abilities: [] }
+          ]
+        },
+        {
+          id: "missile-pod",
+          name: "Missile pod",
+          type: "ranged",
+          profiles: [{ name: "Missile pod", range: "30\"", a: "2", skill: "4+", s: "7", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "seeker-missile",
+          name: "Seeker missile",
+          type: "ranged",
+          profiles: [{ name: "Seeker missile", range: "48\"", a: "1", skill: "4+", s: "14", ap: "-3", d: "D6+1", abilities: ["One Shot"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "aggressive-deployment-tau-empire",
+          name: "Aggressive Deployment",
+          label: "Aggressive Deployment",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "shooting", "fight"],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the end of the phase:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence (your Aggressive Deployment Target). Until the end of the phase, each time a friendly unit makes an attack against it, if the attacking unit disembarked from this Transport this turn, you can re-roll Wound rolls for attacks made by friendly models.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "air-caste-colossus-tau-empire",
+          name: "Air Caste Colossus",
+          label: "Air Caste Colossus",
+          kind: "unit",
+          wargear: null,
+          phases: ["command"],
+          text: "Each time you target this unit with a Stratagem, Stratagems that target this unit cost three times their stated CP cost.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 3D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "hover",
+          name: "Hover",
+          label: "Hover",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-20 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "for-the-greater-good-tau-empire",
+          name: "For the Greater Good",
+          label: "For the Greater Good",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 200, excluded: [] },
+      rows: [
+        {
+          name: "Manta",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-hull": "Armoured hull",
+        "heavy-rail-cannon": "Heavy rail cannon",
+        "ion-cannon": "Ion cannon",
+        "long-barrelled-burst-cannon-array": "Long-barrelled burst cannon array",
+        "missile-pod": "Missile pod",
+        "seeker-missile": "Seeker missile"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Manta",
+            label: "Manta",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [
+                    ["armoured-hull", 1],
+                    ["heavy-rail-cannon", 2],
+                    ["ion-cannon", 6],
+                    ["long-barrelled-burst-cannon-array", 2],
+                    ["missile-pod", 2],
+                    ["seeker-missile", 10]
+                  ]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [
+              ["armoured-hull", 1],
+              ["heavy-rail-cannon", 2],
+              ["ion-cannon", 6],
+              ["long-barrelled-burst-cannon-array", 2],
+              ["missile-pod", 2],
+              ["seeker-missile", 10]
+            ],
+            bare: 0,
+            caps: [["armoured-hull", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "pathfinder-team",
+      name: "Pathfinder Team",
+      aliases: [],
+      bsdata: ["2598-d700-9952-e439"],
+      itemRefs: {
+        "de0b-0da1-d97e-8d59": "close-combat-weapon-pathfinder-team",
+        "8cea-1395-699c-a0d0": "ion-rifle",
+        "4e2b-de81-733a-721d": "pulse-carbine",
+        "fcad-3a78-5a92-28a5": "pulse-carbine",
+        "4310-a1ce-dde7-70e3": "pulse-pistol",
+        "3b6d-9334-60ea-729b": "rail-rifle",
+        "6af0-a6dd-ddeb-4178": "semi-automatic-grenade-launcher"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Grenades", "Markerlight", "Pathfinder Team"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Infantry", "Grenades", "Markerlight", "Pathfinder Team", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[10, null, 85, 1, 2], [10, null, 100, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [["ion-rifle", 5]],
+      abilityIds: [
+        "grav-inhibitor-drone-tau-empire",
+        "pulse-accelerator-drone-tau-empire",
+        "recon-drone-tau-empire",
+        "target-uploaded-tau-empire",
+        "scouts",
+        "gun-drone-tau-empire",
+        "marker-drone-tau-empire",
+        "shield-drone-tau-empire",
+        "for-the-greater-good-tau-empire"
+      ],
+      profiles: [{ name: "Pathfinder", stats: { M: "7\"", T: "3", SV: "4+", W: "1", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "25mm",
+      weapons: [
+        {
+          id: "close-combat-weapon-pathfinder-team",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "1", skill: "5+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "ion-rifle",
+          name: "Ion rifle",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "30\"", a: "3", skill: "5+", s: "7", ap: "-1", d: "1", abilities: ["Heavy"] },
+            { name: "Overcharge", range: "30\"", a: "3", skill: "5+", s: "8", ap: "-2", d: "2", abilities: ["Hazardous", "Heavy"] }
+          ]
+        },
+        {
+          id: "pulse-carbine",
+          name: "Pulse carbine",
+          type: "ranged",
+          profiles: [{ name: "Pulse carbine", range: "20\"", a: "2", skill: "4+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "pulse-pistol",
+          name: "Pulse pistol",
+          type: "ranged",
+          profiles: [{ name: "Pulse pistol", range: "12\"", a: "1", skill: "4+", s: "5", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "rail-rifle",
+          name: "Rail rifle",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Rail rifle",
+              range: "30\"",
+              a: "1",
+              skill: "5+",
+              s: "10",
+              ap: "-4",
+              d: "3",
+              abilities: ["Devastating Wounds", "Heavy"]
+            }
+          ]
+        },
+        {
+          id: "semi-automatic-grenade-launcher",
+          name: "Semi-automatic grenade launcher",
+          type: "ranged",
+          profiles: [
+            { name: "Fusion", range: "18\"", a: "1", skill: "4+", s: "6", ap: "-1", d: "3", abilities: [] },
+            {
+              name: "EMP",
+              range: "18\"",
+              a: "1",
+              skill: "4+",
+              s: "3",
+              ap: "0",
+              d: "1",
+              abilities: ["Anti-Vehicle 4+", "Devastating Wounds"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "grav-inhibitor-drone-tau-empire",
+          name: "Grav-inhibitor Drone",
+          label: "Grav-inhibitor Drone",
+          kind: "unit",
+          wargear: "grav-inhibitor-drone",
+          phases: [],
+          text: "For the rest of the battle, subtract 2 from the target's Charge rolls.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "pulse-accelerator-drone-tau-empire",
+          name: "Pulse Accelerator Drone",
+          label: "Pulse Accelerator Drone",
+          kind: "unit",
+          wargear: "pulse-accelerator-drone",
+          phases: ["shooting"],
+          text: "Add 6\" to the Range characteristic of ranged pulse carbine weapons equipped by models in this unit.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "recon-drone-tau-empire",
+          name: "Recon Drone",
+          label: "Recon Drone",
+          kind: "unit",
+          wargear: "drone-burst-cannon-drone",
+          phases: ["shooting"],
+          text: "This model gains 1 Drone Burst Cannon weapon.\nThis unit gains the Infiltrators ability.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "target-uploaded-tau-empire",
+          name: "Target Uploaded",
+          label: "Target Uploaded",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "While the target is Spotted:\n  - Improve this unit's Ballistic Skill characteristic by 1.\n  - This unit's weapons gain [IGNORES COVER].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 7\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "gun-drone-tau-empire",
+          name: "Gun Drone",
+          label: "Gun Drone",
+          kind: "unit",
+          wargear: "gun-drone",
+          phases: ["shooting"],
+          text: "This model gains 1 Twin Pulse Carbine weapon.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "marker-drone-tau-empire",
+          name: "Marker Drone",
+          label: "Marker Drone",
+          kind: "unit",
+          wargear: "marker-drone",
+          phases: ["shooting"],
+          text: "This unit gains the MARKERLIGHT keyword.\nThis unit is eligible to act as an Observer even if it Advanced this turn.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "shield-drone-tau-empire",
+          name: "Shield Drone",
+          label: "Shield Drone",
+          kind: "unit",
+          wargear: "shield-drone",
+          phases: [],
+          text: "Add 1 to this model's Wounds characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "for-the-greater-good-tau-empire",
+          name: "For the Greater Good",
+          label: "For the Greater Good",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Pathfinder Shas\u2019ui",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Pathfinder",
+          min: 9,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "close-combat-weapon-pathfinder-team": "Close combat weapon",
+        "ion-rifle": "Ion rifle",
+        "pulse-carbine": "Pulse carbine",
+        "pulse-pistol": "Pulse pistol",
+        "rail-rifle": "Rail rifle",
+        "semi-automatic-grenade-launcher": "Semi-automatic grenade launcher",
+        "grav-inhibitor-drone": "Grav-inhibitor drone",
+        "pulse-accelerator-drone": "Pulse accelerator drone",
+        "recon-drone": "Recon drone",
+        "gun-drone": "Gun drone",
+        "marker-drone": "Marker drone",
+        "shield-drone": "Shield Drone"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Pathfinder Shas\u2019ui",
+            label: "Pathfinder Shas\u2019ui",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[], [["grav-inhibitor-drone", 1]], [["pulse-accelerator-drone", 1]], [["recon-drone", 1]]]
+              },
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon-pathfinder-team", 1], ["pulse-pistol", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["pulse-carbine", 1], ["semi-automatic-grenade-launcher", 1]], [["pulse-carbine", 1]]]
+              },
+              { picks: 2, repeats: true, choices: [[], [["gun-drone", 1]], [["marker-drone", 1]], [["shield-drone", 1]]] }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon-pathfinder-team", 1], ["pulse-carbine", 1], ["pulse-pistol", 1]],
+            bare: 0,
+            caps: [
+              ["close-combat-weapon-pathfinder-team", 1],
+              ["grav-inhibitor-drone", 1],
+              ["pulse-accelerator-drone", 1],
+              ["pulse-carbine", 1],
+              ["pulse-pistol", 1],
+              ["recon-drone", 1],
+              ["semi-automatic-grenade-launcher", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Pathfinder",
+            label: "Pathfinder",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon-pathfinder-team", 1], ["pulse-pistol", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["ion-rifle", 1]],
+                  [["pulse-carbine", 1], ["semi-automatic-grenade-launcher", 1]],
+                  [["pulse-carbine", 1]],
+                  [["rail-rifle", 1]]
+                ]
+              }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon-pathfinder-team", 1], ["pulse-carbine", 1], ["pulse-pistol", 1]],
+            bare: 0,
+            caps: [["semi-automatic-grenade-launcher", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: null, points: [[0, 1, null]], choices: [[["pulse-carbine", 1], ["semi-automatic-grenade-launcher", 1]]] },
+          { row: null, points: [[0, 2, null]], choices: [[["gun-drone", 1]], [["marker-drone", 1]], [["shield-drone", 1]]] },
+          { row: "Pathfinder", points: [[0, 3, null]], choices: [[["ion-rifle", 1]], [["rail-rifle", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0], [1], [0, 0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [2]] },
+                    { mode: "regular", picks: [[0], [2]] },
+                    { mode: "regular", picks: [[0], [2]] },
+                    { mode: "regular", picks: [[0], [2]] },
+                    { mode: "regular", picks: [[0], [2]] },
+                    { mode: "regular", picks: [[0], [2]] },
+                    { mode: "regular", picks: [[0], [2]] },
+                    { mode: "regular", picks: [[0], [2]] },
+                    { mode: "regular", picks: [[0], [2]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "piranhas",
+      name: "Piranhas",
+      aliases: [],
+      bsdata: ["ad2-6549-8a19-d745", "fe61-6f7e-e7e8-f6ce"],
+      itemRefs: {
+        "b77b-33fb-425d-60de": "armoured-hull-piranhas",
+        "af16-2b3c-31c7-a7b8": "piranha-burst-cannon",
+        "fe73-7631-4dca-96d7": "piranha-fusion-blaster",
+        "3a30-cb51-c88c-255f": "seeker-missile",
+        "1ad0-be27-ab4c-3459": "twin-pulse-carbine",
+        "f532-7ffd-02fe-6af8": "twin-pulse-carbine"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Fly", "Piranhas", "Frame"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Vehicle", "Fly", "Piranhas", "Frame", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [
+        [1, null, 65, 1, 2],
+        [2, null, 110, 1, 2],
+        [3, null, 165, 1, 2],
+        [1, null, 75, 3, null],
+        [2, null, 120, 3, null],
+        [3, null, 175, 3, null]
+      ],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["deadly-demise", "drone-harassment-tactics-tau-empire", "scouts", "for-the-greater-good-tau-empire"],
+      profiles: [{ name: "Piranhas", stats: { M: "14\"", T: "7", SV: "4+", W: "7", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "Flying base (large)",
+      weapons: [
+        {
+          id: "armoured-hull-piranhas",
+          name: "Armoured hull",
+          type: "melee",
+          profiles: [{ name: "Armoured hull", range: "Melee", a: "2", skill: "5+", s: "4", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "piranha-burst-cannon",
+          name: "Piranha burst cannon",
+          type: "ranged",
+          profiles: [{ name: "Piranha burst cannon", range: "18\"", a: "4", skill: "4+", s: "6", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "piranha-fusion-blaster",
+          name: "Piranha fusion blaster",
+          type: "ranged",
+          profiles: [
+            { name: "Piranha fusion blaster", range: "12\"", a: "1", skill: "4+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 4"] }
+          ]
+        },
+        {
+          id: "seeker-missile",
+          name: "Seeker missile",
+          type: "ranged",
+          profiles: [{ name: "Seeker missile", range: "48\"", a: "1", skill: "4+", s: "14", ap: "-3", d: "D6+1", abilities: ["One Shot"] }]
+        },
+        {
+          id: "twin-pulse-carbine",
+          name: "Twin pulse carbine",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin pulse carbine",
+              range: "20\"",
+              a: "2",
+              skill: "4+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Assault", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise 1",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "drone-harassment-tactics-tau-empire",
+          name: "Drone Harassment Tactics",
+          label: "Drone Harassment Tactics",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "At the end of your Movement phase, select one enemy unit within 12\" of this unit. That unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 9\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "for-the-greater-good-tau-empire",
+          name: "For the Greater Good",
+          label: "For the Greater Good",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Piranha",
+          min: 1,
+          max: 3,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-hull-piranhas": "Armoured hull",
+        "piranha-burst-cannon": "Piranha burst cannon",
+        "piranha-fusion-blaster": "Piranha fusion blaster",
+        "seeker-missile": "Seeker missile",
+        "twin-pulse-carbine": "Twin pulse carbine"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Piranha",
+            label: "Piranha",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["armoured-hull-piranhas", 1], ["twin-pulse-carbine", 2]]] },
+              { picks: 1, repeats: false, choices: [[["piranha-burst-cannon", 1]], [["piranha-fusion-blaster", 1]]] },
+              { picks: 2, repeats: true, choices: [[], [["seeker-missile", 1]]] }
+            ],
+            alternate: [],
+            template: [["armoured-hull-piranhas", 1], ["piranha-burst-cannon", 1], ["twin-pulse-carbine", 2]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        { models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [0, 0]] }]], unit: [] } }] },
+        {
+          models: 2,
+          splits: [
+            {
+              rows: [2],
+              loadout: {
+                rows: [[{ mode: "regular", picks: [[0], [0], [0, 0]] }, { mode: "regular", picks: [[0], [0], [0, 0]] }]],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 3,
+          splits: [
+            {
+              rows: [3],
+              loadout: {
+                rows: [
+                  [
+                    { mode: "regular", picks: [[0], [0], [0, 0]] },
+                    { mode: "regular", picks: [[0], [0], [0, 0]] },
+                    { mode: "regular", picks: [[0], [0], [0, 0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "razorshark-strike-fighter",
+      name: "Razorshark Strike Fighter",
+      aliases: [],
+      bsdata: ["cac0-2569-67c8-f492"],
+      itemRefs: {
+        "e5b9-7fe9-4792-3e31": "accelerator-burst-cannon",
+        "f2bd-0132-eee3-7311": "armoured-hull-razorshark-strike-fighter",
+        "3535-5405-3607-1574": "missile-pod",
+        "8290-c852-cce9-d50e": "missile-pod",
+        "e77d-2117-f780-9f73": "missile-pod",
+        "4124-9c2b-ec89-c63": "quad-ion-turret",
+        "3a30-cb51-c88c-255f": "seeker-missile"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Aircraft", "Fly", "Razorshark Strike Fighter"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Vehicle", "Aircraft", "Fly", "Razorshark Strike Fighter", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 160, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["ground-strike-fighter-tau-empire", "deadly-demise", "damaged", "for-the-greater-good-tau-empire"],
+      profiles: [
+        { name: "Razorshark Strike Fighter", stats: { M: "-", T: "10", SV: "3+", W: "12", LD: "7+", OC: "-", INV: "-" }, notes: "" }
+      ],
+      base: "120 x 92mm",
+      weapons: [
+        {
+          id: "accelerator-burst-cannon",
+          name: "Accelerator burst cannon",
+          type: "ranged",
+          profiles: [{ name: "Accelerator burst cannon", range: "18\"", a: "4", skill: "4+", s: "6", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "armoured-hull-razorshark-strike-fighter",
+          name: "Armoured hull",
+          type: "melee",
+          profiles: [{ name: "Armoured hull", range: "Melee", a: "3", skill: "5+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "missile-pod",
+          name: "Missile pod",
+          type: "ranged",
+          profiles: [{ name: "Missile pod", range: "30\"", a: "2", skill: "4+", s: "7", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "quad-ion-turret",
+          name: "Quad ion turret",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "30\"", a: "8", skill: "4+", s: "7", ap: "-1", d: "1", abilities: ["Twin-linked"] },
+            { name: "Overcharge", range: "30\"", a: "8", skill: "4+", s: "8", ap: "-2", d: "2", abilities: ["Hazardous", "Twin-linked"] }
+          ]
+        },
+        {
+          id: "seeker-missile",
+          name: "Seeker missile",
+          type: "ranged",
+          profiles: [{ name: "Seeker missile", range: "48\"", a: "1", skill: "4+", s: "14", ap: "-3", d: "D6+1", abilities: ["One Shot"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "ground-strike-fighter-tau-empire",
+          name: "Ground Strike Fighter",
+          label: "Ground Strike Fighter",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While making ranged attacks against a unit that is not a FLY, add 1 to this model's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "for-the-greater-good-tau-empire",
+          name: "For the Greater Good",
+          label: "For the Greater Good",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Razorshark Strike Fighter",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "accelerator-burst-cannon": "Accelerator burst cannon",
+        "armoured-hull-razorshark-strike-fighter": "Armoured hull",
+        "missile-pod": "Missile pod",
+        "quad-ion-turret": "Quad ion turret",
+        "seeker-missile": "Seeker missile"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Razorshark Strike Fighter",
+            label: "Razorshark Strike Fighter",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["accelerator-burst-cannon", 1]], [["missile-pod", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["armoured-hull-razorshark-strike-fighter", 1], ["quad-ion-turret", 1], ["seeker-missile", 2]]]
+              }
+            ],
+            alternate: [],
+            template: [
+              ["accelerator-burst-cannon", 1],
+              ["armoured-hull-razorshark-strike-fighter", 1],
+              ["quad-ion-turret", 1],
+              ["seeker-missile", 2]
+            ],
+            bare: 0,
+            caps: [
+              ["accelerator-burst-cannon", 1],
+              ["armoured-hull-razorshark-strike-fighter", 1],
+              ["missile-pod", 1],
+              ["quad-ion-turret", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "riptide-battlesuit",
+      name: "Riptide Battlesuit",
+      aliases: [],
+      bsdata: ["5d8f-5530-263d-651b"],
+      itemRefs: {
+        "d731-8997-c962-5bba": "heavy-burst-cannon",
+        "fac9-3d5c-53c2-b08c": "ion-accelerator",
+        "d41c-dfc2-1b8d-710c": "riptide-fists",
+        "c166-1c3f-6109-269f": "twin-fusion-blaster",
+        "8e14-cb42-28a4-0948": "twin-plasma-rifle",
+        "e1e7-c9cc-715c-3415": "twin-smart-missile-system-riptide-battlesuit"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Fly", "Battlesuit", "Riptide", "Riptide Battlesuit"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Vehicle", "Walker", "Fly", "Battlesuit", "Riptide", "Riptide Battlesuit", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 190, 1, 2], [1, null, 220, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [["ion-accelerator", 25]],
+      abilityIds: [
+        "battlesuit-support-system-riptide-battlesuit-tau-empire",
+        "deadly-demise",
+        "missile-drone-tau-empire",
+        "nova-charge-tau-empire",
+        "weapon-support-system-riptide-battlesuit-tau-empire",
+        "damaged",
+        "for-the-greater-good-tau-empire"
+      ],
+      profiles: [{ name: "Riptide Battlesuit", stats: { M: "10\"", T: "9", SV: "2+", W: "14", LD: "7+", OC: "4", INV: "4+" }, notes: "" }],
+      base: "120 x 92mm",
+      weapons: [
+        {
+          id: "heavy-burst-cannon",
+          name: "Heavy burst cannon",
+          type: "ranged",
+          profiles: [{ name: "Heavy burst cannon", range: "36\"", a: "12", skill: "4+", s: "6", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "ion-accelerator",
+          name: "Ion accelerator",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "72\"", a: "6", skill: "4+", s: "9", ap: "-2", d: "3", abilities: [] },
+            { name: "Overcharge", range: "72\"", a: "6", skill: "4+", s: "10", ap: "-3", d: "4", abilities: ["Hazardous"] }
+          ]
+        },
+        {
+          id: "riptide-fists",
+          name: "Riptide fists",
+          type: "melee",
+          profiles: [{ name: "Riptide fists", range: "Melee", a: "6", skill: "5+", s: "6", ap: "0", d: "2", abilities: [] }]
+        },
+        {
+          id: "twin-fusion-blaster",
+          name: "Twin fusion blaster",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin fusion blaster",
+              range: "12\"",
+              a: "1",
+              skill: "4+",
+              s: "9",
+              ap: "-4",
+              d: "D6",
+              abilities: ["Melta 2", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "twin-plasma-rifle",
+          name: "Twin plasma rifle",
+          type: "ranged",
+          profiles: [
+            { name: "Twin plasma rifle", range: "18\"", a: "1", skill: "4+", s: "8", ap: "-3", d: "3", abilities: ["Twin-linked"] }
+          ]
+        },
+        {
+          id: "twin-smart-missile-system-riptide-battlesuit",
+          name: "Twin smart missile system",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin smart missile system",
+              range: "30\"",
+              a: "3",
+              skill: "4+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Indirect Fire", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "battlesuit-support-system-riptide-battlesuit-tau-empire",
+          name: "Battlesuit Support System",
+          label: "Battlesuit Support System",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "This model is eligible to shoot in a turn in which it Fell Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "missile-drone-tau-empire",
+          name: "Missile Drone",
+          label: "Missile Drone",
+          kind: "unit",
+          wargear: "missile-drone",
+          phases: ["shooting"],
+          text: "This model gains 1 Missile Pod weapon.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "nova-charge-tau-empire",
+          name: "Nova Charge",
+          label: "Nova Charge",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "When this unit is selected to shoot, once per battle per unit, during your Shooting phase, until the end of the phase:\n  - Select one ranged weapon equipped by this model; the effects below refer to it as the selected weapon.\n  - The selected ranged weapon equipped by this model gains [DEVASTATING WOUNDS].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "weapon-support-system-riptide-battlesuit-tau-empire",
+          name: "Weapon Support System",
+          label: "Weapon Support System",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "You can use this ability: While making ranged attacks, this unit ignores any modifiers to its Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "for-the-greater-good-tau-empire",
+          name: "For the Greater Good",
+          label: "For the Greater Good",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Riptide Battlesuit",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "heavy-burst-cannon": "Heavy burst cannon",
+        "ion-accelerator": "Ion accelerator",
+        "riptide-fists": "Riptide fists",
+        "twin-fusion-blaster": "Twin fusion blaster",
+        "twin-plasma-rifle": "Twin plasma rifle",
+        "twin-smart-missile-system-riptide-battlesuit": "Twin smart missile system",
+        "missile-drone": "Missile Drone"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Riptide Battlesuit",
+            label: "Riptide Battlesuit",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["heavy-burst-cannon", 1]], [["ion-accelerator", 1]]] },
+              { picks: 1, repeats: false, choices: [[["riptide-fists", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["twin-fusion-blaster", 1]], [["twin-plasma-rifle", 1]], [["twin-smart-missile-system-riptide-battlesuit", 1]]]
+              },
+              { picks: 2, repeats: true, choices: [[], [["missile-drone", 1]]] }
+            ],
+            alternate: [],
+            template: [["heavy-burst-cannon", 1], ["riptide-fists", 1], ["twin-plasma-rifle", 1]],
+            bare: 0,
+            caps: [
+              ["heavy-burst-cannon", 1],
+              ["ion-accelerator", 1],
+              ["riptide-fists", 1],
+              ["twin-fusion-blaster", 1],
+              ["twin-plasma-rifle", 1],
+              ["twin-smart-missile-system-riptide-battlesuit", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [1], [0, 0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "sky-ray-gunship",
+      name: "Sky Ray Gunship",
+      aliases: [],
+      bsdata: ["bfe0-2e9f-6f57-b48f"],
+      itemRefs: {
+        "e5b9-7fe9-4792-3e31": "accelerator-burst-cannon",
+        "f2bd-0132-eee3-7311": "armoured-hull-sky-ray-gunship",
+        "cd24-168c-be83-b8d8": "seeker-missile-rack",
+        "0e88-5a0e-bf04-1937": "smart-missile-system",
+        "1ad0-be27-ab4c-3459": "twin-pulse-carbine",
+        "f532-7ffd-02fe-6af8": "twin-pulse-carbine"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Fly", "Markerlight", "Sky Ray Gunship", "Frame"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Vehicle", "Fly", "Markerlight", "Sky Ray Gunship", "Frame", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 140, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "targeting-array-tau-empire",
+        "velocity-tracker-tau-empire",
+        "deadly-demise",
+        "damaged",
+        "for-the-greater-good-tau-empire"
+      ],
+      profiles: [{ name: "Sky Ray Gunship", stats: { M: "10\"", T: "10", SV: "3+", W: "14", LD: "7+", OC: "3", INV: "-" }, notes: "" }],
+      base: "Flying base (large)",
+      weapons: [
+        {
+          id: "accelerator-burst-cannon",
+          name: "Accelerator burst cannon",
+          type: "ranged",
+          profiles: [{ name: "Accelerator burst cannon", range: "18\"", a: "4", skill: "4+", s: "6", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "armoured-hull-sky-ray-gunship",
+          name: "Armoured hull",
+          type: "melee",
+          profiles: [{ name: "Armoured hull", range: "Melee", a: "3", skill: "5+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "seeker-missile-rack",
+          name: "Seeker missile rack",
+          type: "ranged",
+          profiles: [
+            { name: "Seeker missile rack", range: "48\"", a: "3", skill: "4+", s: "14", ap: "-3", d: "D6+1", abilities: ["Twin-linked"] }
+          ]
+        },
+        {
+          id: "smart-missile-system",
+          name: "Smart missile system",
+          type: "ranged",
+          profiles: [
+            { name: "Smart missile system", range: "30\"", a: "3", skill: "4+", s: "5", ap: "0", d: "1", abilities: ["Indirect Fire"] }
+          ]
+        },
+        {
+          id: "twin-pulse-carbine",
+          name: "Twin pulse carbine",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin pulse carbine",
+              range: "20\"",
+              a: "2",
+              skill: "4+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Assault", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "targeting-array-tau-empire",
+          name: "Targeting Array",
+          label: "Targeting Array",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "When this model is selected to shoot, you can use this ability, until the end of the phase:\n  Choose one of the following:\n    - You can re-roll one Hit roll.\n    - You can re-roll one Wound roll.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "velocity-tracker-tau-empire",
+          name: "Velocity Tracker",
+          label: "Velocity Tracker",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While making ranged attacks against FLY targets, you can re-roll Hit rolls for attacks made by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-5 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "for-the-greater-good-tau-empire",
+          name: "For the Greater Good",
+          label: "For the Greater Good",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Sky Ray Gunship",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "accelerator-burst-cannon": "Accelerator burst cannon",
+        "armoured-hull-sky-ray-gunship": "Armoured hull",
+        "seeker-missile-rack": "Seeker missile rack",
+        "smart-missile-system": "Smart missile system",
+        "twin-pulse-carbine": "Twin pulse carbine"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Sky Ray Gunship",
+            label: "Sky Ray Gunship",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["accelerator-burst-cannon", 2]], [["smart-missile-system", 2]], [["twin-pulse-carbine", 2]]]
+              },
+              { picks: 1, repeats: false, choices: [[["armoured-hull-sky-ray-gunship", 1], ["seeker-missile-rack", 1]]] }
+            ],
+            alternate: [],
+            template: [["armoured-hull-sky-ray-gunship", 1], ["seeker-missile-rack", 1], ["twin-pulse-carbine", 2]],
+            bare: 0,
+            caps: [["armoured-hull-sky-ray-gunship", 1], ["seeker-missile-rack", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[2], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "stealth-battlesuits",
+      name: "Stealth Battlesuits",
+      aliases: [],
+      bsdata: ["5d3a-803e-7cbc-b2f1"],
+      itemRefs: {
+        "6cf1-5611-ba26-a9b1": "battlesuit-fists-stealth-battlesuits",
+        "1790-25b7-8264-f6ba": "burst-cannon",
+        "f836-d31-4688-d623": "fusion-blaster",
+        "4310-a1ce-dde7-70e3": "pulse-pistol"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Fly", "Battlesuit", "Grenades", "Markerlight", "Stealth", "Stealth Battlesuits"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Infantry", "Fly", "Battlesuit", "Grenades", "Markerlight", "Stealth", "Stealth Battlesuits", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 100, 1, 2], [5, null, 110, 3, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "forward-observers-tau-empire",
+        "homing-beacon-tau-empire",
+        "infiltrators",
+        "stealth",
+        "gun-drone-tau-empire",
+        "marker-drone-tau-empire",
+        "for-the-greater-good-tau-empire"
+      ],
+      profiles: [{ name: "Stealth Shas\u2019ui", stats: { M: "8\"", T: "4", SV: "3+", W: "2", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "32mm",
+      weapons: [
+        {
+          id: "battlesuit-fists-stealth-battlesuits",
+          name: "Battlesuit fists",
+          type: "melee",
+          profiles: [{ name: "Battlesuit fists", range: "Melee", a: "2", skill: "5+", s: "4", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "burst-cannon",
+          name: "Burst cannon",
+          type: "ranged",
+          profiles: [{ name: "Burst cannon", range: "18\"", a: "4", skill: "4+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "fusion-blaster",
+          name: "Fusion blaster",
+          type: "ranged",
+          profiles: [{ name: "Fusion blaster", range: "12\"", a: "1", skill: "4+", s: "9", ap: "-4", d: "D6", abilities: ["Melta 2"] }]
+        },
+        {
+          id: "pulse-pistol",
+          name: "Pulse pistol",
+          type: "ranged",
+          profiles: [{ name: "Pulse pistol", range: "12\"", a: "1", skill: "4+", s: "5", ap: "0", d: "1", abilities: ["Pistol"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "forward-observers-tau-empire",
+          name: "Forward Observers",
+          label: "Forward Observers",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "Each time this unit becomes observer, while making ranged attacks, if the attacking unit is Guided, while the target is Spotted, until the end of the phase:\n  - You can re-roll Hit rolls of 1 for attacks made by friendly units.\n  - You can re-roll Wound rolls of 1 for attacks made by friendly units.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "homing-beacon-tau-empire",
+          name: "Homing Beacon",
+          label: "Homing Beacon",
+          kind: "unit",
+          wargear: "homing-beacon",
+          phases: ["command"],
+          text: "Stratagems that target this model cost 0 CP.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "infiltrators",
+          name: "Infiltrators",
+          label: "Infiltrators",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "stealth",
+          name: "Stealth",
+          label: "Stealth",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "gun-drone-tau-empire",
+          name: "Gun Drone",
+          label: "Gun Drone",
+          kind: "unit",
+          wargear: "gun-drone",
+          phases: ["shooting"],
+          text: "This model gains 1 Twin Pulse Carbine weapon.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "marker-drone-tau-empire",
+          name: "Marker Drone",
+          label: "Marker Drone",
+          kind: "unit",
+          wargear: "marker-drone",
+          phases: ["shooting"],
+          text: "This unit gains the MARKERLIGHT keyword.\nThis unit is eligible to act as an Observer even if it Advanced this turn.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "for-the-greater-good-tau-empire",
+          name: "For the Greater Good",
+          label: "For the Greater Good",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Stealth Shas\u2019vre",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Stealth Shas\u2019ui",
+          min: 4,
+          max: 4,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "battlesuit-fists-stealth-battlesuits": "Battlesuit fists",
+        "burst-cannon": "Burst cannon",
+        "fusion-blaster": "Fusion blaster",
+        "pulse-pistol": "Pulse pistol",
+        "homing-beacon": "Homing beacon",
+        "gun-drone": "Gun drone",
+        "marker-drone": "Marker drone"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Stealth Shas\u2019vre",
+            label: "Stealth Shas\u2019vre",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["pulse-pistol", 1]]] },
+              { picks: 1, repeats: false, choices: [[["battlesuit-fists-stealth-battlesuits", 1]]] },
+              { picks: 1, repeats: false, choices: [[["burst-cannon", 1]], [["fusion-blaster", 1]]] },
+              { picks: 2, repeats: true, choices: [[], [["gun-drone", 1], ["marker-drone", 1]], [["gun-drone", 1]], [["marker-drone", 1]]] }
+            ],
+            alternate: [],
+            template: [["battlesuit-fists-stealth-battlesuits", 1], ["burst-cannon", 1]],
+            bare: 0,
+            caps: [
+              ["battlesuit-fists-stealth-battlesuits", 1],
+              ["burst-cannon", 1],
+              ["fusion-blaster", 1],
+              ["gun-drone", 1],
+              ["marker-drone", 1],
+              ["pulse-pistol", 1]
+            ],
+            individual: false
+          },
+          {
+            name: "Stealth Shas\u2019ui",
+            label: "Stealth Shas\u2019ui",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["homing-beacon", 1]]] },
+              { picks: 1, repeats: false, choices: [[["battlesuit-fists-stealth-battlesuits", 1]]] },
+              { picks: 1, repeats: false, choices: [[["burst-cannon", 1]], [["fusion-blaster", 1]]] }
+            ],
+            alternate: [],
+            template: [["battlesuit-fists-stealth-battlesuits", 1], ["burst-cannon", 1]],
+            bare: 0,
+            caps: [["homing-beacon", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [{ row: null, points: [[0, 2, null]], choices: [[["fusion-blaster", 1]]] }],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0], [0], [0, 0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] },
+                    { mode: "regular", picks: [[0], [0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "stormsurge",
+      name: "Stormsurge",
+      aliases: [],
+      bsdata: ["439b-e08-4466-e162"],
+      itemRefs: {
+        "cf60-7be2-e5a8-767": "cluster-rocket-system",
+        "6e13-c32e-d336-c": "destroyer-missiles",
+        "b092-a7a6-2afc-99d1": "pulse-blast-cannon",
+        "317-c1c4-e623-8890": "pulse-driver-cannon",
+        "b413-48c2-13c8-9194": "thunderous-footfalls",
+        "e4ce-ed55-a1bd-9a6b": "twin-airbursting-fragmentation-projector",
+        "2526-2545-30a1-7685": "twin-burst-cannon",
+        "c1b5-d3b5-9765-7eb0": "twin-smart-missile-system",
+        "01e5-d685-1b0e-27d6": "twin-tau-flamer"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Titanic", "Towering", "Stormsurge"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Vehicle", "Walker", "Titanic", "Towering", "Stormsurge", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 375, 1, 1], [1, null, 400, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "heavy-walker-tau-empire",
+        "support-system-tau-empire",
+        "titan-killer-tau-empire",
+        "deadly-demise",
+        "damaged",
+        "damaged-objective-control",
+        "for-the-greater-good-tau-empire"
+      ],
+      profiles: [{ name: "Stormsurge", stats: { M: "8\"", T: "11", SV: "2+", W: "20", LD: "7+", OC: "6", INV: "4+" }, notes: "" }],
+      base: "170 x 109mm",
+      weapons: [
+        {
+          id: "cluster-rocket-system",
+          name: "Cluster rocket system",
+          type: "ranged",
+          profiles: [
+            { name: "Cluster rocket system", range: "48\"", a: "4D6", skill: "4+", s: "5", ap: "0", d: "1", abilities: ["Blast", "Heavy"] }
+          ]
+        },
+        {
+          id: "destroyer-missiles",
+          name: "Destroyer missiles",
+          type: "ranged",
+          profiles: [{ name: "Destroyer missiles", range: "72\"", a: "1", skill: "4+", s: "16", ap: "-4", d: "D6+2", abilities: ["Heavy"] }]
+        },
+        {
+          id: "pulse-blast-cannon",
+          name: "Pulse blast cannon",
+          type: "ranged",
+          profiles: [
+            { name: "Dispersed", range: "48\"", a: "6", skill: "4+", s: "10", ap: "-2", d: "4", abilities: ["Heavy"] },
+            { name: "Focused", range: "24\"", a: "2", skill: "4+", s: "24", ap: "-6", d: "12", abilities: ["Heavy"] }
+          ]
+        },
+        {
+          id: "pulse-driver-cannon",
+          name: "Pulse driver cannon",
+          type: "ranged",
+          profiles: [
+            { name: "Pulse driver cannon", range: "72\"", a: "D6+3", skill: "4+", s: "12", ap: "-3", d: "3", abilities: ["Blast", "Heavy"] }
+          ]
+        },
+        {
+          id: "thunderous-footfalls",
+          name: "Thunderous footfalls",
+          type: "melee",
+          profiles: [{ name: "Thunderous footfalls", range: "Melee", a: "3", skill: "5+", s: "8", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "twin-airbursting-fragmentation-projector",
+          name: "Twin airbursting fragmentation projector",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin airbursting fragmentation projector",
+              range: "24\"",
+              a: "D6",
+              skill: "4+",
+              s: "3",
+              ap: "0",
+              d: "1",
+              abilities: ["Blast", "Heavy", "Indirect Fire", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "twin-burst-cannon",
+          name: "Twin burst cannon",
+          type: "ranged",
+          profiles: [
+            { name: "Twin burst cannon", range: "18\"", a: "4", skill: "4+", s: "5", ap: "0", d: "1", abilities: ["Heavy", "Twin-linked"] }
+          ]
+        },
+        {
+          id: "twin-smart-missile-system",
+          name: "Twin smart missile system",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin smart missile system",
+              range: "30\"",
+              a: "3",
+              skill: "4+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Heavy", "Indirect Fire", "Twin-linked"]
+            }
+          ]
+        },
+        {
+          id: "twin-tau-flamer",
+          name: "Twin T\u2019au flamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Twin T\u2019au flamer",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "heavy-walker-tau-empire",
+          name: "Heavy Walker",
+          label: "Heavy Walker",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "When this unit ends a Normal, Advance or Fall Back move:\n  - This model can move over non-Titanic models as though they were not there, during its Normal, Advance and Fall Back moves.\n  - This model can move over terrain features 4\" or lower as though they were not there, during its Normal, Advance and Fall Back moves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "support-system-tau-empire",
+          name: "Support System",
+          label: "Support System",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "You can use this ability: While making ranged attacks, this unit ignores any modifiers to its Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "titan-killer-tau-empire",
+          name: "Titan-killer",
+          label: "Titan-killer",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "While making ranged attacks against TITANIC or TOWERING targets, you can re-roll Hit rolls for attacks made by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6+2",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-5 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -3 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "for-the-greater-good-tau-empire",
+          name: "For the Greater Good",
+          label: "For the Greater Good",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Stormsurge",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "cluster-rocket-system": "Cluster rocket system",
+        "destroyer-missiles": "Destroyer missiles",
+        "pulse-blast-cannon": "Pulse blast cannon",
+        "pulse-driver-cannon": "Pulse driver cannon",
+        "thunderous-footfalls": "Thunderous footfalls",
+        "twin-airbursting-fragmentation-projector": "Twin airbursting fragmentation projector",
+        "twin-burst-cannon": "Twin burst cannon",
+        "twin-smart-missile-system": "Twin smart missile system",
+        "twin-tau-flamer": "Twin T\u2019au flamer"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Stormsurge",
+            label: "Stormsurge",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["cluster-rocket-system", 1], ["destroyer-missiles", 1], ["thunderous-footfalls", 1], ["twin-smart-missile-system", 2]]
+                ]
+              },
+              { picks: 1, repeats: false, choices: [[["pulse-blast-cannon", 1]], [["pulse-driver-cannon", 1]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["twin-airbursting-fragmentation-projector", 1]], [["twin-burst-cannon", 1]], [["twin-tau-flamer", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [
+              ["cluster-rocket-system", 1],
+              ["destroyer-missiles", 1],
+              ["pulse-driver-cannon", 1],
+              ["thunderous-footfalls", 1],
+              ["twin-smart-missile-system", 2],
+              ["twin-tau-flamer", 1]
+            ],
+            bare: 0,
+            caps: [
+              ["cluster-rocket-system", 1],
+              ["destroyer-missiles", 1],
+              ["pulse-blast-cannon", 1],
+              ["pulse-driver-cannon", 1],
+              ["thunderous-footfalls", 1],
+              ["twin-airbursting-fragmentation-projector", 1],
+              ["twin-burst-cannon", 1],
+              ["twin-tau-flamer", 1]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [1], [2]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "strike-team",
+      name: "Strike Team",
+      aliases: [],
+      bsdata: ["acdd-2901-1a75-99f4"],
+      itemRefs: {
+        "de0b-0da1-d97e-8d59": "close-combat-weapon-strike-team",
+        "4e2b-de81-733a-721d": "pulse-carbine",
+        "fcad-3a78-5a92-28a5": "pulse-carbine",
+        "4310-a1ce-dde7-70e3": "pulse-pistol",
+        "b0cc-6a4b-ccbe-2668": "pulse-rifle",
+        "25f4-4559-c056-0e4e": "support-turret"
+      },
+      role: "battleline",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Battleline", "Grenades", "Markerlight", "Fire Warrior", "Strike Team"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Infantry", "Battleline", "Grenades", "Markerlight", "Fire Warrior", "Strike Team", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[10, null, 70, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "ds8-support-turret-tau-empire",
+        "guardian-drone-tau-empire",
+        "suppression-volley-tau-empire",
+        "gun-drone-tau-empire",
+        "marker-drone-tau-empire",
+        "shield-drone-tau-empire",
+        "for-the-greater-good-tau-empire"
+      ],
+      profiles: [{ name: "Fire Warrior", stats: { M: "6\"", T: "3", SV: "4+", W: "1", LD: "7+", OC: "2", INV: "-" }, notes: "" }],
+      base: "25mm",
+      weapons: [
+        {
+          id: "close-combat-weapon-strike-team",
+          name: "Close combat weapon",
+          type: "melee",
+          profiles: [{ name: "Close combat weapon", range: "Melee", a: "1", skill: "5+", s: "3", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "pulse-carbine",
+          name: "Pulse carbine",
+          type: "ranged",
+          profiles: [{ name: "Pulse carbine", range: "20\"", a: "2", skill: "4+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "pulse-pistol",
+          name: "Pulse pistol",
+          type: "ranged",
+          profiles: [{ name: "Pulse pistol", range: "12\"", a: "1", skill: "4+", s: "5", ap: "0", d: "1", abilities: ["Pistol"] }]
+        },
+        {
+          id: "pulse-rifle",
+          name: "Pulse rifle",
+          type: "ranged",
+          profiles: [{ name: "Pulse rifle", range: "30\"", a: "1", skill: "4+", s: "5", ap: "0", d: "1", abilities: ["Rapid Fire 1"] }]
+        },
+        {
+          id: "support-turret",
+          name: "Support turret",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Support turret",
+              range: "30\"",
+              a: "2",
+              skill: "5+",
+              s: "5",
+              ap: "0",
+              d: "1",
+              abilities: ["Indirect Fire", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "ds8-support-turret-tau-empire",
+          name: "DS8 Support Turret",
+          label: "DS8 Support Turret",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "During the Movement phase, if this unit Remained Stationary this turn, until the start of your next Command phase, this model gains 1 Support Turret weapon.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "guardian-drone-tau-empire",
+          name: "Guardian Drone",
+          label: "Guardian Drone",
+          kind: "unit",
+          wargear: "guardian-drone",
+          phases: ["shooting"],
+          text: "Against ranged attacks, subtract 1 from the attacking unit's Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "suppression-volley-tau-empire",
+          name: "Suppression Volley",
+          label: "Suppression Volley",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "After this unit resolves its attacks, during your Shooting phase, until the start of your next turn:\n  - Select one enemy INFANTRY unit that was hit by an attack made by the triggering unit during that shooting sequence:\n    - While this unit is on the battlefield, that unit is Suppressed.\n    - While this unit is Suppressed, subtract 1 from that unit's Hit rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "gun-drone-tau-empire",
+          name: "Gun Drone",
+          label: "Gun Drone",
+          kind: "unit",
+          wargear: "gun-drone",
+          phases: ["shooting"],
+          text: "This model gains 1 Twin Pulse Carbine weapon.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "marker-drone-tau-empire",
+          name: "Marker Drone",
+          label: "Marker Drone",
+          kind: "unit",
+          wargear: "marker-drone",
+          phases: ["shooting"],
+          text: "This unit gains the MARKERLIGHT keyword.\nThis unit is eligible to act as an Observer even if it Advanced this turn.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "shield-drone-tau-empire",
+          name: "Shield Drone",
+          label: "Shield Drone",
+          kind: "unit",
+          wargear: "shield-drone",
+          phases: [],
+          text: "Add 1 to this model's Wounds characteristic.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "for-the-greater-good-tau-empire",
+          name: "For the Greater Good",
+          label: "For the Greater Good",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Fire Warrior Shas\u2019ui",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Fire Warrior",
+          min: 9,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "close-combat-weapon-strike-team": "Close combat weapon",
+        "pulse-carbine": "Pulse carbine",
+        "pulse-pistol": "Pulse pistol",
+        "pulse-rifle": "Pulse rifle",
+        "support-turret": "Support turret",
+        "guardian-drone": "Guardian Drone",
+        "gun-drone": "Gun drone",
+        "marker-drone": "Marker drone",
+        "shield-drone": "Shield Drone"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Fire Warrior Shas\u2019ui",
+            label: "Fire Warrior Shas\u2019ui",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon-strike-team", 1], ["pulse-pistol", 1], ["pulse-rifle", 1]]] },
+              {
+                picks: 2,
+                repeats: true,
+                choices: [[], [["guardian-drone", 1]], [["gun-drone", 1]], [["marker-drone", 1]], [["shield-drone", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon-strike-team", 1], ["pulse-pistol", 1], ["pulse-rifle", 1]],
+            bare: 0,
+            caps: [["close-combat-weapon-strike-team", 1], ["guardian-drone", 1], ["pulse-pistol", 1], ["pulse-rifle", 1]],
+            individual: false
+          },
+          {
+            name: "Fire Warrior",
+            label: "Fire Warrior",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["close-combat-weapon-strike-team", 1], ["pulse-pistol", 1]]] },
+              { picks: 1, repeats: false, choices: [[["pulse-carbine", 1]], [["pulse-rifle", 1]]] }
+            ],
+            alternate: [],
+            template: [["close-combat-weapon-strike-team", 1], ["pulse-pistol", 1], ["pulse-rifle", 1]],
+            bare: 0,
+            caps: [],
+            individual: false
+          }
+        ],
+        unitSlots: [{ picks: 1, repeats: false, choices: [[["support-turret", 1]]] }],
+        unitCaps: [["support-turret", 1]],
+        limits: [{ row: "Fire Warrior Shas\u2019ui", points: [[0, 1, null]], choices: [[["guardian-drone", 1]]] }],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0, 0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [1]] },
+                    { mode: "regular", picks: [[0], [1]] },
+                    { mode: "regular", picks: [[0], [1]] },
+                    { mode: "regular", picks: [[0], [1]] },
+                    { mode: "regular", picks: [[0], [1]] },
+                    { mode: "regular", picks: [[0], [1]] },
+                    { mode: "regular", picks: [[0], [1]] },
+                    { mode: "regular", picks: [[0], [1]] },
+                    { mode: "regular", picks: [[0], [1]] }
+                  ]
+                ],
+                unit: [[0]]
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "sun-shark-bomber",
+      name: "Sun Shark Bomber",
+      aliases: [],
+      bsdata: ["8d6a-3409-52db-a8c"],
+      itemRefs: {
+        "f2bd-0132-eee3-7311": "armoured-hull-sun-shark-bomber",
+        "3535-5405-3607-1574": "missile-pod",
+        "8290-c852-cce9-d50e": "missile-pod",
+        "e77d-2117-f780-9f73": "missile-pod",
+        "3a30-cb51-c88c-255f": "seeker-missile",
+        "7072-c47d-79b2-f80b": "twin-ion-rifle",
+        "9012-aa0b-5410-d607": "twin-missile-pod"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Aircraft", "Fly", "Sun Shark Bomber"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Vehicle", "Aircraft", "Fly", "Sun Shark Bomber", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 150, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["deadly-demise", "pulse-bombs-tau-empire", "damaged", "for-the-greater-good-tau-empire"],
+      profiles: [{ name: "Sun Shark Bomber", stats: { M: "-", T: "9", SV: "3+", W: "12", LD: "7+", OC: "-", INV: "-" }, notes: "" }],
+      base: "120 x 92mm",
+      weapons: [
+        {
+          id: "armoured-hull-sun-shark-bomber",
+          name: "Armoured hull",
+          type: "melee",
+          profiles: [{ name: "Armoured hull", range: "Melee", a: "3", skill: "5+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "missile-pod",
+          name: "Missile pod",
+          type: "ranged",
+          profiles: [{ name: "Missile pod", range: "30\"", a: "2", skill: "4+", s: "7", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "seeker-missile",
+          name: "Seeker missile",
+          type: "ranged",
+          profiles: [{ name: "Seeker missile", range: "48\"", a: "1", skill: "4+", s: "14", ap: "-3", d: "D6+1", abilities: ["One Shot"] }]
+        },
+        {
+          id: "twin-ion-rifle",
+          name: "Twin ion rifle",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "30\"", a: "3", skill: "4+", s: "7", ap: "-1", d: "1", abilities: ["Twin-linked"] },
+            { name: "Overcharge", range: "30\"", a: "3", skill: "4+", s: "8", ap: "-2", d: "2", abilities: ["Hazardous", "Twin-linked"] }
+          ]
+        },
+        {
+          id: "twin-missile-pod",
+          name: "Twin missile pod",
+          type: "ranged",
+          profiles: [{ name: "Twin missile pod", range: "30\"", a: "2", skill: "4+", s: "7", ap: "-1", d: "2", abilities: ["Twin-linked"] }]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "pulse-bombs-tau-empire",
+          name: "Pulse Bombs",
+          label: "Pulse Bombs",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "At the end of your opponent's Fight phase, select one enemy unit without the Lone Operative ability visible to this model that is within 24\" of this unit. Roll 6 D6: for each 4+, that unit suffers 1 mortal wound.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-4 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "for-the-greater-good-tau-empire",
+          name: "For the Greater Good",
+          label: "For the Greater Good",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Sun Shark Bomber",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-hull-sun-shark-bomber": "Armoured hull",
+        "missile-pod": "Missile pod",
+        "seeker-missile": "Seeker missile",
+        "twin-ion-rifle": "Twin ion rifle",
+        "twin-missile-pod": "Twin missile pod"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Sun Shark Bomber",
+            label: "Sun Shark Bomber",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["armoured-hull-sun-shark-bomber", 1], ["seeker-missile", 2], ["twin-ion-rifle", 2]]] },
+              { picks: 1, repeats: false, choices: [[["missile-pod", 1]], [["twin-missile-pod", 1]]] }
+            ],
+            alternate: [],
+            template: [["armoured-hull-sun-shark-bomber", 1], ["missile-pod", 1], ["seeker-missile", 2], ["twin-ion-rifle", 2]],
+            bare: 0,
+            caps: [["armoured-hull-sun-shark-bomber", 1], ["missile-pod", 1], ["twin-missile-pod", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "taunar-supremacy-armour",
+      name: "Ta\u2019unar Supremacy Armour",
+      aliases: [],
+      bsdata: ["16d6-79b5-817d-f084"],
+      itemRefs: {
+        "1790-25b7-8264-f6ba": "burst-cannon",
+        "8ce0-aef-a22a-959a": "crushing-feet",
+        "d975-3bdd-5c0b-40a8": "fragmentation-cluster-shell-launcher",
+        "989a-c4d7-9753-a99b": "fusion-eradicator",
+        "26c5-7e99-8af7-ae37": "heavy-rail-cannon-array",
+        "e79a-8717-2851-a335": "nexus-missile-launcher",
+        "8230-fd44-d610-eee3": "pulse-ordnance-driver",
+        "0e88-5a0e-bf04-1937": "smart-missile-system",
+        "88f3-ea64-a043-fe7a": "tri-axis-ion-cannon"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Titanic", "Towering", "Ta\u2019unar Supremacy Armour", "Frame"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Vehicle", "Walker", "Titanic", "Towering", "Ta\u2019unar Supremacy Armour", "Frame", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 790, 1, 1], [1, null, 890, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "coordinated-strike-tau-empire",
+        "deadly-demise",
+        "for-the-greater-good-tau-empire",
+        "super-heavy-walker",
+        "damaged",
+        "damaged-objective-control"
+      ],
+      profiles: [
+        { name: "Ta\u2019unar Supremacy Armour", stats: { M: "8\"", T: "13", SV: "2+", W: "30", LD: "7+", OC: "10", INV: "5+" }, notes: "" }
+      ],
+      base: "160mm",
+      weapons: [
+        {
+          id: "burst-cannon",
+          name: "Burst cannon",
+          type: "ranged",
+          profiles: [{ name: "Burst cannon", range: "18\"", a: "4", skill: "4+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "crushing-feet",
+          name: "Crushing feet",
+          type: "melee",
+          profiles: [{ name: "Crushing feet", range: "Melee", a: "6", skill: "5+", s: "8", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "fragmentation-cluster-shell-launcher",
+          name: "Fragmentation cluster shell launcher",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Fragmentation cluster shell launcher",
+              range: "24\"",
+              a: "2D6+6",
+              skill: "4+",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Blast"]
+            }
+          ]
+        },
+        {
+          id: "fusion-eradicator",
+          name: "Fusion eradicator",
+          type: "ranged",
+          profiles: [{ name: "Fusion eradicator", range: "24\"", a: "5", skill: "4+", s: "10", ap: "-4", d: "D6", abilities: ["Melta 3"] }]
+        },
+        {
+          id: "heavy-rail-cannon-array",
+          name: "Heavy rail cannon array",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Heavy rail cannon array",
+              range: "120\"",
+              a: "2",
+              skill: "4+",
+              s: "26",
+              ap: "-5",
+              d: "16",
+              abilities: ["Devastating Wounds", "Heavy"]
+            }
+          ]
+        },
+        {
+          id: "nexus-missile-launcher",
+          name: "Nexus missile launcher",
+          type: "ranged",
+          profiles: [{ name: "Nexus missile launcher", range: "36\"", a: "8", skill: "4+", s: "8", ap: "-3", d: "2", abilities: [] }]
+        },
+        {
+          id: "pulse-ordnance-driver",
+          name: "Pulse ordnance driver",
+          type: "ranged",
+          profiles: [
+            { name: "Pulse ordnance driver", range: "60\"", a: "8", skill: "4+", s: "5", ap: "-1", d: "3", abilities: ["Anti-Infantry 2+"] }
+          ]
+        },
+        {
+          id: "smart-missile-system",
+          name: "Smart missile system",
+          type: "ranged",
+          profiles: [
+            { name: "Smart missile system", range: "30\"", a: "3", skill: "4+", s: "5", ap: "0", d: "1", abilities: ["Indirect Fire"] }
+          ]
+        },
+        {
+          id: "tri-axis-ion-cannon",
+          name: "Tri-axis ion cannon",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "36\"", a: "D6+3", skill: "4+", s: "8", ap: "-2", d: "2", abilities: ["Blast"] },
+            { name: "Supercharge", range: "36\"", a: "D6+3", skill: "4+", s: "9", ap: "-3", d: "3", abilities: ["Blast", "Hazardous"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "coordinated-strike-tau-empire",
+          name: "Coordinated Strike",
+          label: "Coordinated Strike",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "If this model is Guided, while the target is Spotted, you can re-roll Hit rolls of 1 for attacks made by this model.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6+3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "for-the-greater-good-tau-empire",
+          name: "For the Greater Good",
+          label: "For the Greater Good",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "super-heavy-walker",
+          name: "Super-heavy Walker",
+          label: "Super-heavy Walker",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-10 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "damaged-objective-control",
+          name: "Damaged Objective Control",
+          label: "Damaged: -5 OC",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Ta\u2019unar Supremacy Armour",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "burst-cannon": "Burst cannon",
+        "crushing-feet": "Crushing feet",
+        "fragmentation-cluster-shell-launcher": "Fragmentation cluster shell launcher",
+        "fusion-eradicator": "Fusion eradicator",
+        "heavy-rail-cannon-array": "Heavy rail cannon array",
+        "nexus-missile-launcher": "Nexus missile launcher",
+        "pulse-ordnance-driver": "Pulse ordnance driver",
+        "smart-missile-system": "Smart missile system",
+        "tri-axis-ion-cannon": "Tri-axis ion cannon"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Ta\u2019unar Supremacy Armour",
+            label: "Ta\u2019unar Supremacy Armour",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["burst-cannon", 4], ["crushing-feet", 1], ["smart-missile-system", 4]]] },
+              {
+                picks: 1,
+                repeats: false,
+                choices: [
+                  [["fragmentation-cluster-shell-launcher", 1], ["heavy-rail-cannon-array", 1]],
+                  [["nexus-missile-launcher", 2]],
+                  [["pulse-ordnance-driver", 3]]
+                ]
+              },
+              { picks: 2, repeats: true, choices: [[["fusion-eradicator", 1]], [["tri-axis-ion-cannon", 1]]] }
+            ],
+            alternate: [],
+            template: [
+              ["burst-cannon", 4],
+              ["crushing-feet", 1],
+              ["fusion-eradicator", 1],
+              ["pulse-ordnance-driver", 3],
+              ["smart-missile-system", 4],
+              ["tri-axis-ion-cannon", 1]
+            ],
+            bare: 0,
+            caps: [
+              ["crushing-feet", 1],
+              ["fragmentation-cluster-shell-launcher", 1],
+              ["fusion-eradicator", 2],
+              ["heavy-rail-cannon-array", 1],
+              ["tri-axis-ion-cannon", 2]
+            ],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [2], [0, 1]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "the-twin-lance",
+      name: "The Twin Lance",
+      aliases: [],
+      bsdata: ["6623-c2cb-6705-580b"],
+      itemRefs: {
+        "ac40-7c6d-2fb1-2568": "fusion-eliminator",
+        "2f96-f83b-6666-197f": "ion-scattercannon",
+        "2064-6273-141b-2cd6": "shardstorm-burst-system",
+        "02f8-7b19-7f5e-7b88": "xv-pulse-pistol"
+      },
+      role: "epic-hero",
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Walker", "Fly", "Character", "Epic Hero", "Battlesuit", "The Twin Lance"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Vehicle", "Walker", "Fly", "Character", "Epic Hero", "Battlesuit", "The Twin Lance", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: true,
+      points: [[2, null, 240, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: [
+        "exemplars-of-montka-tau-empire",
+        "mv15-gun-drone-tau-empire",
+        "neocapacitor-shields-tau-empire",
+        "retro-thrusters-tau-empire",
+        "scouts",
+        "deep-strike",
+        "for-the-greater-good-tau-empire"
+      ],
+      profiles: [{ name: "Ri\u2019Locai", stats: { M: "10\"", T: "6", SV: "2+", W: "8", LD: "6+", OC: "2", INV: "4+" }, notes: "" }],
+      base: "60mm",
+      weapons: [
+        {
+          id: "fusion-eliminator",
+          name: "Fusion eliminator",
+          type: "ranged",
+          profiles: [
+            { name: "Ranged", range: "18\"", a: "2", skill: "2+", s: "10", ap: "-4", d: "D6", abilities: ["Melta 2"] },
+            { name: "Melee", range: "Melee", a: "1", skill: "4+", s: "10", ap: "-4", d: "D6+2", abilities: ["Extra Attacks"] }
+          ]
+        },
+        {
+          id: "ion-scattercannon",
+          name: "Ion scattercannon",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "18\"", a: "4", skill: "2+", s: "7", ap: "-2", d: "2", abilities: ["Rapid Fire 2"] },
+            { name: "Overcharge", range: "18\"", a: "4", skill: "2+", s: "8", ap: "-3", d: "3", abilities: ["Hazardous", "Rapid Fire 2"] },
+            { name: "Melee", range: "Melee", a: "3", skill: "4+", s: "7", ap: "-2", d: "2", abilities: ["Extra Attacks"] }
+          ]
+        },
+        {
+          id: "shardstorm-burst-system",
+          name: "Shardstorm burst system",
+          type: "ranged",
+          profiles: [
+            { name: "Shardstorm burst system", range: "18\"", a: "D6", skill: "2+", s: "5", ap: "0", d: "1", abilities: ["Pistol"] }
+          ]
+        },
+        {
+          id: "xv-pulse-pistol",
+          name: "XV pulse pistol",
+          type: "ranged",
+          profiles: [
+            { name: "Ranged", range: "12\"", a: "2", skill: "2+", s: "6", ap: "-1", d: "2", abilities: ["Rapid Fire 2"] },
+            { name: "Melee", range: "Melee", a: "4", skill: "3+", s: "6", ap: "-1", d: "2", abilities: [] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "exemplars-of-montka-tau-empire",
+          name: "Exemplars of Mont\u2019ka",
+          label: "Exemplars of Mont\u2019ka",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "While making ranged attacks, if the target is the closest eligible target, ranged weapons equipped by models in this unit gain [SUSTAINED HITS 1] and [IGNORES COVER].",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "mv15-gun-drone-tau-empire",
+          name: "MV15 Gun Drone",
+          label: "MV15 Gun Drone",
+          kind: "unit",
+          wargear: "mv15-gun-drone",
+          phases: [],
+          text: "This model gains 1 Twin Pulse Blaster weapon.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "neocapacitor-shields-tau-empire",
+          name: "Neocapacitor Shields",
+          label: "Neocapacitor Shields",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "At the start of your opponent's Charge phase, you can use this ability, until the end of the turn:\n  - Select one enemy unit (excluding MONSTER or VEHICLE units) visible to this model that is within 12\" of this unit:\n    - That unit must take a Battle-shock test.\n    - Subtract 1 from this unit's Charge rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "retro-thrusters-tau-empire",
+          name: "Retro-thrusters",
+          label: "Retro-thrusters",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement", "fight"],
+          text: "At the end of the Fight phase, if this unit is eligible to fight:\n  - This unit can make a Normal move of up to 6\".\n  - This unit can Fall Back.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "scouts",
+          name: "Scouts",
+          label: "Scouts 8\"",
+          kind: "core",
+          wargear: null,
+          phases: ["command"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "for-the-greater-good-tau-empire",
+          name: "For the Greater Good",
+          label: "For the Greater Good",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Ri\u2019Lantar",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Ri\u2019Locai",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "fusion-eliminator": "Fusion eliminator",
+        "ion-scattercannon": "Ion scattercannon",
+        "shardstorm-burst-system": "Shardstorm burst system",
+        "xv-pulse-pistol": "XV pulse pistol",
+        "mv15-gun-drone": "MV15 Gun Drone"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Ri\u2019Lantar",
+            label: "Ri\u2019Lantar",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["fusion-eliminator", 1], ["mv15-gun-drone", 1], ["shardstorm-burst-system", 1], ["xv-pulse-pistol", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["fusion-eliminator", 1], ["mv15-gun-drone", 1], ["shardstorm-burst-system", 1], ["xv-pulse-pistol", 1]],
+            bare: 0,
+            caps: [["fusion-eliminator", 1], ["mv15-gun-drone", 1], ["shardstorm-burst-system", 1], ["xv-pulse-pistol", 1]],
+            individual: false
+          },
+          {
+            name: "Ri\u2019Locai",
+            label: "Ri\u2019Locai",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["ion-scattercannon", 1], ["mv15-gun-drone", 1], ["shardstorm-burst-system", 1], ["xv-pulse-pistol", 1]]]
+              }
+            ],
+            alternate: [],
+            template: [["ion-scattercannon", 1], ["mv15-gun-drone", 1], ["shardstorm-burst-system", 1], ["xv-pulse-pistol", 1]],
+            bare: 0,
+            caps: [["ion-scattercannon", 1], ["mv15-gun-drone", 1], ["shardstorm-burst-system", 1], ["xv-pulse-pistol", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 2,
+          splits: [
+            { rows: [1, 1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }], [{ mode: "regular", picks: [[0]] }]], unit: [] } }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "tidewall-droneport",
+      name: "Tidewall Droneport",
+      aliases: [],
+      bsdata: ["af7f-fc61-e9c0-6a7e"],
+      itemRefs: { "b35e-e7b3-244b-87d4": "drone-defenders" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Fortification", "Vehicle", "Transport", "Fly", "Tidewall Droneport", "Frame"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Fortification", "Vehicle", "Transport", "Fly", "Tidewall Droneport", "Frame", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 85, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["droneport-tau-empire", "deadly-demise", "firing-deck", "fortification-tau-empire", "tidewall-cover-tau-empire"],
+      profiles: [{ name: "Tidewall Droneport", stats: { M: "4\"", T: "8", SV: "3+", W: "10", LD: "7+", OC: "0", INV: "-" }, notes: "" }],
+      base: "Hull",
+      weapons: [
+        {
+          id: "drone-defenders",
+          name: "Drone defenders",
+          type: "ranged",
+          profiles: [
+            { name: "Drone defenders", range: "20\"", a: "8", skill: "5+", s: "5", ap: "0", d: "1", abilities: ["Assault", "Twin-linked"] }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "droneport-tau-empire",
+          name: "Droneport",
+          label: "Droneport",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "During the Shooting phase, until the end of the phase, this model must target every eligible target with drone defenders weapons.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "firing-deck",
+          name: "Firing Deck",
+          label: "Firing Deck 11",
+          kind: "core",
+          wargear: null,
+          phases: ["movement", "shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "fortification-tau-empire",
+          name: "Fortification",
+          label: "Fortification",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "During the Shooting phase, subtract 1 from the attacking unit's Hit rolls.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "tidewall-cover-tau-empire",
+          name: "Tidewall Cover",
+          label: "Tidewall Cover",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "When a ranged attack is allocated, unless the target is not fully visible to the attacking model because of this model, that unit has the Benefit of Cover.",
+          generated: true,
+          quality: null
+        }
+      ],
+      transport: { capacity: 11, excluded: [] },
+      rows: [
+        {
+          name: "Tidewall Droneport",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "drone-defenders": "Drone defenders" },
+      loadout: {
+        rows: [
+          {
+            name: "Tidewall Droneport",
+            label: "Tidewall Droneport",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["drone-defenders", 1]]] }],
+            alternate: [],
+            template: [["drone-defenders", 1]],
+            bare: 0,
+            caps: [["drone-defenders", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "tidewall-gunrig",
+      name: "Tidewall Gunrig",
+      aliases: [],
+      bsdata: ["e412-ea81-6767-9974"],
+      itemRefs: { "d7a2-80bc-2153-95af": "supremacy-railgun" },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Fortification", "Vehicle", "Transport", "Fly", "Tidewall Gunrig", "Frame"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Fortification", "Vehicle", "Transport", "Fly", "Tidewall Gunrig", "Frame", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 90, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["firing-deck", "fortification-tau-empire", "tidewall-cover-tau-empire", "deadly-demise"],
+      profiles: [{ name: "Tidewall Gunrig", stats: { M: "4\"", T: "8", SV: "3+", W: "14", LD: "7+", OC: "0", INV: "-" }, notes: "" }],
+      base: "Hull",
+      weapons: [
+        {
+          id: "supremacy-railgun",
+          name: "Supremacy railgun",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Supremacy railgun",
+              range: "72\"",
+              a: "1",
+              skill: "5+",
+              s: "20",
+              ap: "-5",
+              d: "D6+6",
+              abilities: ["Devastating Wounds", "Twin-linked"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "firing-deck",
+          name: "Firing Deck",
+          label: "Firing Deck 11",
+          kind: "core",
+          wargear: null,
+          phases: ["movement", "shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "fortification-tau-empire",
+          name: "Fortification",
+          label: "Fortification",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "During the Shooting phase, subtract 1 from the attacking unit's Hit rolls.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "tidewall-cover-tau-empire",
+          name: "Tidewall Cover",
+          label: "Tidewall Cover",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "When a ranged attack is allocated, unless the target is not fully visible to the attacking model because of this model, that unit has the Benefit of Cover.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: { capacity: 11, excluded: [] },
+      rows: [
+        {
+          name: "Tidewall Gunrig",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "supremacy-railgun": "Supremacy railgun" },
+      loadout: {
+        rows: [
+          {
+            name: "Tidewall Gunrig",
+            label: "Tidewall Gunrig",
+            plain: false,
+            regular: [{ picks: 1, repeats: false, choices: [[["supremacy-railgun", 1]]] }],
+            alternate: [],
+            template: [["supremacy-railgun", 1]],
+            bare: 0,
+            caps: [["supremacy-railgun", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "tidewall-shieldline",
+      name: "Tidewall Shieldline",
+      aliases: [],
+      bsdata: ["1d72-cdbd-796f-7c0d"],
+      itemRefs: {},
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Fortification", "Vehicle", "Transport", "Fly", "Tidewall Shieldline", "Frame"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Fortification", "Vehicle", "Transport", "Fly", "Tidewall Shieldline", "Frame", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 85, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [["tidewall-defence-platform", 20]],
+      abilityIds: [
+        "firing-deck",
+        "tidewall-defence-platform-tau-empire",
+        "deadly-demise",
+        "fortification-tau-empire",
+        "tidewall-cover-tau-empire"
+      ],
+      profiles: [{ name: "Tidewall Shieldline", stats: { M: "4\"", T: "8", SV: "3+", W: "10", LD: "7+", OC: "0", INV: "5+" }, notes: "" }],
+      base: "Hull",
+      weapons: [],
+      abilities: [
+        {
+          id: "firing-deck",
+          name: "Firing Deck",
+          label: "Firing Deck 20",
+          kind: "core",
+          wargear: null,
+          phases: ["movement", "shooting"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "tidewall-defence-platform-tau-empire",
+          name: "Tidewall Defence Platform",
+          label: "Tidewall Defence Platform",
+          kind: "unit",
+          wargear: null,
+          phases: [],
+          text: "If this unit has the Tidewall Defence Platform wargear, set this model's Wounds characteristic to 15.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D3",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "fortification-tau-empire",
+          name: "Fortification",
+          label: "Fortification",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "During the Shooting phase, subtract 1 from the attacking unit's Hit rolls.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "tidewall-cover-tau-empire",
+          name: "Tidewall Cover",
+          label: "Tidewall Cover",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "When a ranged attack is allocated, unless the target is not fully visible to the attacking model because of this model, that unit has the Benefit of Cover.",
+          generated: true,
+          quality: null
+        }
+      ],
+      transport: { capacity: 11, excluded: [] },
+      rows: [
+        {
+          name: "Tidewall Shieldline",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: { "tidewall-defence-platform": "Tidewall defence platform" },
+      loadout: {
+        rows: [
+          {
+            name: "Tidewall Shieldline",
+            label: "Tidewall Shieldline",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["tidewall-defence-platform", 1]]] },
+              { picks: 1, repeats: false, choices: [[]] }
+            ],
+            alternate: [],
+            template: [],
+            bare: 0,
+            caps: [["tidewall-defence-platform", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [{ models: 1, splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0]] }]], unit: [] } }] }],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "tiger-shark",
+      name: "Tiger Shark",
+      aliases: [],
+      bsdata: ["1c73-43dc-bef0-a468"],
+      itemRefs: {
+        "f2bd-0132-eee3-7311": "armoured-hull-tiger-shark",
+        "1790-25b7-8264-f6ba": "burst-cannon",
+        "a61f-1cca-4962-c60b": "cyclic-ion-blaster",
+        "00c8-825e-2bc4-bba5": "ion-cannon",
+        "c1d2-b6ec-202f-9aeb": "ion-cannon",
+        "fa79-3ad1-a29b-e16e": "ion-cannon",
+        "3535-5405-3607-1574": "missile-pod",
+        "8290-c852-cce9-d50e": "missile-pod",
+        "e77d-2117-f780-9f73": "missile-pod",
+        "3a30-cb51-c88c-255f": "seeker-missile",
+        "ff63-a88d-6c9e-b55a": "skyspear-missile-rack",
+        "ce5b-bb3b-b361-c013": "swiftstrike-burst-cannon",
+        "b9cb-4c3c-e541-d651": "swiftstrike-railgun"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Vehicle", "Aircraft", "Fly", "Tiger Shark"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Vehicle", "Aircraft", "Fly", "Tiger Shark", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[1, null, 395, 1, 1], [1, null, 445, 2, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["deadly-demise", "strafing-run-tau-empire", "transport-bay-tau-empire", "damaged", "for-the-greater-good-tau-empire"],
+      profiles: [{ name: "Tiger Shark", stats: { M: "-", T: "11", SV: "3+", W: "18", LD: "7+", OC: "-", INV: "5+" }, notes: "" }],
+      base: "160mm",
+      weapons: [
+        {
+          id: "armoured-hull-tiger-shark",
+          name: "Armoured hull",
+          type: "melee",
+          profiles: [{ name: "Armoured hull", range: "Melee", a: "3", skill: "5+", s: "6", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "burst-cannon",
+          name: "Burst cannon",
+          type: "ranged",
+          profiles: [{ name: "Burst cannon", range: "18\"", a: "4", skill: "4+", s: "5", ap: "0", d: "1", abilities: [] }]
+        },
+        {
+          id: "cyclic-ion-blaster",
+          name: "Cyclic ion blaster",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "18\"", a: "3", skill: "4+", s: "7", ap: "-1", d: "1", abilities: [] },
+            { name: "Overcharge", range: "18\"", a: "3", skill: "4+", s: "8", ap: "-2", d: "2", abilities: ["Hazardous"] }
+          ]
+        },
+        {
+          id: "ion-cannon",
+          name: "Ion cannon",
+          type: "ranged",
+          profiles: [
+            { name: "Standard", range: "60\"", a: "D6+3", skill: "4+", s: "7", ap: "-1", d: "2", abilities: ["Blast"] },
+            { name: "Overcharge", range: "60\"", a: "D6+3", skill: "4+", s: "8", ap: "-2", d: "3", abilities: ["Blast", "Hazardous"] }
+          ]
+        },
+        {
+          id: "missile-pod",
+          name: "Missile pod",
+          type: "ranged",
+          profiles: [{ name: "Missile pod", range: "30\"", a: "2", skill: "4+", s: "7", ap: "-1", d: "2", abilities: [] }]
+        },
+        {
+          id: "seeker-missile",
+          name: "Seeker missile",
+          type: "ranged",
+          profiles: [{ name: "Seeker missile", range: "48\"", a: "1", skill: "4+", s: "14", ap: "-3", d: "D6+1", abilities: ["One Shot"] }]
+        },
+        {
+          id: "skyspear-missile-rack",
+          name: "Skyspear missile rack",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Skyspear missile rack",
+              range: "72\"",
+              a: "D6+1",
+              skill: "4+",
+              s: "6",
+              ap: "-1",
+              d: "1",
+              abilities: ["Anti-Fly 3+", "Blast"]
+            }
+          ]
+        },
+        {
+          id: "swiftstrike-burst-cannon",
+          name: "Swiftstrike burst cannon",
+          type: "ranged",
+          profiles: [{ name: "Swiftstrike burst cannon", range: "36\"", a: "16", skill: "4+", s: "6", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "swiftstrike-railgun",
+          name: "Swiftstrike railgun",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Swiftstrike railgun",
+              range: "72\"",
+              a: "1",
+              skill: "4+",
+              s: "20",
+              ap: "-5",
+              d: "D6+6",
+              abilities: ["Devastating Wounds"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "deadly-demise",
+          name: "Deadly Demise",
+          label: "Deadly Demise D6+2",
+          kind: "core",
+          wargear: null,
+          phases: ["shooting", "fight"],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "strafing-run-tau-empire",
+          name: "Strafing Run",
+          label: "Strafing Run",
+          kind: "unit",
+          wargear: null,
+          phases: ["shooting"],
+          text: "After this unit resolves its attacks, during your Shooting phase:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence and without the FLY keyword. That unit must take a Battle-shock test.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "transport-bay-tau-empire",
+          name: "Transport Bay",
+          label: "Transport Bay",
+          kind: "unit",
+          wargear: "transport-bay",
+          phases: ["command", "movement"],
+          text: "This model gains the TRANSPORT keyword.\nThis model has a Transport capacity of 12 TACTICAL DRONES models.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "damaged",
+          name: "Damaged",
+          label: "Damaged: 1-6 Wounds Remaining",
+          kind: "core",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        },
+        {
+          id: "for-the-greater-good-tau-empire",
+          name: "For the Greater Good",
+          label: "For the Greater Good",
+          kind: "faction",
+          wargear: null,
+          phases: [],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Tiger Shark",
+          min: 1,
+          max: 1,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "armoured-hull-tiger-shark": "Armoured hull",
+        "burst-cannon": "Burst cannon",
+        "cyclic-ion-blaster": "Cyclic ion blaster",
+        "ion-cannon": "Ion cannon",
+        "missile-pod": "Missile pod",
+        "seeker-missile": "Seeker missile",
+        "skyspear-missile-rack": "Skyspear missile rack",
+        "swiftstrike-burst-cannon": "Swiftstrike burst cannon",
+        "swiftstrike-railgun": "Swiftstrike railgun",
+        "transport-bay": "Transport bay"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Tiger Shark",
+            label: "Tiger Shark",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[["armoured-hull-tiger-shark", 1], ["missile-pod", 2]]] },
+              { picks: 1, repeats: false, choices: [[["burst-cannon", 2]], [["cyclic-ion-blaster", 2]]] },
+              { picks: 1, repeats: false, choices: [[["ion-cannon", 2]], [["swiftstrike-burst-cannon", 2]], [["swiftstrike-railgun", 2]]] },
+              { picks: 1, repeats: false, choices: [[["skyspear-missile-rack", 2]], [["transport-bay", 1]]] },
+              { picks: 6, repeats: true, choices: [[], [["seeker-missile", 1]]] }
+            ],
+            alternate: [],
+            template: [["armoured-hull-tiger-shark", 1], ["burst-cannon", 2], ["ion-cannon", 2], ["missile-pod", 2], ["transport-bay", 1]],
+            bare: 0,
+            caps: [["armoured-hull-tiger-shark", 1], ["transport-bay", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 1,
+          splits: [{ rows: [1], loadout: { rows: [[{ mode: "regular", picks: [[0], [0], [0], [1], [0, 0, 0, 0, 0, 0]] }]], unit: [] } }]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    },
+    {
+      id: "vespid-stingwings",
+      name: "Vespid Stingwings",
+      aliases: [],
+      bsdata: ["b91-ba27-3842-76c"],
+      itemRefs: {
+        "ea31-91a5-5813-690c": "neutron-blaster",
+        "f15b-00e0-2e5c-e242": "neutron-grenade-launcher",
+        "6712-fa98-e753-a70e": "neutron-rail-rifle",
+        "2661-85fc-2974-c157": "stingwing-claws",
+        "6e8-cf2e-cedd-9028": "tau-flamer"
+      },
+      role: null,
+      attachmentRole: null,
+      hint: "",
+      summary: "",
+      wargearRules: [],
+      legends: false,
+      keywords: ["Infantry", "Fly", "Vespid Stingwings"],
+      factionKeywords: ["T\u2019au Empire"],
+      owned: ["Infantry", "Fly", "Vespid Stingwings", "T\u2019au Empire"],
+      detachmentKeywords: [],
+      choiceKeywords: [],
+      characterBase: false,
+      points: [[5, null, 70, null, null], [6, 10, 115, null, null]],
+      detachmentPoints: [],
+      pointsProvisional: false,
+      wargearCosts: [],
+      abilityIds: ["airborne-agility-tau-empire", "oversight-drone-tau-empire", "deep-strike"],
+      profiles: [{ name: "Vespid Stingwing", stats: { M: "12\"", T: "4", SV: "4+", W: "1", LD: "7+", OC: "1", INV: "-" }, notes: "" }],
+      base: "28.5mm",
+      weapons: [
+        {
+          id: "neutron-blaster",
+          name: "Neutron blaster",
+          type: "ranged",
+          profiles: [{ name: "Neutron blaster", range: "18\"", a: "2", skill: "4+", s: "5", ap: "-2", d: "2", abilities: ["Assault"] }]
+        },
+        {
+          id: "neutron-grenade-launcher",
+          name: "Neutron grenade launcher",
+          type: "ranged",
+          profiles: [
+            {
+              name: "Neutron grenade launcher",
+              range: "18\"",
+              a: "D6",
+              skill: "4+",
+              s: "4",
+              ap: "-1",
+              d: "2",
+              abilities: ["Anti-Infantry 3+", "Blast"]
+            }
+          ]
+        },
+        {
+          id: "neutron-rail-rifle",
+          name: "Neutron rail rifle",
+          type: "ranged",
+          profiles: [
+            { name: "Neutron rail rifle", range: "30\"", a: "1", skill: "4+", s: "10", ap: "-4", d: "3", abilities: ["Devastating Wounds"] }
+          ]
+        },
+        {
+          id: "stingwing-claws",
+          name: "Stingwing claws",
+          type: "melee",
+          profiles: [{ name: "Stingwing claws", range: "Melee", a: "1", skill: "4+", s: "4", ap: "-1", d: "1", abilities: [] }]
+        },
+        {
+          id: "tau-flamer",
+          name: "T\u2019au flamer",
+          type: "ranged",
+          profiles: [
+            {
+              name: "T\u2019au flamer",
+              range: "12\"",
+              a: "D6",
+              skill: "N/A",
+              s: "4",
+              ap: "0",
+              d: "1",
+              abilities: ["Ignores Cover", "Torrent"]
+            }
+          ]
+        }
+      ],
+      abilities: [
+        {
+          id: "airborne-agility-tau-empire",
+          name: "Airborne Agility",
+          label: "Airborne Agility",
+          kind: "unit",
+          wargear: null,
+          phases: ["movement"],
+          text: "At the end of your opponent's turn, you can use this ability, while this unit is unengaged, this unit can be placed into Strategic Reserves.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "oversight-drone-tau-empire",
+          name: "Oversight Drone",
+          label: "Oversight Drone",
+          kind: "unit",
+          wargear: "oversight-drone",
+          phases: ["shooting"],
+          text: "When this unit is selected to shoot, once per battle per unit, until the end of the phase, ranged weapons equipped by models in this unit gain [IGNORES COVER].",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "deep-strike",
+          name: "Deep Strike",
+          label: "Deep Strike",
+          kind: "core",
+          wargear: null,
+          phases: ["movement"],
+          text: "",
+          generated: false,
+          quality: null
+        }
+      ],
+      transport: null,
+      rows: [
+        {
+          name: "Vespid Strain Leader",
+          min: 1,
+          max: 1,
+          leader: true,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        },
+        {
+          name: "Vespid Stingwing",
+          min: 4,
+          max: 9,
+          leader: false,
+          supreme: false,
+          cannotWarlord: false,
+          nonCharacterWarlord: false,
+          noEnhancement: false
+        }
+      ],
+      items: {
+        "neutron-blaster": "Neutron blaster",
+        "neutron-grenade-launcher": "Neutron grenade launcher",
+        "neutron-rail-rifle": "Neutron rail rifle",
+        "stingwing-claws": "Stingwing claws",
+        "tau-flamer": "T\u2019au flamer",
+        "oversight-drone": "Oversight Drone"
+      },
+      loadout: {
+        rows: [
+          {
+            name: "Vespid Strain Leader",
+            label: "Vespid Strain Leader",
+            plain: false,
+            regular: [
+              { picks: 1, repeats: false, choices: [[], [["oversight-drone", 1]]] },
+              { picks: 1, repeats: false, choices: [[["neutron-blaster", 1], ["stingwing-claws", 1]]] }
+            ],
+            alternate: [],
+            template: [["neutron-blaster", 1], ["stingwing-claws", 1]],
+            bare: 0,
+            caps: [["neutron-blaster", 1], ["oversight-drone", 1], ["stingwing-claws", 1]],
+            individual: false
+          },
+          {
+            name: "Vespid Stingwing",
+            label: "Vespid Stingwing",
+            plain: false,
+            regular: [
+              {
+                picks: 1,
+                repeats: false,
+                choices: [[["neutron-blaster", 1]], [["neutron-grenade-launcher", 1]], [["neutron-rail-rifle", 1]], [["tau-flamer", 1]]]
+              },
+              { picks: 1, repeats: false, choices: [[["stingwing-claws", 1]]] }
+            ],
+            alternate: [],
+            template: [["neutron-blaster", 1], ["stingwing-claws", 1]],
+            bare: 0,
+            caps: [["neutron-grenade-launcher", 1], ["neutron-rail-rifle", 1], ["tau-flamer", 1]],
+            individual: false
+          }
+        ],
+        unitSlots: [],
+        unitCaps: [],
+        limits: [
+          { row: "Vespid Stingwing", points: [[10, 1, null]], choices: [[["neutron-grenade-launcher", 1]]] },
+          { row: "Vespid Stingwing", points: [[10, 1, null]], choices: [[["neutron-rail-rifle", 1]]] },
+          { row: "Vespid Stingwing", points: [[10, 1, null]], choices: [[["tau-flamer", 1]]] },
+          { row: "Vespid Strain Leader", points: [[10, 1, null]], choices: [[["oversight-drone", 1]]] }
+        ],
+        uniform: []
+      },
+      sizes: [
+        {
+          models: 5,
+          splits: [
+            {
+              rows: [1, 4],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 6,
+          splits: [
+            {
+              rows: [1, 5],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 7,
+          splits: [
+            {
+              rows: [1, 6],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 8,
+          splits: [
+            {
+              rows: [1, 7],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 9,
+          splits: [
+            {
+              rows: [1, 8],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        },
+        {
+          models: 10,
+          splits: [
+            {
+              rows: [1, 9],
+              loadout: {
+                rows: [
+                  [{ mode: "regular", picks: [[0], [0]] }],
+                  [
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] },
+                    { mode: "regular", picks: [[0], [0]] }
+                  ]
+                ],
+                unit: []
+              }
+            }
+          ]
+        }
+      ],
+      attachChanges: [],
+      attach: null
+    }
+  ],
+  detachments: [
+    {
+      id: "advanced-acquisition-cadre",
+      name: "Advanced Acquisition Cadre",
+      dp: 1,
+      forceDispositions: ["Reconnaissance"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "expert-fieldcraft-tau-empire",
+          name: "Expert Fieldcraft",
+          phases: [],
+          text: "When a friendly PATHFINDER TEAM or STEALTH BATTLESUITS unit is selected to shoot, during your Shooting phase, until the end of the phase, those attacks do not stop that unit from being hidden.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "negation-emitters-upgrade-advanced-acquisition-cadre-tau-empire",
+          name: "Negation Emitters (Upgrade)",
+          cost: 15,
+          detachmentId: "advanced-acquisition-cadre",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [],
+          datasheetGroups: [["stealth-battlesuits", ["T\u2019au Empire"]]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Subtract 3\" from this unit's detection range.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "unmasking-suite-upgrade-advanced-acquisition-cadre-tau-empire",
+          name: "Unmasking Suite (Upgrade)",
+          cost: 15,
+          detachmentId: "advanced-acquisition-cadre",
+          upgrade: true,
+          maxTargets: 3,
+          counts: true,
+          nonCharacter: true,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Pathfinder Team"], ["Ghostkeel"]],
+          datasheetGroups: [["stealth-battlesuits", []]],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When this unit is selected to shoot, you can use this ability, until this unit has resolved its ranged attacks, select one enemy unit that is within 24\" of this unit. Add 9\" to that unit's detection range.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "marker-beacon-advanced-acquisition-cadre-tau-empire",
+          name: "Marker Beacon",
+          cp: 1,
+          type: null,
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "At the end of your Movement phase:\n  - Select one objective marker your unit controls: objective markers this unit controls remain under your control until your opponent's Level of Control over them is greater than yours at the end of a phase.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "microdrone-support-advanced-acquisition-cadre-tau-empire",
+          name: "Microdrone Support",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Each time a friendly Pathfinder Team or Stealth Battlesuits unit uses action, until the end of the phase, that unit is eligible to shoot even if it is performing an Action.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "autoreactive-camouflage-advanced-acquisition-cadre-tau-empire",
+          name: "Autoreactive Camouflage",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When an enemy unit targets a friendly Pathfinder Team or Stealth Battlesuits unit, while this unit is hidden, until the end of the phase, improve this unit's Save characteristic by 1.",
+          generated: true,
+          quality: "approx"
+        }
+      ]
+    },
+    {
+      id: "auxiliary-cadre",
+      name: "Auxiliary Cadre",
+      dp: 1,
+      forceDispositions: ["Disruption"],
+      tags: ["auxiliary"],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "integrated-command-structure-tau-empire",
+          name: "Integrated Command Structure",
+          phases: ["shooting"],
+          text: "Friendly units with the KROOT or VESPID STINGWINGS keyword gain the Harnessed Alien Instincts ability:\n  - Until the end of the phase, you can: during your Shooting phase, select one enemy unit visible to this model that is within 12\" of this unit; that unit is designated as Prey Marked; while the selected unit is designated as Prey Marked, add 3\" to that unit's detection range.\nFriendly units with the GHOSTKEEL BATTLESUIT or STEALTH BATTLESUITS keyword gain the Localised Stealth Projectors ability:\n  - After this unit resolves its attacks, while a friendly unit with the KROOT or VESPID STINGWINGS keyword is within 6\" of this unit, those attacks do not stop the triggering unit from being hidden.\nYou cannot select this Detachment together with another AUXILIARIES Detachment.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "student-of-kauyon-auxiliary-cadre-tau-empire",
+          name: "Student of Kauyon",
+          cost: 20,
+          detachmentId: "auxiliary-cadre",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Kroot", "Shaper"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When declaring Battle Formations, you can use this ability, select up to 3 friendly KROOT units with the CARNIVORES or FARSTALKERS keyword. Those units gain the Deep Strike ability.\nApplies to: KROOT SHAPER units.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "admired-leader-auxiliary-cadre-tau-empire",
+          name: "Admired Leader",
+          cost: 20,
+          detachmentId: "auxiliary-cadre",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["T\u2019au Empire"]],
+          datasheetGroups: [],
+          excluded: ["Kroot"],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "During your Command phase, until the start of your next Command phase, you can use this ability:\n  - Select one friendly unit with the KROOT or VESPID STINGWINGS keyword within 12\" of this model:\n    - Improve that unit's Leadership characteristic by 1.\n    - Improve that unit's Objective Control characteristic by 1.\nApplies to: T\u2019AU EMPIRE units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "alien-expertise-auxiliary-cadre-tau-empire",
+          name: "ALIEN EXPERTISE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When a friendly KROOT or VESPID STINGWINGS unit is selected to make an Advance move, until the end of the phase, that unit is eligible to declare a charge.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "guided-by-unity-auxiliary-cadre-tau-empire",
+          name: "Guided By Unity",
+          cp: 1,
+          type: null,
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["T\u2019au Empire"],
+          text: "When a friendly T'AU EMPIRE unit (excluding KROOT or VESPID STINGWINGS units) is selected to shoot, while the target is within 9\" of a friendly unit with the KROOT or VESPID STINGWINGS keyword, until the end of the phase, ranged weapons equipped by models in that unit gain [LETHAL HITS].\nApplies to: T\u2019AU EMPIRE units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "experimental-modifications-auxiliary-cadre-tau-empire",
+          name: "EXPERIMENTAL MODIFICATIONS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "When a friendly KROOT or VESPID STINGWINGS unit is selected to shoot or fight, until the end of the phase, improve that unit's Armour Penetration characteristic by 1.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "experimental-prototype-cadre",
+      name: "Experimental Prototype Cadre",
+      dp: 1,
+      forceDispositions: ["Priority Assets"],
+      tags: ["battlesuit"],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "superior-craftsmanship-tau-empire",
+          name: "Superior Craftsmanship",
+          phases: ["shooting"],
+          text: "Add 6\" to the Range characteristic of ranged weapons equipped by the attacking unit.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      enhancements: [
+        {
+          id: "thermoneutronic-projector-experimental-prototype-cadre-tau-empire",
+          name: "Thermoneutronic Projector",
+          cost: 15,
+          detachmentId: "experimental-prototype-cadre",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Battlesuit"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When declaring Battle Formations:\n  - Select one t\u2019au flamer weapon equipped by this model; the effects below refer to it as the selected weapon.\n  - Improve the Strength characteristic of the selected weapon equipped by this model by 2.\n  - Improve the Armour Penetration characteristic of the selected weapon equipped by this model by 1.\n  - Improve the Damage characteristic of the selected weapon equipped by this model by 1.\nApplies to: BATTLESUIT units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "plasma-accelerator-rifle-experimental-prototype-cadre-tau-empire",
+          name: "Plasma Accelerator Rifle",
+          cost: 20,
+          detachmentId: "experimental-prototype-cadre",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Battlesuit"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When declaring Battle Formations:\n  - Select one plasma rifle weapon equipped by this model; the effects below refer to it as the selected weapon.\n  - Improve the Strength characteristic of the selected weapon equipped by this model by 2.\n  - Improve the Attacks characteristic of the selected weapon equipped by this model by 1.\n  - Improve the Armour Penetration characteristic of the selected weapon equipped by this model by 1.\n  - Improve the Damage characteristic of the selected weapon equipped by this model by 1.\nApplies to: BATTLESUIT units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "supernova-launcher-experimental-prototype-cadre-tau-empire",
+          name: "Supernova Launcher",
+          cost: 15,
+          detachmentId: "experimental-prototype-cadre",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Battlesuit"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When declaring Battle Formations:\n  - Select one airbursting fragmentation projector weapon equipped by this model; the effects below refer to it as the selected weapon.\n  - Improve the Strength characteristic of the selected weapon equipped by this model by 3.\n  - Improve the Armour Penetration characteristic of the selected weapon equipped by this model by 1.\n  - Improve the Damage characteristic of the selected weapon equipped by this model by 1.\nApplies to: BATTLESUIT units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "experimental-ammunition-experimental-prototype-cadre-tau-empire",
+          name: "EXPERIMENTAL AMMUNITION",
+          cp: 1,
+          type: "wargear",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Battlesuit", "Character"],
+          text: "When a friendly BATTLESUIT CHARACTER unit is selected to shoot, until the end of the phase:\n  Choose one of the following:\n    - Improve the Strength characteristic of ranged weapons equipped by models in that unit by 1.\n    - Improve the Strength characteristic of ranged weapons equipped by models in that unit by 1; improve the Armour Penetration characteristic of ranged weapons equipped by models in that unit by 1; ranged weapons equipped by models in that unit gain [HAZARDOUS].\nApplies to: BATTLESUIT CHARACTER units.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "kauyon",
+      name: "Kauyon",
+      dp: 2,
+      forceDispositions: ["Reconnaissance"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "patient-hunter-tau-empire",
+          name: "Patient Hunter",
+          phases: ["shooting", "fight"],
+          text: "During battle rounds 3-5, you can use this ability:\n  - Ranged weapons equipped by friendly T'AU EMPIRE models gain [SUSTAINED HITS 1].\n  - During battle rounds 3-5, if the triggering unit is Guided, while making ranged attacks, while the target is Spotted, this unit ignores any modifiers to its Ballistic Skill characteristics.\n  - During battle rounds 3-5, if the triggering unit is Guided, while making ranged attacks, while the target is Spotted, this unit ignores any modifiers to its Hit rolls.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "exemplar-of-the-kauyon-kauyon-tau-empire",
+          name: "Exemplar of the Kauyon",
+          cost: 20,
+          detachmentId: "kauyon",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["T\u2019au Empire"]],
+          datasheetGroups: [],
+          excluded: ["Shaper"],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this model is leading a unit, from the second battle round onward, the first battle round of this unit's Patient Hunter ability is 2.\nApplies to: T\u2019AU EMPIRE units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "precision-of-the-patient-hunter-kauyon-tau-empire",
+          name: "Precision of the Patient Hunter",
+          cost: 15,
+          detachmentId: "kauyon",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["T\u2019au Empire"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While making ranged attacks:\n  - Add 1 to this model's Hit rolls.\n  - During battle rounds 3-5, add 1 to this model's Wound rolls.\nApplies to: T\u2019AU EMPIRE units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "solid-image-projection-unit-kauyon-tau-empire",
+          name: "Solid-image Projection Unit",
+          cost: 20,
+          detachmentId: "kauyon",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["T\u2019au Empire"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "After deployment, you can use this ability:\n  - Select up to 3 friendly T'AU EMPIRE units:\n    - For each selected unit:\n      - That unit can be set up on the battlefield.\n      - That unit can be placed into Strategic Reserves, ignoring any limits on units in Strategic Reserves.\nApplies to: T\u2019AU EMPIRE units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "through-unity-devastation-kauyon-tau-empire",
+          name: "Through Unity, Devastation",
+          cost: 30,
+          detachmentId: "kauyon",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["T\u2019au Empire"]],
+          datasheetGroups: [],
+          excluded: ["Shaper"],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Each time this unit becomes observer, while this model is leading a unit, until the end of the phase, if a friendly model is Guided, while the target is Spotted by this unit, ranged weapons equipped by that model gain [LETHAL HITS].\nApplies to: T\u2019AU EMPIRE units.",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      stratagems: [
+        {
+          id: "a-tempting-trap-kauyon-tau-empire",
+          name: "A TEMPTING TRAP",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["T\u2019au Empire"],
+          text: "Until the end of the phase:\n  - The first time this battle per army:\n    - Select one objective marker not in your opponent's deployment zone:\n      - For the rest of the battle, that objective marker is marked as a Trap.\n  - While making ranged attacks, while the target is within range of an objective marker tagged trap, from the third battle round onward, add 1 to this unit's Wound rolls.\nApplies to: T\u2019AU EMPIRE units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "point-blank-ambush-kauyon-tau-empire",
+          name: "POINT-BLANK AMBUSH",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["T\u2019au Empire"],
+          text: "While making ranged attacks, while the target is within 9\" of the attacking unit, from the third battle round onward, until the end of the phase, improve this unit's Armour Penetration characteristic by 1.\nApplies to: T\u2019AU EMPIRE units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "coordinate-to-engage-kauyon-tau-empire",
+          name: "COORDINATE TO ENGAGE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["T\u2019au Empire"],
+          text: "While the target is Spotted, until the end of the phase:\n  - Improve this unit's Ballistic Skill characteristic by 1.\n  - If this unit has the MARKERLIGHT keyword, this unit's weapons gain [IGNORES COVER].\nApplies to: T\u2019AU EMPIRE units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "combat-embarkation-kauyon-tau-empire",
+          name: "COMBAT EMBARKATION",
+          cp: 1,
+          type: "wargear",
+          phases: ["charge"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "After an enemy unit selects targets for its charge but before it makes a Charge move during your opponent's Charge phase, you can use this ability, while every model in this unit is within 3\" of a friendly TRANSPORT unit, until the end of the phase, this unit can embark.\nApplies to: T\u2019AU EMPIRE INFANTRY units.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "photon-grenades-kauyon-tau-empire",
+          name: "PHOTON GRENADES",
+          cp: 1,
+          type: "wargear",
+          phases: ["charge"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Grenades", "T\u2019au Empire"],
+          text: "After an enemy unit selects targets for its charge but before it makes a Charge move, until the end of the phase:\n  - The triggering unit must take a Battle-shock test.\n  - Subtract 2 from the triggering unit's Charge rolls.\nApplies to: T\u2019AU EMPIRE GRENADES units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "wall-of-mirrors-kauyon-tau-empire",
+          name: "WALL OF MIRRORS",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "At the end of your opponent's Fight phase, this unit can be placed into Strategic Reserves.\nApplies to: T\u2019AU EMPIRE units.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "kroot-hunting-pack",
+      name: "Kroot Hunting Pack",
+      dp: 2,
+      forceDispositions: ["Take and Hold"],
+      tags: ["auxiliary"],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "hunters-instincts-tau-empire",
+          name: "Hunter\u2019s Instincts",
+          phases: ["shooting", "fight"],
+          text: "While the target unit is below its Starting Strength, add 1 to friendly KROOT models' Hit rolls.\nWhile the target unit is Below Half-strength, add 1 to friendly KROOT models' Wound rolls.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "skirmish-fighters-tau-empire",
+          name: "Skirmish Fighters",
+          phases: ["shooting", "fight"],
+          text: "For the rest of the battle:\n  - Against melee attacks, this model has a 6+ invulnerable save.\n  - Against ranged attacks, this model has a 5+ invulnerable save.",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      enhancements: [
+        {
+          id: "kroothawk-flock-kroot-hunting-pack-tau-empire",
+          name: "Kroothawk Flock",
+          cost: 10,
+          detachmentId: "kroot-hunting-pack",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Kroot"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Ranged weapons equipped by models in this unit gain [IGNORES COVER].\nEnemy units cannot be set up on the battlefield from Strategic Reserves within 12\" of this model.\nApplies to: KROOT units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "nomadic-hunter-kroot-hunting-pack-tau-empire",
+          name: "Nomadic Hunter",
+          cost: 20,
+          detachmentId: "kroot-hunting-pack",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Trail Shaper"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this model is leading a unit:\n  - Add 3\" to this unit's Move characteristic.\n  - Ranged weapons equipped by models in this unit gain [ASSAULT].\nApplies to: KROOT TRAIL SHAPER units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "root-carved-weapons-kroot-hunting-pack-tau-empire",
+          name: "Root-carved Weapons",
+          cost: 10,
+          detachmentId: "kroot-hunting-pack",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["War Shaper"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This model's weapons gain [PRECISION] and [DEVASTATING WOUNDS].\nApplies to: KROOT WAR SHAPER units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "borthrod-gland-kroot-hunting-pack-tau-empire",
+          name: "Borthrod Gland",
+          cost: 15,
+          detachmentId: "kroot-hunting-pack",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Flesh Shaper"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this model is leading a unit, while making melee attacks, this unit scores Critical Hits on Hit rolls of 5+.\nApplies to: KROOT FLESH SHAPER units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "join-the-hunt-kroot-hunting-pack-tau-empire",
+          name: "JOIN THE HUNT",
+          cp: 2,
+          type: "battle-tactic",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Once per battle per army, for the rest of the battle, add a new unit identical to this unit to your army in Strategic Reserves.\nApplies to: KROOT units.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "a-trap-well-laid-kroot-hunting-pack-tau-empire",
+          name: "A TRAP WELL LAID",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Kroot"],
+          text: "After this unit resolves its attacks:\n  - Select one enemy unit that was hit by an attack made by the triggering unit during that shooting sequence (your A Trap Well Laid target). Until the end of the phase, each time a friendly unit makes an attack against it, while the attacking unit is not Battle-shocked, improve the Armour Penetration characteristic of that attack by 1 if it is made by a friendly KROOT model.\nApplies to: KROOT units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "emp-grenades-kroot-hunting-pack-tau-empire",
+          name: "EMP GRENADES",
+          cp: 1,
+          type: "wargear",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Grenades", "Kroot"],
+          text: "When an enemy VEHICLE unit is selected to shoot or when an enemy VEHICLE unit is selected to fight, until the end of the phase:\n  - Worsen the triggering unit's Weapon Skill characteristic by 1.\n  - Worsen the triggering unit's Ballistic Skill characteristic by 1.\nApplies to: KROOT GRENADES units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "the-grisly-feast-kroot-hunting-pack-tau-empire",
+          name: "THE GRISLY FEAST",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Kroot"],
+          text: "At the start of your opponent's Command phase, while an enemy unit is within 6\" of this unit, while this unit is Below Half-strength, that unit must take a Battle-shock test, applying -1 to that test; unless this unit is Below Half-strength, that unit must take a Battle-shock test; that unit does not need to take any further Battle-shock tests this phase.\nApplies to: KROOT units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "guerrilla-warriors-kroot-hunting-pack-tau-empire",
+          name: "GUERRILLA WARRIORS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Kroot"],
+          text: "Each time a friendly KROOT unit Falls Back, until the end of the turn:\n  - That unit is eligible to shoot.\n  - That unit is eligible to declare a charge.\nApplies to: KROOT units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "hidden-hunters-kroot-hunting-pack-tau-empire",
+          name: "HIDDEN HUNTERS",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Kroot"],
+          text: "When an enemy unit targets this unit, while the attacking unit is within 18\" of this unit, until the end of the phase, enemy units can target this unit with ranged weapons.\nApplies to: KROOT units.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "montka",
+      name: "Mont\u2019ka",
+      dp: 3,
+      forceDispositions: ["Priority Assets", "Take and Hold"],
+      tags: [],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "killing-blow-tau-empire",
+          name: "Killing Blow",
+          phases: ["shooting"],
+          text: "Until the end of the battle round:\n  - During the first 3 battle rounds, ranged weapons equipped by models in this unit gain [ASSAULT].\n  - During the first 3 battle rounds, while this unit is GUIDED, ranged weapons equipped by models in this unit gain [LETHAL HITS].",
+          generated: true,
+          quality: "provisional"
+        }
+      ],
+      enhancements: [
+        {
+          id: "exemplar-of-the-montka-montka-tau-empire",
+          name: "Exemplar of the Mont\u2019ka",
+          cost: 10,
+          detachmentId: "montka",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["T\u2019au Empire"]],
+          datasheetGroups: [],
+          excluded: ["Shaper"],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "While this model is leading a unit, during the fourth battle round, this unit gains the Killing Blow ability.\nApplies to: T\u2019AU EMPIRE units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "strike-swiftly-montka-tau-empire",
+          name: "Strike Swiftly",
+          cost: 45,
+          detachmentId: "montka",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["T\u2019au Empire"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "For the rest of the battle, friendly units within 6\" gain the Scouts 6\" ability.\nApplies to: T\u2019AU EMPIRE units.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "strategic-conqueror-montka-tau-empire",
+          name: "Strategic Conqueror",
+          cost: 15,
+          detachmentId: "montka",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["T\u2019au Empire"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the start of the first battle round, the objective is designated as Strategic Conqueror.\nWhile this model is on the battlefield and a friendly T\u2019AU EMPIRE model is within range of an objective marker tagged strategic conqueror, add 1 to that model's Objective Control characteristic.\nApplies to: T\u2019AU EMPIRE units.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "coordinated-exploitation-montka-tau-empire",
+          name: "Coordinated Exploitation",
+          cost: 30,
+          detachmentId: "montka",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["T\u2019au Empire"]],
+          datasheetGroups: [],
+          excluded: ["Shaper"],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Each time this unit becomes observer, while this model is leading a unit, until the end of the phase, if a friendly model is Guided, while the target is Spotted by this unit, ranged weapons equipped by that model gain [SUSTAINED HITS 1].\nApplies to: T\u2019AU EMPIRE units.",
+          generated: true,
+          quality: "approx"
+        }
+      ],
+      stratagems: [
+        {
+          id: "pinpoint-counter-offensive-montka-tau-empire",
+          name: "PINPOINT COUNTER-OFFENSIVE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["T\u2019au Empire"],
+          text: "When this unit is destroyed, for the rest of the battle:\n  - This unit is eligible to be targeted with Stratagems even if it has just been destroyed.\n  - If the target unit has destroyed one or more units this battle, you can re-roll Hit rolls for attacks made by friendly T'AU EMPIRE units (excluding KROOT units).",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "aggressive-mobility-montka-tau-empire",
+          name: "AGGRESSIVE MOBILITY",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["T\u2019au Empire"],
+          text: "When this unit starts an Advance move, until the end of the phase, this unit does not make an Advance roll; add 6\" to its Move characteristic instead.\nApplies to: T\u2019AU EMPIRE units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "focused-fire-montka-tau-empire",
+          name: "FOCUSED FIRE",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "At the start of your Shooting phase, if during battle rounds 1-3, until the end of the phase:\n  - The first target must target the third target with attacks.\n  - The second target must target the third target with attacks.\n  - Improve the first target's Armour Penetration characteristic by 1.\n  - Improve the second target's Armour Penetration characteristic by 1.\nApplies to: T\u2019AU EMPIRE units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "combat-debarkation-montka-tau-empire",
+          name: "COMBAT DEBARKATION",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "If this unit disembarked from a Transport this turn, until the end of the phase, you can re-roll Wound rolls.\nApplies to: T\u2019AU EMPIRE INFANTRY units.",
+          generated: true,
+          quality: "provisional"
+        },
+        {
+          id: "pulse-onslaught-montka-tau-empire",
+          name: "PULSE ONSLAUGHT",
+          cp: 2,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "After this unit resolves its attacks, until the end of your opponent's next turn:\n  - The second target is shaken.\n  - While the second target is shaken, subtract 2\" from the second target's Move characteristic.\n  - While the second target is shaken:\n    - Subtract 2 from the second target's Advance rolls.\n    - Subtract 2 from the second target's Charge rolls.\nApplies to: T\u2019AU EMPIRE INFANTRY units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "counterfire-defence-systems-montka-tau-empire",
+          name: "COUNTERFIRE DEFENCE SYSTEMS",
+          cp: 2,
+          type: "wargear",
+          phases: ["shooting"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["T\u2019au Empire"],
+          text: "When an enemy unit targets this unit, until the end of the phase:\n  - When damage is allocated, subtract 1 from the Damage characteristic of that attack.\nApplies to: T\u2019AU EMPIRE units.",
+          generated: true,
+          quality: null
+        }
+      ]
+    },
+    {
+      id: "retaliation-cadre",
+      name: "Retaliation Cadre",
+      dp: 3,
+      forceDispositions: ["Purge the Foe", "Reconnaissance"],
+      tags: ["battlesuit"],
+      restrictions: null,
+      grantedWarlords: [],
+      mandatoryWarlords: [],
+      excludedUnits: [],
+      unitMinimums: [],
+      keywordLimitOverrides: [],
+      rules: [
+        {
+          id: "bonded-heroes-tau-empire",
+          name: "Bonded Heroes",
+          phases: ["shooting"],
+          text: "While making ranged attacks, while the target is within 12\" of the attacking unit:\n  - Improve friendly BATTLESUIT T'AU EMPIRE models' Strength characteristic by 1.\n  - While the target is within 8\" of the attacking unit, improve friendly BATTLESUIT T'AU EMPIRE models' Armour Penetration characteristic by 1.",
+          generated: true,
+          quality: null
+        }
+      ],
+      enhancements: [
+        {
+          id: "puretide-engram-neurochip-retaliation-cadre-tau-empire",
+          name: "Puretide Engram Neurochip",
+          cost: 15,
+          detachmentId: "retaliation-cadre",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Battlesuit", "T\u2019au Empire"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "Each time you target this unit with a Stratagem, roll one D6: on a 4+, you gain 1 CP.\nApplies to: T\u2019AU EMPIRE BATTLESUIT units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "starflare-ignition-system-retaliation-cadre-tau-empire",
+          name: "Starflare Ignition System",
+          cost: 20,
+          detachmentId: "retaliation-cadre",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Battlesuit", "T\u2019au Empire"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "At the end of your opponent's turn, you can use this ability, while this unit is unengaged, this unit can be placed into Strategic Reserves.\nApplies to: T\u2019AU EMPIRE BATTLESUIT units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "internal-grenade-racks-retaliation-cadre-tau-empire",
+          name: "Internal Grenade Racks",
+          cost: 20,
+          detachmentId: "retaliation-cadre",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Battlesuit", "T\u2019au Empire"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "This model gains the GRENADES keyword.\nWhen this unit ends a Normal move, you can use this ability:\n  - Select one enemy unit that was moved over by this model during that move. Roll 6 D6: for each 4+, that unit suffers 1 mortal wound.\nApplies to: T\u2019AU EMPIRE BATTLESUIT units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "prototype-weapon-system-retaliation-cadre-tau-empire",
+          name: "Prototype Weapon System",
+          cost: 15,
+          detachmentId: "retaliation-cadre",
+          upgrade: false,
+          maxTargets: 1,
+          counts: true,
+          nonCharacter: false,
+          epicHero: false,
+          notWarlord: false,
+          requiredWargear: [],
+          requiredAbilities: [],
+          keywordGroups: [["Battlesuit", "T\u2019au Empire"]],
+          datasheetGroups: [],
+          excluded: [],
+          bodyguards: [],
+          provisional: false,
+          restriction: "",
+          note: "",
+          phases: [],
+          text: "When this unit is selected to shoot, until the attacking unit finishes resolving its attacks:\n  Choose one of the following (LETHAL HITS or SUSTAINED HITS 1):\n    - Ranged weapons equipped by this model gain [LETHAL HITS].\n    - Ranged weapons equipped by this model gain [SUSTAINED HITS 1].\nApplies to: T\u2019AU EMPIRE BATTLESUIT units.",
+          generated: true,
+          quality: null
+        }
+      ],
+      stratagems: [
+        {
+          id: "fail-safe-detonator-retaliation-cadre-tau-empire",
+          name: "FAIL-SAFE DETONATOR",
+          cp: 2,
+          type: "epic-deed",
+          phases: ["command", "movement", "shooting", "charge", "fight"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: [],
+          text: "Before this model is removed from play, you can use this ability, until the end of the phase:\n  - While this model has the Deadly Demise ability:\n    Choose one of the following:\n      - This model's Deadly Demise rolls count as 1.\n      - This model's Deadly Demise rolls count as 6.\n  For each unit:\n    - Roll one D6: on a 4+, while this model does not have the Deadly Demise ability and this unit is within 6\" of this model, that unit suffers D3 mortal wounds.\nApplies to: T\u2019AU EMPIRE BATTLESUIT units.",
+          generated: true,
+          quality: "approx"
+        },
+        {
+          id: "stimm-injectors-retaliation-cadre-tau-empire",
+          name: "STIMM INJECTORS",
+          cp: 1,
+          type: "wargear",
+          phases: ["fight", "shooting"],
+          turn: "either",
+          timing: "once-per-phase",
+          targetKeywords: ["Battlesuit", "T\u2019au Empire"],
+          text: "When an enemy unit targets this unit, until the end of the phase, this unit has Feel No Pain 6+.\nApplies to: T\u2019AU EMPIRE BATTLESUIT units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "the-shortened-blade-retaliation-cadre-tau-empire",
+          name: "THE SHORTENED BLADE",
+          cp: 2,
+          type: "strategic-ploy",
+          phases: ["movement"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Battlesuit", "T\u2019au Empire"],
+          text: "Until the end of the turn:\n  - This unit can be set up on the battlefield more than 6\" away from all enemy models.\n  - This unit cannot declare a charge.\nApplies to: T\u2019AU EMPIRE BATTLESUIT units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "the-arrokon-protocol-retaliation-cadre-tau-empire",
+          name: "THE ARRO\u2019KON PROTOCOL",
+          cp: 1,
+          type: "battle-tactic",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Battlesuit", "T\u2019au Empire"],
+          text: "If the target unit contains 6 or more models, until the end of the phase:\n  - Unless the target unit contains 11 or more models, this unit's weapons gain [SUSTAINED HITS 1].\n  - If the target unit contains 11 or more models, this unit's weapons gain [SUSTAINED HITS 2].\nApplies to: T\u2019AU EMPIRE BATTLESUIT units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "the-torchstar-gambit-retaliation-cadre-tau-empire",
+          name: "THE TORCHSTAR GAMBIT",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["shooting"],
+          turn: "your-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Battlesuit", "Fly", "T\u2019au Empire"],
+          text: "While this unit is unengaged, until the end of the turn:\n  - You can:\n    - This unit can make a Normal move.\n    - This unit cannot declare a charge.\nApplies to: T\u2019AU EMPIRE BATTLESUIT FLY units.",
+          generated: true,
+          quality: null
+        },
+        {
+          id: "grav-inhibitor-field-retaliation-cadre-tau-empire",
+          name: "GRAV-INHIBITOR FIELD",
+          cp: 1,
+          type: "strategic-ploy",
+          phases: ["charge"],
+          turn: "opponent-turn",
+          timing: "once-per-phase",
+          targetKeywords: ["Battlesuit", "T\u2019au Empire"],
+          text: "After an enemy unit selects targets for its charge but before it makes a Charge move:\n  - The triggering unit must take a Battle-shock test.\n  - Roll one D6 for each model in the triggering unit: for each 6+, the triggering unit suffers 1 mortal wound.\nApplies to: T\u2019AU EMPIRE BATTLESUIT units.",
+          generated: true,
+          quality: null
+        }
+      ]
+    }
+  ]
+});
