@@ -2729,7 +2729,43 @@
     if (get(activeTab).getBoundingClientRect().top < 0) get(activeTab).scrollIntoView({ block: 'start' });
   }
 
-  var REF_PANELS = ['ref-faction', 'ref-core', 'ref-sources'];
+  var REF_PANELS = ['ref-faction', 'ref-core', 'ref-playref', 'ref-sources'];
+  var PLAYREF_PDF = 'referenz/cormorant-rules-reference.pdf';
+  var playRefPage = 1;
+  var playRefShownPage = 0;
+
+  // Shows the bundled reference PDF in the "Spielreferenz" panel. The iframe is
+  // created only when the panel is opened and recreated for a page jump, because
+  // PDF viewers do not reliably react to a changed #page fragment.
+  function renderPlayReference() {
+    var viewer = get('playref-viewer');
+    if (!viewer || get('ref-playref').hidden || playRefShownPage === playRefPage) return;
+    clear(viewer);
+    var frame = document.createElement('iframe');
+    frame.title = 'Spielreferenz (PDF), Seite ' + playRefPage;
+    frame.src = PLAYREF_PDF + '#page=' + playRefPage;
+    viewer.appendChild(frame);
+    get('playref-open').href = PLAYREF_PDF + '#page=' + playRefPage;
+    playRefShownPage = playRefPage;
+    Array.prototype.forEach.call(document.querySelectorAll('.playref-chapters [data-playref-page]'), function (button) {
+      button.setAttribute('aria-pressed', String(Number(button.getAttribute('data-playref-page')) === playRefPage));
+    });
+  }
+
+  function bindPlayReference() {
+    document.addEventListener('click', function (event) {
+      var trigger = event.target && event.target.closest ? event.target.closest('[data-playref-page]') : null;
+      if (!trigger) return;
+      playRefPage = Number(trigger.getAttribute('data-playref-page')) || 1;
+      if (trigger.tagName === 'A') {
+        // Open the panel directly instead of relying on hash navigation.
+        event.preventDefault();
+        openTab('references');
+        showRefPanel('ref-playref');
+        get('ref-playref').scrollIntoView({ block: 'start' });
+      } else renderPlayReference();
+    });
+  }
 
   function showRefPanel(id, focusTab) {
     if (REF_PANELS.indexOf(id) === -1) id = REF_PANELS[0];
@@ -2741,6 +2777,7 @@
       tab.tabIndex = active ? 0 : -1;
     });
     if (focusTab) get(id.replace('ref-', 'ref-tab-')).focus();
+    if (id === 'ref-playref') renderPlayReference();
   }
 
   function bindRefTabs() {
@@ -3051,6 +3088,7 @@
   bindRuleDialog();
   bindDamage();
   bindRefTabs();
+  bindPlayReference();
   renderCoreRules();
   renderOfficialRules();
   boot();

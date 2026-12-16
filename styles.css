@@ -1942,6 +1942,51 @@ footer {
 .ref-panel > section + section {
   margin-top: 28px;
 }
+
+/* ---------- Spielreferenz (PDF) ---------- */
+
+.button-link {
+  display: inline-block;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--button-bg);
+  color: var(--text);
+  padding: 8px 14px;
+  line-height: 1.5;
+  text-decoration: none;
+}
+
+.button-link:hover {
+  border-color: var(--accent);
+  background: var(--button-hover);
+  color: var(--accent-strong);
+}
+
+.playref-chapters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 12px 0;
+}
+
+.playref-chapters button {
+  padding: 6px 10px;
+}
+
+.playref-chapters button[aria-pressed="true"] {
+  border-color: var(--accent-2);
+  color: var(--accent-strong);
+}
+
+.playref-viewer iframe {
+  display: block;
+  width: 100%;
+  height: min(80vh, 900px);
+  min-height: 420px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: #fff;
+}
 /* ---------- Generierte Regeltexte ---------- */
 
 .generated-text {

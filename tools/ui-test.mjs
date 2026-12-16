@@ -176,6 +176,24 @@ async function run() {
     if (result.generated === 0) problems.push(`${id}: generated texts are not labelled`);
   }
 
+  // Bundled reference PDF: game-view link jumps to page 3, chapter buttons switch pages
+  const playRef = await evaluate(`(async function () {
+    ${helpers}
+    document.getElementById('tab-game-step').click();
+    document.querySelector('#game-step a[data-playref-page]').click();
+    await __wait(function () { return !document.getElementById('ref-playref').hidden && !!document.querySelector('#playref-viewer iframe'); });
+    var first = document.querySelector('#playref-viewer iframe').getAttribute('src');
+    document.querySelector('.playref-chapters [data-playref-page="6"]').click();
+    var second = document.querySelector('#playref-viewer iframe').getAttribute('src');
+    var pressed = document.querySelector('.playref-chapters [aria-pressed="true"]').getAttribute('data-playref-page');
+    var references = !document.getElementById('references').hidden;
+    document.getElementById('tab-list-settings').click();
+    return { references: references, first: first, second: second, pressed: pressed, frames: document.querySelectorAll('#playref-viewer iframe').length };
+  })()`);
+  console.log("Play reference:", JSON.stringify(playRef));
+  if (!playRef.references || playRef.first !== "referenz/cormorant-rules-reference.pdf#page=3" || playRef.second !== "referenz/cormorant-rules-reference.pdf#page=6" || playRef.pressed !== "6" || playRef.frames !== 1) problems.push("Play reference: viewer did not open or switch pages");
+  if (!readFileSync(root + "referenz/cormorant-rules-reference.pdf").subarray(0, 5).equals(Buffer.from("%PDF-"))) problems.push("Play reference: PDF missing");
+
   // 3. Bulk editing of identical models
   const bulk = await evaluate(`(async function () {
     ${helpers}
