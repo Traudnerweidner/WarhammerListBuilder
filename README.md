@@ -13,7 +13,7 @@ Inoffizieller, nicht kommerzieller Fan-Listenbuilder für alle Fraktionen von Wa
 - **Listenbau in vier Schritten:** Spielgröße → Detachments und Force Disposition → Einheiten → Prüfung & Export
 - **Ausrüstung pro Modell** mit allen Ausrüstungsregeln des Datensatzes; gleich ausgerüstete Modelle lassen sich gemeinsam bearbeiten. Unzulässige Optionen sind gesperrt.
 - **Listenprüfung:** Punkte (inkl. teurerer Folgekopien und Ausrüstungsaufpreisen), Detachment-Punkte, Datenblatt-Limits, Verbesserungen, Kriegsherr / Supreme Commander, Leader- und Support-Zuordnungen, Keyword-Limits und Detachment-Einschränkungen
-- **Im Spiel:** Datacards mit der gewählten Ausrüstung und ein Spickzettel nach Phasen
+- **Im Spiel:** Datacards mit der gewählten Ausrüstung, ein Spickzettel nach Phasen und eine mitgelieferte englische Spielreferenz (PDF, offline) mit Kapitelsprung unter *Regeln & Quellen → Spielreferenz*
 - **Import & Export:**
   - eigener Textexport (lesbar, mit eingebetteten Listendaten zum Wiederimport)
   - Turnierliste im Listhammer-/GW-App-Format (englisch) zum Herunterladen oder Kopieren

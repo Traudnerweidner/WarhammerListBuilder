@@ -166,7 +166,10 @@
       <section class="game-cheatsheet" aria-labelledby="cheatsheet-title">
         <div class="game-toolbar">
           <h3 id="cheatsheet-title">Spickzettel</h3>
-          <label class="turn-filter">Zug<select id="turn-filter"><option value="all">Beide Züge</option><option value="own">Mein Zug</option><option value="opponent">Gegnerischer Zug</option></select></label>
+          <div class="game-buttons">
+            <a href="#ref-playref" class="button-link" data-playref-page="3">Spielreferenz (PDF)</a>
+            <label class="turn-filter">Zug<select id="turn-filter"><option value="all">Beide Züge</option><option value="own">Mein Zug</option><option value="opponent">Gegnerischer Zug</option></select></label>
+          </div>
         </div>
         <div id="phase-nav" class="phase-nav" aria-label="Phasen"></div>
         <div id="cheatsheet"></div>
@@ -247,6 +250,7 @@
         <div class="ref-nav" role="tablist" aria-label="Regelbereiche">
           <button type="button" role="tab" id="ref-tab-faction" aria-controls="ref-faction" aria-selected="true">Fraktion <small>Fraktionsregeln</small></button>
           <button type="button" role="tab" id="ref-tab-core" aria-controls="ref-core" aria-selected="false" tabindex="-1">Grundregeln <small>alle Fraktionen</small></button>
+          <button type="button" role="tab" id="ref-tab-playref" aria-controls="ref-playref" aria-selected="false" tabindex="-1">Spielreferenz <small>PDF, 8 Seiten</small></button>
           <button type="button" role="tab" id="ref-tab-sources" aria-controls="ref-sources" aria-selected="false" tabindex="-1">Datenstand &amp; Quellen</button>
         </div>
         <div class="ref-panel" id="ref-faction" role="tabpanel" aria-labelledby="ref-tab-faction">
@@ -281,7 +285,29 @@
           <div id="core-rules"></div>
         </section>
         </div>
+        <div class="ref-panel" id="ref-playref" role="tabpanel" aria-labelledby="ref-tab-playref" hidden>
+        <section aria-labelledby="playref-title">
+          <h2 id="playref-title">Spielreferenz: Cormorant – 40K 11th Edition Rules Reference</h2>
+          <p class="muted">Englischer Fan-Spickzettel (PDF, liegt der App bei und funktioniert offline). Kein offizieller Wortlaut und nicht mit den Regeln der App abgeglichen; Abschnittsnummern wie 24.10 verweisen auf die Core Rules (siehe <a href="#ref-core">Grundregeln</a>).</p>
+          <div class="playref-chapters" role="group" aria-label="Kapitel der Spielreferenz">
+            <button type="button" data-playref-page="1">1 Armeeaufbau</button>
+            <button type="button" data-playref-page="2">2 Missionen</button>
+            <button type="button" data-playref-page="3">3 Zugablauf</button>
+            <button type="button" data-playref-page="4">4 Stratagems &amp; Bewegung</button>
+            <button type="button" data-playref-page="5">5 Sicht &amp; Gelände</button>
+            <button type="button" data-playref-page="6">6 Angriff</button>
+            <button type="button" data-playref-page="7">7 Schießen &amp; Nahkampf</button>
+            <button type="button" data-playref-page="8">8 Keywords</button>
+          </div>
+          <div id="playref-viewer" class="playref-viewer"></div>
+          <p class="muted">Wird die PDF hier nicht angezeigt (z. B. auf manchen Handys)? <a id="playref-open" href="referenz/cormorant-rules-reference.pdf" target="_blank" rel="noopener">PDF direkt öffnen</a>.</p>
+        </section>
+        </div>
         <div class="ref-panel" id="ref-sources" role="tabpanel" aria-labelledby="ref-tab-sources" hidden>
+        <section aria-labelledby="external-reference-title">
+          <h2 id="external-reference-title">Spielreferenz (PDF)</h2>
+          <p>Der englische Spickzettel „Cormorant – 40K 11th Edition Rules Reference“ liegt als <code>referenz/cormorant-rules-reference.pdf</code> bei und erscheint im Reiter <a href="#ref-playref" data-playref-page="1">Spielreferenz</a>. Er ist ein Fan-Dokument eines Dritten, kein offizieller Wortlaut und wird nicht mit den Regeln der App abgeglichen.</p>
+        </section>
         <section aria-labelledby="provenance-title">
           <h2 id="provenance-title">Datenstand & Einschränkungen</h2>
           <ul>
